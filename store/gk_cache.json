@@ -1100,5 +1100,110 @@
 "mr": "मालदीव चे चलन: मालदीवी रुफिया"
 }
 ]
+},
+"country:False:fiji": {
+"at": "2026-11-28",
+"facts": [
+{
+"en": "Capital of Fiji: Suva",
+"bn": "ফিজি-এর রাজধানী: সুভা",
+"hi": "फ़िजी की राजधानी: सुवा",
+"mr": "फिजी ची राजधानी: सुवा"
+},
+{
+"en": "Currency of Fiji: Fijian dollar",
+"hi": "फ़िजी की मुद्रा: फ़िजी डॉलर",
+"mr": "फिजी चे चलन: फिजीयन डॉलर"
+}
+]
+},
+"organisation:True:indian railways": {
+"at": "2026-11-28",
+"facts": [
+{
+"en": "Headquarters of Indian Railways: New Delhi",
+"bn": "ভারতীয় রেল-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "भारतीय रेल का मुख्यालय: नई दिल्ली",
+"mr": "भारतीय रेल्वे चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Indian Railways was established in 1845",
+"bn": "ভারতীয় রেল প্রতিষ্ঠিত হয় 1845 সালে",
+"hi": "भारतीय रेल की स्थापना: 1845",
+"mr": "भारतीय रेल्वे ची स्थापना: 1845"
+}
+]
+},
+"state:True:sikkim": {
+"at": "2026-11-28",
+"facts": [
+{
+"en": "Capital of Sikkim: Gangtok",
+"bn": "সিকিম-এর রাজধানী: গ্যাংটক",
+"hi": "सिक्किम की राजधानी: गंगटोक",
+"mr": "सिक्किम ची राजधानी: गंगटोक"
+}
+]
+},
+"state:True:west bengal": {
+"at": "2026-11-28",
+"facts": [
+{
+"en": "Capital of West Bengal: Kolkata",
+"bn": "পশ্চিমবঙ্গ-এর রাজধানী: কলকাতা",
+"hi": "पश्चिम बंगाल की राजधानी: कोलकाता",
+"mr": "पश्चिम बंगाल ची राजधानी: कोलकाता"
+}
+]
+},
+"organisation:True:dr. ambedkar foundation": {
+"at": "2026-11-28",
+"facts": []
+},
+"organisation:True:ministry of social justice and empowerment": {
+"at": "2026-11-28",
+"facts": []
+},
+"organisation:True:ministry of textiles": {
+"at": "2026-11-28",
+"facts": []
+},
+"organisation:True:kamarajar port limited": {
+"at": "2026-11-28",
+"facts": [
+{
+"en": "Headquarters of Karnataka Premier League: Bengaluru",
+"hi": "कर्नाटका प्रीमियर लीग का मुख्यालय: बेंगलुरु"
+},
+{
+"en": "Karnataka Premier League was established in 2009",
+"hi": "कर्नाटका प्रीमियर लीग की स्थापना: 2009"
+}
+]
+},
+"organisation:True:niti aayog": {
+"at": "2026-11-28",
+"facts": [
+{
+"en": "Headquarters of Niti Aayog: New Delhi",
+"bn": "নীতি আয়োগ-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "नीति आयोग का मुख्यालय: नई दिल्ली",
+"mr": "नीती आयोग चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Niti Aayog was established in 2015",
+"bn": "নীতি আয়োগ প্রতিষ্ঠিত হয় 2015 সালে",
+"hi": "नीति आयोग की स्थापना: 2015",
+"mr": "नीती आयोग ची स्थापना: 2015"
+}
+]
+},
+"organisation:True:ministry of education": {
+"at": "2026-11-28",
+"facts": []
+},
+"organisation:True:ministry of micro, small and medium enterprises": {
+"at": "2026-11-28",
+"facts": []
 }
 }
