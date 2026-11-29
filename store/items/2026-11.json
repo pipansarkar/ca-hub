@@ -1,5 +1,532 @@
 [
  {
+  "id": "ba3c76ea6470",
+  "date": "2026-11-29",
+  "time": "2026-11-29T13:23+05:30",
+  "region": "maharashtra",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Police Bharti",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343383",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Raksha Mantri Reviews NDA 151st Course Passing Out Parade",
+    "one_liner": "Raksha Mantri Shri Rajnath Singh reviewed the Passing Out Parade of the 151st Course at NDA, Khadakwasla on November 29, 2026.",
+    "summary": "Raksha Mantri Shri Rajnath Singh reviewed the Passing Out Parade of the 151st Course, Autumn Term 2026 at the National Defence Academy (NDA), Khadakwasla in Maharashtra on November 29, 2026. A total of 1,250 cadets participated, including 369 cadets from the passing out course. Battalion Cadet Captain Ankit Kumar Singh received the President's Gold Medal for standing first in the overall order of merit.",
+    "points": [
+     "Reviewed by Raksha Mantri Shri Rajnath Singh on November 29, 2026.",
+     "Held at National Defence Academy (NDA), Khadakwasla, Maharashtra.",
+     "President's Gold Medal awarded to Battalion Cadet Captain Ankit Kumar Singh."
+    ],
+    "static_gk": "The National Defence Academy is located at Khadakwasla near Pune, Maharashtra.",
+    "mcqs": [
+     {
+      "question": "Which course's Passing Out Parade was reviewed by Raksha Mantri at NDA on November 29, 2026?",
+      "options": [
+       "149th Course",
+       "150th Course",
+       "151st Course",
+       "152nd Course"
+      ],
+      "explanation": "Raksha Mantri reviewed the Passing Out Parade of the 151st Course, Autumn Term 2026 at NDA."
+     },
+     {
+      "question": "Who won the President's Gold Medal for standing first in the overall order of merit at the 151st NDA course?",
+      "options": [
+       "Ankit Kumar Singh",
+       "Sarthakraj Sagar Patil",
+       "Rishi",
+       "Avinash Pandey"
+      ],
+      "explanation": "Battalion Cadet Captain Ankit Kumar Singh received the President's Gold Medal for standing first in the overall order of merit."
+     }
+    ]
+   },
+   "bn": {
+    "title": "রক্ষা মন্ত্রী এনডিএ ১৫১তম কোর্সের পাসিং আউট প্যারেড পর্যালোচনা করলেন",
+    "one_liner": "রক্ষা মন্ত্রী শ্রী রাজনাথ সিং ২৯ নভেম্বর, ২০২৬ তারিখে খাদকওয়াসলার এনডিএ-তে ১৫১তম কোর্সের পাসিং আউট প্যারেড পর্যালোচনা করেছেন।",
+    "summary": "রক্ষা মন্ত্রী শ্রী রাজনাথ সিং ২৯ নভেম্বর, ২০২৬ তারিখে মহারাষ্ট্রের খাদকওয়াসলায় ন্যাশনাল ডিফেন্স অ্যাকাডেমি (NDA)-তে ১৫১তম কোর্স, অটম টার্ম ২০২৬-এর পাসিং আউট প্যারেড পর্যালোচনা করেছেন। পাসিং আউট কোর্সের ৩৬৯ জন ক্যাডেট সহ মোট ১,২৫০ জন ক্যাডেট এতে অংশ নেন। সামগ্রিক যোগ্যতার বিচারে প্রথম স্থান অধিকার করার জন্য ব্যাটালিয়ন ক্যাডেট ক্যাপ্টেন অঙ্কিত কুমার সিং প্রেসিডেন্টস গোল্ড মেডেল লাভ করেন।",
+    "points": [
+     "২৯ নভেম্বর, ২০২৬ তারিখে রক্ষা মন্ত্রী শ্রী রাজনাথ সিং কর্তৃক পর্যালোচিত।",
+     "ন্যাশনাল ডিফেন্স অ্যাকাডেমি (NDA), খাদকওয়াসলা, মহারাষ্ট্রে অনুষ্ঠিত।",
+     "ব্যাটালিয়ন ক্যাডেট ক্যাপ্টেন অঙ্কিত কুমার সিংকে প্রেসিডেন্টস গোল্ড মেডেল প্রদান করা হয়েছে।"
+    ],
+    "static_gk": "ন্যাশনাল ডিফেন্স অ্যাকাডেমি মহারাষ্ট্রের পুনের কাছে খাদকওয়াসলায় অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "২৯ নভেম্বর, ২০২৬ তারিখে এনডিএ-তে রক্ষা মন্ত্রী কোন কোর্সের পাসিং আউট প্যারেড পর্যালোচনা করেছেন?",
+      "options": [
+       "১৪৯তম কোর্স",
+       "১৫০তম কোর্স",
+       "১৫১তম কোর্স",
+       "১৫২তম কোর্স"
+      ],
+      "explanation": "রক্ষা মন্ত্রী এনডিএ-তে ১৫১তম কোর্স, অটম টার্ম ২০২৬-এর পাসিং আউট প্যারেড পর্যালোচনা করেছেন।"
+     },
+     {
+      "question": "১৫১তম এনডিএ কোর্সে সামগ্রিক যোগ্যতার বিচারে প্রথম স্থান অধিকার করে কে প্রেসিডেন্টস গোল্ড মেডেল জিতেছেন?",
+      "options": [
+       "অঙ্কিত কুমার সিং",
+       "সার্থকরাজ সাগর পাটিল",
+       "ঋষি",
+       "অবিনাশ পাণ্ডে"
+      ],
+      "explanation": "সামগ্রিক যোগ্যতার বিচারে প্রথম স্থান অধিকার করার জন্য ব্যাটালিয়ন ক্যাডেট ক্যাপ্টেন অঙ্কিত কুমার সিং প্রেসিডেন্টস গোল্ড মেডেল পেয়েছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "रक्षा मंत्री ने एनडीए (NDA) के 151वें पाठ्यक्रम की पासिंग आउट परेड की समीक्षा की",
+    "one_liner": "रक्षा मंत्री श्री राजनाथ सिंह ने 29 नवंबर 2026 को खडकवासला स्थित एनडीए (National Defence Academy - NDA) में 151वें पाठ्यक्रम की पासिंग आउट परेड की समीक्षा की।",
+    "summary": "रक्षा मंत्री श्री राजनाथ सिंह ने 29 नवंबर 2026 को महाराष्ट्र के खडकवासला स्थित राष्ट्रीय रक्षा अकादमी (National Defence Academy - NDA) में 151वें पाठ्यक्रम, शरद सत्र 2026 की पासिंग आउट परेड की समीक्षा की। पासिंग आउट पाठ्यक्रम के 369 कैडेटों सहित कुल 1,250 कैडेटों ने भाग लिया। समग्र योग्यता क्रम में प्रथम स्थान प्राप्त करने के लिए बटालियन कैडेट कैप्टन अंकित कुमार सिंह को राष्ट्रपति स्वर्ण पदक प्रदान किया गया।",
+    "points": [
+     "रक्षा मंत्री श्री राजनाथ सिंह द्वारा 29 नवंबर 2026 को समीक्षा की गई।",
+     "राष्ट्रीय रक्षा अकादमी (National Defence Academy - NDA), खडकवासला, महाराष्ट्र में आयोजित की गई।",
+     "बटालियन कैडेट कैप्टन अंकित कुमार सिंह को राष्ट्रपति स्वर्ण पदक प्रदान किया गया।"
+    ],
+    "static_gk": "राष्ट्रीय रक्षा अकादमी (National Defence Academy) महाराष्ट्र के पुणे के पास खडकवासला में स्थित है।",
+    "mcqs": [
+     {
+      "question": "29 नवंबर 2026 को रक्षा मंत्री ने एनडीए (NDA) में किस पाठ्यक्रम की पासिंग आउट परेड की समीक्षा की?",
+      "options": [
+       "149वां पाठ्यक्रम",
+       "150वां पाठ्यक्रम",
+       "151वां पाठ्यक्रम",
+       "152वां पाठ्यक्रम"
+      ],
+      "explanation": "रक्षा मंत्री ने एनडीए (NDA) में 151वें पाठ्यक्रम, शरद सत्र 2026 की पासिंग आउट परेड की समीक्षा की।"
+     },
+     {
+      "question": "151वें एनडीए (NDA) पाठ्यक्रम में समग्र योग्यता क्रम में प्रथम स्थान प्राप्त करने के लिए राष्ट्रपति स्वर्ण पदक किसने जीता?",
+      "options": [
+       "अंकित कुमार सिंह",
+       "सार्थकराज सागर पाटिल",
+       "ऋषि",
+       "अविनाश पांडेय"
+      ],
+      "explanation": "समग्र योग्यता क्रम में प्रथम स्थान प्राप्त करने के लिए बटालियन कैडेट कैप्टन अंकित कुमार सिंह को राष्ट्रपति स्वर्ण पदक मिला।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "रक्षा मंत्र्यांनी एनडीएच्या १५१ व्या अभ्यासक्रमाच्या पासिंग आऊट परेडचे केले निरीक्षण",
+    "one_liner": "रक्षा मंत्री श्री राजनाथ सिंह यांनी २९ नोव्हेंबर २०२६ रोजी खडकवासला येथील एनडीए मध्ये १५१ व्या अभ्यासक्रमाच्या पासिंग आऊट परेडचे निरीक्षण केले.",
+    "summary": "रक्षा मंत्री श्री राजनाथ सिंह यांनी २९ नोव्हेंबर २०२६ रोजी महाराष्ट्रातील खडकवासला येथील राष्ट्रीय संरक्षण प्रबोधिनी (National Defence Academy - NDA) येथे शरद ऋतू २०२६ मधील १५१ व्या अभ्यासक्रमाच्या पासिंग आऊट परेडचे निरीक्षण केले. पासिंग आऊट अभ्यासक्रमातील ३६९ कॅडेट्ससह एकूण १,२५० कॅडेट्सनी सहभाग घेतला होता. सर्वसाधारण गुणवत्ता यादीत प्रथम आल्याबद्दल बॅटन कॅडेट कॅप्टन अंकित कुमार सिंग यांना राष्ट्रपतींचे सुवर्णपदक प्रदान करण्यात आले.",
+    "points": [
+     "रक्षा मंत्री श्री राजनाथ सिंह यांच्याद्वारे २९ नोव्हेंबर २०२६ रोजी निरीक्षण केले गेले.",
+     "राष्ट्रीय संरक्षण प्रबोधिनी (NDA), खडकवासला, महाराष्ट्र येथे आयोजित.",
+     "बॅटन कॅडेट कॅप्टन अंकित कुमार सिंग यांना राष्ट्रपतींचे सुवर्णपदक प्रदान करण्यात आले."
+    ],
+    "static_gk": "राष्ट्रीय संरक्षण प्रबोधिनी (National Defence Academy) महाराष्ट्रातील पुणे जवळ खडकवासला येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "२९ नोव्हेंबर २०२६ रोजी एनडीए मधील कोणत्या अभ्यासक्रमाच्या पासिंग आऊट परेडचे निरीक्षण रक्षा मंत्र्यांनी केले?",
+      "options": [
+       "१४९ वा अभ्यासक्रम",
+       "१५० वा अभ्यासक्रम",
+       "१५१ वा अभ्यासक्रम",
+       "१५२ वा अभ्यासक्रम"
+      ],
+      "explanation": "रक्षा मंत्र्यांनी एनडीए येथे शरद ऋतू २०२६ मधील १५१ व्या अभ्यासक्रमाच्या पासिंग आऊट परेडचे निरीक्षण केले."
+     },
+     {
+      "question": "१५१ व्या एनडीए अभ्यासक्रमात सर्वसाधारण गुणवत्ता यादीत प्रथम आल्याबद्दल राष्ट्रपतींचे सुवर्णपदक कोणी जिंकले?",
+      "options": [
+       "अंकित कुमार सिंग",
+       "सार्थकराज सागर पाटील",
+       "ऋषी",
+       "अविनाश पांडे"
+      ],
+      "explanation": "सर्वसाधारण गुणवत्ता यादीत प्रथम आल्याबद्दल बॅटन कॅडेट कॅप्टन अंकित कुमार सिंग यांना राष्ट्रपतींचे सुवर्णपदक मिळाले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Defence Academy",
+    "short": "NDA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Defence",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   }
+  ]
+ },
+ {
+  "id": "8cce79eb3175",
+  "date": "2026-11-29",
+  "time": "2026-11-29T13:23+05:30",
+  "region": "national",
+  "category": "reports_indices",
+  "tags": [
+   "Bank",
+   "SSC",
+   "Railways",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343408",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "EPFO Pavilion Wins Bronze Medal at IITF 2026",
+    "one_liner": "The EPFO pavilion won the Bronze Medal for Public Communication and Outreach at the 45th India International Trade Fair 2026.",
+    "summary": "The Employees' Provident Fund Organisation (EPFO) pavilion was awarded the Bronze Medal for Public Communication and Outreach, for Excellence in Display at the 45th India International Trade Fair (IITF) 2026. The fair was held at Bharat Mandapam, New Delhi, from 13–27 November 2026. The award was presented by ITPO Chairman Shri Jawed Ashraf. The pavilion recorded around 32,000 visitors and provided services, grievance redressal, and public outreach activities.",
+    "points": [
+     "Awarded the Bronze Medal for Public Communication and Outreach at IITF 2026.",
+     "Held at Bharat Mandapam, New Delhi, from 13 to 27 November 2026.",
+     "Inaugurated by Dr. Mansukh Mandaviya on 15 November 2026."
+    ],
+    "static_gk": "The headquarters of the Employees' Provident Fund Organisation (EPFO) is located in New Delhi.",
+    "mcqs": [
+     {
+      "question": "Which medal did the EPFO pavilion win at the 45th India International Trade Fair 2026?",
+      "options": [
+       "Gold Medal",
+       "Silver Medal",
+       "Bronze Medal",
+       "Special Commendation"
+      ],
+      "explanation": "The EPFO pavilion was awarded the Bronze Medal for Public Communication and Outreach at IITF 2026."
+     },
+     {
+      "question": "Where was the 45th India International Trade Fair 2026 held?",
+      "options": [
+       "Pragati Maidan",
+       "Bharat Mandapam",
+       "Vigyan Bhawan",
+       "Jawaharlal Nehru Stadium"
+      ],
+      "explanation": "The 45th IITF 2026 was held at Bharat Mandapam, New Delhi."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইআইটিএফ ২০২৬-এ ব্রোঞ্জ পদক জিতেছে ইपीएफও প্যাভিলিয়ন",
+    "one_liner": "৪৫তম ইন্ডিয়া ইন্টারন্যাশনাল ট্রেড ফেয়ার ২০২৬-এ পাবলিক কমিউনিকেশন অ্যান্ড আউটরিচের জন্য ব্রোঞ্জ পদক জিতেছে ইপিএফও প্যাভিলিয়ন।",
+    "summary": "এমপ্লয়িজ প্রভিডেন্ট ফান্ড অর্গানাইজেশন (EPFO)-এর প্যাভিলিয়ন ৪৫তম ইন্ডিয়া ইন্টারন্যাশনাল ট্রেড ফেয়ার (IITF) ২০২৬-এ ডিসপ্লেতে উৎকর্ষের জন্য পাবলিক কমিউনিকেশন অ্যান্ড আউটরিচ বিভাগে ব্রোঞ্জ পদক জিতেছে। মেলাটি ১৩-২৭ নভেম্বর, ২০২৬ পর্যন্ত নতুন দিল্লির ভারত মণ্ডপমে অনুষ্ঠিত হয়। পুরস্কার প্রদান করেন আইটিপিও (ITPO)-এর চেয়ারম্যান শ্রী জাবেদ আশরাফ। প্যাভিলিয়নটি প্রায় ৩২,০০০ দর্শনার্থীর রেকর্ড করেছে এবং পরিষেবা, অভিযোগ নিবারণ ও জনসচেতনতামূলক কার্যক্রম প্রদান করেছে।",
+    "points": [
+     "আইআইটিএফ ২০২৬-এ পাবলিক কমিউনিকেশন অ্যান্ড আউটরিচের জন্য ব্রোঞ্জ পদক প্রদান করা হয়েছে।",
+     "নতুন দিল্লির ভারত মণ্ডপমে ১৩ থেকে ২৭ নভেম্বর, ২০২৬ পর্যন্ত অনুষ্ঠিত।",
+     "১৫ নভেম্বর, ২০২৬ তারিখে ড. মনসুখ মাণ্ডবীয় এর উদ্বোধন করেন।"
+    ],
+    "static_gk": "এমপ্লয়িজ প্রভিডেন্ট ফান্ড অর্গানাইজেশন (EPFO)-এর সদর দপ্তর নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "৪৫তম ইন্ডিয়া ইন্টারন্যাশনাল ট্রেড ফেয়ার ২০২৬-এ ইপিএফও প্যাভিলিয়ন কোন পদক জিতেছে?",
+      "options": [
+       "গোল্ড মেডেল",
+       "সিলভার মেডেল",
+       "ব্রোঞ্জ মেডেল",
+       "স্পেশাল কমেন্ডেশন"
+      ],
+      "explanation": "ইপিএফও প্যাভিলিয়ন আইআইটিএফ ২০২৬-এ পাবলিক কমিউনিকেশন অ্যান্ড আউটরিচের জন্য ব্রোঞ্জ পদক জিতেছে।"
+     },
+     {
+      "question": "৪৫তম ইন্ডিয়া ইন্টারন্যাশনাল ট্রেড ফেয়ার ২০২৬ কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "প্রগতি ময়দান",
+       "ভারত মণ্ডপম",
+       "বিজ্ঞান ভবন",
+       "জওহরলাল নেহরু স্টেডিয়াম"
+      ],
+      "explanation": "৪৫তম আইআইটিএফ ২০২৬ নতুন দিল্লির ভারত মণ্ডপমে অনুষ্ঠিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आईआईटीएफ (IITF) 2026 में ईपीएफओ (EPFO) पवेलियन ने कांस्य पदक जीता",
+    "one_liner": "ईपीएफओ (EPFO) पवेलियन ने 45वें भारत अंतर्राष्ट्रीय व्यापार मेले (IITF) 2026 में जन संचार और आउटरीच के लिए कांस्य पदक जीता।",
+    "summary": "कर्मचारी भविष्य निधि संगठन (Employees' Provident Fund Organisation - EPFO) पवेलियन को 45वें भारत अंतर्राष्ट्रीय व्यापार मेले (India International Trade Fair - IITF) 2026 में प्रदर्शन में उत्कृष्टता के लिए जन संचार और आउटरीच (Public Communication and Outreach) का कांस्य पदक प्रदान किया गया। यह मेला 13-27 नवंबर 2026 तक नई दिल्ली के भारत मंडपम में आयोजित किया गया था। यह पुरस्कार आईटीपीओ (ITPO) के अध्यक्ष श्री जावेद अशरफ द्वारा प्रदान किया गया। पवेलियन में लगभग 32,000 आगंतुक आए और इसने सेवाएं, शिकायत निवारण तथा जन आउटरीच गतिविधियां प्रदान कीं।",
+    "points": [
+     "आईआईटीएफ (IITF) 2026 में जन संचार और आउटरीच के लिए कांस्य पदक से सम्मानित किया गया।",
+     "13 से 27 नवंबर 2026 तक नई दिल्ली के भारत मंडपम में आयोजित किया गया।",
+     "15 नवंबर 2026 को डॉ. मनसुख मंडाविया द्वारा उद्घाटन किया गया।"
+    ],
+    "static_gk": "कर्मचारी भविष्य निधि संगठन (Employees' Provident Fund Organisation - EPFO) का मुख्यालय नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "ईपीएफओ (EPFO) पवेलियन ने 45वें भारत अंतर्राष्ट्रीय व्यापार मेले 2026 में कौन सा पदक जीता?",
+      "options": [
+       "स्वर्ण पदक",
+       "रजत पदक",
+       "कांस्य पदक",
+       "विशेष प्रशस्ति"
+      ],
+      "explanation": "ईपीएफओ (EPFO) पवेलियन को आईआईटीएफ (IITF) 2026 में जन संचार और आउटरीच के लिए कांस्य पदक से सम्मानित किया गया था।"
+     },
+     {
+      "question": "45वां भारत अंतर्राष्ट्रीय व्यापार मेला (IITF) 2026 कहाँ आयोजित किया गया था?",
+      "options": [
+       "प्रगति मैदान",
+       "भारत मंडपम",
+       "विज्ञान भवन",
+       "जवाहरलाल नेहरू स्टेडियम"
+      ],
+      "explanation": "45वां आईआईटीएफ (IITF) 2026 नई दिल्ली के भारत मंडपम में आयोजित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "IITF २०२६ मध्ये ईपीएफओ पॅव्हेलियनने जिंकले कांस्य पदक",
+    "one_liner": "४५ व्या भारत आंतरराष्ट्रीय व्यापार मेळा २०२६ मध्ये ईपीएफओ पॅव्हेलियनने सार्वजनिक संवाद आणि संपर्कासाठी कांस्य पदक जिंकले.",
+    "summary": "कर्मचारी भविष्य निर्वाह निधी संघटना (Employees' Provident Fund Organisation - EPFO) पॅव्हेलियनला ४५ व्या भारत आंतरराष्ट्रीय व्यापार मेळा (India International Trade Fair - IITF) २०२६ मध्ये उत्कृष्ट प्रदर्शनासाठी सार्वजनिक संवाद आणि संपर्काचे कांस्य पदक प्रदान करण्यात आले. हा मेळा १३ ते २७ नोव्हेंबर २०२६ दरम्यान नवी दिल्ली येथील भारत मंडपम येथे आयोजित करण्यात आला होता. आयटीपीओचे अध्यक्ष श्री जावेद अश्रफ यांच्या हस्ते हा पुरस्कार प्रदान करण्यात आला. पॅव्हेलियनमध्ये सुमारे ३२,००० पर्यटक आले होते आणि त्यांनी सेवा, तक्रार निवारण आणि सार्वजनिक संपर्क उपक्रम प्रदान केले.",
+    "points": [
+     "IITF २०२६ मध्ये सार्वजनिक संवाद आणि संपर्कासाठी कांस्य पदक प्रदान.",
+     "नवी दिल्लीतील भारत मंडपम येथे १३ ते २७ नोव्हेंबर २०२६ दरम्यान आयोजित.",
+     "डॉ. मनसुख मांडविया यांच्याद्वारे १५ नोव्हेंबर २०२६ रोजी उद्घाटन."
+    ],
+    "static_gk": "कर्मचारी भविष्य निर्वाह निधी संघटनेचे (EPFO) मुख्यालय नवी दिल्ली येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "४५ व्या भारत आंतरराष्ट्रीय व्यापार मेळा २०२६ मध्ये ईपीएफओ पॅव्हेलियनने कोणते पदक जिंकले?",
+      "options": [
+       "सुवर्ण पदक",
+       "रौप्य पदक",
+       "कांस्य पदक",
+       "विशेष प्रशंसा"
+      ],
+      "explanation": "IITF २०२६ मध्ये ईपीएफओ पॅव्हेलियनला सार्वजनिक संवाद आणि संपर्कासाठी कांस्य पदक प्रदान करण्यात आले."
+     },
+     {
+      "question": "४५ वा भारत आंतरराष्ट्रीय व्यापार मेळा २०२६ कुठे आयोजित करण्यात आला होता?",
+      "options": [
+       "प्रगती मैदान",
+       "भारत मंडपम",
+       "विज्ञान भवन",
+       "जवाहरलाल नेहरू स्टेडियम"
+      ],
+      "explanation": "४५ वा IITF २०२६ नवी दिल्ली येथील भारत मंडपम येथे आयोजित करण्यात आला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Employees' Provident Fund Organisation",
+    "short": "EPFO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "India Trade Promotion Organisation",
+    "short": "ITPO",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "c63de7089b73",
+  "date": "2026-11-29",
+  "time": "2026-11-29T13:23+05:30",
+  "region": "national",
+  "category": "sports",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343402",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Sports Minister Dr Mansukh Mandaviya Launches India's First Olympic Film",
+    "one_liner": "Union Sports Minister Dr Mansukh Mandaviya launched India's first Olympic film at the 100th Fit India Sundays on Cycle in Pune.",
+    "summary": "Union Minister of Youth Affairs and Sports Dr Mansukh Mandaviya launched India's first Olympic film, featuring Ayushmann Khurrana and sporting icons, at the landmark 100th edition of Fit India Sundays on Cycle in Pune. The event marked the campaign theme #IndiaReady4Olympics, promoting India's bid to host the 2036 Olympic Games. Over 50,000 cyclists participated in Pune, with simultaneous rallies across 40,000 locations nationwide.",
+    "points": [
+     "Launched by Dr Mansukh Mandaviya at the 100th Fit India Sundays on Cycle in Pune.",
+     "Features actor Ayushmann Khurrana and icons like Mirabai Chanu, Sheetal Devi, and Smriti Mandhana.",
+     "Supports India's ambition to host the 2036 Olympic Games under campaign #IndiaReady4Olympics."
+    ],
+    "static_gk": "The headquarters of the Indian Olympic Association (IOA) is located in New Delhi.",
+    "mcqs": [
+     {
+      "question": "Where was India's first Olympic film launched during the 100th Fit India Sundays on Cycle?",
+      "options": [
+       "Mumbai",
+       "New Delhi",
+       "Pune",
+       "Ahmedabad"
+      ],
+      "explanation": "The film was launched at the 100th edition of Fit India Sundays on Cycle in Pune."
+     },
+     {
+      "question": "Which campaign theme was marked by the launch of India's first Olympic film?",
+      "options": [
+       "#FitIndia2036",
+       "#IndiaReady4Olympics",
+       "#ViksitBharatOlympics",
+       "#KheloIndia2036"
+      ],
+      "explanation": "The film marks the launch of India's Olympic campaign under the theme #IndiaReady4Olympics."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ক্রীড়া মন্ত্রী ড. মনসুখ মাণ্ডবীয় ভারতের প্রথম অলিম্পিক চলচ্চিত্র লঞ্চ করলেন",
+    "one_liner": "পুনেতে শততম 'ফিট ইন্ডিয়া সানডেজ অন সাইকেল'-এ ভারতের প্রথম অলিম্পিক চলচ্চিত্র লঞ্চ করলেন কেন্দ্রীয় ক্রীড়া মন্ত্রী ড. মনসুখ মাণ্ডবীয়।",
+    "summary": "কেন্দ্রীয় যুব বিষয়ক ও ক্রীড়া মন্ত্রী ড. মনসুখ মাণ্ডবীয় পুনেতে 'ফিট ইন্ডিয়া সানডেজ অন সাইকেল'-এর ঐতিহাসিক শততম সংস্করণে আয়ুষ্মান খুরানা এবং ক্রীড়া ব্যক্তিত্বদের অভিনীত ভারতের প্রথম অলিম্পিক চলচ্চিত্র লঞ্চ করেছেন। এই অনুষ্ঠানটি ২০৩৬ সালের অলিম্পিক গেমসল আয়োজনের ভারতের দাবিকে প্রচার করে #IndiaReady4Olympics ক্যাম্পেইন থিমকে তুলে ধরেছে। পুনেতে ৫০,০০০-এর বেশি সাইক্লিস্ট অংশগ্রহণ করেন এবং দেশজুড়ে ৪০,০০০ স্থানে একসাথে র্যালি অনুষ্ঠিত হয়।",
+    "points": [
+     "পুনেতে শততম 'ফিট ইন্ডিয়া সানডেজ অন সাইকেল'-এ ড. মনসুখ মাণ্ডবীয় কর্তৃক লঞ্চ করা হয়েছে।",
+     "এতে অভিনেতা আয়ুষ্মান খুরানা এবং মীরাবাই চানু, শীতল দেবী, ও স্মৃতি মান্ধানার মতো আইকনরা রয়েছেন।",
+     "#IndiaReady4Olympics ক্যাম্পেইনের অধীনে ২০৩৬ অলিম্পিক গেমস আয়োজনের ভারতের ambitions-কে সমর্থন করে।"
+    ],
+    "static_gk": "ভারতীয় অলিম্পিক অ্যাসোসিয়েশন (IOA)-এর সদর দপ্তর নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "শততম 'ফিট ইন্ডিয়া সানডেজ অন সাইকেল' চলাকালীন ভারতের প্রথম অলিম্পিক চলচ্চিত্র কোথায় লঞ্চ করা হয়েছিল?",
+      "options": [
+       "মুম্বই",
+       "নতুন দিল্লি",
+       "পুনে",
+       "আমেদাবাদ"
+      ],
+      "explanation": "পুনেতে 'ফিট ইন্ডিয়া সানডেজ অন সাইকেল'-এর শততম সংস্করণে চলচ্চিত্রটি লঞ্চ করা হয়েছিল।"
+     },
+     {
+      "question": "ভারতের প্রথম অলিম্পিক চলচ্চিত্র লঞ্চ করার মাধ্যমে কোন ক্যাম্পেইন থিমকে চিহ্নিত করা হয়েছে?",
+      "options": [
+       "#FitIndia2036",
+       "#IndiaReady4Olympics",
+       "#ViksitBharatOlympics",
+       "#KheloIndia2036"
+      ],
+      "explanation": "এই চলচ্চিত্রটি #IndiaReady4Olympics থিমের অধীনে ভারতের অলিম্পিক ক্যাম্পেইনের সূচনা করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "खेल मंत्री डॉ. मनसुख मंडाविया ने भारत की पहली ओलंपिक फिल्म लॉन्च की",
+    "one_liner": "केंद्रीय खेल मंत्री डॉ. मनसुख मंडाविया ने पुणे में 100वें फिट इंडिया संडेज़ ऑन साइकिल में भारत की पहली ओलंपिक फिल्म लॉन्च की।",
+    "summary": "युवा मामले और खेल मंत्री डॉ. मनसुख मंडाविया ने पुणे में 'फिट इंडिया संडेज़ ऑन साइकिल' के ऐतिहासिक 100वें संस्करण में आयुष्मान खुराना और खेल दिग्गजों वाली भारत की पहली ओलंपिक फिल्म लॉन्च की। इस कार्यक्रम ने वर्ष 2036 के ओलंपिक खेलों की मेजबानी के लिए भारत की बोली को बढ़ावा देते हुए #IndiaReady4Olympics अभियान थीम को चिह्नित किया। पुणे में 50,000 से अधिक साइकिल चालकों ने भाग लिया, साथ ही देश भर में 40,000 स्थानों पर एक साथ रैलियां निकाली गईं।",
+    "points": [
+     "पुणे में 100वें फिट इंडिया संडेज़ ऑन साइकिल में डॉ. मनसुख मंडाविया द्वारा लॉन्च की गई।",
+     "इसमें अभिनेता आयुष्मान खुराना और मीराबाई चानू, शीतल देवी व स्मृति मंधाना जैसे दिग्गज शामिल हैं।",
+     "#IndiaReady4Olympics अभियान के तहत 2036 ओलंपिक खेलों की मेजबानी करने की भारत की महत्वाकांक्षा का समर्थन करती है।"
+    ],
+    "static_gk": "भारतीय ओलंपिक संघ (Indian Olympic Association - IOA) का मुख्यालय नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "100वें फिट इंडिया संडेज़ ऑन साइकिल के दौरान भारत की पहली ओलंपिक फिल्म कहाँ लॉन्च की गई?",
+      "options": [
+       "मुंबई",
+       "नई दिल्ली",
+       "पुणे",
+       "अहमदाबाद"
+      ],
+      "explanation": "यह फिल्म पुणे में फिट इंडिया संडेज़ ऑन साइकिल के 100वें संस्करण में लॉन्च की गई थी।"
+     },
+     {
+      "question": "भारत की पहली ओलंपिक फिल्म के लॉन्च से किस अभियान थीम को चिह्नित किया गया?",
+      "options": [
+       "#FitIndia2036",
+       "#IndiaReady4Olympics",
+       "#ViksitBharatOlympics",
+       "#KheloIndia2036"
+      ],
+      "explanation": "यह फिल्म #IndiaReady4Olympics थीम के तहत भारत के ओलंपिक अभियान की शुरुआत को चिह्नित करती है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "क्रिकेट आणि क्रीडा मंत्री डॉ. मनसुख मांडविया यांनी भारताचा पहिला ऑलिम्पिक चित्रपट केला लाँच",
+    "one_liner": "पुण्यातील १०० व्या फिट इंडिया संडेझ ऑन सायकल मध्ये केंद्रीय क्रीडा मंत्री डॉ. मनसुख मांडविया यांनी भारताचा पहिला ऑलिम्पिक चित्रपट लाँच केला.",
+    "summary": "केंद्रीय युवा व्यवहार आणि क्रीडा मंत्री डॉ. मनसुख मांडविया यांनी पुण्यातील ऐतिहासिक १०० व्या 'फिट इंडिया संडेझ ऑन सायकल' मध्ये आयुषमान खुराना आणि क्रीडा आयकॉन असलेला भारताचा पहिला ऑलिम्पिक चित्रपट लाँच केला. या कार्यक्रमात २०३६ ऑलिम्पिक सामने आयोजित करण्याच्या भारताच्या प्रयत्नांना प्रोत्साहन देणारी #IndiaReady4Olympics ही मोहीम थिम चिन्हांकित करण्यात आली. पुण्यात ५०,००० हून अधिक सायकलस्वारांनी सहभाग घेतला, तर देशभरात ४०,००० ठिकाणी एकाच वेळी रॅली काढण्यात आल्या.",
+    "points": [
+     "पुण्यातील १०० व्या फिट इंडिया संडेझ ऑन सायकल मध्ये डॉ. मनसुख मांडविया यांच्या हस्ते लाँच.",
+     "अभिनेता आयुषमान खुराना आणि मीराबाई चानू, शीतल देवी व स्मृती मानधना यांसारखे आयकॉन समाविष्ट.",
+     "#IndiaReady4Olympics मोहिमेअंतर्गत २०३६ ऑलिम्पिक सामने आयोजित करण्याच्या भारताच्या महत्त्वाकांक्षेला समर्थन."
+    ],
+    "static_gk": "भारतीय ऑलिम्पिक असोसिएशनचे (Indian Olympic Association - IOA) मुख्यालय नवी दिल्ली येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "१०० व्या फिट इंडिया संडेझ ऑन सायकल दरम्यान भारताचा पहिला ऑलिम्पिक चित्रपट कुठे लाँच करण्यात आला?",
+      "options": [
+       "मुंबई",
+       "नवी दिल्ली",
+       "पुणे",
+       "अहमदाबाद"
+      ],
+      "explanation": "पुण्यातील १०० व्या 'फिट इंडिया संडेझ ऑन सायकल' मध्ये हा चित्रपट लाँच करण्यात आला."
+     },
+     {
+      "question": "भारताच्या पहिल्या ऑलिम्पिक चित्रपटाच्या लाँचिंग वेळी कोणती मोहीम थिम चिन्हांकित करण्यात आली?",
+      "options": [
+       "#FitIndia2036",
+       "#IndiaReady4Olympics",
+       "#ViksitBharatOlympics",
+       "#KheloIndia2036"
+      ],
+      "explanation": "हा चित्रपट #IndiaReady4Olympics या थिम अंतर्गत भारताची ऑलिम्पिक मोहीम लाँच करतो."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Youth Affairs and Sports",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Olympic Association",
+    "short": "IOA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Olympic Association: New Delhi",
+    "bn": "ভারতীয় অলিম্পিক অ্যাসোসিয়েশন-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय ओलम्पिक संघ का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय ऑलिंपिक संघ चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Olympic Association was established in 1927",
+    "bn": "ভারতীয় অলিম্পিক অ্যাসোসিয়েশন প্রতিষ্ঠিত হয় 1927 সালে",
+    "hi": "भारतीय ओलम्पिक संघ की स्थापना: 1927",
+    "mr": "भारतीय ऑलिंपिक संघ ची स्थापना: 1927"
+   }
+  ]
+ },
+ {
   "id": "235b5215698c",
   "date": "2026-11-29",
   "time": "2026-11-29T02:01+05:30",

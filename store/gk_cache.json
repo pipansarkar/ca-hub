@@ -1205,5 +1205,34 @@
 "organisation:True:ministry of micro, small and medium enterprises": {
 "at": "2026-11-28",
 "facts": []
+},
+"organisation:True:national defence academy": {
+"at": "2026-11-29",
+"facts": []
+},
+"organisation:True:employees' provident fund organisation": {
+"at": "2026-11-29",
+"facts": []
+},
+"organisation:True:ministry of youth affairs and sports": {
+"at": "2026-11-29",
+"facts": []
+},
+"organisation:True:indian olympic association": {
+"at": "2026-11-29",
+"facts": [
+{
+"en": "Headquarters of Indian Olympic Association: New Delhi",
+"bn": "ভারতীয় অলিম্পিক অ্যাসোসিয়েশন-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "भारतीय ओलम्पिक संघ का मुख्यालय: नई दिल्ली",
+"mr": "भारतीय ऑलिंपिक संघ चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Indian Olympic Association was established in 1927",
+"bn": "ভারতীয় অলিম্পিক অ্যাসোসিয়েশন প্রতিষ্ঠিত হয় 1927 সালে",
+"hi": "भारतीय ओलम्पिक संघ की स्थापना: 1927",
+"mr": "भारतीय ऑलिंपिक संघ ची स्थापना: 1927"
+}
+]
 }
 }
