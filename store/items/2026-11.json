@@ -1,5 +1,724 @@
 [
  {
+  "id": "4feb77d421de",
+  "date": "2026-11-30",
+  "time": "2026-11-30T02:19+05:30",
+  "region": "west_bengal",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Railways",
+   "WBCS"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343433",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Indian Railways Approves FLS for Kakdwip-Gangasagar New Railway Line",
+    "one_liner": "Indian Railways has approved the Final Location Survey for the 34-km Kakdwip-Gangasagar new railway line in West Bengal.",
+    "summary": "Indian Railways approved the Final Location Survey for a new 34-km railway line between Kakdwip and Gangasagar in West Bengal. The project includes a 4.5-km bridge across the River Hooghly, which will be one of the longest in the country. This line aims to enhance connectivity to Sagar Island for pilgrims visiting Gangasagar, boosting tourism and regional economic activity.",
+    "points": [
+     "Approved project: Kakdwip-Gangasagar new railway line in West Bengal.",
+     "Length of rail link: Approximately 34 km.",
+     "Major bridge: Approximately 4.5 km across the River Hooghly.",
+     "Announced by Union Railway Minister Ashwini Vaishnaw."
+    ],
+    "static_gk": "Gangasagar is located on Sagar Island where the Ganga meets the Bay of Bengal.",
+    "mcqs": [
+     {
+      "question": "What is the approximate length of the newly approved Kakdwip-Gangasagar railway line?",
+      "options": [
+       "25 km",
+       "34 km",
+       "50 km",
+       "125 km"
+      ],
+      "explanation": "The newly approved railway line between Kakdwip and Gangasagar covers approximately 34 km."
+     },
+     {
+      "question": "Which river will the major 4.5-km bridge cross on the Kakdwip-Gangasagar rail link?",
+      "options": [
+       "River Ganga",
+       "River Muriganga",
+       "River Hooghly",
+       "River Brahmaputra"
+      ],
+      "explanation": "The project includes a major bridge of around 4.5 km across the River Hooghly."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারতীয় রেল Kakdwip-Gangasagar নতুন রেললাইনের জন্য FLS অনুমোদন করল",
+    "one_liner": "ভারতীয় রেল পশ্চিমবঙ্গের ৩৪ কিমি কাকদ্বীপ-গঙ্গাসাগর নতুন রেললাইনের জন্য ফাইনাল লোকেশন সার্ভে (FLS) অনুমোদন করেছে।",
+    "summary": "ভারতীয় রেল পশ্চিমবঙ্গের কাকদ্বীপ এবং গঙ্গাসাগরের মধ্যে একটি নতুন ৩৪ কিমি রেললাইনের জন্য ফাইনাল লোকেশন সার্ভে অনুমোদন করেছে। এই প্রকল্পে হুগলি নদীর ওপর একটি ৪.৫ কিমি সেতু অন্তর্ভুক্ত রয়েছে, যা দেশের অন্যতম দীর্ঘ সেতু হবে। এই লাইনের উদ্দেশ্য হল গঙ্গাসাগরে আগত তীর্থযাত্রীদের জন্য সাগর দ্বীপে যোগাযোগ ব্যবস্থার উন্নতি করা, যার ফলে পর্যটন এবং আঞ্চলিক অর্থনৈতিক কার্যকলাপ বৃদ্ধি পাবে।",
+    "points": [
+     "অনুমোদিত প্রকল্প: পশ্চিমবঙ্গের কাকদ্বীপ-গঙ্গাসাগর নতুন রেললাইন।",
+     "রেল সংযোগের দৈর্ঘ্য: প্রায় ৩৪ কিমি।",
+     "প্রধান সেতু: হুগলি নদীর ওপর প্রায় ৪.৫ কিমি।",
+     "ঘোষণা করেছেন কেন্দ্রীয় রেলমন্ত্রী অশ্বিনী বৈষ্ণব।"
+    ],
+    "static_gk": "গঙ্গাসাগর সাগর দ্বীপে অবস্থিত যেখানে গঙ্গা নদী বঙ্গোপসাগরের সাথে মিলিত হয়েছে।",
+    "mcqs": [
+     {
+      "question": "নব-অনুমোদিত কাকদ্বীপ-গঙ্গাসাগর রেললাইনের আনুমানিক দৈর্ঘ্য কত?",
+      "options": [
+       "২৫ কিমি",
+       "৩৪ কিমি",
+       "৫০ কিমি",
+       "১২৫ কিমি"
+      ],
+      "explanation": "কাকদ্বীপ এবং গঙ্গাসাগরের মধ্যে নব-অনুমোদিত রেললাইনটি প্রায় ৩৪ কিমি জুড়ে বিস্তৃত।"
+     },
+     {
+      "question": "কাকদ্বীপ-গঙ্গাসাগর রেল সংযোগে প্রধান ৪.৫ কিমি সেতুটি কোন নদী অতিক্রম করবে?",
+      "options": [
+       "গঙ্গা নদী",
+       "মুড়িগঙ্গা নদী",
+       "হুগলি নদী",
+       "ব্রহ্মপুত্র নদী"
+      ],
+      "explanation": "এই প্রকল্পে হুগলি নদীর ওপর প্রায় ৪.৫ কিমি দীর্ঘ একটি প্রধান সেতু রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारतीय रेलवे ने काकद्वीप-गंगासागर नई रेलवे लाइन के लिए एफएलएस (FLS) को मंजूरी दी",
+    "one_liner": "भारतीय रेलवे ने पश्चिम बंगाल में 34 किलोमीटर लंबी काकद्वीप-गंगासागर नई रेलवे लाइन के लिए अंतिम स्थान सर्वेक्षण (Final Location Survey) को मंजूरी दे दी है।",
+    "summary": "भारतीय रेलवे ने पश्चिम बंगाल में काकद्वीप और गंगासागर के बीच एक नई 34 किलोमीटर लंबी रेलवे लाइन के लिए अंतिम स्थान सर्वेक्षण (Final Location Survey) को मंजूरी दे दी है। इस परियोजना में हुगली नदी पर एक 4.5 किलोमीटर लंबा पुल शामिल है, जो देश के सबसे लंबे पुलों में से एक होगा। इस लाइन का उद्देश्य गंगासागर आने वाले तीर्थयात्रियों के लिए सागर द्वीप तक संपर्क को बेहतर बनाना, पर्यटन और क्षेत्रीय आर्थिक गतिविधि को बढ़ावा देना है।",
+    "points": [
+     "स्वीकृत परियोजना: पश्चिम बंगाल में काकद्वीप-गंगासागर नई रेलवे लाइन।",
+     "रेल लिंक की लंबाई: लगभग 34 किलोमीटर।",
+     "प्रमुख पुल: हुगली नदी पर लगभग 4.5 किलोमीटर।",
+     "केंद्रीय रेल मंत्री अश्विनी वैष्णव द्वारा घोषणा।"
+    ],
+    "static_gk": "गंगासागर सागर द्वीप पर स्थित है जहाँ गंगा बंगाल की खाड़ी से मिलती है।",
+    "mcqs": [
+     {
+      "question": "नुकवाई स्वीकृत काकद्वीप-गंगासागर रेलवे लाइन की अनुमानित लंबाई कितनी है?",
+      "options": [
+       "25 किलोमीटर",
+       "34 किलोमीटर",
+       "50 किलोमीटर",
+       "125 किलोमीटर"
+      ],
+      "explanation": "काकद्वीप और गंगासागर के बीच नई स्वीकृत रेलवे लाइन लगभग 34 किलोमीटर है।"
+     },
+     {
+      "question": "काकद्वीप-गंगासागर रेल लिंक पर प्रमुख 4.5 किलोमीटर का पुल किस नदी को पार करेगा?",
+      "options": [
+       "गंगा नदी",
+       "मुरीगंगा नदी",
+       "हुगली नदी",
+       "ब्रह्मपुत्र नदी"
+      ],
+      "explanation": "इस परियोजना में हुगली नदी के ऊपर लगभग 4.5 किलोमीटर का एक प्रमुख पुल शामिल है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारतीय रेल्वेने काकद्वीप-गंगासागर नवीन रेल्वे मार्गासाठी एफएलएसला (FLS) मंजुरी दिली",
+    "one_liner": "भारतीय रेल्वेने (Indian Railways) पश्चिम बंगालमधील ३४ किमी काकद्वीप-गंगासागर नवीन रेल्वे मार्गासाठी फायनल लोकेशन सर्व्हेला (Final Location Survey) मंजुरी दिली आहे.",
+    "summary": "भारतीय रेल्वेने (Indian Railways) पश्चिम बंगालमधील काकद्वीप आणि गंगासागर यांच्या दरम्यानच्या नवीन ३४ किमी रेल्वे मार्गासाठी फायनल लोकेशन सर्व्हेला (Final Location Survey) मंजुरी दिली आहे. या प्रकल्पात हुगळी नदीवर (River Hooghly) ४.५ किमीच्या पुलाचा समावेश आहे, जो देशातील सर्वात लांब पुलांपैकी एक असेल. गंगासागरला भेट देणाऱ्या यात्रेकरूंसाठी सागर बेटावरील (Sagar Island) संपर्क अधिक सुलभ करणे, पर्यटन आणि प्रादेशिक आर्थिक घडामोडींना चालना देणे हा या रेल्वे मार्गाचा उद्देश आहे.",
+    "points": [
+     "मान्यताप्राप्त प्रकल्प: पश्चिम बंगालमधील काकद्वीप-गंगासागर नवीन रेल्वे मार्ग.",
+     "रेल्वे मार्गाची लांबी: अंदाजे ३४ किमी.",
+     "प्रमुख पूल: हुगळी नदीवर (River Hooghly) अंदाजे ४.५ किमी.",
+     "केंद्रीय रेल्वे मंत्री अश्विनी वैष्णव (Ashwini Vaishnaw) यांच्याद्वारे घोषणा."
+    ],
+    "static_gk": "गंगासागर हे सागर बेटावर (Sagar Island) स्थित आहे जिथे गंगा नदी बंगालच्या उपसागराला (Bay of Bengal) मिळते.",
+    "mcqs": [
+     {
+      "question": "नुकत्याच मंजूर झालेल्या काकद्वीप-गंगासागर रेल्वे मार्गाची अंदाजे लांबी किती आहे?",
+      "options": [
+       "२५ किमी",
+       "३४ किमी",
+       "५० किमी",
+       "१२५ किमी"
+      ],
+      "explanation": "काकद्वीप आणि गंगासागर दरम्यानच्या नव्याने मंजूर झालेल्या रेल्वे मार्गाची लांबी अंदाजे ३४ किमी आहे."
+     },
+     {
+      "question": "काकद्वीप-गंगासागर रेल्वे मार्गावरील प्रमुख ४.५ किमीचा पूल कोणत्या नदीवरून जाईल?",
+      "options": [
+       "गंगा नदी",
+       "मुरीगंगा नदी",
+       "हुगळी नदी",
+       "ब्रह्मपुत्रा नदी"
+      ],
+      "explanation": "या प्रकल्पात हुगळी नदीवर (River Hooghly) सुमारे ४.५ किमी लांबीच्या एका मोठ्या पुलाचा समावेश आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Railways",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "West Bengal",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Ministry of Railways was established in 1905",
+    "bn": "রেল মন্ত্রক প্রতিষ্ঠিত হয় 1905 সালে",
+    "hi": "रेल मंत्रालय की स्थापना: 1905",
+    "mr": "भारतीय रेल्वे मंत्रालय ची स्थापना: 1905"
+   },
+   {
+    "en": "Capital of West Bengal: Kolkata",
+    "bn": "পশ্চিমবঙ্গ-এর রাজধানী: কলকাতা",
+    "hi": "पश्चिम बंगाल की राजधानी: कोलकाता",
+    "mr": "पश्चिम बंगाल ची राजधानी: कोलकाता"
+   }
+  ]
+ },
+ {
+  "id": "c7771f6483a3",
+  "date": "2026-11-30",
+  "time": "2026-11-30T02:19+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343436",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Power Ministers Conference Concludes with Focus on Sector Reforms",
+    "one_liner": "The two-day Power Ministers Conference concluded in New Delhi with commitments on resource adequacy, smart metering, and storage.",
+    "summary": "The two-day Power Ministers Conference, chaired by Union Minister Manohar Lal, concluded in New Delhi with a Team India commitment from states and UTs. Key outcomes included timelines for submitting Resource Adequacy Plans, a 15-fold expansion in energy storage, clearing government electricity dues within a quarter, and achieving universal household electrification by March 2027.",
+    "points": [
+     "Event: Two-day Power Ministers Conference in New Delhi (27-28 November 2026).",
+     "Chaired by: Union Minister of Power Shri Manohar Lal.",
+     "Goal: 100 GW of nuclear power capacity by 2047.",
+     "Target: Universal household electrification by March 2027."
+    ],
+    "static_gk": "India's total installed generation capacity crossed 563 GW as noted in the conference.",
+    "mcqs": [
+     {
+      "question": "Who chaired the Power Ministers Conference held in New Delhi?",
+      "options": [
+       "Shri Shripad Naik",
+       "Shri Manohar Lal",
+       "Shri Pankaj Agarwal",
+       "Shri Narendra Modi"
+      ],
+      "explanation": "The conference was chaired by Union Minister of Power and Housing & Urban Affairs Shri Manohar Lal."
+     },
+     {
+      "question": "What is the target deadline set for universal household electrification except remote and hilly areas?",
+      "options": [
+       "March 2027",
+       "December 2025",
+       "March 2030",
+       "December 2047"
+      ],
+      "explanation": "The universal household electrification goal is set for March 2027."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বিদ্যুৎ মন্ত্রীদের সম্মেলন ক্ষেত্র সংস্কারের ওপর জোর দিয়ে সমাপ্ত হল",
+    "one_liner": "নতুন দিল্লিতে দুই দিনব্যাপী বিদ্যুৎ মন্ত্রীদের সম্মেলন সম্পদ পর্যাপ্ততা, স্মার্ট মিটারিং এবং সংরক্ষণের প্রতিশ্রুতি সহ সমাপ্ত হয়েছে।",
+    "summary": "কেন্দ্রীয় মন্ত্রী মনোহর লালের সভাপতিত্বে নতুন দিল্লিতে দুই দিনব্যাপী বিদ্যুৎ মন্ত্রীদের সম্মেলন রাজ্য ও কেন্দ্রশাসিত অঞ্চলগুলির 'টিম ইন্ডিয়া' প্রতিশ্রুতির সাথে সমাপ্ত হয়েছে। মূল ফলাফলের মধ্যে অন্তর্ভুক্ত ছিল রিসোর্স অ্যাডিকোয়েন্সি প্ল্যান জমা দেওয়ার সময়সীমা, শক্তি সঞ্চয়ে ১৫ গুণ সম্প্রসারণ, এক ত্রৈমাসিকের মধ্যে সরকারি বিদ্যুতের বকেয়া পরিশোধ এবং ২০২৭ সালের মার্চের মধ্যে সার্বজনীন গৃহস্থালীর বিদ্যুতায়ন অর্জন।",
+    "points": [
+     "অনুষ্ঠান: নতুন দিল্লিতে দুই দিনব্যাপী বিদ্যুৎ মন্ত্রীদের সম্মেলন (২৭-২৮ নভেম্বর ২০২৬)।",
+     "সভাপতিত্ব করেছেন: কেন্দ্রীয় বিদ্যুৎ মন্ত্রী শ্রী মনোহর লাল।",
+     "লক্ষ্য: ২০৪৭ সালের মধ্যে ১০০ গিগাওয়াট পারমাণবিক বিদ্যুৎ ক্ষমতা।",
+     "টার্মিনাল লক্ষ্য: মার্চ ২০২৭ সালের মধ্যে সার্বজনীন গৃহস্থালীর বিদ্যুতায়ন।"
+    ],
+    "static_gk": "সম্মেলনে উল্লিখিত হয়েছে যে ভারতের মোট ইনস্টল করা উৎপাদন ক্ষমতা ৫৬৩ গিগাওয়াট অতিক্রম করেছে।",
+    "mcqs": [
+     {
+      "question": "নতুন দিল্লিতে অনুষ্ঠিত বিদ্যুৎ মন্ত্রীদের সম্মেলনে কে সভাপতিত্ব করেন?",
+      "options": [
+       "শ্রী শ্রীপদ নায়েক",
+       "শ্রী মনোহর লাল",
+       "শ্রী পঙ্কজ আগরওয়াল",
+       "শ্রী নরেন্দ্র মোদী"
+      ],
+      "explanation": "সম্মেলনে সভাপতিত্ব করেন কেন্দ্রীয় বিদ্যুৎ এবং আবাসন ও নগর বিষয়ক মন্ত্রী শ্রী মনোহর লাল।"
+     },
+     {
+      "question": "দুর্গম ও পাহাড়ি অঞ্চল বাদে সার্বজনীন গৃহস্থালীর বিদ্যুতায়নের জন্য কোন সময়সীমা নির্ধারণ করা হয়েছে?",
+      "options": [
+       "মার্চ ২০২৭",
+       "ডিসেম্বর ২০২৫",
+       "মার্চ ২০৩০",
+       "ডিসেম্বর ২০৪৭"
+      ],
+      "explanation": "সার্বজনীন গৃহস্থালীর বিদ্যুতায়নের লক্ষ্যমাত্রা মার্চ ২০২৭ সালের মধ্যে নির্ধারণ করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "क्षेत्रीय सुधारों पर फोकस के साथ ऊर्जा मंत्री सम्मेलन संपन्न",
+    "one_liner": "संसाधन पर्याप्तता, स्मार्ट मीटरिंग और भंडारण पर प्रतिबद्धताओं के साथ नई दिल्ली में दो दिवसीय ऊर्जा मंत्री सम्मेलन संपन्न हुआ।",
+    "summary": "केंद्रीय मंत्री मनोहर लाल की अध्यक्षता में नई दिल्ली में दो दिवसीय ऊर्जा मंत्री सम्मेलन संपन्न हुआ, जिसमें राज्यों और केंद्र शासित प्रदेशों (UTs) की ओर से टीम इंडिया की प्रतिबद्धता जताई गई। प्रमुख परिणामों में संसाधन पर्याप्तता योजनाएं (Resource Adequacy Plans) प्रस्तुत करने की समय-सीमा, ऊर्जा भंडारण में 15 गुना विस्तार, एक तिमाही के भीतर सरकारी बिजली के बकाया का भुगतान करना और मार्च 2027 तक सार्वभौमिक घरेलू विद्युतीकरण प्राप्त करना शामिल था।",
+    "points": [
+     "आयोजन: नई दिल्ली में दो दिवसीय ऊर्जा मंत्री सम्मेलन (27-28 नवंबर 2026)।",
+     "अध्यक्षता: केंद्रीय ऊर्जा मंत्री श्री मनोहर लाल।",
+     "लक्ष्य: 2047 तक 100 GW परमाणु ऊर्जा क्षमता।",
+     "लक्ष्य: मार्च 2027 तक सार्वभौमिक घरेलू विद्युतीकरण।"
+    ],
+    "static_gk": "सम्मेलन में उल्लेख किया गया कि भारत की कुल स्थापित उत्पादन क्षमता 563 GW को पार कर गई है।",
+    "mcqs": [
+     {
+      "question": "नई दिल्ली में आयोजित ऊर्जा मंत्री सम्मेलन की अध्यक्षता किसने की?",
+      "options": [
+       "श्री श्रीपाद नाइक",
+       "श्री मनोहर लाल",
+       "श्री पंकज अग्रवाल",
+       "श्री नरेंद्र मोदी"
+      ],
+      "explanation": "सम्मेलन की अध्यक्षता केंद्रीय ऊर्जा और आवास एवं शहरी मामलों के मंत्री श्री मनोहर लाल ने की।"
+     },
+     {
+      "question": "दूरस्थ और पहाड़ी क्षेत्रों को छोड़कर सार्वभौमिक घरेलू विद्युतीकरण के लिए निर्धारित लक्ष्य समय-सीमा क्या है?",
+      "options": [
+       "मार्च 2027",
+       "दिसंबर 2025",
+       "मार्च 2030",
+       "दिसंबर 2047"
+      ],
+      "explanation": "सार्वभौमिक घरेलू विद्युतीकरण का लक्ष्य मार्च 2027 निर्धारित किया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "ऊर्जा क्षेत्र सुधारणांवर भर देत ऊर्जा मंत्र्यांची परिषद संपन्न",
+    "one_liner": "संसाधन पर्याप्तता, स्मार्ट मीटरिंग आणि संचयन यावरील प्रतिज्ञांसह नवी दिल्लीत दोन दिवसीय ऊर्जा मंत्री परिषद संपन्न झाली.",
+    "summary": "केंद्रीय मंत्री मनोहर लाल यांच्या अध्यक्षतेखाली नवी दिल्लीत झालेली दोन दिवसीय ऊर्जा मंत्री परिषद राज्ये आणि केंद्रशासित प्रदेशांच्या 'टीम इंडिया' प्रतिज्ञेसह संपन्न झाली. संसाधन पर्याप्तता योजना (Resource Adequacy Plans) सादर करण्यासाठी कालमर्यादा, ऊर्जा संचयन १५ पटीने वाढवणे, एका तिमाहीत सरकारी वीज थकबाकी साफ करणे आणि मार्च २०२७ पर्यंत सार्वत्रिक घरगुती वीज जोडणी साध्य करणे हे प्रमुख परिणाम होते.",
+    "points": [
+     "कार्यक्रम: नवी दिल्लीत दोन दिवसीय ऊर्जा मंत्री परिषद (२७-२८ नोव्हेंबर २०२६).",
+     "अध्यक्ष: केंद्रीय ऊर्जा मंत्री श्री मनोहर लाल.",
+     "ध्येय: २०४७ पर्यंत १०० गिगावॉट (GW) अणुऊर्जा क्षमता.",
+     "लक्ष्य: मार्च २०२७ पर्यंत सार्वत्रिक घरगुती वीज जोडणी."
+    ],
+    "static_gk": "परिषदेत नमूद केल्याप्रमाणे भारताची एकूण स्थापित वीज निर्मिती क्षमता ५६३ गिगावॉट (GW) ओलांडली आहे.",
+    "mcqs": [
+     {
+      "question": "नवी दिल्लीत पार पडलेल्या ऊर्जा मंत्री परिषदेचे अध्यक्षस्थान कोणी भूषवले?",
+      "options": [
+       "श्री श्रीपाद नाईक",
+       "श्री मनोहर लाल",
+       "श्री पंकज अग्रवाल",
+       "श्री नरेंद्र मोदी"
+      ],
+      "explanation": "या परिषदेचे अध्यक्षपद केंद्रीय ऊर्जा आणि गृहनिर्माण व शहरी व्यवहार मंत्री श्री मनोहर लाल यांनी भूषवले."
+     },
+     {
+      "question": "दुर्गम आणि डोंगराळ भाग वगळून सार्वत्रिक घरगुती वीज जोडणीसाठी कोणती अंतिम मुदत ठरवण्यात आली आहे?",
+      "options": [
+       "मार्च २०२७",
+       "डिसेंबर २०२५",
+       "मार्च २०३०",
+       "डिसेंबर २०४७"
+      ],
+      "explanation": "सार्वत्रिक घरगुती वीज जोडणीचे उद्दिष्ट मार्च २०२७ पर्यंत ठरवण्यात आले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Power",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Central Electricity Authority",
+    "short": "CEA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "314aa0845bd1",
+  "date": "2026-11-30",
+  "time": "2026-11-30T02:19+05:30",
+  "region": "maharashtra",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "MPSC",
+   "SSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343412",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Raksha Mantri Addresses 15th Convocation of DIAT in Pune",
+    "one_liner": "Raksha Mantri Shri Rajnath Singh addressed the 15th Convocation of the Defence Institute of Advanced Technology in Pune.",
+    "summary": "Raksha Mantri Shri Rajnath Singh addressed the 15th Convocation of DIAT in Pune, urging the institution to become a modern-day Takshashila in defence technology. A total of 518 students were conferred degrees during the ceremony, and the Raksha Mantri also laid the foundation stone for a new Academic Block equipped with modern research facilities.",
+    "points": [
+     "Event: 15th Convocation of Defence Institute of Advanced Technology (DIAT), Pune.",
+     "Date: November 29, 2026.",
+     "Degrees conferred: 518 students.",
+     "Key infrastructure: Foundation stone laid for a new Academic Block."
+    ],
+    "static_gk": "DIAT Pune functions under the aegis of the Department of Defence Research & Development (DDR&D).",
+    "mcqs": [
+     {
+      "question": "Where is the Defence Institute of Advanced Technology (DIAT) located?",
+      "options": [
+       "New Delhi",
+       "Bengaluru",
+       "Pune",
+       "Hyderabad"
+      ],
+      "explanation": "DIAT is located in Pune, Maharashtra."
+     },
+     {
+      "question": "How many total students were conferred degrees during the 15th Convocation of DIAT?",
+      "options": [
+       "401",
+       "518",
+       "200",
+       "563"
+      ],
+      "explanation": "A total of 518 students were conferred degrees at the 15th Convocation."
+     }
+    ]
+   },
+   "bn": {
+    "title": "রক্ষা মন্ত্রী পুনেতে ডিআইএটি (DIAT)-এর ১৫তম সমাবর্তন অনুষ্ঠানে ভাষণ দিলেন",
+    "one_liner": "রক্ষা মন্ত্রী শ্রী রাজনাথ সিং পুনেতে ডিফেন্স ইনস্টিটিউট অফ অ্যাডভান্সড টেকনোলজি-র ১৫তম সমাবর্তন অনুষ্ঠানে ভাষণ দিয়েছেন।",
+    "summary": "রক্ষা মন্ত্রী শ্রী রাজনাথ সিং পুনেতে ডিআইএটি (DIAT)-এর ১৫তম সমাবর্তন অনুষ্ঠানে ভাষণ দেন এবং প্রতিষ্ঠানটিকে প্রতিরক্ষা প্রযুক্তিতে আধুনিক যুগের তক্ষশীলা হয়ে ওঠার আহ্বান জানান। এই সমাবর্তন অনুষ্ঠানে মোট ৫১৮ জন শিক্ষার্থীকে ডিগ্রি প্রদান করা হয় এবং রক্ষা মন্ত্রী আধুনিক গবেষণা সুবিধাযুক্ত একটি নতুন অ্যাকাডেমিক ব্লকের ভিত্তিপ্রস্তরও স্থাপন করেন।",
+    "points": [
+     "অনুষ্ঠান: ডিফেন্স ইনস্টিটিউট অফ অ্যাডভান্সড টেকনোলজি (DIAT), পুনে-র ১৫তম সমাবর্তন।",
+     "তারিখ: ২৯ নভেম্বর, ২০২৬।",
+     "প্রদত্ত ডিগ্রি: ৫১৮ জন শিক্ষার্থী।",
+     "প্রধান পরিকাঠামো: একটি নতুন অ্যাকাডেমিক ব্লকের ভিত্তিপ্রস্তর স্থাপন করা হয়েছে।"
+    ],
+    "static_gk": "ডিআইএটি (DIAT) পুনে ডিপার্টমেন্ট অফ ডিফেন্স রিসার্চ অ্যান্ড ডেভেলপমেন্ট (DDR&D)-এর অধীনে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "ডিফেন্স ইনস্টিটিউট অফ অ্যাডভান্সড টেকনোলজি (DIAT) কোথায় অবস্থিত?",
+      "options": [
+       "নতুন দিল্লি",
+       "বেঙ্গালুরু",
+       "পুনে",
+       "হায়দরাবাদ"
+      ],
+      "explanation": "DIAT মহারাষ্ট্রের পুনেতে অবস্থিত।"
+     },
+     {
+      "question": "ডিআইএটি (DIAT)-এর ১৫তম সমাবর্তন অনুষ্ঠানে মোট কতজন শিক্ষার্থীকে ডিগ্রি প্রদান করা হয়েছিল?",
+      "options": [
+       "৪০১",
+       "৫১৮",
+       "২০০",
+       "৫৬৩"
+      ],
+      "explanation": "১৫তম সমাবর্তনে মোট ৫১৮ জন শিক্ষার্থীকে ডিগ্রি প্রদান করা হয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "रक्षा मंत्री ने पुणे में DIAT के 15वें दीक्षांत समारोह को संबोधित किया",
+    "one_liner": "रक्षा मंत्री श्री राजनाथ सिंह ने पुणे में डिफेंस इंस्टीट्यूट ऑफ एडवांस्ड टेक्नोलॉजी के 15वें दीक्षांत समारोह को संबोधित किया।",
+    "summary": "रक्षा मंत्री श्री राजनाथ सिंह ने पुणे में डीआईएटी (DIAT) के 15वें दीक्षांत समारोह को संबोधित करते हुए संस्थान से रक्षा प्रौद्योगिकी में आधुनिक युग का तक्षशिला बनने का आग्रह किया। समारोह के दौरान कुल 518 छात्रों को डिग्रियां प्रदान की गईं और रक्षा मंत्री ने आधुनिक अनुसंधान सुविधाओं से लैस एक नए अकादमिक ब्लॉक की आधारशिला भी रखी।",
+    "points": [
+     "आयोजन: डिफेंस इंस्टीट्यूट ऑफ एडवांस्ड टेक्नोलॉजी (DIAT), पुणे का 15वां दीक्षांत समारोह।",
+     "दिनांक: 29 नवंबर, 2026।",
+     "प्रदान की गई डिग्रियां: 518 छात्र।",
+     "प्रमुख बुनियादी ढांचा: एक नए अकादमिक ब्लॉक की आधारशिला रखी गई।"
+    ],
+    "static_gk": "डीआईएटी (DIAT) पुणे, रक्षा अनुसंधान एवं विकास विभाग (DDR&D) के तत्वावधान में कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "डिफेंस इंस्टीट्यूट ऑफ एडवांस्ड टेक्नोलॉजी (DIAT) कहाँ स्थित है?",
+      "options": [
+       "नई दिल्ली",
+       "बेंगलुरु",
+       "पुणे",
+       "हैदराबाद"
+      ],
+      "explanation": "DIAT महाराष्ट्र के पुणे में स्थित है।"
+     },
+     {
+      "question": "DIAT के 15वें दीक्षांत समारोह के दौरान कुल कितने छात्रों को डिग्रियां प्रदान की गईं?",
+      "options": [
+       "401",
+       "518",
+       "200",
+       "563"
+      ],
+      "explanation": "15वें दीक्षांत समारोह में कुल 518 छात्रों को डिग्रियां प्रदान की गईं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पुण्यातील डीआयएटीच्या (DIAT) १५ व्या दीक्षांत समारोहाला संरक्षण मंत्र्यांचे संबोधन",
+    "one_liner": "संरक्षण मंत्री श्री राजनाथ सिंह यांनी पुण्यातील डिफेन्स इन्स्टिट्यूट ऑफ एडव्हान्स्ड टेक्नॉलॉजीच्या (Defence Institute of Advanced Technology) १५ व्या दीक्षांत समारोहाला संबोधित केले.",
+    "summary": "संरक्षण मंत्री श्री राजनाथ सिंह यांनी पुण्यातील डीआयएटीच्या (DIAT) १५ व्या दीक्षांत समारोहाला संबोधित केले आणि या संस्थेला संरक्षण तंत्रज्ञानातील आधुनिक काळातील तक्षशिला बनवण्याचे आवाहन केले. या समारंभात एकूण ५१८ विद्यार्थ्यांना पदव्या प्रदान करण्यात आल्या आणि संरक्षण मंत्र्यांनी आधुनिक संशोधन सुविधांनी सुसज्ज असलेल्या नवीन अकॅडमिक ब्लॉकची (Academic Block) पायाभरणीही केली.",
+    "points": [
+     "कार्यक्रम: डिफेन्स इन्स्टिट्यूट ऑफ एडव्हान्स्ड टेक्नॉलॉजी (DIAT), पुणेचा १५ वा दीक्षांत समारंभ.",
+     "दिनांक: २९ नोव्हेंबर २०२६.",
+     "प्रदान केलेल्या पदव्या: ५१८ विद्यार्थी.",
+     "महत्त्वाच्या पायाभूत सुविधा: नवीन अकॅडमिक ब्लॉकची (Academic Block) पायाभरणी."
+    ],
+    "static_gk": "डीआयएटी (DIAT) पुणे हे संरक्षण संशोधन आणि विकास विभागाच्या (Department of Defence Research & Development - DDR&D) अंतर्गत कार्य करते.",
+    "mcqs": [
+     {
+      "question": "डिफेन्स इन्स्टिट्यूट ऑफ एडव्हान्स्ड टेक्नॉलॉजी (DIAT) कुठे स्थित आहे?",
+      "options": [
+       "नवी दिल्ली",
+       "बेंगळुरू",
+       "पुणे",
+       "हैदराबाद"
+      ],
+      "explanation": "डीआयएटी (DIAT) महाराष्ट्रातील पुणे येथे स्थित आहे."
+     },
+     {
+      "question": "डीआयएटीच्या (DIAT) १५ व्या दीक्षांत समारंभात एकूण किती विद्यार्थ्यांना पदव्या प्रदान करण्यात आल्या?",
+      "options": [
+       "४०१",
+       "५१८",
+       "२००",
+       "५६३"
+      ],
+      "explanation": "१५ व्या दीक्षांत समारंभात एकूण ५१८ विद्यार्थ्यांना पदव्या प्रदान करण्यात आल्या."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Defence Institute of Advanced Technology",
+    "short": "DIAT",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Maharashtra",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Maharashtra: Mumbai",
+    "bn": "মহারাষ্ট্র-এর রাজধানী: মুম্বই",
+    "hi": "महाराष्ट्र की राजधानी: मुम्बई",
+    "mr": "महाराष्ट्र ची राजधानी: मुंबई"
+   }
+  ]
+ },
+ {
+  "id": "b9135be097d7",
+  "date": "2026-11-30",
+  "time": "2026-11-30T02:19+05:30",
+  "region": "west_bengal",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "WBCS",
+   "Railways"
+  ],
+  "source_name": "PIB Kolkata",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343419",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Hindustan Copper Ltd Celebrates 59th Foundation Day in Kolkata",
+    "one_liner": "Hindustan Copper Ltd marked its 59th Foundation Day and the commencement of its Diamond Jubilee Year in Kolkata.",
+    "summary": "Hindustan Copper Ltd (HCL) celebrated its 59th Foundation Day in Kolkata, marking the start of its Diamond Jubilee Year for 2026-27. Led by CMD Shri Anupam Mishra, the company highlighted its goals to boost production, enhance mineral security, and expand mining capacity from 4.2 MTPA to 12.2 MTPA by FY 2030 as conveyed by Union Minister of Coal and Mines Shri G. Kishan Reddy.",
+    "points": [
+     "Event: 59th Foundation Day and Diamond Jubilee Year (2026-27) commencement.",
+     "Location: Kolkata, West Bengal.",
+     "CMD of HCL: Shri Anupam Mishra.",
+     "Expansion target: Mining capacity expansion from 4.2 MTPA to 12.2 MTPA by FY 2030."
+    ],
+    "static_gk": "Hindustan Copper Ltd is a public sector undertaking under the Ministry of Mines, Government of India.",
+    "mcqs": [
+     {
+      "question": "Hindustan Copper Ltd celebrated which foundation day in November 2026?",
+      "options": [
+       "50th",
+       "55th",
+       "59th",
+       "60th"
+      ],
+      "explanation": "Hindustan Copper Ltd celebrated its 59th Foundation Day on November 29, 2026."
+     },
+     {
+      "question": "What is the targeted mining capacity expansion for HCL by FY 2030?",
+      "options": [
+       "8.5 MTPA",
+       "12.2 MTPA",
+       "15.0 MTPA",
+       "4.2 MTPA"
+      ],
+      "explanation": "HCL has an ambitious plan to expand mining capacity from 4.2 MTPA to 12.2 MTPA by FY 2030."
+     }
+    ]
+   },
+   "bn": {
+    "title": "হিন্দুস্থান কপার লিমিটেড কলকাতায় ৫৯তম প্রতিষ্ঠা দিবস উদযাপন করল",
+    "one_liner": "হিন্দুস্থান কপার লিমিটেড কলকাতায় তাদের ৫৯তম প্রতিষ্ঠা দিবস এবং হীরক জয়ন্তী বর্ষের সূচনা উদযাপন করেছে।",
+    "summary": "হিন্দুস্থান কপার লিমিটেড (HCL) কলকাতায় তাদের ৫৯তম প্রতিষ্ঠা দিবস উদযাপন করেছে, যা ২০২৬-২৭ সালের জন্য তাদের হীরক জয়ন্তী বর্ষের সূচনা চিহ্নিত করে। সিএমডি শ্রী অনুপম মিশ্রের নেতৃত্বে, সংস্থাটি উৎপাদন বৃদ্ধি, খনিজ সুরক্ষা বৃদ্ধি এবং কেন্দ্রীয় কয়লা ও খনি মন্ত্রী শ্রী জি কিষাণ রেড্ডির বার্তা অনুযায়ী ২০৩০ অর্থবর্ষের মধ্যে খনির ক্ষমতা ৪.২ MTPA থেকে বাড়িয়ে ১২.২ MTPA করার লক্ষ্য তুলে ধরেছে।",
+    "points": [
+     "অনুষ্ঠান: ৫৯তম প্রতিষ্ঠা দিবস এবং হীরক জয়ন্তী বর্ষ (২০২৬-২৭)-এর সূচনা।",
+     "স্থান: কলকাতা, পশ্চিমবঙ্গ।",
+     "এইচসিএল (HCL)-এর সিএমডি: শ্রী অনুপম মিশ্র।",
+     "সম্প্রসারণ লক্ষ্য: ২০৩০ অর্থবর্ষের মধ্যে খনির ক্ষমতা ৪.২ MTPA থেকে বাড়িয়ে ১২.২ MTPA করা।"
+    ],
+    "static_gk": "হিন্দুস্থান কপার লিমিটেড ভারত সরকারের খনি মন্ত্রকের অধীনে একটি সরকারি খাতের উদ্যোগ।",
+    "mcqs": [
+     {
+      "question": "হিন্দুস্থান কপার লিমিটেড ২০২৬ সালের নভেম্বর মাসে কততম প্রতিষ্ঠা দিবস উদযাপন করেছে?",
+      "options": [
+       "৫০তম",
+       "৫৫তম",
+       "৫৯তম",
+       "৬০তম"
+      ],
+      "explanation": "হিন্দুস্থান কপার লিমিটেড ২৯ নভেম্বর, ২০২৬ তারিখে তাদের ৫৯তম প্রতিষ্ঠা দিবস উদযাপন করেছে।"
+     },
+     {
+      "question": "২০৩০ অর্থবর্ষের মধ্যে HCL-এর জন্য নির্ধারিত খনির ক্ষমতার লক্ষ্যমাত্রা কত?",
+      "options": [
+       "৮.৫ MTPA",
+       "১২.২ MTPA",
+       "১৫.০ MTPA",
+       "৪.২ MTPA"
+      ],
+      "explanation": "২০৩০ অর্থবর্ষের মধ্যে খনির ক্ষমতা ৪.২ MTPA থেকে বাড়িয়ে ১২.২ MTPA করার একটি উচ্চাভিলাষী পরিকল্পনা HCL-এর রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "हिंदुस्तान कॉपर लिमिटेड ने कोलकाता में अपना 59वां स्थापना दिवस मनाया",
+    "one_liner": "हिंदुस्तान कॉपर लिमिटेड ने कोलकाता में अपना 59वां स्थापना दिवस और हीरक जयंती वर्ष (Diamond Jubilee Year) की शुरुआत की।",
+    "summary": "हिंदुस्तान कॉपर लिमिटेड (HCL) ने कोलकाता में अपना 59वां स्थापना दिवस मनाया, जो 2026-27 के लिए इसके हीरक जयंती वर्ष (Diamond Jubilee Year) की शुरुआत का प्रतीक है। सीएमडी श्री अनुपम म्यां मिश्रा के नेतृत्व में, कंपनी ने उत्पादन को बढ़ावा देने, खनिज सुरक्षा बढ़ाने और केंद्रीय कोयला और खान मंत्री श्री जी. किशन रेड्डी द्वारा बताए अनुसार वित्त वर्ष 2030 तक खनन क्षमता को 4.2 MTPA से बढ़ाकर 12.2 MTPA करने के अपने लक्ष्यों पर प्रकाश डाला।",
+    "points": [
+     "आयोजन: 59वां स्थापना दिवस और हीरक जयंती वर्ष (Diamond Jubilee Year) 2026-27 का शुभारंभ।",
+     "स्थान: कोलकाता, पश्चिम बंगाल।",
+     "HCL के सीएमडी: श्री अनुपम मिश्रा।",
+     "विस्तार लक्ष्य: वित्त वर्ष 2030 तक खनन क्षमता का विस्तार 4.2 MTPA से 12.2 MTPA तक।"
+    ],
+    "static_gk": "हिंदुस्तान कॉपर लिमिटेड भारत सरकार के खान मंत्रालय के प्रशासनिक नियंत्रण के तहत एक सार्वजनिक क्षेत्र का उपक्रम है।",
+    "mcqs": [
+     {
+      "question": "हिंदुस्तान कॉपर लिमिटेड ने नवंबर 2026 में कौन सा स्थापना दिवस मनाया?",
+      "options": [
+       "50वां",
+       "55वां",
+       "59वां",
+       "60वां"
+      ],
+      "explanation": "हिंदुस्तान कॉपर लिमिटेड ने 29 नवंबर, 2026 को अपना 59वां स्थापना दिवस मनाया।"
+     },
+     {
+      "question": "वित्त वर्ष 2030 तक HCL के लिए लक्षित खनन क्षमता विस्तार क्या है?",
+      "options": [
+       "8.5 MTPA",
+       "12.2 MTPA",
+       "15.0 MTPA",
+       "4.2 MTPA"
+      ],
+      "explanation": "HCL के पास वित्त वर्ष 2030 तक खनन क्षमता को 4.2 MTPA से बढ़ाकर 12.2 MTPA करने की महत्वाकांक्षी योजना है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "कोलकाता येथे हिंदुस्थान कॉपर लिमिटेडचा (Hindustan Copper Ltd) ५९ वा स्थापना दिवस साजरा",
+    "one_liner": "हिंदुस्थान कॉपर लिमिटेडने (Hindustan Copper Ltd) कोलकाता येथे आपला ५९ वा स्थापना दिवस आणि हीरक महोत्सव वर्षाची (Diamond Jubilee Year) सुरुवात साजरी केली.",
+    "summary": "हिंदुस्थान कॉपर लिमिटेडने (HCL) कोलकाता येथे आपला ५९ वा स्थापना दिवस साजरा केला, जो २०२६-२७ या हीरक महोत्सव वर्षाची (Diamond Jubilee Year) सुरुवात दर्शवतो. सीएमडी (CMD) श्री अनुपम मिश्रा यांच्या नेतृत्वाखाली, कंपनीने उत्पादन वाढवणे, खनिजांची सुरक्षा बळकट करणे आणि केंद्रीय कोयला आणि खनिकर्म मंत्री श्री जी. किशन रेड्डी यांनी सांगितल्यानुसार आर्थिक वर्ष २०३० पर्यंत खनन क्षमता ४.२ एमटीपीए वरून (MTPA) १२.२ एमटीपीए (MTPA) पर्यंत वाढवण्याचे आपले ध्येय अधोरेखित केले.",
+    "points": [
+     "कार्यक्रम: ५९ वा स्थापना दिवस आणि हीरक महोत्सव वर्षाची (Diamond Jubilee Year - 2026-27) सुरुवात.",
+     "स्थान: कोलकाता, पश्चिम बंगाल.",
+     "एचसीएलचे (HCL) सीएमडी (CMD): श्री अनुपम मिश्रा.",
+     "विस्तार लक्ष्य: आर्थिक वर्ष २०३० पर्यंत खनन क्षमता ४.२ एमटीपीए वरून (MTPA) १२.२ एमटीपीए (MTPA) पर्यंत वाढवणे."
+    ],
+    "static_gk": "हिंदुस्थान कॉपर लिमिटेड (Hindustan Copper Ltd) हा भारत सरकारच्या खनिकर्म मंत्रालयांतर्गत (Ministry of Mines) एक सार्वजनिक क्षेत्रातील उपक्रम आहे.",
+    "mcqs": [
+     {
+      "question": "हिंदुस्थान कॉपर लिमिटेडने (Hindustan Copper Ltd) नोव्हेंबर २०२६ मध्ये कोणता स्थापना दिवस साजरा केला?",
+      "options": [
+       "५० वा",
+       "५५ वा",
+       "५९ वा",
+       "६० वा"
+      ],
+      "explanation": "हिंदुस्थान कॉपर लिमिटेडने २९ नोव्हेंबर २०२६ रोजी आपला ५९ वा स्थापना दिवस साजरा केला."
+     },
+     {
+      "question": "आर्थिक वर्ष २०३० पर्यंत एचसीएलसाठी (HCL) लक्षित खनन क्षमता विस्तार किती आहे?",
+      "options": [
+       "८.५ एमटीपीए (MTPA)",
+       "१२.२ एमटीपीए (MTPA)",
+       "१५.० एमटीपीए (MTPA)",
+       "४.२ एमटीपीए (MTPA)"
+      ],
+      "explanation": "एचसीएलकडे (HCL) आर्थिक वर्ष २०३० पर्यंत खनन क्षमता ४.२ एमटीपीए वरून (MTPA) १२.२ एमटीपीए (MTPA) पर्यंत वाढवण्याची महत्त्वाकांक्षी योजना आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Hindustan Copper Ltd",
+    "short": "HCL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "West Bengal",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Capital of West Bengal: Kolkata",
+    "bn": "পশ্চিমবঙ্গ-এর রাজধানী: কলকাতা",
+    "hi": "पश्चिम बंगाल की राजधानी: कोलकाता",
+    "mr": "पश्चिम बंगाल ची राजधानी: कोलकाता"
+   }
+  ]
+ },
+ {
   "id": "ba3c76ea6470",
   "date": "2026-11-29",
   "time": "2026-11-29T13:23+05:30",

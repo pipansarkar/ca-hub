@@ -1234,5 +1234,28 @@
 "mr": "भारतीय ऑलिंपिक संघ ची स्थापना: 1927"
 }
 ]
+},
+"organisation:True:central electricity authority": {
+"at": "2026-11-29",
+"facts": []
+},
+"organisation:True:defence institute of advanced technology": {
+"at": "2026-11-29",
+"facts": []
+},
+"state:True:maharashtra": {
+"at": "2026-11-29",
+"facts": [
+{
+"en": "Capital of Maharashtra: Mumbai",
+"bn": "মহারাষ্ট্র-এর রাজধানী: মুম্বই",
+"hi": "महाराष्ट्र की राजधानी: मुम्बई",
+"mr": "महाराष्ट्र ची राजधानी: मुंबई"
+}
+]
+},
+"organisation:True:hindustan copper ltd": {
+"at": "2026-11-29",
+"facts": []
 }
 }
