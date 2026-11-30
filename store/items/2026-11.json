@@ -1,5 +1,528 @@
 [
  {
+  "id": "73468b2db428",
+  "date": "2026-11-30",
+  "time": "2026-11-30T14:25+05:30",
+  "region": "mizoram",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343700",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "President Graces Mizoram University Convocation and Silver Jubilee",
+    "one_liner": "President Droupadi Murmu addressed the 21st convocation and silver jubilee closing ceremony of Mizoram University at Aizawl.",
+    "summary": "President Droupadi Murmu attended the 21st convocation and the closing ceremony of the Silver Jubilee celebrations of Mizoram University in Aizawl on November 30, 2026. She noted the university's growth as an important centre of higher education in the North-East. She also highlighted the discovery of a rare orchid species in Mizoram's Reiek area by researchers from Mizoram University and Manipur University, emphasizing the combination of scientific enquiry and local community knowledge.",
+    "points": [
+     "Event: 21st convocation and silver jubilee closing ceremony of Mizoram University.",
+     "Date: November 30, 2026.",
+     "Location: Aizawl, Mizoram.",
+     "Key Highlight: Researchers from Mizoram University and Manipur University identified a rare orchid species in the Reiek area."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Where was the 21st convocation of Mizoram University held?",
+      "options": [
+       "Guwahati",
+       "Aizawl",
+       "Imphal",
+       "Shillong"
+      ],
+      "explanation": "The President graced the convocation ceremony at Aizawl on November 30, 2026."
+     },
+     {
+      "question": "Researchers from which two universities identified a rare orchid species in the Reiek area?",
+      "options": [
+       "Mizoram University and Manipur University",
+       "Guwahati University and Tezpur University",
+       "Nagaland University and Manipur University",
+       "Mizoram University and Assam University"
+      ],
+      "explanation": "Researchers from Mizoram University and Manipur University identified the rare orchid species in the Reiek area."
+     }
+    ]
+   },
+   "bn": {
+    "title": "রাষ্ট্রপতি মিজোরাম বিশ্ববিদ্যালয়ের সমাবর্তন এবং রৌপ্য জয়ন্তীতে উপস্থিত ছিলেন",
+    "one_liner": "রাষ্ট্রপতি দ্রৌপদী মুর্মু আইজলে মিজোরাম বিশ্ববিদ্যালয়ের ২১তম সমাবর্তন এবং রৌপ্য জয়ন্তীর সমাপনী অনুষ্ঠানে ভাষণ দিয়েছেন।",
+    "summary": "রাষ্ট্রপতি দ্রৌপদী মুর্মু ২০২৬ সালের ৩০ নভেম্বর আইজলে মিজোরাম বিশ্ববিদ্যালয়ের ২১তম সমাবর্তন এবং রৌপ্য জয়ন্তী উদযাপনের সমাপনী অনুষ্ঠানে যোগদান করেন। তিনি উত্তর-পূর্বাঞ্চলে উচ্চশিক্ষার একটি গুরুত্বপূর্ণ কেন্দ্র হিসেবে বিশ্ববিদ্যালয়ের অগ্রগতির কথা উল্লেখ করেন। তিনি মিজোরাম বিশ্ববিদ্যালয় এবং মনিপুর বিশ্ববিদ্যালয়ের গবেষকদের দ্বারা মিজোরামের রেইক এলাকায় একটি বিরল প্রজাতির অর্কিড আবিষ্কারের কথাও তুলে ধরেন এবং বৈজ্ঞানিক অনুসন্ধান ও স্থানীয় সম্প্রদায়ের জ্ঞানের সমন্বয়ের ওপর জোর দেন।",
+    "points": [
+     "অনুষ্ঠান: মিজোরাম বিশ্ববিদ্যালয়ের ২১তম সমাবর্তন এবং রৌপ্য জয়ন্তীর সমাপনী অনুষ্ঠান।",
+     "তারিখ: ৩০ নভেম্বর, ২০২৬।",
+     "স্থান: আইজল, মিজোরাম।",
+     "প্রধান আকর্ষণ: মিজোরাম বিশ্ববিদ্যালয় এবং মনিপুর বিশ্ববিদ্যালয়ের গবেষকরা রেইক এলাকায় একটি বিরল প্রজাতির অর্কিড শনাক্ত করেছেন।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "মিজোরাম বিশ্ববিদ্যালয়ের ২১তম সমাবর্তন কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "গুয়াহাটি",
+       "আইজল",
+       "ইম্ফল",
+       "শিলং"
+      ],
+      "explanation": "রাষ্ট্রপতি ২০২৬ সালের ৩০ নভেম্বর আইজলে সমাবর্তন অনুষ্ঠানে উপস্থিত ছিলেন।"
+     },
+     {
+      "question": "কোন দুটি বিশ্ববিদ্যালয়ের গবেষকরা রেইক এলাকায় একটি বিরল প্রজাতির অর্কিড শনাক্ত করেছেন?",
+      "options": [
+       "মিজোরাম বিশ্ববিদ্যালয় এবং মনিপুর বিশ্ববিদ্যালয়",
+       "গুয়াহাটি বিশ্ববিদ্যালয় এবং তেজপুর বিশ্ববিদ্যালয়",
+       "নাগাল্যান্ড বিশ্ববিদ্যালয় এবং মনিপুর বিশ্ববিদ্যালয়",
+       "মিজোরাম বিশ্ববিদ্যালয় এবং আসাম বিশ্ববিদ্যালয়"
+      ],
+      "explanation": "মিজোরাম বিশ্ববিদ্যালয় এবং মনিপুর বিশ্ববিদ্যালয়ের গবেষকরা রেইক এলাকায় বিরল প্রজাতির অর্কিড শনাক্ত করেছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "राष्ट्रपति ने मिजोरम विश्वविद्यालय के दीक्षांत समारोह और रजत जयंती की शोभा बढ़ाई",
+    "one_liner": "राष्ट्रपति द्रौपदी मुर्मू ने आइजोल में मिजोरम विश्वविद्यालय के 21वें दीक्षांत समारोह और रजत जयंती समापन समारोह को संबोधित किया।",
+    "summary": "राष्ट्रपति द्रौपदी मुर्मू ने 30 नवंबर 2026 को आइजोल में मिजोरम विश्वविद्यालय के 21वें दीक्षांत समारोह और रजत जयंती समारोह के समापन समारोह में भाग लिया। उन्होंने उत्तर-पूर्व में उच्च शिक्षा के एक महत्वपूर्ण केंद्र के रूप में विश्वविद्यालय के विकास को रेखांकित किया। उन्होंने वैज्ञानिक अनुसंधान और स्थानीय समुदाय के ज्ञान के संयोजन पर जोर देते हुए, मिजोरम विश्वविद्यालय और मणिपुर विश्वविद्यालय के शोधकर्ताओं द्वारा मिजोरम के रेयेक क्षेत्र में एक दुर्लभ ऑर्किड प्रजाति की खोज पर भी प्रकाश डाला।",
+    "points": [
+     "कार्यक्रम: मिजोरम विश्वविद्यालय का 21वां दीक्षांत समारोह और रजत जयंती समापन समारोह।",
+     "दिनांक: 30 नवंबर 2026।",
+     "स्थान: आइजोल, मिजोरम।",
+     "मुख्य आकर्षण: मिजोरम विश्वविद्यालय और मणिपुर विश्वविद्यालय के शोधकर्ताओं ने रेयेक क्षेत्र में एक दुर्लभ ऑर्किड प्रजाति की पहचान की।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "मिजोरम विश्वविद्यालय का 21वां दीक्षांत समारोह कहाँ आयोजित किया गया था?",
+      "options": [
+       "गुवाहाटी",
+       "आइजोल",
+       "इम्फाल",
+       "शिलांग"
+      ],
+      "explanation": "राष्ट्रपति ने 30 नवंबर 2026 को आइजोल में दीक्षांत समारोह की शोभा बढ़ाई।"
+     },
+     {
+      "question": "किन दो विश्वविद्यालयों के शोधकर्ताओं ने रेयेक क्षेत्र में एक दुर्लभ ऑर्किड प्रजाति की पहचान की?",
+      "options": [
+       "मिजोरम विश्वविद्यालय और मणिपुर विश्वविद्यालय",
+       "गुवाहाटी विश्वविद्यालय और तेजपुर विश्वविद्यालय",
+       "नागालैंड विश्वविद्यालय और मणिपुर विश्वविद्यालय",
+       "मिजोरम विश्वविद्यालय और असम विश्वविद्यालय"
+      ],
+      "explanation": "मिजोरम विश्वविद्यालय और मणिपुर विश्वविद्यालय के शोधकर्ताओं ने रेयेक क्षेत्र में दुर्लभ ऑर्किड प्रजाति की पहचान की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "राष्ट्रपतींचे मिझोरम विद्यापीठाच्या दीक्षांत आणि रौप्य महोत्सवास संबोधन (President Graces Mizoram University Convocation and Silver Jubilee)",
+    "one_liner": "राष्ट्रपती द्रौपदी मुर्मू यांनी ऐझॉल येथे मिझोरम विद्यापीठाच्या (Mizoram University) 21 व्या दीक्षांत समारंभाला आणि रौप्य महोत्सवाच्या सांगता समारंभाला संबोधित केले.",
+    "summary": "राष्ट्रपती द्रौपदी मुर्मू यांनी 30 नोव्हेंबर 2026 रोजी ऐझॉल येथे मिझोरम विद्यापीठाच्या 21 व्या दीक्षांत समारंभात आणि रौप्य महोत्सवाच्या सांगता समारंभात सहभाग घेतला. त्यांनी उत्तर-पूर्वेतील उच्च शिक्षणाचे महत्त्वाचे केंद्र म्हणून विद्यापीठाच्या वाढीची नोंद घेतली. त्यांनी मिझोरम विद्यापीठ आणि मणिपूर विद्यापीठाच्या (Manipur University) संशोधकांद्वारे मिझोरमच्या रेईक भागात एका दुर्मिळ ऑर्किड प्रजातीचा शोध लावल्याचे अधोरेखित केले, ज्यामध्ये वैज्ञानिक संशोधन आणि स्थानिक समुदायाच्या ज्ञानाचा मेळ असल्याचे त्यांनी नमूद केले.",
+    "points": [
+     "कार्यक्रम: मिझोरम विद्यापीठाचा 21 वा दीक्षांत समारंभ आणि रौप्य महोत्सव सांगता समारंभ.",
+     "दिनांक: 30 नोव्हेंबर 2026.",
+     "ठिकाण: ऐझॉल, मिझोरम.",
+     "महत्त्वाचा मुद्दा: मिझोरम विद्यापीठ आणि मणिपूर विद्यापीठाच्या संशोधकांनी रेईक भागात एका दुर्मिळ ऑर्किड प्रजातीचा शोध लावला."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "मिझोरम विद्यापीठाचा 21 वा दीक्षांत समारंभ कुठे आयोजित करण्यात आला होता?",
+      "options": [
+       "गुवाहाटी",
+       "ऐझॉल",
+       "इम्फाळ",
+       "शिलाँग"
+      ],
+      "explanation": "राष्ट्रपतींनी 30 नोव्हेंबर 2026 रोजी ऐझॉल येथे दीक्षांत समारंभामध्ये सहभाग घेतला."
+     },
+     {
+      "question": "कोणत्या दोन विद्यापीठांच्या संशोधकांनी रेईक भागात एका दुर्मिळ ऑर्किड प्रजातीचा शोध लावला?",
+      "options": [
+       "मिझोरम विद्यापीठ आणि मणिपूर विद्यापीठ (Mizoram University and Manipur University)",
+       "गुवाहाटी विद्यापीठ आणि तेजपूर विद्यापीठ (Guwahati University and Tezpur University)",
+       "नागालँड विद्यापीठ आणि मणिपूर विद्यापीठ (Nagaland University and Manipur University)",
+       "मिझोरम विद्यापीठ आणि आसाम विद्यापीठ (Mizoram University and Assam University)"
+      ],
+      "explanation": "मिझोरम विद्यापीठ आणि मणिपूर विद्यापीठाच्या संशोधकांनी रेईक भागात दुर्मिळ ऑर्किड प्रजातीचा शोध लावला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Mizoram University",
+    "short": "MZU",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Manipur University",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "99c2d3425d66",
+  "date": "2026-11-30",
+  "time": "2026-11-30T14:25+05:30",
+  "region": "national",
+  "category": "reports_indices",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343702",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Department of Land Resources Showcases Bharat Land Stack in Munich",
+    "one_liner": "India showcased the 'Bharat Land Stack' initiative at the OGC Connect iDays 2026 event in Munich, Germany.",
+    "summary": "India represented by Shri Parikipandla Narahari, Joint Secretary in the Department of Land Resources, showcased the 'Bharat Land Stack' initiative at the OGC Connect iDays 2026 held in Munich, Germany, from November 23-24, 2026. Organized by the Open Geospatial Consortium (OGC), the event focused on digital foundations for smarter cities. India highlighted the importance of international geospatial standards and system interoperability in modernizing its land administration ecosystem.",
+    "points": [
+     "Event: OGC Connect iDays 2026.",
+     "Location: Munich, Germany.",
+     "Dates: November 23-24, 2026.",
+     "Key Initiative Presented: Bharat Land Stack by the Department of Land Resources."
+    ],
+    "static_gk": "Munich is the capital and most populous city of the German state of Bavaria.",
+    "mcqs": [
+     {
+      "question": "Where was the OGC Connect iDays 2026 hosted?",
+      "options": [
+       "New Delhi",
+       "Munich",
+       "Geneva",
+       "Paris"
+      ],
+      "explanation": "The event was hosted by the Open Geospatial Consortium in Munich, Germany."
+     },
+     {
+      "question": "Which Indian initiative was presented at the OGC Connect iDays 2026?",
+      "options": [
+       "Bharat Map Stack",
+       "Bharat Land Stack",
+       "Digital India Land Records",
+       "Bhuvan Portal"
+      ],
+      "explanation": "Shri Parikipandla Narahari presented key insights into the Government of India's vision for the Bharat Land Stack initiative."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভূমি সম্পদ বিভাগ মিউনিখে ভারত ল্যান্ড স্ট্যাক প্রদর্শন করেছে",
+    "one_liner": "ভারত জার্মানির মিউনিখে ওজিসি কানেক্ট আইডেস ২০২৬ (OGC Connect iDays 2026) ইভেন্টে 'ভারত ল্যান্ড স্ট্যাক' উদ্যোগটি প্রদর্শন করেছে।",
+    "summary": "ভূমি সম্পদ বিভাগের যুগ্ম সচিব শ্রী পরিকিপন্দলা নরহরির নেতৃত্বে ভারত জার্মানির মিউনিখে ২০২৬ সালের ২৩-২৪ নভেম্বর অনুষ্ঠিত ওজিসি কানেক্ট আইডেস ২০২৬ (OGC Connect iDays 2026)-এ 'ভারত ল্যান্ড স্ট্যাক' উদ্যোগটি উপস্থাপন করে। ওপেন জিওস্পেশাল কনসোর্টিয়াম (OGC) দ্বারা আয়োজিত এই ইভেন্টটি স্মার্ট শহরের জন্য ডিজিটাল ভিত্তির ওপর ফোকাস করেছিল। ভারত তার ভূমি প্রশাসন ইকোসিস্টেম আধুনিকীকরণে আন্তর্জাতিক ভূ-স্থানিক মান এবং সিস্টেম ইন্টারঅপারেবিলিটির গুরুত্ব তুলে ধরে।",
+    "points": [
+     "অনুষ্ঠান: ওজিসি কানেক্ট আইডেস ২০২৬ (OGC Connect iDays 2026)।",
+     "স্থান: মিউনিখ, জার্মানি।",
+     "তারিখ: ২৩-২৪ নভেম্বর, ২০২৬।",
+     "উপস্থাপित প্রধান উদ্যোগ: ভূমি সম্পদ বিভাগ কর্তৃক ভারত ল্যান্ড স্ট্যাক।"
+    ],
+    "static_gk": "মিউনিখ হল জার্মানির বাভারিয়া রাজ্যের রাজধানী এবং সবচেয়ে জনবহুল শহর।",
+    "mcqs": [
+     {
+      "question": "ওজিসি কানেক্ট আইডেস ২০২৬ (OGC Connect iDays 2026) কোথায় আয়োজিত হয়েছিল?",
+      "options": [
+       "নয়াদিল্লি",
+       "মিউনিখ",
+       "জেনেভা",
+       "প্যারিস"
+      ],
+      "explanation": "জার্মানির মিউনিখে ওপেন জিওস্পেশাল কনসোর্টিয়াম দ্বারা এই ইভেন্টের আয়োজন করা হয়েছিল।"
+     },
+     {
+      "question": "ওজিসি কানেক্ট আইডেস ২০২৬ (OGC Connect iDays 2026)-এ কোন ভারতীয় উদ্যোগটি উপস্থাপন করা হয়েছিল?",
+      "options": [
+       "ভারত ম্যাপ স্ট্যাক",
+       "ভারত ল্যান্ড স্ট্যাক",
+       "ডিজিটাল ইন্ডিয়া ল্যান্ড রেকর্ডস",
+       "ভুবন পোর্টাল"
+      ],
+      "explanation": "শ্রী পরিকিপন্দলা নরহরি ভারত সরকারের ভারত ল্যান্ড স্ট্যাক উদ্যোগের দৃষ্টিভঙ্গির ওপর মূল অন্তর্দৃষ্টি উপস্থাপন করেছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भूमि संसाधन विभाग ने म्यूनिख में भारत लैंड स्टैक का प्रदर्शन किया",
+    "one_liner": "भारत ने जर्मनी के म्यूनिख में ओजीसी कनेक्ट आईडेज़ 2026 (OGC Connect iDays 2026) कार्यक्रम में 'भारत लैंड स्टैक' पहल का प्रदर्शन किया।",
+    "summary": "भूमि संसाधन विभाग में संयुक्त सचिव श्री परीकिपंडला नरहरि के नेतृत्व में भारत ने 23-24 नवंबर 2026 को जर्मनी के म्यूनिख में आयोजित ओजीसी कनेक्ट आईडेज़ 2026 (OGC Connect iDays 2026) में 'भारत लैंड स्टैक' पहल का प्रदर्शन किया। ओपन जियोस्पेशियल कंसोर्टियम (OGC) द्वारा आयोजित, यह कार्यक्रम स्मार्ट शहरों के लिए डिजिटल नींव पर केंद्रित था। भारत ने अपनी भूमि प्रशासन पारिस्थितिकी तंत्र के आधुनिकीकरण में अंतर्राष्ट्रीय भू-स्थानिक मानकों और प्रणाली अंतरसंचालनीयता (interoperability) के महत्व को रेखांकित किया।",
+    "points": [
+     "कार्यक्रम: ओजीसी कनेक्ट आईडेज़ 2026 (OGC Connect iDays 2026)।",
+     "स्थान: म्यूनिख, जर्मनी।",
+     "तिथियां: 23-24 नवंबर 2026।",
+     "प्रस्तुत प्रमुख पहल: भूमि संसाधन विभाग द्वारा भारत लैंड स्टैक।"
+    ],
+    "static_gk": "म्यूनिख जर्मन राज्य बवेरिया की राजधानी और सबसे अधिक आबादी वाला शहर है।",
+    "mcqs": [
+     {
+      "question": "ओजीसी कनेक्ट आईडेज़ 2026 (OGC Connect iDays 2026) की मेजबानी कहाँ की गई थी?",
+      "options": [
+       "नई दिल्ली",
+       "म्यूनिख",
+       "जिनेवा",
+       "पेरिस"
+      ],
+      "explanation": "इस कार्यक्रम की मेजबानी ओपन जियोस्पेशियल कंसोर्टियम द्वारा जर्मनी के म्यूनिख में की गई थी।"
+     },
+     {
+      "question": "ओजीसी कनेक्ट आईडेज़ 2026 (OGC Connect iDays 2026) में कौन सी भारतीय पहल प्रस्तुत की गई?",
+      "options": [
+       "भारत मैप स्टैक",
+       "भारत लैंड स्टैक",
+       "डिजिटल इंडिया लैंड रिकॉर्ड्स",
+       "भुवन पोर्टल"
+      ],
+      "explanation": "श्री परीकिपंडला नरहरि ने भारत सरकार के भारत लैंड स्टैक पहल के दृष्टिकोण पर मुख्य विचार प्रस्तुत किए।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "जमीन संसाधन विभागातर्फे म्युनिक येथे 'भारत लँड स्टॅक'चे प्रदर्शन (Department of Land Resources Showcases Bharat Land Stack in Munich)",
+    "one_liner": "भारताने जर्मनीमधील म्युनिक येथे पार पडलेल्या 'ओजीसी कनेक्ट आयडेज 2026' (OGC Connect iDays 2026) कार्यक्रमात 'भारत लँड स्टॅक' (Bharat Land Stack) हा उपक्रम सादर केला.",
+    "summary": "जमीन संसाधन विभागाचे (Department of Land Resources) सहसचिव श्री. परिकिपंदला नरहरी यांनी प्रतिनिधित्व करत, 23 ते 24 नोव्हेंबर 2026 दरम्यान जर्मनीमधील म्युनिक येथे झालेल्या 'ओजीसी कनेक्ट आयडेज 2026' मध्ये 'भारत लँड स्टॅक' उपक्रम सादर केला. ओपन जिओस्पेशियल कन्सोर्टियम (Open Geospatial Consortium - OGC) द्वारे आयोजित हा कार्यक्रम अधिक स्मार्ट शहरांसाठी डिजिटल पायांवर केंद्रित होता. भारताने आपल्या जमीन प्रशासन परिसंस्थेचे आधुनिकीकरण करण्यासाठी आंतरराष्ट्रीय जिओस्पेशियल मानके आणि सिस्टीम परस्परसंवादाच्या महत्त्वावर भर दिला.",
+    "points": [
+     "कार्यक्रम: ओजीसी कनेक्ट आयडेज 2026 (OGC Connect iDays 2026).",
+     "ठिकाण: म्युनिक, जर्मनी.",
+     "दिनांक: 23-24 नोव्हेंबर 2026.",
+     "सादर केलेला प्रमुख उपक्रम: जमीन संसाधन विभागाचा भारत लँड स्टॅक (Bharat Land Stack)."
+    ],
+    "static_gk": "म्युनिक हे जर्मनीच्या बाव्हेरिया राज्याची राजधानी आणि सर्वाधिक लोकसंख्या असलेले शहर आहे.",
+    "mcqs": [
+     {
+      "question": "ओजीसी कनेक्ट आयडेज 2026 (OGC Connect iDays 2026) चे आयोजन कुठे करण्यात आले होते?",
+      "options": [
+       "नवी दिल्ली",
+       "म्युनिक",
+       "जिनिव्हा",
+       "पॅरिस"
+      ],
+      "explanation": "या कार्यक्रमाचे आयोजन जर्मनीमधील म्युनिक येथे ओपन जिओस्पेशियल कन्सोर्टियमद्वारे करण्यात आले होते."
+     },
+     {
+      "question": "ओजीसी कनेक्ट आयडेज 2026 मध्ये कोणता भारतीय उपक्रम सादर करण्यात आला?",
+      "options": [
+       "भारत मॅप स्टॅक (Bharat Map Stack)",
+       "भारत लँड स्टॅक (Bharat Land Stack)",
+       "डिजिटल इंडिया लँड रेकॉर्ड्स (Digital India Land Records)",
+       "भुवन पोर्टल (Bhuvan Portal)"
+      ],
+      "explanation": "श्री. परिकिपंदला नरहरी यांनी भारत सरकारच्या भारत लँड स्टॅक उपक्रमाच्या दृष्टिकोनाबद्दल महत्त्वाची माहिती सादर केली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Rural Development",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Open Geospatial Consortium",
+    "short": "OGC",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 6,
+  "gk": []
+ },
+ {
+  "id": "6c974fe8be3e",
+  "date": "2026-11-30",
+  "time": "2026-11-30T14:25+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "UPSC",
+   "SSC"
+  ],
+  "source_name": "RBI",
+  "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64069",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "RBI publishes half-yearly Payment System Report for June 2026",
+    "one_liner": "The Reserve Bank of India published the half-yearly Payment System Report for June 2026 detailing trends and paper-based instruments.",
+    "summary": "The Reserve Bank of India published the half-yearly Payment System Report, June 2026. The report analyses payment transaction trends across various Indian payment systems over the last five calendar years up to the first half of Calendar Year 2026. It also covers major developments in the payment ecosystem and presents a detailed journey of paper-based instruments in India.",
+    "points": [
+     "Published by the Reserve Bank of India on June 2026",
+     "Covers payment transaction trends for the last five calendar years up to H1:2026",
+     "Includes important developments in the payment ecosystem",
+     "Details the journey of paper-based instruments in India"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which institution published the Payment System Report, June 2026?",
+      "options": [
+       "Securities and Exchange Board of India",
+       "Reserve Bank of India",
+       "State Bank of India",
+       "Ministry of Finance"
+      ],
+      "explanation": "The Reserve Bank of India published the half-yearly Payment System Report, June 2026."
+     },
+     {
+      "question": "Up to which period does the Payment System Report, June 2026 analyse transaction trends?",
+      "options": [
+       "H1:2025",
+       "H2:2025",
+       "H1:2026",
+       "H2:2026"
+      ],
+      "explanation": "The report analyses trends up to H1:2026, which is the first half of Calendar Year 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "RBI publishes half-yearly Payment System Report for June 2026",
+    "one_liner": "রেজার্ভ ব্যাঙ্ক অফ ইন্ডিয়া (Reserve Bank of India) জুন ২০২৬-এর অর্ধবার্ষিক পেমেন্ট সিস্টেম রিপোর্ট প্রকাশ করেছে।",
+    "summary": "রেজার্ভ ব্যাঙ্ক অফ ইন্ডিয়া (Reserve Bank of India) জুন ২০২৬-এর অর্ধবার্ষিক পেমেন্ট সিস্টেম রিপোর্ট প্রকাশ করেছে। এই রিপোর্টে বিগত পাঁচ ক্যালেন্ডার বছর থেকে ক্যালেন্ডার বছর ২০২৬-এর প্রথম অর্ধাংশ পর্যন্ত ভারতের বিভিন্ন পেমেন্ট সিস্টেমের লেনদেনের প্রবণতা বিশ্লেষণ করা হয়েছে। এটি পেমেন্ট ইকোসিস্টেমের প্রধান উন্নয়নগুলিও কভার করে এবং ভারতে কাগজ-ভিত্তিক উপকরণের একটি বিশদ যাত্রা উপস্থাপন করে।",
+    "points": [
+     "রেজার্ভ ব্যাঙ্ক অফ ইন্ডিয়া (Reserve Bank of India) কর্তৃক জুন ২০২৬-এ প্রকাশিত",
+     "H1:2026 পর্যন্ত বিগত পাঁচ ক্যালেন্ডার বছরের পেমেন্ট লেনদেনের প্রবণতা কভার করে",
+     "পেমেন্ট ইকোসিস্টেমের গুরুত্বপূর্ণ উন্নয়নগুলি অন্তর্ভুক্ত করে",
+     "ভারতে কাগজ-ভিত্তিক উপকরণের যাত্রা বিশদভাবে বর্ণনা করে"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "পেমেন্ট সিস্টেম রিপোর্ট, জুন ২০২৬ কোন প্রতিষ্ঠান প্রকাশ করেছে?",
+      "options": [
+       "সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া (Securities and Exchange Board of India)",
+       "রেজার্ভ ব্যাঙ্ক অফ ইন্ডিয়া (Reserve Bank of India)",
+       "স্টেট ব্যাঙ্ক অফ ইন্ডিয়া (State Bank of India)",
+       "অর্থ মন্ত্রক (Ministry of Finance)"
+      ],
+      "explanation": "রেজার্ভ ব্যাঙ্ক অফ ইন্ডিয়া (Reserve Bank of India) জুন ২০২৬-এর অর্ধবার্ষিক পেমেন্ট সিস্টেম রিপোর্ট প্রকাশ করেছে।"
+     },
+     {
+      "question": "পেমেন্ট সিস্টেম রিপোর্ট, জুন ২০২৬ কোন সময় পর্যন্ত লেনদেনের প্রবণতা বিশ্লেষণ করে?",
+      "options": [
+       "H1:2025",
+       "H2:2025",
+       "H1:2026",
+       "H2:2026"
+      ],
+      "explanation": "এই রিপোর্টটি H1:2026 পর্যন্ত প্রবণতা বিশ্লেষণ করে, যা ক্যালেন্ডার বছর ২০২৬-এর প্রথম অর্ধাংশ।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारतीय रिजर्व बैंक (RBI) ने जून 2026 के लिए अर्ध-वार्षिक भुगतान प्रणाली रिपोर्ट प्रकाशित की",
+    "one_liner": "भारतीय रिजर्व बैंक (Reserve Bank of India) ने जून 2026 की अर्ध-वार्षिक भुगतान प्रणाली रिपोर्ट प्रकाशित की जिसमें प्रवृत्तियों और कागज-आधारित उपकरणों का विवरण दिया गया है।",
+    "summary": "भारतीय रिजर्व बैंक (Reserve Bank of India) ने भुगतान प्रणाली रिपोर्ट, जून 2026 (Payment System Report, June 2026) प्रकाशित की। यह रिपोर्ट कैलेंडर वर्ष 2026 की पहली छमाही तक पिछले पांच कैलेंडर वर्षों में विभिन्न भारतीय भुगतान प्रणालियों में भुगतान लेनदेन की प्रवृत्तियों का विश्लेषण करती है। इसमें भुगतान पारिस्थितिकी तंत्र के प्रमुख विकास भी शामिल हैं और भारत में कागज-आधारित उपकरणों की विस्तृत यात्रा प्रस्तुत की गई है।",
+    "points": [
+     "भारतीय रिजर्व बैंक (Reserve Bank of India) द्वारा जून 2026 में प्रकाशित",
+     "H1:2026 तक पिछले पांच कैलेंडर वर्षों के लिए भुगतान लेनदेन प्रवृत्तियों को शामिल करता है",
+     "भुगतान पारिस्थितिकी तंत्र में महत्वपूर्ण विकास शामिल हैं",
+     "भारत में कागज-आधारित उपकरणों की यात्रा का विवरण देता है"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "भुगतान प्रणाली रिपोर्ट, जून 2026 किस संस्था ने प्रकाशित की?",
+      "options": [
+       "भारतीय प्रतिभूति और विनिमय बोर्ड (Securities and Exchange Board of India)",
+       "भारतीय रिजर्व बैंक (Reserve Bank of India)",
+       "भारतीय स्टेट बैंक (State Bank of India)",
+       "वित्त मंत्रालय (Ministry of Finance)"
+      ],
+      "explanation": "भारतीय रिजर्व बैंक (Reserve Bank of India) ने अर्ध-वार्षिक भुगतान प्रणाली रिपोर्ट, जून 2026 प्रकाशित की।"
+     },
+     {
+      "question": "भुगतान प्रणाली रिपोर्ट, जून 2026 किस अवधि तक के लेनदेन की प्रवृत्तियों का विश्लेषण करती है?",
+      "options": [
+       "H1:2025",
+       "H2:2025",
+       "H1:2026",
+       "H2:2026"
+      ],
+      "explanation": "यह रिपोर्ट H1:2026 तक की प्रवृत्तियों का विश्लेषण करती है, जो कैलेंडर वर्ष 2026 की पहली छमाही है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "RBI ने जून 2026 साठी अर्धवार्षिक पेमेंट सिस्टम रिपोर्ट प्रकाशित केला",
+    "one_liner": "भारतीय रिझर्व्ह बँक (Reserve Bank of India - RBI) ने जून 2026 साठीचा अर्धवार्षिक पेमेंट सिस्टम रिपोर्ट प्रकाशित केला असून यात ट्रेंड्स आणि कागदपत्र-आधारित साधनांची माहिती दिली आहे.",
+    "summary": "भारतीय रिझर्व्ह बँक (Reserve Bank of India - RBI) ने अर्धवार्षिक पेमेंट सिस्टम रिपोर्ट, जून 2026 प्रकाशित केला आहे. हा अहवाल कॅलेंडर वर्षाच्या पहिल्या सहामाही 2026 पर्यंतच्या गेल्या पाच कॅलेंडर वर्षांतील विविध भारतीय पेमेंट सिस्टममधील पेमेंट व्यवहारांच्या ट्रेंडचे विश्लेषण करतो. यात पेमेंट इकोसिस्टममधील प्रमुख घडामोडींचा देखील समावेश आहे आणि भारतातील कागदपत्र-आधारित साधनांचा सविस्तर प्रवास प्रस्तुत केला आहे.",
+    "points": [
+     "भारतीय रिझर्व्ह बँक (Reserve Bank of India - RBI) द्वारे जून 2026 मध्ये प्रकाशित",
+     "H1:2026 पर्यंतच्या गेल्या पाच कॅलेंडर वर्षांच्या पेमेंट व्यवहारांच्या ट्रेंड्सचा समावेश",
+     "पेमेंट इकोसिस्टममधील महत्त्वाच्या घडामोडींचा समावेश",
+     "भारतातील कागदपत्र-आधारित साधनांच्या प्रवासाचा सविस्तर तपशील"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "पेमेंट सिस्टम रिपोर्ट, जून 2026 कोणत्या संस्थेने प्रकाशित केला?",
+      "options": [
+       "सिक्युरिटीझ अँड एक्सचेंज बोर्ड ऑफ इंडिया (Securities and Exchange Board of India)",
+       "भारतीय रिझर्व्ह बँक (Reserve Bank of India)",
+       "स्टेट बँक ऑफ इंडिया (State Bank of India)",
+       "अर्थ मंत्रालय (Ministry of Finance)"
+      ],
+      "explanation": "भारतीय रिझर्व्ह बँक (Reserve Bank of India) ने अर्धवार्षिक पेमेंट सिस्टम रिपोर्ट, जून 2026 प्रकाशित केला आहे."
+     },
+     {
+      "question": "पेमेंट सिस्टम रिपोर्ट, जून 2026 कोणत्या कालावधीपर्यंतच्या व्यवहारांच्या ट्रेंडचे विश्लेषण करतो?",
+      "options": [
+       "H1:2025",
+       "H2:2025",
+       "H1:2026",
+       "H2:2026"
+      ],
+      "explanation": "हा अहवाल H1:2026 पर्यंतच्या ट्रेंडचे विश्लेषण करतो, जे कॅलेंडर वर्ष 2026 ची पहिली सहामाही आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Reserve Bank of India",
+    "short": "RBI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": [
+   {
+    "en": "Headquarters of Reserve Bank of India: Mumbai",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক-এর সদর দপ্তর: মুম্বই",
+    "hi": "भारतीय रिज़र्व बैंक का मुख्यालय: मुम्बई",
+    "mr": "भारतीय रिझर्व्ह बँक चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Reserve Bank of India was established in 1935",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক প্রতিষ্ঠিত হয় 1935 সালে",
+    "hi": "भारतीय रिज़र्व बैंक की स्थापना: 1935",
+    "mr": "भारतीय रिझर्व्ह बँक ची स्थापना: 1935"
+   }
+  ]
+ },
+ {
   "id": "4feb77d421de",
   "date": "2026-11-30",
   "time": "2026-11-30T02:19+05:30",

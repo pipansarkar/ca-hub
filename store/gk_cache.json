@@ -1257,5 +1257,21 @@
 "organisation:True:hindustan copper ltd": {
 "at": "2026-11-29",
 "facts": []
+},
+"organisation:True:mizoram university": {
+"at": "2026-11-30",
+"facts": []
+},
+"organisation:True:manipur university": {
+"at": "2026-11-30",
+"facts": []
+},
+"organisation:True:ministry of rural development": {
+"at": "2026-11-30",
+"facts": []
+},
+"organisation:False:open geospatial consortium": {
+"at": "2026-11-30",
+"facts": []
 }
 }

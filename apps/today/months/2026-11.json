@@ -5,6 +5,231 @@
    "date": "2026-11-30",
    "items": [
     {
+     "id": "73468b2db428",
+     "date": "2026-11-30",
+     "time": "2026-11-30T14:25+05:30",
+     "category": "culture",
+     "region": "mizoram",
+     "state": "Mizoram",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343700",
+     "text": {
+      "title": "President Graces Mizoram University Convocation and Silver Jubilee",
+      "one_liner": "President Droupadi Murmu addressed the 21st convocation and silver jubilee closing ceremony of Mizoram University at Aizawl.",
+      "summary": "President Droupadi Murmu attended the 21st convocation and the closing ceremony of the Silver Jubilee celebrations of Mizoram University in Aizawl on November 30, 2026. She noted the university's growth as an important centre of higher education in the North-East. She also highlighted the discovery of a rare orchid species in Mizoram's Reiek area by researchers from Mizoram University and Manipur University, emphasizing the combination of scientific enquiry and local community knowledge.",
+      "key_points": [
+       "Event: 21st convocation and silver jubilee closing ceremony of Mizoram University.",
+       "Date: November 30, 2026.",
+       "Location: Aizawl, Mizoram.",
+       "Key Highlight: Researchers from Mizoram University and Manipur University identified a rare orchid species in the Reiek area."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the 21st convocation of Mizoram University held?",
+       "options": [
+        "Guwahati",
+        "Aizawl",
+        "Imphal",
+        "Shillong"
+       ],
+       "answer": 1,
+       "explanation": "The President graced the convocation ceremony at Aizawl on November 30, 2026."
+      },
+      {
+       "question": "Researchers from which two universities identified a rare orchid species in the Reiek area?",
+       "options": [
+        "Mizoram University and Manipur University",
+        "Guwahati University and Tezpur University",
+        "Nagaland University and Manipur University",
+        "Mizoram University and Assam University"
+       ],
+       "answer": 0,
+       "explanation": "Researchers from Mizoram University and Manipur University identified the rare orchid species in the Reiek area."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the 21st convocation of Mizoram University held?",
+      "options": [
+       "Guwahati",
+       "Aizawl",
+       "Imphal",
+       "Shillong"
+      ],
+      "answer": 1,
+      "explanation": "The President graced the convocation ceremony at Aizawl on November 30, 2026."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "President Graces Mizoram University Convocation and Silver Jubilee",
+      "one_liner": "President Droupadi Murmu addressed the 21st convocation and silver jubilee closing ceremony of Mizoram University at Aizawl.",
+      "summary": "President Droupadi Murmu attended the 21st convocation and the closing ceremony of the Silver Jubilee celebrations of Mizoram University in Aizawl on November 30, 2026. She noted the university's growth as an important centre of higher education in the North-East. She also highlighted the discovery of a rare orchid species in Mizoram's Reiek area by researchers from Mizoram University and Manipur University, emphasizing the combination of scientific enquiry and local community knowledge.",
+      "key_points": [
+       "Event: 21st convocation and silver jubilee closing ceremony of Mizoram University.",
+       "Date: November 30, 2026.",
+       "Location: Aizawl, Mizoram.",
+       "Key Highlight: Researchers from Mizoram University and Manipur University identified a rare orchid species in the Reiek area."
+      ]
+     }
+    },
+    {
+     "id": "99c2d3425d66",
+     "date": "2026-11-30",
+     "time": "2026-11-30T14:25+05:30",
+     "category": "reports_indices",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343702",
+     "text": {
+      "title": "Department of Land Resources Showcases Bharat Land Stack in Munich",
+      "one_liner": "India showcased the 'Bharat Land Stack' initiative at the OGC Connect iDays 2026 event in Munich, Germany.",
+      "summary": "India represented by Shri Parikipandla Narahari, Joint Secretary in the Department of Land Resources, showcased the 'Bharat Land Stack' initiative at the OGC Connect iDays 2026 held in Munich, Germany, from November 23-24, 2026. Organized by the Open Geospatial Consortium (OGC), the event focused on digital foundations for smarter cities. India highlighted the importance of international geospatial standards and system interoperability in modernizing its land administration ecosystem.",
+      "key_points": [
+       "Event: OGC Connect iDays 2026.",
+       "Location: Munich, Germany.",
+       "Dates: November 23-24, 2026.",
+       "Key Initiative Presented: Bharat Land Stack by the Department of Land Resources."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the OGC Connect iDays 2026 hosted?",
+       "options": [
+        "New Delhi",
+        "Munich",
+        "Geneva",
+        "Paris"
+       ],
+       "answer": 1,
+       "explanation": "The event was hosted by the Open Geospatial Consortium in Munich, Germany."
+      },
+      {
+       "question": "Which Indian initiative was presented at the OGC Connect iDays 2026?",
+       "options": [
+        "Bharat Map Stack",
+        "Bharat Land Stack",
+        "Digital India Land Records",
+        "Bhuvan Portal"
+       ],
+       "answer": 1,
+       "explanation": "Shri Parikipandla Narahari presented key insights into the Government of India's vision for the Bharat Land Stack initiative."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the OGC Connect iDays 2026 hosted?",
+      "options": [
+       "New Delhi",
+       "Munich",
+       "Geneva",
+       "Paris"
+      ],
+      "answer": 1,
+      "explanation": "The event was hosted by the Open Geospatial Consortium in Munich, Germany."
+     },
+     "gk": [],
+     "importance": 6,
+     "en": {
+      "title": "Department of Land Resources Showcases Bharat Land Stack in Munich",
+      "one_liner": "India showcased the 'Bharat Land Stack' initiative at the OGC Connect iDays 2026 event in Munich, Germany.",
+      "summary": "India represented by Shri Parikipandla Narahari, Joint Secretary in the Department of Land Resources, showcased the 'Bharat Land Stack' initiative at the OGC Connect iDays 2026 held in Munich, Germany, from November 23-24, 2026. Organized by the Open Geospatial Consortium (OGC), the event focused on digital foundations for smarter cities. India highlighted the importance of international geospatial standards and system interoperability in modernizing its land administration ecosystem.",
+      "key_points": [
+       "Event: OGC Connect iDays 2026.",
+       "Location: Munich, Germany.",
+       "Dates: November 23-24, 2026.",
+       "Key Initiative Presented: Bharat Land Stack by the Department of Land Resources."
+      ]
+     }
+    },
+    {
+     "id": "6c974fe8be3e",
+     "date": "2026-11-30",
+     "time": "2026-11-30T14:25+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "UPSC",
+      "SSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64069",
+     "text": {
+      "title": "RBI publishes half-yearly Payment System Report for June 2026",
+      "one_liner": "The Reserve Bank of India published the half-yearly Payment System Report for June 2026 detailing trends and paper-based instruments.",
+      "summary": "The Reserve Bank of India published the half-yearly Payment System Report, June 2026. The report analyses payment transaction trends across various Indian payment systems over the last five calendar years up to the first half of Calendar Year 2026. It also covers major developments in the payment ecosystem and presents a detailed journey of paper-based instruments in India.",
+      "key_points": [
+       "Published by the Reserve Bank of India on June 2026",
+       "Covers payment transaction trends for the last five calendar years up to H1:2026",
+       "Includes important developments in the payment ecosystem",
+       "Details the journey of paper-based instruments in India"
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which institution published the Payment System Report, June 2026?",
+       "options": [
+        "Securities and Exchange Board of India",
+        "Reserve Bank of India",
+        "State Bank of India",
+        "Ministry of Finance"
+       ],
+       "answer": 1,
+       "explanation": "The Reserve Bank of India published the half-yearly Payment System Report, June 2026."
+      },
+      {
+       "question": "Up to which period does the Payment System Report, June 2026 analyse transaction trends?",
+       "options": [
+        "H1:2025",
+        "H2:2025",
+        "H1:2026",
+        "H2:2026"
+       ],
+       "answer": 2,
+       "explanation": "The report analyses trends up to H1:2026, which is the first half of Calendar Year 2026."
+      }
+     ],
+     "mcq": {
+      "question": "Which institution published the Payment System Report, June 2026?",
+      "options": [
+       "Securities and Exchange Board of India",
+       "Reserve Bank of India",
+       "State Bank of India",
+       "Ministry of Finance"
+      ],
+      "answer": 1,
+      "explanation": "The Reserve Bank of India published the half-yearly Payment System Report, June 2026."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935"
+     ],
+     "importance": 5,
+     "en": {
+      "title": "RBI publishes half-yearly Payment System Report for June 2026",
+      "one_liner": "The Reserve Bank of India published the half-yearly Payment System Report for June 2026 detailing trends and paper-based instruments.",
+      "summary": "The Reserve Bank of India published the half-yearly Payment System Report, June 2026. The report analyses payment transaction trends across various Indian payment systems over the last five calendar years up to the first half of Calendar Year 2026. It also covers major developments in the payment ecosystem and presents a detailed journey of paper-based instruments in India.",
+      "key_points": [
+       "Published by the Reserve Bank of India on June 2026",
+       "Covers payment transaction trends for the last five calendar years up to H1:2026",
+       "Includes important developments in the payment ecosystem",
+       "Details the journey of paper-based instruments in India"
+      ]
+     }
+    },
+    {
      "id": "4feb77d421de",
      "date": "2026-11-30",
      "time": "2026-11-30T02:19+05:30",
