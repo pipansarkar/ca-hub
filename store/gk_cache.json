@@ -1273,5 +1273,133 @@
 "organisation:False:open geospatial consortium": {
 "at": "2026-11-30",
 "facts": []
+},
+"organisation:True:telecom regulatory authority of india": {
+"at": "2026-12-01",
+"facts": []
+},
+"organisation:True:national aids control organisation": {
+"at": "2026-12-01",
+"facts": []
+},
+"organisation:True:ministry of health and family welfare": {
+"at": "2026-12-01",
+"facts": [
+{
+"en": "Ministry of Health and Family Welfare was established in 1976",
+"bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রক (ভারত) প্রতিষ্ঠিত হয় 1976 সালে",
+"hi": "स्वास्थ्य एवं परिवार कल्याण मन्त्रालय, भारत सरकार की स्थापना: 1976",
+"mr": "आरोग्य व कुटुंब कल्याण मंत्रालय ची स्थापना: 1976"
+}
+]
+},
+"organisation:True:ministry of jal shakti": {
+"at": "2026-12-01",
+"facts": []
+},
+"state:True:tripura": {
+"at": "2026-12-01",
+"facts": [
+{
+"en": "Capital of Tripura: Agartala",
+"bn": "ত্রিপুরা-এর রাজধানী: আগরতলা",
+"hi": "त्रिपुरा की राजधानी: अगरतला",
+"mr": "त्रिपुरा ची राजधानी: अगरतला"
+}
+]
+},
+"state:True:haryana": {
+"at": "2026-12-01",
+"facts": [
+{
+"en": "Capital of Haryana: Chandigarh",
+"bn": "হরিয়ানা-এর রাজধানী: চণ্ডীগড়",
+"hi": "हरियाणा की राजधानी: चण्डीगढ़",
+"mr": "हरियाणा ची राजधानी: चंदिगढ"
+}
+]
+},
+"organisation:True:ministry of science and technology": {
+"at": "2026-12-01",
+"facts": [
+{
+"en": "Headquarters of Ministry of Science and Technology: New Delhi",
+"bn": "বিজ্ঞান ও প্রযুক্তি মন্ত্রণালয় (ভারত)-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "विज्ञान एवं प्रौद्योगिकी मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+"mr": "विज्ञान आणि तंत्रज्ञान मंत्रालय चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Ministry of Science and Technology was established in 1971",
+"bn": "বিজ্ঞান ও প্রযুক্তি মন্ত্রণালয় (ভারত) প্রতিষ্ঠিত হয় 1971 সালে",
+"hi": "विज्ञान एवं प्रौद्योगिकी मंत्रालय, भारत सरकार की स्थापना: 1971",
+"mr": "विज्ञान आणि तंत्रज्ञान मंत्रालय ची स्थापना: 1971"
+}
+]
+},
+"organisation:True:union public service commission": {
+"at": "2026-12-01",
+"facts": [
+{
+"en": "Union Public Service Commission was established in 1926",
+"bn": "সংঘ লোক সেবা আয়োগ প্রতিষ্ঠিত হয় 1926 সালে",
+"hi": "संघ लोक सेवा आयोग की स्थापना: 1926",
+"mr": "केंद्रीय लोकसेवा आयोग ची स्थापना: 1926"
+}
+]
+},
+"organisation:True:national informatics centre": {
+"at": "2026-12-01",
+"facts": [
+{
+"en": "Headquarters of National Informatics Centre: New Delhi",
+"bn": "জাতীয় তথ্যবিজ্ঞান কেন্দ্র-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "राष्ट्रीय सूचना-विज्ञान केन्द्र का मुख्यालय: नई दिल्ली",
+"mr": "राष्ट्रीय सूचना-विज्ञान केंद्र चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "National Informatics Centre was established in 1976",
+"bn": "জাতীয় তথ্যবিজ্ঞান কেন্দ্র প্রতিষ্ঠিত হয় 1976 সালে",
+"hi": "राष्ट्रीय सूचना-विज्ञान केन्द्र की स्थापना: 1976",
+"mr": "राष्ट्रीय सूचना-विज्ञान केंद्र ची स्थापना: 1976"
+}
+]
+},
+"organisation:True:central council for research in ayurvedic sciences": {
+"at": "2026-12-01",
+"facts": []
+},
+"organisation:True:captain srinivasa murthy central ayurveda research institute": {
+"at": "2026-12-01",
+"facts": []
+},
+"organisation:True:damodar valley corporation": {
+"at": "2026-12-01",
+"facts": []
+},
+"organisation:True:indian council of agricultural research–national institute of biotic stress management": {
+"at": "2026-12-01",
+"facts": []
+},
+"organisation:True:rbl bank limited": {
+"at": "2026-12-01",
+"facts": [
+{
+"en": "Headquarters of RBL Bank Limited: Mumbai"
+},
+{
+"en": "RBL Bank Limited was established in 1943"
+}
+]
+},
+"organisation:False:emirates nbd bank": {
+"at": "2026-12-01",
+"facts": [
+{
+"en": "Headquarters of Emirates NBD: Dubai"
+},
+{
+"en": "Emirates NBD was established in 2007"
+}
+]
 }
 }
