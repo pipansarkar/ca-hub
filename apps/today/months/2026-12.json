@@ -2,6 +2,402 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "id": "7b5fcfa7f447",
+     "date": "2026-12-02",
+     "time": "2026-12-02T08:53+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "SSC",
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "SEBI",
+     "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/shri-santosh-kumar-shukla-takes-charge-as-executive-director-sebi_106020.html",
+     "text": {
+      "title": "Shri Santosh Kumar Shukla takes charge as Executive Director, SEBI",
+      "one_liner": "Shri Santosh Kumar Shukla has assumed office as the Executive Director of the Securities and Exchange Board of India.",
+      "summary": "Shri Santosh Kumar Shukla officially took charge as the Executive Director of the Securities and Exchange Board of India (SEBI) on December 1, 2026. This announcement was made via an official press release issued by the market regulator.",
+      "key_points": [
+       "Person: Shri Santosh Kumar Shukla",
+       "Post: Executive Director",
+       "Organisation: Securities and Exchange Board of India (SEBI)",
+       "Date: December 1, 2026"
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Who assumed charge as the Executive Director of SEBI on December 1, 2026?",
+       "options": [
+        "Shri Santosh Kumar Shukla",
+        "Shri Brij Raj",
+        "Shri Shaktikanta Das",
+        "Shri Ajay Tyagi"
+       ],
+       "answer": 0,
+       "explanation": "Shri Santosh Kumar Shukla took charge as Executive Director of SEBI on December 1, 2026."
+      },
+      {
+       "question": "When did Shri Santosh Kumar Shukla take charge as SEBI's Executive Director?",
+       "options": [
+        "November 1, 2026",
+        "December 1, 2026",
+        "January 1, 2027",
+        "October 1, 2026"
+       ],
+       "answer": 1,
+       "explanation": "The press release states he took charge on December 1, 2026."
+      }
+     ],
+     "mcq": {
+      "question": "Who assumed charge as the Executive Director of SEBI on December 1, 2026?",
+      "options": [
+       "Shri Santosh Kumar Shukla",
+       "Shri Brij Raj",
+       "Shri Shaktikanta Das",
+       "Shri Ajay Tyagi"
+      ],
+      "answer": 0,
+      "explanation": "Shri Santosh Kumar Shukla took charge as Executive Director of SEBI on December 1, 2026."
+     },
+     "gk": [
+      "Headquarters of Securities and Exchange Board of India: Mumbai",
+      "Securities and Exchange Board of India was established in 1992"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Shri Santosh Kumar Shukla takes charge as Executive Director, SEBI",
+      "one_liner": "Shri Santosh Kumar Shukla has assumed office as the Executive Director of the Securities and Exchange Board of India.",
+      "summary": "Shri Santosh Kumar Shukla officially took charge as the Executive Director of the Securities and Exchange Board of India (SEBI) on December 1, 2026. This announcement was made via an official press release issued by the market regulator.",
+      "key_points": [
+       "Person: Shri Santosh Kumar Shukla",
+       "Post: Executive Director",
+       "Organisation: Securities and Exchange Board of India (SEBI)",
+       "Date: December 1, 2026"
+      ]
+     }
+    },
+    {
+     "id": "6b3fef67ae0a",
+     "date": "2026-12-02",
+     "time": "2026-12-02T08:53+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095",
+     "text": {
+      "title": "India’s Balance of Payments Q2 2026-27 Data Released",
+      "one_liner": "RBI released India's balance of payments data for Q2 2026-27, showing a current account deficit of US$ 19.2 billion.",
+      "summary": "The Reserve Bank of India released preliminary data on India’s balance of payments for the second quarter (July-September) of 2026-27. India's current account deficit stood at US$ 19.2 billion, which accounts for 2.0 per cent of GDP, compared to US$ 18.8 billion in Q2:2025-26. Merchandise trade deficit was US$ 88.6 billion, and net services receipts rose to US$ 53.9 billion.",
+      "key_points": [
+       "Current Account Deficit (Q2:2026-27): US$ 19.2 billion (2.0% of GDP)",
+       "Merchandise Trade Deficit: US$ 88.6 billion",
+       "Net Services Receipts: US$ 53.9 billion",
+       "FDI Net Inflow: US$ 6.1 billion"
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was India's current account deficit in Q2 of 2026-27?",
+       "options": [
+        "US$ 18.8 billion",
+        "US$ 19.2 billion",
+        "US$ 25.4 billion",
+        "US$ 88.6 billion"
+       ],
+       "answer": 1,
+       "explanation": "India's current account deficit stood at US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27."
+      },
+      {
+       "question": "What was the merchandise trade deficit during Q2:2026-27?",
+       "options": [
+        "US$ 88.6 billion",
+        "US$ 89.0 billion",
+        "US$ 53.9 billion",
+        "US$ 19.2 billion"
+       ],
+       "answer": 0,
+       "explanation": "Merchandise trade deficit was US$ 88.6 billion in Q2:2026-27."
+      }
+     ],
+     "mcq": {
+      "question": "What was India's current account deficit in Q2 of 2026-27?",
+      "options": [
+       "US$ 18.8 billion",
+       "US$ 19.2 billion",
+       "US$ 25.4 billion",
+       "US$ 88.6 billion"
+      ],
+      "answer": 1,
+      "explanation": "India's current account deficit stood at US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "India’s Balance of Payments Q2 2026-27 Data Released",
+      "one_liner": "RBI released India's balance of payments data for Q2 2026-27, showing a current account deficit of US$ 19.2 billion.",
+      "summary": "The Reserve Bank of India released preliminary data on India’s balance of payments for the second quarter (July-September) of 2026-27. India's current account deficit stood at US$ 19.2 billion, which accounts for 2.0 per cent of GDP, compared to US$ 18.8 billion in Q2:2025-26. Merchandise trade deficit was US$ 88.6 billion, and net services receipts rose to US$ 53.9 billion.",
+      "key_points": [
+       "Current Account Deficit (Q2:2026-27): US$ 19.2 billion (2.0% of GDP)",
+       "Merchandise Trade Deficit: US$ 88.6 billion",
+       "Net Services Receipts: US$ 53.9 billion",
+       "FDI Net Inflow: US$ 6.1 billion"
+      ]
+     }
+    },
+    {
+     "id": "59bdac898309",
+     "date": "2026-12-02",
+     "time": "2026-12-02T08:53+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "UPSC",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64094",
+     "text": {
+      "title": "Sources of Variation in India’s Foreign Exchange Reserves Released",
+      "one_liner": "RBI detailed the sources of variation in India's foreign exchange reserves for April-September 2026 showing a nominal increase of US$ 46.7 billion.",
+      "summary": "The Reserve Bank of India published details on the sources of variation in foreign exchange reserves for April-September 2026. Nominal foreign exchange reserves increased by US$ 46.7 billion during this period compared to an accretion of US$ 31.8 billion in April-September 2025. On a BoP basis, reserves increased by US$ 66.8 billion, while valuation loss amounted to US$ 20.1 billion.",
+      "key_points": [
+       "Nominal Increase in Reserves (April-September 2026): US$ 46.7 billion",
+       "BoP basis Increase: US$ 66.8 billion",
+       "Valuation Loss: US$ 20.1 billion",
+       "FDI Inflows: US$ 9.5 billion"
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was the nominal increase in India's foreign exchange reserves during April-September 2026?",
+       "options": [
+        "US$ 31.8 billion",
+        "US$ 46.7 billion",
+        "US$ 66.8 billion",
+        "US$ 20.1 billion"
+       ],
+       "answer": 1,
+       "explanation": "Foreign exchange reserves in nominal terms increased by US$ 46.7 billion during April-September 2026."
+      },
+      {
+       "question": "What caused the valuation loss of US$ 20.1 billion during April-September 2026?",
+       "options": [
+        "Higher bond yields and lower price of gold",
+        "Lower bond yields and higher price of gold",
+        "Decline in foreign direct investments",
+        "Increase in portfolio investment outflows"
+       ],
+       "answer": 0,
+       "explanation": "The valuation loss primarily reflected higher bond yields and lower price of gold amounting to US$ 20.1 billion."
+      }
+     ],
+     "mcq": {
+      "question": "What was the nominal increase in India's foreign exchange reserves during April-September 2026?",
+      "options": [
+       "US$ 31.8 billion",
+       "US$ 46.7 billion",
+       "US$ 66.8 billion",
+       "US$ 20.1 billion"
+      ],
+      "answer": 1,
+      "explanation": "Foreign exchange reserves in nominal terms increased by US$ 46.7 billion during April-September 2026."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Sources of Variation in India’s Foreign Exchange Reserves Released",
+      "one_liner": "RBI detailed the sources of variation in India's foreign exchange reserves for April-September 2026 showing a nominal increase of US$ 46.7 billion.",
+      "summary": "The Reserve Bank of India published details on the sources of variation in foreign exchange reserves for April-September 2026. Nominal foreign exchange reserves increased by US$ 46.7 billion during this period compared to an accretion of US$ 31.8 billion in April-September 2025. On a BoP basis, reserves increased by US$ 66.8 billion, while valuation loss amounted to US$ 20.1 billion.",
+      "key_points": [
+       "Nominal Increase in Reserves (April-September 2026): US$ 46.7 billion",
+       "BoP basis Increase: US$ 66.8 billion",
+       "Valuation Loss: US$ 20.1 billion",
+       "FDI Inflows: US$ 9.5 billion"
+      ]
+     }
+    },
+    {
+     "id": "26e471d77702",
+     "date": "2026-12-02",
+     "time": "2026-12-02T08:53+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "SSC",
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64090",
+     "text": {
+      "title": "RBI Digital Payments Index for March 2026 Released",
+      "one_liner": "The Reserve Bank of India's Digital Payments Index reached 536.85 in March 2026, indicating continued digitisation across the country.",
+      "summary": "The Reserve Bank of India released its composite Digital Payments Index (RBI-DPI) for March 2026, which stands at 536.85 compared to 516.76 for September 2025. The base period for the index is March 2018 with a score of 100. The growth in the index reflects progress across payment infrastructure, performance, and enablers nationwide.",
+      "key_points": [
+       "RBI-DPI Index (March 2026): 536.85",
+       "RBI-DPI Index (September 2025): 516.76",
+       "Base Period: March 2018 (Base 100)",
+       "Publisher: Reserve Bank of India"
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the RBI Digital Payments Index value for March 2026?",
+       "options": [
+        "516.76",
+        "493.22",
+        "536.85",
+        "465.33"
+       ],
+       "answer": 2,
+       "explanation": "The RBI-DPI index for March 2026 stands at 536.85."
+      },
+      {
+       "question": "What is the base period for the Reserve Bank of India – Digital Payments Index?",
+       "options": [
+        "March 2021",
+        "January 2021",
+        "March 2018",
+        "March 2020"
+       ],
+       "answer": 2,
+       "explanation": "The RBI-DPI uses March 2018 as its base period with a score of 100."
+      }
+     ],
+     "mcq": {
+      "question": "What is the RBI Digital Payments Index value for March 2026?",
+      "options": [
+       "516.76",
+       "493.22",
+       "536.85",
+       "465.33"
+      ],
+      "answer": 2,
+      "explanation": "The RBI-DPI index for March 2026 stands at 536.85."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "RBI Digital Payments Index for March 2026 Released",
+      "one_liner": "The Reserve Bank of India's Digital Payments Index reached 536.85 in March 2026, indicating continued digitisation across the country.",
+      "summary": "The Reserve Bank of India released its composite Digital Payments Index (RBI-DPI) for March 2026, which stands at 536.85 compared to 516.76 for September 2025. The base period for the index is March 2018 with a score of 100. The growth in the index reflects progress across payment infrastructure, performance, and enablers nationwide.",
+      "key_points": [
+       "RBI-DPI Index (March 2026): 536.85",
+       "RBI-DPI Index (September 2025): 516.76",
+       "Base Period: March 2018 (Base 100)",
+       "Publisher: Reserve Bank of India"
+      ]
+     }
+    },
+    {
+     "id": "755cdf98e3c4",
+     "date": "2026-12-02",
+     "time": "2026-12-02T08:53+05:30",
+     "category": "banking",
+     "region": "andhra_pradesh",
+     "state": "Andhra Pradesh",
+     "tags": [
+      "Bank",
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64087",
+     "text": {
+      "title": "RBI Renames Andhra Pradesh Regional Office as Amaravati Regional Office",
+      "one_liner": "The Reserve Bank of India renamed its Andhra Pradesh Regional Office as Amaravati Regional Office with effect from December 01, 2026.",
+      "summary": "The Reserve Bank of India officially renamed the Andhra Pradesh Regional Office to the Amaravati Regional Office, effective December 01, 2026. This regional office, previously relocated to Vijayawada, is located on MG Road, Governorpet, Vijayawada, and is headed by Regional Director Shri Attah Omar Basheer.",
+      "key_points": [
+       "RBI renamed Andhra Pradesh Regional Office to Amaravati Regional Office.",
+       "The change is effective from December 01, 2026.",
+       "The regional office is located at Governorpet, Vijayawada, Andhra Pradesh.",
+       "Shri Attah Omar Basheer serves as the Regional Director."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the new name of the Reserve Bank of India's Andhra Pradesh Regional Office?",
+       "options": [
+        "Vijayawada Regional Office",
+        "Amaravati Regional Office",
+        "Andhra Central Regional Office",
+        "Governorpet Regional Office"
+       ],
+       "answer": 1,
+       "explanation": "The RBI renamed the Andhra Pradesh Regional Office as the Amaravati Regional Office effective December 01, 2026."
+      },
+      {
+       "question": "From which date did the renaming of the RBI's Andhra Pradesh Regional Office take effect?",
+       "options": [
+        "June 16, 2025",
+        "January 01, 2026",
+        "December 01, 2026",
+        "April 01, 2026"
+       ],
+       "answer": 2,
+       "explanation": "The renaming of the regional office took effect from December 01, 2026."
+      }
+     ],
+     "mcq": {
+      "question": "What is the new name of the Reserve Bank of India's Andhra Pradesh Regional Office?",
+      "options": [
+       "Vijayawada Regional Office",
+       "Amaravati Regional Office",
+       "Andhra Central Regional Office",
+       "Governorpet Regional Office"
+      ],
+      "answer": 1,
+      "explanation": "The RBI renamed the Andhra Pradesh Regional Office as the Amaravati Regional Office effective December 01, 2026."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935",
+      "Capital of Andhra Pradesh: Amaravati"
+     ],
+     "importance": 5,
+     "en": {
+      "title": "RBI Renames Andhra Pradesh Regional Office as Amaravati Regional Office",
+      "one_liner": "The Reserve Bank of India renamed its Andhra Pradesh Regional Office as Amaravati Regional Office with effect from December 01, 2026.",
+      "summary": "The Reserve Bank of India officially renamed the Andhra Pradesh Regional Office to the Amaravati Regional Office, effective December 01, 2026. This regional office, previously relocated to Vijayawada, is located on MG Road, Governorpet, Vijayawada, and is headed by Regional Director Shri Attah Omar Basheer.",
+      "key_points": [
+       "RBI renamed Andhra Pradesh Regional Office to Amaravati Regional Office.",
+       "The change is effective from December 01, 2026.",
+       "The regional office is located at Governorpet, Vijayawada, Andhra Pradesh.",
+       "Shri Attah Omar Basheer serves as the Regional Director."
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "items": [
     {

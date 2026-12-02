@@ -1401,5 +1401,16 @@
 "en": "Emirates NBD was established in 2007"
 }
 ]
+},
+"state:True:andhra pradesh": {
+"at": "2026-12-02",
+"facts": [
+{
+"en": "Capital of Andhra Pradesh: Amaravati",
+"bn": "অন্ধ্রপ্রদেশ-এর রাজধানী: অমরাবতী, অন্ধ্রপ্রদেশ",
+"hi": "आन्ध्र प्रदेश की राजधानी: अमरावती, आन्ध्र प्रदेश",
+"mr": "आंध्र प्रदेश ची राजधानी: अमरावती"
+}
+]
 }
 }
