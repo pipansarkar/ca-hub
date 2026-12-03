@@ -2,6 +2,1944 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "id": "b81ee41ee221",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344736",
+     "text": {
+      "title": "India's Coal Sector Records Strong Growth in November 2026",
+      "one_liner": "India's total coal production rose by 4.2% to 96.59 MT and offtake grew by 9.3% to 94.10 MT in November 2026.",
+      "summary": "India's coal sector demonstrated robust growth in November 2026, with total coal production increasing by 4.2% to 96.59 MT compared to 92.71 MT in November 2025. Offtake experienced a higher growth rate of 9.3%, reaching 94.10 MT. Coal India Limited (CIL) remained the primary contributor, accounting for roughly three-fourths of the output and offtake, while power sector coal dispatch increased by 9.5% to 75.57 MT during the month.",
+      "key_points": [
+       "Total coal production in November 2026 rose by 4.2% to 96.59 MT.",
+       "Total coal offtake grew by 9.3% to 94.10 MT in November 2026.",
+       "Coal India Limited accounted for about three-fourths of the total output and offtake.",
+       "Dispatch to the power sector increased by 9.5% to 75.57 MT in November 2026."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was the total coal production in India in November 2026?",
+       "options": [
+        "92.71 MT",
+        "96.59 MT",
+        "94.10 MT",
+        "75.57 MT"
+       ],
+       "answer": 1,
+       "explanation": "Total coal production in India rose to 96.59 MT in November 2026."
+      },
+      {
+       "question": "By what percentage did coal offtake grow in November 2026 compared to the previous year?",
+       "options": [
+        "4.2%",
+        "2.7%",
+        "9.3%",
+        "9.5%"
+       ],
+       "answer": 2,
+       "explanation": "Coal offtake grew by 9.3% reaching 94.10 MT in November 2026 from 86.07 MT a year earlier."
+      }
+     ],
+     "mcq": {
+      "question": "What was the total coal production in India in November 2026?",
+      "options": [
+       "92.71 MT",
+       "96.59 MT",
+       "94.10 MT",
+       "75.57 MT"
+      ],
+      "answer": 1,
+      "explanation": "Total coal production in India rose to 96.59 MT in November 2026."
+     },
+     "gk": [
+      "Headquarters of Coal India: Kolkata",
+      "Coal India was established in 1975"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "India's Coal Sector Records Strong Growth in November 2026",
+      "one_liner": "India's total coal production rose by 4.2% to 96.59 MT and offtake grew by 9.3% to 94.10 MT in November 2026.",
+      "summary": "India's coal sector demonstrated robust growth in November 2026, with total coal production increasing by 4.2% to 96.59 MT compared to 92.71 MT in November 2025. Offtake experienced a higher growth rate of 9.3%, reaching 94.10 MT. Coal India Limited (CIL) remained the primary contributor, accounting for roughly three-fourths of the output and offtake, while power sector coal dispatch increased by 9.5% to 75.57 MT during the month.",
+      "key_points": [
+       "Total coal production in November 2026 rose by 4.2% to 96.59 MT.",
+       "Total coal offtake grew by 9.3% to 94.10 MT in November 2026.",
+       "Coal India Limited accounted for about three-fourths of the total output and offtake.",
+       "Dispatch to the power sector increased by 9.5% to 75.57 MT in November 2026."
+      ]
+     }
+    },
+    {
+     "id": "c7a34eded05e",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "defence",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344846",
+     "text": {
+      "title": "Dr Jagannath Nayak Takes Over as Chairman of DRDO",
+      "one_liner": "Dr Jagannath Nayak assumed charge as the Chairman of the Defence Research and Development Organisation on December 2, 2026.",
+      "summary": "Dr Jagannath Nayak took over as the Chairman of the Defence Research & Development Organisation (DRDO) on December 2, 2026. An alumnus of IISc Bengaluru with over 35 years of experience in Defence R&D, he previously headed DRDO's missile cluster as Director General (Missiles and Strategic Systems). He is renowned for developing indigenous Fibre Optic Gyroscopes and India's first Directed Energy Weapon system.",
+      "key_points": [
+       "Dr Jagannath Nayak took charge as DRDO Chairman on December 2, 2026.",
+       "He has over 35 years of experience in Defence R&D.",
+       "He previously served as Director General (Missiles and Strategic Systems) at DRDO.",
+       "He is credited with developing indigenous Fibre Optic Gyroscopes and Directed Energy Weapons."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When did Dr Jagannath Nayak assume office as the Chairman of DRDO?",
+       "options": [
+        "02 December 2026",
+        "01 November 2026",
+        "15 January 2027",
+        "02 December 2025"
+       ],
+       "answer": 0,
+       "explanation": "Dr Jagannath Nayak took over as the Chairman, DRDO on December 02, 2026."
+      },
+      {
+       "question": "What position did Dr Jagannath Nayak hold prior to his appointment as DRDO Chairman?",
+       "options": [
+        "Defence Secretary",
+        "Director General (Missiles and Strategic Systems)",
+        "Director of Naval Design",
+        "Scientific Advisor to the Defence Minister"
+       ],
+       "answer": 1,
+       "explanation": "Prior to this appointment, he was heading the missile cluster of DRDO as Director General (Missiles and Strategic Systems)."
+      }
+     ],
+     "mcq": {
+      "question": "When did Dr Jagannath Nayak assume office as the Chairman of DRDO?",
+      "options": [
+       "02 December 2026",
+       "01 November 2026",
+       "15 January 2027",
+       "02 December 2025"
+      ],
+      "answer": 0,
+      "explanation": "Dr Jagannath Nayak took over as the Chairman, DRDO on December 02, 2026."
+     },
+     "gk": [
+      "Headquarters of Defence Research and Development Organisation: New Delhi",
+      "Defence Research and Development Organisation was established in 1958",
+      "Headquarters of Indian Institute of Science, Bengaluru: Bengaluru",
+      "Indian Institute of Science, Bengaluru was established in 1909",
+      "Ministry of Defence was established in 1776"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "Dr Jagannath Nayak Takes Over as Chairman of DRDO",
+      "one_liner": "Dr Jagannath Nayak assumed charge as the Chairman of the Defence Research and Development Organisation on December 2, 2026.",
+      "summary": "Dr Jagannath Nayak took over as the Chairman of the Defence Research & Development Organisation (DRDO) on December 2, 2026. An alumnus of IISc Bengaluru with over 35 years of experience in Defence R&D, he previously headed DRDO's missile cluster as Director General (Missiles and Strategic Systems). He is renowned for developing indigenous Fibre Optic Gyroscopes and India's first Directed Energy Weapon system.",
+      "key_points": [
+       "Dr Jagannath Nayak took charge as DRDO Chairman on December 2, 2026.",
+       "He has over 35 years of experience in Defence R&D.",
+       "He previously served as Director General (Missiles and Strategic Systems) at DRDO.",
+       "He is credited with developing indigenous Fibre Optic Gyroscopes and Directed Energy Weapons."
+      ]
+     }
+    },
+    {
+     "id": "3a43b2ac209f",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "defence",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344962",
+     "text": {
+      "title": "Vice Admiral Deepak Kumar Goswami Assumes Charge as Controller of Warship Production & Acquisition",
+      "one_liner": "Vice Admiral Deepak Kumar Goswami assumed charge as the Controller of Warship Production and Acquisition on November 30, 2026.",
+      "summary": "Vice Admiral Deepak Kumar Goswami, AVSM, assumed charge as the Controller of Warship Production & Acquisition on November 30, 2026. Commissioned into the Indian Navy in 1988, he brings over 38 years of experience. He is a B.Tech graduate from Naval Engineering College, INS Shivaji, and holds a post-graduation in Computer Science from IIT Madras. He has been awarded the Ati Vishisht Seva Medal for meritorious service.",
+      "key_points": [
+       "Vice Admiral Deepak Kumar Goswami took charge on November 30, 2026.",
+       "He was commissioned into the Indian Navy in 1988.",
+       "He holds a post-graduation in Computer Science from IIT Madras.",
+       "He is a recipient of the Ati Vishisht Seva Medal (AVSM)."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When did Vice Admiral Deepak Kumar Goswami assume charge as Controller of Warship Production & Acquisition?",
+       "options": [
+        "30 November 2026",
+        "02 December 2026",
+        "15 November 2026",
+        "01 December 2026"
+       ],
+       "answer": 0,
+       "explanation": "Vice Admiral Deepak Kumar Goswami took over as the Controller of Warship Production & Acquisition on 30 Nov 2026."
+      },
+      {
+       "question": "From which institution did Vice Admiral Deepak Kumar Goswami complete his postgraduation in Computer Science?",
+       "options": [
+        "IIT Delhi",
+        "IISc Bengaluru",
+        "IIT Madras",
+        "IIT Bombay"
+       ],
+       "answer": 2,
+       "explanation": "He pursued his postgraduation in Computer Science from IIT Madras."
+      }
+     ],
+     "mcq": {
+      "question": "When did Vice Admiral Deepak Kumar Goswami assume charge as Controller of Warship Production & Acquisition?",
+      "options": [
+       "30 November 2026",
+       "02 December 2026",
+       "15 November 2026",
+       "01 December 2026"
+      ],
+      "answer": 0,
+      "explanation": "Vice Admiral Deepak Kumar Goswami took over as the Controller of Warship Production & Acquisition on 30 Nov 2026."
+     },
+     "gk": [
+      "Headquarters of Indian Navy: New Delhi",
+      "Indian Navy was established in 1612",
+      "Ministry of Defence was established in 1776"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Vice Admiral Deepak Kumar Goswami Assumes Charge as Controller of Warship Production & Acquisition",
+      "one_liner": "Vice Admiral Deepak Kumar Goswami assumed charge as the Controller of Warship Production and Acquisition on November 30, 2026.",
+      "summary": "Vice Admiral Deepak Kumar Goswami, AVSM, assumed charge as the Controller of Warship Production & Acquisition on November 30, 2026. Commissioned into the Indian Navy in 1988, he brings over 38 years of experience. He is a B.Tech graduate from Naval Engineering College, INS Shivaji, and holds a post-graduation in Computer Science from IIT Madras. He has been awarded the Ati Vishisht Seva Medal for meritorious service.",
+      "key_points": [
+       "Vice Admiral Deepak Kumar Goswami took charge on November 30, 2026.",
+       "He was commissioned into the Indian Navy in 1988.",
+       "He holds a post-graduation in Computer Science from IIT Madras.",
+       "He is a recipient of the Ati Vishisht Seva Medal (AVSM)."
+      ]
+     }
+    },
+    {
+     "id": "ea8efe6812b8",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "culture",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "WBCS"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344863",
+     "text": {
+      "title": "Ministry of Education Organises First National Inclusive Theatre Festival",
+      "one_liner": "The Ministry of Education is organising the National Finale of the first National Inclusive Theatre Festival in New Delhi on December 3, 2026.",
+      "summary": "The Department of School Education and Literacy, Union Ministry of Education, is organising the National Finale of the first National Inclusive Theatre Festival on December 3, 2026, at the National School of Drama, New Delhi, marking the International Day of Persons with Disabilities. The festival provides a platform for children with and without special needs to showcase their talent. Teams comprise up to 20 students aged 12-18 years, featuring at least 40 percent representation of children with disabilities.",
+      "key_points": [
+       "The festival National Finale is held on December 3, 2026, at the National School of Drama, New Delhi.",
+       "It coincides with the International Day of Persons with Disabilities.",
+       "Teams comprise students aged 12-18 years, with at least 40% children with disabilities.",
+       "Six regional winning teams participated in the National Finale."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where is the National Finale of the first National Inclusive Theatre Festival being held?",
+       "options": [
+        "Vigyan Bhavan, New Delhi",
+        "National School of Drama, New Delhi",
+        "Kendriya Vidyalaya, Chandigarh",
+        "IIT Madras, Chennai"
+       ],
+       "answer": 1,
+       "explanation": "The National Finale is organised at the National School of Drama, New Delhi."
+      },
+      {
+       "question": "What is the minimum percentage of children with disabilities required in each team participating in the festival?",
+       "options": [
+        "20 percent",
+        "30 percent",
+        "40 percent",
+        "50 percent"
+       ],
+       "answer": 2,
+       "explanation": "Each participating team had at least 40 percent representation of children with disabilities."
+      }
+     ],
+     "mcq": {
+      "question": "Where is the National Finale of the first National Inclusive Theatre Festival being held?",
+      "options": [
+       "Vigyan Bhavan, New Delhi",
+       "National School of Drama, New Delhi",
+       "Kendriya Vidyalaya, Chandigarh",
+       "IIT Madras, Chennai"
+      ],
+      "answer": 1,
+      "explanation": "The National Finale is organised at the National School of Drama, New Delhi."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "Ministry of Education Organises First National Inclusive Theatre Festival",
+      "one_liner": "The Ministry of Education is organising the National Finale of the first National Inclusive Theatre Festival in New Delhi on December 3, 2026.",
+      "summary": "The Department of School Education and Literacy, Union Ministry of Education, is organising the National Finale of the first National Inclusive Theatre Festival on December 3, 2026, at the National School of Drama, New Delhi, marking the International Day of Persons with Disabilities. The festival provides a platform for children with and without special needs to showcase their talent. Teams comprise up to 20 students aged 12-18 years, featuring at least 40 percent representation of children with disabilities.",
+      "key_points": [
+       "The festival National Finale is held on December 3, 2026, at the National School of Drama, New Delhi.",
+       "It coincides with the International Day of Persons with Disabilities.",
+       "Teams comprise students aged 12-18 years, with at least 40% children with disabilities.",
+       "Six regional winning teams participated in the National Finale."
+      ]
+     }
+    },
+    {
+     "id": "8205992959b8",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "science",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344747",
+     "text": {
+      "title": "IndiaAI Mission and National Cancer Grid Launch CATCH 2.0",
+      "one_liner": "IndiaAI Mission and National Cancer Grid launched CATCH 2.0 to accelerate AI-driven innovation in cancer care.",
+      "summary": "The IndiaAI Mission under MeitY, in collaboration with the National Cancer Grid and Koita Centre for Digital Oncology, launched the second edition of the Cancer AI & Technology Challenge (CATCH 2.0) on 1 December 2026 at Tata Memorial Hospital, Mumbai. The initiative offers pilot grants of up to ₹50 lakh per team and scale-up grants of up to ₹1 crore to develop interoperable AI solutions across the cancer care continuum.",
+      "key_points": [
+       "Launched on 1 December 2026 at the NCG Annual Meeting 2026 in Mumbai.",
+       "Selected teams receive grant support of up to ₹50 lakh, with potential scale-up grants up to ₹1 crore.",
+       "Supports solutions across Transformational National AI Use Cases and Priority Cancer Use Cases.",
+       "ICMR-NIRDH is supporting the evaluation design and scientific oversight."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the maximum grant support per team initially provided under CATCH 2.0?",
+       "options": [
+        "₹25 lakh",
+        "₹50 lakh",
+        "₹1 crore",
+        "₹2 crore"
+       ],
+       "answer": 1,
+       "explanation": "CATCH 2.0 provides grant support of up to ₹50 lakh per team in two milestone-based tranches of up to ₹25 lakh each."
+      },
+      {
+       "question": "Where was the CATCH 2.0 challenge launched?",
+       "options": [
+        "All India Institute of Medical Sciences, New Delhi",
+        "Tata Memorial Hospital, Mumbai",
+        "Indian Institute of Science, Bengaluru",
+        "SGPGI, Lucknow"
+       ],
+       "answer": 1,
+       "explanation": "CATCH 2.0 was launched on 1 December 2026 at the NCG Annual Meeting 2026 held at Tata Memorial Hospital, Mumbai."
+      }
+     ],
+     "mcq": {
+      "question": "What is the maximum grant support per team initially provided under CATCH 2.0?",
+      "options": [
+       "₹25 lakh",
+       "₹50 lakh",
+       "₹1 crore",
+       "₹2 crore"
+      ],
+      "answer": 1,
+      "explanation": "CATCH 2.0 provides grant support of up to ₹50 lakh per team in two milestone-based tranches of up to ₹25 lakh each."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "IndiaAI Mission and National Cancer Grid Launch CATCH 2.0",
+      "one_liner": "IndiaAI Mission and National Cancer Grid launched CATCH 2.0 to accelerate AI-driven innovation in cancer care.",
+      "summary": "The IndiaAI Mission under MeitY, in collaboration with the National Cancer Grid and Koita Centre for Digital Oncology, launched the second edition of the Cancer AI & Technology Challenge (CATCH 2.0) on 1 December 2026 at Tata Memorial Hospital, Mumbai. The initiative offers pilot grants of up to ₹50 lakh per team and scale-up grants of up to ₹1 crore to develop interoperable AI solutions across the cancer care continuum.",
+      "key_points": [
+       "Launched on 1 December 2026 at the NCG Annual Meeting 2026 in Mumbai.",
+       "Selected teams receive grant support of up to ₹50 lakh, with potential scale-up grants up to ₹1 crore.",
+       "Supports solutions across Transformational National AI Use Cases and Priority Cancer Use Cases.",
+       "ICMR-NIRDH is supporting the evaluation design and scientific oversight."
+      ]
+     }
+    },
+    {
+     "id": "55ede0b1036a",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "SSC",
+      "Railways",
+      "Bank",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344876",
+     "text": {
+      "title": "Ministry of MSME Bags Gold Medal at 45th IITF 2026",
+      "one_liner": "The Ministry of MSME won the Gold Medal amongst Ministries and Government Organisations at the 45th India International Trade Fair 2026.",
+      "summary": "The Ministry of Micro, Small and Medium Enterprises won the Gold Medal amongst Ministries and Government Organisations at the 45th India International Trade Fair (IITF) 2026 held at Bharat Mandapam, New Delhi, from 13th to 27th November 2026. Additionally, the Coir Board won the Gold Medal for Excellence in Display, and NSIC received the Special Appreciation Medal for its Empowering India Pavilion under the theme 'MSME- Vikas Bhi, Virasat Bhi.'",
+      "key_points": [
+       "Held at Bharat Mandapam, New Delhi, from 13th to 27th November 2026.",
+       "Theme for the MSME Pavilion was 'MSME- Vikas Bhi, Virasat Bhi.'",
+       "Coir Board won the Gold Medal for Excellence in Display in the Commodity Boards category.",
+       "NSIC received the Special Appreciation Medal for its Empowering India Pavilion."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was the theme of the MSME Pavilion at the 45th IITF 2026?",
+       "options": [
+        "Aatmanirbhar MSME",
+        "MSME- Vikas Bhi, Virasat Bhi",
+        "Vocal for Local MSME",
+        "Digital and Green MSME"
+       ],
+       "answer": 1,
+       "explanation": "The theme for the MSME Pavilion at IITF 2026 was 'MSME- Vikas Bhi, Virasat Bhi.'"
+      },
+      {
+       "question": "Which organization under the Ministry of MSME won the Gold Medal for Excellence in Display?",
+       "options": [
+        "Coir Board",
+        "KVIC",
+        "NSIC",
+        "NSSH"
+       ],
+       "answer": 0,
+       "explanation": "The Coir Board was awarded the Gold Medal for Excellence in Display in the Commodity Boards category."
+      }
+     ],
+     "mcq": {
+      "question": "What was the theme of the MSME Pavilion at the 45th IITF 2026?",
+      "options": [
+       "Aatmanirbhar MSME",
+       "MSME- Vikas Bhi, Virasat Bhi",
+       "Vocal for Local MSME",
+       "Digital and Green MSME"
+      ],
+      "answer": 1,
+      "explanation": "The theme for the MSME Pavilion at IITF 2026 was 'MSME- Vikas Bhi, Virasat Bhi.'"
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "Ministry of MSME Bags Gold Medal at 45th IITF 2026",
+      "one_liner": "The Ministry of MSME won the Gold Medal amongst Ministries and Government Organisations at the 45th India International Trade Fair 2026.",
+      "summary": "The Ministry of Micro, Small and Medium Enterprises won the Gold Medal amongst Ministries and Government Organisations at the 45th India International Trade Fair (IITF) 2026 held at Bharat Mandapam, New Delhi, from 13th to 27th November 2026. Additionally, the Coir Board won the Gold Medal for Excellence in Display, and NSIC received the Special Appreciation Medal for its Empowering India Pavilion under the theme 'MSME- Vikas Bhi, Virasat Bhi.'",
+      "key_points": [
+       "Held at Bharat Mandapam, New Delhi, from 13th to 27th November 2026.",
+       "Theme for the MSME Pavilion was 'MSME- Vikas Bhi, Virasat Bhi.'",
+       "Coir Board won the Gold Medal for Excellence in Display in the Commodity Boards category.",
+       "NSIC received the Special Appreciation Medal for its Empowering India Pavilion."
+      ]
+     }
+    },
+    {
+     "id": "4872ea84976d",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "WBCS",
+      "TPSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344928",
+     "text": {
+      "title": "Ministry of Panchayati Raj to launch PAI 3.0",
+      "one_liner": "The Ministry of Panchayati Raj will launch the Panchayat Advancement Index (PAI) 3.0 for FY 2025-26 on 4th December 2026.",
+      "summary": "The Ministry of Panchayati Raj is set to launch the Panchayat Advancement Index (PAI) 3.0 for FY 2025-26 on 4th December 2026 in New Delhi, following a two-day national workshop with States and UTs. PAI is the Ministry's flagship framework for measuring Gram Panchayat progress on the Localisation of Sustainable Development Goals, which recently won the Gold Award under the National Awards for e-Governance 2026.",
+      "key_points": [
+       "To be launched on 4th December 2026 in New Delhi.",
+       "Measures progress of Gram Panchayats on the Localisation of Sustainable Development Goals (LSDGs).",
+       "PAI framework previously won the Gold Award under the National Awards for e-Governance (NAeG) 2026.",
+       "Event includes the release of the Metadata Book on the Local Indicators Framework of PAI 3.0 for 2025-26."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which edition of the Panchayat Advancement Index (PAI) is scheduled for launch on 4th December 2026?",
+       "options": [
+        "PAI 1.0",
+        "PAI 2.0",
+        "PAI 3.0",
+        "PAI 4.0"
+       ],
+       "answer": 2,
+       "explanation": "The Ministry of Panchayati Raj will launch the Panchayat Advancement Index (PAI) 3.0 on 4th December 2026."
+      },
+      {
+       "question": "What does PAI measure the progress of?",
+       "options": [
+        "Urban Local Bodies",
+        "Gram Panchayats",
+        "Special Economic Zones",
+        "District Planning Committees"
+       ],
+       "answer": 1,
+       "explanation": "PAI is the flagship framework for measuring the progress of Gram Panchayats on the Localisation of Sustainable Development Goals."
+      }
+     ],
+     "mcq": {
+      "question": "Which edition of the Panchayat Advancement Index (PAI) is scheduled for launch on 4th December 2026?",
+      "options": [
+       "PAI 1.0",
+       "PAI 2.0",
+       "PAI 3.0",
+       "PAI 4.0"
+      ],
+      "answer": 2,
+      "explanation": "The Ministry of Panchayati Raj will launch the Panchayat Advancement Index (PAI) 3.0 on 4th December 2026."
+     },
+     "gk": [
+      "Headquarters of Ministry of Panchayati Raj: New Delhi",
+      "Headquarters of National Informatics Centre: New Delhi",
+      "National Informatics Centre was established in 1976"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Ministry of Panchayati Raj to launch PAI 3.0",
+      "one_liner": "The Ministry of Panchayati Raj will launch the Panchayat Advancement Index (PAI) 3.0 for FY 2025-26 on 4th December 2026.",
+      "summary": "The Ministry of Panchayati Raj is set to launch the Panchayat Advancement Index (PAI) 3.0 for FY 2025-26 on 4th December 2026 in New Delhi, following a two-day national workshop with States and UTs. PAI is the Ministry's flagship framework for measuring Gram Panchayat progress on the Localisation of Sustainable Development Goals, which recently won the Gold Award under the National Awards for e-Governance 2026.",
+      "key_points": [
+       "To be launched on 4th December 2026 in New Delhi.",
+       "Measures progress of Gram Panchayats on the Localisation of Sustainable Development Goals (LSDGs).",
+       "PAI framework previously won the Gold Award under the National Awards for e-Governance (NAeG) 2026.",
+       "Event includes the release of the Metadata Book on the Local Indicators Framework of PAI 3.0 for 2025-26."
+      ]
+     }
+    },
+    {
+     "id": "0d346d9885b2",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Bank",
+      "MPSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344945",
+     "text": {
+      "title": "AI-Powered Samajik Sahayak Chatbot Launched for Welfare Schemes",
+      "one_liner": "The Ministry of Social Justice and Empowerment introduced ‘Samajik Sahayak’, an AI-powered chatbot to simplify access to social welfare schemes.",
+      "summary": "The Ministry of Social Justice and Empowerment launched ‘Samajik Sahayak’, an AI-powered chatbot integrated into its SAMAVESH platform. Developed through an MoU with the Digital India BHASHINI Division under MeitY, the chatbot helps citizens obtain welfare scheme information, eligibility details, and document summaries in 22 Indian languages to eliminate language barriers in digital governance.",
+      "key_points": [
+       "Introduced under the unified digital platform SAMAVESH.",
+       "Integrated with BHASHINI to support 22 Indian languages.",
+       "Aims to bridge linguistic barriers in accessing social welfare schemes and eligibility details.",
+       "Collaborating body is the Digital India BHASHINI Division under Digital India Corporation and MeitY."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the name of the AI-powered chatbot introduced by the Ministry of Social Justice and Empowerment?",
+       "options": [
+        "Samajik Sahayak",
+        "Vikas Mitra",
+        "Seva Sahyog",
+        "Kalyan AI"
+       ],
+       "answer": 0,
+       "explanation": "'Samajik Sahayak' is the AI-enabled chatbot introduced under the SAMAVESH platform."
+      },
+      {
+       "question": "How many Indian languages does the Samajik Sahayak chatbot support through BHASHINI integration?",
+       "options": [
+        "10 Indian languages",
+        "15 Indian languages",
+        "22 Indian languages",
+        "28 Indian languages"
+       ],
+       "answer": 2,
+       "explanation": "The chatbot assists citizens in obtaining scheme information in 22 Indian languages through integration with BHASHINI."
+      }
+     ],
+     "mcq": {
+      "question": "What is the name of the AI-powered chatbot introduced by the Ministry of Social Justice and Empowerment?",
+      "options": [
+       "Samajik Sahayak",
+       "Vikas Mitra",
+       "Seva Sahyog",
+       "Kalyan AI"
+      ],
+      "answer": 0,
+      "explanation": "'Samajik Sahayak' is the AI-enabled chatbot introduced under the SAMAVESH platform."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "AI-Powered Samajik Sahayak Chatbot Launched for Welfare Schemes",
+      "one_liner": "The Ministry of Social Justice and Empowerment introduced ‘Samajik Sahayak’, an AI-powered chatbot to simplify access to social welfare schemes.",
+      "summary": "The Ministry of Social Justice and Empowerment launched ‘Samajik Sahayak’, an AI-powered chatbot integrated into its SAMAVESH platform. Developed through an MoU with the Digital India BHASHINI Division under MeitY, the chatbot helps citizens obtain welfare scheme information, eligibility details, and document summaries in 22 Indian languages to eliminate language barriers in digital governance.",
+      "key_points": [
+       "Introduced under the unified digital platform SAMAVESH.",
+       "Integrated with BHASHINI to support 22 Indian languages.",
+       "Aims to bridge linguistic barriers in accessing social welfare schemes and eligibility details.",
+       "Collaborating body is the Digital India BHASHINI Division under Digital India Corporation and MeitY."
+      ]
+     }
+    },
+    {
+     "id": "61b924f5a589",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "culture",
+     "region": "tamil_nadu",
+     "state": "Tamil Nadu",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "WBCS",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344890",
+     "text": {
+      "title": "Tamil Nadu: First Toda Embroidery Cluster Inaugurated in Nilgiris",
+      "one_liner": "The Ministry of Tribal Affairs inaugurated the first Toda Embroidery Cluster in Nilgiris, Tamil Nadu, under a comprehensive development project.",
+      "summary": "The Ministry of Tribal Affairs inaugurated the first Toda Embroidery Cluster in the Nilgiris, Tamil Nadu on 2 December 2026. The project aims to preserve the heritage craft of the Toda community, a Particularly Vulnerable Tribal Group, while enhancing artisanal livelihoods. The Ministry sanctioned ₹1.12 crore for the initiative, which includes a Stitching Training-cum-Production Centre, a Business Development Centre, and a brand identity named Puhoor-Threads of Toda.",
+      "key_points": [
+       "Inaugurated on 2 December 2026 by Smt. Ranjana Chopra, Secretary, Ministry of Tribal Affairs.",
+       "Located in the Nilgiris, Tamil Nadu, for the Toda community, a Particularly Vulnerable Tribal Group.",
+       "The project has been sanctioned ₹1.12 crore for infrastructure, artisan training, and brand promotion.",
+       "A dedicated brand identity named Puhoor-Threads of Toda was launched for the embroidery products."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the first Toda Embroidery Cluster inaugurated?",
+       "options": [
+        "Wayanad, Kerala",
+        "The Nilgiris, Tamil Nadu",
+        "Mysuru, Karnataka",
+        "Madurai, Tamil Nadu"
+       ],
+       "answer": 1,
+       "explanation": "The first Toda Embroidery Cluster was inaugurated in the Nilgiris district of Tamil Nadu."
+      },
+      {
+       "question": "What is the name of the dedicated brand launched for the Toda embroidery products?",
+       "options": [
+        "Puhoor-Threads of Toda",
+        "Nilgiri Weaves",
+        "Toda Heritage Stitches",
+        "Pugazh Art"
+       ],
+       "answer": 0,
+       "explanation": "Puhoor-Threads of Toda was launched as the dedicated brand identity for Toda embroidery products."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the first Toda Embroidery Cluster inaugurated?",
+      "options": [
+       "Wayanad, Kerala",
+       "The Nilgiris, Tamil Nadu",
+       "Mysuru, Karnataka",
+       "Madurai, Tamil Nadu"
+      ],
+      "answer": 1,
+      "explanation": "The first Toda Embroidery Cluster was inaugurated in the Nilgiris district of Tamil Nadu."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "Tamil Nadu: First Toda Embroidery Cluster Inaugurated in Nilgiris",
+      "one_liner": "The Ministry of Tribal Affairs inaugurated the first Toda Embroidery Cluster in Nilgiris, Tamil Nadu, under a comprehensive development project.",
+      "summary": "The Ministry of Tribal Affairs inaugurated the first Toda Embroidery Cluster in the Nilgiris, Tamil Nadu on 2 December 2026. The project aims to preserve the heritage craft of the Toda community, a Particularly Vulnerable Tribal Group, while enhancing artisanal livelihoods. The Ministry sanctioned ₹1.12 crore for the initiative, which includes a Stitching Training-cum-Production Centre, a Business Development Centre, and a brand identity named Puhoor-Threads of Toda.",
+      "key_points": [
+       "Inaugurated on 2 December 2026 by Smt. Ranjana Chopra, Secretary, Ministry of Tribal Affairs.",
+       "Located in the Nilgiris, Tamil Nadu, for the Toda community, a Particularly Vulnerable Tribal Group.",
+       "The project has been sanctioned ₹1.12 crore for infrastructure, artisan training, and brand promotion.",
+       "A dedicated brand identity named Puhoor-Threads of Toda was launched for the embroidery products."
+      ]
+     }
+    },
+    {
+     "id": "df1c4312407b",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "reports_indices",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344823",
+     "text": {
+      "title": "NITI Aayog and WFP Release Compendium on Food Security",
+      "one_liner": "NITI Aayog and the UN World Food Programme released a compendium marking 10 years of the National Food Security Act, 2013.",
+      "summary": "NITI Aayog, in collaboration with the United Nations World Food Programme (WFP), released a compendium of essays titled Fighting Hunger and Malnutrition: The India Story. The publication marks 10 years of the National Food Security Act (NFSA) of 2013, which was fully implemented in 2016. It documents India's progress in food security, nutrition outcomes, poverty reduction, and social protection systems reaching over 100 crore beneficiaries through schemes like TPDS and Poshan 2.0.",
+      "key_points": [
+       "Released by NITI Aayog in collaboration with the United Nations World Food Programme (WFP).",
+       "Titled Fighting Hunger and Malnutrition: The India Story, marking 10 years of NFSA 2013.",
+       "Highlights social protection systems reaching over 100 crore beneficiaries across India.",
+       "Launched by Dr. Ashok Kumar Lahiri, Vice Chairman, NITI Aayog."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which organization collaborated with NITI Aayog to release the compendium Fighting Hunger and Malnutrition: The India Story?",
+       "options": [
+        "World Health Organization",
+        "United Nations World Food Programme",
+        "Food and Agriculture Organization",
+        "UNICEF"
+       ],
+       "answer": 1,
+       "explanation": "NITI Aayog released the compendium in collaboration with the United Nations World Food Programme (WFP)."
+      },
+      {
+       "question": "The released compendium marks 10 years of which landmark legislation in India?",
+       "options": [
+        "National Food Security Act, 2013",
+        "Right to Education Act, 2009",
+        "National Rural Employment Guarantee Act, 2005",
+        "Food Safety and Standards Act, 2006"
+       ],
+       "answer": 0,
+       "explanation": "The compendium marks 10 years of the National Food Security Act (NFSA), 2013."
+      }
+     ],
+     "mcq": {
+      "question": "Which organization collaborated with NITI Aayog to release the compendium Fighting Hunger and Malnutrition: The India Story?",
+      "options": [
+       "World Health Organization",
+       "United Nations World Food Programme",
+       "Food and Agriculture Organization",
+       "UNICEF"
+      ],
+      "answer": 1,
+      "explanation": "NITI Aayog released the compendium in collaboration with the United Nations World Food Programme (WFP)."
+     },
+     "gk": [
+      "Headquarters of Niti Aayog: New Delhi",
+      "Niti Aayog was established in 2015",
+      "Headquarters of World Food Programme: Rome",
+      "World Food Programme was established in 1961"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "NITI Aayog and WFP Release Compendium on Food Security",
+      "one_liner": "NITI Aayog and the UN World Food Programme released a compendium marking 10 years of the National Food Security Act, 2013.",
+      "summary": "NITI Aayog, in collaboration with the United Nations World Food Programme (WFP), released a compendium of essays titled Fighting Hunger and Malnutrition: The India Story. The publication marks 10 years of the National Food Security Act (NFSA) of 2013, which was fully implemented in 2016. It documents India's progress in food security, nutrition outcomes, poverty reduction, and social protection systems reaching over 100 crore beneficiaries through schemes like TPDS and Poshan 2.0.",
+      "key_points": [
+       "Released by NITI Aayog in collaboration with the United Nations World Food Programme (WFP).",
+       "Titled Fighting Hunger and Malnutrition: The India Story, marking 10 years of NFSA 2013.",
+       "Highlights social protection systems reaching over 100 crore beneficiaries across India.",
+       "Launched by Dr. Ashok Kumar Lahiri, Vice Chairman, NITI Aayog."
+      ]
+     }
+    },
+    {
+     "id": "1ca4ceab56d0",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "reports_indices",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC",
+      "WBCS"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344817",
+     "text": {
+      "title": "India Enters High Human Development Category in UNDP Report",
+      "one_liner": "India entered the high human development category for the first time with an HDI value of 0.700 in UNDP's Human Development Report 2026.",
+      "summary": "According to the United Nations Development Programme's Human Development Report 2026, India entered the high human development category for the first time with an HDI value of 0.700 for 2025. India's HDI has increased by 60.6% since 1990. Improvements were noted across dimensions like life expectancy at birth reaching 72.5 years in 2025, expected years of schooling reaching 13 years, and gross national income per capita rising to $10,332.",
+      "key_points": [
+       "India's Human Development Index (HDI) value for 2025 is 0.700, placing it in the high human development category.",
+       "Human Development Report 2026 was released by the United Nations Development Programme (UNDP) on 1 December 2026.",
+       "Life expectancy at birth in India rose to 72.5 years in 2025 from 69.3 years in 2015.",
+       "Gross national income per capita increased from $6,419 in 2015 to $10,332 in 2025."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is India's Human Development Index (HDI) value for 2025 as per the UNDP Human Development Report 2026?",
+       "options": [
+        "0.652",
+        "0.700",
+        "0.799",
+        "0.589"
+       ],
+       "answer": 1,
+       "explanation": "India achieved an HDI value of 0.700 for 2025, entering the high human development category for the first time."
+      },
+      {
+       "question": "What was India's life expectancy at birth in 2025 according to the UNDP report?",
+       "options": [
+        "69.3 years",
+        "70.1 years",
+        "72.5 years",
+        "75.0 years"
+       ],
+       "answer": 2,
+       "explanation": "Life expectancy at birth in India rose to 72.5 years in 2025."
+      }
+     ],
+     "mcq": {
+      "question": "What is India's Human Development Index (HDI) value for 2025 as per the UNDP Human Development Report 2026?",
+      "options": [
+       "0.652",
+       "0.700",
+       "0.799",
+       "0.589"
+      ],
+      "answer": 1,
+      "explanation": "India achieved an HDI value of 0.700 for 2025, entering the high human development category for the first time."
+     },
+     "gk": [
+      "Headquarters of United Nations Development Programme: New York City",
+      "United Nations Development Programme was established in 1965"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "India Enters High Human Development Category in UNDP Report",
+      "one_liner": "India entered the high human development category for the first time with an HDI value of 0.700 in UNDP's Human Development Report 2026.",
+      "summary": "According to the United Nations Development Programme's Human Development Report 2026, India entered the high human development category for the first time with an HDI value of 0.700 for 2025. India's HDI has increased by 60.6% since 1990. Improvements were noted across dimensions like life expectancy at birth reaching 72.5 years in 2025, expected years of schooling reaching 13 years, and gross national income per capita rising to $10,332.",
+      "key_points": [
+       "India's Human Development Index (HDI) value for 2025 is 0.700, placing it in the high human development category.",
+       "Human Development Report 2026 was released by the United Nations Development Programme (UNDP) on 1 December 2026.",
+       "Life expectancy at birth in India rose to 72.5 years in 2025 from 69.3 years in 2015.",
+       "Gross national income per capita increased from $6,419 in 2015 to $10,332 in 2025."
+      ]
+     }
+    },
+    {
+     "id": "33a6ce26fe23",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "economy",
+     "region": "telangana",
+     "state": "Telangana",
+     "tags": [
+      "Bank",
+      "SSC",
+      "Railways",
+      "Police Bharti",
+      "State PSC"
+     ],
+     "source_name": "PIB Hyderabad",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344844",
+     "text": {
+      "title": "Telangana: Madras Fertilizers Selected Under NIPU-2026 Urea Project",
+      "one_liner": "Madras Fertilizers Limited was selected under NIPU-2026 with a proposed brownfield urea capacity of 12.7 LMTPA.",
+      "summary": "A Kisan Sangoshthi under PM-PRANAM was organized in Suryapet District, Telangana, where it was announced that Madras Fertilizers Limited (MFL) has been selected under NIPU-2026 with a proposed brownfield urea capacity of 12.7 LMTPA. This project is one of six new brownfield urea units approved nationally to boost domestic fertilizer production, reduce import dependence, and ensure stable urea supply to South India.",
+      "key_points": [
+       "Madras Fertilizers Limited (MFL) selected under NIPU-2026 with a capacity of 12.7 LMTPA.",
+       "Six new brownfield urea units have been approved nationwide under NIPU-2026.",
+       "A Kisan Sangoshthi under PM-PRANAM-2026 was organized in Kodad, Suryapet District, Telangana.",
+       "Event organized jointly by Madras Fertilizers Limited and the Department of Agriculture, Telangana."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the proposed capacity of the Madras Fertilizers Limited urea project selected under NIPU-2026?",
+       "options": [
+        "10.5 LMTPA",
+        "12.7 LMTPA",
+        "15.0 LMTPA",
+        "8.5 LMTPA"
+       ],
+       "answer": 1,
+       "explanation": "Madras Fertilizers Limited was selected under NIPU-2026 with a proposed capacity of 12.7 LMTPA."
+      },
+      {
+       "question": "In which district of Telangana was the Kisan Sangoshthi under PM-PRANAM-2026 organized?",
+       "options": [
+        "Suryapet",
+        "Warangal",
+        "Rangareddy",
+        "Nalgonda"
+       ],
+       "answer": 0,
+       "explanation": "The Kisan Sangoshthi was organized in Kodad Mandal, Suryapet District, Telangana."
+      }
+     ],
+     "mcq": {
+      "question": "What is the proposed capacity of the Madras Fertilizers Limited urea project selected under NIPU-2026?",
+      "options": [
+       "10.5 LMTPA",
+       "12.7 LMTPA",
+       "15.0 LMTPA",
+       "8.5 LMTPA"
+      ],
+      "answer": 1,
+      "explanation": "Madras Fertilizers Limited was selected under NIPU-2026 with a proposed capacity of 12.7 LMTPA."
+     },
+     "gk": [
+      "Headquarters of Madras Fertilizers: Chennai",
+      "Capital of Telangana: Hyderabad"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Telangana: Madras Fertilizers Selected Under NIPU-2026 Urea Project",
+      "one_liner": "Madras Fertilizers Limited was selected under NIPU-2026 with a proposed brownfield urea capacity of 12.7 LMTPA.",
+      "summary": "A Kisan Sangoshthi under PM-PRANAM was organized in Suryapet District, Telangana, where it was announced that Madras Fertilizers Limited (MFL) has been selected under NIPU-2026 with a proposed brownfield urea capacity of 12.7 LMTPA. This project is one of six new brownfield urea units approved nationally to boost domestic fertilizer production, reduce import dependence, and ensure stable urea supply to South India.",
+      "key_points": [
+       "Madras Fertilizers Limited (MFL) selected under NIPU-2026 with a capacity of 12.7 LMTPA.",
+       "Six new brownfield urea units have been approved nationwide under NIPU-2026.",
+       "A Kisan Sangoshthi under PM-PRANAM-2026 was organized in Kodad, Suryapet District, Telangana.",
+       "Event organized jointly by Madras Fertilizers Limited and the Department of Agriculture, Telangana."
+      ]
+     }
+    },
+    {
+     "id": "57e283d814c9",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "economy",
+     "region": "tamil_nadu",
+     "state": "Tamil Nadu",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Chennai",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344687",
+     "text": {
+      "title": "Chennai Port Signs Tripartite Agreement for Logistics Data Bank Services",
+      "one_liner": "Chennai Port Authority signed a tripartite agreement valid until September 30, 2027, to extend RFID-enabled Logistics Data Bank services.",
+      "summary": "Chennai Port Authority has signed a tripartite agreement with Chennai International Terminals Private Limited, Chennai Container Terminal Private Limited, and NICDC Logistics Data Services Limited. Valid until September 30, 2027, the agreement aims to enhance transparency and predictability in container tracking. Terminal operators will share gate and rail siding movement data hourly. Operating via RFID technology, the Logistics Data Bank platform reduces logistics costs and supports real-time monitoring across India's maritime trade network.",
+      "key_points": [
+       "Tripartite agreement signed between Chennai Port Authority, CITPL, CCTPL, and NLDSL.",
+       "Agreement remains valid until September 30, 2027.",
+       "Container movement data will be shared on an hourly basis for tracking accuracy.",
+       "Logistics Data Bank system utilizes RFID technology for near real-time container tracking."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Until which date is the tripartite agreement for Logistics Data Bank services signed by Chennai Port Authority valid?",
+       "options": [
+        "March 31, 2026",
+        "September 30, 2027",
+        "December 31, 2027",
+        "September 30, 2028"
+       ],
+       "answer": 1,
+       "explanation": "The tripartite agreement signed by the Chennai Port Authority for Logistics Data Bank services is valid until September 30, 2027."
+      },
+      {
+       "question": "How frequently will container movement data from terminal gates be shared with NLDSL under the extended framework?",
+       "options": [
+        "Every 15 minutes",
+        "On a daily basis",
+        "On an hourly basis",
+        "Every 6 hours"
+       ],
+       "answer": 2,
+       "explanation": "Under the coordination mechanism, container movement data from terminal gates and rail sidings will be shared with NLDSL on an hourly basis."
+      }
+     ],
+     "mcq": {
+      "question": "Until which date is the tripartite agreement for Logistics Data Bank services signed by Chennai Port Authority valid?",
+      "options": [
+       "March 31, 2026",
+       "September 30, 2027",
+       "December 31, 2027",
+       "September 30, 2028"
+      ],
+      "answer": 1,
+      "explanation": "The tripartite agreement signed by the Chennai Port Authority for Logistics Data Bank services is valid until September 30, 2027."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "Chennai Port Signs Tripartite Agreement for Logistics Data Bank Services",
+      "one_liner": "Chennai Port Authority signed a tripartite agreement valid until September 30, 2027, to extend RFID-enabled Logistics Data Bank services.",
+      "summary": "Chennai Port Authority has signed a tripartite agreement with Chennai International Terminals Private Limited, Chennai Container Terminal Private Limited, and NICDC Logistics Data Services Limited. Valid until September 30, 2027, the agreement aims to enhance transparency and predictability in container tracking. Terminal operators will share gate and rail siding movement data hourly. Operating via RFID technology, the Logistics Data Bank platform reduces logistics costs and supports real-time monitoring across India's maritime trade network.",
+      "key_points": [
+       "Tripartite agreement signed between Chennai Port Authority, CITPL, CCTPL, and NLDSL.",
+       "Agreement remains valid until September 30, 2027.",
+       "Container movement data will be shared on an hourly basis for tracking accuracy.",
+       "Logistics Data Bank system utilizes RFID technology for near real-time container tracking."
+      ]
+     }
+    },
+    {
+     "id": "d61557dcf118",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "national",
+     "region": "karnataka",
+     "state": "Karnataka",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Railways",
+      "State PSC"
+     ],
+     "source_name": "PIB Bengaluru",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344956",
+     "text": {
+      "title": "BEML Begins Prototype Train Manufacturing for Chennai Metro Phase II",
+      "one_liner": "BEML Limited has commenced manufacturing prototype driverless metro trains for Chennai Metro Phase II at its Bengaluru Rail Complex.",
+      "summary": "BEML Limited has commenced the manufacturing of prototype driverless metro trains for Chennai Metro Phase II at its Bengaluru Rail Complex. Under Package ARE02A, the project involves producing 70 trains consisting of 210 Standard Gauge metro cars designed for Unattended Train Operation at Grade of Automation 4 level. These trains will run on three main corridors spanning the 118.9-kilometer metro expansion in Chennai, bolstering indigenous manufacturing under the Make in India initiative.",
+      "key_points": [
+       "Manufacturing of prototype trains for Chennai Metro Phase II commenced at BEML's Bengaluru Rail Complex.",
+       "Project Package ARE02A includes 70 driverless trains (total 210 Standard Gauge metro cars).",
+       "Trains are designed for Unattended Train Operation (UTO - GoA4).",
+       "Chennai Metro Phase II covers an overall network expansion of 118.9 kilometers."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "At which facility has BEML Limited commenced prototype train manufacturing for Chennai Metro Phase II?",
+       "options": [
+        "Chennai Works Complex",
+        "Bengaluru Rail Complex",
+        "Hyderabad Manufacturing Depot",
+        "Kolkata Coach Factory"
+       ],
+       "answer": 1,
+       "explanation": "BEML Limited commenced prototype train manufacturing for Package ARE02A at its Bengaluru Rail Complex."
+      },
+      {
+       "question": "How many total Standard Gauge metro cars will BEML manufacture under the contract for Chennai Metro Phase II?",
+       "options": [
+        "140 cars",
+        "180 cars",
+        "210 cars",
+        "250 cars"
+       ],
+       "answer": 2,
+       "explanation": "The contract involves the manufacturing of 70 trains comprising 210 Standard Gauge metro cars."
+      }
+     ],
+     "mcq": {
+      "question": "At which facility has BEML Limited commenced prototype train manufacturing for Chennai Metro Phase II?",
+      "options": [
+       "Chennai Works Complex",
+       "Bengaluru Rail Complex",
+       "Hyderabad Manufacturing Depot",
+       "Kolkata Coach Factory"
+      ],
+      "answer": 1,
+      "explanation": "BEML Limited commenced prototype train manufacturing for Package ARE02A at its Bengaluru Rail Complex."
+     },
+     "gk": [
+      "Headquarters of BEML Limited: Bengaluru",
+      "BEML Limited was established in 1964",
+      "Headquarters of Chennai Metro Rail Limited: Chennai",
+      "Ministry of Defence was established in 1776"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "BEML Begins Prototype Train Manufacturing for Chennai Metro Phase II",
+      "one_liner": "BEML Limited has commenced manufacturing prototype driverless metro trains for Chennai Metro Phase II at its Bengaluru Rail Complex.",
+      "summary": "BEML Limited has commenced the manufacturing of prototype driverless metro trains for Chennai Metro Phase II at its Bengaluru Rail Complex. Under Package ARE02A, the project involves producing 70 trains consisting of 210 Standard Gauge metro cars designed for Unattended Train Operation at Grade of Automation 4 level. These trains will run on three main corridors spanning the 118.9-kilometer metro expansion in Chennai, bolstering indigenous manufacturing under the Make in India initiative.",
+      "key_points": [
+       "Manufacturing of prototype trains for Chennai Metro Phase II commenced at BEML's Bengaluru Rail Complex.",
+       "Project Package ARE02A includes 70 driverless trains (total 210 Standard Gauge metro cars).",
+       "Trains are designed for Unattended Train Operation (UTO - GoA4).",
+       "Chennai Metro Phase II covers an overall network expansion of 118.9 kilometers."
+      ]
+     }
+    },
+    {
+     "id": "e1750b63198d",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "economy",
+     "region": "manipur",
+     "state": "Manipur",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Imphal",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344796",
+     "text": {
+      "title": "Manipur Holds Workshop on Leveraging Free Trade Agreements for Exports",
+      "one_liner": "Manipur Chief Minister Yumnam Khemchand Singh inaugurated a state-level outreach workshop in Imphal on leveraging Free Trade Agreements to boost exports.",
+      "summary": "The Department of Trade, Commerce and Industry of Manipur, alongside the Department of Commerce and DGFT regional offices, organised a one-day workshop on Free Trade Agreements in Imphal. Knowledge partner ITPO supported the event, which was inaugurated by Chief Minister Yumnam Khemchand Singh. Discussions focused on enhancing export preparedness, institutional quality certification, and developing district export hubs. Participants were also given a demonstration of the Trade Connect e-Platform to streamline digital trade resources.",
+      "key_points": [
+       "State-level workshop on 'Leveraging Free Trade Agreements (FTAs)' held at City Convention Centre, Imphal.",
+       "Inaugurated by Chief Minister of Manipur, Yumnam Khemchand Singh.",
+       "India Trade Promotion Organisation (ITPO) acted as the Knowledge Partner.",
+       "Demonstration of the Trade Connect e-Platform was conducted for trade facilitation."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which organisation acted as the Knowledge Partner for the state-level FTA workshop held in Imphal, Manipur?",
+       "options": [
+        "Federation of Indian Export Organisations",
+        "India Trade Promotion Organisation",
+        "APEDA",
+        "Export Promotion Council for Handicrafts"
+       ],
+       "answer": 1,
+       "explanation": "The India Trade Promotion Organisation (ITPO) was the Knowledge Partner for the workshop on Free Trade Agreements in Imphal."
+      },
+      {
+       "question": "Which digital portal was demonstrated during the workshop in Manipur to assist exporters with trade resources?",
+       "options": [
+        "Trade Connect e-Platform",
+        "Export India Portal",
+        "DGFT Trade Facilitation Hub",
+        "MSME Export Portal"
+       ],
+       "answer": 0,
+       "explanation": "A demonstration of the Trade Connect e-Platform was conducted to familiarise participants with digital export services."
+      }
+     ],
+     "mcq": {
+      "question": "Which organisation acted as the Knowledge Partner for the state-level FTA workshop held in Imphal, Manipur?",
+      "options": [
+       "Federation of Indian Export Organisations",
+       "India Trade Promotion Organisation",
+       "APEDA",
+       "Export Promotion Council for Handicrafts"
+      ],
+      "answer": 1,
+      "explanation": "The India Trade Promotion Organisation (ITPO) was the Knowledge Partner for the workshop on Free Trade Agreements in Imphal."
+     },
+     "gk": [
+      "Capital of Manipur: Imphal"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Manipur Holds Workshop on Leveraging Free Trade Agreements for Exports",
+      "one_liner": "Manipur Chief Minister Yumnam Khemchand Singh inaugurated a state-level outreach workshop in Imphal on leveraging Free Trade Agreements to boost exports.",
+      "summary": "The Department of Trade, Commerce and Industry of Manipur, alongside the Department of Commerce and DGFT regional offices, organised a one-day workshop on Free Trade Agreements in Imphal. Knowledge partner ITPO supported the event, which was inaugurated by Chief Minister Yumnam Khemchand Singh. Discussions focused on enhancing export preparedness, institutional quality certification, and developing district export hubs. Participants were also given a demonstration of the Trade Connect e-Platform to streamline digital trade resources.",
+      "key_points": [
+       "State-level workshop on 'Leveraging Free Trade Agreements (FTAs)' held at City Convention Centre, Imphal.",
+       "Inaugurated by Chief Minister of Manipur, Yumnam Khemchand Singh.",
+       "India Trade Promotion Organisation (ITPO) acted as the Knowledge Partner.",
+       "Demonstration of the Trade Connect e-Platform was conducted for trade facilitation."
+      ]
+     }
+    },
+    {
+     "id": "677cd1e67391",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "national",
+     "region": "sikkim",
+     "state": "Sikkim",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Gangtok",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344809",
+     "text": {
+      "title": "ICRI Organises 34th Annual Research Council Meeting on Large Cardamom",
+      "one_liner": "The Indian Cardamom Research Institute (ICRI) hosted its 34th Annual Research Council Meeting in Gangtok to review large cardamom research.",
+      "summary": "The Indian Cardamom Research Institute, the research wing of the Spices Board under the Ministry of Commerce and Industry, conducted its 34th Annual Research Council Meeting in Gangtok. The meeting brought together scientists, administrators, and experts to review research progress on large cardamom. Deliberations focused on climate-resilient farming techniques, addressing El Niño impacts, habitat suitability mapping, and improving price stability to support livelihoods across Sikkim and North-Eastern states.",
+      "key_points": [
+       "34th Annual Research Council Meeting on Large Cardamom held by ICRI in Gangtok.",
+       "ICRI operates as the research division of the Spices Board under the Ministry of Commerce and Industry.",
+       "Emphasised climate-resilient technologies and mitigation strategies against El Niño impacts.",
+       "Highlighted positive livelihood impacts of large cardamom in Anjaw district of Arunachal Pradesh."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the 34th Annual Research Council Meeting on Large Cardamom organised by ICRI held?",
+       "options": [
+        "Kochi",
+        "Gangtok",
+        "Itanagar",
+        "Guwahati"
+       ],
+       "answer": 1,
+       "explanation": "The 34th Annual Research Council Meeting on Large Cardamom was held in Gangtok."
+      },
+      {
+       "question": "The Indian Cardamom Research Institute (ICRI) serves as the research division of which statutory body?",
+       "options": [
+        "Tea Board of India",
+        "Spices Board",
+        "Coffee Board",
+        "Rubber Board"
+       ],
+       "answer": 1,
+       "explanation": "ICRI is the Research Division of the Spices Board under the Ministry of Commerce and Industry."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the 34th Annual Research Council Meeting on Large Cardamom organised by ICRI held?",
+      "options": [
+       "Kochi",
+       "Gangtok",
+       "Itanagar",
+       "Guwahati"
+      ],
+      "answer": 1,
+      "explanation": "The 34th Annual Research Council Meeting on Large Cardamom was held in Gangtok."
+     },
+     "gk": [],
+     "importance": 6,
+     "en": {
+      "title": "ICRI Organises 34th Annual Research Council Meeting on Large Cardamom",
+      "one_liner": "The Indian Cardamom Research Institute (ICRI) hosted its 34th Annual Research Council Meeting in Gangtok to review large cardamom research.",
+      "summary": "The Indian Cardamom Research Institute, the research wing of the Spices Board under the Ministry of Commerce and Industry, conducted its 34th Annual Research Council Meeting in Gangtok. The meeting brought together scientists, administrators, and experts to review research progress on large cardamom. Deliberations focused on climate-resilient farming techniques, addressing El Niño impacts, habitat suitability mapping, and improving price stability to support livelihoods across Sikkim and North-Eastern states.",
+      "key_points": [
+       "34th Annual Research Council Meeting on Large Cardamom held by ICRI in Gangtok.",
+       "ICRI operates as the research division of the Spices Board under the Ministry of Commerce and Industry.",
+       "Emphasised climate-resilient technologies and mitigation strategies against El Niño impacts.",
+       "Highlighted positive livelihood impacts of large cardamom in Anjaw district of Arunachal Pradesh."
+      ]
+     }
+    },
+    {
+     "id": "2b44b0e15c5e",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "science",
+     "region": "chhattisgarh",
+     "state": "Chhattisgarh",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Raipur",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344864",
+     "text": {
+      "title": "IIT Bhilai Study on Dark Matter and Supermassive Black Holes",
+      "one_liner": "A new IIT Bhilai study reveals that dark matter's gravitational influence drove the rapid growth of supermassive black holes in the early Universe.",
+      "summary": "Astrophysicists at IIT Bhilai have published a study in The Astrophysical Journal showing that dark matter haloes play a crucial role in the early growth of supermassive black holes. By exerting gravitational pull, dark matter helps accumulate gas within galaxies, which feeds central black holes. The findings also provide a potential framework for understanding the 'Little Red Dots' observed by NASA's James Webb Space Telescope.",
+      "key_points": [
+       "Conducted by Dr. Mahavir Sharma and PhD scholar Ritik Sharma at IIT Bhilai.",
+       "Accepted for publication in The Astrophysical Journal.",
+       "Suggests dark matter acts as an early growth facilitator and later-stage indirect regulator.",
+       "Offers insights into 'Little Red Dots' detected by the James Webb Space Telescope."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which institution conducted the recent study on dark matter and supermassive black holes?",
+       "options": [
+        "IIT Bombay",
+        "IIT Bhilai",
+        "IIT Delhi",
+        "IIT Madras"
+       ],
+       "answer": 1,
+       "explanation": "Astrophysicists at Indian Institute of Technology (IIT) Bhilai conducted the study published in The Astrophysical Journal."
+      },
+      {
+       "question": "What is the primary role of dark matter in black hole growth according to the study?",
+       "options": [
+        "It directly feeds the black holes.",
+        "It emits radiation to heat the gas.",
+        "Its gravitational pull accumulates gas for accretion.",
+        "It prevents galaxies from forming."
+       ],
+       "answer": 2,
+       "explanation": "Dark matter's gravitational pull helps attract and accumulate gas within galaxies, which becomes available for accretion by central black holes."
+      }
+     ],
+     "mcq": {
+      "question": "Which institution conducted the recent study on dark matter and supermassive black holes?",
+      "options": [
+       "IIT Bombay",
+       "IIT Bhilai",
+       "IIT Delhi",
+       "IIT Madras"
+      ],
+      "answer": 1,
+      "explanation": "Astrophysicists at Indian Institute of Technology (IIT) Bhilai conducted the study published in The Astrophysical Journal."
+     },
+     "gk": [
+      "Headquarters of National Aeronautics and Space Administration: Washington, D.C.",
+      "National Aeronautics and Space Administration was established in 1958"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "IIT Bhilai Study on Dark Matter and Supermassive Black Holes",
+      "one_liner": "A new IIT Bhilai study reveals that dark matter's gravitational influence drove the rapid growth of supermassive black holes in the early Universe.",
+      "summary": "Astrophysicists at IIT Bhilai have published a study in The Astrophysical Journal showing that dark matter haloes play a crucial role in the early growth of supermassive black holes. By exerting gravitational pull, dark matter helps accumulate gas within galaxies, which feeds central black holes. The findings also provide a potential framework for understanding the 'Little Red Dots' observed by NASA's James Webb Space Telescope.",
+      "key_points": [
+       "Conducted by Dr. Mahavir Sharma and PhD scholar Ritik Sharma at IIT Bhilai.",
+       "Accepted for publication in The Astrophysical Journal.",
+       "Suggests dark matter acts as an early growth facilitator and later-stage indirect regulator.",
+       "Offers insights into 'Little Red Dots' detected by the James Webb Space Telescope."
+      ]
+     }
+    },
+    {
+     "id": "11e13255098c",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "economy",
+     "region": "chhattisgarh",
+     "state": "Chhattisgarh",
+     "tags": [
+      "Railways",
+      "State PSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Raipur",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344895",
+     "text": {
+      "title": "Bhilai Steel Plant's Plate Mill Sets Three Production Records",
+      "one_liner": "Bhilai Steel Plant's Plate Mill achieved record-breaking finished production, special steel output, and direct dispatch figures in November 2026.",
+      "summary": "The Plate Mill of SAIL's Bhilai Steel Plant registered its best-ever November performance by achieving a finished production of 1,19,483 tonnes and a Special Steel finished production of 55,560 tonnes. Additionally, direct dispatch surged to a record 83,813 tonnes. Senior management, including Director In-Charge Shri Chitta Ranjan Mohapatra, commended the team for operational excellence and resource utilization.",
+      "key_points": [
+       "Finished production touched 1,19,483 tonnes in November 2026.",
+       "Special Steel output reached 55,560 tonnes.",
+       "Direct dispatch surged to a record 83,813 tonnes.",
+       "Achieved under the leadership of Director In-Charge Shri Chitta Ranjan Mohapatra."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "In which month of 2026 did Bhilai Steel Plant's Plate Mill set three new records?",
+       "options": [
+        "September",
+        "October",
+        "November",
+        "December"
+       ],
+       "answer": 2,
+       "explanation": "The Plate Mill of Bhilai Steel Plant set three new production and dispatch records in November 2026."
+      },
+      {
+       "question": "What was the finished production recorded by the Plate Mill in November 2026?",
+       "options": [
+        "1,19,483 tonnes",
+        "55,560 tonnes",
+        "83,813 tonnes",
+        "1,18,005 tonnes"
+       ],
+       "answer": 0,
+       "explanation": "Finished production touched 1,19,483 tonnes in November 2026, surpassing previous records."
+      }
+     ],
+     "mcq": {
+      "question": "In which month of 2026 did Bhilai Steel Plant's Plate Mill set three new records?",
+      "options": [
+       "September",
+       "October",
+       "November",
+       "December"
+      ],
+      "answer": 2,
+      "explanation": "The Plate Mill of Bhilai Steel Plant set three new production and dispatch records in November 2026."
+     },
+     "gk": [
+      "Headquarters of Steel Authority of India Limited: India",
+      "Steel Authority of India Limited was established in 1972"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Bhilai Steel Plant's Plate Mill Sets Three Production Records",
+      "one_liner": "Bhilai Steel Plant's Plate Mill achieved record-breaking finished production, special steel output, and direct dispatch figures in November 2026.",
+      "summary": "The Plate Mill of SAIL's Bhilai Steel Plant registered its best-ever November performance by achieving a finished production of 1,19,483 tonnes and a Special Steel finished production of 55,560 tonnes. Additionally, direct dispatch surged to a record 83,813 tonnes. Senior management, including Director In-Charge Shri Chitta Ranjan Mohapatra, commended the team for operational excellence and resource utilization.",
+      "key_points": [
+       "Finished production touched 1,19,483 tonnes in November 2026.",
+       "Special Steel output reached 55,560 tonnes.",
+       "Direct dispatch surged to a record 83,813 tonnes.",
+       "Achieved under the leadership of Director In-Charge Shri Chitta Ranjan Mohapatra."
+      ]
+     }
+    },
+    {
+     "id": "e43f80739d57",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "UPSC",
+      "SSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+     "text": {
+      "title": "RBI Proposes Raising Wilful Defaulter Threshold to Rs 50 Lakh",
+      "one_liner": "RBI has released draft directions proposing to raise the threshold for classifying and reporting wilful defaulters from Rs 25 lakh to Rs 50 lakh.",
+      "summary": "The Reserve Bank of India issued draft directions titled 'Reserve Bank of India (Commercial Banks - Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026' for public comments. The draft proposes raising the classification threshold from Rs 25 lakh to Rs 50 lakh prospectively from April 1, 2027, to ease operational challenges for banks. It also streamlines identification by replacing the two-stage process with a Competent Authority and a Board-approved policy.",
+      "key_points": [
+       "Draft directions issued for public comments till December 28, 2026.",
+       "Wilful defaulter classification threshold proposed to rise from Rs 25 lakh to Rs 50 lakh effective April 1, 2027.",
+       "Replaces the existing two-stage process with a one-stage process involving a Competent Authority.",
+       "Feedback can be submitted via the Connect 2 Regulate section on RBI's website."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the newly proposed threshold for classifying a borrower as a wilful defaulter under the draft RBI directions?",
+       "options": [
+        "Rs 25 lakh",
+        "Rs 50 lakh",
+        "Rs 1 crore",
+        "Rs 5 crore"
+       ],
+       "answer": 1,
+       "explanation": "The draft Directions propose to raise the threshold for classification and reporting of wilful defaulters from Rs 25 lakh to Rs 50 lakh."
+      },
+      {
+       "question": "From which date is the proposed new wilful defaulter threshold intended to take effect?",
+       "options": [
+        "January 1, 2027",
+        "April 1, 2027",
+        "December 28, 2026",
+        "April 1, 2026"
+       ],
+       "answer": 1,
+       "explanation": "The threshold increase is proposed to be effective prospectively from April 1, 2027."
+      }
+     ],
+     "mcq": {
+      "question": "What is the newly proposed threshold for classifying a borrower as a wilful defaulter under the draft RBI directions?",
+      "options": [
+       "Rs 25 lakh",
+       "Rs 50 lakh",
+       "Rs 1 crore",
+       "Rs 5 crore"
+      ],
+      "answer": 1,
+      "explanation": "The draft Directions propose to raise the threshold for classification and reporting of wilful defaulters from Rs 25 lakh to Rs 50 lakh."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "RBI Proposes Raising Wilful Defaulter Threshold to Rs 50 Lakh",
+      "one_liner": "RBI has released draft directions proposing to raise the threshold for classifying and reporting wilful defaulters from Rs 25 lakh to Rs 50 lakh.",
+      "summary": "The Reserve Bank of India issued draft directions titled 'Reserve Bank of India (Commercial Banks - Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026' for public comments. The draft proposes raising the classification threshold from Rs 25 lakh to Rs 50 lakh prospectively from April 1, 2027, to ease operational challenges for banks. It also streamlines identification by replacing the two-stage process with a Competent Authority and a Board-approved policy.",
+      "key_points": [
+       "Draft directions issued for public comments till December 28, 2026.",
+       "Wilful defaulter classification threshold proposed to rise from Rs 25 lakh to Rs 50 lakh effective April 1, 2027.",
+       "Replaces the existing two-stage process with a one-stage process involving a Competent Authority.",
+       "Feedback can be submitted via the Connect 2 Regulate section on RBI's website."
+      ]
+     }
+    },
+    {
+     "id": "fffd0f2e32c4",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "UPSC",
+      "SSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
+     "text": {
+      "title": "RBI Seeks Comments on Draft Deposit Acceptance Norms for NBFCs and HFCs",
+      "one_liner": "RBI released draft amendment directions to review and harmonise deposit acceptance norms and maturity intimations for NBFCs and HFCs.",
+      "summary": "The Reserve Bank of India has invited public feedback on draft amendment directions concerning public deposit acceptances by Non-Banking Financial Companies (NBFCs) and Housing Finance Companies (HFCs). Comments are open until December 24, 2026. The objective is to avoid customer grievances by reviewing and harmonizing rules on deposit maturity intimations and interest payments on premature repayments.",
+      "key_points": [
+       "Public comments invited until December 24, 2026.",
+       "Covers NBFCs-Acceptance of Public Deposits Amendment Directions, 2026 and HFCs Fourth Amendment Directions, 2026.",
+       "Aims to avoid customer grievances regarding maturity intimations and premature repayments.",
+       "Feedback can be submitted through the 'Connect 2 Regulate' section on the RBI website."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Until which date can stakeholders submit comments on the RBI draft amendment directions for NBFCs and HFCs?",
+       "options": [
+        "December 24, 2026",
+        "December 28, 2026",
+        "January 1, 2027",
+        "April 1, 2027"
+       ],
+       "answer": 0,
+       "explanation": "Comments and feedback on the draft Amendment Directions are invited till December 24, 2026."
+      },
+      {
+       "question": "What is the primary objective of reviewing deposit acceptance norms for NBFCs and HFCs?",
+       "options": [
+        "To increase lending rates",
+        "To avoid customer grievances",
+        "To ban public deposits entirely",
+        "To merge NBFCs with commercial banks"
+       ],
+       "answer": 1,
+       "explanation": "The overall objective is avoiding customer grievances by harmonising instructions on deposit maturity intimation and premature repayments."
+      }
+     ],
+     "mcq": {
+      "question": "Until which date can stakeholders submit comments on the RBI draft amendment directions for NBFCs and HFCs?",
+      "options": [
+       "December 24, 2026",
+       "December 28, 2026",
+       "January 1, 2027",
+       "April 1, 2027"
+      ],
+      "answer": 0,
+      "explanation": "Comments and feedback on the draft Amendment Directions are invited till December 24, 2026."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "RBI Seeks Comments on Draft Deposit Acceptance Norms for NBFCs and HFCs",
+      "one_liner": "RBI released draft amendment directions to review and harmonise deposit acceptance norms and maturity intimations for NBFCs and HFCs.",
+      "summary": "The Reserve Bank of India has invited public feedback on draft amendment directions concerning public deposit acceptances by Non-Banking Financial Companies (NBFCs) and Housing Finance Companies (HFCs). Comments are open until December 24, 2026. The objective is to avoid customer grievances by reviewing and harmonizing rules on deposit maturity intimations and interest payments on premature repayments.",
+      "key_points": [
+       "Public comments invited until December 24, 2026.",
+       "Covers NBFCs-Acceptance of Public Deposits Amendment Directions, 2026 and HFCs Fourth Amendment Directions, 2026.",
+       "Aims to avoid customer grievances regarding maturity intimations and premature repayments.",
+       "Feedback can be submitted through the 'Connect 2 Regulate' section on the RBI website."
+      ]
+     }
+    },
+    {
+     "id": "cad18d146f3b",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "UPSC",
+      "SSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
+     "text": {
+      "title": "RBI Releases Annual Report of Ombudsman Scheme 2025-26",
+      "one_liner": "The Reserve Bank of India released the Annual Report of the Ombudsman Scheme for the period April 1, 2025 to March 31, 2026.",
+      "summary": "The Reserve Bank of India released the Annual Report of the Ombudsman Scheme for the period April 1, 2025 to March 31, 2026. The report covers activities under the RB-IOS 2021, consumer education developments, and a special supplement on complaint typologies by the Consumer Education and Protection Department.",
+      "key_points": [
+       "Released by the Reserve Bank of India.",
+       "Covers period from April 1, 2025 to March 31, 2026.",
+       "Includes activities under RB-IOS, 2021 and consumer education updates.",
+       "Accompanied by a supplement on 'Study on Complaint Typologies'."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What period does the RBI Annual Report of the Ombudsman Scheme 2025-26 cover?",
+       "options": [
+        "April 1, 2024 to March 31, 2025",
+        "April 1, 2025 to March 31, 2026",
+        "January 1, 2025 to December 31, 2025",
+        "April 1, 2025 to December 31, 2025"
+       ],
+       "answer": 1,
+       "explanation": "The report specifically covers the period from April 1, 2025 to March 31, 2026."
+      },
+      {
+       "question": "Which department of the RBI carried out the Study on Complaint Typologies?",
+       "options": [
+        "Consumer Education and Protection Department",
+        "Department of Banking Regulation",
+        "Department of Economic and Policy Research",
+        "Financial Markets Regulation Department"
+       ],
+       "answer": 0,
+       "explanation": "The supplement on complaint typologies was carried out by the Consumer Education and Protection Department of RBI."
+      }
+     ],
+     "mcq": {
+      "question": "What period does the RBI Annual Report of the Ombudsman Scheme 2025-26 cover?",
+      "options": [
+       "April 1, 2024 to March 31, 2025",
+       "April 1, 2025 to March 31, 2026",
+       "January 1, 2025 to December 31, 2025",
+       "April 1, 2025 to December 31, 2025"
+      ],
+      "answer": 1,
+      "explanation": "The report specifically covers the period from April 1, 2025 to March 31, 2026."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "RBI Releases Annual Report of Ombudsman Scheme 2025-26",
+      "one_liner": "The Reserve Bank of India released the Annual Report of the Ombudsman Scheme for the period April 1, 2025 to March 31, 2026.",
+      "summary": "The Reserve Bank of India released the Annual Report of the Ombudsman Scheme for the period April 1, 2025 to March 31, 2026. The report covers activities under the RB-IOS 2021, consumer education developments, and a special supplement on complaint typologies by the Consumer Education and Protection Department.",
+      "key_points": [
+       "Released by the Reserve Bank of India.",
+       "Covers period from April 1, 2025 to March 31, 2026.",
+       "Includes activities under RB-IOS, 2021 and consumer education updates.",
+       "Accompanied by a supplement on 'Study on Complaint Typologies'."
+      ]
+     }
+    },
+    {
+     "id": "8efb1bbccbbd",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345030",
+     "text": {
+      "title": "US Delegation Holds Bilateral Trade Agreement Discussions in New Delhi",
+      "one_liner": "A US delegation led by Chief Negotiator Brendan Lynch visited New Delhi from November 30 to December 2, 2026, for BTA talks.",
+      "summary": "A delegation from the Office of the United States Trade Representative, headed by Chief Negotiator Brendan Lynch, visited New Delhi from November 30th to 2nd December 2026. The visit focused on advancing discussions on the India-U.S. Bilateral Trade Agreement, building upon the Joint Statement of 7th February 2026 regarding an Interim Agreement on reciprocal trade.",
+      "key_points": [
+       "Delegation led by Chief Negotiator Mr. Brendan Lynch from USTR.",
+       "Visit took place from 30th November to 2nd December 2026 in New Delhi.",
+       "Talks were based on the Joint Statement of 7th February 2026.",
+       "Aimed at reaching a balanced Interim Agreement on reciprocal trade."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Who headed the US delegation during the trade talks in New Delhi?",
+       "options": [
+        "Mr. Brendan Lynch",
+        "Mr. Abhishek Dayal",
+        "Mr. Ishita Biswas",
+        "Mr. Narendra Modi"
+       ],
+       "answer": 0,
+       "explanation": "The US delegation was headed by its Chief Negotiator, Mr. Brendan Lynch."
+      },
+      {
+       "question": "The recent BTA discussions were based on which Joint Statement?",
+       "options": [
+        "7th January 2026",
+        "7th February 2026",
+        "30th November 2026",
+        "2nd December 2026"
+       ],
+       "answer": 1,
+       "explanation": "The discussions were based on the Joint Statement of 7th February 2026."
+      }
+     ],
+     "mcq": {
+      "question": "Who headed the US delegation during the trade talks in New Delhi?",
+      "options": [
+       "Mr. Brendan Lynch",
+       "Mr. Abhishek Dayal",
+       "Mr. Ishita Biswas",
+       "Mr. Narendra Modi"
+      ],
+      "answer": 0,
+      "explanation": "The US delegation was headed by its Chief Negotiator, Mr. Brendan Lynch."
+     },
+     "gk": [
+      "Office of the United States Trade Representative was established in 1962"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "US Delegation Holds Bilateral Trade Agreement Discussions in New Delhi",
+      "one_liner": "A US delegation led by Chief Negotiator Brendan Lynch visited New Delhi from November 30 to December 2, 2026, for BTA talks.",
+      "summary": "A delegation from the Office of the United States Trade Representative, headed by Chief Negotiator Brendan Lynch, visited New Delhi from November 30th to 2nd December 2026. The visit focused on advancing discussions on the India-U.S. Bilateral Trade Agreement, building upon the Joint Statement of 7th February 2026 regarding an Interim Agreement on reciprocal trade.",
+      "key_points": [
+       "Delegation led by Chief Negotiator Mr. Brendan Lynch from USTR.",
+       "Visit took place from 30th November to 2nd December 2026 in New Delhi.",
+       "Talks were based on the Joint Statement of 7th February 2026.",
+       "Aimed at reaching a balanced Interim Agreement on reciprocal trade."
+      ]
+     }
+    },
+    {
+     "id": "7ca83f034875",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "defence",
+     "region": "gujarat",
+     "state": "Gujarat",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Ahmedabad",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345076",
+     "text": {
+      "title": "India and Nepal Sign Landmark RRU-NPA Policing Agreement",
+      "one_liner": "Rashtriya Raksha University and National Police Academy Nepal signed an MoU to enhance policing, training, and security cooperation.",
+      "summary": "India and Nepal exchanged a Memorandum of Understanding between Rashtriya Raksha University and the National Police Academy, Nepal, in the presence of Prime Minister Narendra Modi and Prime Minister Balendra Shah. The agreement launches INPACT 2026 to train police officers in scientific investigation, cybercrime, and smart policing tools, while also supporting academic accreditation.",
+      "key_points": [
+       "Exchanged in the presence of PM Narendra Modi and PM Balendra Shah.",
+       "Signed between Rashtriya Raksha University and National Police Academy, Nepal.",
+       "Launches INPACT 2026 initiative for advanced police training.",
+       "Aims to provide scientific crime investigation, cybercrime, and academic credit programs."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the name of the joint initiative launched under the RRU-NPA agreement?",
+       "options": [
+        "INPACT 2026",
+        "IND-NEP Secure",
+        "CAP-IV Police",
+        "SMART Nepal"
+       ],
+       "answer": 0,
+       "explanation": "The collaboration launches INPACT 2026 (India–Nepal Police Advanced and Comprehensive Training)."
+      },
+      {
+       "question": "Rashtriya Raksha University is located in which country?",
+       "options": [
+        "Nepal",
+        "India",
+        "Bhutan",
+        "Bangladesh"
+       ],
+       "answer": 1,
+       "explanation": "Rashtriya Raksha University (RRU) is an Indian Institution of National Importance."
+      }
+     ],
+     "mcq": {
+      "question": "What is the name of the joint initiative launched under the RRU-NPA agreement?",
+      "options": [
+       "INPACT 2026",
+       "IND-NEP Secure",
+       "CAP-IV Police",
+       "SMART Nepal"
+      ],
+      "answer": 0,
+      "explanation": "The collaboration launches INPACT 2026 (India–Nepal Police Advanced and Comprehensive Training)."
+     },
+     "gk": [
+      "Capital of Nepal: Kathmandu",
+      "Currency of Nepal: Nepalese rupee"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "India and Nepal Sign Landmark RRU-NPA Policing Agreement",
+      "one_liner": "Rashtriya Raksha University and National Police Academy Nepal signed an MoU to enhance policing, training, and security cooperation.",
+      "summary": "India and Nepal exchanged a Memorandum of Understanding between Rashtriya Raksha University and the National Police Academy, Nepal, in the presence of Prime Minister Narendra Modi and Prime Minister Balendra Shah. The agreement launches INPACT 2026 to train police officers in scientific investigation, cybercrime, and smart policing tools, while also supporting academic accreditation.",
+      "key_points": [
+       "Exchanged in the presence of PM Narendra Modi and PM Balendra Shah.",
+       "Signed between Rashtriya Raksha University and National Police Academy, Nepal.",
+       "Launches INPACT 2026 initiative for advanced police training.",
+       "Aims to provide scientific crime investigation, cybercrime, and academic credit programs."
+      ]
+     }
+    },
+    {
+     "id": "cd5fc25068a1",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "science",
+     "region": "jammu_kashmir",
+     "state": "Jammu and Kashmir",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Jammu & Kashmir",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345060",
+     "text": {
+      "title": "IndiaAI Mission Organises AIKosh University Engagement Programme at NIT Srinagar",
+      "one_liner": "The IndiaAI Mission organised the AIKosh University Engagement Programme at NIT Srinagar on December 2, 2026.",
+      "summary": "The IndiaAI Mission under MeitY organised the AIKosh University Engagement Programme at the National Institute of Technology Srinagar on December 2, 2026. The event aimed to strengthen AI awareness, provide access to over 16,000 Indian datasets and 380-plus AI models, and train PhD scholars through hands-on technical labs utilizing the AIKosh platform.",
+      "key_points": [
+       "Held at National Institute of Technology Srinagar on December 2, 2026.",
+       "Organised by the IndiaAI Mission under the Ministry of Electronics and Information Technology.",
+       "AIKosh platform currently hosts over 16,400 datasets and 398 AI models.",
+       "Engaged over 50 PhD scholars through expert sessions and hands-on lab exercises."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the AIKosh University Engagement Programme held on December 2, 2026?",
+       "options": [
+        "NIT Trichy",
+        "NIT Srinagar",
+        "NIT Warangal",
+        "NIT Surathkal"
+       ],
+       "answer": 1,
+       "explanation": "The programme was organised at the National Institute of Technology (NIT) Srinagar."
+      },
+      {
+       "question": "The IndiaAI Mission operates under which Union Ministry?",
+       "options": [
+        "Ministry of Education",
+        "Ministry of Science and Technology",
+        "Ministry of Electronics and Information Technology",
+        "Ministry of Skill Development and Entrepreneurship"
+       ],
+       "answer": 2,
+       "explanation": "The IndiaAI Mission operates under the Ministry of Electronics and Information Technology (MeitY)."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the AIKosh University Engagement Programme held on December 2, 2026?",
+      "options": [
+       "NIT Trichy",
+       "NIT Srinagar",
+       "NIT Warangal",
+       "NIT Surathkal"
+      ],
+      "answer": 1,
+      "explanation": "The programme was organised at the National Institute of Technology (NIT) Srinagar."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "IndiaAI Mission Organises AIKosh University Engagement Programme at NIT Srinagar",
+      "one_liner": "The IndiaAI Mission organised the AIKosh University Engagement Programme at NIT Srinagar on December 2, 2026.",
+      "summary": "The IndiaAI Mission under MeitY organised the AIKosh University Engagement Programme at the National Institute of Technology Srinagar on December 2, 2026. The event aimed to strengthen AI awareness, provide access to over 16,000 Indian datasets and 380-plus AI models, and train PhD scholars through hands-on technical labs utilizing the AIKosh platform.",
+      "key_points": [
+       "Held at National Institute of Technology Srinagar on December 2, 2026.",
+       "Organised by the IndiaAI Mission under the Ministry of Electronics and Information Technology.",
+       "AIKosh platform currently hosts over 16,400 datasets and 398 AI models.",
+       "Engaged over 50 PhD scholars through expert sessions and hands-on lab exercises."
+      ]
+     }
+    },
+    {
+     "id": "7a45d0b70a69",
+     "date": "2026-12-03",
+     "time": "2026-12-03T13:36+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111",
+     "text": {
+      "title": "RBI Mandates Standardised Transparency Disclosures for FX Transactions",
+      "one_liner": "RBI directed all Authorised Dealer Category-I banks to prominently display standardised disclosures regarding cross-border and foreign exchange services on their homepages.",
+      "summary": "The Reserve Bank of India has instructed all Authorised Dealer Category-I banks to publish complete and updated details regarding cross-border and foreign exchange transactions in a standardised tabular format on their homepages. This includes documents required, charges levied, processing time, approving authorities, and appeal mechanisms. Furthermore, the web links to these disclosures are hosted on the Foreign Exchange Dealers’ Association of India website to enhance transparency and ease of doing business for retail customers and small businesses.",
+      "key_points": [
+       "RBI authorised AD I banks under FEMA, 1999 to facilitate cross-border and FX transactions.",
+       "AD I banks must publish a standardised tabular format of their FX service requirements prominently on their homepages.",
+       "The required disclosures include documents, charges, processing time, approving authority, and appeal authority.",
+       "All bank web links for these policies are hosted on the FEDAI website under 'FX Policies & Charges of Banks'."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Under which act does the Reserve Bank of India authorise Authorised Dealer Category-I banks?",
+       "options": [
+        "Banking Regulation Act, 1949",
+        "Foreign Exchange Management Act, 1999",
+        "Reserve Bank of India Act, 1934",
+        "Companies Act, 2013"
+       ],
+       "answer": 1,
+       "explanation": "RBI authorises AD I banks under the Foreign Exchange Management Act, 1999 (FEMA) for cross-border and foreign exchange transactions."
+      },
+      {
+       "question": "Where are the web links of all AD I banks' FX policies hosted according to the RBI directive?",
+       "options": [
+        "SEBI website",
+        "Ministry of Finance website",
+        "FEDAI website",
+        "NPCI website"
+       ],
+       "answer": 2,
+       "explanation": "The web links of all AD I banks are hosted on the homepage of the Foreign Exchange Dealers’ Association of India (FEDAI) website."
+      }
+     ],
+     "mcq": {
+      "question": "Under which act does the Reserve Bank of India authorise Authorised Dealer Category-I banks?",
+      "options": [
+       "Banking Regulation Act, 1949",
+       "Foreign Exchange Management Act, 1999",
+       "Reserve Bank of India Act, 1934",
+       "Companies Act, 2013"
+      ],
+      "answer": 1,
+      "explanation": "RBI authorises AD I banks under the Foreign Exchange Management Act, 1999 (FEMA) for cross-border and foreign exchange transactions."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "RBI Mandates Standardised Transparency Disclosures for FX Transactions",
+      "one_liner": "RBI directed all Authorised Dealer Category-I banks to prominently display standardised disclosures regarding cross-border and foreign exchange services on their homepages.",
+      "summary": "The Reserve Bank of India has instructed all Authorised Dealer Category-I banks to publish complete and updated details regarding cross-border and foreign exchange transactions in a standardised tabular format on their homepages. This includes documents required, charges levied, processing time, approving authorities, and appeal mechanisms. Furthermore, the web links to these disclosures are hosted on the Foreign Exchange Dealers’ Association of India website to enhance transparency and ease of doing business for retail customers and small businesses.",
+      "key_points": [
+       "RBI authorised AD I banks under FEMA, 1999 to facilitate cross-border and FX transactions.",
+       "AD I banks must publish a standardised tabular format of their FX service requirements prominently on their homepages.",
+       "The required disclosures include documents, charges, processing time, approving authority, and appeal authority.",
+       "All bank web links for these policies are hosted on the FEDAI website under 'FX Policies & Charges of Banks'."
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "items": [
     {

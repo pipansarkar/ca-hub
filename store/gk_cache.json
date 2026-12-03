@@ -1412,5 +1412,315 @@
 "mr": "आंध्र प्रदेश ची राजधानी: अमरावती"
 }
 ]
+},
+"organisation:True:coal india limited": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Headquarters of Coal India: Kolkata",
+"bn": "কোল ইন্ডিয়া-এর সদর দপ্তর: কলকাতা",
+"hi": "कोल इण्डिया का मुख्यालय: कोलकाता",
+"mr": "कोल इंडिया लिमिटेड चे मुख्यालय: कोलकाता"
+},
+{
+"en": "Coal India was established in 1975",
+"bn": "কোল ইন্ডিয়া প্রতিষ্ঠিত হয় 1975 সালে",
+"hi": "कोल इण्डिया की स्थापना: 1975",
+"mr": "कोल इंडिया लिमिटेड ची स्थापना: 1975"
+}
+]
+},
+"organisation:True:singareni collieries company limited": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:ministry of coal": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:defence research and development organisation": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Headquarters of Defence Research and Development Organisation: New Delhi",
+"bn": "প্রতিরক্ষা গবেষণা ও উন্নয়ন সংস্থা-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "रक्षा अनुसंधान एवं विकास संगठन का मुख्यालय: नई दिल्ली",
+"mr": "संरक्षण संशोधन आणि विकास संस्था चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Defence Research and Development Organisation was established in 1958",
+"bn": "প্রতিরক্ষা গবেষণা ও উন্নয়ন সংস্থা প্রতিষ্ঠিত হয় 1958 সালে",
+"hi": "रक्षा अनुसंधान एवं विकास संगठन की स्थापना: 1958",
+"mr": "संरक्षण संशोधन आणि विकास संस्था ची स्थापना: 1958"
+}
+]
+},
+"organisation:True:indian institute of science bengaluru": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Headquarters of Indian Institute of Science, Bengaluru: Bengaluru",
+"bn": "ভারতীয় বিজ্ঞান সংস্থা-এর সদর দপ্তর: বেঙ্গালুরু",
+"hi": "भारतीय विज्ञान संस्थान, बेंगलूरु का मुख्यालय: बेंगलुरु",
+"mr": "भारतीय विज्ञान संस्था चे मुख्यालय: बंगळूर"
+},
+{
+"en": "Indian Institute of Science, Bengaluru was established in 1909",
+"bn": "ভারতীয় বিজ্ঞান সংস্থা প্রতিষ্ঠিত হয় 1909 সালে",
+"hi": "भारतीय विज्ञान संस्थान, बेंगलूरु की स्थापना: 1909",
+"mr": "भारतीय विज्ञान संस्था ची स्थापना: 1909"
+}
+]
+},
+"organisation:True:indian navy": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Headquarters of Indian Navy: New Delhi",
+"bn": "ভারতীয় নৌবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "भारतीय नौसेना का मुख्यालय: नई दिल्ली",
+"mr": "भारतीय नौदल चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Indian Navy was established in 1612",
+"bn": "ভারতীয় নৌবাহিনী প্রতিষ্ঠিত হয় 1612 সালে",
+"hi": "भारतीय नौसेना की स्थापना: 1612",
+"mr": "भारतीय नौदल ची स्थापना: 1612"
+}
+]
+},
+"organisation:True:national school of drama": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:national cancer grid": {
+"at": "2026-12-03",
+"facts": []
+},
+"place:True:tata memorial hospital": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:indian council of medical research–national institute for research in digital health": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:national small industries corporation limited": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:ministry of panchayati raj": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Headquarters of Ministry of Panchayati Raj: New Delhi",
+"hi": "ग्रामीण विकास एवं पंचायती राज मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+"mr": "पंचायत राज मंत्रालय चे मुख्यालय: नवी दिल्ली"
+}
+]
+},
+"organisation:True:national institute of rural development and panchayati raj": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:digital india bhashini division": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:digital india corporation": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:ministry of tribal affairs": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:tamil nadu tribal welfare department": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:national design centre": {
+"at": "2026-12-03",
+"facts": []
+},
+"place:True:the nilgiris": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:False:united nations world food programme": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Headquarters of World Food Programme: Rome",
+"bn": "বিশ্ব খাদ্য কর্মসূচি-এর সদর দপ্তর: রোম",
+"hi": "विश्व खाद्य कार्यक्रम का मुख्यालय: रोम"
+},
+{
+"en": "World Food Programme was established in 1961",
+"bn": "বিশ্ব খাদ্য কর্মসূচি প্রতিষ্ঠিত হয় 1961 সালে",
+"hi": "विश्व खाद्य कार्यक्रम की स्थापना: 1961"
+}
+]
+},
+"organisation:True:ministry of statistics and program implementation": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:False:united nations development programme": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Headquarters of United Nations Development Programme: New York City",
+"bn": "জাতিসংঘ উন্নয়ন কর্মসূচী-এর সদর দপ্তর: নিউ ইয়র্ক সিটি",
+"hi": "संयुक्त राष्ट्र विकास कार्यक्रम का मुख्यालय: न्यूयॉर्क नगर",
+"mr": "संयुक्त राष्ट्रे विकास कार्यक्रम चे मुख्यालय: न्यू यॉर्क शहर"
+},
+{
+"en": "United Nations Development Programme was established in 1965",
+"bn": "জাতিসংঘ উন্নয়ন কর্মসূচী প্রতিষ্ঠিত হয় 1965 সালে",
+"hi": "संयुक्त राष्ट्र विकास कार्यक्रम की स्थापना: 1965",
+"mr": "संयुक्त राष्ट्रे विकास कार्यक्रम ची स्थापना: 1965"
+}
+]
+},
+"organisation:True:madras fertilizers limited": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Headquarters of Madras Fertilizers: Chennai"
+}
+]
+},
+"organisation:True:department of agriculture telangana": {
+"at": "2026-12-03",
+"facts": []
+},
+"state:True:telangana": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Capital of Telangana: Hyderabad",
+"bn": "তেলেঙ্গানা-এর রাজধানী: হায়দরাবাদ",
+"hi": "तेलंगाना की राजधानी: हैदराबाद",
+"mr": "तेलंगणा ची राजधानी: हैदराबाद"
+}
+]
+},
+"organisation:True:chennai port authority": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:nicdc logistics data services limited": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:beml limited": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Headquarters of BEML Limited: Bengaluru",
+"hi": "भारत अर्थ मूवर्स लिमिटेड का मुख्यालय: बेंगलुरु",
+"mr": "बीईएमएल लिमिटेड चे मुख्यालय: बंगळूर"
+},
+{
+"en": "BEML Limited was established in 1964",
+"hi": "भारत अर्थ मूवर्स लिमिटेड की स्थापना: 1964",
+"mr": "बीईएमएल लिमिटेड ची स्थापना: 1964"
+}
+]
+},
+"organisation:True:chennai metro rail limited": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Headquarters of Chennai Metro Rail Limited: Chennai",
+"mr": "चेन्नई मेट्रो रेल लिमिटेड चे मुख्यालय: चेन्नई"
+}
+]
+},
+"state:True:manipur": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Capital of Manipur: Imphal",
+"bn": "মণিপুর-এর রাজধানী: ইম্ফল",
+"hi": "मणिपुर की राजधानी: इम्फाल",
+"mr": "मणिपूर ची राजधानी: इम्फाल"
+}
+]
+},
+"organisation:True:directorate general of foreign trade": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:spices board": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:botanical survey of india": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:g.b. pant national institute of himalayan environment": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:indian institute of technology bhilai": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:False:national aeronautics and space administration": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Headquarters of National Aeronautics and Space Administration: Washington, D.C.",
+"bn": "নাসা-এর সদর দপ্তর: ওয়াশিংটন ডি. সি.",
+"hi": "नासा का मुख्यालय: वॉशिंगटन डी॰ सी॰",
+"mr": "नासा चे मुख्यालय: वॉशिंग्टन"
+},
+{
+"en": "National Aeronautics and Space Administration was established in 1958",
+"bn": "নাসা প্রতিষ্ঠিত হয় 1958 সালে",
+"hi": "नासा की स्थापना: 1958",
+"mr": "नासा ची स्थापना: 1958"
+}
+]
+},
+"organisation:True:steel authority of india limited": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Headquarters of Steel Authority of India Limited: India",
+"bn": "স্টিল অথরিটি অব ইন্ডিয়া-এর সদর দপ্তর: ভারত",
+"hi": "भारतीय इस्पात प्राधिकरण का मुख्यालय: भारत",
+"mr": "स्टील ऑथॉरिटी ऑफ इंडिया लिमिटेड चे मुख्यालय: भारत"
+},
+{
+"en": "Steel Authority of India Limited was established in 1972",
+"bn": "স্টিল অথরিটি অব ইন্ডিয়া প্রতিষ্ঠিত হয় 1972 সালে",
+"hi": "भारतीय इस्पात प्राधिकरण की स्थापना: 1972",
+"mr": "स्टील ऑथॉरिटी ऑफ इंडिया लिमिटेड ची स्थापना: 1972"
+}
+]
+},
+"organisation:False:office of the united states trade representative": {
+"at": "2026-12-03",
+"facts": [
+{
+"en": "Office of the United States Trade Representative was established in 1962"
+}
+]
+},
+"organisation:False:national police academy nepal": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:national institute of technology srinagar": {
+"at": "2026-12-03",
+"facts": []
+},
+"organisation:True:foreign exchange dealers’ association of india": {
+"at": "2026-12-03",
+"facts": []
 }
 }
