@@ -1856,5 +1856,44 @@
 "mr": "अमेरिकेची संयुक्त संस्थाने चे चलन: अमेरिकन डॉलर"
 }
 ]
+},
+"organisation:True:indian institute of technology kanpur": {
+"at": "2026-12-04",
+"facts": []
+},
+"organisation:True:national council of educational research and training": {
+"at": "2026-12-04",
+"facts": [
+{
+"en": "Headquarters of National Council of Educational Research and Training: New Delhi",
+"bn": "রাষ্ট্রীয় শৈক্ষিক অনুসন্ধান এবং প্রশিক্ষণ পরিষদ-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "राष्ट्रीय शैक्षिक अनुसंधान और प्रशिक्षण परिषद का मुख्यालय: नई दिल्ली",
+"mr": "राष्ट्रीय शिक्षण संशोधन आणि प्रशिक्षण परिषद चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "National Council of Educational Research and Training was established in 1961",
+"bn": "রাষ্ট্রীয় শৈক্ষিক অনুসন্ধান এবং প্রশিক্ষণ পরিষদ প্রতিষ্ঠিত হয় 1961 সালে",
+"hi": "राष्ट्रीय शैक्षिक अनुसंधान और प्रशिक्षण परिषद की स्थापना: 1961",
+"mr": "राष्ट्रीय शिक्षण संशोधन आणि प्रशिक्षण परिषद ची स्थापना: 1961"
+}
+]
+},
+"organisation:True:directorate of revenue intelligence": {
+"at": "2026-12-04",
+"facts": [
+{
+"en": "Headquarters of Directorate of Revenue Intelligence: New Delhi",
+"hi": "राजस्व-आसूचना निदेशालय का मुख्यालय: नई दिल्ली",
+"mr": "महसूल गुप्तचर संचालनालय चे मुख्यालय: नवी दिल्ली"
+}
+]
+},
+"organisation:True:central board of indirect taxes and customs": {
+"at": "2026-12-04",
+"facts": []
+},
+"organisation:True:capacity building commission": {
+"at": "2026-12-04",
+"facts": []
 }
 }
