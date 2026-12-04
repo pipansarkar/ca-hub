@@ -1722,5 +1722,139 @@
 "organisation:True:foreign exchange dealers’ association of india": {
 "at": "2026-12-03",
 "facts": []
+},
+"organisation:True:president's secretariat": {
+"at": "2026-12-04",
+"facts": []
+},
+"organisation:True:government of india": {
+"at": "2026-12-04",
+"facts": []
+},
+"organisation:True:ministry of culture": {
+"at": "2026-12-04",
+"facts": []
+},
+"organisation:False:spotify india llp": {
+"at": "2026-12-04",
+"facts": [
+{
+"en": "Headquarters of Spotify: Stockholm",
+"bn": "স্পটিফাই-এর সদর দপ্তর: স্টকহোম",
+"hi": "स्पॉटिफाय का मुख्यालय: स्टॉकहोम"
+},
+{
+"en": "Spotify was established in 2006",
+"bn": "স্পটিফাই প্রতিষ্ঠিত হয় 2006 সালে",
+"hi": "स्पॉटिफाय की स्थापना: 2006"
+}
+]
+},
+"organisation:False:tanzania peoples’ defence forces": {
+"at": "2026-12-04",
+"facts": []
+},
+"organisation:True:biotechnology industry research assistance council": {
+"at": "2026-12-04",
+"facts": []
+},
+"organisation:True:anusandhan national research foundation": {
+"at": "2026-12-04",
+"facts": []
+},
+"organisation:True:institute of nano science and technology": {
+"at": "2026-12-04",
+"facts": []
+},
+"organisation:True:aryabhatta research institute of observational sciences": {
+"at": "2026-12-04",
+"facts": []
+},
+"organisation:False:united nations educational scientific and cultural organization": {
+"at": "2026-12-04",
+"facts": [
+{
+"en": "Headquarters of UNESCO: Paris",
+"bn": "জাতিসংঘ শিক্ষা, বিজ্ঞান ও সংস্কৃতি সংস্থা-এর সদর দপ্তর: প্যারিস",
+"hi": "संयुक्त राष्ट्र शैक्षिक, वैज्ञानिक और सांस्कृतिक संगठन का मुख्यालय: पेरिस",
+"mr": "युनेस्को चे मुख्यालय: पॅरिस"
+},
+{
+"en": "UNESCO was established in 1945",
+"bn": "জাতিসংঘ শিক্ষা, বিজ্ঞান ও সংস্কৃতি সংস্থা প্রতিষ্ঠিত হয় 1945 সালে",
+"hi": "संयुक्त राष्ट्र शैक्षिक, वैज्ञानिक और सांस्कृतिक संगठन की स्थापना: 1945",
+"mr": "युनेस्को ची स्थापना: 1945"
+}
+]
+},
+"organisation:True:sangeet natak akademi": {
+"at": "2026-12-04",
+"facts": []
+},
+"organisation:True:ministry of environment forest and climate change": {
+"at": "2026-12-04",
+"facts": []
+},
+"place:True:kuno national park": {
+"at": "2026-12-04",
+"facts": []
+},
+"state:True:madhya pradesh": {
+"at": "2026-12-04",
+"facts": [
+{
+"en": "Capital of Madhya Pradesh: Bhopal",
+"bn": "মধ্যপ্রদেশ-এর রাজধানী: ভোপাল",
+"hi": "मध्य प्रदेश की राजधानी: भोपाल",
+"mr": "मध्य प्रदेश ची राजधानी: भोपाळ"
+}
+]
+},
+"country:False:botswana": {
+"at": "2026-12-04",
+"facts": [
+{
+"en": "Capital of Botswana: Gaborone",
+"bn": "বতসোয়ানা-এর রাজধানী: গাবোরোন",
+"hi": "बोत्सवाना की राजधानी: गोबोर्नी",
+"mr": "बोत्स्वाना ची राजधानी: गॅबारोनी"
+},
+{
+"en": "Currency of Botswana: Botswana pula",
+"mr": "बोत्स्वाना चे चलन: बोट्सवाना पुला"
+}
+]
+},
+"organisation:True:indian naval academy": {
+"at": "2026-12-04",
+"facts": []
+},
+"state:True:kerala": {
+"at": "2026-12-04",
+"facts": [
+{
+"en": "Capital of Kerala: Thiruvananthapuram",
+"bn": "কেরল-এর রাজধানী: তিরুবনন্তপুরম",
+"hi": "केरल की राजधानी: तिरुवनन्तपुरम",
+"mr": "केरळ ची राजधानी: तिरुवनंतपुरम"
+}
+]
+},
+"country:False:united states": {
+"at": "2026-12-04",
+"facts": [
+{
+"en": "Capital of United States: Washington, D.C.",
+"bn": "মার্কিন যুক্তরাষ্ট্র-এর রাজধানী: ওয়াশিংটন ডি. সি.",
+"hi": "संयुक्त राज्य की राजधानी: वॉशिंगटन डी॰ सी॰",
+"mr": "अमेरिकेची संयुक्त संस्थाने ची राजधानी: वॉशिंग्टन"
+},
+{
+"en": "Currency of United States: United States dollar",
+"bn": "মার্কিন যুক্তরাষ্ট্র-এর মুদ্রা: মার্কিন ডলার",
+"hi": "संयुक्त राज्य की मुद्रा: अमेरिकी डॉलर",
+"mr": "अमेरिकेची संयुक्त संस्थाने चे चलन: अमेरिकन डॉलर"
+}
+]
 }
 }
