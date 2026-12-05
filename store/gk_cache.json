@@ -1972,5 +1972,72 @@
 "organisation:True:indian institute of technology jammu": {
 "at": "2026-12-05",
 "facts": []
+},
+"organisation:True:panjab university": {
+"at": "2026-12-05",
+"facts": [
+{
+"en": "Headquarters of Panjab University: Chandigarh",
+"bn": "পাঞ্জাব বিশ্ববিদ্যালয়, চণ্ডীগড়-এর সদর দপ্তর: চণ্ডীগড়",
+"hi": "पंजाब विश्वविद्यालय का मुख्यालय: चण्डीगढ़",
+"mr": "पंजाब विद्यापीठ चे मुख्यालय: चंदिगढ"
+},
+{
+"en": "Panjab University was established in 1882",
+"bn": "পাঞ্জাব বিশ্ববিদ্যালয়, চণ্ডীগড় প্রতিষ্ঠিত হয় 1882 সালে",
+"hi": "पंजाब विश्वविद्यालय की स्थापना: 1882",
+"mr": "पंजाब विद्यापीठ ची स्थापना: 1882"
+}
+]
+},
+"organisation:True:welspun": {
+"at": "2026-12-05",
+"facts": []
+},
+"organisation:True:national institute of ayurveda": {
+"at": "2026-12-05",
+"facts": []
+},
+"organisation:True:indian institute of technology ropar": {
+"at": "2026-12-05",
+"facts": []
+},
+"organisation:True:ministry of labour & employment": {
+"at": "2026-12-05",
+"facts": []
+},
+"organisation:True:indian institute of management ahmedabad": {
+"at": "2026-12-05",
+"facts": [
+{
+"en": "Headquarters of Indian Institute of Management Ahmedabad: Ahmedabad",
+"bn": "ইন্ডিয়ান ইনস্টিটিউট অব ম্যানেজমেন্ট আহমেদাবাদ-এর সদর দপ্তর: আহমেদাবাদ",
+"hi": "भारतीय प्रबंध संस्थान का मुख्यालय: अहमदाबाद",
+"mr": "इंडियन इन्स्टिट्यूट ऑफ मॅनेजमेन्ट चे मुख्यालय: अमदाबाद"
+},
+{
+"en": "Indian Institute of Management Ahmedabad was established in 1961",
+"bn": "ইন্ডিয়ান ইনস্টিটিউট অব ম্যানেজমেন্ট আহমেদাবাদ প্রতিষ্ঠিত হয় 1961 সালে",
+"hi": "भारतीय प्रबंध संस्थान की स्थापना: 1961",
+"mr": "इंडियन इन्स्टिट्यूट ऑफ मॅनेजमेन्ट ची स्थापना: 1961"
+}
+]
+},
+"organisation:False:new york university": {
+"at": "2026-12-05",
+"facts": [
+{
+"en": "Headquarters of New York University: New York City",
+"bn": "নিউ ইয়র্ক বিশ্ববিদ্যালয়-এর সদর দপ্তর: নিউ ইয়র্ক সিটি",
+"hi": "न्यूयॉर्क विश्वविद्यालय का मुख्यालय: न्यूयॉर्क नगर",
+"mr": "न्यू यॉर्क विद्यापीठ चे मुख्यालय: न्यू यॉर्क शहर"
+},
+{
+"en": "New York University was established in 1831",
+"bn": "নিউ ইয়র্ক বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয় 1831 সালে",
+"hi": "न्यूयॉर्क विश्वविद्यालय की स्थापना: 1831",
+"mr": "न्यू यॉर्क विद्यापीठ ची स्थापना: 1831"
+}
+]
 }
 }

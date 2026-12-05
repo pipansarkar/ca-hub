@@ -2,6 +2,466 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "id": "53b44ace503e",
+     "date": "2026-12-06",
+     "time": "2026-12-06T02:20+05:30",
+     "category": "national",
+     "region": "chandigarh",
+     "state": "Chandigarh",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345957",
+     "text": {
+      "title": "Vice-President Graces 74th Annual Convocation of Panjab University",
+      "one_liner": "Vice-President C. P. Radhakrishnan addressed the 74th Annual Convocation of Panjab University in Chandigarh, urging graduates to contribute to Viksit Bharat.",
+      "summary": "The Vice-President of India and Chancellor of Panjab University, Shri C. P. Radhakrishnan, graced the 74th Annual Convocation of Panjab University in Chandigarh. He highlighted the university's 143-year legacy, its NAAC A++ accreditation, and noted that women secured 176 out of 223 medals. Four distinguished personalities received Honoris Causa degrees. The Vice-President urged students to become lifelong learners, innovators, and job creators while participating in a 'Say No to Drugs' pledge.",
+      "key_points": [
+       "Event: 74th Annual Convocation of Panjab University held in Chandigarh on December 5, 2026.",
+       "Key Highlight: Women secured 176 of the 223 medals awarded at the convocation.",
+       "Honoris Causa Degrees: Conferred upon four distinguished personalities for their contributions.",
+       "Institutional Stats: Panjab University holds NAAC A++ accreditation and a legacy of over 143 years."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the 74th Annual Convocation of Panjab University held?",
+       "options": [
+        "New Delhi",
+        "Chandigarh",
+        "Lahore",
+        "Amritsar"
+       ],
+       "answer": 1,
+       "explanation": "The 74th Annual Convocation of Panjab University was held in Chandigarh on December 5, 2026."
+      },
+      {
+       "question": "How many medals were won by women at the Panjab University 74th convocation?",
+       "options": [
+        "150",
+        "176",
+        "223",
+        "559"
+       ],
+       "answer": 1,
+       "explanation": "Women secured 176 out of the 223 medals at the Panjab University convocation."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the 74th Annual Convocation of Panjab University held?",
+      "options": [
+       "New Delhi",
+       "Chandigarh",
+       "Lahore",
+       "Amritsar"
+      ],
+      "answer": 1,
+      "explanation": "The 74th Annual Convocation of Panjab University was held in Chandigarh on December 5, 2026."
+     },
+     "gk": [
+      "Headquarters of Panjab University: Chandigarh",
+      "Panjab University was established in 1882"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Vice-President Graces 74th Annual Convocation of Panjab University",
+      "one_liner": "Vice-President C. P. Radhakrishnan addressed the 74th Annual Convocation of Panjab University in Chandigarh, urging graduates to contribute to Viksit Bharat.",
+      "summary": "The Vice-President of India and Chancellor of Panjab University, Shri C. P. Radhakrishnan, graced the 74th Annual Convocation of Panjab University in Chandigarh. He highlighted the university's 143-year legacy, its NAAC A++ accreditation, and noted that women secured 176 out of 223 medals. Four distinguished personalities received Honoris Causa degrees. The Vice-President urged students to become lifelong learners, innovators, and job creators while participating in a 'Say No to Drugs' pledge.",
+      "key_points": [
+       "Event: 74th Annual Convocation of Panjab University held in Chandigarh on December 5, 2026.",
+       "Key Highlight: Women secured 176 of the 223 medals awarded at the convocation.",
+       "Honoris Causa Degrees: Conferred upon four distinguished personalities for their contributions.",
+       "Institutional Stats: Panjab University holds NAAC A++ accreditation and a legacy of over 143 years."
+      ]
+     }
+    },
+    {
+     "id": "e6b3768e7991",
+     "date": "2026-12-06",
+     "time": "2026-12-06T02:20+05:30",
+     "category": "national",
+     "region": "gujarat",
+     "state": "Gujarat",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345962",
+     "text": {
+      "title": "Prime Minister Inaugurates Welspun Home Textile Unit in Kutch",
+      "one_liner": "Prime Minister Narendra Modi inaugurated Welspun's home textile unit in Kutch, Gujarat, emphasizing India's 5F vision for the textile sector.",
+      "summary": "Prime Minister Shri Narendra Modi addressed a gathering via video conferencing during the inauguration of Welspun's home textile unit in Kutch, Gujarat. He highlighted the 5F vision (Farm to Fibre, Fibre to Factory, Factory to Fashion, and Fashion to Foreign) to elevate India's textile sector. The new project will provide direct employment to over 5,000 people and boost local economic opportunities, coinciding with Parliament passing the Delimitation Bill for women's reservation.",
+      "key_points": [
+       "Event: Inauguration of Welspun's home textile unit in Kutch, Gujarat, held on December 5, 2026.",
+       "Employment: The new project will directly employ over 5,000 people.",
+       "Core Strategy: Promoted the 5F vision of Farm to Fibre, Fibre to Factory, Factory to Fashion, and Fashion to Foreign.",
+       "Context: Noted the recent passage of the Delimitation Bill ensuring one-third reservation for women."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "In which district of Gujarat was Welspun's home textile unit inaugurated?",
+       "options": [
+        "Ahmedabad",
+        "Surat",
+        "Kutch",
+        "Vadodara"
+       ],
+       "answer": 2,
+       "explanation": "The textile unit was inaugurated in Kutch, Gujarat."
+      },
+      {
+       "question": "What does the second 'F' stand for in the Prime Minister's 5F textile vision?",
+       "options": [
+        "Factory",
+        "Fashion",
+        "Fibre",
+        "Foreign"
+       ],
+       "answer": 2,
+       "explanation": "The 5F vision is Farm to Fibre, Fibre to Factory, Factory to Fashion, and Fashion to Foreign."
+      }
+     ],
+     "mcq": {
+      "question": "In which district of Gujarat was Welspun's home textile unit inaugurated?",
+      "options": [
+       "Ahmedabad",
+       "Surat",
+       "Kutch",
+       "Vadodara"
+      ],
+      "answer": 2,
+      "explanation": "The textile unit was inaugurated in Kutch, Gujarat."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "Prime Minister Inaugurates Welspun Home Textile Unit in Kutch",
+      "one_liner": "Prime Minister Narendra Modi inaugurated Welspun's home textile unit in Kutch, Gujarat, emphasizing India's 5F vision for the textile sector.",
+      "summary": "Prime Minister Shri Narendra Modi addressed a gathering via video conferencing during the inauguration of Welspun's home textile unit in Kutch, Gujarat. He highlighted the 5F vision (Farm to Fibre, Fibre to Factory, Factory to Fashion, and Fashion to Foreign) to elevate India's textile sector. The new project will provide direct employment to over 5,000 people and boost local economic opportunities, coinciding with Parliament passing the Delimitation Bill for women's reservation.",
+      "key_points": [
+       "Event: Inauguration of Welspun's home textile unit in Kutch, Gujarat, held on December 5, 2026.",
+       "Employment: The new project will directly employ over 5,000 people.",
+       "Core Strategy: Promoted the 5F vision of Farm to Fibre, Fibre to Factory, Factory to Fashion, and Fashion to Foreign.",
+       "Context: Noted the recent passage of the Delimitation Bill ensuring one-third reservation for women."
+      ]
+     }
+    },
+    {
+     "id": "c2fa731b1e90",
+     "date": "2026-12-06",
+     "time": "2026-12-06T02:20+05:30",
+     "category": "culture",
+     "region": "rajasthan",
+     "state": "Rajasthan",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345963",
+     "text": {
+      "title": "NIA Jaipur Receives 79 Rare Ayurveda Manuscripts from Kerala",
+      "one_liner": "The National Institute of Ayurveda in Jaipur received 79 rare digital Ayurveda manuscripts from Kerala’s Pulamanthole Mooss family.",
+      "summary": "The National Institute of Ayurveda (NIA), Jaipur, under the Ministry of Ayush, received digital copies of 79 rare Ayurveda manuscripts from the Ashtavaidyan Pulamanthole Mooss family of Malappuram, Kerala. Handed over on November 30, 2026, the manuscripts cover texts on Agadatantra, Kayachikitsa, and Aushadha Yoga, including works like Matangalila and Palakapya Samhita. NIA serves as the nodal agency for Ayurveda manuscriptology to preserve India's medical heritage.",
+      "key_points": [
+       "Recipient: National Institute of Ayurveda (NIA), Jaipur.",
+       "Donor: Ashtavaidyan Pulamanthole Mooss family of Malappuram, Kerala.",
+       "Contents: 79 rare Ayurveda manuscripts including Matangalila and Yogamrtam.",
+       "Handover Date: Acknowledged on November 30, 2026."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which institution received 79 rare Ayurveda manuscripts from Kerala?",
+       "options": [
+        "All India Institute of Ayurveda, New Delhi",
+        "National Institute of Ayurveda, Jaipur",
+        "Banaras Hindu University, Varanasi",
+        "Gujarat Ayurved University, Jamnagar"
+       ],
+       "answer": 1,
+       "explanation": "The National Institute of Ayurveda (NIA), Jaipur received the manuscripts."
+      },
+      {
+       "question": "From which family were the Ayurveda manuscripts received?",
+       "options": [
+        "Ashtavaidyan Pulamanthole Mooss family",
+        "Vaidyaratnam P. S. Varier family",
+        "Kottakkal Arya Vaidya Sala family",
+        "Thaikkatt Mooss family"
+       ],
+       "answer": 0,
+       "explanation": "The manuscripts were contributed by the Ashtavaidyan Pulamanthole Mooss family of Kerala."
+      }
+     ],
+     "mcq": {
+      "question": "Which institution received 79 rare Ayurveda manuscripts from Kerala?",
+      "options": [
+       "All India Institute of Ayurveda, New Delhi",
+       "National Institute of Ayurveda, Jaipur",
+       "Banaras Hindu University, Varanasi",
+       "Gujarat Ayurved University, Jamnagar"
+      ],
+      "answer": 1,
+      "explanation": "The National Institute of Ayurveda (NIA), Jaipur received the manuscripts."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "NIA Jaipur Receives 79 Rare Ayurveda Manuscripts from Kerala",
+      "one_liner": "The National Institute of Ayurveda in Jaipur received 79 rare digital Ayurveda manuscripts from Kerala’s Pulamanthole Mooss family.",
+      "summary": "The National Institute of Ayurveda (NIA), Jaipur, under the Ministry of Ayush, received digital copies of 79 rare Ayurveda manuscripts from the Ashtavaidyan Pulamanthole Mooss family of Malappuram, Kerala. Handed over on November 30, 2026, the manuscripts cover texts on Agadatantra, Kayachikitsa, and Aushadha Yoga, including works like Matangalila and Palakapya Samhita. NIA serves as the nodal agency for Ayurveda manuscriptology to preserve India's medical heritage.",
+      "key_points": [
+       "Recipient: National Institute of Ayurveda (NIA), Jaipur.",
+       "Donor: Ashtavaidyan Pulamanthole Mooss family of Malappuram, Kerala.",
+       "Contents: 79 rare Ayurveda manuscripts including Matangalila and Yogamrtam.",
+       "Handover Date: Acknowledged on November 30, 2026."
+      ]
+     }
+    },
+    {
+     "id": "2aeaa693dfb5",
+     "date": "2026-12-06",
+     "time": "2026-12-06T02:20+05:30",
+     "category": "national",
+     "region": "punjab",
+     "state": "Punjab",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345984",
+     "text": {
+      "title": "Third National Wellbeing Conclave Scheduled at IIT Ropar",
+      "one_liner": "The Third National Wellbeing Conclave 'Samarasyam 2026' is set to be held at IIT Ropar, launching the GURUSETU faculty initiative.",
+      "summary": "The Third National Wellbeing Conclave ('समरस्‍यम् 2026') is scheduled for December 6-7, 2026, at IIT Ropar, organized by the Union Ministry of Education's Department of Higher Education. The event focuses on embedding student wellbeing in higher education institutions and addressing life skills and substance use prevention. During the event, GURUSETU, a national digital library initiative for faculty capacity building under the Malaviya Mission Teacher Training Programme, will be launched.",
+      "key_points": [
+       "Event: Third National Wellbeing Conclave ('समरस्‍यम् 2026') held on December 6-7, 2026.",
+       "Venue: Indian Institute of Technology (IIT) Ropar.",
+       "Key Launch: GURUSETU digital learning platform for faculty capacity building.",
+       "Organizer: Department of Higher Education, Ministry of Education."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where is the Third National Wellbeing Conclave being hosted?",
+       "options": [
+        "IIT Hyderabad",
+        "IIT Bombay",
+        "IIT Ropar",
+        "IIT Madras"
+       ],
+       "answer": 2,
+       "explanation": "The Third National Wellbeing Conclave is being held at IIT Ropar on Dec 6-7, 2026."
+      },
+      {
+       "question": "What is the name of the faculty capacity-building initiative launched at the Conclave?",
+       "options": [
+        "GURUSETU",
+        "SHIKSHA",
+        "GURUDA",
+        "VIDYasetu"
+       ],
+       "answer": 0,
+       "explanation": "GURUSETU: National Initiative on Capacity Building of Faculty is being launched at the event."
+      }
+     ],
+     "mcq": {
+      "question": "Where is the Third National Wellbeing Conclave being hosted?",
+      "options": [
+       "IIT Hyderabad",
+       "IIT Bombay",
+       "IIT Ropar",
+       "IIT Madras"
+      ],
+      "answer": 2,
+      "explanation": "The Third National Wellbeing Conclave is being held at IIT Ropar on Dec 6-7, 2026."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "Third National Wellbeing Conclave Scheduled at IIT Ropar",
+      "one_liner": "The Third National Wellbeing Conclave 'Samarasyam 2026' is set to be held at IIT Ropar, launching the GURUSETU faculty initiative.",
+      "summary": "The Third National Wellbeing Conclave ('समरस्‍यम् 2026') is scheduled for December 6-7, 2026, at IIT Ropar, organized by the Union Ministry of Education's Department of Higher Education. The event focuses on embedding student wellbeing in higher education institutions and addressing life skills and substance use prevention. During the event, GURUSETU, a national digital library initiative for faculty capacity building under the Malaviya Mission Teacher Training Programme, will be launched.",
+      "key_points": [
+       "Event: Third National Wellbeing Conclave ('समरस्‍यम् 2026') held on December 6-7, 2026.",
+       "Venue: Indian Institute of Technology (IIT) Ropar.",
+       "Key Launch: GURUSETU digital learning platform for faculty capacity building.",
+       "Organizer: Department of Higher Education, Ministry of Education."
+      ]
+     }
+    },
+    {
+     "id": "fa0db25314e4",
+     "date": "2026-12-06",
+     "time": "2026-12-06T02:20+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC",
+      "Bank"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345958",
+     "text": {
+      "title": "Labour Ministry to Celebrate Milestone of Uplifting 50 Crore People",
+      "one_liner": "The Labour Ministry will hold a special event celebrating India's milestone of lifting nearly 50 crore citizens out of poverty.",
+      "summary": "The Ministry of Labour & Employment will organize a special programme on 7th December 2026 to celebrate India's milestone of lifting nearly 50 crore citizens out of poverty. Based on the World Bank's Poverty and Equity Brief for India, the population below USD 4.20 per day dropped from 57.7% in 2011 to 16.1% in 2023. Union Minister Dr. Mansukh Mandaviya will deliver the keynote address highlighting employment, formalisation, and social security expansion.",
+      "key_points": [
+       "Special programme scheduled for 7th December 2026 by Ministry of Labour & Employment.",
+       "World Bank data reveals India's poverty rate (USD 4.20/day) fell from 57.7% in 2011 to 16.1% in 2023.",
+       "Nearly 49.6 crore citizens were uplifted above the poverty line during this period.",
+       "Union Minister Dr. Mansukh Mandaviya will deliver the keynote address at the event."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "According to the World Bank Poverty and Equity Brief (October 2026), what percentage of India's population lived below USD 4.20 per day in 2023?",
+       "options": [
+        "57.7%",
+        "16.1%",
+        "24.5%",
+        "8.2%"
+       ],
+       "answer": 1,
+       "explanation": "The World Bank report states that India's population living below USD 4.20 per day declined from 57.7% in 2011 to 16.1% in 2023."
+      },
+      {
+       "question": "How many citizens were uplifted out of poverty in India between 2011 and 2023 according to the World Bank brief cited by the Labour Ministry?",
+       "options": [
+        "25 crore",
+        "35 crore",
+        "49.6 crore",
+        "60 crore"
+       ],
+       "answer": 2,
+       "explanation": "The decline in poverty rate translated into approximately 49.6 crore (nearly 50 crore) citizens being uplifted above the poverty line."
+      }
+     ],
+     "mcq": {
+      "question": "According to the World Bank Poverty and Equity Brief (October 2026), what percentage of India's population lived below USD 4.20 per day in 2023?",
+      "options": [
+       "57.7%",
+       "16.1%",
+       "24.5%",
+       "8.2%"
+      ],
+      "answer": 1,
+      "explanation": "The World Bank report states that India's population living below USD 4.20 per day declined from 57.7% in 2011 to 16.1% in 2023."
+     },
+     "gk": [
+      "World Bank was established in 1945"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Labour Ministry to Celebrate Milestone of Uplifting 50 Crore People",
+      "one_liner": "The Labour Ministry will hold a special event celebrating India's milestone of lifting nearly 50 crore citizens out of poverty.",
+      "summary": "The Ministry of Labour & Employment will organize a special programme on 7th December 2026 to celebrate India's milestone of lifting nearly 50 crore citizens out of poverty. Based on the World Bank's Poverty and Equity Brief for India, the population below USD 4.20 per day dropped from 57.7% in 2011 to 16.1% in 2023. Union Minister Dr. Mansukh Mandaviya will deliver the keynote address highlighting employment, formalisation, and social security expansion.",
+      "key_points": [
+       "Special programme scheduled for 7th December 2026 by Ministry of Labour & Employment.",
+       "World Bank data reveals India's poverty rate (USD 4.20/day) fell from 57.7% in 2011 to 16.1% in 2023.",
+       "Nearly 49.6 crore citizens were uplifted above the poverty line during this period.",
+       "Union Minister Dr. Mansukh Mandaviya will deliver the keynote address at the event."
+      ]
+     }
+    },
+    {
+     "id": "5443ffd70d02",
+     "date": "2026-12-06",
+     "time": "2026-12-06T02:20+05:30",
+     "category": "national",
+     "region": "gujarat",
+     "state": "Gujarat",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Ahmedabad",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345980",
+     "text": {
+      "title": "Third India Management Research Conference Commences at IIM Ahmedabad",
+      "one_liner": "IIM Ahmedabad launched the third edition of the India Management Research Conference focusing on organizational transformation in the AI era.",
+      "summary": "The Indian Institute of Management Ahmedabad is hosting the third edition of the India Management Research Conference from December 4-6, 2026. Focused on the theme Reimagining Organisations: Transformation and Value-Creation in the Age of AI, the event gathers over 1,000 scholars, academicians, and practitioners. Highlighting India's position as third globally in total research output, the conference aims to address India-centric management challenges and leverage the country's AI-literate workforce.",
+      "key_points": [
+       "3rd India Management Research Conference held at IIM Ahmedabad from December 4-6, 2026.",
+       "Theme: Reimagining Organisations: Transformation and Value-Creation in the Age of AI.",
+       "IIMA Director Prof. Bharat Bhasker stated India ranks third globally in overall research output.",
+       "Over 1,000 global researchers, academicians, and practitioners attended the event."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was the central theme of the 3rd India Management Research Conference (IMRC 2026) hosted by IIM Ahmedabad?",
+       "options": [
+        "Sustainable Development Goals in Management",
+        "Reimagining Organisations: Transformation and Value-Creation in the Age of AI",
+        "Digital Transformation in Indian Healthcare",
+        "Global Supply Chain Management in Post-Pandemic Era"
+       ],
+       "answer": 1,
+       "explanation": "The conference was centred on the theme 'Reimagining Organisations: Transformation and Value-Creation in the Age of AI'."
+      },
+      {
+       "question": "According to IIMA Director Prof. Bharat Bhasker at IMRC 2026, where does India rank globally in terms of overall research output?",
+       "options": [
+        "First",
+        "Second",
+        "Third",
+        "Fifth"
+       ],
+       "answer": 2,
+       "explanation": "Prof. Bharat Bhasker highlighted during his inaugural address that India has emerged third globally in terms of overall research output."
+      }
+     ],
+     "mcq": {
+      "question": "What was the central theme of the 3rd India Management Research Conference (IMRC 2026) hosted by IIM Ahmedabad?",
+      "options": [
+       "Sustainable Development Goals in Management",
+       "Reimagining Organisations: Transformation and Value-Creation in the Age of AI",
+       "Digital Transformation in Indian Healthcare",
+       "Global Supply Chain Management in Post-Pandemic Era"
+      ],
+      "answer": 1,
+      "explanation": "The conference was centred on the theme 'Reimagining Organisations: Transformation and Value-Creation in the Age of AI'."
+     },
+     "gk": [
+      "Headquarters of Indian Institute of Management Ahmedabad: Ahmedabad",
+      "Indian Institute of Management Ahmedabad was established in 1961",
+      "Headquarters of New York University: New York City",
+      "New York University was established in 1831"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "Third India Management Research Conference Commences at IIM Ahmedabad",
+      "one_liner": "IIM Ahmedabad launched the third edition of the India Management Research Conference focusing on organizational transformation in the AI era.",
+      "summary": "The Indian Institute of Management Ahmedabad is hosting the third edition of the India Management Research Conference from December 4-6, 2026. Focused on the theme Reimagining Organisations: Transformation and Value-Creation in the Age of AI, the event gathers over 1,000 scholars, academicians, and practitioners. Highlighting India's position as third globally in total research output, the conference aims to address India-centric management challenges and leverage the country's AI-literate workforce.",
+      "key_points": [
+       "3rd India Management Research Conference held at IIM Ahmedabad from December 4-6, 2026.",
+       "Theme: Reimagining Organisations: Transformation and Value-Creation in the Age of AI.",
+       "IIMA Director Prof. Bharat Bhasker stated India ranks third globally in overall research output.",
+       "Over 1,000 global researchers, academicians, and practitioners attended the event."
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-05",
    "items": [
     {
