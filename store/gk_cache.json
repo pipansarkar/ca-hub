@@ -1895,5 +1895,82 @@
 "organisation:True:capacity building commission": {
 "at": "2026-12-04",
 "facts": []
+},
+"organisation:True:unique identification authority of india": {
+"at": "2026-12-05",
+"facts": []
+},
+"organisation:True:national health authority": {
+"at": "2026-12-05",
+"facts": []
+},
+"organisation:True:national human rights commission": {
+"at": "2026-12-05",
+"facts": [
+{
+"en": "Headquarters of National Human Rights Commission: New Delhi",
+"hi": "राष्ट्रीय मानवाधिकार आयोग का मुख्यालय: नई दिल्ली",
+"mr": "भारतीय राष्ट्रीय मानवाधिकार आयोग चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "National Human Rights Commission was established in 1993",
+"hi": "राष्ट्रीय मानवाधिकार आयोग की स्थापना: 1993",
+"mr": "भारतीय राष्ट्रीय मानवाधिकार आयोग ची स्थापना: 1993"
+}
+]
+},
+"organisation:True:department of telecommunications": {
+"at": "2026-12-05",
+"facts": [
+{
+"en": "Headquarters of Department of Telecommunications: New Delhi",
+"bn": "টেলিযোগাযোগ বিভাগ-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "दूरसंचार विभाग का मुख्यालय: नई दिल्ली"
+}
+]
+},
+"state:True:nagaland": {
+"at": "2026-12-05",
+"facts": [
+{
+"en": "Capital of Nagaland: Kohima",
+"bn": "নাগাল্যান্ড-এর রাজধানী: কোহিমা",
+"hi": "नागालैण्ड की राजधानी: कोहिमा",
+"mr": "नागालँड ची राजधानी: कोहिमा"
+}
+]
+},
+"organisation:True:indian air force": {
+"at": "2026-12-05",
+"facts": [
+{
+"en": "Headquarters of Indian Air Force: New Delhi",
+"bn": "ভারতীয় বিমানবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "भारतीय वायुसेना का मुख्यालय: नई दिल्ली",
+"mr": "भारतीय वायुसेना चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Indian Air Force was established in 1932",
+"bn": "ভারতীয় বিমানবাহিনী প্রতিষ্ঠিত হয় 1932 সালে",
+"hi": "भारतीय वायुसेना की स्थापना: 1932",
+"mr": "भारतीय वायुसेना ची स्थापना: 1932"
+}
+]
+},
+"organisation:True:ministry of labour and employment": {
+"at": "2026-12-05",
+"facts": []
+},
+"organisation:True:sports authority of india": {
+"at": "2026-12-05",
+"facts": []
+},
+"organisation:True:central institute of petrochemicals engineering and technology": {
+"at": "2026-12-05",
+"facts": []
+},
+"organisation:True:indian institute of technology jammu": {
+"at": "2026-12-05",
+"facts": []
 }
 }
