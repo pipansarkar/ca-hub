@@ -2124,5 +2124,51 @@
 "organisation:True:prime minister's office": {
 "at": "2026-12-06",
 "facts": []
+},
+"organisation:False:brics": {
+"at": "2026-12-06",
+"facts": []
+},
+"organisation:False:unesco": {
+"at": "2026-12-06",
+"facts": [
+{
+"en": "Headquarters of UNESCO: Paris",
+"bn": "জাতিসংঘ শিক্ষা, বিজ্ঞান ও সংস্কৃতি সংস্থা-এর সদর দপ্তর: প্যারিস",
+"hi": "संयुक्त राष्ट्र शैक्षिक, वैज्ञानिक और सांस्कृतिक संगठन का मुख्यालय: पेरिस",
+"mr": "युनेस्को चे मुख्यालय: पॅरिस"
+},
+{
+"en": "UNESCO was established in 1945",
+"bn": "জাতিসংঘ শিক্ষা, বিজ্ঞান ও সংস্কৃতি সংস্থা প্রতিষ্ঠিত হয় 1945 সালে",
+"hi": "संयुक्त राष्ट्र शैक्षिक, वैज्ञानिक और सांस्कृतिक संगठन की स्थापना: 1945",
+"mr": "युनेस्को ची स्थापना: 1945"
+}
+]
+},
+"organisation:True:csir-central road research institute": {
+"at": "2026-12-06",
+"facts": []
+},
+"organisation:True:economic times": {
+"at": "2026-12-06",
+"facts": [
+{
+"en": "Headquarters of The Economic Times: Mumbai",
+"bn": "দি ইকোনমিক টাইমস-এর সদর দপ্তর: মুম্বই",
+"hi": "दि इकॉनोमिक टाइम्स हिंदी का मुख्यालय: मुम्बई",
+"mr": "द इकॉनॉमिक टाइम्स चे मुख्यालय: मुंबई"
+},
+{
+"en": "The Economic Times was established in 1961",
+"bn": "দি ইকোনমিক টাইমস প্রতিষ্ঠিত হয় 1961 সালে",
+"hi": "दि इकॉनोमिक टाइम्स हिंदी की स्थापना: 1961",
+"mr": "द इकॉनॉमिक टाइम्स ची स्थापना: 1961"
+}
+]
+},
+"organisation:True:samata sainik dal": {
+"at": "2026-12-06",
+"facts": []
 }
 }

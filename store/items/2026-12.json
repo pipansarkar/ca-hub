@@ -1,5 +1,737 @@
 [
  {
+  "id": "027a5e9faf25",
+  "date": "2026-12-07",
+  "time": "2026-12-07T02:21+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346202",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Prime Minister Shares 2026 Wrapped Highlighting Key National Milestones",
+    "one_liner": "Prime Minister Narendra Modi shared an 18-slide ‘2026 Wrapped’ presentation detailing India's key socio-economic, technological, and diplomatic milestones.",
+    "summary": "Prime Minister Narendra Modi released an 18-slide ‘2026 Wrapped’ presentation showcasing India's achievements across multiple sectors in 2026. The recap highlights a 7.9 percent GDP growth in the second quarter of FY27, economic and trade pacts including the India-European Union trade agreement, hosting the AI Summit and BRICS Summit 2026, progress toward zero Naxal-affected districts, 33 percent women's reservation, non-fossil energy expansion to 300 GW, and achievements in sports and technology.",
+    "points": [
+     "Prime Minister Shri Narendra Modi shared the 18-slide ‘2026 Wrapped’ presentation.",
+     "Second quarter FY27 GDP growth recorded at 7.9 percent.",
+     "Non-fossil clean energy capacity expanded to 300 GW.",
+     "Milestones include hosting the BRICS Summit 2026 and the India-European Union trade pact."
+    ],
+    "static_gk": "BRICS is an intergovernmental organization comprising Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Iran, and the United Arab Emirates.",
+    "mcqs": [
+     {
+      "question": "What was India's GDP growth rate in the second quarter of FY27 as highlighted in ‘2026 Wrapped’?",
+      "options": [
+       "6.5 percent",
+       "7.2 percent",
+       "7.9 percent",
+       "8.1 percent"
+      ],
+      "explanation": "The GDP growth rate in the second quarter of FY27 was recorded at 7.9 percent."
+     },
+     {
+      "question": "What is the non-fossil clean energy capacity mentioned in the 2026 year-end recap?",
+      "options": [
+       "150 GW",
+       "300 GW",
+       "450 GW",
+       "500 GW"
+      ],
+      "explanation": "The recap notes the expansion of non-fossil clean energy capacity to 300 GW."
+     }
+    ]
+   },
+   "bn": {
+    "title": "প্রধানমন্ত্রী দেশের মূল মাইলফলকগুলি তুলে ধরে ২০২৬ র‍্যাপড শেয়ার করলেন (Prime Minister Shares 2026 Wrapped Highlighting Key National Milestones)",
+    "one_liner": "প্রধানমন্ত্রী নরেন্দ্র মোদী ভারতের মূল সামাজিক-অর্থনৈতিক, প্রযুক্তিগত এবং কূটনৈতিক মাইলফলকগুলির বিবরণ দিয়ে একটি ১৮টি স্লাইডের ‘২০২৬ র‍্যাপড’ (‘2026 Wrapped’) উপস্থাপনা শেয়ার করেছেন।",
+    "summary": "প্রধানমন্ত্রী নরেন্দ্র মোদী ২০২৬ সালে ভারতের বিভিন্ন খাতের অর্জনগুলি প্রদর্শন করে একটি ১৮টি স্লাইডের ‘২০২৬ র‍্যাপড’ (‘2026 Wrapped’) উপস্থাপনা প্রকাশ করেছেন। এই সংক্ষিপ্তসারটিতে অর্থবছরের (FY27) দ্বিতীয় ত্রৈমাসিকে ৭.৯ শতাংশ জিডিপি (GDP) প্রবৃদ্ধি, ভারত-ইউরোপীয় ইউনিয়ন বাণিজ্য চুক্তি সহ অর্থনৈতিক ও বাণিজ্য চুক্তি, এআই শীর্ষ সম্মেলন (AI Summit) এবং ব্রিকস শীর্ষ সম্মেলন ২০২৬ (BRICS Summit 2026) আয়োজন, নকশাল-প্রভাবিত জেলাগুলিকে শূন্যে নামিয়ে আনার ক্ষেত্রে অগ্রগতি, ৩৩ শতাংশ নারী সংরক্ষণ, অ-জীবাশ্ম শক্তির প্রসার ৩০০ গিগাওয়াটে উন্নীত করা এবং খেলাধুলা ও প্রযুক্তিতে অর্জনের কথা তুলে ধরা হয়েছে।",
+    "points": [
+     "প্রধানমন্ত্রী শ্রী নরেন্দ্র মোদী ১৮টি স্লাইডের ‘২০২৬ র‍্যাপড’ (‘2026 Wrapped’) উপস্থাপনাটি শেয়ার করেছেন।",
+     "অর্থবছর (FY27)-এর দ্বিতীয় ত্রৈমাসিকে জিডিপি (GDP) প্রবৃদ্ধি ৭.৯ শতাংশ রেকর্ড করা হয়েছে।",
+     "অ-জীবাশ্ম পরিচ্ছন্ন শক্তির ক্ষমতা প্রসারিত হয়ে ৩০০ গিগাওয়াট হয়েছে।",
+     "মাইলফলকগুলির মধ্যে ব্রিকস শীর্ষ সম্মেলন ২০২৬ (BRICS Summit 2026) এবং ভারত-ইউরোপীয় ইউনিয়ন বাণিজ্য চুক্তি আয়োজন অন্তর্ভুক্ত রয়েছে।"
+    ],
+    "static_gk": "ব্রিকস (BRICS) হলো ব্রাজিল, রাশিয়া, ভারত, চীন, দক্ষিণ আফ্রিকা, মিশর, ইথিওপিয়া, ইরান এবং সংযুক্ত আরব আমিরাতকে নিয়ে গঠিত একটি আন্তঃসরকারি সংস্থা।",
+    "mcqs": [
+     {
+      "question": "‘২০২৬ র‍্যাপড’ (‘2026 Wrapped’)-এ তুলে ধরা তথ্য অনুযায়ী অর্থবছর (FY27)-এর দ্বিতীয় ত্রৈমাসিকে ভারতের জিডিপি (GDP) প্রবৃদ্ধির হার কত ছিল?",
+      "options": [
+       "৬.৫ শতাংশ",
+       "৭.২ শতাংশ",
+       "৭.৯ শতাংশ",
+       "৮.১ শতাংশ"
+      ],
+      "explanation": "অর্থবছর (FY27)-এর দ্বিতীয় ত্রৈমাসিকে জিডিপি (GDP) প্রবৃদ্ধির হার ৭.৯ শতাংশ রেকর্ড করা হয়েছে।"
+     },
+     {
+      "question": "২০২৬ সালের বছর শেষের সংক্ষিপ্তসারে কোন অ-জীবাশ্ম পরিচ্ছন্ন শক্তির ক্ষমতার কথা উল্লেখ করা হয়েছে?",
+      "options": [
+       "১৫০ গিগাওয়াট",
+       "৩০০ গিগাওয়াট",
+       "৪৫০ গিগাওয়াট",
+       "৫০০ গিগাওয়াট"
+      ],
+      "explanation": "সংক্ষিপ্তসারে অ-জীবাশ্ম পরিচ্ছন্ন শক্তির ক্ষমতা প্রসারিত হয়ে ৩০০ গিগাওয়াটে পৌঁছানোর কথা উল্লেখ করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "प्रधान मंत्री ने प्रमुख राष्ट्रीय मील के पत्थर को उजागर करते हुए 2026 रैप्ड साझा किया",
+    "one_liner": "प्रधान मंत्री नरेंद्र मोदी ने भारत के प्रमुख सामाजिक-आर्थिक, तकनीकी और कूटनीतिक मील के पत्थरों का विवरण देते हुए 18-स्लाइड की '2026 रैप्ड' प्रस्तुति साझा की।",
+    "summary": "प्रधान मंत्री नरेंद्र मोदी ने 2026 में कई क्षेत्रों में भारत की उपलब्धियों को प्रदर्शित करते हुए 18-स्लाइड की '2026 रैप्ड' प्रस्तुति जारी की। इस रीकैप में वित्त वर्ष 27 की दूसरी तिमाही में 7.9 प्रतिशत जीडीपी वृद्धि, भारत-यूरोपीय संघ व्यापार समझौते सहित आर्थिक और व्यापार समझौते, एआई शिखर सम्मेलन और ब्रिक्स शिखर सम्मेलन 2026 की मेजबानी, शून्य नक्सल-प्रभावित जिलों की ओर प्रगति, 33 प्रतिशत महिला आरक्षण, गैर-जीवाश्म ऊर्जा का 300 गीगावॉट तक विस्तार, और खेल तथा प्रौद्योगिकी में उपलब्धियों को उजागर किया गया है।",
+    "points": [
+     "प्रधान मंत्री श्री नरेंद्र मोदी ने 18-स्लाइड की '2026 रैप्ड' प्रस्तुति साझा की।",
+     "वित्त वर्ष 27 की दूसरी तिमाही में जीडीपी वृद्धि 7.9 प्रतिशत दर्ज की गई।",
+     "गैर-जीवाश्म स्वच्छ ऊर्जा क्षमता बढ़कर 300 गीगावॉट हो गई।",
+     "मील के पत्थरों में ब्रिक्स शिखर सम्मेलन 2026 और भारत-यूरोपीय संघ व्यापार समझौते की मेजबानी शामिल है।"
+    ],
+    "static_gk": "ब्रिक्स (BRICS) ब्राजील, रूस, भारत, चीन, दक्षिण अफ्रीका, मिस्र, इथियोपिया, ईरान और संयुक्त अरब अमीरात से मिलकर बना एक अंतर-सरकारी संगठन है।",
+    "mcqs": [
+     {
+      "question": "'2026 रैप्ड' में हाइलाइट किए गए अनुसार वित्त वर्ष 27 की दूसरी तिमाही में भारत की जीडीपी वृद्धि दर क्या थी?",
+      "options": [
+       "6.5 प्रतिशत",
+       "7.2 प्रतिशत",
+       "7.9 प्रतिशत",
+       "8.1 प्रतिशत"
+      ],
+      "explanation": "वित्त वर्ष 27 की दूसरी तिमाही में जीडीपी वृद्धि दर 7.9 प्रतिशत दर्ज की गई थी।"
+     },
+     {
+      "question": "2026 के वर्ष-अंत के रीकैप में उल्लिखित गैर-जीवाश्म स्वच्छ ऊर्जा क्षमता क्या है?",
+      "options": [
+       "150 गीगावॉट",
+       "300 गीगावॉट",
+       "450 गीगावॉट",
+       "500 गीगावॉट"
+      ],
+      "explanation": "रीकैप में गैर-जीवाश्म स्वच्छ ऊर्जा क्षमता के 300 गीगावॉट तक विस्तार का उल्लेख है।"
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Prime Minister's Office",
+    "short": "PMO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "European Union",
+    "short": "EU",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "BRICS",
+    "short": "",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of European Union: Brussels",
+    "bn": "ইউরোপীয় ইউনিয়ন-এর সদর দপ্তর: ব্রাসেলস",
+    "hi": "यूरोपीय संघ का मुख्यालय: ब्रसेल्स",
+    "mr": "युरोपीय संघ चे मुख्यालय: ब्रसेल्स"
+   },
+   {
+    "en": "European Union was established in 1993",
+    "bn": "ইউরোপীয় ইউনিয়ন প্রতিষ্ঠিত হয় 1993 সালে",
+    "hi": "यूरोपीय संघ की स्थापना: 1993",
+    "mr": "युरोपीय संघ ची स्थापना: 1993"
+   }
+  ]
+ },
+ {
+  "id": "2b13f1d3a083",
+  "date": "2026-12-07",
+  "time": "2026-12-07T02:21+05:30",
+  "region": "delhi",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346191",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Prime Minister to Inaugurate The India Biennale’26 in Delhi",
+    "one_liner": "Prime Minister Narendra Modi will inaugurate The India Biennale’26 at Purana Qila, New Delhi, a 108-day celebration of contemporary art and culture.",
+    "summary": "Prime Minister Shri Narendra Modi will inaugurate The India Biennale’26 on 7th December 2026 at Purana Qila, New Delhi. Based on the Upanishadic theme “Tat Tvam Asi -You Are That”, the 108-day cultural celebration will run until 21st March 2027 across 22 venues in Delhi, including UNESCO World Heritage Sites. The event brings together artists, architects, and designers from India and 10 countries through exhibitions, performances, and a dedicated Student Biennale.",
+    "points": [
+     "Inauguration scheduled for 7th December 2026 at Purana Qila, New Delhi.",
+     "Theme of the Biennale is “Tat Tvam Asi -You Are That” inspired by the Upanishads.",
+     "Events span 108 days across 22 venues in Delhi involving 10 countries.",
+     "Includes a Student Biennale showcasing works of 108 young student artists."
+    ],
+    "static_gk": "Purana Qila (Old Fort) in Delhi is believed to stand on the site of the ancient city of Indraprastha.",
+    "mcqs": [
+     {
+      "question": "What is the theme of The India Biennale’26?",
+      "options": [
+       "Vasudhaiva Kutumbakam",
+       "Tat Tvam Asi -You Are That",
+       "Ek Bharat Shreshtha Bharat",
+       "Amrit Kaal Art"
+      ],
+      "explanation": "The theme of The India Biennale’26, inspired by the Upanishads, is “Tat Tvam Asi -You Are That”."
+     },
+     {
+      "question": "For how many days is The India Biennale’26 scheduled to be held?",
+      "options": [
+       "50 days",
+       "75 days",
+       "108 days",
+       "365 days"
+      ],
+      "explanation": "The Biennale will be held from 4th December 2026 to 21st March 2027, spanning 108 days."
+     }
+    ]
+   },
+   "bn": {
+    "title": "দিল্লিতে ‘দ্য ইন্ডিয়া বিয়েনালে’২৬’ (The India Biennale’26) উদ্বোধন করবেন প্রধানমন্ত্রী",
+    "one_liner": "প্রধানমন্ত্রী নরেন্দ্র মোদী নতুন দিল্লির পুরানা কেল্লায় সমসাময়িক শিল্প ও সংস্কৃতির ১০৮ দিনব্যাপী উৎসব ‘দ্য ইন্ডিয়া বিয়েনালে’২৬’ (The India Biennale’26) উদ্বোধন করবেন।",
+    "summary": "প্রধানমন্ত্রী শ্রী নরেন্দ্র মোদী ২০২৬ সালের ৭ই ডিসেম্বর নতুন দিল্লির পুরানা কেল্লায় ‘দ্য ইন্ডিয়া বিয়েনালে’২৬’ (The India Biennale’26) উদ্বোধন করবেন। উপনিষদের “তত ত্বম অসি - তুমিই সেই” (“Tat Tvam Asi -You Are That”) থিমের উপর ভিত্তি করে এই ১০৮ দিনব্যাপী সাংস্কৃতিক উৎসবটি ইউনেস্কো ওয়ার্ল্ড হেরিটেজ সাইট সহ দিল্লির ২২টি ভেন্যুতে ২০২৭ সালের ২১শে মার্চ পর্যন্ত চলবে। এই ইভেন্টটি ভারত এবং ১০টি দেশের শিল্পী, স্থপতি এবং ডিজাইনারদের প্রদর্শনী, পরিবেশনা এবং একটি নির্দিষ্ট ছাত্র বিয়েনালে (Student Biennale)-র মাধ্যমে একত্রিত করে।",
+    "points": [
+     "নতুন দিল্লির পুরানা কেল্লায় ২০২৬ সালের ৭ই ডিসেম্বর উদ্বোধনের দিন ধার্য করা হয়েছে।",
+     "বিয়েনালে-র থিমটি উপনিষদ দ্বারা অনুপ্রাণিত “তত ত্বম অসি - তুমিই সেই” (“Tat Tvam Asi -You Are That”)।",
+     "অনুষ্ঠানগুলি ১০টি দেশের অংশগ্রহণে দিল্লির ২২টি ভেন্যুতে ১০৮ দিন ধরে চলবে।",
+     "এতে ১০৮ জন তরুণ ছাত্র শিল্পীর কাজ প্রদর্শনের জন্য একটি ছাত্র বিয়েনালে (Student Biennale) অন্তর্ভুক্ত রয়েছে।"
+    ],
+    "static_gk": "দিল্লির পুরানা কেল্লা (Purana Qila) প্রাচীন শহর ইন্দ্রপ্রস্থের স্থানে অবস্থিত বলে মনে করা হয়।",
+    "mcqs": [
+     {
+      "question": "‘দ্য ইন্ডিয়া বিয়েনালে’২৬’ (The India Biennale’26)-এর থিম কী?",
+      "options": [
+       "বসুধৈব কুটুম্বকম",
+       "তত ত্বম অসি - তুমিই সেই (Tat Tvam Asi -You Are That)",
+       "এক ভারত শ্রেষ্ঠ ভারত",
+       "অমৃতকাল শিল্প"
+      ],
+      "explanation": "উপনিষদ দ্বারা অনুপ্রাণিত ‘দ্য ইন্ডিয়া বিয়েনালে’২৬’ (The India Biennale’26)-এর থিম হলো “তত ত্বম অসি - তুমিই সেই” (“Tat Tvam Asi -You Are That”)।"
+     },
+     {
+      "question": "‘দ্য ইন্ডিয়া বিয়েনালে’২৬’ (The India Biennale’26) কত দিনের জন্য অনুষ্ঠিত হওয়ার কথা রয়েছে?",
+      "options": [
+       "৫০ দিন",
+       "৭৫ দিন",
+       "১০৮ দিন",
+       "৩৬৫ দিন"
+      ],
+      "explanation": "বিয়েনালেটি ২০২৬ সালের ৪ঠা ডিসেম্বর থেকে ২০২৭ সালের ২১শে মার্চ পর্যন্ত ১০৮ দিন ধরে অনুষ্ঠিত হবে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "प्रधान मंत्री दिल्ली में द इंडिया बिएनले 2026 का उद्घाटन करेंगे",
+    "one_liner": "प्रधान मंत्री नरेंद्र मोदी समकालीन कला और संस्कृति के 108 दिवसीय उत्सव, द इंडिया बिएनले 2026 (The India Biennale’26) का उद्घाटन पुराना किला, नई दिल्ली में करेंगे।",
+    "summary": "प्रधान मंत्री श्री नरेंद्र मोदी 7 दिसंबर 2026 को पुराना किला, नई दिल्ली में द इंडिया बिएनले 2026 का उद्घाटन करेंगे। उपनिषद के विषय \"तत् त्वम असि - तुम वही हो\" पर आधारित, यह 108 दिवसीय सांस्कृतिक उत्सव यूनेस्को विश्व धरोहर स्थलों सहित दिल्ली के 22 स्थानों पर 21 मार्च 2027 तक चलेगा। यह आयोजन प्रदर्शनियों, प्रस्तुतियों और एक समर्पित छात्र बिएनले के माध्यम से भारत और 10 देशों के कलाकारों, वास्तुकारों और डिजाइनरों को एक साथ लाता है।",
+    "points": [
+     "उद्घाटन 7 दिसंबर 2026 को पुराना किला, नई दिल्ली में निर्धारित है।",
+     "बिएनले का विषय उपनिषदों से प्रेरित \"तत् त्वम असि - तुम वही हो\" है।",
+     "यह कार्यक्रम 10 देशों को शामिल करते हुए दिल्ली में 22 स्थानों पर 108 दिनों तक चलेगा।",
+     "इसमें 108 युवा छात्र कलाकारों के कार्यों को प्रदर्शित करने वाला एक छात्र बिएनले शामिल है।"
+    ],
+    "static_gk": "माना जाता है कि दिल्ली का पुराना किला प्राचीन शहर इंद्रप्रस्थ के स्थल पर स्थित है।",
+    "mcqs": [
+     {
+      "question": "द इंडिया बिएनले 2026 का विषय क्या है?",
+      "options": [
+       "वसुधैव कुटुंबकम",
+       "तत् त्वम असि - तुम वही हो",
+       "एक भारत श्रेष्ठ भारत",
+       "अमृत काल कला"
+      ],
+      "explanation": "उपनिषदों से प्रेरित द इंडिया बिएनले 2026 का विषय \"तत् त्वम असि - तुम वही हो\" है।"
+     },
+     {
+      "question": "द इंडिया बिएनले 2026 कितने दिनों के लिए आयोजित होने के लिए निर्धारित है?",
+      "options": [
+       "50 दिन",
+       "75 दिन",
+       "108 दिन",
+       "365 दिन"
+      ],
+      "explanation": "बिएनले 4 दिसंबर 2026 से 21 मार्च 2027 तक 108 दिनों की अवधि के लिए आयोजित किया जाएगा।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पंतप्रधान दिल्लीत 'द इंडिया बिएन्नाले २६' (The India Biennale’26) चे उद्घाटन करणार आहेत",
+    "one_liner": "पंतप्रधान नरेंद्र मोदी नवीन दिल्लीतील पुरणा किल्ला येथे समकालीन कला आणि संस्कृतीचा १०८ दिवसांचा उत्सव असलेल्या 'द इंडिया बिएन्नाले २६' (The India Biennale’26) चे उद्घाटन करतील.",
+    "summary": "पंतप्रधान श्री. नरेंद्र मोदी ७ डिसेंबर २०२६ रोजी नवीन दिल्लीतील पुरणा किल्ला येथे 'द इंडिया बिएन्नाले २६' (The India Biennale’26) चे उद्घाटन करतील. उपनिषदांमधील “तत्त्वमसि - तूच तो आहेस” (“Tat Tvam Asi -You Are That”) या थीमवर आधारित, हा १०८ दिवसांचा सांस्कृतिक उत्सव युनेस्कोच्या जागतिक वारसा स्थळांसह (UNESCO World Heritage Sites) दिल्लीतील २२ ठिकाणी २१ मार्च २०२७ पर्यंत चालेल. हा कार्यक्रम प्रदर्शने, सादरीकरणे आणि एका समर्पित विद्यार्थी बिएन्नाले (Student Biennale) द्वारे भारत आणि १० देशांमधील कलाकार, वास्तुविशारद आणि डिझायनर्सना एकत्र आणतो.",
+    "points": [
+     "उद्घाटन ७ डिसेंबर २०२६ रोजी पुरणा किल्ला, नवीन दिल्ली येथे निश्चित केले आहे.",
+     "बिएन्नालेची थीम उपनिषदांपासून प्रेरित “तत्त्वमसि - तूच तो आहेस” (“Tat Tvam Asi -You Are That”) ही आहे.",
+     "हे कार्यक्रम १० देशांचा सहभाग घेऊन दिल्लीतील २२ ठिकाणी १०८ दिवस चालतात.",
+     "यात १०८ तरुण विद्यार्थी कलाकारांची कलाकृती दर्शवणारा विद्यार्थी बिएन्नाले (Student Biennale) समाविष्ट आहे."
+    ],
+    "static_gk": "दिल्लीतील पुरणा किल्ला (Old Fort) हा प्राचीन इंद्राप्रस्थ शहराच्या जागी उभा असल्याचा विश्वास आहे.",
+    "mcqs": [
+     {
+      "question": "'द इंडिया बिएन्नाले २६' (The India Biennale’26) ची थीम काय आहे?",
+      "options": [
+       "वसुधैव कुटुंबकम्",
+       "तत्त्वमसि - तूच तो आहेस (Tat Tvam Asi -You Are That)",
+       "एक भारत श्रेष्ठ भारत",
+       "अमृत काळ कला"
+      ],
+      "explanation": "'द इंडिया बिएन्नाले २६' (The India Biennale’26) ची थीम उपनिषदांपासून प्रेरित “तत्त्वमसि - तूच तो आहेस” (“Tat Tvam Asi -You Are That”) ही आहे."
+     },
+     {
+      "question": "'द इंडिया बिएन्नाले २६' (The India Biennale’26) किती दिवस आयोजित करण्याचे ठरवले आहे?",
+      "options": [
+       "५० दिवस",
+       "७५ दिवस",
+       "१०८ दिवस",
+       "३६५ दिवस"
+      ],
+      "explanation": "हे बिएन्नाले ४ डिसेंबर २०२६ ते २१ मार्च २०२७ पर्यंत आयोजित केले जाईल, जे १०८ दिवस चालेल."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Purana Qila",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   },
+   {
+    "name": "UNESCO",
+    "short": "",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of UNESCO: Paris",
+    "bn": "জাতিসংঘ শিক্ষা, বিজ্ঞান ও সংস্কৃতি সংস্থা-এর সদর দপ্তর: প্যারিস",
+    "hi": "संयुक्त राष्ट्र शैक्षिक, वैज्ञानिक और सांस्कृतिक संगठन का मुख्यालय: पेरिस",
+    "mr": "युनेस्को चे मुख्यालय: पॅरिस"
+   },
+   {
+    "en": "UNESCO was established in 1945",
+    "bn": "জাতিসংঘ শিক্ষা, বিজ্ঞান ও সংস্কৃতি সংস্থা প্রতিষ্ঠিত হয় 1945 সালে",
+    "hi": "संयुक्त राष्ट्र शैक्षिक, वैज्ञानिक और सांस्कृतिक संगठन की स्थापना: 1945",
+    "mr": "युनेस्को ची स्थापना: 1945"
+   }
+  ]
+ },
+ {
+  "id": "2a046c4119d2",
+  "date": "2026-12-07",
+  "time": "2026-12-07T02:21+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346204",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "CSIR-CRRI Honoured with ET Infra Leadership Award 2026",
+    "one_liner": "CSIR-CRRI won the ET Infra Leadership Award 2026 for its Steel Slag Road Technology under the sustainable infrastructure category.",
+    "summary": "The CSIR-Central Road Research Institute (CSIR-CRRI), New Delhi, received the Economic Times Infra Leadership Award 2026 in the \"Sustainable & Circular Infrastructure Innovation of the Year\" category. The award recognizes its pioneering Steel Slag Road Technology, which transforms industrial steel slag waste into valuable road construction material, promoting circular economy practices and resource conservation across India.",
+    "points": [
+     "Awarded under the 'Sustainable & Circular Infrastructure Innovation of the Year' category.",
+     "Recognizes the indigenous Steel Slag Road Technology developed by CSIR-CRRI.",
+     "Technology enables up to 100 percent replacement of natural aggregates in roads using steel slag.",
+     "Previous milestones include the world's longest steel slag road built in Raigarh, Chhattisgarh."
+    ],
+    "static_gk": "CSIR-Central Road Research Institute (CSIR-CRRI) is located in New Delhi.",
+    "mcqs": [
+     {
+      "question": "Which award was recently conferred upon CSIR-CRRI for its Steel Slag Road Technology?",
+      "options": [
+       "National Technology Award",
+       "ET Infra Leadership Award 2026",
+       "Swachh Bharat Innovation Award",
+       "Prime Minister's Infrastructure Prize"
+      ],
+      "explanation": "CSIR-CRRI was honoured with the Economic Times Infra Leadership Award 2026."
+     },
+     {
+      "question": "Who developed the Steel Slag Road Technology at CSIR-CRRI?",
+      "options": [
+       "Dr. Ch. Ravi Sekhar",
+       "Shri Satish Pandey",
+       "Dr. Virendra Kumar",
+       "Shri Narendra Modi"
+      ],
+      "explanation": "The technology was developed by Shri Satish Pandey, Scientist G and Head, Flexible Pavement Division, CSIR-CRRI."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সিএসআইআর-সিআরআরআই (CSIR-CRRI) ইটি ইনফ্রা লিডারশিপ অ্যাওয়ার্ড ২০২৬ (ET Infra Leadership Award 2026) এ ভূষিত হয়েছে",
+    "one_liner": "সিএসআইআর-সিআরআরআই (CSIR-CRRI) টেকসই অবকাঠামো বিভাগের অধীনে তাদের স্টিল স্ল্যাগ রোড টেকনোলজি (Steel Slag Road Technology)-র জন্য ইটি ইনফ্রা লিডারশিপ অ্যাওয়ার্ড ২০২৬ (ET Infra Leadership Award 2026) জিতেছে।",
+    "summary": "নতুন দিল্লির সিএসআইআর-সেন্ট্রাল রোড রিসার্চ ইনস্টিটিউট (CSIR-Central Road Research Institute বা CSIR-CRRI), \"সাসটেইনেবল অ্যান্ড সার্কুলার ইনফ্রাস্ট্রাকচার ইনোভেশন অফ দ্য ইয়ার\" (\"Sustainable & Circular Infrastructure Innovation of the Year\") বিভাগে ইকোনমিক টাইমস ইনফ্রা লিডারশিপ অ্যাওয়ার্ড ২০২৬ (Economic Times Infra Leadership Award 2026) অর্জন করেছে। এই পুরস্কারটি তাদের অগ্রণী স্টিল স্ল্যাগ রোড টেকনোলজিকে স্বীকৃতি দেয়, যা শিল্প বর্জ্য স্টিল স্ল্যাগ বা ইস্পাত তৈরির উপজাতকে মূল্যবান রাস্তা নির্মাণের উপাদানে রূপান্তরিত করে, যা ভারত জুড়ে বৃত্তাকার অর্থনীতি অনুশীলন এবং সম্পদ সংরক্ষণের প্রচার করে।",
+    "points": [
+     "'সাসটেইনেবল অ্যান্ড সার্কুলার ইনফ্রাস্ট্রাকচার ইনোভেশন অফ দ্য ইয়ার' ('Sustainable & Circular Infrastructure Innovation of the Year') বিভাগের অধীনে পুরস্কৃত করা হয়েছে।",
+     "এটি সিএসআইআর-সিআরআরআই (CSIR-CRRI) দ্বারা বিকশিত দেশীয় স্টিল স্ল্যাগ রোড টেকনোলজিকে স্বীকৃতি দেয়।",
+     "এই প্রযুক্তিটি স্টিল স্ল্যাগ ব্যবহার করে রাস্তা তৈরিতে প্রাকৃতিক সামগ্রীর ১০০ শতাংশ পর্যন্ত প্রতিস্থাপন সক্ষম করে তোলে।",
+     "পূর্ববর্তী মাইলফলকগুলির মধ্যে ছত্তিশগড়ের রায়গড়ে নির্মিত বিশ্বের দীর্ঘতম স্টিল স্ল্যাগ রাস্তা অন্তর্ভুক্ত রয়েছে।"
+    ],
+    "static_gk": "সিএসআইআর-সেন্ট্রাল রোড রিসার্চ ইনস্টিটিউট (CSIR-Central Road Research Institute বা CSIR-CRRI) নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "স্টিল স্ল্যাগ রোড টেকনোলজি (Steel Slag Road Technology)-র জন্য সম্প্রতি সিএসআইআর-সিআরআরআই (CSIR-CRRI)-কে কোন পুরস্কার প্রদান করা হয়েছে?",
+      "options": [
+       "জাতীয় প্রযুক্তি পুরস্কার (National Technology Award)",
+       "ইটি ইনফ্রা লিডারশিপ অ্যাওয়ার্ড ২০২৬ (ET Infra Leadership Award 2026)",
+       "স্বচ্ছ ভারত উদ্ভাবন পুরস্কার (Swachh Bharat Innovation Award)",
+       "প্রধানমন্ত্রীর অবকাঠামো পুরস্কার (Prime Minister's Infrastructure Prize)"
+      ],
+      "explanation": "সিএসআইআর-সিআরআরআই (CSIR-CRRI) ইকোনমিক টাইমস ইনফ্রা লিডারশিপ অ্যাওয়ার্ড ২০২৬ (Economic Times Infra Leadership Award 2026) এ ভূষিত হয়েছে।"
+     },
+     {
+      "question": "সিএসআইআর-সিআরআরআই (CSIR-CRRI)-তে কে স্টিল স্ল্যাগ রোড টেকনোলজি (Steel Slag Road Technology) বিকশিত করেছেন?",
+      "options": [
+       "ডঃ সি এইচ রবি শেখর",
+       "শ্রী সতীশ পান্ডে",
+       "ডঃ বীরেন্দ্র কুমার",
+       "শ্রী নরেন্দ্র মোদী"
+      ],
+      "explanation": "প্রযুক্তিটি সিএসআইআর-সিআরআরআই (CSIR-CRRI)-এর ফ্লেক্সিবল পেভমেন্ট ডিভিশনের বিজ্ঞানী জি এবং প্রধান শ্রী সতীশ পান্ডে বিকশিত করেছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सीएसआईआर-सीआरआरआई को ईटी इंफ्रा लीडरशिप अवार्ड 2026 से सम्मानित किया गया",
+    "one_liner": "सीएसआईआर-सीआरआरआई ने टिकाऊ बुनियादी ढांचा श्रेणी के तहत अपनी स्टील स्लैग रोड टेक्नोलॉजी के लिए ईटी इंफ्रा लीडरशिप अवार्ड 2026 जीता।",
+    "summary": "सीएसआईआर-केंद्रीय सड़क अनुसंधान संस्थान (CSIR-CRRI), नई दिल्ली को \"वर्ष का सस्टेनेबल एंड सर्कुलर इंफ्रास्ट्रक्चर इनोवेशन\" श्रेणी में इकोनॉमिक टाइम्स इंफ्रा लीडरशिप अवार्ड 2026 प्राप्त हुआ। यह पुरस्कार इसकी अग्रणी स्टील स्लैग रोड टेक्नोलॉजी को मान्यता देता है, जो भारत भर में चक्रीय अर्थव्यवस्था प्रथाओं और संसाधन संरक्षण को बढ़ावा देते हुए औद्योगिक स्टील स्लैग कचरे को मूल्यवान सड़क निर्माण सामग्री में बदलती है।",
+    "points": [
+     "'वर्ष का सस्टेनेबल एंड सर्कुलर इंफ्रास्ट्रक्चर इनोवेशन' श्रेणी के तहत सम्मानित किया गया।",
+     "सीएसआईआर-सीआरआरआई द्वारा विकसित स्वदेशी स्टील स्लैग रोड टेक्नोलॉजी को मान्यता देता है।",
+     "यह तकनीक स्टील स्लैग का उपयोग करके सड़कों में प्राकृतिक समुच्चय के 100 प्रतिशत तक प्रतिस्थापन को सक्षम बनाती है।",
+     "पिछले मील के पत्थरों में छत्तीसगढ़ के रायगढ़ में बनी दुनिया की सबसे लंबी स्टील स्लैग सड़क शामिल है।"
+    ],
+    "static_gk": "सीएसआईआर-केंद्रीय सड़क अनुसंधान संस्थान (CSIR-CRRI) नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "हाल ही में किस पुरस्कार से सीएसआईआर-सीआरआरआई को उसकी स्टील स्लैग रोड टेक्नोलॉजी के लिए सम्मानित किया गया?",
+      "options": [
+       "राष्ट्रीय प्रौद्योगिकी पुरस्कार",
+       "ईटी इंफ्रा लीडरशिप अवार्ड 2026",
+       "स्वच्छ भारत नवाचार पुरस्कार",
+       "प्रधान मंत्री का बुनियादी ढांचा पुरस्कार"
+      ],
+      "explanation": "सीएसआईआर-सीआरआरआई को इकोनॉमिक टाइम्स इंफ्रा लीडरशिप अवार्ड 2026 से सम्मानित किया गया।"
+     },
+     {
+      "question": "सीएसआईआर-सीआरआरआई में स्टील स्लैग रोड टेक्नोलॉजी किसने विकसित की?",
+      "options": [
+       "डॉ. सी. एच. रवि शेखर",
+       "श्री सतीश पांडे",
+       "डॉ. वीरेंद्र कुमार",
+       "श्री नरेंद्र मोदी"
+      ],
+      "explanation": "यह तकनीक सीएसआईआर-सीआरआरआई के वैज्ञानिक जी और फ्लेक्सिबल पेवमेंट डिवीजन के प्रमुख श्री सतीश पांडे द्वारा विकसित की गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "सीएसआयआर-सीआरआरआयला (CSIR-CRRI) 'ईटी इन्फ्रा लीडरशिप पुरस्कार २०२६' (ET Infra Leadership Award 2026) प्रदान",
+    "one_liner": "सीएसआयआर-सीआरआरआयने (CSIR-CRRI) शाश्वत पायाभूत सुविधा श्रेणी अंतर्गत त्याच्या 'स्टील स्लग रोड टेक्नॉलॉजी' (Steel Slag Road Technology) साठी 'ईटी इन्फ्रा लीडरशिप पुरस्कार २०२६' (ET Infra Leadership Award 2026) जिंकला.",
+    "summary": "सीएसआयआर-केंद्रीय रस्ते संशोधन संस्था (CSIR-Central Road Research Institute - CSIR-CRRI), नवीन दिल्ली यांना \"वर्ष २०२६ चे शाश्वत आणि परिपत्रक पायाभूत सुविधा नवोपक्रम\" (“Sustainable & Circular Infrastructure Innovation of the Year”) श्रेणीमध्ये इकॉनॉमिक टाईम्स इन्फ्रा लीडरशिप पुरस्कार २०२६ (Economic Times Infra Leadership Award 2026) मिळाला. हा पुरस्कार त्याच्या प्रणेते असलेल्या 'स्टील स्लग रोड टेक्नॉलॉजी' (Steel Slag Road Technology) ला ओळख देतो, जी औद्योगिक स्टील स्लग कचऱ्याचे मौल्यवान रस्ते बांधकाम साहित्यात रूपांतर करते, ज्यामुळे भारतभर वर्तुळाकार अर्थव्यवस्था पद्धती (circular economy) आणि संसाधनांचे संवर्धन होते.",
+    "points": [
+     "'वर्षाचे शाश्वत आणि परिपत्रक पायाभूत सुविधा नवोपक्रम' (Sustainable & Circular Infrastructure Innovation of the Year) श्रेणी अंतर्गत प्रदान केला.",
+     "सीएसआयआर-सीआरआरआय (CSIR-CRRI) द्वारे विकसित केलेल्या स्वदेशी 'स्टील स्लग रोड टेक्नॉलॉजी' (Steel Slag Road Technology) ला मान्यता देते.",
+     "तंत्रज्ञान स्टील स्लग वापरून रस्त्यांमधील नैसर्गिक समुच्चयाची १०० टक्क्यांपर्यंत बदली सक्षम करते.",
+     "छत्तीसगडमधील रायगड येथे बांधलेला जगातील सर्वात लांब स्टील स्लग रस्ता हा मागील महत्त्वाचा टप्पा आहे."
+    ],
+    "static_gk": "सीएसआयआर-केंद्रीय रस्ते संशोधन संस्था (CSIR-Central Road Research Institute - CSIR-CRRI) नवीन दिल्ली येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "सीएसआयआर-सीआरआरआयला (CSIR-CRRI) त्यांच्या 'स्टील स्लग रोड टेक्नॉलॉजी' (Steel Slag Road Technology) साठी अलीकडेच कोणता पुरस्कार देण्यात आला?",
+      "options": [
+       "राष्ट्रीय तंत्रज्ञान पुरस्कार",
+       "ईटी इन्फ्रा लीडरशिप पुरस्कार २०२६ (ET Infra Leadership Award 2026)",
+       "स्वच्छ भारत नवोपक्रम पुरस्कार",
+       "पंतप्रधानांचे पायाभूत सुविधा पारितोषिक"
+      ],
+      "explanation": "सीएसआयआर-सीआरआरआयचा (CSIR-CRRI) इकॉनॉमिक टाईम्स इन्फ्रा लीडरशिप पुरस्कार २०२६ (Economic Times Infra Leadership Award 2026) ने सन्मान करण्यात आला."
+     },
+     {
+      "question": "सीएसआयआर-सीआरआरआय (CSIR-CRRI) येथे 'स्टील स्लग रोड टेक्नॉलॉजी' (Steel Slag Road Technology) कोणी विकसित केली?",
+      "options": [
+       "डॉ. सी. एच. रवी शेखर",
+       "श्री. सतीश पांडे",
+       "डॉ. वीरेंद्र कुमार",
+       "श्री. नरेंद्र मोदी"
+      ],
+      "explanation": "हे तंत्रज्ञान सीएसआयआर-सीआरआरआय (CSIR-CRRI) मधील फ्लेक्सिबल पेव्हमेंट विभागाचे प्रमुख आणि शास्त्रज्ञ जी श्री. सतीश पांडे यांनी विकसित केले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "CSIR-Central Road Research Institute",
+    "short": "CSIR-CRRI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Economic Times",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Gujarat",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Chhattisgarh",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of The Economic Times: Mumbai",
+    "bn": "দি ইকোনমিক টাইমস-এর সদর দপ্তর: মুম্বই",
+    "hi": "दि इकॉनोमिक टाइम्स हिंदी का मुख्यालय: मुम्बई",
+    "mr": "द इकॉनॉमिक टाइम्स चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "The Economic Times was established in 1961",
+    "bn": "দি ইকোনমিক টাইমস প্রতিষ্ঠিত হয় 1961 সালে",
+    "hi": "दि इकॉनोमिक टाइम्स हिंदी की स्थापना: 1961",
+    "mr": "द इकॉनॉमिक टाइम्स ची स्थापना: 1961"
+   },
+   {
+    "en": "Capital of Gujarat: Gandhinagar",
+    "bn": "গুজরাত-এর রাজধানী: গান্ধীনগর",
+    "hi": "गुजरात की राजधानी: गाँधीनगर",
+    "mr": "गुजरात ची राजधानी: गांधीनगर"
+   },
+   {
+    "en": "Capital of Chhattisgarh: Raipur",
+    "bn": "ছত্তিশগড়-এর রাজধানী: রায়পুর, ভারত",
+    "hi": "छत्तीसगढ़ की राजधानी: रायपुर",
+    "mr": "छत्तीसगड ची राजधानी: रायपूर"
+   }
+  ]
+ },
+ {
+  "id": "c853da5e23a1",
+  "date": "2026-12-07",
+  "time": "2026-12-07T02:21+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346219",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Nation Commemorates 71st Mahaparinirwan Diwas of Dr. B.R. Ambedkar",
+    "one_liner": "The nation observed the 71st Mahaparinirwan Diwas of Babasaheb Dr. B.R. Ambedkar with floral tributes at Prerna Sthal, New Delhi.",
+    "summary": "The 71st Mahaparinirwan Diwas of Bharat Ratna Babasaheb Dr. B.R. Ambedkar was commemorated at Prerna Sthal, Parliament House Lawns, in New Delhi. Organised by the Dr. Ambedkar Foundation under the Ministry of Social Justice and Empowerment, dignitaries including the President, Vice-President, Lok Sabha Speaker, and Union Ministers paid floral tributes to honour his monumental contributions to the Indian Constitution and social justice.",
+    "points": [
+     "Observed as the 71st Mahaparinirwan Diwas of Babasaheb Dr. B.R. Ambedkar.",
+     "Commemorative programme organised by the Dr. Ambedkar Foundation at Prerna Sthal, New Delhi.",
+     "Dignitaries including the President and Vice-President offered floral tributes.",
+     "Buddhist monks and members of Samata Sainik Dal offered special prayers."
+    ],
+    "static_gk": "The Dr. Ambedkar National Memorial is located at 26, Alipur Road, New Delhi.",
+    "mcqs": [
+     {
+      "question": "Which anniversary of Babasaheb Dr. B.R. Ambedkar's Mahaparinirwan Diwas was commemorated in December 2026?",
+      "options": [
+       "65th",
+       "69th",
+       "71st",
+       "75th"
+      ],
+      "explanation": "The nation commemorated the 71st Mahaparinirwan Diwas of Babasaheb Dr. B.R. Ambedkar."
+     },
+     {
+      "question": "Which organization organized the commemorative event at Prerna Sthal?",
+      "options": [
+       "Dr. Ambedkar Foundation",
+       "Sahitya Akademi",
+       "Indira Gandhi National Centre for the Arts",
+       "National Archives of India"
+      ],
+      "explanation": "The commemorative programme was organised by the Dr. Ambedkar Foundation under the Ministry of Social Justice and Empowerment."
+     }
+    ]
+   },
+   "bn": {
+    "title": "জাতি ডঃ বি. আর. আম্বেদকরের ৭১তম মহাপরিনির্বাণ দিবস পালন করছে",
+    "one_liner": "নতুন দিল্লির প্রেরণা স্থলে পুষ্পস্তবক অর্পণের মাধ্যমে জাতি সাহেব ডঃ বি. আর. আম্বেদকরের ৭১তম মহাপরিনির্বাণ দিবস পালন করেছে।",
+    "summary": "নতুন দিল্লির সংসদ ভবন চত্বরের প্রেরণা স্থলে ভারতরত্ন বাবাসাহেব ডঃ বি. আর. আম্বেদকরের ৭১তম মহাপরিনির্বাণ দিবস উদযাপিত হয়েছে। সামাজিক ন্যায়বিচার ও ক্ষমতায়ন মন্ত্রকের অধীনে ডঃ আম্বেদকর ফাউন্ডেশন কর্তৃক আয়োজিত এই অনুষ্ঠানে রাষ্ট্রপতি, উপরাষ্ট্রপতি, লোকসভার স্পিকার এবং কেন্দ্রীয় মন্ত্রী সহ বিশিষ্ট ব্যক্তিবর্গ ভারতীয় সংবিধান এবং সামাজিক ন্যায়বিচারে তাঁর অসামান্য অবদানকে সম্মান জানাতে পুষ্পস্তবক অর্পণ করেন।",
+    "points": [
+     "বাবাসাহেব ডঃ বি. আর. আম্বেদকরের ৭১তম মহাপরিনির্বাণ দিবস হিসেবে পালিত হয়েছে।",
+     "নতুন দিল্লির প্রেরণা স্থলে ডঃ আম্বেদকর ফাউন্ডেশন কর্তৃক স্মরণসভাটি আয়োজিত হয়েছিল।",
+     "রাষ্ট্রপতি এবং উপরাষ্ট্রপতি সহ বিশিষ্ট ব্যক্তিবর্গ পুষ্পস্তবক অর্পণ করেছেন।",
+     "বৌদ্ধ ভিক্ষু এবং সমতা সৈনিক দলের সদস্যরা বিশেষ প্রার্থনা করেছেন।"
+    ],
+    "static_gk": "ডঃ আম্বেদকর ন্যাশনাল মেমোরিয়াল নতুন দিল্লির ২৬, আলিপুর রোডে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "২০২৬ সালের ডিসেম্বরে বাবাসাহেব ডঃ বি. আর. আম্বেদকরের মহাপরিনির্বাণ দিবসের কততম বার্ষিকী উদযাপিত হয়েছে?",
+      "options": [
+       "৬৫তম",
+       "৬৯তম",
+       "৭১তম",
+       "৭৫তম"
+      ],
+      "explanation": "জাতি বাবাসাহেব ডঃ বি. আর. আম্বেদকরের ৭১তম মহাপরিনির্বাণ দিবস পালন করেছে।"
+     },
+     {
+      "question": "প্রেরণা স্থলের স্মরণসভাটি কোন সংস্থা আয়োজন করেছিল?",
+      "options": [
+       "ডঃ আম্বেদকর ফাউন্ডেশন",
+       "সাহিত্য অকাদেমি",
+       "ইন্দিরা গান্ধী ন্যাশনাল সেন্টার ফর দ্য আর্টস",
+       "ন্যাশনাল আর্কাইভস অফ ইন্ডিয়া"
+      ],
+      "explanation": "স্মরণসভাটি সামাজিক ন্যায়বিচার ও ক্ষমতায়ন মন্ত্রকের অধীনে ডঃ আম্বেদকর ফাউন্ডেশন কর্তৃক আয়োজিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "राष्ट्र ने डॉ. बी.आर. अंबेडकर का 71वां महापरिनिर्वाण दिवस मनाया",
+    "one_liner": "राष्ट्र ने नई दिल्ली के प्रेरणा स्थल पर पुष्पांजलि अर्पित करके बाबासाहेब डॉ. बी.आर. अंबेडकर का 71वां महापरिनिर्वाण दिवस मनाया।",
+    "summary": "नई दिल्ली में संसद भवन के लॉन स्थित प्रेरणा स्थल पर भारत रत्न बाबासाहेब डॉ. बी.आर. अंबेडकर का 71वां महापरिनिर्वाण दिवस मनाया गया। सामाजिक न्याय और अधिकारिता मंत्रालय के तहत डॉ. अंबेडकर फाउंडेशन द्वारा आयोजित कार्यक्रम में राष्ट्रपति, उप-राष्ट्रपति, लोकसभा अध्यक्ष और केंद्रीय मंत्रियों सहित गणमान्य व्यक्तियों ने भारतीय संविधान और सामाजिक न्याय में उनके ऐतिहासिक योगदान को सम्मानित करने के लिए पुष्पांजलि अर्पित की।",
+    "points": [
+     "बाबासाहेब डॉ. बी.आर. अंबेडकर के 71वें महापरिनिर्वाण दिवस के रूप में मनाया गया।",
+     "नई दिल्ली के प्रेरणा स्थल पर डॉ. अंबेडकर फाउंडेशन द्वारा स्मृति कार्यक्रम आयोजित किया गया।",
+     "राष्ट्रपति और उप-राष्ट्रपति सहित गणमान्य व्यक्तियों ने पुष्पांजलि अर्पित की।",
+     "बौद्ध भिक्षुओं और समता सैनिक दल के सदस्यों ने विशेष प्रार्थना की।"
+    ],
+    "static_gk": "डॉ. अंबेडकर राष्ट्रीय स्मारक 26, अलीपुर रोड, नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "दिसंबर 2026 में बाबासाहेब डॉ. बी.आर. अंबेडकर के महापरिनिर्वाण दिवस की कौन सी वर्षगांठ मनाई गई?",
+      "options": [
+       "65वीं",
+       "69वीं",
+       "71वीं",
+       "75वीं"
+      ],
+      "explanation": "राष्ट्र ने बाबासाहेब डॉ. बी.आर. अंबेडकर का 71वां महापरिनिर्वाण दिवस मनाया।"
+     },
+     {
+      "question": "किस संगठन ने प्रेरणा स्थल पर स्मृति कार्यक्रम का आयोजन किया था?",
+      "options": [
+       "डॉ. अंबेडकर फाउंडेशन",
+       "साहित्य अकादमी",
+       "इंदिरा गांधी राष्ट्रीय कला केंद्र",
+       "भारतीय राष्ट्रीय अभिलेखागार"
+      ],
+      "explanation": "स्मृति कार्यक्रम सामाजिक न्याय और अधिकारिता मंत्रालय के तहत डॉ. अंबेडकर फाउंडेशन द्वारा आयोजित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "देशात डॉक्टर बाबासाहेब आंबेडकरांचा ७१ वा महापरिनिर्वाण दिन पाळण्यात आला",
+    "one_liner": "नवीन दिल्लीतील प्रेरणा स्थळ येथे पुष्पहार अर्पण करून राष्ट्राने भारतरत्न बाबासाहेब डॉक्टर बी. आर. आंबेडकर यांचा ७१ वा महापरिनिर्वाण दिन पाळला.",
+    "summary": "भारतरत्न बाबासाहेब डॉक्टर बी. आर. आंबेडकर यांचा ७१ वा महापरिनिर्वाण दिन नवीन दिल्लीतील संसद भवन लॉन येथील प्रेरणा स्थळ येथे पाळण्यात आला. सामाजिक न्याय आणि अधिकारिता मंत्रालयांतर्गत असलेल्या डॉ. आंबेडकर फाऊंडेशनतर्फे (Dr. Ambedkar Foundation) आयोजित केलेल्या या कार्यक्रमात राष्ट्रपती, उपराष्ट्रपती, लोकसभा अध्यक्ष आणि केंद्रीय मंत्रինसह मान्यवरांनी भारतीय संविधानासाठी आणि सामाजिक न्यायासाठी त्यांनी दिलेल्या महान योगदानाचा सन्मान करण्यासाठी पुष्पहार अर्पण केला.",
+    "points": [
+     "बाबासाहेब डॉक्टर बी. आर. आंबेडकर यांचा ७१ वा महापरिनिर्वाण दिन म्हणून पाळण्यात आला.",
+     "प्रेरणा स्थळ, नवीन दिल्ली येथे डॉ. आंबेडकर फाऊंडेशनतर्फे (Dr. Ambedkar Foundation) स्मृती कार्यक्रमाचे आयोजन केले.",
+     "राष्ट्रपती आणि उपराष्ट्रपतींसह मान्यवरांनी पुष्पहार अर्पण केला.",
+     "बौद्ध भिक्षू आणि समता सैनिक दलाच्या सदस्यांनी विशेष प्रार्थना केली."
+    ],
+    "static_gk": "डॉ. आंबेडकर राष्ट्रीय स्मारक २६, अलिपूर रोड, नवीन दिल्ली येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "डिसेंबर २०२६ मध्ये बाबासाहेब डॉक्टर बी. आर. आंबेडकर यांच्या महापरिनिर्वाण दिनाची कितवी वर्धापनदिन पाळण्यात आला?",
+      "options": [
+       "६५ वा",
+       "६९ वा",
+       "७१ वा",
+       "७५ वा"
+      ],
+      "explanation": "राष्ट्राने बाबासाहेब डॉक्टर बी. आर. आंबेडकर यांचा ७१ वा महापरिनिर्वाण दिन पाळला."
+     },
+     {
+      "question": "प्रेरणा स्थळ येथील स्मृती कार्यक्रमाचे आयोजन कोणत्या संस्थेने केले होते?",
+      "options": [
+       "डॉ. आंबेडकर फाऊंडेशन (Dr. Ambedkar Foundation)",
+       "साहित्य अकादमी",
+       "इंदिरा गांधी राष्ट्रीय कला केंद्र",
+       "भारताचे राष्ट्रीय अभिलेखागार"
+      ],
+      "explanation": "हा स्मृती कार्यक्रम सामाजिक न्याय आणि अधिकारिता मंत्रालयांतर्गत डॉ. आंबेडकर फाऊंडेशनद्वारे (Dr. Ambedkar Foundation) आयोजित करण्यात आला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Dr. Ambedkar Foundation",
+    "short": "DAF",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Social Justice and Empowerment",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Samata Sainik Dal",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
   "id": "3737ab729306",
   "date": "2026-12-06",
   "time": "2026-12-06T13:32+05:30",
