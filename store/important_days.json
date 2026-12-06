@@ -199,18 +199,6 @@
 },
 {
 "date": "03-21",
-"name": "World Day for Glaciers",
-"scope": "international",
-"source": "United Nations"
-},
-{
-"date": "03-21",
-"name": "International Day of Forests",
-"scope": "international",
-"source": "United Nations"
-},
-{
-"date": "03-21",
 "name": "International Day for the Elimination of Racial Discrimination",
 "scope": "international",
 "source": "United Nations"
@@ -230,6 +218,18 @@
 {
 "date": "03-21",
 "name": "World Down Syndrome Day",
+"scope": "international",
+"source": "United Nations"
+},
+{
+"date": "03-21",
+"name": "World Day for Glaciers",
+"scope": "international",
+"source": "United Nations"
+},
+{
+"date": "03-21",
+"name": "International Day of Forests",
 "scope": "international",
 "source": "United Nations"
 },
@@ -391,13 +391,13 @@
 },
 {
 "date": "04-25",
-"name": "World Malaria Day",
+"name": "International Delegate’s Day",
 "scope": "international",
 "source": "United Nations"
 },
 {
 "date": "04-25",
-"name": "International Delegate’s Day",
+"name": "World Malaria Day",
 "scope": "international",
 "source": "United Nations"
 },
@@ -745,13 +745,13 @@
 },
 {
 "date": "06-27",
-"name": "International Day of Deafblindness",
+"name": "Micro-, Small and Medium-sized Enterprises Day",
 "scope": "international",
 "source": "United Nations"
 },
 {
 "date": "06-27",
-"name": "Micro-, Small and Medium-sized Enterprises Day",
+"name": "International Day of Deafblindness",
 "scope": "international",
 "source": "United Nations"
 },
@@ -805,13 +805,13 @@
 },
 {
 "date": "07-11",
-"name": "International Day of Reflection and Commemoration of the 1995 Genocide in Srebrenica",
+"name": "World Population Day",
 "scope": "international",
 "source": "United Nations"
 },
 {
 "date": "07-11",
-"name": "World Population Day",
+"name": "International Day of Reflection and Commemoration of the 1995 Genocide in Srebrenica",
 "scope": "international",
 "source": "United Nations"
 },
@@ -859,13 +859,13 @@
 },
 {
 "date": "07-25",
-"name": "International Day of Women and Girls of African Descent",
+"name": "World Drowning Prevention Day",
 "scope": "international",
 "source": "United Nations"
 },
 {
 "date": "07-25",
-"name": "World Drowning Prevention Day",
+"name": "International Day of Women and Girls of African Descent",
 "scope": "international",
 "source": "United Nations"
 },
@@ -1063,7 +1063,7 @@
 },
 {
 "date": "09-16",
-"name": "International Day of Science, Technology and Innovation for the South",
+"name": "International Day for the Preservation of the Ozone Layer",
 "scope": "international",
 "source": "United Nations"
 },
@@ -1075,7 +1075,7 @@
 },
 {
 "date": "09-16",
-"name": "International Day for the Preservation of the Ozone Layer",
+"name": "International Day of Science, Technology and Innovation for the South",
 "scope": "international",
 "source": "United Nations"
 },
@@ -1147,13 +1147,13 @@
 },
 {
 "date": "10-01",
-"name": "International Coffee Day",
+"name": "International Day of Older Persons",
 "scope": "international",
 "source": "United Nations"
 },
 {
 "date": "10-01",
-"name": "International Day of Older Persons",
+"name": "International Coffee Day",
 "scope": "international",
 "source": "United Nations"
 },
@@ -1327,13 +1327,13 @@
 },
 {
 "date": "11-16",
-"name": "International Day of the Mediterranean Diet",
+"name": "International Day for Tolerance",
 "scope": "international",
 "source": "United Nations"
 },
 {
 "date": "11-16",
-"name": "International Day for Tolerance",
+"name": "International Day of the Mediterranean Diet",
 "scope": "international",
 "source": "United Nations"
 },
@@ -1543,13 +1543,13 @@
 },
 {
 "date": "12-21",
-"name": "World Meditation Day",
+"name": "World Basketball Day",
 "scope": "international",
 "source": "United Nations"
 },
 {
 "date": "12-21",
-"name": "World Basketball Day",
+"name": "World Meditation Day",
 "scope": "international",
 "source": "United Nations"
 },

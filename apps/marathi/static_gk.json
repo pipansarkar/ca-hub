@@ -8682,6 +8682,20 @@
    "source_url": "https://www.wikidata.org/wiki/Q1657780"
   },
   {
+   "id": "7df5a70043",
+   "topic": "airport_city",
+   "question": "देवी अहिल्याबाई होळकर विमानतळ कोणत्या शहरात आहे?",
+   "options": [
+    "गोरखपूर",
+    "जमशेदपूर",
+    "सेलम जिल्हा",
+    "इंदूर"
+   ],
+   "answer": 3,
+   "fact": "देवी अहिल्याबाई होळकर विमानतळ कोणत्या शहरात आहे? उत्तर: इंदूर.",
+   "source_url": "https://www.wikidata.org/wiki/Q1658243"
+  },
+  {
    "id": "973f4a0a49",
    "topic": "airport_city",
    "question": "जॉली ग्रँट विमानतळ कोणत्या शहरात आहे?",

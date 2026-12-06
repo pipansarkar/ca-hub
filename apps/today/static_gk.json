@@ -1125,7 +1125,7 @@
   {
    "id": "6f96b44a9d",
    "topic": "national_park_state",
-   "question": "Kevladev National Park is in which state/UT?",
+   "question": "Keoladeo National Park is in which state/UT?",
    "options": [
     "Tripura",
     "Rajasthan",
@@ -1133,7 +1133,7 @@
     "West Bengal"
    ],
    "answer": 1,
-   "fact": "Kevladev National Park is in which state/UT? Answer: Rajasthan.",
+   "fact": "Keoladeo National Park is in which state/UT? Answer: Rajasthan.",
    "source_url": "https://www.wikidata.org/wiki/Q235878"
   },
   {
@@ -2357,7 +2357,7 @@
   {
    "id": "d0c363ca05",
    "topic": "heritage_site_state",
-   "question": "The World Heritage Site 'Churches and Convents of Goa' is in which state/UT?",
+   "question": "The World Heritage Site 'Churches and convents of Goa' is in which state/UT?",
    "options": [
     "Uttarakhand",
     "Chandigarh",
@@ -2365,7 +2365,7 @@
     "Goa"
    ],
    "answer": 3,
-   "fact": "The World Heritage Site 'Churches and Convents of Goa' is in which state/UT? Answer: Goa.",
+   "fact": "The World Heritage Site 'Churches and convents of Goa' is in which state/UT? Answer: Goa.",
    "source_url": "https://www.wikidata.org/wiki/Q15726428"
   },
   {
@@ -2427,7 +2427,7 @@
   {
    "id": "15dafe82ae",
    "topic": "heritage_site_state",
-   "question": "The World Heritage Site 'Sanchi' is in which state/UT?",
+   "question": "The World Heritage Site 'Sanchi Stupa' is in which state/UT?",
    "options": [
     "Assam",
     "Rajasthan",
@@ -2435,7 +2435,7 @@
     "Madhya Pradesh"
    ],
    "answer": 3,
-   "fact": "The World Heritage Site 'Sanchi' is in which state/UT? Answer: Madhya Pradesh.",
+   "fact": "The World Heritage Site 'Sanchi Stupa' is in which state/UT? Answer: Madhya Pradesh.",
    "source_url": "https://www.wikidata.org/wiki/Q181123"
   },
   {
@@ -2497,7 +2497,7 @@
   {
    "id": "3c6c8d6329",
    "topic": "heritage_site_state",
-   "question": "The World Heritage Site 'Kevladev National Park' is in which state/UT?",
+   "question": "The World Heritage Site 'Keoladeo National Park' is in which state/UT?",
    "options": [
     "Rajasthan",
     "Madhya Pradesh",
@@ -2505,13 +2505,13 @@
     "Assam"
    ],
    "answer": 0,
-   "fact": "The World Heritage Site 'Kevladev National Park' is in which state/UT? Answer: Rajasthan.",
+   "fact": "The World Heritage Site 'Keoladeo National Park' is in which state/UT? Answer: Rajasthan.",
    "source_url": "https://www.wikidata.org/wiki/Q235878"
   },
   {
    "id": "b83d034e91",
    "topic": "heritage_site_state",
-   "question": "The World Heritage Site 'Chhatrapati Shivaji Maharaj Terminus' is in which state/UT?",
+   "question": "The World Heritage Site 'Chhatrapati Shivaji Terminus' is in which state/UT?",
    "options": [
     "National Capital Territory of Delhi",
     "Sikkim",
@@ -2519,7 +2519,7 @@
     "Kerala"
    ],
    "answer": 2,
-   "fact": "The World Heritage Site 'Chhatrapati Shivaji Maharaj Terminus' is in which state/UT? Answer: Maharashtra.",
+   "fact": "The World Heritage Site 'Chhatrapati Shivaji Terminus' is in which state/UT? Answer: Maharashtra.",
    "source_url": "https://www.wikidata.org/wiki/Q235884"
   },
   {
@@ -2721,7 +2721,7 @@
   {
    "id": "7217bbf8fe",
    "topic": "heritage_site_state",
-   "question": "The World Heritage Site 'Maidam' is in which state/UT?",
+   "question": "The World Heritage Site 'Moidam' is in which state/UT?",
    "options": [
     "National Capital Territory of Delhi",
     "Chandigarh",
@@ -2729,7 +2729,7 @@
     "Kerala"
    ],
    "answer": 2,
-   "fact": "The World Heritage Site 'Maidam' is in which state/UT? Answer: Assam.",
+   "fact": "The World Heritage Site 'Moidam' is in which state/UT? Answer: Assam.",
    "source_url": "https://www.wikidata.org/wiki/Q6735332"
   },
   {
@@ -2749,7 +2749,7 @@
   {
    "id": "7631072c14",
    "topic": "heritage_site_state",
-   "question": "The World Heritage Site 'Rani ki vav' is in which state/UT?",
+   "question": "The World Heritage Site 'Rani ki Vav' is in which state/UT?",
    "options": [
     "Madhya Pradesh",
     "Himachal Pradesh",
@@ -2757,7 +2757,7 @@
     "West Bengal"
    ],
    "answer": 2,
-   "fact": "The World Heritage Site 'Rani ki vav' is in which state/UT? Answer: Gujarat.",
+   "fact": "The World Heritage Site 'Rani ki Vav' is in which state/UT? Answer: Gujarat.",
    "source_url": "https://www.wikidata.org/wiki/Q7293002"
   },
   {
@@ -2791,7 +2791,7 @@
   {
    "id": "c3d6aab913",
    "topic": "heritage_site_state",
-   "question": "The World Heritage Site 'Pattadakal Group of Monuments' is in which state/UT?",
+   "question": "The World Heritage Site 'Pattadakal' is in which state/UT?",
    "options": [
     "National Capital Territory of Delhi",
     "Gujarat",
@@ -2799,7 +2799,7 @@
     "Kerala"
    ],
    "answer": 2,
-   "fact": "The World Heritage Site 'Pattadakal Group of Monuments' is in which state/UT? Answer: Karnataka.",
+   "fact": "The World Heritage Site 'Pattadakal' is in which state/UT? Answer: Karnataka.",
    "source_url": "https://www.wikidata.org/wiki/Q817250"
   },
   {
@@ -9483,7 +9483,7 @@
   {
    "id": "e9440ba54d",
    "topic": "ramsar_state",
-   "question": "The Ramsar site 'Kevladev National Park' is in which state/UT?",
+   "question": "The Ramsar site 'Keoladeo National Park' is in which state/UT?",
    "options": [
     "Himachal Pradesh",
     "Bihar",
@@ -9491,7 +9491,7 @@
     "Rajasthan"
    ],
    "answer": 3,
-   "fact": "The Ramsar site 'Kevladev National Park' is in which state/UT? Answer: Rajasthan.",
+   "fact": "The Ramsar site 'Keoladeo National Park' is in which state/UT? Answer: Rajasthan.",
    "source_url": "https://www.wikidata.org/wiki/Q235878"
   },
   {
@@ -10839,6 +10839,20 @@
    "source_url": "https://www.wikidata.org/wiki/Q5089"
   },
   {
+   "id": "351a651d24",
+   "topic": "river_mouth",
+   "question": "Into which river or sea does the Dharla River flow?",
+   "options": [
+    "Bhāgīrathi River",
+    "Brahmaputra River",
+    "Chambal River",
+    "Krishna River"
+   ],
+   "answer": 1,
+   "fact": "Into which river or sea does the Dharla River flow? Answer: Brahmaputra River.",
+   "source_url": "https://www.wikidata.org/wiki/Q5269201"
+  },
+  {
    "id": "bb01950ba8",
    "topic": "river_mouth",
    "question": "Into which river or sea does the Mahi River flow?",
@@ -11231,6 +11245,20 @@
    "source_url": "https://www.wikidata.org/wiki/Q1657780"
   },
   {
+   "id": "7df5a70043",
+   "topic": "airport_city",
+   "question": "Devi Ahilyabai Holkar Airport is in which city?",
+   "options": [
+    "Indore",
+    "Rajkot junction railway station",
+    "Jamshedpur",
+    "Salem district"
+   ],
+   "answer": 0,
+   "fact": "Devi Ahilyabai Holkar Airport is in which city? Answer: Indore.",
+   "source_url": "https://www.wikidata.org/wiki/Q1658243"
+  },
+  {
    "id": "0d05fedc55",
    "topic": "airport_city",
    "question": "Shaheed Bhagat Singh International Airport is in which city?",
@@ -11264,8 +11292,8 @@
    "question": "Sri Sathya Sai Airport is in which city?",
    "options": [
     "Siliguri",
-    "Mopa",
     "Amritsar",
+    "Indore",
     "Puttaparthi"
    ],
    "answer": 3,
