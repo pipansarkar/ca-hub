@@ -2039,5 +2039,90 @@
 "mr": "न्यू यॉर्क विद्यापीठ ची स्थापना: 1831"
 }
 ]
+},
+"organisation:True:agricultural and processed food products export development authority": {
+"at": "2026-12-06",
+"facts": []
+},
+"country:False:germany": {
+"at": "2026-12-06",
+"facts": [
+{
+"en": "Capital of Germany: Berlin",
+"bn": "জার্মানি-এর রাজধানী: বার্লিন",
+"hi": "जर्मनी की राजधानी: बर्लिन",
+"mr": "जर्मनी ची राजधानी: बर्लिन"
+},
+{
+"en": "Currency of Germany: euro",
+"bn": "জার্মানি-এর মুদ্রা: ইউরো",
+"hi": "जर्मनी की मुद्रा: यूरो",
+"mr": "जर्मनी चे चलन: युरो"
+}
+]
+},
+"state:True:chhattisgarh": {
+"at": "2026-12-06",
+"facts": [
+{
+"en": "Capital of Chhattisgarh: Raipur",
+"bn": "ছত্তিশগড়-এর রাজধানী: রায়পুর, ভারত",
+"hi": "छत्तीसगढ़ की राजधानी: रायपुर",
+"mr": "छत्तीसगड ची राजधानी: रायपूर"
+}
+]
+},
+"organisation:False:carnegie india": {
+"at": "2026-12-06",
+"facts": []
+},
+"organisation:False:united nations office for disarmament affairs": {
+"at": "2026-12-06",
+"facts": [
+{
+"en": "United Nations Office for Disarmament Affairs was established in 1998"
+}
+]
+},
+"country:False:malaysia": {
+"at": "2026-12-06",
+"facts": [
+{
+"en": "Capital of Malaysia: Kuala Lumpur",
+"bn": "মালয়েশিয়া-এর রাজধানী: কুয়ালালামপুর",
+"hi": "मलेशिया की राजधानी: कुआलालम्पुर",
+"mr": "मलेशिया ची राजधानी: क्वालालंपूर"
+},
+{
+"en": "Currency of Malaysia: Malaysian ringgit",
+"hi": "मलेशिया की मुद्रा: मलेशियाई रिंग्गित",
+"mr": "मलेशिया चे चलन: मलेशियन रिंगिट"
+}
+]
+},
+"organisation:True:national council for vocational education and training": {
+"at": "2026-12-06",
+"facts": []
+},
+"country:False:new zealand": {
+"at": "2026-12-06",
+"facts": [
+{
+"en": "Capital of New Zealand: Wellington",
+"bn": "নিউজিল্যান্ড-এর রাজধানী: ওয়েলিংটন",
+"hi": "न्यूज़ीलैण्ड की राजधानी: वेलिंग्टन",
+"mr": "न्यू झीलँड ची राजधानी: वेलिंग्टन"
+},
+{
+"en": "Currency of New Zealand: New Zealand dollar",
+"bn": "নিউজিল্যান্ড-এর মুদ্রা: নিউজিল্যান্ড ডলার",
+"hi": "न्यूज़ीलैण्ड की मुद्रा: न्यूज़ीलैण्ड डॉलर",
+"mr": "न्यू झीलँड चे चलन: न्यू झीलँड डॉलर"
+}
+]
+},
+"organisation:True:prime minister's office": {
+"at": "2026-12-06",
+"facts": []
 }
 }

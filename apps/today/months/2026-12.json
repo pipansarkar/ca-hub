@@ -5,6 +5,700 @@
    "date": "2026-12-06",
    "items": [
     {
+     "id": "3737ab729306",
+     "date": "2026-12-06",
+     "time": "2026-12-06T13:32+05:30",
+     "category": "economy",
+     "region": "chhattisgarh",
+     "state": "Chhattisgarh",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346167",
+     "text": {
+      "title": "Chhattisgarh Exports Organic Chamomile Dried Flowers to Germany",
+      "one_liner": "APEDA facilitated the first export of 910 kg of organic certified Chamomile dried flowers from Raipur, Chhattisgarh to Hamburg, Germany.",
+      "summary": "The Agricultural and Processed Food Products Export Development Authority (APEDA) facilitated the first-ever export of organic certified Chamomile dried flowers from Raipur, Chhattisgarh to Hamburg, Germany on 4 December 2026. The 910 kg consignment was undertaken by M/s Sunflag Agrotech. This organic export provides over 70 percent higher price realisation compared to conventional domestic market flowers, boosting farmer returns and global market presence.",
+      "key_points": [
+       "Consignment weight: 910 kg of organic certified Chamomile dried flowers.",
+       "Exporter: M/s Sunflag Agrotech based in Raipur, Chhattisgarh.",
+       "Destination: Hamburg, Germany.",
+       "Date of flag-off: 4 December 2026."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the destination city of the first organic Chamomile dried flowers export from Chhattisgarh?",
+       "options": [
+        "Berlin, Germany",
+        "Hamburg, Germany",
+        "Munich, Germany",
+        "Frankfurt, Germany"
+       ],
+       "answer": 1,
+       "explanation": "The consignment of organic certified Chamomile dried flowers from Chhattisgarh was destined for Hamburg, Germany."
+      },
+      {
+       "question": "Which organization facilitated the export of organic Chamomile dried flowers from Chhattisgarh to Germany?",
+       "options": [
+        "APEDA",
+        "NABARD",
+        "Spices Board",
+        "FSSAI"
+       ],
+       "answer": 0,
+       "explanation": "APEDA facilitated the first-ever export of organic certified Chamomile dried flowers from Chhattisgarh."
+      }
+     ],
+     "mcq": {
+      "question": "What is the destination city of the first organic Chamomile dried flowers export from Chhattisgarh?",
+      "options": [
+       "Berlin, Germany",
+       "Hamburg, Germany",
+       "Munich, Germany",
+       "Frankfurt, Germany"
+      ],
+      "answer": 1,
+      "explanation": "The consignment of organic certified Chamomile dried flowers from Chhattisgarh was destined for Hamburg, Germany."
+     },
+     "gk": [
+      "Capital of Germany: Berlin",
+      "Currency of Germany: euro",
+      "Capital of Chhattisgarh: Raipur"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Chhattisgarh Exports Organic Chamomile Dried Flowers to Germany",
+      "one_liner": "APEDA facilitated the first export of 910 kg of organic certified Chamomile dried flowers from Raipur, Chhattisgarh to Hamburg, Germany.",
+      "summary": "The Agricultural and Processed Food Products Export Development Authority (APEDA) facilitated the first-ever export of organic certified Chamomile dried flowers from Raipur, Chhattisgarh to Hamburg, Germany on 4 December 2026. The 910 kg consignment was undertaken by M/s Sunflag Agrotech. This organic export provides over 70 percent higher price realisation compared to conventional domestic market flowers, boosting farmer returns and global market presence.",
+      "key_points": [
+       "Consignment weight: 910 kg of organic certified Chamomile dried flowers.",
+       "Exporter: M/s Sunflag Agrotech based in Raipur, Chhattisgarh.",
+       "Destination: Hamburg, Germany.",
+       "Date of flag-off: 4 December 2026."
+      ]
+     }
+    },
+    {
+     "id": "7977f7fc6c4a",
+     "date": "2026-12-06",
+     "time": "2026-12-06T13:32+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346163",
+     "text": {
+      "title": "AB PM-JAY Crosses Milestone of 50 Crore Ayushman Cards",
+      "one_liner": "Ayushman Bharat PM-JAY achieved a historic milestone of 50 crore Ayushman Cards, providing cashless health coverage of up to ₹5 lakh per family.",
+      "summary": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY) has crossed the milestone of 50 crore Ayushman Cards. Implemented by the National Health Authority under the Ministry of Health and Family Welfare, the scheme provides cashless health coverage of up to ₹5 lakh per family per year. Over 14 crore hospital admissions worth more than ₹2.18 lakh crore have been authorised, with women accounting for nearly 49.4 percent of cards and 49 percent of admissions.",
+      "key_points": [
+       "Milestone reached: 50 crore Ayushman Cards generated.",
+       "Health coverage: Up to ₹5 lakh per family per year.",
+       "Total authorised hospital admissions: Over 14 crore worth more than ₹2.18 lakh crore.",
+       "Top leading State in card generation: Uttar Pradesh with over 6.15 crore cards."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many Ayushman Cards have been generated under AB PM-JAY as of the recent milestone?",
+       "options": [
+        "25 crore",
+        "30 crore",
+        "40 crore",
+        "50 crore"
+       ],
+       "answer": 3,
+       "explanation": "AB PM-JAY achieved the milestone of 50 crore Ayushman Cards."
+      },
+      {
+       "question": "Which State leads in Ayushman Card generation among larger states?",
+       "options": [
+        "Maharashtra",
+        "Uttar Pradesh",
+        "Madhya Pradesh",
+        "Bihar"
+       ],
+       "answer": 1,
+       "explanation": "Among the larger States, Uttar Pradesh leads with over 6.15 crore cards created."
+      }
+     ],
+     "mcq": {
+      "question": "How many Ayushman Cards have been generated under AB PM-JAY as of the recent milestone?",
+      "options": [
+       "25 crore",
+       "30 crore",
+       "40 crore",
+       "50 crore"
+      ],
+      "answer": 3,
+      "explanation": "AB PM-JAY achieved the milestone of 50 crore Ayushman Cards."
+     },
+     "gk": [
+      "Ministry of Health and Family Welfare was established in 1976"
+     ],
+     "importance": 10,
+     "en": {
+      "title": "AB PM-JAY Crosses Milestone of 50 Crore Ayushman Cards",
+      "one_liner": "Ayushman Bharat PM-JAY achieved a historic milestone of 50 crore Ayushman Cards, providing cashless health coverage of up to ₹5 lakh per family.",
+      "summary": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY) has crossed the milestone of 50 crore Ayushman Cards. Implemented by the National Health Authority under the Ministry of Health and Family Welfare, the scheme provides cashless health coverage of up to ₹5 lakh per family per year. Over 14 crore hospital admissions worth more than ₹2.18 lakh crore have been authorised, with women accounting for nearly 49.4 percent of cards and 49 percent of admissions.",
+      "key_points": [
+       "Milestone reached: 50 crore Ayushman Cards generated.",
+       "Health coverage: Up to ₹5 lakh per family per year.",
+       "Total authorised hospital admissions: Over 14 crore worth more than ₹2.18 lakh crore.",
+       "Top leading State in card generation: Uttar Pradesh with over 6.15 crore cards."
+      ]
+     }
+    },
+    {
+     "id": "6dfd3a975bbc",
+     "date": "2026-12-06",
+     "time": "2026-12-06T13:32+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "MEA",
+     "source_url": "https://www.mea.gov.in/press-releases?dtl/42015/Global_Technology_Summit_2026_December_24_2026",
+     "text": {
+      "title": "10th Global Technology Summit 2026 Held in New Delhi",
+      "one_liner": "The 10th edition of the Global Technology Summit, themed 'Pravaah', was held in New Delhi from December 2-4, 2026.",
+      "summary": "The 10th edition of the Global Technology Summit (GTS) 2026 was held in New Delhi from December 2-4, 2026. Co-hosted by the Ministry of External Affairs and Carnegie India, the summit's theme was 'Pravaah', meaning flow in Hindi. It featured participants from over 20 countries discussing issues across four tracks: AI at Scale, Strategic Technology Partnerships, Security and Geopolitics, and Digital Governance and Society.",
+      "key_points": [
+       "Event: 10th Global Technology Summit (GTS) 2026.",
+       "Dates: December 2-4, 2026.",
+       "Theme: Pravaah (flow).",
+       "Co-hosts: Ministry of External Affairs and Carnegie India in New Delhi."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was the theme of the 10th Global Technology Summit (GTS) 2026?",
+       "options": [
+        "Pragati",
+        "Pravaah",
+        "Prithvi",
+        "Prakriti"
+       ],
+       "answer": 1,
+       "explanation": "The theme for GTS 2026 was 'Pravaah', meaning flow in Hindi."
+      },
+      {
+       "question": "Where was the 10th Global Technology Summit 2026 held?",
+       "options": [
+        "Mumbai",
+        "Bengaluru",
+        "New Delhi",
+        "Hyderabad"
+       ],
+       "answer": 2,
+       "explanation": "The 10th edition of the GTS was held in New Delhi."
+      }
+     ],
+     "mcq": {
+      "question": "What was the theme of the 10th Global Technology Summit (GTS) 2026?",
+      "options": [
+       "Pragati",
+       "Pravaah",
+       "Prithvi",
+       "Prakriti"
+      ],
+      "answer": 1,
+      "explanation": "The theme for GTS 2026 was 'Pravaah', meaning flow in Hindi."
+     },
+     "gk": [
+      "Ministry of External Affairs was established in 1946"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "10th Global Technology Summit 2026 Held in New Delhi",
+      "one_liner": "The 10th edition of the Global Technology Summit, themed 'Pravaah', was held in New Delhi from December 2-4, 2026.",
+      "summary": "The 10th edition of the Global Technology Summit (GTS) 2026 was held in New Delhi from December 2-4, 2026. Co-hosted by the Ministry of External Affairs and Carnegie India, the summit's theme was 'Pravaah', meaning flow in Hindi. It featured participants from over 20 countries discussing issues across four tracks: AI at Scale, Strategic Technology Partnerships, Security and Geopolitics, and Digital Governance and Society.",
+      "key_points": [
+       "Event: 10th Global Technology Summit (GTS) 2026.",
+       "Dates: December 2-4, 2026.",
+       "Theme: Pravaah (flow).",
+       "Co-hosts: Ministry of External Affairs and Carnegie India in New Delhi."
+      ]
+     }
+    },
+    {
+     "id": "7bd8cc3251a9",
+     "date": "2026-12-06",
+     "time": "2026-12-06T13:32+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "MEA",
+     "source_url": "https://www.mea.gov.in/press-releases?dtl/42020/First_UNSCR_1540_Peer_Review_on_Export_Controls_between_India_and_Malaysia",
+     "text": {
+      "title": "First UNSCR 1540 Peer Review on Export Controls Held in New Delhi",
+      "one_liner": "India and Malaysia hosted the first UNSCR 1540 Peer Review on Export Controls in New Delhi with UNODA partnership.",
+      "summary": "India, in partnership with the United Nations Office for Disarmament Affairs (UNODA), hosted the first UN Security Council Resolution 1540 Peer Review on Export Controls between India and Malaysia in New Delhi from November 30 to December 1, 2026. Representatives from the Ministry of External Affairs and Malaysia's Ministry of Investment, Trade & Industry discussed strategic trade controls, legal frameworks, and enforcement mechanisms.",
+      "key_points": [
+       "Event: First UNSCR 1540 Peer Review on Export Controls.",
+       "Dates: November 30 – December 1, 2026.",
+       "Location: New Delhi.",
+       "Participants: India and Malaysia, with UNODA partnership."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which country partnered with India for the first UNSCR 1540 Peer Review on Export Controls?",
+       "options": [
+        "Indonesia",
+        "Malaysia",
+        "Singapore",
+        "Vietnam"
+       ],
+       "answer": 1,
+       "explanation": "The peer review on export controls was held between India and Malaysia."
+      },
+      {
+       "question": "Which international office partnered with India to host the UNSCR 1540 Peer Review?",
+       "options": [
+        "UNODA",
+        "UNICEF",
+        "UNESCO",
+        "UNEP"
+       ],
+       "answer": 0,
+       "explanation": "The event was hosted in partnership with the United Nations Office for Disarmament Affairs (UNODA)."
+      }
+     ],
+     "mcq": {
+      "question": "Which country partnered with India for the first UNSCR 1540 Peer Review on Export Controls?",
+      "options": [
+       "Indonesia",
+       "Malaysia",
+       "Singapore",
+       "Vietnam"
+      ],
+      "answer": 1,
+      "explanation": "The peer review on export controls was held between India and Malaysia."
+     },
+     "gk": [
+      "United Nations Office for Disarmament Affairs was established in 1998",
+      "Capital of Malaysia: Kuala Lumpur",
+      "Currency of Malaysia: Malaysian ringgit"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "First UNSCR 1540 Peer Review on Export Controls Held in New Delhi",
+      "one_liner": "India and Malaysia hosted the first UNSCR 1540 Peer Review on Export Controls in New Delhi with UNODA partnership.",
+      "summary": "India, in partnership with the United Nations Office for Disarmament Affairs (UNODA), hosted the first UN Security Council Resolution 1540 Peer Review on Export Controls between India and Malaysia in New Delhi from November 30 to December 1, 2026. Representatives from the Ministry of External Affairs and Malaysia's Ministry of Investment, Trade & Industry discussed strategic trade controls, legal frameworks, and enforcement mechanisms.",
+      "key_points": [
+       "Event: First UNSCR 1540 Peer Review on Export Controls.",
+       "Dates: November 30 – December 1, 2026.",
+       "Location: New Delhi.",
+       "Participants: India and Malaysia, with UNODA partnership."
+      ]
+     }
+    },
+    {
+     "id": "c3c4bfb2e593",
+     "date": "2026-12-06",
+     "time": "2026-12-06T13:32+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Bank",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346150",
+     "text": {
+      "title": "Jan Shikshan Sansthan Scheme Outreach and Impact",
+      "one_liner": "Jan Shikshan Sansthan scheme under MSDE provides community-based, affordable, NSQF-aligned skill training to disadvantaged learners across 26 states and 7 union territories.",
+      "summary": "The Jan Shikshan Sansthan (JSS) Scheme is a community-centric skill development initiative implemented through 294 JSS units across 26 States and 7 UTs. Overseen by the Ministry of Skill Development and Entrepreneurship, it prioritises women, school dropouts, and non-literate learners in the 15-45 age group. Since 2018, over 39.06 lakh individuals have received training, backed by 100 percent government grants and structured under the National Skills Qualifications Framework.",
+      "key_points": [
+       "There are 294 JSS units operating across 26 States and 7 Union Territories.",
+       "The upper age limit for beneficiaries is 45 years, targeting those aged 15-45 years.",
+       "Over 39.06 lakh individuals have been trained under the scheme since 2018.",
+       "Annual recurring grant per JSS has increased from ₹30 lakh to ₹50 lakh."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the upper age limit for beneficiaries under the Jan Shikshan Sansthan (JSS) scheme?",
+       "options": [
+        "35 years",
+        "40 years",
+        "45 years",
+        "50 years"
+       ],
+       "answer": 2,
+       "explanation": "The upper age limit for beneficiaries under the JSS scheme is 45 years, which was raised from 35 years in 2018."
+      },
+      {
+       "question": "Which ministry implements the Jan Shikshan Sansthan (JSS) Scheme?",
+       "options": [
+        "Ministry of Education",
+        "Ministry of Skill Development and Entrepreneurship",
+        "Ministry of Rural Development",
+        "Ministry of Labour and Employment"
+       ],
+       "answer": 1,
+       "explanation": "The JSS Scheme is a community-centric skill development initiative of the Ministry of Skill Development and Entrepreneurship (MSDE)."
+      }
+     ],
+     "mcq": {
+      "question": "What is the upper age limit for beneficiaries under the Jan Shikshan Sansthan (JSS) scheme?",
+      "options": [
+       "35 years",
+       "40 years",
+       "45 years",
+       "50 years"
+      ],
+      "answer": 2,
+      "explanation": "The upper age limit for beneficiaries under the JSS scheme is 45 years, which was raised from 35 years in 2018."
+     },
+     "gk": [],
+     "importance": 9,
+     "en": {
+      "title": "Jan Shikshan Sansthan Scheme Outreach and Impact",
+      "one_liner": "Jan Shikshan Sansthan scheme under MSDE provides community-based, affordable, NSQF-aligned skill training to disadvantaged learners across 26 states and 7 union territories.",
+      "summary": "The Jan Shikshan Sansthan (JSS) Scheme is a community-centric skill development initiative implemented through 294 JSS units across 26 States and 7 UTs. Overseen by the Ministry of Skill Development and Entrepreneurship, it prioritises women, school dropouts, and non-literate learners in the 15-45 age group. Since 2018, over 39.06 lakh individuals have received training, backed by 100 percent government grants and structured under the National Skills Qualifications Framework.",
+      "key_points": [
+       "There are 294 JSS units operating across 26 States and 7 Union Territories.",
+       "The upper age limit for beneficiaries is 45 years, targeting those aged 15-45 years.",
+       "Over 39.06 lakh individuals have been trained under the scheme since 2018.",
+       "Annual recurring grant per JSS has increased from ₹30 lakh to ₹50 lakh."
+      ]
+     }
+    },
+    {
+     "id": "a8acb52c376f",
+     "date": "2026-12-06",
+     "time": "2026-12-06T13:32+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "MEA",
+     "source_url": "https://www.mea.gov.in/press-releases?dtl/42022/16th_meeting_of_the_IndiaAustralia_Joint_Working_Group_on_Counter_Terrorism_04_December_2026",
+     "text": {
+      "title": "16th India-Australia Joint Working Group on Counter Terrorism",
+      "one_liner": "India and Australia held the 16th meeting of their Joint Working Group on Counter Terrorism in Canberra on 4 December 2026.",
+      "summary": "India and Australia conducted the 16th meeting of the Joint Working Group on Counter Terrorism in Canberra on 04 December 2026. Co-chaired by Dr. Suhel Ajaz Khan and Ms. Gemma Huggins, both delegations condemned terrorism in all forms, including cross-border terrorism. They addressed emerging challenges such as misuse of new technologies and terrorist financing, and reaffirmed multilateral commitments in platforms like the UN, FATF, APG, and the Quad. The Indian side briefed Australia on India's counter-terrorism policy, PRAHAAR.",
+      "key_points": [
+       "The 16th meeting was held on 04 December 2026 in Canberra.",
+       "Co-chaired by Dr. Suhel Ajaz Khan and Ms. Gemma Huggins.",
+       "Both sides condemned terror attacks including those in Pahalgam, Red Fort, and Bondi Beach.",
+       "India briefed Australia on its National Counter-Terrorism Policy named PRAHAAR."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the 16th meeting of the India-Australia Joint Working Group on Counter Terrorism held?",
+       "options": [
+        "New Delhi",
+        "Canberra",
+        "Sydney",
+        "Mumbai"
+       ],
+       "answer": 1,
+       "explanation": "The 16th meeting of the India-Australia Joint Working Group on Counter Terrorism was held in Canberra on 04 December 2026."
+      },
+      {
+       "question": "What is the name of India's National Counter-Terrorism Policy briefed to Australia during the meeting?",
+       "options": [
+        "VAJRA",
+        "PRAHAAR",
+        "GARUDA",
+        "VIJAY"
+       ],
+       "answer": 1,
+       "explanation": "The Indian side briefed the Australian side on India's National Counter-Terrorism Policy named PRAHAAR."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the 16th meeting of the India-Australia Joint Working Group on Counter Terrorism held?",
+      "options": [
+       "New Delhi",
+       "Canberra",
+       "Sydney",
+       "Mumbai"
+      ],
+      "answer": 1,
+      "explanation": "The 16th meeting of the India-Australia Joint Working Group on Counter Terrorism was held in Canberra on 04 December 2026."
+     },
+     "gk": [
+      "Capital of Australia: Canberra",
+      "Currency of Australia: Australian dollar",
+      "Headquarters of Financial Action Task Force: Paris",
+      "Financial Action Task Force was established in 1989"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "16th India-Australia Joint Working Group on Counter Terrorism",
+      "one_liner": "India and Australia held the 16th meeting of their Joint Working Group on Counter Terrorism in Canberra on 4 December 2026.",
+      "summary": "India and Australia conducted the 16th meeting of the Joint Working Group on Counter Terrorism in Canberra on 04 December 2026. Co-chaired by Dr. Suhel Ajaz Khan and Ms. Gemma Huggins, both delegations condemned terrorism in all forms, including cross-border terrorism. They addressed emerging challenges such as misuse of new technologies and terrorist financing, and reaffirmed multilateral commitments in platforms like the UN, FATF, APG, and the Quad. The Indian side briefed Australia on India's counter-terrorism policy, PRAHAAR.",
+      "key_points": [
+       "The 16th meeting was held on 04 December 2026 in Canberra.",
+       "Co-chaired by Dr. Suhel Ajaz Khan and Ms. Gemma Huggins.",
+       "Both sides condemned terror attacks including those in Pahalgam, Red Fort, and Bondi Beach.",
+       "India briefed Australia on its National Counter-Terrorism Policy named PRAHAAR."
+      ]
+     }
+    },
+    {
+     "id": "656afebfe4a7",
+     "date": "2026-12-06",
+     "time": "2026-12-06T13:32+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "MEA",
+     "source_url": "https://www.mea.gov.in/press-releases?dtl/42023/IndiaUnited_States_of_America_USA_Meeting_on_CounterTerrorism",
+     "text": {
+      "title": "India-USA Bilateral Meeting on Counter-Terrorism in Canberra",
+      "one_liner": "India and the USA held a bilateral meeting on counter-terrorism in Canberra on 3 December 2026 on the sidelines of the Quad meeting.",
+      "summary": "India and the United States held a bilateral meeting on counter-terrorism in Canberra on 03 December 2026, coinciding with the 4th Quad Counter-Terrorism Working Group meeting. Led by Dr. Suhel Ajaz Khan from India and Ms. Monica Ager Jacobsen from the USA, the delegations discussed the evolving regional and international terrorism landscape. They addressed challenges regarding the misuse of new technologies and renewed multilateral cooperation commitments within the UN, Quad, and FATF.",
+      "key_points": [
+       "The meeting took place on 03 December 2026 in Canberra.",
+       "Held on the sidelines of the 4th Quad Counter-Terrorism Working Group meeting.",
+       "Delegations were led by Dr. Suhel Ajaz Khan and Ms. Monica Ager Jacobsen.",
+       "Both sides committed to strengthen cooperation in the UN, Quad, and FATF."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "On the sidelines of which meeting did India and the USA hold their bilateral counter-terrorism meeting on 3 December 2026?",
+       "options": [
+        "4th Quad Counter-Terrorism Working Group meeting",
+        "FATF Plenary Session",
+        "UN General Assembly",
+        "G20 Summit"
+       ],
+       "answer": 0,
+       "explanation": "India and the USA held their bilateral meeting on the sidelines of the 4th Quad Counter-Terrorism Working Group meeting in Canberra."
+      },
+      {
+       "question": "Who led the Indian delegation during the India-USA counter-terrorism meeting in Canberra?",
+       "options": [
+        "Dr. S. Jaishankar",
+        "Dr. Suhel Ajaz Khan",
+        "Ms. Monica Ager Jacobsen",
+        "Gemma Huggins"
+       ],
+       "answer": 1,
+       "explanation": "Dr. Suhel Ajaz Khan, Additional Secretary (Counter Terrorism) in the Ministry of External Affairs, led the Indian delegation."
+      }
+     ],
+     "mcq": {
+      "question": "On the sidelines of which meeting did India and the USA hold their bilateral counter-terrorism meeting on 3 December 2026?",
+      "options": [
+       "4th Quad Counter-Terrorism Working Group meeting",
+       "FATF Plenary Session",
+       "UN General Assembly",
+       "G20 Summit"
+      ],
+      "answer": 0,
+      "explanation": "India and the USA held their bilateral meeting on the sidelines of the 4th Quad Counter-Terrorism Working Group meeting in Canberra."
+     },
+     "gk": [
+      "Capital of United States: Washington, D.C.",
+      "Currency of United States: United States dollar",
+      "Ministry of External Affairs was established in 1946"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "India-USA Bilateral Meeting on Counter-Terrorism in Canberra",
+      "one_liner": "India and the USA held a bilateral meeting on counter-terrorism in Canberra on 3 December 2026 on the sidelines of the Quad meeting.",
+      "summary": "India and the United States held a bilateral meeting on counter-terrorism in Canberra on 03 December 2026, coinciding with the 4th Quad Counter-Terrorism Working Group meeting. Led by Dr. Suhel Ajaz Khan from India and Ms. Monica Ager Jacobsen from the USA, the delegations discussed the evolving regional and international terrorism landscape. They addressed challenges regarding the misuse of new technologies and renewed multilateral cooperation commitments within the UN, Quad, and FATF.",
+      "key_points": [
+       "The meeting took place on 03 December 2026 in Canberra.",
+       "Held on the sidelines of the 4th Quad Counter-Terrorism Working Group meeting.",
+       "Delegations were led by Dr. Suhel Ajaz Khan and Ms. Monica Ager Jacobsen.",
+       "Both sides committed to strengthen cooperation in the UN, Quad, and FATF."
+      ]
+     }
+    },
+    {
+     "id": "ca71a71806db",
+     "date": "2026-12-06",
+     "time": "2026-12-06T13:32+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Railways"
+     ],
+     "source_name": "MEA",
+     "source_url": "https://www.mea.gov.in/press-releases?dtl/42017/7th_Round_of_IndiaNew_Zealand_Foreign_Office_Consultations_December_02_2026",
+     "text": {
+      "title": "7th Round of India-New Zealand Foreign Office Consultations Held",
+      "one_liner": "India and New Zealand held their 7th round of Foreign Office Consultations in Wellington on December 02, 2026.",
+      "summary": "The 7th round of Foreign Office Consultations between India and New Zealand took place on December 02, 2026, in Wellington. The Indian side was headed by Shri Rudrendra Tandon, Secretary (East), MEA, while the New Zealand delegation was led by Mr. Grahame Morton. Both nations reviewed bilateral ties including defence, trade, education, and regional developments in the Indo-Pacific under the India-New Zealand Strategic Partnership: Roadmap to 2030.",
+      "key_points": [
+       "Event: 7th round of India-New Zealand Foreign Office Consultations.",
+       "Date: 02 December 2026.",
+       "Venue: Wellington, New Zealand.",
+       "Key delegations: Led by Shri Rudrendra Tandon from India and Mr. Grahame Morton from New Zealand."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the 7th round of India-New Zealand Foreign Office Consultations held?",
+       "options": [
+        "New Delhi",
+        "Wellington",
+        "Auckland",
+        "Mumbai"
+       ],
+       "answer": 1,
+       "explanation": "The 7th round of Foreign Office Consultations between India and New Zealand was held in Wellington, New Zealand on December 02, 2026."
+      },
+      {
+       "question": "Who led the Indian delegation during the 7th India-New Zealand Foreign Office Consultations?",
+       "options": [
+        "Shri Rudrendra Tandon",
+        "Shri Narendra Modi",
+        "Mr. Grahame Morton",
+        "Rt. Hon. Christopher Luxon"
+       ],
+       "answer": 0,
+       "explanation": "The Indian delegation was led by Shri Rudrendra Tandon, Secretary (East), Ministry of External Affairs."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the 7th round of India-New Zealand Foreign Office Consultations held?",
+      "options": [
+       "New Delhi",
+       "Wellington",
+       "Auckland",
+       "Mumbai"
+      ],
+      "answer": 1,
+      "explanation": "The 7th round of Foreign Office Consultations between India and New Zealand was held in Wellington, New Zealand on December 02, 2026."
+     },
+     "gk": [
+      "Ministry of External Affairs was established in 1946",
+      "Capital of New Zealand: Wellington",
+      "Currency of New Zealand: New Zealand dollar"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "7th Round of India-New Zealand Foreign Office Consultations Held",
+      "one_liner": "India and New Zealand held their 7th round of Foreign Office Consultations in Wellington on December 02, 2026.",
+      "summary": "The 7th round of Foreign Office Consultations between India and New Zealand took place on December 02, 2026, in Wellington. The Indian side was headed by Shri Rudrendra Tandon, Secretary (East), MEA, while the New Zealand delegation was led by Mr. Grahame Morton. Both nations reviewed bilateral ties including defence, trade, education, and regional developments in the Indo-Pacific under the India-New Zealand Strategic Partnership: Roadmap to 2030.",
+      "key_points": [
+       "Event: 7th round of India-New Zealand Foreign Office Consultations.",
+       "Date: 02 December 2026.",
+       "Venue: Wellington, New Zealand.",
+       "Key delegations: Led by Shri Rudrendra Tandon from India and Mr. Grahame Morton from New Zealand."
+      ]
+     }
+    },
+    {
+     "id": "e72dd3a5502d",
+     "date": "2026-12-06",
+     "time": "2026-12-06T13:32+05:30",
+     "category": "national",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Police Bharti",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346152",
+     "text": {
+      "title": "Prime Minister Pays Tributes on Mahaparinirvan Diwas in Tirupati",
+      "one_liner": "Prime Minister Narendra Modi paid respectful tributes to Bharat Ratna Babasaheb Dr. Bhimrao Ambedkar on his Mahaparinirvan Diwas.",
+      "summary": "Prime Minister Shri Narendra Modi paid homage to Bharat Ratna Babasaheb Dr. Bhimrao Ambedkar on his Mahaparinirvan Diwas on December 06, 2026. While attending the DGP-IGP Conference in Tirupati, the Prime Minister recalled Ambedkar's life dedicated to upholding human dignity, social justice, and equality, stating that his ideals continue to guide the nation toward a Viksit Bharat.",
+      "key_points": [
+       "Occasion: Mahaparinirvan Diwas of Bharat Ratna Babasaheb Dr. Bhimrao Ambedkar.",
+       "Date: 06 December 2026.",
+       "Location of homage: Tirupati, during the DGP-IGP Conference.",
+       "Key focus: Social justice, equality, and human dignity."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "On which date is Dr. Bhimrao Ambedkar's Mahaparinirvan Diwas observed?",
+       "options": [
+        "06 December",
+        "14 April",
+        "26 January",
+        "15 August"
+       ],
+       "answer": 0,
+       "explanation": "The Prime Minister paid tributes to Dr. B.R. Ambedkar on his Mahaparinirvan Diwas on 06 December 2026."
+      },
+      {
+       "question": "Where was the Prime Minister attending the DGP-IGP Conference when he paid homage to Dr. Ambedkar?",
+       "options": [
+        "New Delhi",
+        "Bengaluru",
+        "Tirupati",
+        "Hyderabad"
+       ],
+       "answer": 2,
+       "explanation": "The Prime Minister paid homage during the ongoing DGP-IGP Conference in Tirupati."
+      }
+     ],
+     "mcq": {
+      "question": "On which date is Dr. Bhimrao Ambedkar's Mahaparinirvan Diwas observed?",
+      "options": [
+       "06 December",
+       "14 April",
+       "26 January",
+       "15 August"
+      ],
+      "answer": 0,
+      "explanation": "The Prime Minister paid tributes to Dr. B.R. Ambedkar on his Mahaparinirvan Diwas on 06 December 2026."
+     },
+     "gk": [],
+     "importance": 6,
+     "en": {
+      "title": "Prime Minister Pays Tributes on Mahaparinirvan Diwas in Tirupati",
+      "one_liner": "Prime Minister Narendra Modi paid respectful tributes to Bharat Ratna Babasaheb Dr. Bhimrao Ambedkar on his Mahaparinirvan Diwas.",
+      "summary": "Prime Minister Shri Narendra Modi paid homage to Bharat Ratna Babasaheb Dr. Bhimrao Ambedkar on his Mahaparinirvan Diwas on December 06, 2026. While attending the DGP-IGP Conference in Tirupati, the Prime Minister recalled Ambedkar's life dedicated to upholding human dignity, social justice, and equality, stating that his ideals continue to guide the nation toward a Viksit Bharat.",
+      "key_points": [
+       "Occasion: Mahaparinirvan Diwas of Bharat Ratna Babasaheb Dr. Bhimrao Ambedkar.",
+       "Date: 06 December 2026.",
+       "Location of homage: Tirupati, during the DGP-IGP Conference.",
+       "Key focus: Social justice, equality, and human dignity."
+      ]
+     }
+    },
+    {
      "id": "53b44ace503e",
      "date": "2026-12-06",
      "time": "2026-12-06T02:20+05:30",
