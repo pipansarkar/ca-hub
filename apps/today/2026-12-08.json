@@ -2,6 +2,312 @@
  "date": "2026-12-08",
  "items": [
   {
+   "id": "91fb8654564e",
+   "date": "2026-12-08",
+   "time": "2026-12-08T20:57+05:30",
+   "category": "economy",
+   "region": "madhya_pradesh",
+   "state": "Madhya Pradesh",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347225",
+   "text": {
+    "title": "Gwalior to Host Bhoomipujan for Asia's First Telecom Manufacturing Zone",
+    "one_liner": "Union Home Minister Amit Shah will perform the Bhoomipujan for Asia's first Telecom Manufacturing Zone in Gwalior, Madhya Pradesh on 24 December 2026.",
+    "summary": "Asia's first Telecom Manufacturing Zone (TMZ) is being established in Gwalior, Madhya Pradesh, with its Bhoomipujan scheduled for 24 December 2026. The project has attracted investment commitments exceeding ₹5,500 crore and will generate over 20,000 jobs. The Centre has provided 100 percent financial assistance of ₹493 crore for the first phase of infrastructure development, while the Madhya Pradesh government provided around 170 acres of land free of cost.",
+    "key_points": [
+     "Bhoomipujan date: 24 December 2026 in Gwalior, Madhya Pradesh.",
+     "Investment commitments exceed ₹5,500 crore with potential for over 20,000 jobs.",
+     "Centre approved financial assistance of ₹493 crore for infrastructure development.",
+     "Special Purpose Vehicle established with 51 percent Madhya Pradesh equity and 49 percent Department of Telecommunications equity."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where is Asia's first Telecom Manufacturing Zone being established?",
+     "options": [
+      "Bhopal",
+      "Gwalior",
+      "Indore",
+      "Jabalpur"
+     ],
+     "answer": 1,
+     "explanation": "Asia's first Telecom Manufacturing Zone is being established in Gwalior, Madhya Pradesh."
+    },
+    {
+     "question": "What is the financial assistance approved by the Government of India for the first phase of the TMZ infrastructure?",
+     "options": [
+      "₹300 crore",
+      "₹493 crore",
+      "₹5,500 crore",
+      "₹170 crore"
+     ],
+     "answer": 1,
+     "explanation": "The Centre approved 100 percent financial assistance amounting to ₹493 crore for the first phase."
+    }
+   ],
+   "mcq": {
+    "question": "Where is Asia's first Telecom Manufacturing Zone being established?",
+    "options": [
+     "Bhopal",
+     "Gwalior",
+     "Indore",
+     "Jabalpur"
+    ],
+    "answer": 1,
+    "explanation": "Asia's first Telecom Manufacturing Zone is being established in Gwalior, Madhya Pradesh."
+   },
+   "gk": [
+    "Headquarters of Ministry of Communications: New Delhi"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "Gwalior to Host Bhoomipujan for Asia's First Telecom Manufacturing Zone",
+    "one_liner": "Union Home Minister Amit Shah will perform the Bhoomipujan for Asia's first Telecom Manufacturing Zone in Gwalior, Madhya Pradesh on 24 December 2026.",
+    "summary": "Asia's first Telecom Manufacturing Zone (TMZ) is being established in Gwalior, Madhya Pradesh, with its Bhoomipujan scheduled for 24 December 2026. The project has attracted investment commitments exceeding ₹5,500 crore and will generate over 20,000 jobs. The Centre has provided 100 percent financial assistance of ₹493 crore for the first phase of infrastructure development, while the Madhya Pradesh government provided around 170 acres of land free of cost.",
+    "key_points": [
+     "Bhoomipujan date: 24 December 2026 in Gwalior, Madhya Pradesh.",
+     "Investment commitments exceed ₹5,500 crore with potential for over 20,000 jobs.",
+     "Centre approved financial assistance of ₹493 crore for infrastructure development.",
+     "Special Purpose Vehicle established with 51 percent Madhya Pradesh equity and 49 percent Department of Telecommunications equity."
+    ]
+   }
+  },
+  {
+   "id": "4b536ad82472",
+   "date": "2026-12-08",
+   "time": "2026-12-08T20:57+05:30",
+   "category": "international",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347229",
+   "text": {
+    "title": "Union Minister Shri C. R. Paatil Leads Indian Delegation at UN Water Conference 2026",
+    "one_liner": "Union Minister Shri C. R. Paatil is leading the Indian delegation at the UN Water Conference 2026 held in Abu Dhabi.",
+    "summary": "Union Minister for Jal Shakti Shri C. R. Paatil is leading the Indian delegation at the UN Water Conference 2026 in Abu Dhabi from December 8 to 10, 2026. Co-hosted by the UAE and Senegal, the conference features India showcasing flagship initiatives like Namami Gange, Jal Jeevan Mission, and Jal Sanchay Jan Bhagidari while holding bilateral meetings with multiple international counterparts.",
+    "key_points": [
+     "Event: UN Water Conference 2026 held in Abu Dhabi from December 8 to 10, 2026.",
+     "Co-hosts: United Arab Emirates and Senegal.",
+     "Indian delegation led by Union Minister for Jal Shakti Shri C. R. Paatil.",
+     "Flagships showcased: Namami Gange, Jal Jeevan Mission, and Jal Sanchay Jan Bhagidari."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where is the UN Water Conference 2026 being held?",
+     "options": [
+      "New Delhi, India",
+      "Dakar, Senegal",
+      "Abu Dhabi, UAE",
+      "Geneva, Switzerland"
+     ],
+     "answer": 2,
+     "explanation": "The UN Water Conference 2026 is being held in Abu Dhabi, UAE."
+    },
+    {
+     "question": "Who led the Indian delegation at the UN Water Conference 2026?",
+     "options": [
+      "Shri C. R. Paatil",
+      "Shri Jyotiraditya Scindia",
+      "Shri Deepak Mittal",
+      "Shri Ashok K. K. Meena"
+     ],
+     "answer": 0,
+     "explanation": "Union Minister for Jal Shakti Shri C. R. Paatil led the Indian delegation."
+    }
+   ],
+   "mcq": {
+    "question": "Where is the UN Water Conference 2026 being held?",
+    "options": [
+     "New Delhi, India",
+     "Dakar, Senegal",
+     "Abu Dhabi, UAE",
+     "Geneva, Switzerland"
+    ],
+    "answer": 2,
+    "explanation": "The UN Water Conference 2026 is being held in Abu Dhabi, UAE."
+   },
+   "gk": [
+    "Capital of United Arab Emirates: Abu Dhabi",
+    "Currency of United Arab Emirates: United Arab Emirates dirham"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Union Minister Shri C. R. Paatil Leads Indian Delegation at UN Water Conference 2026",
+    "one_liner": "Union Minister Shri C. R. Paatil is leading the Indian delegation at the UN Water Conference 2026 held in Abu Dhabi.",
+    "summary": "Union Minister for Jal Shakti Shri C. R. Paatil is leading the Indian delegation at the UN Water Conference 2026 in Abu Dhabi from December 8 to 10, 2026. Co-hosted by the UAE and Senegal, the conference features India showcasing flagship initiatives like Namami Gange, Jal Jeevan Mission, and Jal Sanchay Jan Bhagidari while holding bilateral meetings with multiple international counterparts.",
+    "key_points": [
+     "Event: UN Water Conference 2026 held in Abu Dhabi from December 8 to 10, 2026.",
+     "Co-hosts: United Arab Emirates and Senegal.",
+     "Indian delegation led by Union Minister for Jal Shakti Shri C. R. Paatil.",
+     "Flagships showcased: Namami Gange, Jal Jeevan Mission, and Jal Sanchay Jan Bhagidari."
+    ]
+   }
+  },
+  {
+   "id": "785b3351dc92",
+   "date": "2026-12-08",
+   "time": "2026-12-08T20:57+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Bank",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347211",
+   "text": {
+    "title": "Union Minister Dr. Mansukh Mandaviya to Inaugurate 87 New MY Bharat District Offices",
+    "one_liner": "Union Minister Dr. Mansukh Mandaviya will inaugurate 87 new MY Bharat district offices across 18 States and UTs on December 9, 2026.",
+    "summary": "Union Minister of Youth Affairs and Sports Dr. Mansukh Mandaviya is set to inaugurate 87 new district offices of Mera Yuva Bharat (MY Bharat) across 18 States and Union Territories on December 9, 2026. This forms the first phase of an initiative to establish 163 new district offices, with 60 operating from district collectorate complexes to strengthen youth outreach and program implementation.",
+    "key_points": [
+     "Inauguration date: December 9, 2026 by Dr. Mansukh Mandaviya.",
+     "Number of new offices: 87 out of 163 planned district offices across 18 States and UTs.",
+     "60 offices will operate from district collectorate complexes.",
+     "MY Bharat is an autonomous organisation under the Ministry of Youth Affairs and Sports."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many new MY Bharat district offices are being inaugurated in the first phase?",
+     "options": [
+      "60",
+      "87",
+      "163",
+      "335"
+     ],
+     "answer": 1,
+     "explanation": "87 new MY Bharat district offices are being inaugurated in the first phase."
+    },
+    {
+     "question": "MY Bharat functions under which Union Ministry?",
+     "options": [
+      "Ministry of Home Affairs",
+      "Ministry of Communications",
+      "Ministry of Jal Shakti",
+      "Ministry of Youth Affairs and Sports"
+     ],
+     "answer": 3,
+     "explanation": "MY Bharat is an autonomous organization under the Ministry of Youth Affairs and Sports."
+    }
+   ],
+   "mcq": {
+    "question": "How many new MY Bharat district offices are being inaugurated in the first phase?",
+    "options": [
+     "60",
+     "87",
+     "163",
+     "335"
+    ],
+    "answer": 1,
+    "explanation": "87 new MY Bharat district offices are being inaugurated in the first phase."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "Union Minister Dr. Mansukh Mandaviya to Inaugurate 87 New MY Bharat District Offices",
+    "one_liner": "Union Minister Dr. Mansukh Mandaviya will inaugurate 87 new MY Bharat district offices across 18 States and UTs on December 9, 2026.",
+    "summary": "Union Minister of Youth Affairs and Sports Dr. Mansukh Mandaviya is set to inaugurate 87 new district offices of Mera Yuva Bharat (MY Bharat) across 18 States and Union Territories on December 9, 2026. This forms the first phase of an initiative to establish 163 new district offices, with 60 operating from district collectorate complexes to strengthen youth outreach and program implementation.",
+    "key_points": [
+     "Inauguration date: December 9, 2026 by Dr. Mansukh Mandaviya.",
+     "Number of new offices: 87 out of 163 planned district offices across 18 States and UTs.",
+     "60 offices will operate from district collectorate complexes.",
+     "MY Bharat is an autonomous organisation under the Ministry of Youth Affairs and Sports."
+    ]
+   }
+  },
+  {
+   "id": "fa271de81eed",
+   "date": "2026-12-08",
+   "time": "2026-12-08T20:57+05:30",
+   "category": "banking",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "Bank",
+    "UPSC",
+    "SSC"
+   ],
+   "source_name": "SEBI",
+   "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
+   "text": {
+    "title": "SEBI Interacts with CSR Heads to Promote Social Stock Exchange Framework",
+    "one_liner": "SEBI held an interaction with Corporate Social Responsibility (CSR) heads to promote participation in the Social Stock Exchange Framework.",
+    "summary": "The Securities and Exchange Board of India (SEBI) organized an interaction session with Corporate Social Responsibility (CSR) heads on December 8, 2026. The objective of the engagement was to promote greater participation and awareness regarding the Social Stock Exchange (SSE) Framework.",
+    "key_points": [
+     "Regulator: Securities and Exchange Board of India (SEBI).",
+     "Target group: Corporate Social Responsibility (CSR) heads.",
+     "Objective: Promote participation in the Social Stock Exchange (SSE) Framework.",
+     "Press Release Number: 83/2026."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which regulatory body held an interaction with CSR heads regarding the SSE Framework?",
+     "options": [
+      "RBI",
+      "SEBI",
+      "IRDAI",
+      "PFRDA"
+     ],
+     "answer": 1,
+     "explanation": "SEBI held the interaction with CSR heads to promote participation in the SSE Framework."
+    },
+    {
+     "question": "What does SSE stand for in the context of the SEBI press release?",
+     "options": [
+      "Sustainable Stock Exchange",
+      "Social Stock Exchange",
+      "Securities and Social Enterprise",
+      "Small Scale Enterprise"
+     ],
+     "answer": 1,
+     "explanation": "SSE stands for Social Stock Exchange."
+    }
+   ],
+   "mcq": {
+    "question": "Which regulatory body held an interaction with CSR heads regarding the SSE Framework?",
+    "options": [
+     "RBI",
+     "SEBI",
+     "IRDAI",
+     "PFRDA"
+    ],
+    "answer": 1,
+    "explanation": "SEBI held the interaction with CSR heads to promote participation in the SSE Framework."
+   },
+   "gk": [
+    "Headquarters of Securities and Exchange Board of India: Mumbai",
+    "Securities and Exchange Board of India was established in 1992"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "SEBI Interacts with CSR Heads to Promote Social Stock Exchange Framework",
+    "one_liner": "SEBI held an interaction with Corporate Social Responsibility (CSR) heads to promote participation in the Social Stock Exchange Framework.",
+    "summary": "The Securities and Exchange Board of India (SEBI) organized an interaction session with Corporate Social Responsibility (CSR) heads on December 8, 2026. The objective of the engagement was to promote greater participation and awareness regarding the Social Stock Exchange (SSE) Framework.",
+    "key_points": [
+     "Regulator: Securities and Exchange Board of India (SEBI).",
+     "Target group: Corporate Social Responsibility (CSR) heads.",
+     "Objective: Promote participation in the Social Stock Exchange (SSE) Framework.",
+     "Press Release Number: 83/2026."
+    ]
+   }
+  },
+  {
    "id": "31a715a41579",
    "date": "2026-12-08",
    "time": "2026-12-08T19:34+05:30",
