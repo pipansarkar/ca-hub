@@ -31,6 +31,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest data, not the commit that triggered the run
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -79,4 +81,6 @@ jobs:
           git add store apps
           git diff --cached --quiet && exit 0
           git commit -m "hub: $(TZ=Asia/Kolkata date '+%F %H:%M')"
-          git pull --rebase && git push
+          # another run may have pushed meanwhile: keep this run's newer store/apps on conflicts
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
+          exit 1
