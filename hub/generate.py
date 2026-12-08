@@ -134,7 +134,71 @@ def translate_sys(lang: str) -> str:
 Write {L['style']}
 Rules: keep every fact, name, number and date exactly; write numbers in digits; translate every field;
 keep the same number of points; keep the 4 options of each question in the SAME ORDER (the answer key
-depends on it); do not add or drop anything. n must match the input."""
+depends on it); do not add or drop anything. n must match the input.
+Every field (title, one_liner, summary, points, static_gk, questions, options, explanations) must be
+written in {L['name']} in its own script, never left in English; only abbreviations like RBI or ISRO may stay in Latin letters."""
+
+
+def translate_into(lang: str, items: dict, source_of, tries: int = 2) -> int:
+    """Translate items (n -> item) missing `lang`; items that fail a check are retried once.
+    source_of(item) gives the text numbers are checked against. Returns how many were added."""
+    cfg, added = LANGS[lang], 0
+    for attempt in range(tries):
+        todo = {n: it for n, it in items.items() if lang not in it["langs"]}
+        if not todo:
+            break
+        payload = [{"n": n, **it["langs"]["en"]} for n, it in todo.items()]
+        try:
+            out = ask(translate_sys(lang), json.dumps(payload, ensure_ascii=False), TItems).items
+        except QuotaExhausted:
+            raise
+        except Exception as exc:
+            log(f"  ! {lang} translation failed (try {attempt + 1}): {str(exc)[:150]}")
+            continue
+        for t in out:
+            it = todo.get(t.n)
+            if not it or lang in it["langs"]:
+                continue
+            block = lang_block(t)
+            if len(block["mcqs"]) != 2:
+                log(f"  reject {lang} (mcq count, try {attempt + 1}): {block['title'][:60]}")
+                continue
+            src = source_of(it)
+            reason = check_lang(block, it["answers"], src, cfg["script"])
+            if reason:
+                log(f"  reject {lang} ({reason}, try {attempt + 1}): {block['title'][:60]}")
+                continue
+            block["static_gk"] = safe_static_gk(block["static_gk"], src)
+            it["langs"][lang] = block
+            added += 1
+    return added
+
+
+def fill_gaps(days: int = 3, max_calls: int = 6) -> int:
+    """Translate recent published items still missing a language (e.g. a check failed or the AI was busy)."""
+    since = (now_ist().date() - dt.timedelta(days=days)).isoformat()
+    calls = added = 0
+    for f in sorted(ITEMS.glob("*.json"))[-2:]:
+        items = load(f, [])
+        changed = False
+        for lang in LANGS:
+            if lang == "en":
+                continue
+            todo = [i for i in items if i["date"] >= since and lang not in i["langs"] and not i.get("retracted")]
+            for k in range(0, len(todo), BATCH):
+                if calls >= max_calls:
+                    break
+                chunk = dict(enumerate(todo[k:k + BATCH]))
+                calls += 1
+                # the release text is not stored; check numbers against the verified English notes
+                n = translate_into(lang, chunk, lambda it: json.dumps(it["langs"]["en"], ensure_ascii=False), 1)
+                added += n
+                changed |= n > 0
+        if changed:
+            save(f, items)
+    if added:
+        log(f"[gaps] filled {added} missing translations")
+    return added
 
 
 # ---------------- helpers ----------------
@@ -204,34 +268,9 @@ def make_items(batch: list, date: str, time: str) -> list:
             log(f"  ! related GK failed: {exc}")
             items[core.n]["gk"] = []
 
-    for lang, cfg in LANGS.items():
-        if lang == "en":
-            continue
-        todo = items
-        if not todo:
-            continue
-        payload = [{"n": n, **{k: v for k, v in it["langs"]["en"].items()}} for n, it in todo.items()]
-        try:
-            out = ask(translate_sys(lang), json.dumps(payload, ensure_ascii=False), TItems).items
-        except QuotaExhausted:
-            raise
-        except Exception as exc:
-            log(f"  ! {lang} translation failed: {exc}")
-            continue
-        for t in out:
-            it = todo.get(t.n)
-            if not it or lang in it["langs"]:
-                continue
-            block = lang_block(t)
-            if len(block["mcqs"]) != 2:
-                log(f"  reject {lang} (mcq count): {block['title'][:60]}")
-                continue
-            reason = check_lang(block, it["answers"], it["_source"], cfg["script"])
-            if reason:
-                log(f"  reject {lang} ({reason}): {block['title'][:60]}")
-                continue
-            block["static_gk"] = safe_static_gk(block["static_gk"], it["_source"])
-            it["langs"][lang] = block
+    for lang in LANGS:
+        if lang != "en":
+            translate_into(lang, items, lambda it: it["_source"])
     for c in batch:
         if c["status"] == "new":
             c["status"] = "done"
@@ -280,7 +319,12 @@ def main() -> None:
     finally:
         save(POOL, pool)
 
-    if published:
+    filled = 0
+    try:
+        filled = fill_gaps()
+    except Exception as exc:  # quota / busy: try again next run
+        log(f"[gaps] stopped: {str(exc)[:150]}")
+    if published or filled:
         by_month = defaultdict(list)
         for it in published:
             by_month[it["date"][:7]].append(it)
