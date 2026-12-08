@@ -2242,5 +2242,323 @@
 "organisation:True:ministry of home affairs": {
 "at": "2026-12-08",
 "facts": []
+},
+"organisation:True:titagarh rail systems limited": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:western naval command": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of Western Naval Command: Mumbai",
+"bn": "পশ্চিম নৌ কমান্ড-এর সদর দপ্তর: মুম্বই",
+"mr": "पश्चिम नौदल कमान चे मुख्यालय: मुंबई"
+}
+]
+},
+"organisation:False:global cosmetics cluster": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of Cooperation Council for the Arab States of the Persian Gulf: Riyadh",
+"hi": "खाड़ी सहयोग परिषद का मुख्यालय: रियाद"
+},
+{
+"en": "Cooperation Council for the Arab States of the Persian Gulf was established in 1981",
+"hi": "खाड़ी सहयोग परिषद की स्थापना: 1981"
+}
+]
+},
+"organisation:True:ministry of development of north eastern region": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Ministry of Development of North Eastern Region was established in 2001",
+"bn": "উত্তর-পূর্ব উন্নয়ন মন্ত্রণালয় প্রতিষ্ঠিত হয় 2001 সালে",
+"mr": "पूर्वोत्तर क्षेत्र विकास मंत्रालय ची स्थापना: 2001"
+}
+]
+},
+"organisation:True:life insurance corporation of india": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of Life Insurance Corporation of India: Mumbai",
+"bn": "ভারতীয় জীবনবীমা নিগম-এর সদর দপ্তর: মুম্বই",
+"hi": "भारतीय जीवन बीमा निगम का मुख्यालय: मुम्बई",
+"mr": "भारतीय जीवन विमा निगम चे मुख्यालय: मुंबई"
+},
+{
+"en": "Life Insurance Corporation of India was established in 1956",
+"bn": "ভারতীয় জীবনবীমা নিগম প্রতিষ্ঠিত হয় 1956 সালে",
+"hi": "भारतीय जीवन बीमा निगम की स्थापना: 1956",
+"mr": "भारतीय जीवन विमा निगम ची स्थापना: 1956"
+}
+]
+},
+"organisation:True:technology development board": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of Travancore Devaswom Board: Thiruvananthapuram",
+"hi": "ट्रावणकोर देवस्वोम बोर्ड का मुख्यालय: तिरुवनन्तपुरम"
+}
+]
+},
+"organisation:True:ashok leyland limited": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of Ashok Leyland: Chennai",
+"bn": "অশোক লেল্যান্ড-এর সদর দপ্তর: চেন্নাই",
+"hi": "अशोक लेलैंड का मुख्यालय: चेन्नई",
+"mr": "अशोक लेलँड चे मुख्यालय: चेन्नई"
+},
+{
+"en": "Ashok Leyland was established in 1948",
+"bn": "অশোক লেল্যান্ড প্রতিষ্ঠিত হয় 1948 সালে",
+"hi": "अशोक लेलैंड की स्थापना: 1948",
+"mr": "अशोक लेलँड ची स्थापना: 1948"
+}
+]
+},
+"organisation:True:nmdc limited": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:department of pharmaceuticals": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of Department of Pharmaceuticals: New Delhi"
+},
+{
+"en": "Department of Pharmaceuticals was established in 2008"
+}
+]
+},
+"organisation:True:ministry of chemicals and fertilizers": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:institute of teaching and research in ayurveda": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:zoological survey of india": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of Zoological Survey of India: Kolkata",
+"bn": "জুওলজিক্যাল সার্ভে অব ইন্ডিয়া-এর সদর দপ্তর: কলকাতা",
+"hi": "भारतीय प्राणि सर्वेक्षण का मुख्यालय: कोलकाता"
+},
+{
+"en": "Zoological Survey of India was established in 1916",
+"bn": "জুওলজিক্যাল সার্ভে অব ইন্ডিয়া প্রতিষ্ঠিত হয় 1916 সালে",
+"hi": "भारतीय प्राणि सर्वेक्षण की स्थापना: 1916"
+}
+]
+},
+"organisation:True:ministry of environment, forest and climate change": {
+"at": "2026-12-08",
+"facts": []
+},
+"state:True:lakshadweep": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Capital of Lakshadweep: Kavaratti",
+"bn": "লাক্ষাদ্বীপ-এর রাজধানী: কাবারাত্তি",
+"hi": "लक्षद्वीप की राजधानी: कवरत्ती",
+"mr": "लक्षद्वीप ची राजधानी: कवरत्ती"
+}
+]
+},
+"organisation:True:bhilai steel plant": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of Bhilai Steel Plant: Bhilai",
+"bn": "ভিলাই ইস্পাত কারখানা-এর সদর দপ্তর: ভিলাই নগর",
+"hi": "भिलाइ स्टील प्लान्ट का मुख्यालय: भिलाई"
+},
+{
+"en": "Bhilai Steel Plant was established in 1955",
+"bn": "ভিলাই ইস্পাত কারখানা প্রতিষ্ঠিত হয় 1955 সালে",
+"hi": "भिलाइ स्टील प्लान्ट की स्थापना: 1955"
+}
+]
+},
+"organisation:True:ministry of steel": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:himachal pradesh grameen bank": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:the karnatak central co-operative bank ltd.": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:national industrial corridor development corporation limited": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:logistics data services limited": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:central scientific instruments organisation": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:False:european commission": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of European Commission: Brussels",
+"bn": "ইউরোপীয় কমিশন-এর সদর দপ্তর: ব্রাসেলস"
+},
+{
+"en": "European Commission was established in 1958",
+"bn": "ইউরোপীয় কমিশন প্রতিষ্ঠিত হয় 1958 সালে"
+}
+]
+},
+"organisation:True:ministry of new and renewable energy": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:defence services staff college": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:ministry of food processing industries": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of Ministry of Food Processing Industries: New Delhi",
+"hi": "खाद्य प्रसंस्कृत उद्योग मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+"mr": "अन्न प्रक्रिया उद्योग मंत्रालय (भारत) चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Ministry of Food Processing Industries was established in 1988",
+"hi": "खाद्य प्रसंस्कृत उद्योग मंत्रालय, भारत सरकार की स्थापना: 1988",
+"mr": "अन्न प्रक्रिया उद्योग मंत्रालय (भारत) ची स्थापना: 1988"
+}
+]
+},
+"organisation:True:centre for development of advanced computing": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:greater visakhapatnam municipal corporation": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:visakhapatnam metropolitan region development authority": {
+"at": "2026-12-08",
+"facts": []
+},
+"place:True:tirupati": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:ministry of civil aviation": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of Ministry of Civil Aviation: New Delhi",
+"bn": "অসামরিক বিমান পরিবহন মন্ত্রণালয় (ভারত)-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "नागरिक उड्डयन मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+"mr": "नागरी विमान वाहतूक मंत्रालय चे मुख्यालय: नवी दिल्ली"
+}
+]
+},
+"place:True:guwahati": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:air india": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of Air India: Gurgaon",
+"bn": "এয়ার ইন্ডিয়া-এর সদর দপ্তর: গুরুগ্রাম",
+"hi": "एअर इंडिया का मुख्यालय: गुरुग्राम",
+"mr": "एअर इंडिया चे मुख्यालय: गुरगांव"
+},
+{
+"en": "Air India was established in 1932",
+"bn": "এয়ার ইন্ডিয়া প্রতিষ্ঠিত হয় 1932 সালে",
+"hi": "एअर इंडिया की स्थापना: 1932",
+"mr": "एअर इंडिया ची स्थापना: 1932"
+}
+]
+},
+"organisation:True:all india institute of medical sciences nagpur": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:tata institute of fundamental research hyderabad": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:False:international union of pure and applied physics": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of International Union of Pure and Applied Physics: Geneva",
+"bn": "আন্তর্জাতিক বিশুদ্ধ ও ফলিত পদার্থ সংস্থা-এর সদর দপ্তর: জেনেভা",
+"hi": "शुद्ध और अनुप्रयुक्त भौतिकी का अंतरराष्ट्रीय संघ का मुख्यालय: जिनेवा"
+},
+{
+"en": "International Union of Pure and Applied Physics was established in 1922",
+"bn": "আন্তর্জাতিক বিশুদ্ধ ও ফলিত পদার্থ সংস্থা প্রতিষ্ঠিত হয় 1922 সালে",
+"hi": "शुद्ध और अनुप्रयुक्त भौतिकी का अंतरराष्ट्रीय संघ की स्थापना: 1922"
+}
+]
+},
+"organisation:True:indian institute of tourism and travel management": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:india post payments bank": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:ministry of communications": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of Ministry of Communications: New Delhi",
+"mr": "दूरसंचार मंत्रालय चे मुख्यालय: नवी दिल्ली"
+}
+]
+},
+"organisation:True:india meteorological department": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of India Meteorological Department: Lodhi Road",
+"hi": "भारत मौसम विज्ञान विभाग का मुख्यालय: लोधी मार्ग"
+},
+{
+"en": "India Meteorological Department was established in 1875",
+"bn": "ভারতীয় মৌসুম বিজ্ঞান বিভাগ প্রতিষ্ঠিত হয় 1875 সালে",
+"hi": "भारत मौसम विज्ञान विभाग की स्थापना: 1875"
+}
+]
+},
+"organisation:True:ministry of earth sciences": {
+"at": "2026-12-08",
+"facts": []
+},
+"place:True:dehradun": {
+"at": "2026-12-08",
+"facts": []
 }
 }

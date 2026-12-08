@@ -2,6 +2,391 @@
  "date": "2026-12-06",
  "items": [
   {
+   "id": "6753fe162dfc",
+   "date": "2026-12-06",
+   "time": "2026-12-08T19:34+05:30",
+   "category": "polity",
+   "region": "andhra_pradesh",
+   "state": "Andhra Pradesh",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "Police Bharti",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346286",
+   "text": {
+    "title": "Prime Minister Presides Over 61st All India Conference of DGsP/IGsP",
+    "one_liner": "Prime Minister Narendra Modi presided over the 61st All India Conference of DGsP/IGsP in Tirupati, calling for a 10-year policing roadmap.",
+    "summary": "Prime Minister Shri Narendra Modi presided over the 61st All India Conference of DGsP/IGsP held in Tirupati, Andhra Pradesh, on December 5-6. He urged every state to prepare a 10-year roadmap for modern policing and emphasized a Whole-of-Government approach to tackle cybercrime, drug trafficking, and emerging security challenges. He also advocated for economic security training, specialized digital transaction tracing, expanded Special Tourist Police units, and citizen-satisfaction performance dashboards.",
+    "key_points": [
+     "61st All India Conference of DGsP/IGsP held in Tirupati, Andhra Pradesh, on 5-6 December.",
+     "PM Narendra Modi called for a 10-year roadmap for modern policing and robust inter-state coordination against cybercrime.",
+     "Emphasized economic security, tracing digital transactions, and recovering victims' hard-earned money.",
+     "Suggested expanding Special Tourist Police units and establishing standardized security protocols for major events."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where was the 61st All India Conference of DGsP/IGsP held?",
+     "options": [
+      "New Delhi",
+      "Tirupati",
+      "Hyderabad",
+      "Bengaluru"
+     ],
+     "answer": 1,
+     "explanation": "Prime Minister Shri Narendra Modi presided over the 61st All India Conference of DGsP/IGsP in Tirupati, Andhra Pradesh."
+    },
+    {
+     "question": "What duration of roadmap did the Prime Minister urge every state to prepare for modern policing?",
+     "options": [
+      "5-year roadmap",
+      "10-year roadmap",
+      "15-year roadmap",
+      "20-year roadmap"
+     ],
+     "answer": 1,
+     "explanation": "The Prime Minister urged every state to prepare a ten-year roadmap for modern policing."
+    }
+   ],
+   "mcq": {
+    "question": "Where was the 61st All India Conference of DGsP/IGsP held?",
+    "options": [
+     "New Delhi",
+     "Tirupati",
+     "Hyderabad",
+     "Bengaluru"
+    ],
+    "answer": 1,
+    "explanation": "Prime Minister Shri Narendra Modi presided over the 61st All India Conference of DGsP/IGsP in Tirupati, Andhra Pradesh."
+   },
+   "gk": [
+    "Capital of Andhra Pradesh: Amaravati"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "Prime Minister Presides Over 61st All India Conference of DGsP/IGsP",
+    "one_liner": "Prime Minister Narendra Modi presided over the 61st All India Conference of DGsP/IGsP in Tirupati, calling for a 10-year policing roadmap.",
+    "summary": "Prime Minister Shri Narendra Modi presided over the 61st All India Conference of DGsP/IGsP held in Tirupati, Andhra Pradesh, on December 5-6. He urged every state to prepare a 10-year roadmap for modern policing and emphasized a Whole-of-Government approach to tackle cybercrime, drug trafficking, and emerging security challenges. He also advocated for economic security training, specialized digital transaction tracing, expanded Special Tourist Police units, and citizen-satisfaction performance dashboards.",
+    "key_points": [
+     "61st All India Conference of DGsP/IGsP held in Tirupati, Andhra Pradesh, on 5-6 December.",
+     "PM Narendra Modi called for a 10-year roadmap for modern policing and robust inter-state coordination against cybercrime.",
+     "Emphasized economic security, tracing digital transactions, and recovering victims' hard-earned money.",
+     "Suggested expanding Special Tourist Police units and establishing standardized security protocols for major events."
+    ]
+   }
+  },
+  {
+   "id": "34ec8dbe6dc0",
+   "date": "2026-12-06",
+   "time": "2026-12-08T19:34+05:30",
+   "category": "national",
+   "region": "assam",
+   "state": "Assam",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "WBCS",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346297",
+   "text": {
+    "title": "Ministry of Civil Aviation Launches Hub & Spoke International Flights from Guwahati",
+    "one_liner": "Guwahati became the fourth spoke airport under the Ministry of Civil Aviation's Hub & Spoke international flight operations framework.",
+    "summary": "The Ministry of Civil Aviation launched Hub & Spoke international flight operations from Guwahati, making it the fourth airport integrated into the framework after Varanasi, Amritsar, and Ahmedabad. Air India flight AI 1131 from Guwahati connects passengers to 14 international destinations across Europe, Asia, and the United States via Delhi. The initiative allows passengers to complete check-in, immigration, and customs formalities at Guwahati itself for seamless onward travel.",
+    "key_points": [
+     "Launched by Union Minister of Civil Aviation Shri Ram Mohan Naidu and Assam Chief Minister Dr. Himanta Biswa Sarma.",
+     "Guwahati is the fourth airport integrated into the Hub & Spoke framework after Varanasi, Amritsar, and Ahmedabad.",
+     "Connects passengers to 14 international destinations across Europe, Asia, and the US through Delhi via Air India flight AI 1131.",
+     "Allows passengers to complete check-in, immigration, and customs formalities at Guwahati itself."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Guwahati became which number spoke airport to be integrated into the Hub & Spoke international flight framework?",
+     "options": [
+      "Second",
+      "Third",
+      "Fourth",
+      "Fifth"
+     ],
+     "answer": 2,
+     "explanation": "Guwahati became the fourth spoke airport, following Varanasi, Amritsar, and Ahmedabad."
+    },
+    {
+     "question": "Through which connecting airport do flights from Guwahati route to international destinations under this framework?",
+     "options": [
+      "Mumbai",
+      "Kolkata",
+      "Delhi",
+      "Bengaluru"
+     ],
+     "answer": 2,
+     "explanation": "The flights connect passengers to 14 international destinations through Delhi."
+    }
+   ],
+   "mcq": {
+    "question": "Guwahati became which number spoke airport to be integrated into the Hub & Spoke international flight framework?",
+    "options": [
+     "Second",
+     "Third",
+     "Fourth",
+     "Fifth"
+    ],
+    "answer": 2,
+    "explanation": "Guwahati became the fourth spoke airport, following Varanasi, Amritsar, and Ahmedabad."
+   },
+   "gk": [
+    "Headquarters of Ministry of Civil Aviation: New Delhi",
+    "Capital of Assam: Dispur",
+    "Headquarters of Air India: Gurgaon",
+    "Air India was established in 1932"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Ministry of Civil Aviation Launches Hub & Spoke International Flights from Guwahati",
+    "one_liner": "Guwahati became the fourth spoke airport under the Ministry of Civil Aviation's Hub & Spoke international flight operations framework.",
+    "summary": "The Ministry of Civil Aviation launched Hub & Spoke international flight operations from Guwahati, making it the fourth airport integrated into the framework after Varanasi, Amritsar, and Ahmedabad. Air India flight AI 1131 from Guwahati connects passengers to 14 international destinations across Europe, Asia, and the United States via Delhi. The initiative allows passengers to complete check-in, immigration, and customs formalities at Guwahati itself for seamless onward travel.",
+    "key_points": [
+     "Launched by Union Minister of Civil Aviation Shri Ram Mohan Naidu and Assam Chief Minister Dr. Himanta Biswa Sarma.",
+     "Guwahati is the fourth airport integrated into the Hub & Spoke framework after Varanasi, Amritsar, and Ahmedabad.",
+     "Connects passengers to 14 international destinations across Europe, Asia, and the US through Delhi via Air India flight AI 1131.",
+     "Allows passengers to complete check-in, immigration, and customs formalities at Guwahati itself."
+    ]
+   }
+  },
+  {
+   "id": "67404c5d0b53",
+   "date": "2026-12-06",
+   "time": "2026-12-08T19:34+05:30",
+   "category": "national",
+   "region": "maharashtra",
+   "state": "Maharashtra",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "MPSC",
+    "SSC"
+   ],
+   "source_name": "PIB Mumbai",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346245",
+   "text": {
+    "title": "AIIMS Nagpur Celebrates 8th Foundation Day with Expansion Plans",
+    "one_liner": "AIIMS Nagpur celebrated its 8th Foundation Day, with Union Minister Nitin Gadkari announcing plans to expand its bed capacity up to 2,000 beds.",
+    "summary": "AIIMS Nagpur marked its 8th Foundation Day, celebrating achievements in healthcare, research, and education. Union Minister Nitin Gadkari announced plans to scale the institute's capacity from 1,000 to 2,000 beds. AIIMS Nagpur ranked 22nd among top medical colleges in India and secured full NABH accreditation. Academic excellence awards were presented to meritorious MBBS students during the ceremony.",
+    "key_points": [
+     "AIIMS Nagpur celebrated its 8th Foundation Day on 6 December 2026.",
+     "Union Minister Nitin Gadkari proposed expanding bed capacity from 1,000 to 1,500-2,000 beds.",
+     "The institute currently ranks 22nd among top medical colleges in India.",
+     "AIIMS Nagpur has received full NABH accreditation."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which edition of the Foundation Day did AIIMS Nagpur celebrate on 6 December 2026?",
+     "options": [
+      "5th",
+      "8th",
+      "10th",
+      "12th"
+     ],
+     "answer": 1,
+     "explanation": "AIIMS Nagpur celebrated its 8th Foundation Day on 6 December 2026."
+    },
+    {
+     "question": "What is the targeted bed capacity expansion announced for AIIMS Nagpur?",
+     "options": [
+      "1,200 beds",
+      "1,500-2,000 beds",
+      "2,500 beds",
+      "3,000 beds"
+     ],
+     "answer": 1,
+     "explanation": "Union Minister Nitin Gadkari announced plans to expand capacity from 1,000 beds to 1,500-2,000 beds."
+    }
+   ],
+   "mcq": {
+    "question": "Which edition of the Foundation Day did AIIMS Nagpur celebrate on 6 December 2026?",
+    "options": [
+     "5th",
+     "8th",
+     "10th",
+     "12th"
+    ],
+    "answer": 1,
+    "explanation": "AIIMS Nagpur celebrated its 8th Foundation Day on 6 December 2026."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "AIIMS Nagpur Celebrates 8th Foundation Day with Expansion Plans",
+    "one_liner": "AIIMS Nagpur celebrated its 8th Foundation Day, with Union Minister Nitin Gadkari announcing plans to expand its bed capacity up to 2,000 beds.",
+    "summary": "AIIMS Nagpur marked its 8th Foundation Day, celebrating achievements in healthcare, research, and education. Union Minister Nitin Gadkari announced plans to scale the institute's capacity from 1,000 to 2,000 beds. AIIMS Nagpur ranked 22nd among top medical colleges in India and secured full NABH accreditation. Academic excellence awards were presented to meritorious MBBS students during the ceremony.",
+    "key_points": [
+     "AIIMS Nagpur celebrated its 8th Foundation Day on 6 December 2026.",
+     "Union Minister Nitin Gadkari proposed expanding bed capacity from 1,000 to 1,500-2,000 beds.",
+     "The institute currently ranks 22nd among top medical colleges in India.",
+     "AIIMS Nagpur has received full NABH accreditation."
+    ]
+   }
+  },
+  {
+   "id": "72c88b0e1c80",
+   "date": "2026-12-06",
+   "time": "2026-12-08T19:34+05:30",
+   "category": "science",
+   "region": "jammu_kashmir",
+   "state": "Jammu and Kashmir",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC",
+    "Railways"
+   ],
+   "source_name": "PIB Jammu & Kashmir",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346283",
+   "text": {
+    "title": "India's First Microwave Radiometer Inaugurated in Jammu",
+    "one_liner": "Union Minister Dr. Jitendra Singh inaugurated India's first advanced Microwave Radiometer and a Solar Radiation Station at Jammu.",
+    "summary": "Union Minister Dr. Jitendra Singh inaugurated India's first advanced Microwave Radiometer and a Solar Radiation Station at the Regional Meteorological Centre in Bantalab, Jammu. Commissioned under Mission Mausam, the Microwave Radiometer will provide continuous atmospheric temperature and humidity profiles. The newly established Solar Radiation Station will measure radiation parameters to support solar energy assessment and climate research. J&K's weather observation network has expanded significantly, including three Doppler Weather Radars.",
+    "key_points": [
+     "Inaugurated at Regional Meteorological Centre in Bantalab, Jammu.",
+     "Microwave Radiometer is the first under the planned network of 25 systems for Mission Mausam.",
+     "Solar Radiation Station measures parameters like Direct and Diffuse Solar Radiation.",
+     "Ministry of Earth Sciences budget rose from ₹1,702.13 crore in 2014 to ₹3,789.023 crore in 2026."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where was India's first advanced Microwave Radiometer inaugurated?",
+     "options": [
+      "New Delhi",
+      "Jammu",
+      "Srinagar",
+      "Bengaluru"
+     ],
+     "answer": 1,
+     "explanation": "India's first advanced Microwave Radiometer was inaugurated at Bantalab, Jammu."
+    },
+    {
+     "question": "The Microwave Radiometer is commissioned under which upcoming mission?",
+     "options": [
+      "Mission Mausam",
+      "National Quantum Mission",
+      "National Solar Mission",
+      "Mission Ganga"
+     ],
+     "answer": 0,
+     "explanation": "The Microwave Radiometer is commissioned under Mission Mausam."
+    }
+   ],
+   "mcq": {
+    "question": "Where was India's first advanced Microwave Radiometer inaugurated?",
+    "options": [
+     "New Delhi",
+     "Jammu",
+     "Srinagar",
+     "Bengaluru"
+    ],
+    "answer": 1,
+    "explanation": "India's first advanced Microwave Radiometer was inaugurated at Bantalab, Jammu."
+   },
+   "gk": [
+    "Headquarters of India Meteorological Department: Lodhi Road",
+    "India Meteorological Department was established in 1875"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "India's First Microwave Radiometer Inaugurated in Jammu",
+    "one_liner": "Union Minister Dr. Jitendra Singh inaugurated India's first advanced Microwave Radiometer and a Solar Radiation Station at Jammu.",
+    "summary": "Union Minister Dr. Jitendra Singh inaugurated India's first advanced Microwave Radiometer and a Solar Radiation Station at the Regional Meteorological Centre in Bantalab, Jammu. Commissioned under Mission Mausam, the Microwave Radiometer will provide continuous atmospheric temperature and humidity profiles. The newly established Solar Radiation Station will measure radiation parameters to support solar energy assessment and climate research. J&K's weather observation network has expanded significantly, including three Doppler Weather Radars.",
+    "key_points": [
+     "Inaugurated at Regional Meteorological Centre in Bantalab, Jammu.",
+     "Microwave Radiometer is the first under the planned network of 25 systems for Mission Mausam.",
+     "Solar Radiation Station measures parameters like Direct and Diffuse Solar Radiation.",
+     "Ministry of Earth Sciences budget rose from ₹1,702.13 crore in 2014 to ₹3,789.023 crore in 2026."
+    ]
+   }
+  },
+  {
+   "id": "0db676224f59",
+   "date": "2026-12-06",
+   "time": "2026-12-08T19:34+05:30",
+   "category": "science",
+   "region": "jammu_kashmir",
+   "state": "Jammu and Kashmir",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC",
+    "Bank"
+   ],
+   "source_name": "PIB Jammu & Kashmir",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346288",
+   "text": {
+    "title": "Second Phase of Undergraduate Quantum Labs Launched at IIT Jammu",
+    "one_liner": "Union Minister Dr. Jitendra Singh launched the second phase of countrywide undergraduate 'Quantum' teaching labs from IIT Jammu.",
+    "summary": "Union Minister Dr. Jitendra Singh launched the second phase of countrywide undergraduate 'Quantum' teaching laboratories from IIT Jammu, taking the nationwide network to 46 institutions. India has achieved 1,000 kilometres of quantum-secure communication against the target of 2,000 kilometres set under the National Quantum Mission. The mission has an approved outlay of ₹6,003.65 crore over eight years and establishes four thematic hubs across premier Indian institutes.",
+    "key_points": [
+     "Launched at IIT Jammu by Dr. Jitendra Singh.",
+     "Nationwide network of Undergraduate Quantum Technology Teaching Labs expanded to 46 institutions.",
+     "India achieved 1,000 km of quantum-secure communication in about three years.",
+     "National Quantum Mission has an approved outlay of ₹6,003.65 crore."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "From which institution was the second phase of undergraduate quantum teaching labs launched?",
+     "options": [
+      "IIT Delhi",
+      "IIT Bombay",
+      "IIT Jammu",
+      "IISc Bengaluru"
+     ],
+     "answer": 2,
+     "explanation": "The second phase of countrywide undergraduate quantum teaching labs was launched from IIT Jammu."
+    },
+    {
+     "question": "What is the total approved outlay for the National Quantum Mission over eight years?",
+     "options": [
+      "₹1,702.13 crore",
+      "₹3,789.023 crore",
+      "₹6,003.65 crore",
+      "₹9,000 crore"
+     ],
+     "answer": 2,
+     "explanation": "The National Quantum Mission has an approved outlay of ₹6,003.65 crore over eight years."
+    }
+   ],
+   "mcq": {
+    "question": "From which institution was the second phase of undergraduate quantum teaching labs launched?",
+    "options": [
+     "IIT Delhi",
+     "IIT Bombay",
+     "IIT Jammu",
+     "IISc Bengaluru"
+    ],
+    "answer": 2,
+    "explanation": "The second phase of countrywide undergraduate quantum teaching labs was launched from IIT Jammu."
+   },
+   "gk": [],
+   "importance": 9,
+   "en": {
+    "title": "Second Phase of Undergraduate Quantum Labs Launched at IIT Jammu",
+    "one_liner": "Union Minister Dr. Jitendra Singh launched the second phase of countrywide undergraduate 'Quantum' teaching labs from IIT Jammu.",
+    "summary": "Union Minister Dr. Jitendra Singh launched the second phase of countrywide undergraduate 'Quantum' teaching laboratories from IIT Jammu, taking the nationwide network to 46 institutions. India has achieved 1,000 kilometres of quantum-secure communication against the target of 2,000 kilometres set under the National Quantum Mission. The mission has an approved outlay of ₹6,003.65 crore over eight years and establishes four thematic hubs across premier Indian institutes.",
+    "key_points": [
+     "Launched at IIT Jammu by Dr. Jitendra Singh.",
+     "Nationwide network of Undergraduate Quantum Technology Teaching Labs expanded to 46 institutions.",
+     "India achieved 1,000 km of quantum-secure communication in about three years.",
+     "National Quantum Mission has an approved outlay of ₹6,003.65 crore."
+    ]
+   }
+  },
+  {
    "id": "3737ab729306",
    "date": "2026-12-06",
    "time": "2026-12-06T13:32+05:30",
