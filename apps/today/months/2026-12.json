@@ -2,6 +2,463 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "id": "59d122a92510",
+     "date": "2026-12-08",
+     "time": "2026-12-08T08:00+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346528",
+     "text": {
+      "title": "IICA and IIIPI-ICAI Organise National Conference on Insolvency Resolution",
+      "one_liner": "IICA and IIIPI-ICAI are jointly organising a national conference on insolvency resolution on 8 December 2026 in New Delhi.",
+      "summary": "The Indian Institute of Corporate Affairs and the Indian Institute of Insolvency Professionals of ICAI are organising a one-day national conference titled “Insolvency Resolution in Transition: Rethinking Law, Markets and Institutions: Accelerated Pace Towards Viksit Bharat” on 8 December 2026 in New Delhi. The event marks a decade of the Insolvency and Bankruptcy Code (IBC), 2016, and discusses recent amendments, cross-border insolvency, retail insolvency, and distressed asset markets.",
+      "key_points": [
+       "Organised by IICA and IIIPI-ICAI.",
+       "Date of conference is 8 December 2026.",
+       "Venue is Gulmohar Hall, India Habitat Centre, New Delhi.",
+       "Marks a decade of the Insolvency and Bankruptcy Code, 2016."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where is the national conference on Insolvency Resolution in Transition scheduled to be held?",
+       "options": [
+        "Vigyan Bhawan, New Delhi",
+        "India Habitat Centre, New Delhi",
+        "Constitution Club of India, New Delhi",
+        "Ashoka Hotel, New Delhi"
+       ],
+       "answer": 1,
+       "explanation": "The conference is scheduled to be held at Gulmohar Hall, India Habitat Centre, Lodhi Estate, New Delhi."
+      },
+      {
+       "question": "Which code completes a decade of notification around the time of this conference?",
+       "options": [
+        "Competition Act, 2002",
+        "Companies Act, 2013",
+        "Insolvency and Bankruptcy Code, 2016",
+        "Negotiable Instruments Act, 1881"
+       ],
+       "answer": 2,
+       "explanation": "The conference marks a decade since the notification of the Insolvency and Bankruptcy Code, 2016."
+      }
+     ],
+     "mcq": {
+      "question": "Where is the national conference on Insolvency Resolution in Transition scheduled to be held?",
+      "options": [
+       "Vigyan Bhawan, New Delhi",
+       "India Habitat Centre, New Delhi",
+       "Constitution Club of India, New Delhi",
+       "Ashoka Hotel, New Delhi"
+      ],
+      "answer": 1,
+      "explanation": "The conference is scheduled to be held at Gulmohar Hall, India Habitat Centre, Lodhi Estate, New Delhi."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "IICA and IIIPI-ICAI Organise National Conference on Insolvency Resolution",
+      "one_liner": "IICA and IIIPI-ICAI are jointly organising a national conference on insolvency resolution on 8 December 2026 in New Delhi.",
+      "summary": "The Indian Institute of Corporate Affairs and the Indian Institute of Insolvency Professionals of ICAI are organising a one-day national conference titled “Insolvency Resolution in Transition: Rethinking Law, Markets and Institutions: Accelerated Pace Towards Viksit Bharat” on 8 December 2026 in New Delhi. The event marks a decade of the Insolvency and Bankruptcy Code (IBC), 2016, and discusses recent amendments, cross-border insolvency, retail insolvency, and distressed asset markets.",
+      "key_points": [
+       "Organised by IICA and IIIPI-ICAI.",
+       "Date of conference is 8 December 2026.",
+       "Venue is Gulmohar Hall, India Habitat Centre, New Delhi.",
+       "Marks a decade of the Insolvency and Bankruptcy Code, 2016."
+      ]
+     }
+    },
+    {
+     "id": "2378fcc4df43",
+     "date": "2026-12-08",
+     "time": "2026-12-08T08:00+05:30",
+     "category": "appointments",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346542",
+     "text": {
+      "title": "Shri Sunil Kumar Assumes Charge as ONGC Chairman",
+      "one_liner": "Shri Sunil Kumar took charge as the Chairman of Oil and Natural Gas Corporation Limited and met the Union Petroleum Minister.",
+      "summary": "Shri Sunil Kumar has assumed charge as the Chairman of Oil and Natural Gas Corporation Limited (ONGC). Following his appointment, he called on the Union Minister for Petroleum and Natural Gas, Shri Hardeep Singh Puri, in New Delhi. Shri Kumar brings three and a half decades of experience in the upstream oil and gas sector and is a Petroleum Engineer from the Indian School of Mines, Dhanbad.",
+      "key_points": [
+       "Shri Sunil Kumar assumed charge as Chairman of ONGC.",
+       "He met Union Minister for Petroleum and Natural Gas Shri Hardeep Singh Puri in New Delhi.",
+       "He has three and a half decades of experience in the upstream oil and gas sector.",
+       "He is an alumnus of the Indian School of Mines, Dhanbad, and MDI Gurgaon."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Who assumed charge as the Chairman of ONGC?",
+       "options": [
+        "Shri Hardeep Singh Puri",
+        "Shri Sunil Kumar",
+        "Shri Gyaneshwar Kumar Singh",
+        "Shri Sanjeev Ahuja"
+       ],
+       "answer": 1,
+       "explanation": "Shri Sunil Kumar assumed charge as the Chairman of Oil and Natural Gas Corporation Limited (ONGC)."
+      },
+      {
+       "question": "From which institution did Shri Sunil Kumar hold his Petroleum Engineering degree?",
+       "options": [
+        "Indian Institute of Technology, Delhi",
+        "Indian School of Mines, Dhanbad",
+        "Management Development Institute, Gurgaon",
+        "Indian Institute of Technology, Bombay"
+       ],
+       "answer": 1,
+       "explanation": "Shri Sunil Kumar is a Petroleum Engineer from the Indian School of Mines, Dhanbad."
+      }
+     ],
+     "mcq": {
+      "question": "Who assumed charge as the Chairman of ONGC?",
+      "options": [
+       "Shri Hardeep Singh Puri",
+       "Shri Sunil Kumar",
+       "Shri Gyaneshwar Kumar Singh",
+       "Shri Sanjeev Ahuja"
+      ],
+      "answer": 1,
+      "explanation": "Shri Sunil Kumar assumed charge as the Chairman of Oil and Natural Gas Corporation Limited (ONGC)."
+     },
+     "gk": [
+      "Headquarters of Oil and Natural Gas Corporation: Dehradun",
+      "Oil and Natural Gas Corporation was established in 1955"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Shri Sunil Kumar Assumes Charge as ONGC Chairman",
+      "one_liner": "Shri Sunil Kumar took charge as the Chairman of Oil and Natural Gas Corporation Limited and met the Union Petroleum Minister.",
+      "summary": "Shri Sunil Kumar has assumed charge as the Chairman of Oil and Natural Gas Corporation Limited (ONGC). Following his appointment, he called on the Union Minister for Petroleum and Natural Gas, Shri Hardeep Singh Puri, in New Delhi. Shri Kumar brings three and a half decades of experience in the upstream oil and gas sector and is a Petroleum Engineer from the Indian School of Mines, Dhanbad.",
+      "key_points": [
+       "Shri Sunil Kumar assumed charge as Chairman of ONGC.",
+       "He met Union Minister for Petroleum and Natural Gas Shri Hardeep Singh Puri in New Delhi.",
+       "He has three and a half decades of experience in the upstream oil and gas sector.",
+       "He is an alumnus of the Indian School of Mines, Dhanbad, and MDI Gurgaon."
+      ]
+     }
+    },
+    {
+     "id": "a1a0004963b6",
+     "date": "2026-12-08",
+     "time": "2026-12-08T08:00+05:30",
+     "category": "science",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346577",
+     "text": {
+      "title": "New Computational Method Maps Drug Escape Routes and Resistance",
+      "one_liner": "Scientists developed a computational framework called PathGennie to map drug escape routes from protein targets and understand resistance.",
+      "summary": "Scientists from the S. N. Bose National Centre for Basic Sciences (SNBNCBS), Kolkata, along with international collaborators, have developed an open-source computational framework named PathGennie. The method reveals how drug molecules leave their protein targets through competing routes, estimating kinetics associated with each route. Published in the Journal of Chemical Theory and Computation, the research helps explain how mutations like N368S alter drug escape mechanisms.",
+      "key_points": [
+       "Framework named PathGennie developed by SNBNCBS Kolkata researchers.",
+       "Maps drug escape routes from protein targets and estimates escape kinetics.",
+       "Published in the Journal of Chemical Theory and Computation (JCTC).",
+       "Demonstrated using imatinib leaving target protein Abl kinase."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the name of the open-source computational framework developed to map drug escape routes?",
+       "options": [
+        "PathGennie",
+        "DrugRoute",
+        "KineticMap",
+        "ProteinEscape"
+       ],
+       "answer": 0,
+       "explanation": "PathGennie is an open-source computational framework that explores molecular transitions and drug escape routes."
+      },
+      {
+       "question": "The S. N. Bose National Centre for Basic Sciences is located in which city?",
+       "options": [
+        "New Delhi",
+        "Bengaluru",
+        "Kolkata",
+        "Mumbai"
+       ],
+       "answer": 2,
+       "explanation": "S. N. Bose National Centre for Basic Sciences is an autonomous institute located in Kolkata."
+      }
+     ],
+     "mcq": {
+      "question": "What is the name of the open-source computational framework developed to map drug escape routes?",
+      "options": [
+       "PathGennie",
+       "DrugRoute",
+       "KineticMap",
+       "ProteinEscape"
+      ],
+      "answer": 0,
+      "explanation": "PathGennie is an open-source computational framework that explores molecular transitions and drug escape routes."
+     },
+     "gk": [
+      "Headquarters of Max Planck Institute for Software Systems: Saarbrücken",
+      "Max Planck Institute for Software Systems was established in 2004"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "New Computational Method Maps Drug Escape Routes and Resistance",
+      "one_liner": "Scientists developed a computational framework called PathGennie to map drug escape routes from protein targets and understand resistance.",
+      "summary": "Scientists from the S. N. Bose National Centre for Basic Sciences (SNBNCBS), Kolkata, along with international collaborators, have developed an open-source computational framework named PathGennie. The method reveals how drug molecules leave their protein targets through competing routes, estimating kinetics associated with each route. Published in the Journal of Chemical Theory and Computation, the research helps explain how mutations like N368S alter drug escape mechanisms.",
+      "key_points": [
+       "Framework named PathGennie developed by SNBNCBS Kolkata researchers.",
+       "Maps drug escape routes from protein targets and estimates escape kinetics.",
+       "Published in the Journal of Chemical Theory and Computation (JCTC).",
+       "Demonstrated using imatinib leaving target protein Abl kinase."
+      ]
+     }
+    },
+    {
+     "id": "0705cc8a67d3",
+     "date": "2026-12-08",
+     "time": "2026-12-08T08:00+05:30",
+     "category": "science",
+     "region": "gujarat",
+     "state": "Gujarat",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Ahmedabad",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346569",
+     "text": {
+      "title": "CCRH and NFSU Sign MoU for Advanced Homeopathic Drug Safety Research",
+      "one_liner": "CCRH and NFSU signed an MoU for collaborative scientific research on chemical identification and toxic heavy metals in homeopathic preparations.",
+      "summary": "The Central Council for Research in Homoeopathy (CCRH) under the Ministry of AYUSH and the National Forensic Sciences University (NFSU), Gandhinagar, signed a Memorandum of Understanding in virtual mode. The collaboration aims to undertake collaborative scientific research on the identification and quantification of different chemical forms and the assessment of potentially toxic heavy metals in homeopathic preparations, leveraging NFSU's Centre of Excellence in Nutritional Supplements Testing for Sportspersons.",
+      "key_points": [
+       "MoU signed between CCRH and NFSU, Gandhinagar.",
+       "Focuses on identification and quantification of chemical forms and toxic heavy metals in homeopathic preparations.",
+       "Signed by Prof. S.O. Junare (NFSU) and Dr. Subhash Kaushik (CCRH).",
+       "Utilises NFSU's Centre of Excellence in Nutritional Supplements Testing for Sportspersons."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which institutions signed the MoU for advanced homeopathic drug safety research?",
+       "options": [
+        "CCRH and AIIMS",
+        "CCRH and NFSU",
+        "ICMR and NFSU",
+        "AYUSH Ministry and ICAR"
+       ],
+       "answer": 1,
+       "explanation": "CCRH and National Forensic Sciences University (NFSU) signed the MoU for advanced homeopathic drug safety research."
+      },
+      {
+       "question": "Where is the National Forensic Sciences University located?",
+       "options": [
+        "New Delhi",
+        "Gandhinagar",
+        "Mumbai",
+        "Hyderabad"
+       ],
+       "answer": 1,
+       "explanation": "National Forensic Sciences University (NFSU) is located in Gandhinagar, Gujarat."
+      }
+     ],
+     "mcq": {
+      "question": "Which institutions signed the MoU for advanced homeopathic drug safety research?",
+      "options": [
+       "CCRH and AIIMS",
+       "CCRH and NFSU",
+       "ICMR and NFSU",
+       "AYUSH Ministry and ICAR"
+      ],
+      "answer": 1,
+      "explanation": "CCRH and National Forensic Sciences University (NFSU) signed the MoU for advanced homeopathic drug safety research."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "CCRH and NFSU Sign MoU for Advanced Homeopathic Drug Safety Research",
+      "one_liner": "CCRH and NFSU signed an MoU for collaborative scientific research on chemical identification and toxic heavy metals in homeopathic preparations.",
+      "summary": "The Central Council for Research in Homoeopathy (CCRH) under the Ministry of AYUSH and the National Forensic Sciences University (NFSU), Gandhinagar, signed a Memorandum of Understanding in virtual mode. The collaboration aims to undertake collaborative scientific research on the identification and quantification of different chemical forms and the assessment of potentially toxic heavy metals in homeopathic preparations, leveraging NFSU's Centre of Excellence in Nutritional Supplements Testing for Sportspersons.",
+      "key_points": [
+       "MoU signed between CCRH and NFSU, Gandhinagar.",
+       "Focuses on identification and quantification of chemical forms and toxic heavy metals in homeopathic preparations.",
+       "Signed by Prof. S.O. Junare (NFSU) and Dr. Subhash Kaushik (CCRH).",
+       "Utilises NFSU's Centre of Excellence in Nutritional Supplements Testing for Sportspersons."
+      ]
+     }
+    },
+    {
+     "id": "90119cfd5602",
+     "date": "2026-12-08",
+     "time": "2026-12-08T08:00+05:30",
+     "category": "culture",
+     "region": "chhattisgarh",
+     "state": "Chhattisgarh",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "PIB Raipur",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2346539",
+     "text": {
+      "title": "Chhattisgarh’s Banoo Ram Baid Selected for Shilp Guru Award 2025",
+      "one_liner": "Renowned craftsperson Shri Banoo Ram Baid from Chhattisgarh is selected for the prestigious Shilp Guru Award 2025 for Bastar Dhokra craft.",
+      "summary": "Shri Banoo Ram Baid of Chhattisgarh has been selected for the Shilp Guru Award 2025 for his exceptional contribution to Bastar Dhokra (bell metal) craft. President Droupadi Murmu will confer the award on December 11, 2026, at the Dr. Ambedkar International Centre in New Delhi during National Handicrafts Week. Bastar Dhokra is a traditional tribal metal-casting craftsmanship using the lost-wax technique, representing the rich indigenous heritage of Chhattisgarh.",
+      "key_points": [
+       "Recipient: Shri Banoo Ram Baid",
+       "Award: Shilp Guru Award 2025",
+       "Craft: Bastar Dhokra (Bell Metal) craft",
+       "Presentation Date: December 11, 2026, in New Delhi"
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which craft earned Shri Banoo Ram Baid the Shilp Guru Award 2025?",
+       "options": [
+        "Terracotta craft",
+        "Bastar Dhokra craft",
+        "Wood carving craft",
+        "Kantha embroidery"
+       ],
+       "answer": 1,
+       "explanation": "Shri Banoo Ram Baid was selected for his outstanding contribution to Bastar Dhokra bell metal craft."
+      },
+      {
+       "question": "National Handicrafts Week is celebrated annually during which period?",
+       "options": [
+        "December 1 to 7",
+        "December 8 to 14",
+        "December 10 to 16",
+        "December 15 to 21"
+       ],
+       "answer": 1,
+       "explanation": "National Handicrafts Week is celebrated annually from December 8 to 14."
+      }
+     ],
+     "mcq": {
+      "question": "Which craft earned Shri Banoo Ram Baid the Shilp Guru Award 2025?",
+      "options": [
+       "Terracotta craft",
+       "Bastar Dhokra craft",
+       "Wood carving craft",
+       "Kantha embroidery"
+      ],
+      "answer": 1,
+      "explanation": "Shri Banoo Ram Baid was selected for his outstanding contribution to Bastar Dhokra bell metal craft."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "Chhattisgarh’s Banoo Ram Baid Selected for Shilp Guru Award 2025",
+      "one_liner": "Renowned craftsperson Shri Banoo Ram Baid from Chhattisgarh is selected for the prestigious Shilp Guru Award 2025 for Bastar Dhokra craft.",
+      "summary": "Shri Banoo Ram Baid of Chhattisgarh has been selected for the Shilp Guru Award 2025 for his exceptional contribution to Bastar Dhokra (bell metal) craft. President Droupadi Murmu will confer the award on December 11, 2026, at the Dr. Ambedkar International Centre in New Delhi during National Handicrafts Week. Bastar Dhokra is a traditional tribal metal-casting craftsmanship using the lost-wax technique, representing the rich indigenous heritage of Chhattisgarh.",
+      "key_points": [
+       "Recipient: Shri Banoo Ram Baid",
+       "Award: Shilp Guru Award 2025",
+       "Craft: Bastar Dhokra (Bell Metal) craft",
+       "Presentation Date: December 11, 2026, in New Delhi"
+      ]
+     }
+    },
+    {
+     "id": "63121390eab5",
+     "date": "2026-12-08",
+     "time": "2026-12-08T08:00+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "UPSC",
+      "SSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139",
+     "text": {
+      "title": "RBI Releases ECB, FCCB and RDB Data for October 2026",
+      "one_liner": "The Reserve Bank of India released data on External Commercial Borrowings, Foreign Currency Convertible Bonds, and Rupee Denominated Bonds for October 2026.",
+      "summary": "The Reserve Bank of India released data regarding External Commercial Borrowings (ECB), Foreign Currency Convertible Bonds (FCCB), and Rupee Denominated Bonds (RDB) through General Permission and Special Permission for October 2026. The information was issued via a press release from the Department of Communications managed by Deputy General Manager Ajit Prasad.",
+      "key_points": [
+       "Releasing Authority: Reserve Bank of India",
+       "Data released for: October 2026",
+       "Categories covered: ECB, FCCB, and RDB"
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which data was released by the Reserve Bank of India for October 2026?",
+       "options": [
+        "External Commercial Borrowings",
+        "Consumer Price Index inflation",
+        "Index of Industrial Production",
+        "Foreign Exchange Reserves weekly data only"
+       ],
+       "answer": 0,
+       "explanation": "The RBI released data on External Commercial Borrowings, Foreign Currency Convertible Bonds, and Rupee Denominated Bonds for October 2026."
+      },
+      {
+       "question": "What does RDB stand for in the context of RBI's financial data release?",
+       "options": [
+        "Rupee Denominated Bonds",
+        "Regional Development Bank",
+        "Retail Debt Bureau",
+        "Reserve Deposit Base"
+       ],
+       "answer": 0,
+       "explanation": "RDB stands for Rupee Denominated Bonds."
+      }
+     ],
+     "mcq": {
+      "question": "Which data was released by the Reserve Bank of India for October 2026?",
+      "options": [
+       "External Commercial Borrowings",
+       "Consumer Price Index inflation",
+       "Index of Industrial Production",
+       "Foreign Exchange Reserves weekly data only"
+      ],
+      "answer": 0,
+      "explanation": "The RBI released data on External Commercial Borrowings, Foreign Currency Convertible Bonds, and Rupee Denominated Bonds for October 2026."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935"
+     ],
+     "importance": 5,
+     "en": {
+      "title": "RBI Releases ECB, FCCB and RDB Data for October 2026",
+      "one_liner": "The Reserve Bank of India released data on External Commercial Borrowings, Foreign Currency Convertible Bonds, and Rupee Denominated Bonds for October 2026.",
+      "summary": "The Reserve Bank of India released data regarding External Commercial Borrowings (ECB), Foreign Currency Convertible Bonds (FCCB), and Rupee Denominated Bonds (RDB) through General Permission and Special Permission for October 2026. The information was issued via a press release from the Department of Communications managed by Deputy General Manager Ajit Prasad.",
+      "key_points": [
+       "Releasing Authority: Reserve Bank of India",
+       "Data released for: October 2026",
+       "Categories covered: ECB, FCCB, and RDB"
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "items": [
     {

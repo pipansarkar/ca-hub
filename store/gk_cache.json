@@ -2174,5 +2174,73 @@
 "organisation:True:advanced systems laboratory": {
 "at": "2026-12-07",
 "facts": []
+},
+"organisation:True:indian institute of corporate affairs": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:indian institute of insolvency professionals of icai": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:insolvency and bankruptcy board of india": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:ministry of corporate affairs": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:oil and natural gas corporation limited": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of Oil and Natural Gas Corporation: Dehradun",
+"bn": "অয়েল অ্যান্ড ন্যাচারাল গ্যাস কর্পোরেশন-এর সদর দপ্তর: দেরাদুন",
+"hi": "तेल एवं प्राकृतिक गैस निगम लिमिटेड का मुख्यालय: देहरादून",
+"mr": "ऑइल अँड नॅचरल गॅस कॉर्पोरेशन चे मुख्यालय: देहरादून"
+},
+{
+"en": "Oil and Natural Gas Corporation was established in 1955",
+"bn": "অয়েল অ্যান্ড ন্যাচারাল গ্যাস কর্পোরেশন প্রতিষ্ঠিত হয় 1955 সালে",
+"hi": "तेल एवं प्राकृतिक गैस निगम लिमिटेड की स्थापना: 1955",
+"mr": "ऑइल अँड नॅचरल गॅस कॉर्पोरेशन ची स्थापना: 1955"
+}
+]
+},
+"organisation:True:ministry of petroleum and natural gas": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:management development institute": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:s. n. bose national centre for basic sciences": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:False:max planck institute for software systems": {
+"at": "2026-12-08",
+"facts": [
+{
+"en": "Headquarters of Max Planck Institute for Software Systems: Saarbrücken"
+},
+{
+"en": "Max Planck Institute for Software Systems was established in 2004"
+}
+]
+},
+"organisation:True:central council for research in homoeopathy": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:national forensic sciences university": {
+"at": "2026-12-08",
+"facts": []
+},
+"organisation:True:ministry of home affairs": {
+"at": "2026-12-08",
+"facts": []
 }
 }
