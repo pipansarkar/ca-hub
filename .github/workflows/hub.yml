@@ -1,17 +1,20 @@
 name: CA Hub
 
 # collect:  hourly, saves new official releases (free, no AI)
-# generate: ~6 AM, 12 PM, 6 PM, 10 PM IST: AI writes, checks and auto-publishes to every app
+# generate: at most every 3 hours: AI writes, checks and auto-publishes to every app
 on:
   schedule:
-    - cron: "5 * * * *"              # collect
-    - cron: "35 0,6,12,16 * * *"     # generate (00:35 UTC = 6:05 AM IST)
+    - cron: "17 * * * *"             # collect; also generates if the last generate was 3+ hours ago
+    - cron: "47 0,6,12,16 * * *"     # extra tries (GitHub skips many scheduled runs)
     - cron: "0 22 * * 6"             # static GK rebuild from Wikidata, Sunday 3:30 AM IST
   workflow_dispatch:
     inputs:
       task:
         description: "collect | generate | static_gk | retract"
         default: generate
+      days:
+        description: "days of PIB releases to (re)collect"
+        default: "2"
       item:
         description: "for retract: item id or source URL"
         default: ""
@@ -44,17 +47,20 @@ jobs:
       - name: Collect
         if: inputs.task != 'retract' && inputs.task != 'static_gk'
         run: python hub/collect.py
+        env:
+          COLLECT_DAYS: ${{ inputs.days }}
 
       - name: Generate and publish
-        if: inputs.task == 'generate' || github.event.schedule == '35 0,6,12,16 * * *'
+        if: inputs.task == 'generate' || (github.event_name == 'schedule' && github.event.schedule != '0 22 * * 6')
         run: python hub/generate.py
         env:
+          GEN_MIN_GAP_H: ${{ github.event_name == 'schedule' && '3' || '' }}
           AI_PROVIDER: ${{ vars.AI_PROVIDER || 'gemini' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 
       - name: Monthly PDFs
-        if: inputs.task == 'generate' || github.event.schedule == '35 0,6,12,16 * * *'
+        if: inputs.task == 'generate' || (github.event_name == 'schedule' && github.event.schedule != '0 22 * * 6')
         run: |
           sudo apt-get install -y -qq fonts-noto-core > /dev/null
           python hub/monthly_pdf.py

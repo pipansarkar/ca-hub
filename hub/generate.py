@@ -8,7 +8,9 @@
 """
 from __future__ import annotations
 
+import datetime as dt
 import hashlib
+import os
 import json
 import sys
 from collections import defaultdict
@@ -188,7 +190,7 @@ def make_items(batch: list, date: str, time: str) -> list:
         region = core.region if core.region in STATES else (src["region"] or "national")
         items[core.n] = {
             "id": hashlib.sha1(src["link"].encode()).hexdigest()[:12],
-            "date": date, "time": time, "region": region,
+            "date": min(src.get("day") or date, date), "time": time, "region": region,
             "category": core.category if core.category in CATEGORIES else "national",
             "tags": [t for t in core.tags if t in EXAM_TAGS],
             "source_name": src["source"], "source_url": src["link"],
@@ -240,7 +242,18 @@ def make_items(batch: list, date: str, time: str) -> list:
     return out
 
 
+LAST_RUN = POOL.parent / "last_generate.txt"
+
+
 def main() -> None:
+    # GitHub drops many scheduled runs, so every run may generate, but at most once per GEN_MIN_GAP_H hours.
+    gap = float(os.environ.get("GEN_MIN_GAP_H") or 0)
+    if gap and LAST_RUN.exists():
+        last = dt.datetime.fromisoformat(LAST_RUN.read_text().strip())
+        if now_ist() - last < dt.timedelta(hours=gap):
+            log(f"[wait] last generate {last:%H:%M}; next after {gap:g}h")
+            return
+    LAST_RUN.write_text(now_ist().isoformat(timespec="seconds"))
     pool = load(POOL, {})
     cands = [v for v in pool.values() if v["status"] == "new" and len(v["body"]) >= MIN_BODY_CHARS]
     for v in pool.values():

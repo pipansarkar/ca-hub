@@ -7,6 +7,7 @@ Never add newspapers or other current-affairs sites.
 from __future__ import annotations
 
 import datetime as dt
+import os
 import html
 import json
 import re
@@ -72,7 +73,7 @@ def pib_body(link: str) -> str:
 
 def pib_list(reg: int, day: dt.date) -> list:
     """(link, title) of every English release from one PIB office on one day."""
-    url = f"https://pib.gov.in/allRel.aspx?reg={reg}&lang=1"
+    url = f"https://www.pib.gov.in/allRel.aspx?reg={reg}&lang=1"  # www: pib.gov.in 301-redirects, which turns the date POST into a GET
     sess = requests.Session()
     page = sess.get(url, headers=UA, timeout=40).text
     if day != now_ist().date():  # older days need an ASP.NET postback with the date selected
@@ -183,7 +184,7 @@ def irdai_list() -> list:
     return out
 
 
-def add(pool, titles, stamp, name, region, link, title, body_fn) -> bool:
+def add(pool, titles, stamp, name, region, link, title, body_fn, day=None) -> bool:
     if not link or not title or link in pool or title.lower() in titles:
         return False
     try:
@@ -193,6 +194,8 @@ def add(pool, titles, stamp, name, region, link, title, body_fn) -> bool:
         return False  # try again next run
     pool[link] = {"source": name, "region": region, "title": title, "body": body,
                   "link": link, "first_seen": stamp, "status": "new"}
+    if day:
+        pool[link]["day"] = day.isoformat()  # release date, so late pickups land on the right day
     titles.add(title.lower())
     return True
 
@@ -204,7 +207,10 @@ def main() -> None:
     stamp = now_ist().isoformat(timespec="seconds")
     added = 0
     today = now_ist().date()
-    days = [today] + ([today - dt.timedelta(days=1)] if now_ist().hour < 2 else [])  # catch late releases
+    # GitHub skips many scheduled runs, so always re-read recent days: releases published after the
+    # last run of a day are otherwise never seen. COLLECT_DAYS=3 backfills further.
+    back = int(os.environ.get("COLLECT_DAYS") or 2)
+    days = [today - dt.timedelta(days=i) for i in range(back)]
     for reg, (name, region) in PIB_OFFICES.items():
         for day in days:
             try:
@@ -214,7 +220,7 @@ def main() -> None:
                 continue
             print(f"[pib] {name} {day}: {len(rels)}", file=sys.stderr)
             for link, title in rels:
-                added += add(pool, titles, stamp, name, region, link, title, lambda: pib_body(link))
+                added += add(pool, titles, stamp, name, region, link, title, lambda: pib_body(link), day)
     for name, fn in (("MEA", mea_list), ("ISRO", isro_list), ("SEBI", sebi_list), ("IRDAI", irdai_list)):
         try:
             rels = fn()
