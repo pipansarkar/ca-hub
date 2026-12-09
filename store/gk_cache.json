@@ -2700,5 +2700,134 @@
 "organisation:True:icar-central tuber crops research institute": {
 "at": "2026-12-09",
 "facts": []
+},
+"organisation:False:world health organization": {
+"at": "2026-12-09",
+"facts": [
+{
+"en": "Headquarters of World Health Organization: Geneva",
+"bn": "বিশ্ব স্বাস্থ্য সংস্থা-এর সদর দপ্তর: জেনেভা",
+"hi": "विश्व स्वास्थ्य संगठन का मुख्यालय: जिनेवा",
+"mr": "विश्व स्वास्थ्य संस्था चे मुख्यालय: जिनिव्हा"
+},
+{
+"en": "World Health Organization was established in 1948",
+"bn": "বিশ্ব স্বাস্থ্য সংস্থা প্রতিষ্ঠিত হয় 1948 সালে",
+"hi": "विश्व स्वास्थ्य संगठन की स्थापना: 1948",
+"mr": "विश्व स्वास्थ्य संस्था ची स्थापना: 1948"
+}
+]
+},
+"state:True:odisha": {
+"at": "2026-12-09",
+"facts": [
+{
+"en": "Capital of Odisha: Bhubaneswar",
+"bn": "ওড়িশা-এর রাজধানী: ভুবনেশ্বর",
+"hi": "ओडिशा की राजधानी: भुवनेश्वर",
+"mr": "ओडिशा ची राजधानी: भुवनेश्वर"
+}
+]
+},
+"organisation:True:central board of film certification": {
+"at": "2026-12-09",
+"facts": [
+{
+"en": "Headquarters of Central Board of Film Certification: Mumbai",
+"bn": "কেন্দ্রীয় চলচ্চিত্র অনুমোদন পর্ষদ-এর সদর দপ্তর: মুম্বই",
+"hi": "केन्द्रीय फिल्म प्रमाणन बोर्ड का मुख्यालय: मुम्बई",
+"mr": "केंद्रीय चित्रपट प्रमाणन मंडळ चे मुख्यालय: मुंबई"
+},
+{
+"en": "Central Board of Film Certification was established in 1951",
+"bn": "কেন্দ্রীয় চলচ্চিত্র অনুমোদন পর্ষদ প্রতিষ্ঠিত হয় 1951 সালে",
+"hi": "केन्द्रीय फिल्म प्रमाणन बोर्ड की स्थापना: 1951",
+"mr": "केंद्रीय चित्रपट प्रमाणन मंडळ ची स्थापना: 1951"
+}
+]
+},
+"organisation:True:ministry of information and broadcasting": {
+"at": "2026-12-09",
+"facts": [
+{
+"en": "Headquarters of Ministry of Information and Broadcasting: New Delhi",
+"bn": "তথ্য ও সম্প্রচার মন্ত্রণালয় (ভারত)-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "सूचना एवं प्रसारण मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+"mr": "माहिती व प्रसारण मंत्रालय, भारत चे मुख्यालय: नवी दिल्ली"
+}
+]
+},
+"country:False:myanmar": {
+"at": "2026-12-09",
+"facts": [
+{
+"en": "Capital of Myanmar: Naypyidaw",
+"bn": "মিয়ানমার-এর রাজধানী: নেপিডো",
+"hi": "म्यान्मार की राजधानी: नाएप्यीडॉ",
+"mr": "म्यानमार ची राजधानी: नेपिडो"
+},
+{
+"en": "Currency of Myanmar: kyat",
+"bn": "মিয়ানমার-এর মুদ্রা: মিয়ানমার ক্যত",
+"hi": "म्यान्मार की मुद्रा: म्यान्मार क्यात",
+"mr": "म्यानमार चे चलन: म्यानमारी क्यात"
+}
+]
+},
+"organisation:True:ministry of housing and urban affairs": {
+"at": "2026-12-09",
+"facts": []
+},
+"organisation:True:national safai karamcharis finance and development corporation": {
+"at": "2026-12-09",
+"facts": []
+},
+"organisation:True:commission for agricultural costs and prices": {
+"at": "2026-12-09",
+"facts": []
+},
+"state:True:karnataka": {
+"at": "2026-12-09",
+"facts": [
+{
+"en": "Capital of Karnataka: Bengaluru",
+"bn": "কর্ণাটক-এর রাজধানী: বেঙ্গালুরু",
+"hi": "कर्नाटक की राजधानी: बेंगलुरु",
+"mr": "कर्नाटक ची राजधानी: बंगळूर"
+}
+]
+},
+"organisation:True:icar-central rice research institute": {
+"at": "2026-12-09",
+"facts": []
+},
+"organisation:True:department of agriculture and farmers' empowerment, government of odisha": {
+"at": "2026-12-09",
+"facts": []
+},
+"organisation:True:icmr-national institute for health research": {
+"at": "2026-12-09",
+"facts": []
+},
+"organisation:True:indian association of palliative care": {
+"at": "2026-12-09",
+"facts": []
+},
+"organisation:True:bharat heavy electricals limited": {
+"at": "2026-12-09",
+"facts": [
+{
+"en": "Headquarters of Bharat Heavy Electricals Limited: New Delhi",
+"bn": "ভারত হেভি ইলেক্ট্রিক্যালস লিমিটেড-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "भारत हेवी इलेक्ट्रिकल्स लिमिटेड का मुख्यालय: नई दिल्ली",
+"mr": "भारत हेवी इलेक्ट्रिकल्स लिमिटेड चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Bharat Heavy Electricals Limited was established in 1964",
+"bn": "ভারত হেভি ইলেক্ট্রিক্যালস লিমিটেড প্রতিষ্ঠিত হয় 1964 সালে",
+"hi": "भारत हेवी इलेक्ट्रिकल्स लिमिटेड की स्थापना: 1964",
+"mr": "भारत हेवी इलेक्ट्रिकल्स लिमिटेड ची स्थापना: 1964"
+}
+]
 }
 }

@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  {
+   "id": "7399f2063649",
+   "date": "2026-12-10",
+   "time": "2026-12-10T03:18+05:30",
+   "category": "banking",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "Bank",
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "RBI",
+   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162",
+   "text": {
+    "title": "Second Meeting of Payments Regulatory Board Held in Mumbai",
+    "one_liner": "The second meeting of the Payments Regulatory Board was held in Mumbai under the chairmanship of RBI Governor Shri Sanjay Malhotra.",
+    "summary": "The Payments Regulatory Board (PRB) held its second meeting in Mumbai, chaired by RBI Governor Shri Sanjay Malhotra. The board discussed major policy changes in payment systems, domestic and cross-border payment developments, and security measures to curb frauds in digital payments. Key members including representatives from the Ministry of Electronics and Information Technology and the Department of Financial Services attended the session.",
+    "key_points": [
+     "The second meeting of the Payments Regulatory Board was held in Mumbai.",
+     "The meeting was chaired by RBI Governor Shri Sanjay Malhotra.",
+     "Discussions focused on domestic and cross border payments as well as safeguarding digital payments to curb frauds.",
+     "Members from the Ministry of Electronics and Information Technology and Department of Financial Services participated."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Who chaired the second meeting of the Payments Regulatory Board?",
+     "options": [
+      "Shri Sanjay Malhotra",
+      "Shri S. Krishnan",
+      "Shri Sanjay Lohiya",
+      "Shri Gunveer Singh"
+     ],
+     "answer": 0,
+     "explanation": "The meeting was chaired by Shri Sanjay Malhotra, Governor."
+    },
+    {
+     "question": "Where was the second meeting of the Payments Regulatory Board held?",
+     "options": [
+      "New Delhi",
+      "Mumbai",
+      "Bengaluru",
+      "Chennai"
+     ],
+     "answer": 1,
+     "explanation": "The PRB meeting was held in Mumbai."
+    }
+   ],
+   "mcq": {
+    "question": "Who chaired the second meeting of the Payments Regulatory Board?",
+    "options": [
+     "Shri Sanjay Malhotra",
+     "Shri S. Krishnan",
+     "Shri Sanjay Lohiya",
+     "Shri Gunveer Singh"
+    ],
+    "answer": 0,
+    "explanation": "The meeting was chaired by Shri Sanjay Malhotra, Governor."
+   },
+   "gk": [
+    "Headquarters of Reserve Bank of India: Mumbai",
+    "Reserve Bank of India was established in 1935",
+    "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "Ministry of Electronics and Information Technology was established in 2016"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "Second Meeting of Payments Regulatory Board Held in Mumbai",
+    "one_liner": "The second meeting of the Payments Regulatory Board was held in Mumbai under the chairmanship of RBI Governor Shri Sanjay Malhotra.",
+    "summary": "The Payments Regulatory Board (PRB) held its second meeting in Mumbai, chaired by RBI Governor Shri Sanjay Malhotra. The board discussed major policy changes in payment systems, domestic and cross-border payment developments, and security measures to curb frauds in digital payments. Key members including representatives from the Ministry of Electronics and Information Technology and the Department of Financial Services attended the session.",
+    "key_points": [
+     "The second meeting of the Payments Regulatory Board was held in Mumbai.",
+     "The meeting was chaired by RBI Governor Shri Sanjay Malhotra.",
+     "Discussions focused on domestic and cross border payments as well as safeguarding digital payments to curb frauds.",
+     "Members from the Ministry of Electronics and Information Technology and Department of Financial Services participated."
+    ]
+   }
+  }
+ ]
+}

@@ -2,6 +2,849 @@
  "date": "2026-12-09",
  "items": [
   {
+   "id": "323ca78c5de5",
+   "date": "2026-12-09",
+   "time": "2026-12-10T03:18+05:30",
+   "category": "culture",
+   "region": "odisha",
+   "state": "Odisha",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347667",
+   "text": {
+    "title": "Odisha Hosts 11th World Ayurveda Congress and National Arogya Expo",
+    "one_liner": "Odisha is hosting the 11th World Ayurveda Congress and National Arogya Expo in Bhubaneswar under the theme 'Integrative Ayurveda for Global Health'.",
+    "summary": "The 11th World Ayurveda Congress and National Arogya Expo is being held from December 10 to 13 at Janata Maidan, Bhubaneswar, Odisha. Inaugurated by Union Ayush Minister Prataprao Jadhav, the four-day event is held under the theme 'Integrative Ayurveda for Global Health'. It features over 6,000 delegates from more than 50 countries, 150 speakers, and the National Arogya Expo with over 300 stalls. Eight states are participating as partner states.",
+    "key_points": [
+     "Event: 11th World Ayurveda Congress and National Arogya Expo.",
+     "Dates: December 10 to 13.",
+     "Location: Janata Maidan, Bhubaneswar, Odisha.",
+     "Theme: Integrative Ayurveda for Global Health."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where is the 11th World Ayurveda Congress being held?",
+     "options": [
+      "New Delhi",
+      "Bhubaneswar",
+      "Bengaluru",
+      "Guwahati"
+     ],
+     "answer": 1,
+     "explanation": "The 11th World Ayurveda Congress is being held at Janata Maidan, Bhubaneswar, Odisha."
+    },
+    {
+     "question": "What is the theme of the 11th World Ayurveda Congress?",
+     "options": [
+      "Ayurveda for All",
+      "Integrative Ayurveda for Global Health",
+      "Traditional Medicine and Future",
+      "Globalizing Indian Healthcare"
+     ],
+     "answer": 1,
+     "explanation": "The event is celebrated under the theme 'Integrative Ayurveda for Global Health'."
+    }
+   ],
+   "mcq": {
+    "question": "Where is the 11th World Ayurveda Congress being held?",
+    "options": [
+     "New Delhi",
+     "Bhubaneswar",
+     "Bengaluru",
+     "Guwahati"
+    ],
+    "answer": 1,
+    "explanation": "The 11th World Ayurveda Congress is being held at Janata Maidan, Bhubaneswar, Odisha."
+   },
+   "gk": [
+    "Headquarters of World Health Organization: Geneva",
+    "World Health Organization was established in 1948",
+    "Capital of Odisha: Bhubaneswar"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Odisha Hosts 11th World Ayurveda Congress and National Arogya Expo",
+    "one_liner": "Odisha is hosting the 11th World Ayurveda Congress and National Arogya Expo in Bhubaneswar under the theme 'Integrative Ayurveda for Global Health'.",
+    "summary": "The 11th World Ayurveda Congress and National Arogya Expo is being held from December 10 to 13 at Janata Maidan, Bhubaneswar, Odisha. Inaugurated by Union Ayush Minister Prataprao Jadhav, the four-day event is held under the theme 'Integrative Ayurveda for Global Health'. It features over 6,000 delegates from more than 50 countries, 150 speakers, and the National Arogya Expo with over 300 stalls. Eight states are participating as partner states.",
+    "key_points": [
+     "Event: 11th World Ayurveda Congress and National Arogya Expo.",
+     "Dates: December 10 to 13.",
+     "Location: Janata Maidan, Bhubaneswar, Odisha.",
+     "Theme: Integrative Ayurveda for Global Health."
+    ]
+   }
+  },
+  {
+   "id": "6f1fabb2950a",
+   "date": "2026-12-09",
+   "time": "2026-12-10T03:18+05:30",
+   "category": "polity",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347555",
+   "text": {
+    "title": "Government to Open Two New CBFC Offices at Chandigarh and Ahmedabad",
+    "one_liner": "The Ministry of Information and Broadcasting is establishing two new CBFC regional offices in Chandigarh and Ahmedabad, marking the first network expansion in 30 years.",
+    "summary": "The Ministry of Information and Broadcasting has decided to establish two new Central Board of Film Certification (CBFC) Regional Offices in Chandigarh and Ahmedabad, taking the total regional offices from nine to eleven. This is the first network expansion since 1996. The Chandigarh office will serve Punjab, Haryana, and Chandigarh, while the Ahmedabad office will cover Gujarat, Dadra and Nagar Haveli, and Daman and Diu, aiming to support regional cinema growth and ease certification travel.",
+    "key_points": [
+     "New regional offices: Chandigarh and Ahmedabad.",
+     "Total regional offices: Increased from nine to eleven.",
+     "Statutory basis: Central Board of Film Certification under Cinematograph Act 1952.",
+     "Last prior expansion: Guwahati office in February 1996."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which cities are hosting the newly announced CBFC regional offices?",
+     "options": [
+      "Jaipur and Bhopal",
+      "Chandigarh and Ahmedabad",
+      "Lucknow and Patna",
+      "Ranchi and Raipur"
+     ],
+     "answer": 1,
+     "explanation": "The Ministry decided to establish two new regional offices of CBFC at Chandigarh and Ahmedabad."
+    },
+    {
+     "question": "Under which act does the CBFC regulate the public exhibition of films in India?",
+     "options": [
+      "Cinematograph Act 1952",
+      "Information Technology Act 2000",
+      "Press Council Act 1978",
+      "Copyright Act 1957"
+     ],
+     "answer": 0,
+     "explanation": "CBFC regulates public exhibition of films under the provisions of the Cinematograph Act 1952."
+    }
+   ],
+   "mcq": {
+    "question": "Which cities are hosting the newly announced CBFC regional offices?",
+    "options": [
+     "Jaipur and Bhopal",
+     "Chandigarh and Ahmedabad",
+     "Lucknow and Patna",
+     "Ranchi and Raipur"
+    ],
+    "answer": 1,
+    "explanation": "The Ministry decided to establish two new regional offices of CBFC at Chandigarh and Ahmedabad."
+   },
+   "gk": [
+    "Headquarters of Central Board of Film Certification: Mumbai",
+    "Central Board of Film Certification was established in 1951",
+    "Headquarters of Ministry of Information and Broadcasting: New Delhi"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Government to Open Two New CBFC Offices at Chandigarh and Ahmedabad",
+    "one_liner": "The Ministry of Information and Broadcasting is establishing two new CBFC regional offices in Chandigarh and Ahmedabad, marking the first network expansion in 30 years.",
+    "summary": "The Ministry of Information and Broadcasting has decided to establish two new Central Board of Film Certification (CBFC) Regional Offices in Chandigarh and Ahmedabad, taking the total regional offices from nine to eleven. This is the first network expansion since 1996. The Chandigarh office will serve Punjab, Haryana, and Chandigarh, while the Ahmedabad office will cover Gujarat, Dadra and Nagar Haveli, and Daman and Diu, aiming to support regional cinema growth and ease certification travel.",
+    "key_points": [
+     "New regional offices: Chandigarh and Ahmedabad.",
+     "Total regional offices: Increased from nine to eleven.",
+     "Statutory basis: Central Board of Film Certification under Cinematograph Act 1952.",
+     "Last prior expansion: Guwahati office in February 1996."
+    ]
+   }
+  },
+  {
+   "id": "2ec638a2c7a2",
+   "date": "2026-12-09",
+   "time": "2026-12-10T03:18+05:30",
+   "category": "international",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347690",
+   "text": {
+    "title": "Cabinet Approves India-Myanmar Coastal Shipping Agreement",
+    "one_liner": "The Union Cabinet approved the India-Myanmar Coastal Shipping Agreement to enhance maritime connectivity, bilateral trade, and cargo movement.",
+    "summary": "The Union Cabinet chaired by Prime Minister Narendra Modi approved the signing and ratification of the Coastal Shipping Agreement between India and Myanmar. The agreement facilitates cargo movement, simplifies shipping procedures, and establishes a framework for reciprocal vessel treatment. Aligned with India's Act East Policy, it forms a Joint Shipping Committee to oversee implementation and aims to strengthen maritime cooperation and regional integration.",
+    "key_points": [
+     "Partner country: Myanmar.",
+     "Objective: Enhance maritime connectivity, trade, and cargo movement.",
+     "Key mechanism: Establishment of a Joint Shipping Committee and Standard Operating Procedure.",
+     "Duration: Valid for five years with review clauses."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "With which neighbouring country has India recently approved a Coastal Shipping Agreement?",
+     "options": [
+      "Sri Lanka",
+      "Bangladesh",
+      "Myanmar",
+      "Maldives"
+     ],
+     "answer": 2,
+     "explanation": "The Union Cabinet approved the Coastal Shipping Agreement between India and Myanmar."
+    },
+    {
+     "question": "The India-Myanmar Coastal Shipping Agreement is aligned with which key Indian policy?",
+     "options": [
+      "Neighbourhood First Policy",
+      "Act East Policy",
+      "Sagarmala Initiative",
+      "Project Mausam"
+     ],
+     "answer": 1,
+     "explanation": "The agreement is aligned with the Government of India's Act East Policy."
+    }
+   ],
+   "mcq": {
+    "question": "With which neighbouring country has India recently approved a Coastal Shipping Agreement?",
+    "options": [
+     "Sri Lanka",
+     "Bangladesh",
+     "Myanmar",
+     "Maldives"
+    ],
+    "answer": 2,
+    "explanation": "The Union Cabinet approved the Coastal Shipping Agreement between India and Myanmar."
+   },
+   "gk": [
+    "Capital of Myanmar: Naypyidaw",
+    "Currency of Myanmar: kyat"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Cabinet Approves India-Myanmar Coastal Shipping Agreement",
+    "one_liner": "The Union Cabinet approved the India-Myanmar Coastal Shipping Agreement to enhance maritime connectivity, bilateral trade, and cargo movement.",
+    "summary": "The Union Cabinet chaired by Prime Minister Narendra Modi approved the signing and ratification of the Coastal Shipping Agreement between India and Myanmar. The agreement facilitates cargo movement, simplifies shipping procedures, and establishes a framework for reciprocal vessel treatment. Aligned with India's Act East Policy, it forms a Joint Shipping Committee to oversee implementation and aims to strengthen maritime cooperation and regional integration.",
+    "key_points": [
+     "Partner country: Myanmar.",
+     "Objective: Enhance maritime connectivity, trade, and cargo movement.",
+     "Key mechanism: Establishment of a Joint Shipping Committee and Standard Operating Procedure.",
+     "Duration: Valid for five years with review clauses."
+    ]
+   }
+  },
+  {
+   "id": "e70a725b08ec",
+   "date": "2026-12-09",
+   "time": "2026-12-10T03:18+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347580",
+   "text": {
+    "title": "Cabinet Approves Sagarmala 2.0 with ₹8,872.85 Crore Outlay",
+    "one_liner": "The Union Cabinet approved the Sagarmala 2.0 Scheme with a ₹8,872.85 crore outlay spanning FY 2026-27 to FY 2035-36.",
+    "summary": "The Union Cabinet has approved the Sagarmala 2.0 Scheme with an outlay of ₹8,872.85 crore spanning ten years from FY 2026-27 to FY 2035-36. Focused on five key pillars—port-led development, island development, coastal community development, port modernisation, and port connectivity—the initiative targets 160 MTPA additional port capacity. It also includes establishing a Maritime Research Institute at the National Maritime Heritage Complex in Lothal, Gujarat, and creating five port-linked industrial clusters.",
+    "key_points": [
+     "Ten-year scheme approved from FY 2026-27 to FY 2035-36 with a budgetary outlay of ₹8,872.85 crore.",
+     "Targets 160 MTPA of additional port capacity and 18 island infrastructure projects in Andaman and Nicobar and Lakshadweep.",
+     "Provides financial assistance up to 50% for standard projects and up to 100% for island development projects selected through challenge mode.",
+     "Envisages setting up a Maritime Research Institute at the National Maritime Heritage Complex in Lothal, Gujarat."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the total financial outlay approved by the Union Cabinet for the 10-year Sagarmala 2.0 Scheme?",
+     "options": [
+      "₹6,540.20 crore",
+      "₹7,890.50 crore",
+      "₹8,872.85 crore",
+      "₹10,250.00 crore"
+     ],
+     "answer": 2,
+     "explanation": "The Union Cabinet approved the Sagarmala 2.0 Scheme with a total budgetary outlay of ₹8,872.85 crore for the period FY 2026-27 to FY 2035-36."
+    },
+    {
+     "question": "Under Sagarmala 2.0, a Maritime Research Institute is planned to be established at which location?",
+     "options": [
+      "National Maritime Heritage Complex, Lothal",
+      "Indian Maritime University, Chennai",
+      "Syama Prasad Mookerjee Port, Kolkata",
+      "Deendayal Port, Kandla"
+     ],
+     "answer": 0,
+     "explanation": "Under the scheme, a Maritime Research Institute will be set up at the National Maritime Heritage Complex (NMHC) in Lothal, Gujarat."
+    }
+   ],
+   "mcq": {
+    "question": "What is the total financial outlay approved by the Union Cabinet for the 10-year Sagarmala 2.0 Scheme?",
+    "options": [
+     "₹6,540.20 crore",
+     "₹7,890.50 crore",
+     "₹8,872.85 crore",
+     "₹10,250.00 crore"
+    ],
+    "answer": 2,
+    "explanation": "The Union Cabinet approved the Sagarmala 2.0 Scheme with a total budgetary outlay of ₹8,872.85 crore for the period FY 2026-27 to FY 2035-36."
+   },
+   "gk": [
+    "Capital of Andaman and Nicobar Islands: Srivijayapuram",
+    "Capital of Lakshadweep: Kavaratti"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "Cabinet Approves Sagarmala 2.0 with ₹8,872.85 Crore Outlay",
+    "one_liner": "The Union Cabinet approved the Sagarmala 2.0 Scheme with a ₹8,872.85 crore outlay spanning FY 2026-27 to FY 2035-36.",
+    "summary": "The Union Cabinet has approved the Sagarmala 2.0 Scheme with an outlay of ₹8,872.85 crore spanning ten years from FY 2026-27 to FY 2035-36. Focused on five key pillars—port-led development, island development, coastal community development, port modernisation, and port connectivity—the initiative targets 160 MTPA additional port capacity. It also includes establishing a Maritime Research Institute at the National Maritime Heritage Complex in Lothal, Gujarat, and creating five port-linked industrial clusters.",
+    "key_points": [
+     "Ten-year scheme approved from FY 2026-27 to FY 2035-36 with a budgetary outlay of ₹8,872.85 crore.",
+     "Targets 160 MTPA of additional port capacity and 18 island infrastructure projects in Andaman and Nicobar and Lakshadweep.",
+     "Provides financial assistance up to 50% for standard projects and up to 100% for island development projects selected through challenge mode.",
+     "Envisages setting up a Maritime Research Institute at the National Maritime Heritage Complex in Lothal, Gujarat."
+    ]
+   }
+  },
+  {
+   "id": "c801bc23b142",
+   "date": "2026-12-09",
+   "time": "2026-12-10T03:18+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Bank",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347693",
+   "text": {
+    "title": "NAMASTE Scheme Profiles Over 90,000 Sewer and Septic Workers",
+    "one_liner": "Over 90,000 sewer workers and 3.36 lakh waste pickers have been digitally profiled across India under the NAMASTE Scheme.",
+    "summary": "The Ministry of Social Justice and Empowerment reviewed the progress of the National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme, launched in July 2023 jointly with MoHUA. Over 90,194 sewer and septic tank workers have been validated nationwide, with 88,222 PPE kits distributed and 76,920 workers issued Ayushman Bharat health cards. The initiative was also expanded in June 2024 to include waste pickers, with 3,36,492 profiled so far.",
+    "key_points": [
+     "Joint initiative of MoSJE and MoHUA launched in July 2023 and implemented through NSKFDC.",
+     "90,194 Sewer and Septic Tank Workers validated and 88,222 Personal Protective Equipment kits distributed as of late 2026.",
+     "76,920 validated workers issued health cards linking them to Ayushman Bharat-PMJAY benefits.",
+     "A total of 3,36,492 waste pickers have been profiled since their inclusion under the scheme in June 2024."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which entity serves as the implementing agency for the NAMASTE Scheme?",
+     "options": [
+      "National Safai Karamcharis Finance and Development Corporation",
+      "National Backward Classes Finance and Development Corporation",
+      "Housing and Urban Development Corporation",
+      "National Scheduled Castes Finance and Development Corporation"
+     ],
+     "answer": 0,
+     "explanation": "NAMASTE is implemented through the National Safai Karamcharis Finance and Development Corporation (NSKFDC)."
+    },
+    {
+     "question": "In which month and year were waste pickers formally included under the purview of the NAMASTE Scheme?",
+     "options": [
+      "July 2023",
+      "January 2024",
+      "June 2024",
+      "October 2024"
+     ],
+     "answer": 2,
+     "explanation": "Waste pickers engaged in solid waste management were formally included under the NAMASTE Scheme in June 2024."
+    }
+   ],
+   "mcq": {
+    "question": "Which entity serves as the implementing agency for the NAMASTE Scheme?",
+    "options": [
+     "National Safai Karamcharis Finance and Development Corporation",
+     "National Backward Classes Finance and Development Corporation",
+     "Housing and Urban Development Corporation",
+     "National Scheduled Castes Finance and Development Corporation"
+    ],
+    "answer": 0,
+    "explanation": "NAMASTE is implemented through the National Safai Karamcharis Finance and Development Corporation (NSKFDC)."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "NAMASTE Scheme Profiles Over 90,000 Sewer and Septic Workers",
+    "one_liner": "Over 90,000 sewer workers and 3.36 lakh waste pickers have been digitally profiled across India under the NAMASTE Scheme.",
+    "summary": "The Ministry of Social Justice and Empowerment reviewed the progress of the National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme, launched in July 2023 jointly with MoHUA. Over 90,194 sewer and septic tank workers have been validated nationwide, with 88,222 PPE kits distributed and 76,920 workers issued Ayushman Bharat health cards. The initiative was also expanded in June 2024 to include waste pickers, with 3,36,492 profiled so far.",
+    "key_points": [
+     "Joint initiative of MoSJE and MoHUA launched in July 2023 and implemented through NSKFDC.",
+     "90,194 Sewer and Septic Tank Workers validated and 88,222 Personal Protective Equipment kits distributed as of late 2026.",
+     "76,920 validated workers issued health cards linking them to Ayushman Bharat-PMJAY benefits.",
+     "A total of 3,36,492 waste pickers have been profiled since their inclusion under the scheme in June 2024."
+    ]
+   }
+  },
+  {
+   "id": "c4bdf4de6041",
+   "date": "2026-12-09",
+   "time": "2026-12-10T03:18+05:30",
+   "category": "important_days",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347681",
+   "text": {
+    "title": "Tenth of Every Month Designated as Nasha Mukti Sankalp Diwas",
+    "one_liner": "The Ministry of Social Justice and Empowerment designated the 10th of every month as Nasha Mukti Sankalp Diwas starting 10 December.",
+    "summary": "The Ministry of Social Justice and Empowerment announced that the 10th of every month will be observed as 'Nasha Mukti Sankalp Diwas' across India, starting on 10 December. As the Nasha Mukt Bharat Abhiyaan enters its seventh year, the monthly observance seeks to sustain public momentum against substance abuse. A nationwide pledge will involve over 1,300 Kendriya Vidyalayas and schools, alongside the signing of the campaign's 14th MoU with the Sufi Islamic Board.",
+    "key_points": [
+     "First 'Nasha Mukti Sankalp Diwas' observed on 10 December, with the 10th of each month designated for recurring observances.",
+     "The nationwide campaign coincides with Nasha Mukt Bharat Abhiyaan entering its seventh year, having reached over 36.17 crore individuals.",
+     "The Department of Social Justice and Empowerment signed its 14th MoU under the Abhiyaan with the Sufi Islamic Board.",
+     "Over 1,300 Kendriya Vidyalayas, colleges, and local administration tiers participated in simultaneous pledge events."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which date of every month has been designated to be observed as 'Nasha Mukti Sankalp Diwas'?",
+     "options": [
+      "1st of every month",
+      "5th of every month",
+      "10th of every month",
+      "15th of every month"
+     ],
+     "answer": 2,
+     "explanation": "The Ministry of Social Justice and Empowerment designated the 10th of every month as 'Nasha Mukti Sankalp Diwas'."
+    },
+    {
+     "question": "Under the Nasha Mukt Bharat Abhiyaan, the Department of Social Justice and Empowerment signed its 14th MoU with which organisation?",
+     "options": [
+      "Ramakrishna Mission",
+      "Sufi Islamic Board",
+      "Chinmaya Mission",
+      "Sant Nirankari Mission"
+     ],
+     "answer": 1,
+     "explanation": "The 14th Memorandum of Understanding under the Nasha Mukt Bharat Abhiyaan was signed with the Sufi Islamic Board."
+    }
+   ],
+   "mcq": {
+    "question": "Which date of every month has been designated to be observed as 'Nasha Mukti Sankalp Diwas'?",
+    "options": [
+     "1st of every month",
+     "5th of every month",
+     "10th of every month",
+     "15th of every month"
+    ],
+    "answer": 2,
+    "explanation": "The Ministry of Social Justice and Empowerment designated the 10th of every month as 'Nasha Mukti Sankalp Diwas'."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "Tenth of Every Month Designated as Nasha Mukti Sankalp Diwas",
+    "one_liner": "The Ministry of Social Justice and Empowerment designated the 10th of every month as Nasha Mukti Sankalp Diwas starting 10 December.",
+    "summary": "The Ministry of Social Justice and Empowerment announced that the 10th of every month will be observed as 'Nasha Mukti Sankalp Diwas' across India, starting on 10 December. As the Nasha Mukt Bharat Abhiyaan enters its seventh year, the monthly observance seeks to sustain public momentum against substance abuse. A nationwide pledge will involve over 1,300 Kendriya Vidyalayas and schools, alongside the signing of the campaign's 14th MoU with the Sufi Islamic Board.",
+    "key_points": [
+     "First 'Nasha Mukti Sankalp Diwas' observed on 10 December, with the 10th of each month designated for recurring observances.",
+     "The nationwide campaign coincides with Nasha Mukt Bharat Abhiyaan entering its seventh year, having reached over 36.17 crore individuals.",
+     "The Department of Social Justice and Empowerment signed its 14th MoU under the Abhiyaan with the Sufi Islamic Board.",
+     "Over 1,300 Kendriya Vidyalayas, colleges, and local administration tiers participated in simultaneous pledge events."
+    ]
+   }
+  },
+  {
+   "id": "016c2f2d49ed",
+   "date": "2026-12-09",
+   "time": "2026-12-10T03:18+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC",
+    "Bank"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347655",
+   "text": {
+    "title": "Government Approves Minimum Support Price for Copra 2027 Season",
+    "one_liner": "The Central Government fixed the 2027 MSP at ₹12,428 per quintal for milling copra and ₹12,917 for ball copra.",
+    "summary": "The Government of India approved the Minimum Support Price (MSP) for copra for the 2027 season, fixing ₹12,428 per quintal for milling copra and ₹12,917 per quintal for ball copra. This represents an increase of ₹401 and ₹417 per quintal, respectively. Estimated procurement of 77,231.28 metric tonnes will involve payments of ₹979.11 crore. Tamil Nadu holds the highest share of coconut output (32.1%), followed by Kerala, Karnataka, and Andhra Pradesh.",
+    "key_points": [
+     "MSP for 2027 fixed at ₹12,428 per quintal for milling copra and ₹12,917 per quintal for ball copra.",
+     "Represents an increase of ₹401 per quintal for milling copra and ₹417 per quintal for ball copra over the previous season.",
+     "Government estimates procuring 77,231.28 metric tonnes of copra under MSP in 2027 with an outlay of ₹979.11 crore.",
+     "Four southern states—Tamil Nadu (32.1%), Kerala (25.9%), Karnataka (23.3%), and Andhra Pradesh (9.2%)—account for 90.6% of national production."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the approved Minimum Support Price (MSP) for milling copra for the 2027 season?",
+     "options": [
+      "₹11,850 per quintal",
+      "₹12,428 per quintal",
+      "₹12,917 per quintal",
+      "₹13,200 per quintal"
+     ],
+     "answer": 1,
+     "explanation": "The MSP for milling copra for the 2027 season has been approved at ₹12,428 per quintal (and ₹12,917 per quintal for ball copra)."
+    },
+    {
+     "question": "Which Indian state holds the highest share in national coconut production during the Triennium Ending 2025-26?",
+     "options": [
+      "Kerala",
+      "Karnataka",
+      "Andhra Pradesh",
+      "Tamil Nadu"
+     ],
+     "answer": 3,
+     "explanation": "Tamil Nadu has the highest share of national coconut production at 32.1%, followed by Kerala at 25.9%."
+    }
+   ],
+   "mcq": {
+    "question": "What is the approved Minimum Support Price (MSP) for milling copra for the 2027 season?",
+    "options": [
+     "₹11,850 per quintal",
+     "₹12,428 per quintal",
+     "₹12,917 per quintal",
+     "₹13,200 per quintal"
+    ],
+    "answer": 1,
+    "explanation": "The MSP for milling copra for the 2027 season has been approved at ₹12,428 per quintal (and ₹12,917 per quintal for ball copra)."
+   },
+   "gk": [
+    "Capital of Tamil Nadu: Chennai",
+    "Capital of Kerala: Thiruvananthapuram",
+    "Capital of Karnataka: Bengaluru"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Government Approves Minimum Support Price for Copra 2027 Season",
+    "one_liner": "The Central Government fixed the 2027 MSP at ₹12,428 per quintal for milling copra and ₹12,917 for ball copra.",
+    "summary": "The Government of India approved the Minimum Support Price (MSP) for copra for the 2027 season, fixing ₹12,428 per quintal for milling copra and ₹12,917 per quintal for ball copra. This represents an increase of ₹401 and ₹417 per quintal, respectively. Estimated procurement of 77,231.28 metric tonnes will involve payments of ₹979.11 crore. Tamil Nadu holds the highest share of coconut output (32.1%), followed by Kerala, Karnataka, and Andhra Pradesh.",
+    "key_points": [
+     "MSP for 2027 fixed at ₹12,428 per quintal for milling copra and ₹12,917 per quintal for ball copra.",
+     "Represents an increase of ₹401 per quintal for milling copra and ₹417 per quintal for ball copra over the previous season.",
+     "Government estimates procuring 77,231.28 metric tonnes of copra under MSP in 2027 with an outlay of ₹979.11 crore.",
+     "Four southern states—Tamil Nadu (32.1%), Kerala (25.9%), Karnataka (23.3%), and Andhra Pradesh (9.2%)—account for 90.6% of national production."
+    ]
+   }
+  },
+  {
+   "id": "fd2a79bf97da",
+   "date": "2026-12-09",
+   "time": "2026-12-10T03:18+05:30",
+   "category": "national",
+   "region": "odisha",
+   "state": "Odisha",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "WBCS"
+   ],
+   "source_name": "PIB Bhubaneswar",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347685",
+   "text": {
+    "title": "ICAR-CRRI Signs MoUs with Odisha Entrepreneurs for Bioinoculants",
+    "one_liner": "ICAR-CRRI partnered with five young Odisha entrepreneurs to promote commercial production of bioinoculants under project Jaiva Poshak.",
+    "summary": "The ICAR-Central Rice Research Institute in Kataka has signed Memoranda of Understanding with five young entrepreneurs from Odisha to commercialize quality bioinoculants under the Jaiva Poshak project. Funded by the Department of Agriculture and Farmers' Empowerment, the project features the licensing of NRRI Endo-N, a nitrogen-substituting liquid biofertiliser. Selected entrepreneurs receive mini fermenters and support to reach at least 5,000 farmers annually, boosting soil health and rural entrepreneurship.",
+    "key_points": [
+     "ICAR-CRRI Kataka signed MoUs with five young entrepreneurs of Odisha.",
+     "The initiative is part of project EAP 416 (Jaiva Poshak) funded by DAFE Odisha.",
+     "ICAR-CRRI will license its nitrogen-substituting liquid biofertiliser technology, NRRI Endo-N.",
+     "Each entrepreneur is expected to reach at least 5,000 farmers annually."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which institution signed MoUs with five young entrepreneurs of Odisha for bioinoculants?",
+     "options": [
+      "ICAR-IARI",
+      "ICAR-CRRI",
+      "IRRI",
+      "ICAR-IISR"
+     ],
+     "answer": 1,
+     "explanation": "ICAR-Central Rice Research Institute signed MoUs with five young entrepreneurs to promote commercial production of bioinoculants."
+    },
+    {
+     "question": "What is the name of the nitrogen-substituting liquid biofertiliser technology licensed by ICAR-CRRI?",
+     "options": [
+      "NRRI Endo-N",
+      "Pusa Bio-Decomposer",
+      "Jaiva Urja",
+      "Azolla-N"
+     ],
+     "answer": 0,
+     "explanation": "ICAR-CRRI licenses its indigenous technology NRRI Endo-N as part of the entrepreneurship initiative."
+    }
+   ],
+   "mcq": {
+    "question": "Which institution signed MoUs with five young entrepreneurs of Odisha for bioinoculants?",
+    "options": [
+     "ICAR-IARI",
+     "ICAR-CRRI",
+     "IRRI",
+     "ICAR-IISR"
+    ],
+    "answer": 1,
+    "explanation": "ICAR-Central Rice Research Institute signed MoUs with five young entrepreneurs to promote commercial production of bioinoculants."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "ICAR-CRRI Signs MoUs with Odisha Entrepreneurs for Bioinoculants",
+    "one_liner": "ICAR-CRRI partnered with five young Odisha entrepreneurs to promote commercial production of bioinoculants under project Jaiva Poshak.",
+    "summary": "The ICAR-Central Rice Research Institute in Kataka has signed Memoranda of Understanding with five young entrepreneurs from Odisha to commercialize quality bioinoculants under the Jaiva Poshak project. Funded by the Department of Agriculture and Farmers' Empowerment, the project features the licensing of NRRI Endo-N, a nitrogen-substituting liquid biofertiliser. Selected entrepreneurs receive mini fermenters and support to reach at least 5,000 farmers annually, boosting soil health and rural entrepreneurship.",
+    "key_points": [
+     "ICAR-CRRI Kataka signed MoUs with five young entrepreneurs of Odisha.",
+     "The initiative is part of project EAP 416 (Jaiva Poshak) funded by DAFE Odisha.",
+     "ICAR-CRRI will license its nitrogen-substituting liquid biofertiliser technology, NRRI Endo-N.",
+     "Each entrepreneur is expected to reach at least 5,000 farmers annually."
+    ]
+   }
+  },
+  {
+   "id": "fbd55c0a963d",
+   "date": "2026-12-09",
+   "time": "2026-12-10T03:18+05:30",
+   "category": "polity",
+   "region": "odisha",
+   "state": "Odisha",
+   "tags": [
+    "UPSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Bhubaneswar",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347590",
+   "text": {
+    "title": "Odisha Begins Work on Ten-Year Vision for Palliative Care",
+    "one_liner": "Odisha launched a roadmap initiative for universal palliative care by 2036, coinciding with the state's centenary of statehood.",
+    "summary": "Odisha has initiated the development of a comprehensive ten-year vision roadmap for universal palliative care by 2036, marking the centenary of its statehood. The first stakeholder consultation was held at ICMR-National Institute for Health Research, Bhubaneswar. Based on the principle of treating patients where they are, the roadmap covers eight thematic pillars to address rising non-communicable diseases and an aging population.",
+    "key_points": [
+     "The vision aims for universal palliative care by 2036, the statehood centenary year.",
+     "The first consultation was held at ICMR-NIHR, Bhubaneswar.",
+     "By 2036, approximately one in six people in Odisha will be aged 60 years or above.",
+     "Eight thematic working groups were constituted to develop the vision document."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "By which year does Odisha aim to achieve universal palliative care under its new vision document?",
+     "options": [
+      "2030",
+      "2036",
+      "2040",
+      "2050"
+     ],
+     "answer": 1,
+     "explanation": "Odisha is working on a ten-year vision for universal palliative care by 2036, the centenary of its statehood."
+    },
+    {
+     "question": "Where was the first stakeholder consultation for Odisha's palliative care vision held?",
+     "options": [
+      "AIIMS Bhubaneswar",
+      "ICMR-NIHR Bhubaneswar",
+      "Utkal University",
+      "SCB Medical College"
+     ],
+     "answer": 1,
+     "explanation": "The first stakeholder consultation was held at ICMR-National Institute for Health Research, Bhubaneswar."
+    }
+   ],
+   "mcq": {
+    "question": "By which year does Odisha aim to achieve universal palliative care under its new vision document?",
+    "options": [
+     "2030",
+     "2036",
+     "2040",
+     "2050"
+    ],
+    "answer": 1,
+    "explanation": "Odisha is working on a ten-year vision for universal palliative care by 2036, the centenary of its statehood."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "Odisha Begins Work on Ten-Year Vision for Palliative Care",
+    "one_liner": "Odisha launched a roadmap initiative for universal palliative care by 2036, coinciding with the state's centenary of statehood.",
+    "summary": "Odisha has initiated the development of a comprehensive ten-year vision roadmap for universal palliative care by 2036, marking the centenary of its statehood. The first stakeholder consultation was held at ICMR-National Institute for Health Research, Bhubaneswar. Based on the principle of treating patients where they are, the roadmap covers eight thematic pillars to address rising non-communicable diseases and an aging population.",
+    "key_points": [
+     "The vision aims for universal palliative care by 2036, the statehood centenary year.",
+     "The first consultation was held at ICMR-NIHR, Bhubaneswar.",
+     "By 2036, approximately one in six people in Odisha will be aged 60 years or above.",
+     "Eight thematic working groups were constituted to develop the vision document."
+    ]
+   }
+  },
+  {
+   "id": "a36d6fe2d6a4",
+   "date": "2026-12-09",
+   "time": "2026-12-10T03:18+05:30",
+   "category": "economy",
+   "region": "chhattisgarh",
+   "state": "Chhattisgarh",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Raipur",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347658",
+   "text": {
+    "title": "Bhilai Steel Plant and BHEL Sign ₹35-Crore Motor Supply Pact",
+    "one_liner": "Bhilai Steel Plant signed a three-year ₹35-crore agreement with BHEL for the assured supply of 162 electrical motor varieties.",
+    "summary": "Bhilai Steel Plant signed a three-year Memorandum of Understanding worth approximately ₹35 crore with Bharat Heavy Electricals Limited for the assured supply of critical alternating current electrical motors. Covering 162 varieties of High Tension and Low Tension motors, the partnership aims to enhance equipment reliability, support capacity expansion, and promote indigenous manufacturing under Aatmanirbhar Bharat.",
+    "key_points": [
+     "The MoU is valued at approximately ₹35 crore.",
+     "The agreement covers 162 varieties of High Tension and Low Tension electrical motors.",
+     "The partnership is valid for a period of three years.",
+     "It supports BSP's capacity expansion and manufacturing for the Dedicated Freight Corridor."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the approximate financial value of the MoU signed between Bhilai Steel Plant and BHEL?",
+     "options": [
+      "₹15 crore",
+      "₹25 crore",
+      "₹35 crore",
+      "₹50 crore"
+     ],
+     "answer": 2,
+     "explanation": "The three-year agreement between Bhilai Steel Plant and BHEL is valued at approximately ₹35 crore."
+    },
+    {
+     "question": "How many varieties of electrical motors are covered under the Bhilai Steel Plant-BHEL agreement?",
+     "options": [
+      "100",
+      "125",
+      "150",
+      "162"
+     ],
+     "answer": 3,
+     "explanation": "The agreement covers 162 varieties of critical High Tension and Low Tension motors."
+    }
+   ],
+   "mcq": {
+    "question": "What is the approximate financial value of the MoU signed between Bhilai Steel Plant and BHEL?",
+    "options": [
+     "₹15 crore",
+     "₹25 crore",
+     "₹35 crore",
+     "₹50 crore"
+    ],
+    "answer": 2,
+    "explanation": "The three-year agreement between Bhilai Steel Plant and BHEL is valued at approximately ₹35 crore."
+   },
+   "gk": [
+    "Headquarters of Bhilai Steel Plant: Bhilai",
+    "Bhilai Steel Plant was established in 1955",
+    "Headquarters of Bharat Heavy Electricals Limited: New Delhi",
+    "Bharat Heavy Electricals Limited was established in 1964"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Bhilai Steel Plant and BHEL Sign ₹35-Crore Motor Supply Pact",
+    "one_liner": "Bhilai Steel Plant signed a three-year ₹35-crore agreement with BHEL for the assured supply of 162 electrical motor varieties.",
+    "summary": "Bhilai Steel Plant signed a three-year Memorandum of Understanding worth approximately ₹35 crore with Bharat Heavy Electricals Limited for the assured supply of critical alternating current electrical motors. Covering 162 varieties of High Tension and Low Tension motors, the partnership aims to enhance equipment reliability, support capacity expansion, and promote indigenous manufacturing under Aatmanirbhar Bharat.",
+    "key_points": [
+     "The MoU is valued at approximately ₹35 crore.",
+     "The agreement covers 162 varieties of High Tension and Low Tension electrical motors.",
+     "The partnership is valid for a period of three years.",
+     "It supports BSP's capacity expansion and manufacturing for the Dedicated Freight Corridor."
+    ]
+   }
+  },
+  {
+   "id": "05da13444bc6",
+   "date": "2026-12-09",
+   "time": "2026-12-10T03:18+05:30",
+   "category": "culture",
+   "region": "chhattisgarh",
+   "state": "Chhattisgarh",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Raipur",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347666",
+   "text": {
+    "title": "Bastar Artisan Banoo Ram Baid to Receive Shilp Guru Award",
+    "one_liner": "President Droupadi Murmu will present the Shilp Guru Award 2025 to Bastar Dhokra artisan Banoo Ram Baid.",
+    "summary": "Renowned Bastar Dhokra artisan Banoo Ram Baid from Barkai village in Kondagaon district, Chhattisgarh, will be honoured with the Shilp Guru Award 2025 by President Droupadi Murmu in New Delhi. Organized by the Ministry of Textiles during National Handicrafts Week 2026, the award recognizes his outstanding contributions to preserving and promoting traditional bell metal craft using the lost-wax technique.",
+    "key_points": [
+     "Banoo Ram Baid is selected for the Shilp Guru Award 2025.",
+     "The award will be presented by President Droupadi Murmu on December 11 in New Delhi.",
+     "He is a resident of Barkai village in Kondagaon district, Chhattisgarh.",
+     "He is recognized for his mastery in traditional Bastar Dhokra (Bell Metal) art."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Banoo Ram Baid, who is selected for the Shilp Guru Award 2025, is an expert in which traditional art?",
+     "options": [
+      "Terracotta craft",
+      "Bastar Dhokra (Bell Metal) art",
+      "Madhubani painting",
+      "Pattachitra"
+     ],
+     "answer": 1,
+     "explanation": "Banoo Ram Baid is renowned for preserving and promoting the traditional Bastar Dhokra (Bell Metal) art."
+    },
+    {
+     "question": "In which district of Chhattisgarh is Banoo Ram Baid's native village Barkai located?",
+     "options": [
+      "Bastar",
+      "Dantewada",
+      "Kondagaon",
+      "Raipur"
+     ],
+     "answer": 2,
+     "explanation": "Banoo Ram Baid is a resident of Barkai village in Kondagaon district of Chhattisgarh."
+    }
+   ],
+   "mcq": {
+    "question": "Banoo Ram Baid, who is selected for the Shilp Guru Award 2025, is an expert in which traditional art?",
+    "options": [
+     "Terracotta craft",
+     "Bastar Dhokra (Bell Metal) art",
+     "Madhubani painting",
+     "Pattachitra"
+    ],
+    "answer": 1,
+    "explanation": "Banoo Ram Baid is renowned for preserving and promoting the traditional Bastar Dhokra (Bell Metal) art."
+   },
+   "gk": [
+    "Capital of Chhattisgarh: Raipur"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Bastar Artisan Banoo Ram Baid to Receive Shilp Guru Award",
+    "one_liner": "President Droupadi Murmu will present the Shilp Guru Award 2025 to Bastar Dhokra artisan Banoo Ram Baid.",
+    "summary": "Renowned Bastar Dhokra artisan Banoo Ram Baid from Barkai village in Kondagaon district, Chhattisgarh, will be honoured with the Shilp Guru Award 2025 by President Droupadi Murmu in New Delhi. Organized by the Ministry of Textiles during National Handicrafts Week 2026, the award recognizes his outstanding contributions to preserving and promoting traditional bell metal craft using the lost-wax technique.",
+    "key_points": [
+     "Banoo Ram Baid is selected for the Shilp Guru Award 2025.",
+     "The award will be presented by President Droupadi Murmu on December 11 in New Delhi.",
+     "He is a resident of Barkai village in Kondagaon district, Chhattisgarh.",
+     "He is recognized for his mastery in traditional Bastar Dhokra (Bell Metal) art."
+    ]
+   }
+  },
+  {
    "id": "8007297b4c3f",
    "date": "2026-12-09",
    "time": "2026-12-09T16:51+05:30",
