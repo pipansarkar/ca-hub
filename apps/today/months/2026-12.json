@@ -2,8 +2,236 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "id": "d4e8171ae0ca",
+     "date": "2026-12-09",
+     "time": "2026-12-09T05:36+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "SSC",
+      "UPSC"
+     ],
+     "source_name": "SEBI",
+     "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
+     "text": {
+      "title": "SEBI and WhatsApp Collaborate on Investment Scams Awareness",
+      "one_liner": "SEBI and WhatsApp strengthened their collaboration on investment scams awareness with WhatsApp launching Scam Alert.",
+      "summary": "SEBI and WhatsApp have strengthened their collaboration to create awareness regarding investment scams. As part of this initiative, WhatsApp has launched the 'Scam Alert' feature to help users identify and protect themselves against fraudulent financial and investment schemes.",
+      "key_points": [
+       "SEBI and WhatsApp collaborated to raise awareness on investment scams.",
+       "WhatsApp launched the new 'Scam Alert' feature.",
+       "The initiative aims to protect users from fraudulent investment schemes."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which regulatory body collaborated with WhatsApp to raise awareness on investment scams?",
+       "options": [
+        "RBI",
+        "SEBI",
+        "IRDAI",
+        "PFRDA"
+       ],
+       "answer": 1,
+       "explanation": "SEBI and WhatsApp strengthened their collaboration on investment scams awareness."
+      },
+      {
+       "question": "What new feature was launched by WhatsApp during its collaboration with SEBI?",
+       "options": [
+        "Fraud Shield",
+        "Scam Alert",
+        "Invest Guard",
+        "Safe Trade"
+       ],
+       "answer": 1,
+       "explanation": "WhatsApp launched the Scam Alert feature as part of the collaboration."
+      }
+     ],
+     "mcq": {
+      "question": "Which regulatory body collaborated with WhatsApp to raise awareness on investment scams?",
+      "options": [
+       "RBI",
+       "SEBI",
+       "IRDAI",
+       "PFRDA"
+      ],
+      "answer": 1,
+      "explanation": "SEBI and WhatsApp strengthened their collaboration on investment scams awareness."
+     },
+     "gk": [
+      "Headquarters of Securities and Exchange Board of India: Mumbai",
+      "Securities and Exchange Board of India was established in 1992"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "SEBI and WhatsApp Collaborate on Investment Scams Awareness",
+      "one_liner": "SEBI and WhatsApp strengthened their collaboration on investment scams awareness with WhatsApp launching Scam Alert.",
+      "summary": "SEBI and WhatsApp have strengthened their collaboration to create awareness regarding investment scams. As part of this initiative, WhatsApp has launched the 'Scam Alert' feature to help users identify and protect themselves against fraudulent financial and investment schemes.",
+      "key_points": [
+       "SEBI and WhatsApp collaborated to raise awareness on investment scams.",
+       "WhatsApp launched the new 'Scam Alert' feature.",
+       "The initiative aims to protect users from fraudulent investment schemes."
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "items": [
+    {
+     "id": "9b3b9ecd4a91",
+     "date": "2026-12-08",
+     "time": "2026-12-09T05:36+05:30",
+     "category": "culture",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347292",
+     "text": {
+      "title": "Art and Architecture Biennale to be Held Annually in Delhi",
+      "one_liner": "Union Minister Shri Gajendra Singh Shekhawat announced that an Art and Architecture Biennale will be organized annually in Delhi.",
+      "summary": "Union Minister of Culture and Tourism Shri Gajendra Singh Shekhawat announced that the Biennale of Art and Architecture will be held annually in Delhi, alternating between Art and Architecture starting next year. He made the announcement during the inauguration of 'Samunnati 2.0' exhibition at the Indira Gandhi National Centre for the Arts (IGNCA). Additionally, the book 'Kathak Ki Parchhai Mein Thumri' authored by Dr. Khushboo Panchal was released under the Gyanpath series.",
+      "key_points": [
+       "Union Minister Shri Gajendra Singh Shekhawat announced the annual Biennale in Delhi.",
+       "Art Biennale and Architecture Biennale will be organized alternately every year starting next year.",
+       "The announcement was made at the 'Samunnati 2.0' exhibition inauguration at IGNCA, New Delhi.",
+       "The book 'Kathak Ki Parchhai Mein Thumri' by Dr. Khushboo Panchal was released during the event."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where is the Biennale of Art and Architecture announced to be held annually?",
+       "options": [
+        "Mumbai",
+        "Delhi",
+        "Kolkata",
+        "Bengaluru"
+       ],
+       "answer": 1,
+       "explanation": "Union Minister Shri Gajendra Singh Shekhawat announced that the Biennale of Art and Architecture will be held annually in Delhi."
+      },
+      {
+       "question": "Who authored the book 'Kathak Ki Parchhai Mein Thumri' released at IGNCA?",
+       "options": [
+        "Guru Shovana Narayan",
+        "Dr. Khushboo Panchal",
+        "Dr. Sachchidanand Joshi",
+        "Prof. K. Anil Kumar"
+       ],
+       "answer": 1,
+       "explanation": "The book 'Kathak Ki Parchhai Mein Thumri' was authored by acclaimed Kathak dancer Dr. Khushboo Panchal."
+      }
+     ],
+     "mcq": {
+      "question": "Where is the Biennale of Art and Architecture announced to be held annually?",
+      "options": [
+       "Mumbai",
+       "Delhi",
+       "Kolkata",
+       "Bengaluru"
+      ],
+      "answer": 1,
+      "explanation": "Union Minister Shri Gajendra Singh Shekhawat announced that the Biennale of Art and Architecture will be held annually in Delhi."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "Art and Architecture Biennale to be Held Annually in Delhi",
+      "one_liner": "Union Minister Shri Gajendra Singh Shekhawat announced that an Art and Architecture Biennale will be organized annually in Delhi.",
+      "summary": "Union Minister of Culture and Tourism Shri Gajendra Singh Shekhawat announced that the Biennale of Art and Architecture will be held annually in Delhi, alternating between Art and Architecture starting next year. He made the announcement during the inauguration of 'Samunnati 2.0' exhibition at the Indira Gandhi National Centre for the Arts (IGNCA). Additionally, the book 'Kathak Ki Parchhai Mein Thumri' authored by Dr. Khushboo Panchal was released under the Gyanpath series.",
+      "key_points": [
+       "Union Minister Shri Gajendra Singh Shekhawat announced the annual Biennale in Delhi.",
+       "Art Biennale and Architecture Biennale will be organized alternately every year starting next year.",
+       "The announcement was made at the 'Samunnati 2.0' exhibition inauguration at IGNCA, New Delhi.",
+       "The book 'Kathak Ki Parchhai Mein Thumri' by Dr. Khushboo Panchal was released during the event."
+      ]
+     }
+    },
+    {
+     "id": "c0698c35ab55",
+     "date": "2026-12-08",
+     "time": "2026-12-09T05:36+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347244",
+     "text": {
+      "title": "SARAS Shakti Food Festival 2026 Concludes in New Delhi",
+      "one_liner": "SARAS Shakti Food Festival 2026 successfully concluded in New Delhi, registering sales exceeding ₹5 crore.",
+      "summary": "The 18-day SARAS Shakti Food Festival 2026, organized by the Ministry of Rural Development at Sunder Nursery, New Delhi, concluded with sales exceeding ₹5 crore, doubling the earnings of the previous edition. The event celebrated rural women's entrepreneurship and Self-Help Group (SHG) products under DAY-NRLM. Awards were distributed to outstanding SHG members across various categories, including Bandana Sherpa from Sikkim who secured first place in the live food court category.",
+      "key_points": [
+       "The 18-day festival was held at Sunder Nursery, New Delhi.",
+       "Total sales exceeded ₹5 crore, doubling previous edition earnings.",
+       "Organized under the Ministry of Rural Development's DAY-NRLM initiative.",
+       "Bandana Sherpa of Sikkim won first prize in the Best SHG Didi's Live Food Court category."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was the total sales recorded at the SARAS Shakti Food Festival 2026?",
+       "options": [
+        "Over ₹1 crore",
+        "Over ₹3 crore",
+        "Over ₹5 crore",
+        "Over ₹10 crore"
+       ],
+       "answer": 2,
+       "explanation": "The festival registered sales exceeding ₹5 crore, doubling the earnings of the previous edition."
+      },
+      {
+       "question": "Who secured the first prize in the Best SHG Didi's Live Food Court category?",
+       "options": [
+        "Bandana Sherpa",
+        "Skalzung Chuskit",
+        "Presha",
+        "Maheta Dakshaben J"
+       ],
+       "answer": 0,
+       "explanation": "Bandana Sherpa of Ajambari SHG, Sikkim, secured the first prize in the Best SHG Didi's Live Food Court category."
+      }
+     ],
+     "mcq": {
+      "question": "What was the total sales recorded at the SARAS Shakti Food Festival 2026?",
+      "options": [
+       "Over ₹1 crore",
+       "Over ₹3 crore",
+       "Over ₹5 crore",
+       "Over ₹10 crore"
+      ],
+      "answer": 2,
+      "explanation": "The festival registered sales exceeding ₹5 crore, doubling the earnings of the previous edition."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "SARAS Shakti Food Festival 2026 Concludes in New Delhi",
+      "one_liner": "SARAS Shakti Food Festival 2026 successfully concluded in New Delhi, registering sales exceeding ₹5 crore.",
+      "summary": "The 18-day SARAS Shakti Food Festival 2026, organized by the Ministry of Rural Development at Sunder Nursery, New Delhi, concluded with sales exceeding ₹5 crore, doubling the earnings of the previous edition. The event celebrated rural women's entrepreneurship and Self-Help Group (SHG) products under DAY-NRLM. Awards were distributed to outstanding SHG members across various categories, including Bandana Sherpa from Sikkim who secured first place in the live food court category.",
+      "key_points": [
+       "The 18-day festival was held at Sunder Nursery, New Delhi.",
+       "Total sales exceeded ₹5 crore, doubling previous edition earnings.",
+       "Organized under the Ministry of Rural Development's DAY-NRLM initiative.",
+       "Bandana Sherpa of Sikkim won first prize in the Best SHG Didi's Live Food Court category."
+      ]
+     }
+    },
     {
      "id": "91fb8654564e",
      "date": "2026-12-08",

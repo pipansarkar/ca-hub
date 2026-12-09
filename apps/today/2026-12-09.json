@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "d4e8171ae0ca",
+   "date": "2026-12-09",
+   "time": "2026-12-09T05:36+05:30",
+   "category": "banking",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "Bank",
+    "SSC",
+    "UPSC"
+   ],
+   "source_name": "SEBI",
+   "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
+   "text": {
+    "title": "SEBI and WhatsApp Collaborate on Investment Scams Awareness",
+    "one_liner": "SEBI and WhatsApp strengthened their collaboration on investment scams awareness with WhatsApp launching Scam Alert.",
+    "summary": "SEBI and WhatsApp have strengthened their collaboration to create awareness regarding investment scams. As part of this initiative, WhatsApp has launched the 'Scam Alert' feature to help users identify and protect themselves against fraudulent financial and investment schemes.",
+    "key_points": [
+     "SEBI and WhatsApp collaborated to raise awareness on investment scams.",
+     "WhatsApp launched the new 'Scam Alert' feature.",
+     "The initiative aims to protect users from fraudulent investment schemes."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which regulatory body collaborated with WhatsApp to raise awareness on investment scams?",
+     "options": [
+      "RBI",
+      "SEBI",
+      "IRDAI",
+      "PFRDA"
+     ],
+     "answer": 1,
+     "explanation": "SEBI and WhatsApp strengthened their collaboration on investment scams awareness."
+    },
+    {
+     "question": "What new feature was launched by WhatsApp during its collaboration with SEBI?",
+     "options": [
+      "Fraud Shield",
+      "Scam Alert",
+      "Invest Guard",
+      "Safe Trade"
+     ],
+     "answer": 1,
+     "explanation": "WhatsApp launched the Scam Alert feature as part of the collaboration."
+    }
+   ],
+   "mcq": {
+    "question": "Which regulatory body collaborated with WhatsApp to raise awareness on investment scams?",
+    "options": [
+     "RBI",
+     "SEBI",
+     "IRDAI",
+     "PFRDA"
+    ],
+    "answer": 1,
+    "explanation": "SEBI and WhatsApp strengthened their collaboration on investment scams awareness."
+   },
+   "gk": [
+    "Headquarters of Securities and Exchange Board of India: Mumbai",
+    "Securities and Exchange Board of India was established in 1992"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "SEBI and WhatsApp Collaborate on Investment Scams Awareness",
+    "one_liner": "SEBI and WhatsApp strengthened their collaboration on investment scams awareness with WhatsApp launching Scam Alert.",
+    "summary": "SEBI and WhatsApp have strengthened their collaboration to create awareness regarding investment scams. As part of this initiative, WhatsApp has launched the 'Scam Alert' feature to help users identify and protect themselves against fraudulent financial and investment schemes.",
+    "key_points": [
+     "SEBI and WhatsApp collaborated to raise awareness on investment scams.",
+     "WhatsApp launched the new 'Scam Alert' feature.",
+     "The initiative aims to protect users from fraudulent investment schemes."
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "d4e8171ae0ca",
+   "date": "2026-12-09",
+   "time": "2026-12-09T05:36+05:30",
+   "category": "banking",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "Bank",
+    "SSC",
+    "UPSC"
+   ],
+   "source_name": "SEBI",
+   "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
+   "text": {
+    "title": "SEBI और WhatsApp ने निवेश घोटालों के प्रति जागरूकता पर किया सहयोग",
+    "one_liner": "SEBI और WhatsApp ने निवेश घोटालों के प्रति जागरूकता पर अपने सहयोग को मजबूत किया और WhatsApp ने स्कैम अलर्ट (Scam Alert) लॉन्च किया।",
+    "summary": "SEBI और WhatsApp ने निवेश घोटालों के बारे में जागरूकता पैदा करने के लिए अपने सहयोग को मजबूत किया है। इस पहल के एक हिस्से के रूप में, WhatsApp ने उपयोगकर्ताओं को धोखाधड़ी वाले वित्तीय और निवेश योजनाओं की पहचान करने और खुद को बचाने में मदद करने के लिए 'स्कैम अलर्ट' (Scam Alert) सुविधा लॉन्च की है।",
+    "key_points": [
+     "SEBI और WhatsApp ने निवेश घोटालों पर जागरूकता बढ़ाने के लिए सहयोग किया।",
+     "WhatsApp ने नई 'स्कैम अलर्ट' (Scam Alert) सुविधा लॉन्च की।",
+     "इस पहल का उद्देश्य उपयोगकर्ताओं को धोखाधड़ी वाली निवेश योजनाओं से बचाना है।"
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "निवेश घोटालों पर जागरूकता बढ़ाने के लिए किस विनियामक निकाय ने WhatsApp के साथ सहयोग किया?",
+     "options": [
+      "RBI",
+      "SEBI",
+      "IRDAI",
+      "PFRDA"
+     ],
+     "answer": 1,
+     "explanation": "SEBI और WhatsApp ने निवेश घोटालों की जागरूकता पर अपने सहयोग को मजबूत किया।"
+    },
+    {
+     "question": "SEBI के साथ सहयोग के दौरान WhatsApp द्वारा कौन सी नई सुविधा लॉन्च की गई?",
+     "options": [
+      "फ्रॉड शील्ड (Fraud Shield)",
+      "स्कैम अलर्ट (Scam Alert)",
+      "इन्वेस्ट गार्ड (Invest Guard)",
+      "सेफ ट्रेड (Safe Trade)"
+     ],
+     "answer": 1,
+     "explanation": "सहयोग के एक हिस्से के रूप में WhatsApp ने स्कैम अलर्ट (Scam Alert) सुविधा लॉन्च की।"
+    }
+   ],
+   "mcq": {
+    "question": "निवेश घोटालों पर जागरूकता बढ़ाने के लिए किस विनियामक निकाय ने WhatsApp के साथ सहयोग किया?",
+    "options": [
+     "RBI",
+     "SEBI",
+     "IRDAI",
+     "PFRDA"
+    ],
+    "answer": 1,
+    "explanation": "SEBI और WhatsApp ने निवेश घोटालों की जागरूकता पर अपने सहयोग को मजबूत किया।"
+   },
+   "gk": [
+    "भारतीय प्रतिभूति और विनिमय बोर्ड का मुख्यालय: मुम्बई",
+    "भारतीय प्रतिभूति और विनिमय बोर्ड की स्थापना: 1992"
+   ],
+   "importance": 7
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "d4e8171ae0ca",
+   "date": "2026-12-09",
+   "time": "2026-12-09T05:36+05:30",
+   "category": "banking",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "Bank",
+    "SSC",
+    "UPSC"
+   ],
+   "source_name": "SEBI",
+   "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
+   "text": {
+    "title": "गुंतवणूक फसवणुकीबाबत जनजागृतीसाठी SEBI आणि WhatsApp चे सहकार्य",
+    "one_liner": "गुंतवणूक फसवणुकीवरील जनजागृतीसाठी SEBI आणि WhatsApp ने आपले सहकार्य अधिक दृढ केले असून WhatsApp ने 'स्कॅम अलर्ट' (Scam Alert) लाँच केले आहे.",
+    "summary": "गुंतवणूक फसवणुकीबाबत जनजागृती निर्माण करण्यासाठी SEBI (Securities and Exchange Board of India) आणि WhatsApp ने आपले सहकार्य अधिक दृढ केले आहे. या उपक्रमाचा एक भाग म्हणून, वापरकर्त्यांना फसव्या आर्थिक आणि गुंतवणूक योजना ओळखण्यात आणि स्वतःचे संरक्षण करण्यात मदत करण्यासाठी WhatsApp ने 'स्कॅम अलर्ट' हे फिचर लाँच केले आहे.",
+    "key_points": [
+     "गुंतवणूक फसवणुकीबाबत जनजागृती करण्यासाठी SEBI आणि WhatsApp यांनी सहकार्य केले.",
+     "WhatsApp ने नवीन 'स्कॅम अलर्ट' फिचर लाँच केले.",
+     "या उपक्रमाचा उद्देश वापरकर्त्यांना फसव्या गुंतवणूक योजनांपासून वाचवणे हा आहे."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "गुंतवणूक फसवणुकीबाबत जनजागृती वाढवण्यासाठी कोणत्या नियमक संस्थेने WhatsApp सोबत सहकार्य केले?",
+     "options": [
+      "RBI",
+      "SEBI",
+      "IRDAI",
+      "PFRDA"
+     ],
+     "answer": 1,
+     "explanation": "SEBI आणि WhatsApp यांनी गुंतवणूक फसवणुकीवरील जनजागृतीसाठी आपले सहकार्य दृढ केले."
+    },
+    {
+     "question": "SEBI सोबतच्या सहकार्यादरम्यान WhatsApp द्वारे कोणते नवीन फिचर लाँच करण्यात आले?",
+     "options": [
+      "फ्रॉड शIELD (Fraud Shield)",
+      "स्कॅम अलर्ट (Scam Alert)",
+      "इन्व्हेस्ट गार्ड (Invest Guard)",
+      "सेफ ट्रेड (Safe Trade)"
+     ],
+     "answer": 1,
+     "explanation": "सहकार्याचा एक भाग म्हणून WhatsApp ने स्कॅम अलर्ट फिचर लाँच केले."
+    }
+   ],
+   "mcq": {
+    "question": "गुंतवणूक फसवणुकीबाबत जनजागृती वाढवण्यासाठी कोणत्या नियमक संस्थेने WhatsApp सोबत सहकार्य केले?",
+    "options": [
+     "RBI",
+     "SEBI",
+     "IRDAI",
+     "PFRDA"
+    ],
+    "answer": 1,
+    "explanation": "SEBI आणि WhatsApp यांनी गुंतवणूक फसवणुकीवरील जनजागृतीसाठी आपले सहकार्य दृढ केले."
+   },
+   "gk": [
+    "सिक्‍युरिटीज अँड एक्‍स्चेंज बोर्ड ऑफ इंडिया चे मुख्यालय: मुंबई",
+    "सिक्‍युरिटीज अँड एक्‍स्चेंज बोर्ड ऑफ इंडिया ची स्थापना: 1992"
+   ],
+   "importance": 7
+  }
+ ]
+}

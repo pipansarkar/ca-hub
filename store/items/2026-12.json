@@ -1,5 +1,524 @@
 [
  {
+  "id": "9b3b9ecd4a91",
+  "date": "2026-12-08",
+  "time": "2026-12-09T05:36+05:30",
+  "region": "national",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347292",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Art and Architecture Biennale to be Held Annually in Delhi",
+    "one_liner": "Union Minister Shri Gajendra Singh Shekhawat announced that an Art and Architecture Biennale will be organized annually in Delhi.",
+    "summary": "Union Minister of Culture and Tourism Shri Gajendra Singh Shekhawat announced that the Biennale of Art and Architecture will be held annually in Delhi, alternating between Art and Architecture starting next year. He made the announcement during the inauguration of 'Samunnati 2.0' exhibition at the Indira Gandhi National Centre for the Arts (IGNCA). Additionally, the book 'Kathak Ki Parchhai Mein Thumri' authored by Dr. Khushboo Panchal was released under the Gyanpath series.",
+    "points": [
+     "Union Minister Shri Gajendra Singh Shekhawat announced the annual Biennale in Delhi.",
+     "Art Biennale and Architecture Biennale will be organized alternately every year starting next year.",
+     "The announcement was made at the 'Samunnati 2.0' exhibition inauguration at IGNCA, New Delhi.",
+     "The book 'Kathak Ki Parchhai Mein Thumri' by Dr. Khushboo Panchal was released during the event."
+    ],
+    "static_gk": "Indira Gandhi National Centre for the Arts (IGNCA) is located in New Delhi.",
+    "mcqs": [
+     {
+      "question": "Where is the Biennale of Art and Architecture announced to be held annually?",
+      "options": [
+       "Mumbai",
+       "Delhi",
+       "Kolkata",
+       "Bengaluru"
+      ],
+      "explanation": "Union Minister Shri Gajendra Singh Shekhawat announced that the Biennale of Art and Architecture will be held annually in Delhi."
+     },
+     {
+      "question": "Who authored the book 'Kathak Ki Parchhai Mein Thumri' released at IGNCA?",
+      "options": [
+       "Guru Shovana Narayan",
+       "Dr. Khushboo Panchal",
+       "Dr. Sachchidanand Joshi",
+       "Prof. K. Anil Kumar"
+      ],
+      "explanation": "The book 'Kathak Ki Parchhai Mein Thumri' was authored by acclaimed Kathak dancer Dr. Khushboo Panchal."
+     }
+    ]
+   },
+   "bn": {
+    "title": "দিল্লিতে প্রতি বছর শিল্প ও স্থাপত্য বিয়েনা অনুষ্ঠিত হবে",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী শ্রী গজেন্দ্র সিং শেখাওয়াত ঘোষণা করেছেন যে দিল্লিতে প্রতি বছর একটি শিল্প ও স্থাপত্য বিয়েনা (Art and Architecture Biennale) আয়োজিত হবে।",
+    "summary": "কেন্দ্রীয় সংস্কৃতি ও পর্যটন মন্ত্রী শ্রী গজেন্দ্র সিং শেখাওয়াত ঘোষণা করেছেন যে শিল্প ও স্থাপত্য বিয়েনা দিল্লিতে প্রতি বছর অনুষ্ঠিত হবে এবং আগামী বছর থেকে শিল্প ও স্থাপত্যের মধ্যে পালা করে এটি আয়োজিত হবে। ইন্দিরা গান্ধী ন্যাশনাল সেন্টার ফর দ্য আর্টস (IGNCA)-তে 'সমোন্নতি ২.০' (Samunnati 2.0) প্রদর্শনীর উদ্বোধনের সময় তিনি এই ঘোষণা করেন। এছাড়া, জ্ঞানপথ সিরিজের অধীনে ড. খুশবু পাঞ্চাল রচিত 'কথক কি পরছাই মে ঠুমরি' (Kathak Ki Parchhai Mein Thumri) বইটি প্রকাশিত হয়েছে।",
+    "points": [
+     "কেন্দ্রীয় মন্ত্রী শ্রী গজেন্দ্র সিং শেখাওয়াত দিল্লিতে বার্ষিক বিয়েনার ঘোষণা করেন।",
+     "আগামী বছর থেকে প্রতি বছর পালা করে শিল্প বিয়েনা এবং স্থাপত্য বিয়েনা আয়োজিত হবে।",
+     "নতুন দিল্লির IGNCA-তে 'সমোন্নতি ২.০' প্রদর্শনীর উদ্বোধনের সময় এই ঘোষণা করা হয়।",
+     "এই অনুষ্ঠানে ড. খুশবু পাঞ্চালের লেখা 'কথক কি পরছাই মে ঠুমরি' বইটি প্রকাশিত হয়।"
+    ],
+    "static_gk": "ইন্দিরা গান্ধী ন্যাশনাল সেন্টার ফর দ্য আর্টস (IGNCA) নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন স্থানে প্রতি বছর শিল্প ও স্থাপত্য বিয়েনা অনুষ্ঠিত হওয়ার ঘোষণা করা হয়েছে?",
+      "options": [
+       "মুম্বই",
+       "দিল্লি",
+       "কলকাতা",
+       "বেঙ্গালুরু"
+      ],
+      "explanation": "কেন্দ্রীয় মন্ত্রী শ্রী গজেন্দ্র সিং শেখাওয়াত ঘোষণা করেছেন যে শিল্প ও স্থাপত্য বিয়েনা দিল্লিতে প্রতি বছর অনুষ্ঠিত হবে।"
+     },
+     {
+      "question": "IGNCA-তে প্রকাশিত 'কথক কি পরছাই মে ঠুমরি' বইটি কে লিখেছেন?",
+      "options": [
+       "গুরু শোভনা নারায়ণ",
+       "ড. খুশবু পাঞ্চাল",
+       "ড. সচ্চিদানন্দ জোশী",
+       "প্রফেসর কে. অনিল কুমার"
+      ],
+      "explanation": "'কথক কি পরছাই মে ঠুমরি' বইটি প্রখ্যাত কথক নৃত্যশিল্পী ড. খুশবু পাঞ্চাল লিখেছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "दिल्ली में कला और वास्तुकला बiennale (Biennale) का आयोजन प्रतिवर्ष किया जाएगा",
+    "one_liner": "केंद्रीय मंत्री श्री गजेंद्र सिंह शेखावत ने घोषणा की कि दिल्ली में कला और वास्तुकला बिएnale (Biennale) का आयोजन प्रतिवर्ष किया जाएगा।",
+    "summary": "केंद्रीय संस्कृति और पर्यटन मंत्री श्री गजेंद्र सिंह शेखावत ने घोषणा की कि कला और वास्तुकला का बिएnale (Biennale) दिल्ली में प्रतिवर्ष आयोजित किया जाएगा, जो अगले वर्ष से कला और वास्तुकला के बीच बारी-बारी से होगा। उन्होंने इंदिरा गांधी राष्ट्रीय कला केंद्र (IGNCA) में 'समुन्नति 2.0' (Samunnati 2.0) प्रदर्शनी के उद्घाटन के दौरान यह घोषणा की। इसके अलावा, ज्ञानपथ श्रृंखला के तहत डॉ. खुशबू पंचल द्वारा लिखित पुस्तक 'कथक की परछाई में ठुमरी' का विमोचन किया गया।",
+    "points": [
+     "केंद्रीय मंत्री श्री गजेंद्र सिंह शेखावत ने दिल्ली में वार्षिक बिएnale (Biennale) की घोषणा की।",
+     "अगले वर्ष से कला बिएnale और वास्तुकला बिएnale हर साल बारी-बारी से आयोजित किए जाएंगे।",
+     "यह घोषणा नई दिल्ली स्थित IGNCA में 'समुन्नति 2.0' प्रदर्शनी के उद्घाटन के अवसर पर की गई।",
+     "कार्यक्रम के दौरान डॉ. खुशबू पंचल की पुस्तक 'कथक की परछाई में ठुमरी' का विमोचन किया गया।"
+    ],
+    "static_gk": "इंदिरा गांधी राष्ट्रीय कला केंद्र (IGNCA) नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "कला और वास्तुकला के बिएnale (Biennale) को प्रतिवर्ष कहाँ आयोजित करने की घोषणा की गई है?",
+      "options": [
+       "मुंबई",
+       "दिल्ली",
+       "कोलकाता",
+       "बेंगलुरू"
+      ],
+      "explanation": "केंद्रीय मंत्री श्री गजेंद्र सिंह शेखावत ने घोषणा की कि कला और वास्तुकला का बिएnale (Biennale) दिल्ली में प्रतिवर्ष आयोजित किया जाएगा।"
+     },
+     {
+      "question": "IGNCA में विमोचित पुस्तक 'कथक की परछाई में ठुमरी' के लेखक कौन हैं?",
+      "options": [
+       "गुरु शोवना नारायण",
+       "डॉ. खुशबू पंचल",
+       "डॉ. सच्चिदानंद जोशी",
+       "प्रो. के. अनिल कुमार"
+      ],
+      "explanation": "'कथक की परछाई में ठुमरी' पुस्तक प्रसिद्ध कथक नृत्यांगना डॉ. खुशबू पंचल द्वारा लिखी गई है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "दिल्लीमध्ये कला आणि वास्तुकला बिएन्नाले दरवर्षी आयोजित केले जाणार",
+    "one_liner": "केंद्रीय मंत्री श्री गजेंद्र सिंह शेखावत यांनी घोषणा केली की दिल्लीमध्ये कला आणि वास्तुकला बिएन्नाले दरवर्षी आयोजित केले जाईल.",
+    "summary": "केंद्रीय संस्कृती आणि पर्यटन मंत्री श्री गजेंद्र सिंह शेखावत यांनी घोषणा केली की कला आणि वास्तुकलेचा बिएन्नाले (Biennale of Art and Architecture) दिल्लीमध्ये दरवर्षी आयोजित केला जाईल, जोपुढच्या वर्षापासून कला आणि वास्तुकला यांच्यात आलटून पालटून होईल. इंदिरा गांधी राष्ट्रीय कला केंद्र (IGNCA - Indira Gandhi National Centre for the Arts) येथे 'समुन्नती २.०' (Samunnati 2.0) प्रदर्शनाच्या उद्घाटनादरम्यान त्यांनी ही घोषणा केली. याशिवाय, ज्ञानपथ मालिकेअंतर्गत डॉ. खुश्बू पांचाळ यांनी लिहिलेले 'कथक की परछाई में ठुमरी' हे पुस्तक प्रकाशित करण्यात आले.",
+    "points": [
+     "केंद्रीय मंत्री श्री गजेंद्र सिंह शेखावत यांनी दिल्लीमध्ये वार्षिक बिएन्नालेची घोषणा केली.",
+     "पुढच्या वर्षापासून दरवर्षी कला बिएन्नाले आणि वास्तुकला बिएन्नाले आलटून पालटून आयोजित केले जातील.",
+     "नवी दिल्लीतील IGNCA येथे 'समुन्नती २.०' प्रदर्शनाच्या उद्घाटनादरम्यान ही घोषणा करण्यात आली.",
+     "कार्यक्रमादरम्यान डॉ. खुश्बू पांचाळ यांचे 'कथक की परछाई में ठुमरी' हे पुस्तक प्रकाशित करण्यात आले."
+    ],
+    "static_gk": "इंदिरा गांधी राष्ट्रीय कला केंद्र (IGNCA) नवी दिल्ली येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "कला आणि वास्तुकलेचा बिएन्नाले दरवर्षी कुठे आयोजित करण्याची घोषणा करण्यात आली आहे?",
+      "options": [
+       "मुंबई",
+       "दिल्ली",
+       "कोलकाता",
+       "बेंगळुरू"
+      ],
+      "explanation": "केंद्रीय मंत्री श्री गजेंद्र सिंह शेखावत यांनी घोषणा केली की कला आणि वास्तुकलेचा बिएन्नाले दिल्लीमध्ये दरवर्षी आयोजित केला जाईल."
+     },
+     {
+      "question": "IGNCA येथे प्रकाशित झालेल्या 'कथक की परछाई में ठुमरी' या पुस्तकाचे लेखक कोण आहेत?",
+      "options": [
+       "गुरु शोवना नारायण",
+       "डॉ. खुश्बू पांचाळ",
+       "डॉ. सच्चिदानंद जोशी",
+       "प्रा. के. अनिल कुमार"
+      ],
+      "explanation": "'कथक की परछाई में ठुमरी' हे पुस्तक ख्यातनाम कथक नृत्यांगना डॉ. खुश्बू पांचाळ यांनी लिहिले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indira Gandhi National Centre for the Arts",
+    "short": "IGNCA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Culture",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "c0698c35ab55",
+  "date": "2026-12-08",
+  "time": "2026-12-09T05:36+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347244",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "SARAS Shakti Food Festival 2026 Concludes in New Delhi",
+    "one_liner": "SARAS Shakti Food Festival 2026 successfully concluded in New Delhi, registering sales exceeding ₹5 crore.",
+    "summary": "The 18-day SARAS Shakti Food Festival 2026, organized by the Ministry of Rural Development at Sunder Nursery, New Delhi, concluded with sales exceeding ₹5 crore, doubling the earnings of the previous edition. The event celebrated rural women's entrepreneurship and Self-Help Group (SHG) products under DAY-NRLM. Awards were distributed to outstanding SHG members across various categories, including Bandana Sherpa from Sikkim who secured first place in the live food court category.",
+    "points": [
+     "The 18-day festival was held at Sunder Nursery, New Delhi.",
+     "Total sales exceeded ₹5 crore, doubling previous edition earnings.",
+     "Organized under the Ministry of Rural Development's DAY-NRLM initiative.",
+     "Bandana Sherpa of Sikkim won first prize in the Best SHG Didi's Live Food Court category."
+    ],
+    "static_gk": "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM) is implemented by the Ministry of Rural Development.",
+    "mcqs": [
+     {
+      "question": "What was the total sales recorded at the SARAS Shakti Food Festival 2026?",
+      "options": [
+       "Over ₹1 crore",
+       "Over ₹3 crore",
+       "Over ₹5 crore",
+       "Over ₹10 crore"
+      ],
+      "explanation": "The festival registered sales exceeding ₹5 crore, doubling the earnings of the previous edition."
+     },
+     {
+      "question": "Who secured the first prize in the Best SHG Didi's Live Food Court category?",
+      "options": [
+       "Bandana Sherpa",
+       "Skalzung Chuskit",
+       "Presha",
+       "Maheta Dakshaben J"
+      ],
+      "explanation": "Bandana Sherpa of Ajambari SHG, Sikkim, secured the first prize in the Best SHG Didi's Live Food Court category."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নয়াদিল্লিতে সরস শক্তি ফুড ফেস্টিভ্যাল ২০২৬ সমাপ্ত হয়েছে",
+    "one_liner": "নয়াদিল্লিতে সরস শক্তি ফুড ফেস্টিভ্যাল ২০২৬ সফলভাবে সমাপ্ত হয়েছে, যেখানে ৫ কোটি টাকারও বেশি বিক্রি নথিভুক্ত হয়েছে।",
+    "summary": "গ্রামীণ উন্নয়ন মন্ত্রকের দ্বারা নয়াদিল্লির সুন্দর নার্সারিতে আয়োজিত ১৮ দিনব্যাপী সরস শক্তি ফুড ফেস্টিভ্যাল ২০২৬ সমাপ্ত হয়েছে এবং এতে ৫ কোটি টাকার বেশি বিক্রি হয়েছে, যা আগের সংস্করণের আয়কে দ্বিগুণ করেছে। এই অনুষ্ঠানটি গ্রামীণ মহিলাদের উদ্যোক্তা এবং DAY-NRLM-এর অধীনে স্বনির্ভর গোষ্ঠী (SHG)-র পণ্যগুলিকে উদযাপন করেছে। লাইভ ফুড কোর্ট বিভাগে সিকিমের বন্দনা শেরপা সহ বিভিন্ন বিভাগে অসামান্য স্বনির্ভর গোষ্ঠী সদস্যদের পুরস্কার বিতরণ করা হয়।",
+    "points": [
+     "১৮ দিনব্যাপী এই উৎসবটি নতুন দিল্লির সুন্দর নার্সারিতে অনুষ্ঠিত হয়েছিল।",
+     "মোট বিক্রি ৫ কোটি টাকা ছাড়িয়ে গেছে, যা আগের সংস্করণের আয়কে দ্বিগুণ করেছে।",
+     "গ্রামীণ উন্নয়ন মন্ত্রকের DAY-NRLM উদ্যোগের অধীনে এটি আয়োজিত হয়েছিল।",
+     "সিকিমের বন্দনা শেরপা সেরা এসএইচজি দিদি লাইভ ফুড কোর্ট বিভাগে প্রথম পুরস্কার জিতেছেন।"
+    ],
+    "static_gk": "দীনদয়াল অন্ত্যোদয় যোজনা - ন্যাশনাল রুরাল লাইভলিহুডস মিশন (DAY-NRLM) গ্রামীণ উন্নয়ন মন্ত্রক দ্বারা বাস্তবায়িত হয়।",
+    "mcqs": [
+     {
+      "question": "সরস শক্তি ফুড ফেস্টিভ্যাল ২০২৬-এ মোট কত টাকার বিক্রি নথিভুক্ত হয়েছে?",
+      "options": [
+       "১ কোটি টাকার বেশি",
+       "৩ কোটি টাকার বেশি",
+       "৫ কোটি টাকার বেশি",
+       "১০ কোটি টাকার বেশি"
+      ],
+      "explanation": "এই উৎসবে ৫ কোটি টাকার বেশি বিক্রি নথিভুক্ত হয়েছে, যা আগের সংস্করণের আয়কে দ্বিগুণ করেছে।"
+     },
+     {
+      "question": "সেরা এসএইচজি দিদি লাইভ ফুড কোর্ট বিভাগে কে প্রথম পুরস্কার অর্জন করেছেন?",
+      "options": [
+       "বন্দনা শেরপা",
+       "স্কালজং চুকিত",
+       "প্রেশা",
+       "মহেশা দাক্ষাবেন জে"
+      ],
+      "explanation": "সিকিমের অজম্বারি এসএইচজি-র বন্দনা শেরপা সেরা এসএইচজি দিদি লাইভ ফুড কোর্ট বিভাগে প্রথম পুরস্কার অর্জন করেছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सरस शक्ति फूड फेस्टिवल 2026 नई दिल्ली में संपन्न हुआ",
+    "one_liner": "सरस शक्ति फूड फेस्टिवल 2026 नई दिल्ली में सफलतापूर्वक संपन्न हुआ, जिसमें 5 करोड़ रुपये से अधिक की बिक्री दर्ज की गई।",
+    "summary": "ग्रामीण विकास मंत्रालय द्वारा सुंदर नर्सरी, नई दिल्ली में आयोजित 18 दिवसीय सरस शक्ति फूड फेस्टिवल 2026, 5 करोड़ रुपये से अधिक की बिक्री के साथ संपन्न हुआ, जिसने पिछले संस्करण की कमाई को दोगुना कर दिया। इस आयोजन ने DAY-NRLM के तहत ग्रामीण महिलाओं के उद्यमिता और स्व-सहायता समूह (SHG) के उत्पादों का जश्न मनाया। विभिन्न श्रेणियों में उत्कृष्ट SHG सदस्यों को पुरस्कार वितरित किए गए, जिसमें सिक्किम की बंदना शेर्पा शामिल थीं जिन्होंने लाइव फूड कोर्ट श्रेणी में पहला स्थान हासिल किया।",
+    "points": [
+     "यह 18 दिवसीय महोत्सव सुंदर नर्सरी, नई दिल्ली में आयोजित किया गया था।",
+     "कुल बिक्री 5 करोड़ रुपये से अधिक रही, जिससे पिछले संस्करण की कमाई दोगुनी हो गई।",
+     "ग्रामीण विकास मंत्रालय की DAY-NRLM पहल के तहत आयोजित किया गया।",
+     "सिक्किम की बंदना शेर्पा ने सर्वश्रेष्ठ SHG दीदी के लाइव फूड कोर्ट श्रेणी में प्रथम पुरस्कार जीता।"
+    ],
+    "static_gk": "दीनदयाल अंत्योदय योजना - राष्ट्रीय ग्रामीण आजीविका मिशन (DAY-NRLM) ग्रामीण विकास मंत्रालय द्वारा कार्यान्वित किया जाता है।",
+    "mcqs": [
+     {
+      "question": "सरस शक्ति फूड फेस्टिवल 2026 में कुल कितनी बिक्री दर्ज की गई?",
+      "options": [
+       "1 करोड़ रुपये से अधिक",
+       "3 करोड़ रुपये से अधिक",
+       "5 करोड़ रुपये से अधिक",
+       "10 करोड़ रुपये से अधिक"
+      ],
+      "explanation": "महोत्सव में 5 करोड़ रुपये से अधिक की बिक्री दर्ज की गई, जिससे पिछले संस्करण की कमाई दोगुनी हो गई।"
+     },
+     {
+      "question": "सर्वश्रेष्ठ SHG दीदी के लाइव फूड कोर्ट श्रेणी में किसने प्रथम पुरस्कार प्राप्त किया?",
+      "options": [
+       "बंदना शेर्पा",
+       "स्कलजुंग चुस्किट",
+       "प्रेषा",
+       "महेता दाक्षबेन जे."
+      ],
+      "explanation": "सिक्किम के अजंबरी SHG की बंदना शेर्पा ने सर्वश्रेष्ठ SHG दीदी के लाइव फूड कोर्ट श्रेणी में प्रथम पुरस्कार प्राप्त किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नवी दिल्लीत 'सारस शक्ती अन्न महोत्सव २०२६' (SARAS Shakti Food Festival 2026) संपन्न",
+    "one_liner": "नवी दिल्लीत 'सारस शक्ती अन्न महोत्सव २०२६' यशस्वीरित्या संपन्न झाला, ज्यामध्ये ५ कोटी रुपयांपेक्षा जास्त उलाढाल नोंदवली गेली.",
+    "summary": "ग्रामीण विकास मंत्रालयाद्वारे नवी दिल्लीतील सुंदर नर्सरी येथे आयोजित १८ दिवसांचा 'सारस शक्ती अन्न महोत्सव २०२६' ५ कोटी रुपयांपेक्षा जास्त विक्रीसह संपन्न झाला, ज्यामुळे मागील आवृत्तीची कमाई दुप्पट झाली. या कार्यक्रमात DAY-NRLM अंतर्गत ग्रामीण महिलांच्या उद्योजकतेला आणि बचत गट (SHG) उत्पादनांना प्रोत्साहन देण्यात आले. विविध श्रेणींमध्ये उत्कृष्ट बचत गट सदस्यांना पुरस्कार वितरीत करण्यात आले, ज्यामध्ये सिक्कीमच्या बन्दना शेर्पा यांनी लाइव्ह फूड कोर्ट श्रेणीत प्रथम स्थान पटकावले.",
+    "points": [
+     "१८ दिवसांचा महोत्सव नवी दिल्लीतील सुंदर नर्सरी येथे आयोजित करण्यात आला होता.",
+     "एकूण विक्री ५ कोटी रुपयांपेक्षा जास्त झाली, ज्यामुळे मागील आवृत्तीची कमाई दुप्पट झाली.",
+     "ग्रामीण विकास मंत्रालयाच्या DAY-NRLM उपक्रमांतर्गत आयोजित.",
+     "सिक्कीमच्या बन्दना शेर्पा यांनी सर्वोत्तम बचत गट दिदींचे लाइव्ह फूड कोर्ट श्रेणीत प्रथम पुरस्कार जिंकला."
+    ],
+    "static_gk": "दीनदयाळ अंत्योदय योजना - राष्ट्रीय ग्रामीण उपजीविका अभियान (DAY-NRLM) ग्रामीण विकास मंत्रालयाद्वारे राबवले जाते.",
+    "mcqs": [
+     {
+      "question": "सारस शक्ती अन्न महोत्सव २०२६ मध्ये एकूण किती विक्री नोंदवली गेली?",
+      "options": [
+       "१ कोटी रुपयांपेक्षा जास्त",
+       "३ कोटी रुपयांपेक्षा जास्त",
+       "५ कोटी रुपयांपेक्षा जास्त",
+       "१० कोटी रुपयांपेक्षा जास्त"
+      ],
+      "explanation": "या महोत्सवात ५ कोटी रुपयांपेक्षा जास्त विक्री नोंदवली गेली, जी मागील आवृत्तीच्या कमाईच्या दुप्पट आहे."
+     },
+     {
+      "question": "सर्वोत्तम बचत गट दिदींचे लाइव्ह फूड कोर्ट श्रेणीत प्रथम पुरस्कार कोणी पटकावला?",
+      "options": [
+       "बन्दना शेर्पा",
+       "स्कलजुंग छुस्कीत",
+       "प्रेशा",
+       "महेता दाक्षबेन जे"
+      ],
+      "explanation": "सिक्कीमच्या अजयंबरी बचत गटाच्या बन्दना शेर्पा यांनी सर्वोत्तम बचत गट दिदींच्या लाइव्ह फूड कोर्ट श्रेणीत प्रथम पुरस्कार पटकावला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Rural Development",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Deendayal Antyodaya Yojana National Rural Livelihoods Mission",
+    "short": "DAY-NRLM",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "d4e8171ae0ca",
+  "date": "2026-12-09",
+  "time": "2026-12-09T05:36+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "SSC",
+   "UPSC"
+  ],
+  "source_name": "SEBI",
+  "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "SEBI and WhatsApp Collaborate on Investment Scams Awareness",
+    "one_liner": "SEBI and WhatsApp strengthened their collaboration on investment scams awareness with WhatsApp launching Scam Alert.",
+    "summary": "SEBI and WhatsApp have strengthened their collaboration to create awareness regarding investment scams. As part of this initiative, WhatsApp has launched the 'Scam Alert' feature to help users identify and protect themselves against fraudulent financial and investment schemes.",
+    "points": [
+     "SEBI and WhatsApp collaborated to raise awareness on investment scams.",
+     "WhatsApp launched the new 'Scam Alert' feature.",
+     "The initiative aims to protect users from fraudulent investment schemes."
+    ],
+    "static_gk": "Securities and Exchange Board of India (SEBI) has its headquarters in Mumbai, Maharashtra.",
+    "mcqs": [
+     {
+      "question": "Which regulatory body collaborated with WhatsApp to raise awareness on investment scams?",
+      "options": [
+       "RBI",
+       "SEBI",
+       "IRDAI",
+       "PFRDA"
+      ],
+      "explanation": "SEBI and WhatsApp strengthened their collaboration on investment scams awareness."
+     },
+     {
+      "question": "What new feature was launched by WhatsApp during its collaboration with SEBI?",
+      "options": [
+       "Fraud Shield",
+       "Scam Alert",
+       "Invest Guard",
+       "Safe Trade"
+      ],
+      "explanation": "WhatsApp launched the Scam Alert feature as part of the collaboration."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বিনিয়োগ কেলেঙ্কারি সচেতনতা নিয়ে সেবি এবং হোয়াটসঅ্যাপের সহযোগিতা",
+    "one_liner": "বিনিয়োগ কেলেঙ্কারি সচেতনতা বৃদ্ধি করতে সেবি এবং হোয়াটসঅ্যাপ তাদের সহযোগিতা জোরদার করেছে এবং হোয়াটসঅ্যাপ 'স্ক্যাম অ্যালার্ট' চালু করেছে।",
+    "summary": "বিনিয়োগ কেলেঙ্কারি সম্পর্কে সচেতনতা তৈরি করতে সেবি (SEBI) এবং হোয়াটসঅ্যাপ তাদের সহযোগিতা জোরদার করেছে। এই উদ্যোগের অংশ হিসেবে, ব্যবহারকারীদের জাল আর্থিক এবং বিনিয়োগ স্কিমগুলি সনাক্ত করতে এবং নিজেদের রক্ষা করতে সহায়তা করার জন্য হোয়াটসঅ্যাপ 'স্ক্যাম অ্যালার্ট' (Scam Alert) বৈশিষ্ট্যটি চালু করেছে।",
+    "points": [
+     "বিনিয়োগ কেলেঙ্কারি সম্পর্কে সচেতনতা বাড়াতে সেবি এবং হোয়াটসঅ্যাপ একসাথে কাজ করেছে।",
+     "হোয়াটসঅ্যাপ নতুন 'স্ক্যাম অ্যালার্ট' বৈশিষ্ট্যটি চালু করেছে।",
+     "এই উদ্যোগের লক্ষ্য ব্যবহারকারীদের প্রতারণামূলক বিনিয়োগ স্কিম থেকে রক্ষা করা।"
+    ],
+    "static_gk": "সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া (SEBI)-র সদর দপ্তর মহারাষ্ট্রের মুম্বইতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "বিনিয়োগ কেলেঙ্কারি সম্পর্কে সচেতনতা বাড়াতে কোন নিয়ন্ত্রক সংস্থা হোয়াটসঅ্যাপের সাথে সহযোগিতা করেছে?",
+      "options": [
+       "RBI",
+       "SEBI",
+       "IRDAI",
+       "PFRDA"
+      ],
+      "explanation": "সেবি এবং হোয়াটসঅ্যাপ বিনিয়োগ কেলেঙ্কারি সচেতনতা নিয়ে তাদের সহযোগিতা জোরদার করেছে।"
+     },
+     {
+      "question": "সেবি-র সাথে সহযোগিতার সময় হোয়াটসঅ্যাপ দ্বারা কোন নতুন বৈশিষ্ট্যটি চালু করা হয়েছিল?",
+      "options": [
+       "ফ্রড শিল্ড",
+       "স্ক্যাম অ্যালার্ট",
+       "ইনভেস্ট গার্ড",
+       "সেফ ট্রেড"
+      ],
+      "explanation": "এই সহযোগিতার অংশ হিসেবে হোয়াটসঅ্যাপ স্ক্যাম অ্যালার্ট বৈশিষ্ট্যটি চালু করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "SEBI और WhatsApp ने निवेश घोटालों के प्रति जागरूकता पर किया सहयोग",
+    "one_liner": "SEBI और WhatsApp ने निवेश घोटालों के प्रति जागरूकता पर अपने सहयोग को मजबूत किया और WhatsApp ने स्कैम अलर्ट (Scam Alert) लॉन्च किया।",
+    "summary": "SEBI और WhatsApp ने निवेश घोटालों के बारे में जागरूकता पैदा करने के लिए अपने सहयोग को मजबूत किया है। इस पहल के एक हिस्से के रूप में, WhatsApp ने उपयोगकर्ताओं को धोखाधड़ी वाले वित्तीय और निवेश योजनाओं की पहचान करने और खुद को बचाने में मदद करने के लिए 'स्कैम अलर्ट' (Scam Alert) सुविधा लॉन्च की है।",
+    "points": [
+     "SEBI और WhatsApp ने निवेश घोटालों पर जागरूकता बढ़ाने के लिए सहयोग किया।",
+     "WhatsApp ने नई 'स्कैम अलर्ट' (Scam Alert) सुविधा लॉन्च की।",
+     "इस पहल का उद्देश्य उपयोगकर्ताओं को धोखाधड़ी वाली निवेश योजनाओं से बचाना है।"
+    ],
+    "static_gk": "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) का मुख्यालय मुंबई, महाराष्ट्र में है।",
+    "mcqs": [
+     {
+      "question": "निवेश घोटालों पर जागरूकता बढ़ाने के लिए किस विनियामक निकाय ने WhatsApp के साथ सहयोग किया?",
+      "options": [
+       "RBI",
+       "SEBI",
+       "IRDAI",
+       "PFRDA"
+      ],
+      "explanation": "SEBI और WhatsApp ने निवेश घोटालों की जागरूकता पर अपने सहयोग को मजबूत किया।"
+     },
+     {
+      "question": "SEBI के साथ सहयोग के दौरान WhatsApp द्वारा कौन सी नई सुविधा लॉन्च की गई?",
+      "options": [
+       "फ्रॉड शील्ड (Fraud Shield)",
+       "स्कैम अलर्ट (Scam Alert)",
+       "इन्वेस्ट गार्ड (Invest Guard)",
+       "सेफ ट्रेड (Safe Trade)"
+      ],
+      "explanation": "सहयोग के एक हिस्से के रूप में WhatsApp ने स्कैम अलर्ट (Scam Alert) सुविधा लॉन्च की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "गुंतवणूक फसवणुकीबाबत जनजागृतीसाठी SEBI आणि WhatsApp चे सहकार्य",
+    "one_liner": "गुंतवणूक फसवणुकीवरील जनजागृतीसाठी SEBI आणि WhatsApp ने आपले सहकार्य अधिक दृढ केले असून WhatsApp ने 'स्कॅम अलर्ट' (Scam Alert) लाँच केले आहे.",
+    "summary": "गुंतवणूक फसवणुकीबाबत जनजागृती निर्माण करण्यासाठी SEBI (Securities and Exchange Board of India) आणि WhatsApp ने आपले सहकार्य अधिक दृढ केले आहे. या उपक्रमाचा एक भाग म्हणून, वापरकर्त्यांना फसव्या आर्थिक आणि गुंतवणूक योजना ओळखण्यात आणि स्वतःचे संरक्षण करण्यात मदत करण्यासाठी WhatsApp ने 'स्कॅम अलर्ट' हे फिचर लाँच केले आहे.",
+    "points": [
+     "गुंतवणूक फसवणुकीबाबत जनजागृती करण्यासाठी SEBI आणि WhatsApp यांनी सहकार्य केले.",
+     "WhatsApp ने नवीन 'स्कॅम अलर्ट' फिचर लाँच केले.",
+     "या उपक्रमाचा उद्देश वापरकर्त्यांना फसव्या गुंतवणूक योजनांपासून वाचवणे हा आहे."
+    ],
+    "static_gk": "भारतीय हमी आणि विनिमय मंडळ (SEBI) चे मुख्यालय मुंबई, महाराष्ट्र येथे आहे.",
+    "mcqs": [
+     {
+      "question": "गुंतवणूक फसवणुकीबाबत जनजागृती वाढवण्यासाठी कोणत्या नियमक संस्थेने WhatsApp सोबत सहकार्य केले?",
+      "options": [
+       "RBI",
+       "SEBI",
+       "IRDAI",
+       "PFRDA"
+      ],
+      "explanation": "SEBI आणि WhatsApp यांनी गुंतवणूक फसवणुकीवरील जनजागृतीसाठी आपले सहकार्य दृढ केले."
+     },
+     {
+      "question": "SEBI सोबतच्या सहकार्यादरम्यान WhatsApp द्वारे कोणते नवीन फिचर लाँच करण्यात आले?",
+      "options": [
+       "फ्रॉड शIELD (Fraud Shield)",
+       "स्कॅम अलर्ट (Scam Alert)",
+       "इन्व्हेस्ट गार्ड (Invest Guard)",
+       "सेफ ट्रेड (Safe Trade)"
+      ],
+      "explanation": "सहकार्याचा एक भाग म्हणून WhatsApp ने स्कॅम अलर्ट फिचर लाँच केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Securities and Exchange Board of India",
+    "short": "SEBI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Securities and Exchange Board of India: Mumbai",
+    "bn": "সিকিউরিটি অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া-এর সদর দপ্তর: মুম্বই",
+    "hi": "भारतीय प्रतिभूति और विनिमय बोर्ड का मुख्यालय: मुम्बई",
+    "mr": "सिक्‍युरिटीज अँड एक्‍स्चेंज बोर्ड ऑफ इंडिया चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Securities and Exchange Board of India was established in 1992",
+    "bn": "সিকিউরিটি অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া প্রতিষ্ঠিত হয় 1992 সালে",
+    "hi": "भारतीय प्रतिभूति और विनिमय बोर्ड की स्थापना: 1992",
+    "mr": "सिक्‍युरिटीज अँड एक्‍स्चेंज बोर्ड ऑफ इंडिया ची स्थापना: 1992"
+   }
+  ]
+ },
+ {
   "id": "91fb8654564e",
   "date": "2026-12-08",
   "time": "2026-12-08T20:57+05:30",
@@ -978,6 +1497,40 @@
        "वर्ल्ड कॉस्मेटिक्स असोसिएशन"
       ],
       "explanation": "ग्लोबल कॉस्मेटिक्स क्लस्टर (GCC) आणि INLAMOBI ब्लू व्हॅली क्लस्टर यांच्यात धोरणात्मक सामंजस्य करार झाला."
+     }
+    ]
+   },
+   "hi": {
+    "title": "DoNER मंत्रालय ने पूर्वोत्तर के किसानों को वैश्विक स्तर पर जोड़ने के लिए समझौता ज्ञापन (MoU) की घोषणा की",
+    "one_liner": "DoNER मंत्रालय ने पूर्वोत्तर के किसानों को वैश्विक सौंदर्य प्रसाधन उद्योग से जोड़ने के लिए GCC और INLAMOBI ब्लू वैली क्लस्टर के बीच MoU देखा।",
+    "summary": "DoNER के केंद्रीय मंत्री ज्योतिरादित्य एम. सिंधिया ने ग्लोबल कॉस्मेटिक्स क्लस्टर और असम स्थित INLAMOBI ब्लू वैली क्लस्टर के बीच एक रणनीतिक समझौता ज्ञापन (MoU) पर हस्ताक्षर देखे। इस समझौते का उद्देश्य पूर्वोत्तर की प्राकृतिक संपदा, विशेष रूप से 'लिक्विड गोल्ड' कहे जाने वाले अगरवुड को वैश्विक सुगंध और सौंदर्य प्रसाधन मूल्य श्रृंखलाओं में एकीकृत करना है, जिससे इस क्षेत्र के लगभग 2 लाख अगरवुड किसानों को लाभ होगा।",
+    "points": [
+     "प्रमुख MoU किनके बीच हस्ताक्षर हुआ: ग्लोबल कॉस्मेटिक्स क्लस्टर और INLAMOBI ब्लू वैली क्लस्टर।",
+     "भारत अगरवुड आंकड़े: 140 मिलियन पेड़, जिनमें से 97 प्रतिशत पूर्वोत्तर में केंद्रित हैं।",
+     "लक्ष्य लाभार्थी: लगभग 2 लाख अगरवुड किसान।",
+     "2031 तक अनुमानित भारतीय सौंदर्य प्रसाधन बाजार का आकार: 25 बिलियन USD."
+    ],
+    "static_gk": "उत्तर पूर्व क्षेत्र विकास मंत्रालय (MDoNER) उत्तर पूर्व क्षेत्र में विकास योजनाओं की योजना, निष्पादन और निगरानी से संबंधित मामलों के लिए जिम्मेदार है।",
+    "mcqs": [
+     {
+      "question": "मंत्री सिंधिया द्वारा पूर्वोत्तर के किस प्राकृतिक संसाधन को 'लिक्विड गोल्ड' कहा गया?",
+      "options": [
+       "बांस",
+       "चाय",
+       "अगरवुड",
+       "रबर"
+      ],
+      "explanation": "मंत्री सिंधिया ने अगरवुड को 'लिक्विड गोल्ड' और 'चिप गोल्ड' के रूप में वर्णित किया।"
+     },
+     {
+      "question": "INLAMOBI ब्लू वैली क्लस्टर ने किस अंतरराष्ट्रीय निकाय के साथ रणनीतिक MoU पर हस्ताक्षर किए?",
+      "options": [
+       "ग्लोबल कॉस्मेटिक्स क्लस्टर",
+       "यूरोपीय संघ सुगंध बोर्ड",
+       "अंतर्राष्ट्रीय परफ्यूमरी फेडरेशन",
+       "विश्व कॉस्मेटिक्स एसोसिएशन"
+      ],
+      "explanation": "रणनीतिक MoU ग्लोबल कॉस्मेटिक्स क्लस्टर (GCC) और INLAMOBI ब्लू वैली क्लस्टर के बीच हस्ताक्षर किया गया था।"
      }
     ]
    }
