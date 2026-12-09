@@ -2576,5 +2576,129 @@
 "organisation:True:deendayal antyodaya yojana national rural livelihoods mission": {
 "at": "2026-12-09",
 "facts": []
+},
+"organisation:True:ministry of ports, shipping and waterways": {
+"at": "2026-12-09",
+"facts": []
+},
+"state:True:andaman and nicobar islands": {
+"at": "2026-12-09",
+"facts": [
+{
+"en": "Capital of Andaman and Nicobar Islands: Srivijayapuram",
+"bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ-এর রাজধানী: শ্রীবিজয়পুরম",
+"hi": "अण्डमान और निकोबार द्वीपसमूह की राजधानी: श्री विजयपुरम",
+"mr": "अंदमान आणि निकोबार ची राजधानी: श्री विजयपुरम"
+}
+]
+},
+"place:True:lothal": {
+"at": "2026-12-09",
+"facts": []
+},
+"organisation:True:north eastern council": {
+"at": "2026-12-09",
+"facts": []
+},
+"organisation:True:national agricultural cooperative marketing federation of india ltd.": {
+"at": "2026-12-09",
+"facts": []
+},
+"organisation:True:national cooperative consumers' federation of india ltd.": {
+"at": "2026-12-09",
+"facts": []
+},
+"organisation:True:cabinet committee on economic affairs": {
+"at": "2026-12-09",
+"facts": []
+},
+"state:True:jharkhand": {
+"at": "2026-12-09",
+"facts": [
+{
+"en": "Capital of Jharkhand: Ranchi",
+"bn": "ঝাড়খণ্ড-এর রাজধানী: রাঁচি",
+"hi": "झारखण्ड की राजधानी: राँची",
+"mr": "झारखंड ची राजधानी: रांची"
+}
+]
+},
+"organisation:True:hindustan aeronautics limited": {
+"at": "2026-12-09",
+"facts": [
+{
+"en": "Headquarters of Hindustan Aeronautics Limited: Bengaluru",
+"bn": "হিন্দুস্তান অ্যারোনটিক্স লিমিটেড-এর সদর দপ্তর: বেঙ্গালুরু",
+"hi": "हिन्दुस्तान ऐरोनॉटिक्स लिमिटेड का मुख्यालय: बेंगलुरु",
+"mr": "हिंदुस्तान एरोनॉटिक्स लिमिटेड चे मुख्यालय: बंगळूर"
+},
+{
+"en": "Hindustan Aeronautics Limited was established in 1940",
+"bn": "হিন্দুস্তান অ্যারোনটিক্স লিমিটেড প্রতিষ্ঠিত হয় 1940 সালে",
+"hi": "हिन्दुस्तान ऐरोनॉटिक्स लिमिटेड की स्थापना: 1940",
+"mr": "हिंदुस्तान एरोनॉटिक्स लिमिटेड ची स्थापना: 1940"
+}
+]
+},
+"organisation:True:indian coast guard": {
+"at": "2026-12-09",
+"facts": [
+{
+"en": "Headquarters of Indian Coast Guard: New Delhi",
+"bn": "ভারতীয় উপকূলরক্ষী বাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "भारतीय तटरक्षक का मुख्यालय: नई दिल्ली",
+"mr": "भारतीय तटरक्षक चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Indian Coast Guard was established in 1978",
+"bn": "ভারতীয় উপকূলরক্ষী বাহিনী প্রতিষ্ঠিত হয় 1978 সালে",
+"hi": "भारतीय तटरक्षक की स्थापना: 1978",
+"mr": "भारतीय तटरक्षक ची स्थापना: 1978"
+}
+]
+},
+"country:False:oman": {
+"at": "2026-12-09",
+"facts": [
+{
+"en": "Capital of Oman: Muscat",
+"bn": "ওমান-এর রাজধানী: মাস্কাট",
+"hi": "ओमान की राजधानी: मस्कट",
+"mr": "ओमान ची राजधानी: मस्कत"
+},
+{
+"en": "Currency of Oman: Omani rial",
+"hi": "ओमान की मुद्रा: ओमानी रियाल",
+"mr": "ओमान चे चलन: ओमानी रियाल"
+}
+]
+},
+"organisation:True:birbal sahni institute of palaeosciences": {
+"at": "2026-12-09",
+"facts": []
+},
+"country:False:south africa": {
+"at": "2026-12-09",
+"facts": [
+{
+"en": "Capital of South Africa: Pretoria",
+"bn": "দক্ষিণ আফ্রিকা-এর রাজধানী: প্রিটোরিয়া",
+"hi": "दक्षिण अफ़्रीका की राजधानी: प्रिटोरिया",
+"mr": "दक्षिण आफ्रिका ची राजधानी: प्रिटोरिया"
+},
+{
+"en": "Currency of South Africa: rand",
+"hi": "दक्षिण अफ़्रीका की मुद्रा: दक्षिण अफ्रीकी रेंड",
+"mr": "दक्षिण आफ्रिका चे चलन: दक्षिण आफ्रिकन रँड"
+}
+]
+},
+"organisation:True:protection of plant varieties and farmers' rights authority": {
+"at": "2026-12-09",
+"facts": []
+},
+"organisation:True:icar-central tuber crops research institute": {
+"at": "2026-12-09",
+"facts": []
 }
 }

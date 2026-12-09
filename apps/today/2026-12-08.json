@@ -2,6 +2,80 @@
  "date": "2026-12-08",
  "items": [
   {
+   "id": "2dad24eafdaa",
+   "date": "2026-12-08",
+   "time": "2026-12-09T16:51+05:30",
+   "category": "science",
+   "region": "kerala",
+   "state": "Kerala",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Thiruvananthapuram",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347439",
+   "text": {
+    "title": "Golden Pachi Cassava Variety Receives Central Registration",
+    "one_liner": "The PPV&FRA registered Golden Pachi, a new cassava variety developed by 74-year-old farmer C. Thankappan with ICAR-CTCRI support.",
+    "summary": "The Protection of Plant Varieties and Farmers' Rights Authority (PPV&FRA) registered 'Golden Pachi', a new cassava variety developed by 74-year-old farmer C. Thankappan from Thiruvananthapuram. Developed over 15 years by cross-breeding traditional Ullilchuvala and Manja Noorumuttan varieties with technical support from ICAR-Central Tuber Crops Research Institute (CTCRI), it features deep yellow flesh when cooked, a 10 to 12 month crop duration, and moderate resistance to cassava mosaic disease.",
+    "key_points": [
+     "Registered by the Protection of Plant Varieties and Farmers' Rights Authority.",
+     "Developed by farmer C. Thankappan with scientific assistance from ICAR-CTCRI.",
+     "Cross-bred from traditional cassava varieties Ullilchuvala and Manja Noorumuttan.",
+     "Features high yield, yellow cooked tuber, and moderate resistance to cassava mosaic disease."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which body granted registration to the new cassava variety Golden Pachi?",
+     "options": [
+      "Food Safety and Standards Authority of India",
+      "Protection of Plant Varieties and Farmers' Rights Authority",
+      "Indian Council of Agricultural Research",
+      "National Biodiversity Authority"
+     ],
+     "answer": 1,
+     "explanation": "Golden Pachi received registration from the Protection of Plant Varieties and Farmers' Rights Authority."
+    },
+    {
+     "question": "Which two traditional cassava varieties were cross-bred to develop the Golden Pachi variety?",
+     "options": [
+      "Ullilchuvala and Manja Noorumuttan",
+      "Golden Yellow and Pachi Nooru",
+      "Manja Chuvala and Ullil Noorumuttan",
+      "Sree Visakham and Sree Sahya"
+     ],
+     "answer": 0,
+     "explanation": "Golden Pachi was developed through the cross-breeding of traditional cassava varieties Ullilchuvala and Manja Noorumuttan."
+    }
+   ],
+   "mcq": {
+    "question": "Which body granted registration to the new cassava variety Golden Pachi?",
+    "options": [
+     "Food Safety and Standards Authority of India",
+     "Protection of Plant Varieties and Farmers' Rights Authority",
+     "Indian Council of Agricultural Research",
+     "National Biodiversity Authority"
+    ],
+    "answer": 1,
+    "explanation": "Golden Pachi received registration from the Protection of Plant Varieties and Farmers' Rights Authority."
+   },
+   "gk": [],
+   "importance": 6,
+   "en": {
+    "title": "Golden Pachi Cassava Variety Receives Central Registration",
+    "one_liner": "The PPV&FRA registered Golden Pachi, a new cassava variety developed by 74-year-old farmer C. Thankappan with ICAR-CTCRI support.",
+    "summary": "The Protection of Plant Varieties and Farmers' Rights Authority (PPV&FRA) registered 'Golden Pachi', a new cassava variety developed by 74-year-old farmer C. Thankappan from Thiruvananthapuram. Developed over 15 years by cross-breeding traditional Ullilchuvala and Manja Noorumuttan varieties with technical support from ICAR-Central Tuber Crops Research Institute (CTCRI), it features deep yellow flesh when cooked, a 10 to 12 month crop duration, and moderate resistance to cassava mosaic disease.",
+    "key_points": [
+     "Registered by the Protection of Plant Varieties and Farmers' Rights Authority.",
+     "Developed by farmer C. Thankappan with scientific assistance from ICAR-CTCRI.",
+     "Cross-bred from traditional cassava varieties Ullilchuvala and Manja Noorumuttan.",
+     "Features high yield, yellow cooked tuber, and moderate resistance to cassava mosaic disease."
+    ]
+   }
+  },
+  {
    "id": "9b3b9ecd4a91",
    "date": "2026-12-08",
    "time": "2026-12-09T05:36+05:30",
