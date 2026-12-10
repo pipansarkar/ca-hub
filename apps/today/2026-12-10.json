@@ -2,6 +2,313 @@
  "date": "2026-12-10",
  "items": [
   {
+   "id": "48c24240970b",
+   "date": "2026-12-10",
+   "time": "2026-12-10T22:35+05:30",
+   "category": "banking",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "Bank",
+    "UPSC",
+    "SSC"
+   ],
+   "source_name": "RBI",
+   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+   "text": {
+    "title": "India's Balance of Payments Data for October 2026",
+    "one_liner": "RBI released preliminary balance of payments data showing India's current account deficit stood at US$ 18.9 billion in October 2026.",
+    "summary": "The Reserve Bank of India released preliminary data on India's balance of payments for October 2026. The current account deficit was recorded at US$ 18.9 billion for October 2026 compared to US$ 20.0 billion in October 2025. Merchandise exports reached US$ 50.4 billion and imports stood at US$ 90.0 billion in October 2026. The overall balance showed a deficit of US$ 21.1 billion for the month.",
+    "key_points": [
+     "Current Account (Net) for October 2026 was US$ -18.9 billion.",
+     "Merchandise Exports for October 2026 stood at US$ 50.4 billion.",
+     "Merchandise Imports for October 2026 were US$ 90.0 billion.",
+     "Overall Balance for October 2026 was US$ -21.1 billion."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What was India's Current Account (Net) deficit for October 2026?",
+     "options": [
+      "US$ 18.9 billion",
+      "US$ 20.0 billion",
+      "US$ 39.6 billion",
+      "US$ 50.4 billion"
+     ],
+     "answer": 0,
+     "explanation": "According to RBI data, the Current Account (Net) deficit for October 2026 was US$ 18.9 billion."
+    },
+    {
+     "question": "What was the value of merchandise exports in October 2026?",
+     "options": [
+      "US$ 34.4 billion",
+      "US$ 77.7 billion",
+      "US$ 90.0 billion",
+      "US$ 50.4 billion"
+     ],
+     "answer": 3,
+     "explanation": "Merchandise exports for October 2026 were recorded at US$ 50.4 billion."
+    }
+   ],
+   "mcq": {
+    "question": "What was India's Current Account (Net) deficit for October 2026?",
+    "options": [
+     "US$ 18.9 billion",
+     "US$ 20.0 billion",
+     "US$ 39.6 billion",
+     "US$ 50.4 billion"
+    ],
+    "answer": 0,
+    "explanation": "According to RBI data, the Current Account (Net) deficit for October 2026 was US$ 18.9 billion."
+   },
+   "gk": [
+    "Headquarters of Reserve Bank of India: Mumbai",
+    "Reserve Bank of India was established in 1935"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "India's Balance of Payments Data for October 2026",
+    "one_liner": "RBI released preliminary balance of payments data showing India's current account deficit stood at US$ 18.9 billion in October 2026.",
+    "summary": "The Reserve Bank of India released preliminary data on India's balance of payments for October 2026. The current account deficit was recorded at US$ 18.9 billion for October 2026 compared to US$ 20.0 billion in October 2025. Merchandise exports reached US$ 50.4 billion and imports stood at US$ 90.0 billion in October 2026. The overall balance showed a deficit of US$ 21.1 billion for the month.",
+    "key_points": [
+     "Current Account (Net) for October 2026 was US$ -18.9 billion.",
+     "Merchandise Exports for October 2026 stood at US$ 50.4 billion.",
+     "Merchandise Imports for October 2026 were US$ 90.0 billion.",
+     "Overall Balance for October 2026 was US$ -21.1 billion."
+    ]
+   }
+  },
+  {
+   "id": "995bd336624e",
+   "date": "2026-12-10",
+   "time": "2026-12-10T22:35+05:30",
+   "category": "banking",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "Bank",
+    "UPSC",
+    "SSC"
+   ],
+   "source_name": "RBI",
+   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+   "text": {
+    "title": "RBI Seeks Public Comments on NBFC Acquisition Directions",
+    "one_liner": "RBI invited public comments on draft amendment directions regarding the acquisition of shareholding or control in NBFCs.",
+    "summary": "The Reserve Bank of India has released draft Reserve Bank of India (Non-Banking Financial Companies - Acquisition of Shareholding or Control) Amendment Directions, 2026. The move aims to enhance regulatory clarity, streamline the regulatory framework, and ensure that shareholders of systematically significant NBFCs are fit and proper. Regulated entities and stakeholders can submit feedback until December 31, 2026.",
+    "key_points": [
+     "Draft name: Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026.",
+     "Last date for submitting comments: December 31, 2026.",
+     "Feedback channels include the Connect 2 Regulate section on the RBI website and email."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the deadline for submitting comments on the draft NBFC Amendment Directions, 2026?",
+     "options": [
+      "November 30, 2026",
+      "December 31, 2026",
+      "January 15, 2027",
+      "March 31, 2027"
+     ],
+     "answer": 1,
+     "explanation": "The public comments and feedback can be submitted on or before December 31, 2026."
+    },
+    {
+     "question": "Which sector is governed by the draft Amendment Directions released by RBI regarding shareholding acquisition?",
+     "options": [
+      "Cooperative Banks",
+      "Non-Banking Financial Companies",
+      "Payment Banks",
+      "Regional Rural Banks"
+     ],
+     "answer": 1,
+     "explanation": "The draft directions govern Non-Banking Financial Companies (NBFCs) acquisition of shareholding or control."
+    }
+   ],
+   "mcq": {
+    "question": "What is the deadline for submitting comments on the draft NBFC Amendment Directions, 2026?",
+    "options": [
+     "November 30, 2026",
+     "December 31, 2026",
+     "January 15, 2027",
+     "March 31, 2027"
+    ],
+    "answer": 1,
+    "explanation": "The public comments and feedback can be submitted on or before December 31, 2026."
+   },
+   "gk": [
+    "Headquarters of Reserve Bank of India: Mumbai",
+    "Reserve Bank of India was established in 1935"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "RBI Seeks Public Comments on NBFC Acquisition Directions",
+    "one_liner": "RBI invited public comments on draft amendment directions regarding the acquisition of shareholding or control in NBFCs.",
+    "summary": "The Reserve Bank of India has released draft Reserve Bank of India (Non-Banking Financial Companies - Acquisition of Shareholding or Control) Amendment Directions, 2026. The move aims to enhance regulatory clarity, streamline the regulatory framework, and ensure that shareholders of systematically significant NBFCs are fit and proper. Regulated entities and stakeholders can submit feedback until December 31, 2026.",
+    "key_points": [
+     "Draft name: Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026.",
+     "Last date for submitting comments: December 31, 2026.",
+     "Feedback channels include the Connect 2 Regulate section on the RBI website and email."
+    ]
+   }
+  },
+  {
+   "id": "ea9e6581078f",
+   "date": "2026-12-10",
+   "time": "2026-12-10T22:35+05:30",
+   "category": "banking",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "Bank",
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "RBI",
+   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+   "text": {
+    "title": "RBI Releases Guidance on Responsible Adoption of AI in Finance",
+    "one_liner": "RBI issued a principle-based guidance framework for the responsible adoption of artificial intelligence in the Indian financial sector.",
+    "summary": "The Reserve Bank of India released the 'Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026'. Based on the FREE-AI committee report submitted on August 13, 2025, this principle-based framework guides entities on institutional AI strategy, innovation, lifecycle management, customer protection, security, and independent oversight across the financial AI value chain in India.",
+    "key_points": [
+     "FREE-AI committee was set up by RBI on December 26, 2024.",
+     "Committee submitted its report on August 13, 2025.",
+     "Guidance covers institutional AI strategy, lifecycle management, and customer protection.",
+     "Stakeholders can share ongoing feedback at cgmfintech@rbi.org.in."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "When did the FREE-AI committee in the financial sector submit its report to the RBI?",
+     "options": [
+      "December 26, 2024",
+      "August 13, 2025",
+      "October 2026",
+      "December 31, 2026"
+     ],
+     "answer": 1,
+     "explanation": "The committee submitted its report on August 13, 2025, following its setup on December 26, 2024."
+    },
+    {
+     "question": "What is the email address provided by RBI for stakeholders to share feedback on AI-related suggestions?",
+     "options": [
+      "feedback@rbi.org.in",
+      "ai-support@rbi.org.in",
+      "cgmfintech@rbi.org.in",
+      "rbi-ai@rbi.org.in"
+     ],
+     "answer": 2,
+     "explanation": "Stakeholders can share feedback at cgmfintech@rbi.org.in with the subject line 'AI-related suggestions'."
+    }
+   ],
+   "mcq": {
+    "question": "When did the FREE-AI committee in the financial sector submit its report to the RBI?",
+    "options": [
+     "December 26, 2024",
+     "August 13, 2025",
+     "October 2026",
+     "December 31, 2026"
+    ],
+    "answer": 1,
+    "explanation": "The committee submitted its report on August 13, 2025, following its setup on December 26, 2024."
+   },
+   "gk": [
+    "Headquarters of Reserve Bank of India: Mumbai",
+    "Reserve Bank of India was established in 1935"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "RBI Releases Guidance on Responsible Adoption of AI in Finance",
+    "one_liner": "RBI issued a principle-based guidance framework for the responsible adoption of artificial intelligence in the Indian financial sector.",
+    "summary": "The Reserve Bank of India released the 'Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026'. Based on the FREE-AI committee report submitted on August 13, 2025, this principle-based framework guides entities on institutional AI strategy, innovation, lifecycle management, customer protection, security, and independent oversight across the financial AI value chain in India.",
+    "key_points": [
+     "FREE-AI committee was set up by RBI on December 26, 2024.",
+     "Committee submitted its report on August 13, 2025.",
+     "Guidance covers institutional AI strategy, lifecycle management, and customer protection.",
+     "Stakeholders can share ongoing feedback at cgmfintech@rbi.org.in."
+    ]
+   }
+  },
+  {
+   "id": "4bdc0792d628",
+   "date": "2026-12-10",
+   "time": "2026-12-10T22:35+05:30",
+   "category": "national",
+   "region": "assam",
+   "state": "Assam",
+   "tags": [
+    "State PSC",
+    "WBCS",
+    "SSC",
+    "Railways"
+   ],
+   "source_name": "PIB Guwahati",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348020",
+   "text": {
+    "title": "Rubber Board Confers mRube National Awards 2026 in Guwahati",
+    "one_liner": "Assam Finance Minister Jayanta Malla Baruah distributed the mRube National Awards 2026 for excellence in natural rubber electronic trading.",
+    "summary": "The Rubber Board organized the mRube National Awards 2026 in Guwahati to honor top performers on its electronic trading platform for natural rubber. Assam Finance Minister Jayanta Malla Baruah attended as Chief Guest and distributed awards across multiple categories including tyre, non-tyre, dealer, and co-operative sectors. Launched in June 2022, the mRube platform has crossed cumulative trade exceeding Rs. 1,150 crore across approximately 65,000 metric tonnes.",
+    "key_points": [
+     "Event venue: Guwahati, Assam.",
+     "Chief Guest: Shri Jayanta Malla Baruah, Finance Minister of Assam.",
+     "mRube platform launch date: June 2022.",
+     "Cumulative trade achieved: around 65,000 metric tonnes worth over Rs. 1,150 crore."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "In which city were the mRube National Awards 2026 conferred by the Rubber Board?",
+     "options": [
+      "Guwahati",
+      "Agartala",
+      "Kochi",
+      "Kolkata"
+     ],
+     "answer": 0,
+     "explanation": "The mRube National Awards 2026 were organized and conferred in Guwahati, Assam."
+    },
+    {
+     "question": "When was the mRube electronic trading platform launched by the Rubber Board?",
+     "options": [
+      "June 2022",
+      "August 2024",
+      "December 2025",
+      "October 2026"
+     ],
+     "answer": 0,
+     "explanation": "The mRube platform was launched by the Rubber Board in June 2022."
+    }
+   ],
+   "mcq": {
+    "question": "In which city were the mRube National Awards 2026 conferred by the Rubber Board?",
+    "options": [
+     "Guwahati",
+     "Agartala",
+     "Kochi",
+     "Kolkata"
+    ],
+    "answer": 0,
+    "explanation": "The mRube National Awards 2026 were organized and conferred in Guwahati, Assam."
+   },
+   "gk": [
+    "Capital of Assam: Dispur"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Rubber Board Confers mRube National Awards 2026 in Guwahati",
+    "one_liner": "Assam Finance Minister Jayanta Malla Baruah distributed the mRube National Awards 2026 for excellence in natural rubber electronic trading.",
+    "summary": "The Rubber Board organized the mRube National Awards 2026 in Guwahati to honor top performers on its electronic trading platform for natural rubber. Assam Finance Minister Jayanta Malla Baruah attended as Chief Guest and distributed awards across multiple categories including tyre, non-tyre, dealer, and co-operative sectors. Launched in June 2022, the mRube platform has crossed cumulative trade exceeding Rs. 1,150 crore across approximately 65,000 metric tonnes.",
+    "key_points": [
+     "Event venue: Guwahati, Assam.",
+     "Chief Guest: Shri Jayanta Malla Baruah, Finance Minister of Assam.",
+     "mRube platform launch date: June 2022.",
+     "Cumulative trade achieved: around 65,000 metric tonnes worth over Rs. 1,150 crore."
+    ]
+   }
+  },
+  {
    "id": "51320ddf4a95",
    "date": "2026-12-10",
    "time": "2026-12-10T21:46+05:30",
