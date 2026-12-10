@@ -18,9 +18,13 @@ on:
       item:
         description: "for retract: item id or source URL"
         default: ""
+      chain:
+        description: "internal: how many follow-up runs in a row (stops at 4)"
+        default: "0"
 
 permissions:
   contents: write
+  actions: write   # to start a follow-up run when the AI was busy
 
 concurrency:
   group: ca-hub
@@ -54,6 +58,7 @@ jobs:
           COLLECT_DAYS: ${{ inputs.days }}
 
       - name: Generate and publish
+        id: gen
         if: inputs.task == 'generate' || (github.event_name == 'schedule' && github.event.schedule != '0 22 * * 6')
         run: python hub/generate.py
         env:
@@ -85,3 +90,9 @@ jobs:
           # another run may have pushed meanwhile: keep this run's newer store/apps on conflicts
           for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
           exit 1
+
+      - name: Follow-up run if the AI was busy
+        if: steps.gen.outputs.retry == 'true' && fromJSON(inputs.chain || '0') < 4
+        run: gh workflow run hub.yml -R "$GITHUB_REPOSITORY" -f task=generate -f chain=$(( ${{ inputs.chain || '0' }} + 1 ))
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -318,6 +318,9 @@ def main() -> None:
     except RuntimeError as exc:  # models busy (503) etc.: keep what's done, retry the rest next run
         finished = False
         log(f"[busy] AI unavailable, the rest waits for the next run ({str(exc)[:200]})")
+        if os.environ.get("GITHUB_OUTPUT"):  # the workflow starts a follow-up run
+            with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                f.write("retry=true\n")
     finally:
         save(POOL, pool)
         if finished:
