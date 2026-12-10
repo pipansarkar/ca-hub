@@ -2829,5 +2829,85 @@
 "mr": "भारत हेवी इलेक्ट्रिकल्स लिमिटेड ची स्थापना: 1964"
 }
 ]
+},
+"organisation:True:world ayurveda foundation": {
+"at": "2026-12-10",
+"facts": []
+},
+"organisation:True:who global centre for traditional medicine": {
+"at": "2026-12-10",
+"facts": []
+},
+"organisation:True:department of atomic energy": {
+"at": "2026-12-10",
+"facts": [
+{
+"en": "Headquarters of Department of Atomic Energy: Mumbai",
+"bn": "পরমাণু শক্তি বিভাগ (ভারত)-এর সদর দপ্তর: মুম্বই",
+"hi": "परमाणु ऊर्जा विभाग (भारत) का मुख्यालय: मुम्बई"
+},
+{
+"en": "Department of Atomic Energy was established in 1954",
+"bn": "পরমাণু শক্তি বিভাগ (ভারত) প্রতিষ্ঠিত হয় 1954 সালে",
+"hi": "परमाणु ऊर्जा विभाग (भारत) की स्थापना: 1954"
+}
+]
+},
+"organisation:True:bharatiya nabhikiya vidyut nigam limited": {
+"at": "2026-12-10",
+"facts": [
+{
+"en": "Headquarters of Bhavini: Egmore"
+},
+{
+"en": "Bhavini was established in 2004",
+"hi": "भारतीय नाभिकीय विद्युत निगम लिमिटेड की स्थापना: 2004"
+}
+]
+},
+"organisation:True:nuclear power corporation of india limited": {
+"at": "2026-12-10",
+"facts": []
+},
+"organisation:True:bhabha atomic research centre": {
+"at": "2026-12-10",
+"facts": [
+{
+"en": "Headquarters of Bhabha Atomic Research Centre: Trombay",
+"bn": "ভাভা পরমাণু অনুসন্ধান কেন্দ্র-এর সদর দপ্তর: ট্রম্বে",
+"hi": "भाभा परमाणु अनुसंधान केन्द्र का मुख्यालय: ट्राम्‍बे",
+"mr": "भाभा अणुसंशोधन केंद्र चे मुख्यालय: ट्रॉम्बे"
+},
+{
+"en": "Bhabha Atomic Research Centre was established in 1954",
+"bn": "ভাভা পরমাণু অনুসন্ধান কেন্দ্র প্রতিষ্ঠিত হয় 1954 সালে",
+"hi": "भाभा परमाणु अनुसंधान केन्द्र की स्थापना: 1954",
+"mr": "भाभा अणुसंशोधन केंद्र ची स्थापना: 1954"
+}
+]
+},
+"place:True:jaipur": {
+"at": "2026-12-10",
+"facts": []
+},
+"organisation:True:national mineral exploration and development trust": {
+"at": "2026-12-10",
+"facts": []
+},
+"organisation:True:central railway": {
+"at": "2026-12-10",
+"facts": []
+},
+"organisation:True:indian institute of astrophysics": {
+"at": "2026-12-10",
+"facts": []
+},
+"organisation:True:yashwantrao chavan academy of development administration": {
+"at": "2026-12-10",
+"facts": []
+},
+"organisation:True:sufi islamic board": {
+"at": "2026-12-10",
+"facts": []
 }
 }

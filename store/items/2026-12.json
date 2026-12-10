@@ -1,5 +1,1973 @@
 [
  {
+  "id": "42e45482b204",
+  "date": "2026-12-10",
+  "time": "2026-12-10T20:49+05:30",
+  "region": "national",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347877",
+  "answers": [
+   0,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "11th World Ayurveda Congress Inaugurated in Bhubaneswar, Odisha",
+    "one_liner": "The 11th World Ayurveda Congress and National Arogya Expo began in Bhubaneswar with the theme ‘Integrative Ayurveda for Global Health’.",
+    "summary": "The 11th World Ayurveda Congress (WAC) and National Arogya Expo were inaugurated at Janata Maidan, Bhubaneswar, Odisha. Organised under the theme ‘Integrative Ayurveda for Global Health’ by the World Ayurveda Foundation with support from the Ministry of Ayush and the Odisha Government, the four-day event brings together over 6,000 delegates from more than 45 countries. The Ayush sector is projected to grow to USD 200–230 billion by 2030 as per the Ayush Vision 2030 report.",
+    "points": [
+     "11th World Ayurveda Congress & National Arogya Expo held at Janata Maidan, Bhubaneswar, Odisha.",
+     "Theme for the event: ‘Integrative Ayurveda for Global Health’, running from December 10 to 13.",
+     "Brings together over 6,000 delegates from more than 45 countries and over 150 speakers.",
+     "Ayush sector targeted to reach USD 200–230 billion by 2030 according to the Ayush Vision 2030 report."
+    ],
+    "static_gk": "The WHO Global Centre for Traditional Medicine (GCTM) is located in Jamnagar, Gujarat.",
+    "mcqs": [
+     {
+      "question": "What was the theme of the 11th World Ayurveda Congress held in Bhubaneswar?",
+      "options": [
+       "Integrative Ayurveda for Global Health",
+       "Ayurveda for One Health",
+       "Global Ayurveda and Modern Medicine",
+       "Ayurveda for Holistic Wellness"
+      ],
+      "explanation": "The 11th World Ayurveda Congress was organised under the theme ‘Integrative Ayurveda for Global Health’."
+     },
+     {
+      "question": "According to the Ayush Vision 2030 report cited at the 11th World Ayurveda Congress, the Ayush sector has the potential to reach what value by 2030?",
+      "options": [
+       "USD 100–120 billion",
+       "USD 150–180 billion",
+       "USD 200–230 billion",
+       "USD 300–350 billion"
+      ],
+      "explanation": "According to the Ayush Vision 2030 report, the Ayush sector has the potential to reach USD 200–230 billion by 2030."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ওড়িশার ভুবনেশ্বরে একাদশ বিশ্ব আয়ুর্বেদ কংগ্রেসের উদ্বোধন",
+    "one_liner": "‘সমগ্র স্বাস্থ্য ও কল্যাণের জন্য সংহত আয়ুর্বেদ’ (Integrative Ayurveda for Global Health) এই প্রতিপাদ্য নিয়ে ভুবনেশ্বরে একাদশ বিশ্ব আয়ুর্বেদ কংগ্রেস এবং জাতীয় আরোগ্য প্রদর্শনী শুরু হয়েছে।",
+    "summary": "ওড়িশার ভুবনেশ্বরের জনতা ময়দানে একাদশ বিশ্ব আয়ুর্বেদ কংগ্রেস (WAC) এবং জাতীয় আরোগ্য প্রদর্শনী উদ্বোধন করা হয়। বিশ্ব আয়ুর্বেদ ফাউন্ডেশনের উদ্যোগে এবং আয়ুষ মন্ত্রক (Ministry of Ayush) ও ওড়িশা সরকারের সহযোগিতায় ‘সমগ্র স্বাস্থ্য ও কল্যাণের জন্য সংহত আয়ুর্বেদ’ (Integrative Ayurveda for Global Health) প্রতিপাদ্যের অধীনে আয়োজিত এই চার দিনের অনুষ্ঠানে ৪৫টিরও বেশি দেশের ৬,০০০-এর বেশি প্রতিনিধি একত্রিত হয়েছেন। আয়ুষ দর্শন ২০৩০ (Ayush Vision 2030) প্রতিবেদন অনুসারে, ২০৩০ সালের মধ্যে আয়ুষ খাত ২০০ থেকে ২৩০ বিলিয়ন মার্কিন ডলারে উন্নীত হবে বলে অনুমান করা হচ্ছে।",
+    "points": [
+     "ওড়িশার ভুবনেশ্বরের জনতা ময়দানে একাদশ বিশ্ব আয়ুর্বেদ কংগ্রেস এবং জাতীয় আরোগ্য প্রদর্শনী অনুষ্ঠিত হয়েছে।",
+     "অনুষ্ঠানের প্রতিপাদ্য: ‘সমগ্র স্বাস্থ্য ও কল্যাণের জন্য সংহত আয়ুর্বেদ’ (Integrative Ayurveda for Global Health), যা ১০ থেকে ১৩ ডিসেম্বর পর্যন্ত চলে।",
+     "৪৫টিরও বেশি দেশ থেকে ৬,০০০-এর বেশি প্রতিনিধি এবং ১৫০টির বেশি বক্তা একত্রিত হয়েছেন।",
+     "আয়ুষ দর্শন ২০৩০ (Ayush Vision 2030) প্রতিবেদন অনুযায়ী, আয়ুষ খাতকে ২০৩০ সালের মধ্যে ২০০ থেকে ২৩০ বিলিয়ন মার্কিন ডলারে পৌঁছানোর লক্ষ্যমাত্রা রাখা হয়েছে।"
+    ],
+    "static_gk": "হু (WHO) ঐতিহ্যবাহী ওষুধের বৈশ্বিক কেন্দ্র (GCTM) গুজরাটের জামনগরে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "ভুবনেশ্বরে অনুষ্ঠিত একাদশ বিশ্ব আয়ুর্বেদ কংগ্রেসের প্রতিপাদ্য কী ছিল?",
+      "options": [
+       "সমগ্র স্বাস্থ্য ও কল্যাণের জন্য সংহত আয়ুর্বেদ (Integrative Ayurveda for Global Health)",
+       "এক স্বাস্থ্য ও কল্যাণের জন্য আয়ুর্বেদ (Ayurveda for One Health)",
+       "বৈশ্বিক আয়ুর্বেদ এবং আধুনিক চিকিৎসা (Global Ayurveda and Modern Medicine)",
+       "সমগ্র কল্যাণের জন্য আয়ুর্বেদ (Ayurveda for Holistic Wellness)"
+      ],
+      "explanation": "একাদশ বিশ্ব আয়ুর্বেদ কংগ্রেস ‘সমগ্র স্বাস্থ্য ও কল্যাণের জন্য সংহত আয়ুর্বেদ’ (Integrative Ayurveda for Global Health) প্রতিপাদ্যের অধীনে আয়োজিত হয়েছিল।"
+     },
+     {
+      "question": "একাদশ বিশ্ব আয়ুর্বেদ কংগ্রেসে উদ্ধৃত আয়ুষ দর্শন ২০৩০ (Ayush Vision 2030) প্রতিবেদন অনুসারে, আয়ুষ খাত ২০৩০ সালের মধ্যে কোন মানে পৌঁছানোর সম্ভাবনা রাখে?",
+      "options": [
+       "১০০ থেকে ১২০ বিলিয়ন মার্কিন ডলার",
+       "১৫০ থেকে ১৮০ বিলিয়ন মার্কিন ডলার",
+       "২০০ থেকে ২৩০ বিলিয়ন মার্কিন ডলার",
+       "৩০০ থেকে ৩৫০ বিলিয়ন মার্কিন ডলার"
+      ],
+      "explanation": "আয়ুষ দর্শন ২০৩০ (Ayush Vision 2030) প্রতিবেদন অনুযায়ী, আয়ুষ খাতের ২০৩০ সালের মধ্যে ২০০ থেকে ২৩০ বিলিয়ন মার্কিন ডলারে পৌঁছানোর সম্ভাবনা রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भुवनेश्वर, ओडिशा में 11वें विश्व आयुर्वेद कांग्रेस का उद्घाटन",
+    "one_liner": "11वीं विश्व आयुर्वेद कांग्रेस और राष्ट्रीय आरोग्य एक्सपो की शुरुआत भुवनेश्वर में 'वैश्विक स्वास्थ्य के लिए एकीकृत आयुर्वेद' (Integrative Ayurveda for Global Health) विषय के साथ हुई।",
+    "summary": "जनता मैदान, भुवनेश्वर, ओडिशा में 11वीं विश्व आयुर्वेद कांग्रेस (WAC) और राष्ट्रीय आरोग्य एक्सपो का उद्घाटन किया गया। आयुष मंत्रालय (Ministry of Ayush) और ओडिशा सरकार के समर्थन से विश्व आयुर्वेद फाउंडेशन द्वारा 'वैश्विक स्वास्थ्य के लिए एकीकृत आयुर्वेद' (Integrative Ayurveda for Global Health) विषय के तहत आयोजित इस चार दिवसीय कार्यक्रम में 45 से अधिक देशों के 6,000 से अधिक प्रतिनिधि एक साथ आए हैं। आयुष विजन 2030 रिपोर्ट के अनुसार, आयुष क्षेत्र के 2030 तक 200 से 230 अरब अमेरिकी डॉलर तक बढ़ने का अनुमान है।",
+    "points": [
+     "11वीं विश्व आयुर्वेद कांग्रेस और राष्ट्रीय आरोग्य एक्सपो जनता मैदान, भुवनेश्वर, ओडिशा में आयोजित किया गया।",
+     "कार्यक्रम का विषय: 'वैश्विक स्वास्थ्य के लिए एकीकृत आयुर्वेद' (Integrative Ayurveda for Global Health), जो 10 से 13 दिसंबर तक चला।",
+     "इसमें 45 से अधिक देशों के 6,000 से अधिक प्रतिनिधि और 150 से अधिक वक्ता शामिल हुए।",
+     "आयुष विजन 2030 रिपोर्ट के अनुसार आयुष क्षेत्र को 2030 तक 200 से 230 अरब अमेरिकी डॉलर तक पहुंचाने का लक्ष्य है।"
+    ],
+    "static_gk": "WHO ग्लोबल सेंटर फॉर ट्रेडिशनल मेडिसिन (GCTM) जामनगर, गुजरात में स्थित है।",
+    "mcqs": [
+     {
+      "question": "भुवनेश्वर में आयोजित 11वीं विश्व आयुर्वेद कांग्रेस का विषय क्या था?",
+      "options": [
+       "वैश्विक स्वास्थ्य के लिए एकीकृत आयुर्वेद (Integrative Ayurveda for Global Health)",
+       "एक स्वास्थ्य के लिए आयुर्वेद (Ayurveda for One Health)",
+       "वैश्विक आयुर्वेद और आधुनिक चिकित्सा (Global Ayurveda and Modern Medicine)",
+       "समग्र कल्याण के लिए आयुर्वेद (Ayurveda for Holistic Wellness)"
+      ],
+      "explanation": "11वीं विश्व आयुर्वेद कांग्रेस का आयोजन 'वैश्विक स्वास्थ्य के लिए एकीकृत आयुर्वेद' (Integrative Ayurveda for Global Health) विषय के तहत किया गया था।"
+     },
+     {
+      "question": "11वीं विश्व आयुर्वेद कांग्रेस में उद्धृत आयुष विजन 2030 रिपोर्ट के अनुसार, आयुष क्षेत्र 2030 तक किस मूल्य तक पहुँचने की क्षमता रखता है?",
+      "options": [
+       "100 से 120 अरब अमेरिकी डॉलर",
+       "150 से 180 अरब अमेरिकी डॉलर",
+       "200 से 230 अरब अमेरिकी डॉलर",
+       "300 से 350 अरब अमेरिकी डॉलर"
+      ],
+      "explanation": "आयुष विजन 2030 रिपोर्ट के अनुसार, आयुष क्षेत्र में 2030 तक 200 से 230 अरब अमेरिकी डॉलर तक पहुँचने की क्षमता है।"
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Ayush",
+    "short": "AYUSH",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "World Ayurveda Foundation",
+    "short": "WAF",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "WHO Global Centre for Traditional Medicine",
+    "short": "GCTM",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "ef49e3ef84fc",
+  "date": "2026-12-10",
+  "time": "2026-12-10T20:49+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347810",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Department of Atomic Energy Releases Year-End Review 2026",
+    "one_liner": "DAE highlighted major milestones in 2026, including PFBR criticality, RAPP-8 criticality, TAPS life extension, and the SHANTI Act 2025.",
+    "summary": "The Department of Atomic Energy (DAE) released its Year-End Review for 2026, highlighting critical milestones in India's nuclear power programme. Key achievements include the 500 MWe Prototype Fast Breeder Reactor (PFBR) at Kalpakkam attaining First Criticality on April 6, 2026, marking India’s entry into Stage 2. Additionally, RAPP-8 achieved First Criticality on November 30, 2026, TAPS Units 1 & 2 secured 10-year life extensions, and the landmark SHANTI Act 2025 received Presidential assent.",
+    "points": [
+     "500 MWe PFBR at Kalpakkam achieved First Criticality on 6 April 2026, marking entry into Stage 2 of India's nuclear power programme.",
+     "RAPP Unit 8 (700 MWe PHWR) achieved First Criticality on 30 November 2026 at Rawatbhata.",
+     "Tarapur Atomic Power Station (TAPS) Units 1 & 2 secured 10-year life extensions following safety upgradations.",
+     "India signed an Administrative Arrangement for civil nuclear cooperation with Australia on 9 July 2026."
+    ],
+    "static_gk": "Bharatiya Nabhikiya Vidyut Nigam Limited (BHAVINI) is headquartered in Kalpakkam, Tamil Nadu.",
+    "mcqs": [
+     {
+      "question": "On which date did the 500 MWe Prototype Fast Breeder Reactor (PFBR) at Kalpakkam attain First Criticality, marking India's entry into Stage 2 of its nuclear power programme?",
+      "options": [
+       "6 April 2026",
+       "30 November 2026",
+       "9 July 2026",
+       "26 September 2026"
+      ],
+      "explanation": "The 500 MWe Prototype Fast Breeder Reactor (PFBR) at Kalpakkam attained First Criticality on 6 April 2026."
+     },
+     {
+      "question": "Which nuclear power station units, recognized as the world's oldest operating commercial nuclear reactors, secured a 10-year life extension in 2026?",
+      "options": [
+       "RAPP Units 1 & 2",
+       "TAPS Units 1 & 2",
+       "Kudankulam Units 1 & 2",
+       "Kakrapar Units 1 & 2"
+      ],
+      "explanation": "Tarapur Atomic Power Station (TAPS) Units 1 & 2 secured 10-year life extensions after major safety and refurbishment programmes."
+     }
+    ]
+   },
+   "bn": {
+    "title": "পারমাণবিক শক্তি বিভাগ ২০২৬ সালের বছর শেষের পর্যালোচনা প্রকাশ করল",
+    "one_liner": "পারমাণবিক শক্তি বিভাগ (DAE) ২০২৬ সালের প্রধান মাইলফলকগুলি তুলে ধরেছে, যার মধ্যে রয়েছে PFBR ক্রিটিক্যালিটি, RAPP-8 ক্রিটিক্যালিটি, TAPS-এর আয়ুষ্কাল বৃদ্ধি এবং শান্তি আইন ২০২৫ (SHANTI Act 2025)।",
+    "summary": "পারমাণবিক শক্তি বিভাগ (DAE) ভারতের পারমাণবিক বিদ্যুৎ কর্মসূচির গুরুত্বপূর্ণ মাইলফলকগুলি তুলে ধরে ২০২৬ সালের বছর শেষের পর্যালোচনা প্রকাশ করেছে। প্রধান অর্জনগুলির মধ্যে রয়েছে কালপক্কমে ৫০০ মেগাওয়াট প্রোটোটাইপ ফাস্ট ব্রিডার রিঅ্যাক্টর (PFBR) ৬ এপ্রিল ২০২৬ তারিখে প্রথম ক্রিটিক্যালিটি অর্জন করে, যা ভারতের ২য় পর্যায়ে প্রবেশকে চিহ্নিত করে। উপরন্তু, RAPP-8 ৩০ নভেম্বর ২০২৬ তারিখে প্রথম ক্রিটিক্যালিটি অর্জন করে, TAPS ইউনিট ১ ও ২ এর জন্য ১০ বছরের মেয়াদ বৃদ্ধি নিশ্চিত করা হয় এবং যুগান্তকারী শান্তি আইন ২০২৫ (SHANTI Act 2025) রাষ্ট্রপতির সম্মতি লাভ করে।",
+    "points": [
+     "কালপক্কমে ৫০০ মেগাওয়াট PFBR ৬ এপ্রিল ২০২৬ তারিখে প্রথম ক্রিটিক্যালিটি অর্জন করে, যা ভারতের পারমাণবিক বিদ্যুৎ কর্মসূচির ২য় পর্যায়ে প্রবেশকে চিহ্নিত করে।",
+     "রাউতভাথায় RAPP ইউনিট ৮ (৭০০ মেগাওয়াট PHWR) ৩০ নভেম্বর ২০২৬ তারিখে প্রথম ক্রিটিক্যালিটি অর্জন করে।",
+     "নিরাপত্তা আধুনিকীকরণের পর তারাপুর পারমাণবিক বিদ্যুৎ স্টেশন (TAPS) ইউনিট ১ ও ২-এর ১০ বছরের মেয়াদ বৃদ্ধি নিশ্চিত করা হয়।",
+     "ভারত ৯ জুলাই ২০২৬ তারিখে অস্ট্রেলিয়ার সাথে অসামরিক পারমাণবিক সহযোগিতার জন্য একটি প্রশাসনিক ব্যবস্থা স্বাক্ষর করে।"
+    ],
+    "static_gk": "ভারতীয় নবীয়কীয় বিদ্যুৎ নিগম লিমিটেড (BHAVINI)-এর সদর দফতর তামিলনাড়ুর কালপক্কমে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কালপক্কমের ৫০০ মেগাওয়াট প্রোটোটাইপ ফাস্ট ব্রিডার রিঅ্যাক্টর (PFBR) কত তারিখে প্রথম ক্রিটিক্যালিটি অর্জন করে, যা ভারতের পারমাণবিক বিদ্যুৎ কর্মসূচির ২য় পর্যায়ে প্রবেশকে চিহ্নিত করে?",
+      "options": [
+       "৬ এপ্রিল ২০২৬",
+       "৩০ নভেম্বর ২০২৬",
+       "৯ জুলাই ২০২৬",
+       "২৬ সেপ্টেম্বর ২০২৬"
+      ],
+      "explanation": "কালপক্কমের ৫০০ মেগাওয়াট প্রোটোটাইপ ফাস্ট ব্রিডার রিঅ্যাক্টর (PFBR) ৬ এপ্রিল ২০২৬ তারিখে প্রথম ক্রিটিক্যালিটি অর্জন করে।"
+     },
+     {
+      "question": "বিশ্বের সবচেয়ে পুরানো চলমান বাণিজ্যিক পারমাণবিক চুল্লি হিসাবে স্বীকৃত কোন পারমাণবিক বিদ্যুৎ স্টেশন ইউনিটগুলি ২০২৬ সালে ১০ বছরের মেয়াদ বৃদ্ধি অর্জন করেছে?",
+      "options": [
+       "RAPP ইউনিট ১ ও ২",
+       "TAPS ইউনিট ১ ও ২",
+       "কুদানকুলাম ইউনিট ১ ও ২",
+       "কাকড়াপাড় ইউনিট ১ ও ২"
+      ],
+      "explanation": "প্রধান নিরাপত্তা এবং সংস্কার কর্মসূচির পরে তারাপুর পারমাণবিক বিদ্যুৎ স্টেশন (TAPS) ইউনিট ১ ও ২-এর ১০ বছরের মেয়াদ বৃদ্ধি নিশ্চিত করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "परमाणु ऊर्जा विभाग ने वर्ष-अंत समीक्षा 2026 जारी की",
+    "one_liner": "DAE ने 2026 की प्रमुख उपलब्धियों पर प्रकाश डाला, जिसमें PFBR क्रिटिकलता, RAPP-8 क्रिटिकलता, TAPS जीवन विस्तार और SHANTI अधिनियम 2025 शामिल हैं।",
+    "summary": "परमाणु ऊर्जा विभाग (DAE) ने भारत के परमाणु ऊर्जा कार्यक्रम में महत्वपूर्ण मील के पत्थरों को उजागर करते हुए वर्ष 2026 के लिए अपनी वर्ष-अंत समीक्षा जारी की। प्रमुख उपलब्धियों में कल्पक्कम में 500 मेगावाट ई प्रोटोटाइप फास्ट ब्रीडर रिएक्टर (PFBR) द्वारा 6 अप्रैल 2026 को पहली क्रिटिकलता (First Criticality) प्राप्त करना शामिल है, जो भारत के चरण 2 में प्रवेश का प्रतीक है। इसके अतिरिक्त, RAPP-8 ने 30 नवंबर 2026 को पहली क्रिटिकलता हासिल की, TAPS यूनिट 1 और 2 को 10 साल का जीवन विस्तार मिला, और ऐतिहासिक SHANTI अधिनियम 2025 को राष्ट्रपति की स्वीकृति प्राप्त हुई।",
+    "points": [
+     "कल्पक्कम में 500 मेगावाट ई PFBR ने 6 अप्रैल 2026 को पहली क्रिटिकलता प्राप्त की, जो भारत के परमाणु ऊर्जा कार्यक्रम के चरण 2 में प्रवेश का प्रतीक है।",
+     "रावतभाटा में RAPP यूनिट 8 (700 मेगावाट ई PHWR) ने 30 नवंबर 2026 को पहली क्रिटिकलता प्राप्त की।",
+     "सुरक्षा उन्नयन के बाद तारापुर परमाणु ऊर्जा संयंत्र (TAPS) यूनिट 1 और 2 को 10 साल का जीवन विस्तार मिला।",
+     "भारत ने 9 जुलाई 2026 को ऑस्ट्रेलिया के साथ नागरिक परमाणु सहयोग के लिए एक प्रशासनिक व्यवस्था पर हस्ताक्षर किए।"
+    ],
+    "static_gk": "भारतीय नाभिकीय विद्युत निगम लिमिटेड (BHAVINI) का मुख्यालय कल्पक्कम, तमिलनाडु में है।",
+    "mcqs": [
+     {
+      "question": "कल्पक्कम में 500 मेगावाट ई प्रोटोटाइप फास्ट ब्रीडर रिएक्टर (PFBR) ने किस तारीख को पहली क्रिटिकलता प्राप्त की, जो भारत के परमाणु ऊर्जा कार्यक्रम के चरण 2 में प्रवेश का प्रतीक है?",
+      "options": [
+       "6 अप्रैल 2026",
+       "30 नवंबर 2026",
+       "9 जुलाई 2026",
+       "26 सितंबर 2026"
+      ],
+      "explanation": "कल्पक्कम में 500 मेगावाट ई प्रोटोटाइप फास्ट ब्रीडर रिएक्टर (PFBR) ने 6 अप्रैल 2026 को पहली क्रिटिकलता प्राप्त की।"
+     },
+     {
+      "question": "दुनिया के सबसे पुराने चालू वाणिज्यिक परमाणु रिएक्टरों के रूप में मान्यता प्राप्त किस परमाणु ऊर्जा संयंत्र की इकाइयों को 2026 में 10 साल का जीवन विस्तार मिला?",
+      "options": [
+       "RAPP यूनिट 1 और 2",
+       "TAPS यूनिट 1 और 2",
+       "कुडनकुलम यूनिट 1 और 2",
+       "काकड़ापार यूनिट 1 और 2"
+      ],
+      "explanation": "प्रमुख सुरक्षा और सुधार कार्यक्रमों के बाद तारापुर परमाणु ऊर्जा संयंत्र (TAPS) यूनिट 1 और 2 को 10 साल का जीवन विस्तार मिला।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "अणुऊर्जा विभागाने २०२६ चा वर्षअखेरचा आढावा प्रसिद्ध केला",
+    "one_liner": "अणुऊर्जा विभागाने (DAE) PFBR प्रथम क्रिटिकलिटि, RAPP-8 प्रथम क्रिटिकलिटि, TAPS आयुष्य वाढवणे आणि SHANTI कायदा २०२५ सह २०२६ मधील प्रमुख मैलाचे दगड अधोरेखित केले.",
+    "summary": "अणुऊर्जा विभागाने (DAE) भारताच्या अणुऊर्जा कार्यक्रमातील महत्त्वपूर्ण मैलाचे दगड अधोरेखित करून २०२६ चा वर्षअखेरचा आढावा (Year-End Review) प्रसिद्ध केला. प्रमुख उपलब्धींमध्ये ६ एप्रिल २०२६ रोजी कलपक्कम येथे ५०० मेगावॅट इलेक्ट्रीकचा प्रोटोटाइप फास्ट ब्रीडर रिॲक्टर (PFBR) प्रथम क्रिटिकलिटि पर्यंत पोहोचणे समाविष्ट आहे, ज्याने भारताच्या टप्पा २ मधील प्रवेशाची नोंद केली. याशिवाय, RAPP-8 ने ३० नोव्हेंबर २०२६ रोजी प्रथम क्रिटिकलिटि गाठली, TAPS युनिट्स १ आणि २ ला १० वर्षांची आयुष्य वाढ मिळाली, आणि ऐतिहासिक SHANTI कायदा २०२५ ला राष्ट्रपतींची मंजुरी मिळाली.",
+    "points": [
+     "कलपक्कम येथील ५०० मेगावॅट इलेक्ट्रीक PFBR ने ६ एप्रिल २०२६ रोजी प्रथम क्रिटिकलिटि गाठली, जो भारताच्या अणुऊर्जा कार्यक्रमाच्या टप्पा २ मध्ये प्रवेश दर्शवतो.",
+     "रावतभाटा येथे RAPP युनिट ८ (७०० मेगावॅट इलेक्ट्रीक PHWR) ने ३० नोव्हेंबर २०२६ रोजी प्रथम क्रिटिकलिटि गाठली.",
+     "तारापूर अणुऊर्जा स्थानक (TAPS) युनिट्स १ आणि २ ने सुरक्षा श्रेणी सुधारल्यानंतर १० वर्षांचे आयुष्य वाढ मिळवली.",
+     "भारताने ९ जुलै २०२६ रोजी ऑस्ट्रेलियन समवेत नागरी अणु सहकार्यासाठी प्रशासकीय करारावर स्वाक्षरी केली."
+    ],
+    "static_gk": "भारतीय नाभिकीय विद्युत निगम लिमिटेडचे (BHAVINI) मुख्यालय कलपक्कम, तामिळनाडू येथे आहे.",
+    "mcqs": [
+     {
+      "question": "भारताच्या अणुऊर्जा कार्यक्रमाच्या टप्पा २ मधील प्रवेशाची नोंद करत कलपक्कम येथील ५०० मेगावॅट इलेक्ट्रीक प्रोटोटाइप फास्ट ब्रीडर रिॲक्टर (PFBR) ने कोणत्या तारखेला प्रथम क्रिटिकलिटि प्राप्त केली?",
+      "options": [
+       "६ एप्रिल २०२६",
+       "३० नोव्हेंबर २०२६",
+       "९ जुलै २०२६",
+       "२६ सप्टेंबर २०२६"
+      ],
+      "explanation": "कलपक्कम येथील ५०० मेगावॅट इलेक्ट्रीक प्रोटोटाइप फास्ट ब्रीडर रिॲक्टर (PFBR) ने ६ एप्रिल २०२६ रोजी प्रथम क्रिटिकलिटि प्राप्त केली."
+     },
+     {
+      "question": "जगातील सर्वात जुने कार्यरत व्यावसायिक अणुभट्ट्या म्हणून ओळखल्या जाणाऱ्या कोणत्या अणुऊर्जा स्थानक युनिट्सना २०२६ मध्ये १० वर्षांची आयुष्य वाढ मिळाली?",
+      "options": [
+       "RAPP युनिट्स १ आणि २",
+       "TAPS युनिट्स १ आणि २",
+       "कुडनकुलम युनिट्स १ आणि २",
+       "काकरापार युनिट्स १ आणि २"
+      ],
+      "explanation": "प्रमुख सुरक्षा आणि नूतनीकरण कार्यक्रमांनंतर तारापूर अणुऊर्जा स्थानक (TAPS) युनिट्स १ आणि २ ला १० वर्षांचे आयुष्य वाढ मिळाले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Department of Atomic Energy",
+    "short": "DAE",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Bharatiya Nabhikiya Vidyut Nigam Limited",
+    "short": "BHAVINI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Nuclear Power Corporation of India Limited",
+    "short": "NPCIL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Bhabha Atomic Research Centre",
+    "short": "BARC",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Department of Atomic Energy: Mumbai",
+    "bn": "পরমাণু শক্তি বিভাগ (ভারত)-এর সদর দপ্তর: মুম্বই",
+    "hi": "परमाणु ऊर्जा विभाग (भारत) का मुख्यालय: मुम्बई"
+   },
+   {
+    "en": "Department of Atomic Energy was established in 1954",
+    "bn": "পরমাণু শক্তি বিভাগ (ভারত) প্রতিষ্ঠিত হয় 1954 সালে",
+    "hi": "परमाणु ऊर्जा विभाग (भारत) की स्थापना: 1954"
+   },
+   {
+    "en": "Headquarters of Bhavini: Egmore"
+   },
+   {
+    "en": "Bhavini was established in 2004",
+    "hi": "भारतीय नाभिकीय विद्युत निगम लिमिटेड की स्थापना: 2004"
+   },
+   {
+    "en": "Headquarters of Bhabha Atomic Research Centre: Trombay",
+    "bn": "ভাভা পরমাণু অনুসন্ধান কেন্দ্র-এর সদর দপ্তর: ট্রম্বে",
+    "hi": "भाभा परमाणु अनुसंधान केन्द्र का मुख्यालय: ट्राम्‍बे",
+    "mr": "भाभा अणुसंशोधन केंद्र चे मुख्यालय: ट्रॉम्बे"
+   },
+   {
+    "en": "Bhabha Atomic Research Centre was established in 1954",
+    "bn": "ভাভা পরমাণু অনুসন্ধান কেন্দ্র প্রতিষ্ঠিত হয় 1954 সালে",
+    "hi": "भाभा परमाणु अनुसंधान केन्द्र की स्थापना: 1954",
+    "mr": "भाभा अणुसंशोधन केंद्र ची स्थापना: 1954"
+   }
+  ]
+ },
+ {
+  "id": "4834b73008c8",
+  "date": "2026-12-10",
+  "time": "2026-12-10T20:49+05:30",
+  "region": "rajasthan",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347843",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Union Minister Piyush Goyal Addresses Pravasi Rajasthani Divas 2026 in Jaipur",
+    "one_liner": "Union Minister Piyush Goyal addressed Pravasi Rajasthani Divas 2026 in Jaipur, setting a target for Rajasthan to become a USD 4 trillion economy by 2047.",
+    "summary": "Union Minister of Commerce and Industry Piyush Goyal addressed Pravasi Rajasthani Divas 2026 in Jaipur, Rajasthan. He highlighted the state's potential to become a USD 4 trillion economy by 2047, driven by its 8 crore population and global diaspora. The Minister outlined tourism, value addition of natural resources, and global branding of GI-tagged products as the three core pillars for Rajasthan’s future growth while adhering to the ‘Zero Defect, Zero Effect’ vision.",
+    "points": [
+     "Pravasi Rajasthani Divas 2026 addressed by Union Minister Piyush Goyal in Jaipur, Rajasthan.",
+     "Highlighted Rajasthan's ambitious target to become a USD 4 trillion economy by 2047.",
+     "Outlined three main pillars for development: high-value tourism, value addition of natural resources, and global branding.",
+     "Emphasized quality and environmental sustainability based on the ‘Zero Defect, Zero Effect’ principle."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What target economy size by 2047 was highlighted for Rajasthan by Union Minister Piyush Goyal at Pravasi Rajasthani Divas 2026?",
+      "options": [
+       "USD 1 Trillion",
+       "USD 2 Trillion",
+       "USD 4 Trillion",
+       "USD 5 Trillion"
+      ],
+      "explanation": "Union Minister Piyush Goyal highlighted Rajasthan's target of becoming a USD 4 trillion economy by 2047."
+     },
+     {
+      "question": "Which three key focus areas were outlined by Union Minister Piyush Goyal for Rajasthan's development journey during Pravasi Rajasthani Divas 2026?",
+      "options": [
+       "Agriculture, Mining, and Infrastructure",
+       "Tourism, Value Addition, and Global Branding",
+       "Education, Healthcare, and Information Technology",
+       "Renewable Energy, Heavy Industry, and Logistics"
+      ],
+      "explanation": "Shri Piyush Goyal outlined tourism, value addition, and global branding as the three key pillars to strengthen Rajasthan's development."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কেন্দ্রীয় মন্ত্রী পীয়ূষ গোয়েল জয়পুরে প্রবাসী রাজস্থানী দিবস ২০২৬-এ ভাষণ দিয়েছেন",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী পীয়ূষ গোয়েল জয়পুরে প্রবাসী রাজস্থানী দিবস ২০২৬-এ ভাষণ দেন এবং ২০৪৭ সালের মধ্যে রাজস্থানকে ৪ ট্রিলিয়ন মার্কিন ডলারের অর্থনীতিতে পরিণত করার লক্ষ্য নির্ধারণ করেন।",
+    "summary": "কেন্দ্রীয় বাণিজ্য ও শিল্পমন্ত্রী পীয়ূষ গোয়েল রাজস্থানের জয়পুরে প্রবাসী রাজস্থানী দিবস ২০২৬-এ ভাষণ দেন। তিনি ৮ কোটি জনসংখ্যা এবং বৈশ্বিক প্রবাসীদের দ্বারা চালিত হয়ে ২০৪৭ সালের মধ্যে ৪ ট্রিলিয়ন মার্কিন ডলারের অর্থনীতিতে পরিণত হওয়ার রাজ্যের সম্ভাবনার উপর জোর দেন। মন্ত্রী ‘শূন্য ত্রুটি, শূন্য প্রভাব’ (Zero Defect, Zero Effect) দৃষ্টির সাথে সঙ্গতি রেখে রাজস্থানের ভবিষ্যতের প্রবৃদ্ধির জন্য পর্যটন, প্রাকৃতিক সম্পদের মূল্য সংযোজন এবং জিআই-ট্যাগযুক্ত (GI-tagged) পণ্যগুলির বিশ্বব্যাপী ব্র্যান্ডিংকে তিনটি মূল স্তম্ভ হিসাবে রূপরেখা দিয়েছেন।",
+    "points": [
+     "রাজস্থানের জয়পুরে কেন্দ্রীয় মন্ত্রী পীয়ূষ গোয়েল কর্তৃক প্রবাসী রাজস্থানী দিবস ২০২৬-এ ভাষণ দেওয়া হয়েছে।",
+     "২০৪৭ সালের মধ্যে ৪ ট্রিলিয়ন মার্কিন ডলারের অর্থনীতিতে পরিণত হওয়ার রাজস্থানের উচ্চাভিলাষী লক্ষ্য তুলে ধরা হয়েছে।",
+     "উন্নয়নের জন্য তিনটি প্রধান স্তম্ভের রূপরেখা দেওয়া হয়েছে: উচ্চ-মূল্যের পর্যটন, প্রাকৃতিক সম্পদের মূল্য সংযোজন এবং বৈশ্বিক ব্র্যান্ডিং।",
+     "‘শূন্য ত্রুটি, শূন্য প্রভাব’ (Zero Defect, Zero Effect) নীতির উপর ভিত্তি করে গুণমান এবং পরিবেশগত স্থায়িত্বের উপর জোর দেওয়া হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "প্রবাসী রাজস্থানী দিবস ২০২৬-এ কেন্দ্রীয় মন্ত্রী পীয়ূষ গোয়েল দ্বারা ২০৪৭ সালের মধ্যে রাজস্থানের জন্য অর্থনীতির কোন লক্ষ্যের আকার তুলে ধরা হয়েছিল?",
+      "options": [
+       "১ ট্রিলিয়ন মার্কিন ডলার",
+       "২ ট্রিলিয়ন মার্কিন ডলার",
+       "৪ ট্রিলিয়ন মার্কিন ডলার",
+       "৫ ট্রিলিয়ন মার্কিন ডলার"
+      ],
+      "explanation": "কেন্দ্রীয় মন্ত্রী পীয়ূষ গোয়েল ২০৪৭ সালের মধ্যে ৪ ট্রিলিয়ন মার্কিন ডলারের অর্থনীতিতে পরিণত হওয়ার রাজস্থানের লক্ষ্য তুলে ধরেছেন।"
+     },
+     {
+      "question": "প্রবাসী রাজস্থানী দিবস ২০২৬-এর সময় রাজস্থানের উন্নয়ন যাত্রার জন্য কেন্দ্রীয় মন্ত্রী পীয়ূষ গোয়েল কোন তিনটি প্রধান ফোকাস ক্ষেত্রের রূপরেখা দিয়েছেন?",
+      "options": [
+       "কৃষি, খনি এবং পরিকাঠামো",
+       "পর্যটন, মূল্য সংযোজন এবং বৈশ্বিক ব্র্যান্ডিং",
+       "শিক্ষা, স্বাস্থ্যসেবা এবং তথ্য প্রযুক্তি",
+       "নবায়নযোগ্য শক্তি, ভারী শিল্প এবং লজিস্টিকস"
+      ],
+      "explanation": "শ্রী পীয়ূষ গোয়েল রাজস্থানের উন্নয়নকে শক্তিশালী করার জন্য পর্যটন, মূল্য সংযোজন এবং বৈশ্বিক ব্র্যান্ডিংকে তিনটি মূল স্তম্ভ হিসাবে রূপরেখা দিয়েছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय मंत्री पीयूष गोयल ने जयपुर में प्रवासी राजस्थानी दिवस 2026 को संबोधित किया",
+    "one_liner": "केंद्रीय मंत्री पीयूष गोयल ने जयपुर में प्रवासी राजस्थानी दिवस 2026 को संबोधित किया और 2047 तक राजस्थान को 4 ट्रिलियन अमेरिकी डॉलर की अर्थव्यवस्था बनाने का लक्ष्य रखा।",
+    "summary": "केंद्रीय वाणिज्य और उद्योग मंत्री पीयूष गोयल ने जयपुर, राजस्थान में प्रवासी राजस्थानी दिवस 2026 को संबोधित किया। उन्होंने राज्य की 8 करोड़ आबादी और वैश्विक प्रवासियों द्वारा संचालित 2047 तक 4 ट्रिलियन अमेरिकी डॉलर की अर्थव्यवस्था बनने की राज्य की क्षमता पर प्रकाश डाला। मंत्री ने 'शून्य दोष, शून्य प्रभाव' (Zero Defect, Zero Effect) दृष्टिकोण का पालन करते हुए राजस्थान के भविष्य के विकास के लिए पर्यटन, प्राकृतिक संसाधनों के मूल्य संवर्धन और जीआई-टैग उत्पादों की वैश्विक ब्रांडिंग को तीन मुख्य स्तंभों के रूप में रेखांकित किया।",
+    "points": [
+     "केंद्रीय मंत्री पीयूष गोयल द्वारा जयपुर, राजस्थान में प्रवासी राजस्थानी दिवस 2026 को संबोधित किया गया।",
+     "2047 तक राजस्थान को 4 ट्रिलियन अमेरिकी डॉलर की अर्थव्यवस्था बनाने के महत्वाकांक्षी लक्ष्य पर प्रकाश डाला गया।",
+     "विकास के लिए तीन मुख्य स्तंभों को रेखांकित किया गया: उच्च-मूल्य पर्यटन, प्राकृतिक संसाधनों का मूल्य संवर्धन और वैश्विक ब्रांडिंग।",
+     "'शून्य दोष, शून्य प्रभाव' (Zero Defect, Zero Effect) सिद्धांत के आधार पर गुणवत्ता और पर्यावरण स्थिरता पर जोर दिया गया।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "प्रवासी राजस्थानी दिवस 2026 में केंद्रीय मंत्री पीयूष गोयल द्वारा राजस्थान के लिए 2047 तक किस अर्थव्यवस्था के आकार का लक्ष्य रखा गया था?",
+      "options": [
+       "1 ट्रिलियन अमेरिकी डॉलर",
+       "2 ट्रिलियन अमेरिकी डॉलर",
+       "4 ट्रिलियन अमेरिकी डॉलर",
+       "5 ट्रिलियन अमेरिकी डॉलर"
+      ],
+      "explanation": "केंद्रीय मंत्री पीयूष गोयल ने 2047 तक 4 ट्रिलियन अमेरिकी डॉलर की अर्थव्यवस्था बनने के राजस्थान के लक्ष्य पर प्रकाश डाला।"
+     },
+     {
+      "question": "प्रवासी राजस्थानी दिवस 2026 के दौरान राजस्थान की विकास यात्रा के लिए केंद्रीय मंत्री पीयूष गोयल द्वारा किन तीन प्रमुख फोकस क्षेत्रों को रेखांकित किया गया था?",
+      "options": [
+       "कृषि, खनन और बुनियादी ढांचा",
+       "पर्यटन, मूल्य संवर्धन और वैश्विक ब्रांडिंग",
+       "शिक्षा, स्वास्थ्य सेवा और सूचना प्रौद्योगिकी",
+       "अक्षय ऊर्जा, भारी उद्योग और रसद"
+      ],
+      "explanation": "श्री पीयूष गोयल ने राजस्थान के विकास को मजबूत करने के लिए पर्यटन, मूल्य संवर्धन और वैश्विक ब्रांडिंग को तीन प्रमुख स्तंभों के रूप में रेखांकित किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्रीय मंत्री पियुष गोयल यांनी जयपूर येथे प्रवासी राजस्थानी दिवस २०२६ ला संबोधित केले",
+    "one_liner": "केंद्रीय मंत्री पियुष गोयल यांनी जयपूर येथे प्रवासी राजस्थानी दिवस २०२६ ला संबोधित केले आणि राजस्थानला २०४७ पर्यंत ४ ट्रिलियन अमेरिकन डॉलरची अर्थव्यवस्था बनवण्याचे लक्ष्य ठेवले.",
+    "summary": "केंद्रीय वाणिज्य आणि उद्योग मंत्री पियुष गोयल यांनी राजस्थानमधील जयपूर येथे प्रवासी राजस्थानी दिवस २०२६ ला संबोधित केले. त्यांनी ८ कोटी लोकसंख्या आणि जागतिक डायस्पोरामुळे राज्याला २०४७ पर्यंत ४ ट्रिलियन अमेरिकन डॉलरची अर्थव्यवस्था बनण्याची क्षमता अधोरेखित केली. मंत्र्यांनी ‘झिरो डिफेक्ट, झिरो इफेक्ट’ या दृष्टिकोनाचे पालन करून पर्यटन, नैसर्गिक संसाधनांचे मूल्यवर्धन आणि भौगोलिक संकेत (GI) चिन्हांकित उत्पादनांची जागतिक ब्रँडिंग हे राजस्थानच्या भविष्यातील वाढीचे तीन मुख्य स्तंभ म्हणून मांडले.",
+    "points": [
+     "राजस्थानमधील जयपूर येथे केंद्रीय मंत्री पियुष गोयल यांच्या हस्ते प्रवासी राजस्थानी दिवस २०२६ ला संबोधित करण्यात आले.",
+     "२०४७ पर्यंत ४ ट्रिलियन अमेरिकन डॉलरची अर्थव्यवस्था बनण्याचे राजस्थानचे महत्त्वाकांक्षी लक्ष्य अधोरेखित केले.",
+     "विकासाचे तीन मुख्य स्तंभ मांडले: उच्च-मूल्याचे पर्यटन, नैसर्गिक संसाधनांचे मूल्यवर्धन आणि जागतिक ब्रँडिंग.",
+     "‘झिरो डिफेक्ट, झिरो इफेक्ट’ तत्त्वावर आधारित गुणवत्ता आणि पर्यावरणीय टिकाऊपणावर भर दिला."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "प्रवासी राजस्थानी दिवस २०२६ मध्ये केंद्रीय मंत्री पियुष गोयल यांनी २०४७ पर्यंत राजस्थानसाठी कोणती अर्थव्यवस्था आकाराचे लक्ष्य अधोरेखित केले?",
+      "options": [
+       "१ ट्रिलियन अमेरिकन डॉलर",
+       "२ ट्रिलियन अमेरिकन डॉलर",
+       "४ ट्रिलियन अमेरिकन डॉलर",
+       "५ ट्रिलियन अमेरिकन डॉलर"
+      ],
+      "explanation": "केंद्रीय मंत्री पियुष गोयल यांनी २०४७ पर्यंत राजस्थानला ४ ट्रिलियन अमेरिकन डॉलरची अर्थव्यवस्था बनवण्याचे लक्ष्य अधोरेखित केले."
+     },
+     {
+      "question": "प्रवासी राजस्थानी दिवस २०२६ दरम्यान राजस्थानच्या विकासाच्या प्रवासासाठी केंद्रीय मंत्री पियुष गोयल यांनी कोणते तीन मुख्य फोकस क्षेत्र रेखाटले?",
+      "options": [
+       "कृषी, खानकाम आणि पायाभूत सुविधा (Agriculture, Mining, and Infrastructure)",
+       "पर्यटन, मूल्यवर्धन आणि जागतिक ब्रँडिंग (Tourism, Value Addition, and Global Branding)",
+       "शिक्षण, आरोग्य सेवा आणि माहिती तंत्रज्ञान (Education, Healthcare, and Information Technology)",
+       "अक्षय ऊर्जा, जड उद्योग आणि लॉजिस्टिक्स (Renewable Energy, Heavy Industry, and Logistics)"
+      ],
+      "explanation": "श्री पियुष गोयल यांनी राजस्थानचा विकास मजबूत करण्यासाठी पर्यटन, मूल्यवर्धन आणि जागतिक ब्रँडिंग हे तीन महत्त्वाचे स्तंभ रेखाटले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Commerce and Industry",
+    "short": "MOCI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Rajasthan",
+    "short": "RJ",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Jaipur",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Rajasthan: Jaipur",
+    "bn": "রাজস্থান-এর রাজধানী: জয়পুর",
+    "hi": "राजस्थान की राजधानी: जयपुर",
+    "mr": "राजस्थान ची राजधानी: जयपूर"
+   }
+  ]
+ },
+ {
+  "id": "7336df195cfc",
+  "date": "2026-12-10",
+  "time": "2026-12-10T20:49+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347874",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Cabinet Approves India's Ratification of BBNJ High Seas Treaty",
+    "one_liner": "The Union Cabinet approved India's ratification of the BBNJ Agreement on marine biological diversity beyond national jurisdiction.",
+    "summary": "The Union Cabinet has ratified the Agreement on United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction (BBNJ Agreement), known as the High Seas Treaty. The Ministry of Earth Sciences will coordinate its implementation. The agreement focuses on marine genetic resources, area-based management tools, environmental impact assessments, and capacity-building. It entered into force internationally on January 17, 2026.",
+    "points": [
+     "Union Cabinet ratified the BBNJ Agreement or High Seas Treaty on December 10, 2026.",
+     "Areas beyond national jurisdiction refer to regions beyond the 200 nautical miles Exclusive Economic Zone.",
+     "The BBNJ Agreement is the third implementing agreement under UNCLOS.",
+     "Ministry of Earth Sciences will coordinate India's implementation of the Agreement."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which ministry will coordinate India's implementation of the BBNJ Agreement?",
+      "options": [
+       "Ministry of External Affairs",
+       "Ministry of Earth Sciences",
+       "Ministry of Environment, Forest and Climate Change",
+       "Ministry of Science and Technology"
+      ],
+      "explanation": "The Ministry of Earth Sciences (MoES) will coordinate India's implementation of the BBNJ Agreement."
+     },
+     {
+      "question": "When did the BBNJ Agreement enter into force internationally?",
+      "options": [
+       "January 17, 2026",
+       "September 10, 2024",
+       "December 10, 2026",
+       "January 11, 2027"
+      ],
+      "explanation": "The BBNJ Agreement entered into force internationally on 17 January 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মন্ত্রিসভায় বিবিএনজে হাই সিজ চুক্তির অনুমোদন",
+    "one_liner": "কেন্দ্রীয় মন্ত্রিসভা জাতীয় এখতিয়ারের বাইরের সামুদ্রিক জৈব বৈচিত্র্য সম্পর্কিত বিবিএনজে চুক্তিতে ভারতের অনুমোদনকে অনুমোদন দিয়েছে।",
+    "summary": "কেন্দ্রীয় মন্ত্রিসভা জাতীয় এখতিয়ারের বাইরের অঞ্চলের সামুদ্রিক জৈব বৈচিত্র্যের সংরক্ষণ ও টেকসই ব্যবহার সম্পর্কিত জাতিসংঘ সমুদ্র আইন কনভেনশনের (UN Convention on the Law of the Sea) চুক্তি বা বিবিএনজে চুক্তি (BBNJ Agreement), যা হাই সিজ ট্রিটি (High Seas Treaty) নামে পরিচিত, অনুমোদন করেছে। পৃথিবী বিজ্ঞান মন্ত্রক (Ministry of Earth Sciences) এর বাস্তবায়ন সমন্বয় করবে। চুক্তিটি সামুদ্রিক জিনগত সম্পদ, এলাকা-ভিত্তিক ব্যবস্থাপনা সরঞ্জাম, পরিবেশগত প্রভাব মূল্যায়ন এবং ক্ষমতা বৃদ্ধির ওপর জোর দেয়। এটি আন্তর্জাতিকভাবে ২০২৬ সালের ১৭ জানুয়ারি কার্যকর হয়।",
+    "points": [
+     "কেন্দ্রীয় মন্ত্রিসভা ২০২৬ সালের ১০ ডিসেম্বর বিবিএনজে চুক্তি বা হাই সিজ ট্রিটি অনুমোদন করেছে।",
+     "জাতীয় এখতিয়ারের বাইরের অঞ্চল বলতে ২০০ নটিক্যাল মাইলের একচেটিয়া অর্থনৈতিক অঞ্চলের বাইরের অঞ্চলগুলিকে বোঝায়।",
+     "বিবিএনজে চুক্তি হলো UNCLOS-এর অধীনে তৃতীয় বাস্তবায়ন চুক্তি।",
+     "পৃথিবী বিজ্ঞান মন্ত্রক এই চুক্তির ভারতের বাস্তবায়ন সমন্বয় করবে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "কোন মন্ত্রক বিবিএনজে চুক্তির ভারতের বাস্তবায়ন সমন্বয় করবে?",
+      "options": [
+       "বিদেশ মন্ত্রক",
+       "পৃথিবী বিজ্ঞান মন্ত্রক",
+       "পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রক",
+       "বিজ্ঞান ও প্রযুক্তি মন্ত্রক"
+      ],
+      "explanation": "পৃথিবী বিজ্ঞান মন্ত্রক (MoES) বিবিএনজে চুক্তির ভারতের বাস্তবায়ন সমন্বয় করবে।"
+     },
+     {
+      "question": "বিবিএনজে চুক্তি আন্তর্জাতিকভাবে কখন কার্যকর হয়?",
+      "options": [
+       "১৭ জানুয়ারি, ২০২৬",
+       "১০ সেপ্টেম্বর, ২০২৪",
+       "১০ ডিসেম্বর, ২০২৬",
+       "১১ জানুয়ারি, ২০২৭"
+      ],
+      "explanation": "বিবিএনজে চুক্তি আন্তর্জাতিকভাবে ২০২৬ সালের ১৭ জানুয়ারি কার্যকর হয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मंत्रिपरिषद ने बीबीएनजे हाई सीज संधि के भारत द्वारा अनुसमर्थन को मंजूरी दी",
+    "one_liner": "केंद्रीय मंत्रिमंडल ने राष्ट्रीय क्षेत्राधिकार से परे समुद्री जैव विविधता पर बीबीएनजे समझौते के भारत द्वारा अनुसमर्थन को मंजूरी दी।",
+    "summary": "केंद्रीय मंत्रिमंडल ने राष्ट्रीय क्षेत्राधिकार से परे के क्षेत्रों की समुद्री जैव विविधता के संरक्षण और सतत उपयोग पर संयुक्त राष्ट्र समुद्री कानून संधि (UNCLOS) के समझौते (बीबीएनजे समझौता), जिसे हाई सीज संधि के रूप में जाना जाता है, का अनुसमर्थन किया है। पृथ्वी विज्ञान मंत्रालय (Ministry of Earth Sciences) इसके कार्यान्वयन का समन्वय करेगा। यह समझौता समुद्री आनुवंशिक संसाधनों, क्षेत्र-आधारित प्रबंधन उपकरणों, पर्यावरण प्रभाव आकलन और क्षमता निर्माण पर केंद्रित है। यह 17 जनवरी 2026 को अंतरराष्ट्रीय स्तर पर लागू हुआ।",
+    "points": [
+     "केंद्रीय मंत्रिमंडल ने 10 दिसंबर 2026 को बीबीएनजे समझौते या हाई सीज संधि का अनुसमर्थन किया।",
+     "राष्ट्रीय क्षेत्राधिकार से परे के क्षेत्रों से तात्पर्य 200 नॉटिकल मील के अनन्य आर्थिक क्षेत्र से आगे के क्षेत्रों से है।",
+     "बीबीएनजे समझौता UNCLOS के तहत तीसरा कार्यान्वयन समझौता है।",
+     "पृथ्वी विज्ञान मंत्रालय समझौते के भारत के कार्यान्वयन का समन्वय करेगा।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "कौन सा मंत्रालय बीबीएनजे समझौते के भारत के कार्यान्वयन का समन्वय करेगा?",
+      "options": [
+       "विदेश मंत्रालय",
+       "पृथ्वी विज्ञान मंत्रालय",
+       "पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय",
+       "विज्ञान और प्रौद्योगिकी मंत्रालय"
+      ],
+      "explanation": "पृथ्वी विज्ञान मंत्रालय (MoES) बीबीएनजे समझौते के भारत के कार्यान्वयन का समन्वय करेगा।"
+     },
+     {
+      "question": "बीबीएनजे समझौता अंतरराष्ट्रीय स्तर पर कब लागू हुआ?",
+      "options": [
+       "17 जनवरी 2026",
+       "10 सितंबर 2024",
+       "10 दिसंबर 2026",
+       "11 जनवरी 2027"
+      ],
+      "explanation": "बीबीएनजे समझौता 17 जनवरी 2026 को अंतरराष्ट्रीय स्तर पर लागू हुआ।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "मंत्रсपळाने बीबीएनजे हाय सीज संध of भारताच्या मान्यतेला मंजुरी दिली (Cabinet Approves India's Ratification of BBNJ High Seas Treaty)",
+    "one_liner": "केंद्रीय मंत्रिमंडळाने राष्ट्रीय हद्दीबाहेरील सागरी जैविक विविधतेवरील बीबीएनजे कराराच्या (BBNJ Agreement) भारताच्या मंजुरीला मान्यता दिली.",
+    "summary": "केंद्रीय मंत्रिमंडळाने राष्ट्रीय हद्दीबाहेरील क्षेत्रांमधील सागरी जैविक विविधतेचे जतन आणि शाश्वत वापर यावरील संयुक्त राष्ट्रांच्या समुद्र कायद्यावरील कराराला (Agreement on United Nations Convention on Law of the Sea on Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction - BBNJ Agreement) मंजुरी दिली आहे, ज्याला हाय सीज ट्रीटी (High Seas Treaty) म्हणून ओळखले जाते. पृथ्वी विज्ञान मंत्रालयाद्वारे (Ministry of Earth Sciences) त्याच्या अंमलबजावणीचा समन्वय साधला जाईल. हा करार सागरी अनुवंशिक संसाधने, क्षेत्र-आधारित व्यवस्थापन साधने, पर्यावरण प्रभाव मूल्यांकन आणि क्षमता बांधणीवर लक्ष केंद्रित करतो. हा करार १७ जानेवारी २०२६ रोजी आंतरराष्ट्रीय स्तरावर लागू झाला.",
+    "points": [
+     "केंद्रीय मंत्रिमंडळाने १० डिसेंबर २०२६ रोजी बीबीएनजे करार किंवा हाय सीज ट्रीटीला मंजुरी दिली.",
+     "राष्ट्रीय हद्दीबाहेरील क्षेत्रे म्हणजे २०० नॉटिकल मայल्स्च्या अनन्य आर्थिक क्षेत्रापलीकडील प्रदेश.",
+     "बीबीएनजे करार हा यूएनसीएलओएस (UNCLOS) अंतर्गत तिसरा अंमलबजावणी करार आहे.",
+     "पृथ्वी विज्ञान मंत्रालय कराराच्या भारताच्या अंमलबजावणीचा समन्वय करेल."
+    ],
+    "static_gk": "काही नाही",
+    "mcqs": [
+     {
+      "question": "बीबीएनजे कराराच्या भारताच्या अंमलबजावणीचा समन्वय कोणते मंत्रालय करेल?",
+      "options": [
+       "परराष्ट्र मंत्रालय",
+       "पृथ्वी विज्ञान मंत्रालय",
+       "पर्यावरण, वन आणि हवामान बदल मंत्रालय",
+       "विज्ञान आणि तंत्रज्ञान मंत्रालय"
+      ],
+      "explanation": "पृथ्वी विज्ञान मंत्रालय (MoES) बीबीएनजे कराराच्या भारताच्या अंमलबजावणीचा समन्वय करेल."
+     },
+     {
+      "question": "बीबीएनजे करार आंतरराष्ट्रीय स्तरावर कधी लागू झाला?",
+      "options": [
+       "१७ जानेवारी २०२६",
+       "१० सप्टेंबर २०२४",
+       "१० डिसेंबर २०२६",
+       "११ जानेवारी २०२७"
+      ],
+      "explanation": "बीबीएनजे करार १७ जानेवारी २०२६ रोजी आंतरराष्ट्रीय स्तरावर लागू झाला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Earth Sciences",
+    "short": "MoES",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "United Nations",
+    "short": "UN",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of United Nations: New York City",
+    "bn": "জাতিসংঘ-এর সদর দপ্তর: নিউ ইয়র্ক সিটি",
+    "hi": "संयुक्त राष्ट्र का मुख्यालय: न्यूयॉर्क नगर",
+    "mr": "संयुक्त राष्ट्रे चे मुख्यालय: न्यू यॉर्क शहर"
+   },
+   {
+    "en": "United Nations was established in 1945",
+    "bn": "জাতিসংঘ প্রতিষ্ঠিত হয় 1945 সালে",
+    "hi": "संयुक्त राष्ट्र की स्थापना: 1945",
+    "mr": "संयुक्त राष्ट्रे ची स्थापना: 1945"
+   }
+  ]
+ },
+ {
+  "id": "c540ab13c616",
+  "date": "2026-12-10",
+  "time": "2026-12-10T20:49+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "Bank",
+   "UPSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347914",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "India and UK Convene 14th Economic and Financial Dialogue",
+    "one_liner": "India and the UK held the 14th Economic and Financial Dialogue in New Delhi to discuss cooperation in finance and tech.",
+    "summary": "India and the United Kingdom convened the 14th Economic and Financial Dialogue (EFD) in New Delhi. The Indian delegation was led by Finance Minister Nirmala Sitharaman, while the UK side was led by Chancellor of the Exchequer John Healey. Discussions focused on global economic outlook, critical minerals, infrastructure financing via UKIIFB, climate finance, financial services, FinTech, and artificial intelligence.",
+    "points": [
+     "The 14th India-UK EFD was held in New Delhi on December 10, 2026.",
+     "Indian delegation was led by Finance Minister Nirmala Sitharaman.",
+     "UK delegation was led by Chancellor of the Exchequer John Healey.",
+     "Discussions covered critical minerals, UKIIFB, climate finance, and AI."
+    ],
+    "static_gk": "The Bank of England serves as the central bank of the United Kingdom.",
+    "mcqs": [
+     {
+      "question": "Who led the Indian delegation at the 14th India-UK Economic and Financial Dialogue?",
+      "options": [
+       "External Affairs Minister",
+       "Governor of RBI",
+       "Finance Minister Nirmala Sitharaman",
+       "Commerce Minister"
+      ],
+      "explanation": "The Indian delegation was led by Union Minister for Finance and Corporate Affairs Smt. Nirmala Sitharaman."
+     },
+     {
+      "question": "Where was the 14th India-UK Economic and Financial Dialogue convened?",
+      "options": [
+       "London",
+       "New Delhi",
+       "Mumbai",
+       "Edinburgh"
+      ],
+      "explanation": "The 14th India-UK Economic and Financial Dialogue was held at New Delhi."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারত ও যুক্তরাজ্য ১৪তম অর্থনৈতিক ও আর্থিক সংলাপের আয়োজন করেছে",
+    "one_liner": "অর্থ ও প্রযুক্তিতে সহযোগিতা নিয়ে আলোচনার জন্য ভারত ও যুক্তরাজ্য নয়াদিল্লিতে ১৪তম অর্থনৈতিক ও আর্থিক সংলাপের আয়োজন করে।",
+    "summary": "ভারত এবং যুক্তরাজ্য (United Kingdom) নয়াদিল্লিতে ১৪তম অর্থনৈতিক ও আর্থিক সংলাপ (EFD) আয়োজন করে। ভারতীয় প্রতিনিধি দলের নেতৃত্ব দেন অর্থমন্ত্রী নির্মলা সীতাররমণ এবং যুক্তরাজ্যের পক্ষে নেতৃত্ব দেন চ্যান্সেলর অফ দ্য এক্সচেকার জন হিলি। আলোচনাটি বৈশ্বিক অর্থনৈতিক দৃষ্টিভঙ্গি, গুরুত্বপূর্ণ খনিজ পদার্থ, UKIIFB-এর মাধ্যমে পরিকাঠামো অর্থায়ন, জলবায়ু অর্থায়ন, আর্থিক পরিষেবা, ফিনটেক এবং কৃত্রিম বুদ্ধিমত্তার ওপর কেন্দ্র করে ছিল।",
+    "points": [
+     "১৪তম ভারত-যুক্তরাজ্য EFD ২০২৬ সালের ১০ ডিসেম্বর নয়াদিল্লিতে অনুষ্ঠিত হয়।",
+     "ভারতীয় প্রতিনিধি দলের নেতৃত্ব দেন অর্থমন্ত্রী নির্মলা সীতাররমণ।",
+     "যুক্তরাজ্যের প্রতিনিধি দলের নেতৃত্ব দেন চ্যান্সেলর অফ দ্য এক্সচেকার জন হিলি।",
+     "আলোচনায় গুরুত্বপূর্ণ খনিজ, UKIIFB, জলবায়ু অর্থায়ন এবং AI অন্তর্ভুক্ত ছিল।"
+    ],
+    "static_gk": "ব্যাংক অফ ইংল্যান্ড (Bank of England) যুক্তরাজ্যের কেন্দ্রীয় ব্যাংক হিসেবে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "১৪তম ভারত-যুক্তরাজ্য অর্থনৈতিক ও আর্থিক সংলাপে ভারতীয় প্রতিনিধি দলের নেতৃত্ব কে দিয়েছেন?",
+      "options": [
+       "বিদেশ মন্ত্রী",
+       "RBI-এর গভর্নর",
+       "অর্থমন্ত্রী নির্মলা সীতাররমণ",
+       "বাণিজ্য মন্ত্রী"
+      ],
+      "explanation": "ভারতীয় প্রতিনিধি দলের নেতৃত্ব দেন কেন্দ্রীয় অর্থ ও কর্পোরেট বিষয়ক মন্ত্রী শ্রীমতী নির্মলা সীতাররমণ।"
+     },
+     {
+      "question": "১৪তম ভারত-যুক্তরাজ্য অর্থনৈতিক ও আর্থিক সংলাপ কোথায় আয়োজিত হয়েছিল?",
+      "options": [
+       "লন্ডন",
+       "নয়াদিল্লি",
+       "মুম্বই",
+       "এডিনবরা"
+      ],
+      "explanation": "১৪তম ভারত-যুক্তরাজ্য অর্থনৈতিক ও আর্থিক সংলাপ নয়াদিল্লিতে অনুষ্ঠিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत और ब्रिटेन ने 14वें आर्थिक और वित्तीय संवाद का आयोजन किया",
+    "one_liner": "भारत और ब्रिटेन ने वित्त और तकनीक में सहयोग पर चर्चा के लिए नई दिल्ली में 14वें आर्थिक और वित्तीय संवाद का आयोजन किया।",
+    "summary": "भारत और यूनाइटेड किंगडम ने नई दिल्ली में 14वें आर्थिक और वित्तीय संवाद (EFD) का आयोजन किया। भारतीय प्रतिनिधिमंडल का नेतृत्व वित्त मंत्री निर्मला सीतारमण ने किया, जबकि ब्रिटेन की ओर से चांसलर ऑफ द एक्सचेकर जॉन हीली ने नेतृत्व किया। चर्चा वैश्विक आर्थिक दृष्टिकोण, महत्वपूर्ण खनिजों, UKIIFB के माध्यम से बुनियादी ढांचे के वित्तपोषण, जलवायु वित्त, वित्तीय सेवाओं, फिनटेक और आर्टिफिशियल इंटेलिजेंस पर केंद्रित थी।",
+    "points": [
+     "14वां भारत-ब्रिटेन EFD 10 दिसंबर 2026 को नई दिल्ली में आयोजित किया गया था।",
+     "भारतीय प्रतिनिधिमंडल का नेतृत्व वित्त मंत्री निर्मला सीतारमण ने किया।",
+     "ब्रिटिश प्रतिनिधिमंडल का नेतृत्व चांसलर ऑफ द एक्सचेकर जॉन हीली ने किया।",
+     "चर्चा में महत्वपूर्ण खनिजों, UKIIFB, जलवायु वित्त और एआई को शामिल किया गया।"
+    ],
+    "static_gk": "बैंक ऑफ इंग्लैंड यूनाइटेड किंगडम के केंद्रीय बैंक के रूप में कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "14वें भारत-ब्रिटेन आर्थिक और वित्तीय संवाद में भारतीय प्रतिनिधिमंडल का नेतृत्व किसने किया?",
+      "options": [
+       "विदेश मंत्री",
+       "RBI के गवर्नर",
+       "वित्त मंत्री निर्मला सीतारमण",
+       "वाणिज्य मंत्री"
+      ],
+      "explanation": "भारतीय प्रतिनिधिमंडल का नेतृत्व केंद्रीय वित्त एवं कॉर्पोरेट मामलों की मंत्री श्रीमती निर्मला सीतारमण ने किया।"
+     },
+     {
+      "question": "14वां भारत-ब्रिटेन आर्थिक और वित्तीय संवाद कहाँ आयोजित किया गया था?",
+      "options": [
+       "लंदन",
+       "नई दिल्ली",
+       "मुंबई",
+       "एडिनबर्ग"
+      ],
+      "explanation": "14वां भारत-ब्रिटेन आर्थिक और वित्तीय संवाद नई दिल्ली में आयोजित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारत आणि ब्रिटनने १४ वी आर्थिक आणि वित्तीय संवाद बैठक आयोजित केली (India and UK Convene 14th Economic and Financial Dialogue)",
+    "one_liner": "वित्त आणि तंत्रज्ञानातील सहकार्यावर चर्चा करण्यासाठी भारत आणि ब्रिटनने नवी दिल्लीत १४ वी आर्थिक आणि वित्तीय संवाद बैठक आयोजित केली.",
+    "summary": "भारत आणि युनायटेड किंगडमने नवी दिल्लीत १४ वा आर्थिक आणि वित्तीय संवाद (EFD) आयोजित केला. भारतीय शिष्टमंडळाचे नेतृत्व अर्थमंत्री निर्मला सीतारामन यांनी केले, तर ब्रिटनच्या बाजूचे नेतृत्व चान्सलर ऑफ द एक्स्चेकर जॉन हीले यांनी केले. जागतिक आर्थिक दृष्टिकोन, महत्त्वपूर्ण खनिजे, यूकेआयआयएफबी (UKIIFB) द्वारे पायाभूत सुविधा वित्तपुरवठा, हवामान वित्त, वित्तीय सेवा, फिनटेक आणि कृत्रिम बुद्धिमत्ता यावर चर्चा केंद्रित होती.",
+    "points": [
+     "१४ वा भारत-ब्रिटन ईएफडी (EFD) १० डिसेंबर २०२६ रोजी नवी दिल्लीत आयोजित करण्यात आला.",
+     "भारतीय शिष्टमंडळाचे नेतृत्व अर्थमंत्री निर्मला सीतारामन यांनी केले.",
+     "ब्रिटनच्या शिष्टमंडळाचे नेतृत्व चान्सलर ऑफ द एक्स्चेकर जॉन हीले यांनी केले.",
+     "चर्चेत महत्त्वपूर्ण खनिजे, यूकेआयआयएफबी (UKIIFB), हवामान वित्त आणि एआय (AI) यांचा समावेश होता."
+    ],
+    "static_gk": "बँक ऑफ इंग्लंड ही युनायटेड किंगडमची मध्यवर्ती बँक म्हणून काम करते.",
+    "mcqs": [
+     {
+      "question": "१४ व्या भारत-ब्रिटन आर्थिक आणि वित्तीय संवादात भारतीय शिष्टमंडळाचे नेतृत्व कोणी केले?",
+      "options": [
+       "परराष्ट्र मंत्री",
+       "आरबीआयचे गव्हर्नर",
+       "अर्थमंत्री निर्मला सीतारामन",
+       "वाणिज्य मंत्री"
+      ],
+      "explanation": "भारतीय शिष्टमंडळाचे नेतृत्व केंद्रीय वित्त आणि कॉर्पोरेट व्यवहार मंत्री श्रीमती निर्मला सीतारामन यांनी केले."
+     },
+     {
+      "question": "१४ वा भारत-ब्रिटन आर्थिक आणि वित्तीय संवाद कुठे आयोजित करण्यात आला होता?",
+      "options": [
+       "लंडन",
+       "नवी दिल्ली",
+       "मुंबई",
+       "एडिनबर्ग"
+      ],
+      "explanation": "१४ वा भारत-ब्रिटन आर्थिक आणि वित्तीय संवाद नवी दिल्ली येथे आयोजित करण्यात आला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Securities and Exchange Board of India",
+    "short": "SEBI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Reserve Bank of India",
+    "short": "RBI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Securities and Exchange Board of India: Mumbai",
+    "bn": "সিকিউরিটি অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া-এর সদর দপ্তর: মুম্বই",
+    "hi": "भारतीय प्रतिभूति और विनिमय बोर्ड का मुख्यालय: मुम्बई",
+    "mr": "सिक्‍युरिटीज अँड एक्‍स्चेंज बोर्ड ऑफ इंडिया चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Securities and Exchange Board of India was established in 1992",
+    "bn": "সিকিউরিটি অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া প্রতিষ্ঠিত হয় 1992 সালে",
+    "hi": "भारतीय प्रतिभूति और विनिमय बोर्ड की स्थापना: 1992",
+    "mr": "सिक्‍युरिटीज अँड एक्‍स्चेंज बोर्ड ऑफ इंडिया ची स्थापना: 1992"
+   },
+   {
+    "en": "Headquarters of Reserve Bank of India: Mumbai",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক-এর সদর দপ্তর: মুম্বই",
+    "hi": "भारतीय रिज़र्व बैंक का मुख्यालय: मुम्बई",
+    "mr": "भारतीय रिझर्व्ह बँक चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Reserve Bank of India was established in 1935",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক প্রতিষ্ঠিত হয় 1935 সালে",
+    "hi": "भारतीय रिज़र्व बैंक की स्थापना: 1935",
+    "mr": "भारतीय रिझर्व्ह बँक ची स्थापना: 1935"
+   }
+  ]
+ },
+ {
+  "id": "92ed0a95de4b",
+  "date": "2026-12-10",
+  "time": "2026-12-10T20:49+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "SSC",
+   "Railways",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347881",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "National Core Repository Programme Launched at Mineral Conference",
+    "one_liner": "Shri Satish Chandra Dubey launched the National Core Repository Programme at the National Conference on Mineral Exploration and Innovation.",
+    "summary": "Minister of State for Coal and Mines Shri Satish Chandra Dubey launched the National Core Repository Programme and Focused Exploration in Potential Mineral Belts and Prospects Across India. The launch took place during the National Conference on Mineral Exploration and Innovation in New Delhi, organised by the National Mineral Exploration and Development Trust (NMEDT). The initiatives aim to strengthen India's mineral exploration ecosystem and advance mineral security.",
+    "points": [
+     "Launched by Shri Satish Chandra Dubey, Minister of State for Coal and Mines, on December 10, 2026.",
+     "Organised by the National Mineral Exploration and Development Trust in New Delhi.",
+     "Aims to preserve geological core samples and accelerate exploration in mineral belts.",
+     "Supports the vision of Aatmanirbhar Bharat by enhancing mineral security."
+    ],
+    "static_gk": "The National Mineral Exploration and Development Trust functions under the Ministry of Mines.",
+    "mcqs": [
+     {
+      "question": "Who launched the National Core Repository Programme?",
+      "options": [
+       "Shri Satish Chandra Dubey",
+       "Shri Keshav Chandra",
+       "Dr. Veena Kumari Dermal",
+       "Smt. Farida M. Naik"
+      ],
+      "explanation": "Shri Satish Chandra Dubey, Minister of State for Coal and Mines, launched the programme."
+     },
+     {
+      "question": "Which organisation organised the National Conference on Mineral Exploration and Innovation?",
+      "options": [
+       "NITI Aayog",
+       "National Mineral Exploration and Development Trust",
+       "Geological Survey of India",
+       "Ministry of Earth Sciences"
+      ],
+      "explanation": "The conference was organised by the National Mineral Exploration and Development Trust (NMEDT)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "খনিজ সম্মেলনে ন্যাশনাল কোর রিপোজিটরি প্রোগ্রাম চালু করা হয়েছে",
+    "one_liner": "শ্রী সতীশ চন্দ্র দুবে খনিজ অন্বেষণ ও উদ্ভাবন সংক্রান্ত জাতীয় সম্মেলনে ন্যাশনাল কোর রিপোজিটরি প্রোগ্রাম চালু করেন।",
+    "summary": "কয়লা ও খনি বিষয়ক রাষ্ট্রে মন্ত্রী শ্রী সতীশ চন্দ্র দুবে ন্যাশনাল কোর রিপোজিটরি প্রোগ্রাম এবং সমগ্র ভারতের সম্ভাব্য খনিজ বেল্ট ও সম্ভাবনায় ফোকাসড এক্সপ্লোরেশন চালু করেছেন। ন্যাশনাল মিনারেল এক্সপ্লোরেশন অ্যান্ড ডেভেলপমেন্ট ট্রাস্ট (NMEDT) কর্তৃক আয়োজিত নয়াদিল্লির খনিজ অন্বেষণ ও উদ্ভাবন সংক্রান্ত জাতীয় সম্মেলনের সময় এই সূচনা হয়। এই উদ্যোগগুলির লক্ষ্য ভারতের খনিজ অন্বেষণ বাস্তুতন্ত্রকে শক্তিশালী করা এবং খনিজ নিরাপত্তা এগিয়ে নেওয়া।",
+    "points": [
+     "কয়লা ও খনি বিষয়ক রাষ্ট্রে মন্ত্রী শ্রী সতীশ চন্দ্র দুবে ২০২৬ সালের ১০ ডিসেম্বর এটি চালু করেন।",
+     "নয়াদিল্লিতে ন্যাশনাল মিনারেল এক্সপ্লোরেশন অ্যান্ড ডেভেলপমেন্ট ট্রাস্ট দ্বারা আয়োজিত।",
+     "ভূতাত্ত্বিক মূল নমুনা সংরক্ষণ করা এবং খনিজ বেল্টগুলিতে অন্বেষণ ত্বরান্বিত করার লক্ষ্য রাখে।",
+     "খনিজ নিরাপত্তা বাড়িয়ে আত্মনির্ভর ভারতের দৃষ্টিভঙ্গিকে সমর্থন করে।"
+    ],
+    "static_gk": "ন্যাশনাল মিনারেল এক্সপ্লোরেশন অ্যান্ড ডেভেলপমেন্ট ট্রাস্ট খনি মন্ত্রকের অধীনে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "ন্যাশনাল কোর রিপোজিটরি প্রোগ্রাম কে চালু করেছেন?",
+      "options": [
+       "শ্রী সতীশ চন্দ্র দুবে",
+       "শ্রী কেশব চন্দ্র",
+       "ড. বীণা কুমারী ডারমাল",
+       "শ্রীমতী ফরিদা এম. নায়েক"
+      ],
+      "explanation": "কয়লা ও খনি বিষয়ক রাষ্ট্রে মন্ত্রী শ্রী সতীশ চন্দ্র দুবে প্রোগ্রামটি চালু করেছেন।"
+     },
+     {
+      "question": "কোন সংস্থা খনিজ অন্বেষণ ও উদ্ভাবন সংক্রান্ত জাতীয় সম্মেলনের আয়োজন করেছিল?",
+      "options": [
+       "নীতি আয়োগ (NITI Aayog)",
+       "ন্যাশনাল মিনারেল এক্সপ্লোরেশন অ্যান্ড ডেভেলপমেন্ট ট্রাস্ট",
+       "জিওলজিক্যাল সার্ভে অফ ইন্ডিয়া",
+       "পৃথিবী বিজ্ঞান মন্ত্রক"
+      ],
+      "explanation": "সম্মেলনটি ন্যাশনাল মিনারেল এক্সপ্লোরেশন অ্যান্ড ডেভেলপমেন্ট ট্রাস্ট (NMEDT) আয়োজন করেছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "खनिज सम्मेलन में राष्ट्रीय कोर रिपॉजिटरी कार्यक्रम का शुभारंभ किया गया",
+    "one_liner": "श्री सतीश चंद्र दुबे ने खनिज अन्वेषण और नवाचार पर राष्ट्रीय सम्मेलन में राष्ट्रीय कोर रिपॉजिटरी कार्यक्रम की शुरुआत की।",
+    "summary": "कोयला और खान राज्य मंत्री श्री सतीश चंद्र दुबे ने राष्ट्रीय कोर रिपॉजिटरी कार्यक्रम और पूरे भारत में संभावित खनिज बेल्ट और संभावनाओं में केंद्रित अन्वेषण की शुरुआत की। यह शुरुआत राष्ट्रीय खनिज अन्वेषण और विकास ट्रस्ट (NMEDT) द्वारा आयोजित नई दिल्ली में खनिज अन्वेषण और नवाचार पर राष्ट्रीय सम्मेलन के दौरान हुई। इन पहलों का उद्देश्य भारत के खनिज अन्वेषण पारिस्थितिकी तंत्र को मजबूत करना और खनिज सुरक्षा को आगे बढ़ाना है।",
+    "points": [
+     "कोयला और खान राज्य मंत्री श्री सतीश चंद्र दुबे द्वारा 10 दिसंबर 2026 को शुभारंभ किया गया।",
+     "राष्ट्रीय खनिज अन्वेषण और विकास ट्रस्ट द्वारा नई दिल्ली में आयोजित किया गया।",
+     "भूवैज्ञानिक कोर नमूनों को संरक्षित करने और खनिज बेल्ट में अन्वेषण में तेजी लाने का उद्देश्य है।",
+     "खनिज सुरक्षा को बढ़ाकर आत्मनिर्भर भारत के विजन का समर्थन करता है।"
+    ],
+    "static_gk": "राष्ट्रीय खनिज अन्वेषण और विकास ट्रस्ट खान मंत्रालय के तहत कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "राष्ट्रीय कोर रिपॉजिटरी कार्यक्रम का शुभारंभ किसने किया?",
+      "options": [
+       "श्री सतीश चंद्र दुबे",
+       "श्री केशव चंद्र",
+       "डॉ. वीणा कुमारी डर्मल",
+       "श्रीमती फरीदा एम. नाइक"
+      ],
+      "explanation": "कोयला और खान राज्य मंत्री श्री सतीश चंद्र दुबे ने कार्यक्रम का शुभारंभ किया।"
+     },
+     {
+      "question": "खनिज अन्वेषण और नवाचार पर राष्ट्रीय सम्मेलन का आयोजन किस संगठन ने किया था?",
+      "options": [
+       "NITI आयोग",
+       "राष्ट्रीय खनिज अन्वेषण और विकास ट्रस्ट",
+       "भारतीय भूवैज्ञानिक सर्वेक्षण",
+       "पृथ्वी विज्ञान मंत्रालय"
+      ],
+      "explanation": "सम्मेलन का आयोजन राष्ट्रीय खनिज अन्वेषण और विकास ट्रस्ट (NMEDT) द्वारा किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "खनिज परिषदेत राष्ट्रीय मुख्य भांडार कार्यक्रम सुरू करण्यात आला (National Core Repository Programme Launched at Mineral Conference)",
+    "one_liner": "श्री सतीश चंद्र दुबे यांनी खनिज अन्वेषण आणि नवोन्मेषवरील राष्ट्रीय परिषदेत राष्ट्रीय मुख्य भांडार कार्यक्रम सुरू केला.",
+    "summary": "कोळसा आणि खनिकर्म राज्यमंत्री श्री सतीश चंद्र दुबे यांनी राष्ट्रीय मुख्य भांडार कार्यक्रम आणि संपूर्ण भारतातील संभाव्य खनिज पट्ट्या आणि संभावनांमध्ये केंद्रित अन्वेषण सुरू केले. राष्ट्रीय खनिज अन्वेषण आणि विकास ट्रस्ट (NMEDT) द्वारे आयोजित नवी दिल्लीतील खनिज अन्वेषण आणि नवोन्मेषवरील राष्ट्रीय परिषदेदरम्यान हा शुभारंभ झाला. या उपक्रमांचा उद्देश भारताच्या खनिज अन्वेषण परिसंस्थेला बळकट करणे आणि खनिज सुरक्षा पुढे नेणे हा आहे.",
+    "points": [
+     "कोळसा आणि खनिकर्म राज्यमंत्री श्री सतीश चंद्र दुबे यांच्या हस्ते १० डिसेंबर २०२६ रोजी सुरू करण्यात आले.",
+     "नवी दिल्ली येथे राष्ट्रीय खनिज अन्वेषण आणि विकास ट्रस्टद्वारे आयोजित.",
+     "भूवैज्ञानिक मुख्य नमुने जतन करणे आणि खनिज पट्ट्यांमध्ये अन्वेषण वेगवान करणे हा उद्देश आहे.",
+     "खनिज सुरक्षा वाढवून आत्मनिर्भर भारताच्या स्वप्नाला पाठबळ देतो."
+    ],
+    "static_gk": "राष्ट्रीय खनिज अन्वेषण आणि विकास ट्रस्ट खनिकर्म मंत्रालयांतर्गत कार्य करते.",
+    "mcqs": [
+     {
+      "question": "राष्ट्रीय मुख्य भांडार कार्यक्रम कोणी सुरू केला?",
+      "options": [
+       "श्री सतीश चंद्र दुबे",
+       "श्री केशव चंद्र",
+       "डॉ. वीणा कुमारी डर्मल",
+       "श्रीमती फरीदा एम. नाईक"
+      ],
+      "explanation": "कोळसा आणि खनिकर्म राज्यमंत्री श्री सतीश चंद्र दुबे यांनी या कार्यक्रमाचा शुभारंभ केला."
+     },
+     {
+      "question": "खनिज अन्वेषण आणि नवोन्मेषवरील राष्ट्रीय परिषद कोणत्या संस्थेने आयोजित केली होती?",
+      "options": [
+       "नीती आयोग",
+       "राष्ट्रीय खनिज अन्वेषण आणि विकास ट्रस्ट",
+       "भारतीय भूवैज्ञानिक सर्वेक्षण",
+       "पृथ्वी विज्ञान मंत्रालय"
+      ],
+      "explanation": "ही परिषद राष्ट्रीय खनिज अन्वेषण आणि विकास ट्रस्ट (NMEDT) द्वारे आयोजित करण्यात आली होती."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Mineral Exploration and Development Trust",
+    "short": "NMEDT",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "0bb0894c11f9",
+  "date": "2026-12-10",
+  "time": "2026-12-10T20:49+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348000",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "India and U.S. Launch Energy Security Partnership",
+    "one_liner": "India and the United States formally launched the India-U.S Energy Security Partnership during a virtual meeting.",
+    "summary": "Petroleum and Natural Gas Minister Hardeep Singh Puri and U.S. Secretary of Energy Chris Wright launched the India-U.S Energy Security Partnership (ESP) in a virtual meeting. The partnership focuses on four technical pillars: Oil and Gas, Power, Emerging Fuels and Technologies, and Critical Minerals. It aims to expand energy trade, advance innovation via the I3KN network, and promote civil nuclear cooperation under the SHANTI Act, 2025.",
+    "points": [
+     "Launched on December 10, 2026, by Hardeep Singh Puri and Chris Wright.",
+     "Based on four technical pillars including Critical Minerals and Emerging Fuels.",
+     "Establishes the Innovation, Incubation, and Investment Knowledge Network (I3KN).",
+     "Welcomes the enactment of India's SHANTI Act, 2025 for nuclear energy."
+    ],
+    "static_gk": "The United States Department of Energy has its headquarters in Washington, D.C.",
+    "mcqs": [
+     {
+      "question": "Who launched the India-U.S. Energy Security Partnership along with Minister Hardeep Singh Puri?",
+      "options": [
+       "Donald J. Trump",
+       "Chris Wright",
+       "Antony Blinken",
+       "Jennifer Granholm"
+      ],
+      "explanation": "U.S. Secretary of Energy Chris Wright formally launched the partnership with Minister Hardeep Singh Puri."
+     },
+     {
+      "question": "How many technical pillars are included in the India-U.S. Energy Security Partnership?",
+      "options": [
+       "Two",
+       "Three",
+       "Four",
+       "Five"
+      ],
+      "explanation": "The partnership includes four technical pillars focused on Oil and Gas, Power, Emerging Fuels and Technologies, and Critical Minerals."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারত ও যুক্তরাষ্ট্র জ্বালানি নিরাপত্তা অংশীদারিত্ব শুরু করেছে",
+    "one_liner": "একটি ভার্চুয়াল বৈঠকে ভারত ও যুক্তরাষ্ট্র আনুষ্ঠানিকভাবে ভারত-যুক্তরাষ্ট্র জ্বালানি নিরাপত্তা অংশীদারিত্ব শুরু করেছে।",
+    "summary": "পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস মন্ত্রী হরদীপ সিং পুরী এবং যুক্তরাষ্ট্রের জ্বালানি সচিব ক্রিস রাইট একটি ভার্চুয়াল বৈঠকে ভারত-যুক্তরাষ্ট্র জ্বালানি নিরাপত্তা অংশীদারিত্ব (ESP) চালু করেছেন। অংশীদারিত্বটি চারটি প্রযুক্তিগত স্তম্ভের ওপর ফোকাস করে: তেল ও গ্যাস, শক্তি, উদীয়মান জ্বালানি ও প্রযুক্তি এবং গুরুত্বপূর্ণ খনিজ। এর লক্ষ্য শক্তি বাণিজ্য প্রসারিত করা, I3KN নেটওয়ার্কের মাধ্যমে উদ্ভাবনকে এগিয়ে নেওয়া এবং শান্তি আইন, ২০২৫ (SHANTI Act, 2025)-এর অধীনে বেসামরিক পারমাণবিক সহযোগিতাকে উন্নীত করা।",
+    "points": [
+     "হরদীপ সিং পুরী এবং ক্রিস রাইট দ্বারা ২০২৬ সালের ১০ ডিসেম্বর চালু করা হয়।",
+     "গুরুত্বপূর্ণ খনিজ এবং উদীয়মান জ্বালানি সহ চারটি প্রযুক্তিগত স্তম্ভের ওপর ভিত্তি করে তৈরি।",
+     "ইনোভেশন, ইনকিউবেশন অ্যান্ড ইনভেস্টমেন্ট নলেজ নেটওয়ার্ক (I3KN) প্রতিষ্ঠা করে।",
+     "পারমাণবিক শক্তির জন্য ভারতের শান্তি আইন, ২০২৫ (SHANTI Act, 2025) প্রণয়নকে স্বাগত জানায়।"
+    ],
+    "static_gk": "মার্কিন যুক্তরাষ্ট্র জ্বালানি বিভাগের সদর দফতর ওয়াশিংটন, ডি.সি.-তে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "মন্ত্রী হরদীপ সিং পুরীর সাথে কে ভারত-যুক্তরাষ্ট্র জ্বালানি নিরাপত্তা অংশীদারিত্ব চালু করেছিলেন?",
+      "options": [
+       "ডোনাল্ড জে. ট্রাম্প",
+       "ক্রিস রাইট",
+       "অ্যান্টনি ব্লিঙ্কেন",
+       "জেনিফার গ্র্যানহোম"
+      ],
+      "explanation": "যুক্তরাষ্ট্রের জ্বালানি সচিব ক্রিস রাইট মন্ত্রী হরদীপ সিং পুরীর সাথে আনুষ্ঠানিকভাবে অংশীদারিত্ব শুরু করেন।"
+     },
+     {
+      "question": "ভারত-যুক্তরাষ্ট্র জ্বালানি নিরাপত্তা অংশীদারিত্বে কতগুলি প্রযুক্তিগত স্তম্ভ অন্তর্ভুক্ত রয়েছে?",
+      "options": [
+       "দুটি",
+       "তিনটি",
+       "চারটি",
+       "পাঁচটি"
+      ],
+      "explanation": "অংশীদারিত্বটিতে তেল ও গ্যাস, শক্তি, উদীয়মান জ্বালানি ও প্রযুক্তি এবং গুরুত্বপূর্ণ খনিজ পদার্থে ফোকাস করা চারটি প্রযুক্তিগত স্তম্ভ অন্তর্ভুক্ত রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत और अमेरिका ने ऊर्जा सुरक्षा साझेदारी की शुरुआत की",
+    "one_liner": "भारत और संयुक्त राज्य अमेरिका ने एक आभासी बैठक के दौरान औपचारिक रूप से भारत-अमेरिका ऊर्जा सुरक्षा साझेदारी की शुरुआत की।",
+    "summary": "पेट्रोलियम और प्राकृतिक गैस मंत्री हरदीप सिंह पुरी और अमेरिकी ऊर्जा सचिव क्रिस राइट ने एक आभासी बैठक में भारत-अमेरिका ऊर्जा सुरक्षा साझेदारी (ESP) की शुरुआत की। यह साझेदारी चार तकनीकी स्तंभों पर केंद्रित है: तेल और गैस, बिजली, उभरते हुए ईंधन और प्रौद्योगिकियां, और महत्वपूर्ण खनिज। इसका उद्देश्य ऊर्जा व्यापार का विस्तार करना, I3KN नेटवर्क के माध्यम से नवाचार को आगे बढ़ाना और SHANTI अधिनियम, 2025 के तहत नागरिक परमाणु सहयोग को बढ़ावा देना है।",
+    "points": [
+     "हरदीप सिंह पुरी और क्रिस राइट द्वारा 10 दिसंबर 2026 को शुभारंभ किया गया।",
+     "महत्वपूर्ण खनिजों और उभरते ईंधनों सहित चार तकनीकी स्तंभों पर आधारित।",
+     "नवाचार, इनक्यूबेशन और निवेश ज्ञान नेटवर्क (I3KN) की स्थापना करता है।",
+     "परमाणु ऊर्जा के लिए भारत के SHANTI अधिनियम, 2025 के अधिनियमन का स्वागत करता है।"
+    ],
+    "static_gk": "संयुक्त राज्य अमेरिका के ऊर्जा विभाग का मुख्यालय वाशिंगटन, डी.सी. में है।",
+    "mcqs": [
+     {
+      "question": "मंत्री हरदीप सिंह पुरी के साथ भारत-अमेरिका ऊर्जा सुरक्षा साझेदारी की शुरुआत किसने की?",
+      "options": [
+       "डोनाल्ड जे. ट्रम्प",
+       "क्रिस राइट",
+       "एंथनी ब्लिंकन",
+       "जेनिफर ग्रैनholm"
+      ],
+      "explanation": "अमेरिकी ऊर्जा सचिव क्रिस राइट ने मंत्री हरदीप सिंह पुरी के साथ औपचारिक रूप से साझेदारी की शुरुआत की।"
+     },
+     {
+      "question": "भारत-अमेरिका ऊर्जा सुरक्षा साझेदारी में कितने तकनीकी स्तंभ शामिल हैं?",
+      "options": [
+       "दो",
+       "तीन",
+       "चार",
+       "पाँच"
+      ],
+      "explanation": "साझेदारी में तेल और गैस, बिजली, उभरते ईंधन और प्रौद्योगिकियों, और महत्वपूर्ण खनिजों पर केंद्रित चार तकनीकी स्तंभ शामिल हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारत आणि अमेरिक tने ऊर्जा सुरक्षा भागीदारी सुरू केली (India and U.S. Launch Energy Security Partnership)",
+    "one_liner": "भारत आणि युनायटेड स्टेट्सने आभासी बैठकीदरम्यान भारत-अमेरिका ऊर्जा सुरक्षा भागीदारी औपचारिकपणे सुरू केली.",
+    "summary": "पेट्रोलियम आणि नैसर्गिक वायू मंत्री हरदीप सिंग पुरी आणि अमेरिकेचे ऊर्जा सचिव ख्रिस राईट यांनी आभासी बैठकीत भारत-अमेरिका ऊर्जा सुरक्षा भागीदारी (ESP) सुरू केली. ही भागीदारी चार तांत्रिक स्तंभांवर लक्ष केंद्रित करते: तेल आणि वायू, वीज, उदयोन्मुख इंधन आणि तंत्रज्ञान, आणि महत्त्वपूर्ण खनिजे. ऊर्जा व्यापार विस्तार करणे, आय३केएन (I3KN) नेटवर्कद्वारे नवोन्मेष पुढे नेणे आणि शांती कायदा, २०२५ (SHANTI Act, 2025) अंतर्गत नागरी आण्विक सहकार्य वाढवणे हा याचा उद्देश आहे.",
+    "points": [
+     "हरदीप सिंग पुरी आणि ख्रिस राईट यांच्याद्वारे १० डिसेंबर २०२६ रोजी सुरू करण्यात आले.",
+     "महत्त्वपूर्ण खनिजे आणि उदयोन्मुख इंधनांसह चार तांत्रिक स्तंभांवर आधारित.",
+     "इनोव्हेशन, इन्क्युबेशन, अँड इन्व्हेस्टमेंट नॉलेज नेटवर्क (I3KN) स्थापित करते.",
+     "अणुऊर्जेसाठी भारताच्या शांती कायदा, २०२५ च्या अंमलबजावणीचे स्वागत करते."
+    ],
+    "static_gk": "युनायटेड स्टेट्स डिपार्टमेंट ऑफ एनर्जीचे मुख्यालय वॉशिंग्टन, डी.सी. येथे आहे.",
+    "mcqs": [
+     {
+      "question": "मंत्री हरदीप सिंग पुरी यांच्यासह भारत-अमेरिका ऊर्जा सुरक्षा भागीदारी कोणी सुरू केली?",
+      "options": [
+       "डोनाल्ड जे. ट्रम्प",
+       "ख्रिस राईट",
+       "अँटनी ब्लिंकन",
+       "जेनिफर ग्रॅनहोल्म"
+      ],
+      "explanation": "अमेरिकेचे ऊर्जा सचिव ख्रिस राईट यांनी मंत्री हरदीप सिंग पुरी यांच्यासह औपचारिकपणे भागीदारी सुरू केली."
+     },
+     {
+      "question": "भारत-अमेरिका ऊर्जा सुरक्षा भागीदारीमध्ये किती तांत्रिक स्तंभ समाविष्ट आहेत?",
+      "options": [
+       "दोन",
+       "तीन",
+       "चार",
+       "पाच"
+      ],
+      "explanation": "या भागीदारीमध्ये तेल आणि वायू, वीज, उदयोन्मुख इंधन आणि तंत्रज्ञान, आणि महत्त्वपूर्ण खनिजे यावर केंद्रित चार तांत्रिक स्तंभ समाविष्ट आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "United States",
+    "short": "US",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Capital of United States: Washington, D.C.",
+    "bn": "মার্কিন যুক্তরাষ্ট্র-এর রাজধানী: ওয়াশিংটন ডি. সি.",
+    "hi": "संयुक्त राज्य की राजधानी: वॉशिंगटन डी॰ सी॰",
+    "mr": "अमेरिकेची संयुक्त संस्थाने ची राजधानी: वॉशिंग्टन"
+   },
+   {
+    "en": "Currency of United States: United States dollar",
+    "bn": "মার্কিন যুক্তরাষ্ট্র-এর মুদ্রা: মার্কিন ডলার",
+    "hi": "संयुक्त राज्य की मुद्रा: अमेरिकी डॉलर",
+    "mr": "अमेरिकेची संयुक्त संस्थाने चे चलन: अमेरिकन डॉलर"
+   }
+  ]
+ },
+ {
+  "id": "4e6ab98e74ce",
+  "date": "2026-12-10",
+  "time": "2026-12-10T20:49+05:30",
+  "region": "maharashtra",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347861",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Indian Railways Approves LTT Coaching Terminus Expansion in Mumbai",
+    "one_liner": "Indian Railways approved the development of Lokmanya Tilak Terminus in Mumbai at ₹468 crore to handle 47 additional daily train pairs.",
+    "summary": "Indian Railways has approved the development of the Lokmanya Tilak Terminus (LTT) at Kurla, Mumbai, at an estimated cost of ₹468 crore. The project expands terminal capacity to accommodate an additional 47 pairs of non-suburban trains daily. It includes constructing four platform lines, two main lines, stabling lines, pit lines, and improving passenger amenities with seven elevators, seven escalators, and three foot over bridges.",
+    "points": [
+     "Project cost is approved at ₹468 crore.",
+     "Located at Lokmanya Tilak Terminus (LTT) in Kurla, Mumbai.",
+     "Aims to accommodate 47 additional pairs of long-distance trains daily.",
+     "Includes installation of seven elevators, seven escalators, and three Foot Over Bridges."
+    ],
+    "static_gk": "Mumbai is the headquarters of both the Central Railway and Western Railway zones of Indian Railways.",
+    "mcqs": [
+     {
+      "question": "What is the estimated cost approved for the development of the LTT coaching terminus in Mumbai?",
+      "options": [
+       "₹368 crore",
+       "₹468 crore",
+       "₹568 crore",
+       "₹668 crore"
+      ],
+      "explanation": "Indian Railways approved the development of LTT in Mumbai at an estimated cost of ₹468 crore."
+     },
+     {
+      "question": "How many additional pairs of long-distance trains will LTT be able to accommodate daily after development?",
+      "options": [
+       "27 pairs",
+       "37 pairs",
+       "47 pairs",
+       "57 pairs"
+      ],
+      "explanation": "The project will allow LTT to accommodate an additional 47 pairs of non-suburban trains per day."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারতীয় রেল মুম্বাইতে এলটিটি কোচিং টার্মিনাস সম্প্রসারণের অনুমোদন দিল",
+    "one_liner": "ভারতীয় রেল মুম্বাইতে লোকমান্য তিলক টার্মিনাসের উন্নয়নের জন্য ৪৬৮ কোটি টাকা মঞ্জুর করেছে, যাতে প্রতিদিন অতিরিক্ত ৪৭ জোড়া ট্রেন পরিচালনা করা যায়।",
+    "summary": "ভারতীয় রেল মুম্বাইয়ের কুরলায় অবস্থিত লোকমান্য তিলক টার্মিনাস (LTT)-এর উন্নয়নের জন্য আনুমানিক ৪৬৮ কোটি টাকা খরচ অনুমোদন করেছে। এই প্রকল্পটি প্রতিদিন অতিরিক্ত ৪৭ জোড়া নন-সাবআর্বান ট্রেন চলাচলের জন্য টার্মিনাসের ক্ষমতা বৃদ্ধি করে। এর মধ্যে চারটি প্ল্যাটফর্ম লাইন, দুটি মেইন লাইন, স্টেবলিং লাইন, পিট লাইন নির্মাণ এবং সাতটি লিফট, সাতটি escalator এবং তিনটি ফুট ওভার ব্রিজ সহ যাত্রীদের সুযোগ-সুবিধার উন্নতি অন্তর্ভুক্ত রয়েছে।",
+    "points": [
+     "প্রকল্পের খরচ ৪৬৮ কোটি টাকা অনুমোদিত হয়েছে।",
+     "মুম্বাইয়ের কুরলার লোকমান্য তিলক টার্মিনাস (LTT)-এ অবস্থিত।",
+     "প্রতিদিন অতিরিক্ত ৪৭ জোড়া দূরপাল্লার ট্রেন চলাচলের ব্যবস্থা করার লক্ষ্য রয়েছে।",
+     "সাতটি লিফট, সাতটি escalator এবং তিনটি ফুট ওভার ব্রিজ স্থাপন অন্তর্ভুক্ত রয়েছে।"
+    ],
+    "static_gk": "মুম্বাই ভারতীয় রেলওয়ের সেন্ট্রাল রেলওয়ে এবং ওয়েস্টার্ন রেলওয়ে উভয় জোনেরই সদর দপ্তর।",
+    "mcqs": [
+     {
+      "question": "মুম্বাইতে এলটিটি কোচিং টার্মিনাসের উন্নয়নের জন্য অনুমোদিত আনুমানিক খরচ কত?",
+      "options": [
+       "৩৬৮ কোটি টাকা",
+       "৪৬৮ কোটি টাকা",
+       "৫৬৮ কোটি টাকা",
+       "৬৬৮ কোটি টাকা"
+      ],
+      "explanation": "ভারতীয় রেল মুম্বাইতে LTT-এর উন্নয়নের জন্য আনুমানিক ৪৬৮ কোটি টাকা খরচ অনুমোদন করেছে।"
+     },
+     {
+      "question": "উন্নয়নের পর এলটিটি প্রতিদিন কত জোড়া অতিরিক্ত দূরপাল্লার ট্রেন পরিচালনা করতে সক্ষম হবে?",
+      "options": [
+       "২৭ জোড়া",
+       "৩৭ জোড়া",
+       "৪৭ জোড়া",
+       "৫৭ জোড়া"
+      ],
+      "explanation": "এই প্রকল্পটি LTT-কে প্রতিদিন অতিরিক্ত ৪৭ জোড়া নন-সাবআর্বান ট্রেন পরিচালনা করার সুযোগ করে দেবে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारतीय रेलवे ने मुंबई में एलटीटी कोचिंग टर्मिनल के विस्तार को मंजूरी दी",
+    "one_liner": "भारतीय रेलवे ने 47 अतिरिक्त दैनिक ट्रेन जोड़ियों को संभालने के लिए ₹468 करोड़ की लागत से मुंबई में लोकमान्य तिलक टर्मिनस के विकास को मंजूरी दी।",
+    "summary": "भारतीय रेलवे ने मुंबई के कुर्ला स्थित लोकमान्य तिलक टर्मिनस (LTT) के विकास को ₹468 करोड़ की अनुमानित लागत पर मंजूरी दे दी है। इस परियोजना से प्रतिदिन 47 अतिरिक्त जोड़ी गैर-उपमात (नॉन-सबअर्बन) ट्रेनों को समायोजित करने के लिए टर्मिनल की क्षमता का विस्तार होता है। इसमें चार प्लेटफॉर्म लाइन, दो मुख्य लाइन, स्टेबलिंग लाइन, पिट लाइन का निर्माण और सात लिफ्टों, सात एस्केलेटर तथा तीन फुट ओवर ब्रिज के साथ यात्री सुविधाओं में सुधार शामिल है।",
+    "points": [
+     "परियोजना की लागत ₹468 करोड़ स्वीकृत की गई है।",
+     "मुंबई के कुर्ला में लोकमान्य तिलक टर्मिनस (LTT) में स्थित है।",
+     "इसका उद्देश्य प्रतिदिन 47 अतिरिक्त जोड़ी लंबी दूरी की ट्रेनों को समायोजित करना है।",
+     "इसमें सात लिफ्टों, सात एस्केलेटर और तीन फुट ओवर ब्रिज की स्थापना शामिल है।"
+    ],
+    "static_gk": "मुंबई भारतीय रेलवे के मध्य रेलवे (Central Railway) और पश्चिम रेलवे (Western Railway) दोनों ज़ोन का मुख्यालय है।",
+    "mcqs": [
+     {
+      "question": "मुंबई में एलटीटी कोचिंग टर्मिनल के विकास के लिए स्वीकृत अनुमानित लागत क्या है?",
+      "options": [
+       "₹368 करोड़",
+       "₹468 करोड़",
+       "₹568 करोड़",
+       "₹668 करोड़"
+      ],
+      "explanation": "भारतीय रेलवे ने ₹468 करोड़ की अनुमानित लागत पर मुंबई में LTT के विकास को मंजूरी दी।"
+     },
+     {
+      "question": "विकास के बाद एलटीटी प्रतिदिन लंबी दूरी की कितनी अतिरिक्त जोड़ियों को समायोजित करने में सक्षम होगी?",
+      "options": [
+       "27 जोड़ी",
+       "37 जोड़ी",
+       "47 जोड़ी",
+       "57 जोड़ी"
+      ],
+      "explanation": "इस परियोजना से LTT प्रतिदिन 47 अतिरिक्त जोड़ी गैर-उपमात (नॉन-सबअर्बन) ट्रेनों को समायोजित कर सकेगा।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारतीय रेल्वेने मुंबईतील एलटीटी कोचिंग टर्मिनस विस्ताराला मंजुरी दिली",
+    "one_liner": "भारतीय रेल्वेने दररोज ४७ अतिरिक्त रेल्ওয়ে जोडड्या हाताळण्यासाठी मुंबईतील लोकमान्य टिळक टर्मिनसच्या विकासाला ४६८ कोटी रुपयांना मंजुरी दिली.",
+    "summary": "भारतीय रेल्वेने मुंबईतील कुर्ला येथील लोकमान्य टिळक टर्मिनस (LTT) च्या विकासाला अंदाजे ४६८ कोटी रुपये खर्चाने मंजुरी दिली आहे. या प्रकल्पामुळे दररोज अतिरिक्त ४७ उपनगरीय नसलेल्या ट्रेन जोडड्या सामावून घेण्यासाठी टर्मिनसची क्षमता वाढेल. यात चार प्लॅटफॉर्म लाईन्स, दोन मुख्य लाईन्स, स्टेबलिंग लाईन्स, पिट लाईन्स तयार करणे आणि सात लिफ्ट, सात एस्केलेटर आणि तीन फूट ओव्हर ब्रिजसह प्रवासी सुविधा सुधारणे समाविष्ट आहे.",
+    "points": [
+     "प्रकल्पाचा खर्च ४६८ कोटी रुपये मंजूर झाला आहे.",
+     "मुंबईतील कुर्ला येथील लोकमान्य टिळक टर्मिनस (LTT) येथे स्थित आहे.",
+     "दररोज ४७ अतिरिक्त लांब पल्ल्याच्या गाड्यांच्या जोड्या सामावून घेणे हा उद्देश आहे.",
+     "सात लिफ्ट, सात एस्केलेटर आणि तीन फूट ओव्हर ब्रिज बसवण्याचा समावेश आहे."
+    ],
+    "static_gk": "मुंबई हे भारतीय रेल्वेच्या मध्य रेल्वे आणि पश्चिम रेल्वे या दोन्ही विभागांचे मुख्यालय आहे.",
+    "mcqs": [
+     {
+      "question": "मुंबईतील एलटीटी कोचिंग टर्मिनसच्या विकासासाठी मंजूर झालेला अंदाजे खर्च किती आहे?",
+      "options": [
+       "३६८ कोटी रुपये",
+       "४६८ कोटी रुपये",
+       "५६८ कोटी रुपये",
+       "६६८ कोटी रुपये"
+      ],
+      "explanation": "भारतीय रेल्वेने मुंबईतील एलटीटीच्या विकासाला अंदाजे ४६८ कोटी रुपये खर्चाने मंजुरी दिली."
+     },
+     {
+      "question": "विकासानंतर एलटीटी दररोज लांब पल्ल्याच्या गाड्यांच्या किती अतिरिक्त जोड्या सामावून घेण्यास सक्षम होईल?",
+      "options": [
+       "२७ जोड्या",
+       "३७ जोड्या",
+       "४७ जोड्या",
+       "५७ जोड्या"
+      ],
+      "explanation": "या प्रकल्पामुळे एलटीटी दररोज अतिरिक्त ४७ उपनगरीय नसलेल्या ट्रेनच्या जोड्या सामावून घेऊ शकेल."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Railways",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Central Railway",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Ministry of Railways was established in 1905",
+    "bn": "রেল মন্ত্রক প্রতিষ্ঠিত হয় 1905 সালে",
+    "hi": "रेल मंत्रालय की स्थापना: 1905",
+    "mr": "भारतीय रेल्वे मंत्रालय ची स्थापना: 1905"
+   }
+  ]
+ },
+ {
+  "id": "26ab15a88e39",
+  "date": "2026-12-10",
+  "time": "2026-12-10T20:49+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347838",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Scientists Explain Spinning Jets in Sun's Atmosphere via Simulations",
+    "one_liner": "An international team of scientists used 3D simulations to explain the rapid spinning of spicules in the Sun's atmosphere.",
+    "summary": "Scientists from the Indian Institute of Astrophysics and Australia used 3D numerical simulations to explain why jet-like structures called spicules in the Sun's atmosphere appear to spin rapidly. The study revealed that dense plasma forms extended curtain-like structures and interacts with spiralling plasma columns named Coronal Swirling Conduits (CoSCos), producing rotational signatures.",
+    "points": [
+     "Spicules are narrow jets of magnetised plasma ejected from the chromosphere.",
+     "Simulations were performed using high-performance computing including the Param Pravega supercomputer.",
+     "Newly identified spiralling plasma columns were named Coronal Swirling Conduits (CoSCos).",
+     "Research was published in The Astrophysical Journal."
+    ],
+    "static_gk": "The Indian Institute of Astrophysics (IIA) is headquartered in Bengaluru, Karnataka.",
+    "mcqs": [
+     {
+      "question": "What are the narrow jets of magnetised plasma ejected from the Sun's chromosphere called?",
+      "options": [
+       "Spicules",
+       "Coronas",
+       "Photospheres",
+       "Convection zones"
+      ],
+      "explanation": "Spicules are narrow jets of magnetised plasma ejected from the chromosphere."
+     },
+     {
+      "question": "Which supercomputer was used for computations during the study on solar spicules?",
+      "options": [
+       "Param Siddhi",
+       "Param Pravega",
+       "Pratyush",
+       "Mihir"
+      ],
+      "explanation": "The simulations used high-performance computing resources including the Param Pravega supercomputer at IISc Bengaluru."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বিজ্ঞানীরা সিমুলেশনের মাধ্যমে সূর্যের বায়ুমণ্ডলে ঘূর্ণায়মান জেটের ব্যাখ্যা দিলেন",
+    "one_liner": "বিজ্ঞানীদের একটি আন্তর্জাতিক দল সূর্যের বায়ুমণ্ডলে স্পিকিউলগুলির দ্রুত ঘূর্ণন ব্যাখ্যা করতে থ্রি-ডি সিমুলেশন ব্যবহার করেছে।",
+    "summary": "ভারতীয় ইনস্টিটিউট অফ অ্যাস্ট্রোফিজিক্স এবং অস্ট্রেলিয়ার বিজ্ঞানীরা সূর্যের বায়ুমণ্ডলে স্পিকিউল নামক জেট সদৃশ কাঠামো কেন দ্রুত ঘোরে তা ব্যাখ্যা করার জন্য থ্রি-ডি সংখ্যাসূচক সিমুলেশন ব্যবহার করেছেন। গবেষণায় দেখা গেছে যে ঘন প্লাজমা বর্ধিত পর্দা সদৃশ কাঠামো তৈরি করে এবং কোরোনাল সোয়ার্লিং কন্ডুইটস (CoSCos) নামক সর্পিল প্লাজমা কলামের সাথে মিথস্ক্রিয়া করে ঘূর্ণন সংক্রান্ত বৈশিষ্ট্য তৈরি করে।",
+    "points": [
+     "স্পিকিউল হল ক্রোমোস্ফিয়ার থেকে নিক্ষিপ্ত চুম্বকীয় প্লাজমার সরু জেট।",
+     "পরাম প্রবীণা সুপারকম্পিউটার সহ উচ্চ-ক্ষমতাসম্পন্ন কম্পিউটিং ব্যবহার করে সিমুলেশন করা হয়েছিল।",
+     "নতুন চিহ্নিত সর্পিল প্লাজমা কলামগুলির নাম দেওয়া হয়েছে কোরোনাল সোয়ার্লিং কন্ডুইটস (CoSCos)।",
+     "গবেষণাটি দ্য অ্যাস্ট্রোফিজিক্যাল জার্নাল-এ প্রকাশিত হয়েছে।"
+    ],
+    "static_gk": "ইন্ডিয়ান ইনস্টিটিউট অফ অ্যাস্ট্রোফিজিক্স (IIA)-এর সদর দপ্তর কর্ণাটকের বেঙ্গালুরুতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "সূর্যের ক্রোমোস্ফিয়ার থেকে নিক্ষিপ্ত চুম্বকীয় প্লাজমার সরু জেটগুলিকে কী বলা হয়?",
+      "options": [
+       "স্পিকিউল",
+       "কোরোনা",
+       "ফোটোস্ফিয়ার",
+       "কনভেকশন জোন"
+      ],
+      "explanation": "স্পিকিউল হল ক্রোমোস্ফিয়ার থেকে নিক্ষিপ্ত চুম্বকীয় প্লাজমার সরু জেট।"
+     },
+     {
+      "question": "সৌর স্পিকিউল সম্পর্কিত গবেষণার সময় গণনার জন্য কোন সুপারকম্পিউটারটি ব্যবহার করা হয়েছিল?",
+      "options": [
+       "পরাম সিদ্ধি",
+       "পরাম প্রবীণা",
+       "প্রত্যুষ",
+       "মিহির"
+      ],
+      "explanation": "সিমুলেশনগুলিতে বেঙ্গালুরুর IISc-এর পরাম প্রবীণা সুপারকম্পিউটার সহ উচ্চ-ক্ষমতাসম্পন্ন কম্পিউটিং সম্পদ ব্যবহার করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "वैज्ञानिकों ने सिमुलेशन के माध्यम से सूर्य के वायुमंडल में घूमने वाले जेट्स की व्याख्या की",
+    "one_liner": "वैज्ञानिकों की एक अंतरराष्ट्रीय टीम ने सूर्य के वायुमंडल में स्पिक्यूल्स के तेजी से घूमने की व्याख्या करने के लिए 3D सिमुलेशन का उपयोग किया।",
+    "summary": "भारतीय ताराभौतिकी संस्थान (Indian Institute of Astrophysics) और ऑस्ट्रेलिया के वैज्ञानिकों ने 3D संख्यात्मक सिमुलेशन का उपयोग करके यह समझाया कि सूर्य के वायुमंडल में स्पिक्यूल्स नामक जेट जैसी संरचनाएं तेजी से घूमती हुई क्यों दिखाई देती हैं। अध्ययन से पता चला कि घना प्लाज्मा विस्तारित पर्दे जैसी संरचनाएं बनाता है और कोरोनल स्वार्लिंग कॉनड्यूट्स (CoSCos) नामक सर्पिल प्लाज्मा कॉलम के साथ बातचीत करता है, जिससे घूर्णन हस्ताक्षर उत्पन्न होते हैं।",
+    "points": [
+     "स्पिक्यूल्स क्रोमोस्फेयर से उत्सर्जित चुम्बकीय प्लाज्मा के संकीर्ण जेट हैं।",
+     "सिमुलेशन परम प्रवेग (Param Pravega) सुपरकंप्यूटर सहित उच्च-प्रदर्शन कंप्यूटिंग का उपयोग करके किए गए थे।",
+     "नयी पहचानी गई सर्पिल प्लाज्मा कॉलम का नाम कोरोनल स्वार्लिंग कॉनड्यूट्स (CoSCos) रखा गया।",
+     "शोध द एस्ट्रोफिजिकल जर्नल में प्रकाशित हुआ था।"
+    ],
+    "static_gk": "भारतीय ताराभौतिकी संस्थान (IIA - Indian Institute of Astrophysics) का मुख्यालय बेंगलुरु, कर्नाटक में है।",
+    "mcqs": [
+     {
+      "question": "सूर्य के क्रोमोस्फेयर से उत्सर्जित चुम्बकीय प्लाज्मा के संकीर्ण जेट्स को क्या कहा जाता है?",
+      "options": [
+       "स्पिक्यूल्स",
+       "कोरोना",
+       "फोटोस्फेयर",
+       "संवहन क्षेत्र"
+      ],
+      "explanation": "स्पिक्यूल्स क्रोमोस्फेयर से उत्सर्जित चुम्बकीय प्लाज्मा के संकीर्ण जेट हैं।"
+     },
+     {
+      "question": "सौर स्पिक्यूल्स पर अध्ययन के दौरान गणना के लिए किस सुपरकंप्यूटर का उपयोग किया गया था?",
+      "options": [
+       "परम सिद्धि",
+       "परम प्रवेग",
+       "प्रत्युष",
+       "मिहिर"
+      ],
+      "explanation": "सिमुलेशन ने IISc बेंगलुरु में परम प्रवेग सुपरकंप्यूटर सहित उच्च-प्रदर्शन कंप्यूटिंग संसाधनों का उपयोग किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "शास्त्रज्ञांनी सिम्युलेशनद्वारे सूर्याच्या वातावरणातील फिरणारे जेट स्पष्ट केले",
+    "one_liner": "शास्त्रज्ञांच्या आंतरराष्ट्रीय पथकाने सूर्याच्या वातावरणातील स्पिक्युलच्या वेगाने फिरणाऱ्या गतीचे स्पष्टीकरण देण्यासाठी थ्रीडी सिम्युलेशनचा वापर केला.",
+    "summary": "भारतीय ताराभौतिकी संस्था (Indian Institute of Astrophysics - IIA) आणि ऑस्ट्रेलियाच्या शास्त्रज्ञांनी सूर्याच्या वातावरणातील स्पिक्युल नावाच्या जेटसारख्या संरचना वेगाने का फिरतात हे स्पष्ट करण्यासाठी थ्रीडी संख्यात्मक सिम्युलेशनचा वापर केला. या अभ्यासात असे दिसून आले की दाट प्लाझ्मा विस्तारित पडद्यासारख्या संरचना तयार करतो आणि कोरोनल स्वार्लिंग कंड्युट्स (CoSCos) नावाच्या फिरणाऱ्या प्लाझ्मा स्तंभांशी परस्परसंवाद साधतो, ज्यामुळे घूर्णन स्वाक्षरी तयार होतात.",
+    "points": [
+     "स्पिक्युल हे क्रोमोस्फियरमधून बाहेर फेकले जाणारे चुंबकीकृत प्लाझ्माचे अरुंद जेट आहेत.",
+     "पराम प्रवेग सुपरकंप्युटरसह उच्च-कार्यक्षमता संगणनाचा वापर करून सिम्युलेशन केले गेले.",
+     "नवीन ओळखल्या गेलेल्या फिरणाऱ्या प्लाझ्मा स्तंभांना कोरोनल स्वार्लिंग कंड्युट्स (CoSCos) असे नाव देण्यात आले.",
+     "हे संशोधन द ॲस्ट्रोफिजिकल जर्नलमध्ये प्रकाशित झाले."
+    ],
+    "static_gk": "भारतीय ताराभौतिकी संस्था (IIA) चे मुख्यालय कर्नाटक राज्यातील बंगळुरू येथे आहे.",
+    "mcqs": [
+     {
+      "question": "सूर्याच्या क्रोमोस्फियरमधून बाहेर फेकल्या जाणाऱ्या चुंबकीकृत प्लाझ्माच्या अरुंद जेट्सना काय म्हणतात?",
+      "options": [
+       "स्पिक्युल",
+       "कोरोना",
+       "फोटोस्फेअर",
+       "कन्व्हेक्शन झोन"
+      ],
+      "explanation": "स्पिक्युल हे क्रोमोस्फियरमधून बाहेर फेकले जाणारे चुंबकीकृत प्लाझ्माचे अरुंद जेट आहेत."
+     },
+     {
+      "question": "सौर स्पिक्युलवरील अभ्यासादरम्यान गणनेसाठी कोणत्या सुपरकंप्युटरचा वापर करण्यात आला?",
+      "options": [
+       "पराम सिद्धी",
+       "पराम प्रवेग",
+       "प्रत्युष",
+       "मिहिर"
+      ],
+      "explanation": "सिम्युलेशनसाठी बंगळुरू येथील आयआयएससी (IISc) मधील पराम प्रवेग सुपरकंप्युटरसह उच्च-कार्यक्षमता संगणन संसाधनांचा वापर केला गेला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Institute of Astrophysics",
+    "short": "IIA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Department of Science and Technology",
+    "short": "DST",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": []
+ },
+ {
+  "id": "f50c712c3d2e",
+  "date": "2026-12-10",
+  "time": "2026-12-10T20:49+05:30",
+  "region": "maharashtra",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347850",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "MSDE Launches MSME Group Training Model Pilot in Pune",
+    "one_liner": "The Ministry of Skill Development and Entrepreneurship launched the MSME Group Training Organisation Model Pilot in Pune.",
+    "summary": "The Ministry of Skill Development and Entrepreneurship, in collaboration with the Government of Maharashtra and Board of Apprenticeship Training, launched the MSME Group Training Organisation Model Pilot during a workshop in Pune. The initiative aims to expand apprenticeship adoption among MSMEs using a cluster-based approach, connecting approximately 20 MSMEs and at least 100 apprentices with shared training infrastructure.",
+    "points": [
+     "Launched at YASHADA in Pune, Maharashtra.",
+     "Introduced the MSME Group Training Organisation (GTO) Model Pilot.",
+     "Framework involves clusters of roughly 20 MSMEs and at least 100 apprentices.",
+     "Promotes the Apprenticeship Embedded Degree Programme (AEDP)."
+    ],
+    "static_gk": "YASHADA (Yashwantrao Chavan Academy of Development Administration) is located in Pune, Maharashtra.",
+    "mcqs": [
+     {
+      "question": "Where was the workshop for launching the MSME Group Training Model Pilot held?",
+      "options": [
+       "Mumbai",
+       "Nagpur",
+       "Pune",
+       "Nashik"
+      ],
+      "explanation": "The workshop was held at Yashwantrao Chavan Academy of Development Administration (YASHADA), Pune."
+     },
+     {
+      "question": "Approximately how many MSMEs are envisaged per cluster under the GTO Model Pilot?",
+      "options": [
+       "10 MSMEs",
+       "20 MSMEs",
+       "50 MSMEs",
+       "100 MSMEs"
+      ],
+      "explanation": "The model envisages clusters comprising approximately 20 MSMEs and at least 100 apprentices."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এমএসডিই পুনেতে এমএসএমই গ্রুপ ট্রেনিং মডেল পাইলট চালু করল",
+    "one_liner": "দক্ষতা উন্নয়ন ও উদ্যোক্তা মন্ত্রক পুনেতে এমএসএমই গ্রুপ ট্রেনিং অর্গানাইজেশন মডেল পাইলট চালু করেছে।",
+    "summary": "দক্ষতা উন্নয়ন ও উদ্যোক্তা মন্ত্রক, মহারাষ্ট্র সরকার এবং বোর্ড অফ অপ্রেন্টিসশিপ ট্রেনিং-এর সহযোগিতায় পুনেতে একটি কর্মশালার সময় এমএসএমই গ্রুপ ট্রেনিং অর্গানাইজেশন মডেল পাইলট চালু করেছে। এই উদ্যোগটির লক্ষ্য ক্লাস্টারভিত্তিক পদ্ধতির মাধ্যমে এমএসএমই-গুলির মধ্যে অপ্রেন্টিসশিপ বা শিক্ষানবিশ প্রথা গ্রহণ প্রসারিত করা, যা প্রায় ২০টি এমএসএমই এবং যৌথ প্রশিক্ষণ পরিকাঠামো সহ অন্তত ১০০ জন শিক্ষানবিশকে সংযুক্ত করে।",
+    "points": [
+     "মহারাষ্ট্রের পুনের ইয়াশাদা (YASHADA)-তে চালু করা হয়েছে।",
+     "এমএসএমই গ্রুপ ট্রেনিং অর্গানাইজেশন (GTO) মডেল পাইলট চালু করা হয়েছে।",
+     "কাঠামোটিতে প্রায় ২০টি এমএসএমই এবং অন্তত ১০০ জন শিক্ষানবিশের ক্লাস্টার জড়িত।",
+     "অপ্রেন্টিসশিপ এমবেডেড ডিগ্রি প্রোগ্রাম (AEDP)-কে প্রচার করে।"
+    ],
+    "static_gk": "ইয়াশাদা (যশবন্তরাও চহ্বান অ্যাকাডেমি অফ ডেভেলপমেন্ট অ্যাডমিনিস্ট্রেশন) মহারাষ্ট্রের পুনেতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "এমএসএমই গ্রুপ ট্রেনিং মডেল পাইলট চালুর জন্য কর্মশালাটি কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "মুম্বাই",
+       "নাগপুর",
+       "পুনে",
+       "নাশিক"
+      ],
+      "explanation": "কর্মশালাটি পুনের যশবন্তরাও চহ্বান অ্যাকাডেমি অফ ডেভেলপমেন্ট অ্যাডমিনিস্ট্রেশন (YASHADA)-তে অনুষ্ঠিত হয়েছিল।"
+     },
+     {
+      "question": "জিটিও মডেল পাইলটের অধীনে প্রতি ক্লাস্টারে আনুমানিক কতগুলি এমএসএমই কল্পনা করা হয়েছে?",
+      "options": [
+       "১০টি এমএসএমই",
+       "২০টি এমএসএমই",
+       "৫০টি এমএসএমই",
+       "১০০টি এমএসএমই"
+      ],
+      "explanation": "এই মডেলে প্রায় ২০টি এমএসএমই এবং অন্তত ১০০ জন শিক্ষানবিশ নিয়ে গঠিত ক্লাস্টারগুলির কথা কল্পনা করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "एमएसडीई ने पुणे में एमएसएमई समूह प्रशिक्षण मॉडल पायलट लॉन्च किया",
+    "one_liner": "कौशल विकास और उद्यमिता मंत्रालय ने पुणे में एमएसएमई समूह प्रशिक्षण संगठन मॉडल पायलट लॉन्च किया।",
+    "summary": "कौशल विकास और उद्यमिता मंत्रालय (MSDE) ने महाराष्ट्र सरकार और शिक्षुता प्रशिक्षण बोर्ड (Board of Apprenticeship Training) के सहयोग से पुणे में एक कार्यशाला के दौरान एमएसएमई समूह प्रशिक्षण संगठन मॉडल पायलट लॉन्च किया। इस पहल का उद्देश्य क्लस्टर-आधारित दृष्टिकोण का उपयोग करके एमएसएमई के बीच शिक्षुता (apprenticeship) अपनाने का विस्तार करना है, जो साझा प्रशिक्षण बुनियादी ढांचे के साथ लगभग 20 एमएसएमई और कम से कम 100 प्रशिक्षुओं को जोड़ता है।",
+    "points": [
+     "पुणे, महाराष्ट्र में यशाडा (YASHADA) में लॉन्च किया गया।",
+     "एमएसएमई समूह प्रशिक्षण संगठन (GTO) मॉडल पायलट की शुरुआत की।",
+     "ढांचे में लगभग 20 एमएसएमई और कम से कम 100 प्रशिक्षुओं के क्लस्टर शामिल हैं।",
+     "अप्रेंटिसशिप एम्बेडेड डिग्री प्रोग्राम (AEDP) को बढ़ावा देता है।"
+    ],
+    "static_gk": "यशाडा (YASHADA - यशवंतराव चव्हाण विकास प्रशासन अकादमी) पुणे, महाराष्ट्र में स्थित है।",
+    "mcqs": [
+     {
+      "question": "एमएसएमई समूह प्रशिक्षण मॉडल पायलट लॉन्च करने के लिए कार्यशाला कहां आयोजित की गई थी?",
+      "options": [
+       "मुंबई",
+       "नागपुर",
+       "पुणे",
+       "नाशिक"
+      ],
+      "explanation": "कार्यशाला यशवंतराव चव्हाण विकास प्रशासन अकादमी (YASHADA), पुणे में आयोजित की गई थी।"
+     },
+     {
+      "question": "जीटीओ मॉडल पायलट के तहत प्रति क्लस्टर लगभग कितने एमएसएमई की परिकल्पना की गई है?",
+      "options": [
+       "10 एमएसएमई",
+       "20 एमएसएमई",
+       "50 एमएसएमई",
+       "100 एमएसएमई"
+      ],
+      "explanation": "मॉडल में लगभग 20 एमएसएमई और कम से कम 100 प्रशिक्षुओं वाले क्लस्टर शामिल हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एमएसडीईने पुण्यात एमएसएमई गट प्रशिक्षण मॉडेल प्रायोगिक प्रकल्प सुरू केला",
+    "one_liner": "कौशल्य विकास आणि उद्योजकता मंत्रालयाने पुण्यात एमएसएमई ग्रुप ट्रेनिंग ऑर्गनायझेशन मॉडेल प्रायोगिक प्रकल्प सुरू केला.",
+    "summary": "कौशल्य विकास आणि उद्योजकता मंत्रालयाने (Ministry of Skill Development and Entrepreneurship - MSDE), महाराष्ट्र सरकार आणि बोर्ड ऑफ अप्रेन्टिसशिप ट्रेनिंगच्या सहकार्याने, पुण्यातील एका कार्यशाळेदरम्यान एमएसएमई ग्रुप ट्रेनिंग ऑर्गनायझेशन मॉडेल प्रायोगिक प्रकल्प सुरू केला. या उपक्रमाचा उद्देश क्लस्टर-आधारित दृष्टिकोनाचा वापर करून एमएसएमई (MSME) मध्ये शिकाऊ उमेदवारीचा अवलंब वाढवणे हा आहे, ज्यामध्ये सामायिक प्रशिक्षण पायाभूत सुविधांसह अंदाजे २० एमएसएमई आणि किमान १०० शिकाऊ जोडले जातात.",
+    "points": [
+     "महाराष्ट्रातील पुणे येथील यशदा येथे सुरू करण्यात आले.",
+     "एमएसएमई ग्रुप ट्रेनिंग ऑर्गनायझेशन (GTO) मॉडेल प्रायोगिक प्रकल्प सुरू केला.",
+     "या आराखड्यात अंदाजे २० एमएसएमई आणि किमान १०० शिकाऊ उमेदवारांचे क्लस्टर समाविष्ट आहेत.",
+     "अप्रेन्टिसशिप एम्बेडेड डिग्री प्रोग्राम (AEDP) ला प्रोत्साहन देते."
+    ],
+    "static_gk": "यशदा (यशवंतराव चव्हाण विकास प्रशासन प्रबोधिनी - YASHADA) महाराष्ट्रातील पुणे येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "एमएसएमई ग्रुप ट्रेनिंग मॉडेल प्रायोगिक प्रकल्प सुरू करण्यासाठी कार्यशाळा कुठे आयोजित करण्यात आली होती?",
+      "options": [
+       "मुंबई",
+       "नागपूर",
+       "पुणे",
+       "नाशिक"
+      ],
+      "explanation": "यशवंतराव चव्हाण विकास प्रशासन प्रबोधिनी (यशदा), पुणे येथे कार्यशाळा आयोजित करण्यात आली होती."
+     },
+     {
+      "question": "जीटीओ (GTO) मॉडेल प्रायोगिक प्रकल्पांतर्गत प्रति क्लस्टर अंदाजे किती एमएसएमई अपेक्षित आहेत?",
+      "options": [
+       "१० एमएसएमई",
+       "२० एमएसएमई",
+       "५० एमएसएमई",
+       "१०० एमएसएमई"
+      ],
+      "explanation": "या मॉडेलमध्ये अंदाजे २० एमएसएमई आणि किमान १०० शिकाऊ उमेदवारांचा समावेश असलेले क्लस्टर गृहीत धरले आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Skill Development and Entrepreneurship",
+    "short": "MSDE",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Yashwantrao Chavan Academy of Development Administration",
+    "short": "YASHADA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": []
+ },
+ {
+  "id": "8fe04816ed04",
+  "date": "2026-12-10",
+  "time": "2026-12-10T20:49+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347897",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Nation Observes First Nasha Mukti Sankalp Diwas",
+    "one_liner": "India observed its first Nasha Mukti Sankalp Diwas, declaring the 10th of every month for nationwide drug-free pledges.",
+    "summary": "The Ministry of Social Justice and Empowerment organized the first 'Nasha Mukti Sankalp Diwas' nationwide, with the Union Minister leading the pledge in New Delhi. It was announced that the 10th of every month will be observed as Nasha Mukti Sankalp Diwas. Additionally, the Department signed its 14th MoU under the Nasha Mukt Bharat Abhiyaan with the Sufi Islamic Board, and the toll-free helpline 14446 was highlighted for de-addiction support.",
+    "points": [
+     "First Nasha Mukti Sankalp Diwas observed across India.",
+     "The 10th of every month will be observed as Nasha Mukti Sankalp Diwas.",
+     "14th MoU signed with the Sufi Islamic Board under Nasha Mukt Bharat Abhiyaan.",
+     "Toll-free national de-addiction helpline number is 14446."
+    ],
+    "static_gk": "The toll-free national de-addiction helpline number launched under Nasha Mukt Bharat Abhiyaan is 14446.",
+    "mcqs": [
+     {
+      "question": "Which date of every month has been designated to be observed as 'Nasha Mukti Sankalp Diwas'?",
+      "options": [
+       "5th of every month",
+       "10th of every month",
+       "15th of every month",
+       "20th of every month"
+      ],
+      "explanation": "The Union Minister announced that the 10th of every month would henceforth be observed as 'Nasha Mukti Sankalp Diwas'."
+     },
+     {
+      "question": "What is the toll-free national de-addiction helpline number provided under the campaign?",
+      "options": [
+       "14446",
+       "1098",
+       "181",
+       "112"
+      ],
+      "explanation": "The toll-free national de-addiction helpline is 14446."
+     }
+    ]
+   },
+   "bn": {
+    "title": "দেশ প্রথম নেশা মুক্তি সংকল্প দিবস পালন করল",
+    "one_liner": "ভারত তার প্রথম নেশা মুক্তি সংকল্প দিবস পালন করেছে, প্রতি মাসের ১০ তারিখ দেশব্যাপী মাদক মুক্ত প্রতিজ্ঞার দিন হিসেবে ঘোষণা করা হয়েছে।",
+    "summary": "সামাজিক ন্যায়বিচার ও ক্ষমতাায়ন মন্ত্রক দেশব্যাপী প্রথম 'নেশা মুক্তি সংকল্প দিবস' আয়োজন করে, যেখানে কেন্দ্রীয় মন্ত্রী নয়াদিল্লিতে প্রতিজ্ঞার নেতৃত্ব দেন। এটি ঘোষণা করা হয়েছিল যে প্রতি মাসের ১০ তারিখ নেশা মুক্তি সংকল্প দিবস হিসাবে পালন করা হবে। উপরন্তু, বিভাগটি নেশা মুক্ত ভারত অভিযানের অধীনে সুফি ইসলামিক বোর্ডের সাথে তার ১৪তম সমঝোতা স্মারক স্বাক্ষর করেছে এবং মাদকাসক্তি থেকে মুক্তির সহায়তার জন্য ১৪৪৪৬ টোল-ফ্রি হেল্পলাইন হাইলাইট করা হয়েছে।",
+    "points": [
+     "ভারতজুড়ে প্রথম নেশা মুক্তি সংকল্প দিবস পালিত হয়েছে।",
+     "প্রতি মাসের ১০ তারিখ নেশা মুক্তি সংকল্প দিবস হিসেবে পালন করা হবে।",
+     "নেশা মুক্ত ভারত অভিযানের অধীনে সুফি ইসলামিক বোর্ডের সাথে ১৪তম সমঝোতা স্মারক স্বাক্ষরিত হয়েছে।",
+     "টোল-ফ্রি জাতীয় মাদকাসক্তি মুক্তি হেল্পলাইন নম্বর হল ১৪৪৪৬।"
+    ],
+    "static_gk": "নেশা মুক্ত ভারত অভিযানের অধীনে চালু করা টোল-ফ্রি জাতীয় মাদকাসক্তি মুক্তি হেল্পলাইন নম্বর হল ১৪৪৪৬।",
+    "mcqs": [
+     {
+      "question": "প্রতি মাসের কোন তারিখটিকে 'নেশা মুক্তি সংকল্প দিবস' হিসেবে পালনের জন্য নির্ধারণ করা হয়েছে?",
+      "options": [
+       "প্রতি মাসের ৫ তারিখ",
+       "প্রতি মাসের ১০ তারিখ",
+       "প্রতি মাসের ১৫ তারিখ",
+       "প্রতি মাসের ২০ তারিখ"
+      ],
+      "explanation": "কেন্দ্রীয় মন্ত্রী ঘোষণা করেছিলেন যে এখন থেকে প্রতি মাসের ১০ তারিখ 'নেশা মুক্তি সংকল্প দিবস' হিসেবে পালিত হবে।"
+     },
+     {
+      "question": "অভিযানের অধীনে প্রদত্ত টোল-ফ্রি জাতীয় মাদকাসক্তি মুক্তি হেল্পলাইন নম্বরটি কী?",
+      "options": [
+       "১৪৪৪৬",
+       "১০৯৮",
+       "১৮১",
+       "১১২"
+      ],
+      "explanation": "টোল-ফ্রি জাতীয় মাদকাসক্তি মুক্তি হেল্পলাইন হল ১৪৪৪৬।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "राष्ट्र ने पहला नशा मुक्ति संकल्प दिवस मनाया",
+    "one_liner": "भारत ने अपना पहला नशा मुक्ति संकल्प दिवस मनाया, जिसमें देश भर में नशा मुक्त प्रतिज्ञा के लिए हर महीने की 10 तारीख घोषित की गई।",
+    "summary": "सामाजिक न्याय और अधिकारिता मंत्रालय ने पूरे देश में पहला 'नशा मुक्ति संकल्प दिवस' आयोजित किया, जिसमें केंद्रीय मंत्री ने नई दिल्ली में प्रतिज्ञा का नेतृत्व किया। यह घोषणा की गई कि हर महीने की 10 तारीख को नशा मुक्ति संकल्प दिवस के रूप में मनाया जाएगा। इसके अतिरिक्त, विभाग ने नशा मुक्त भारत अभियान के तहत सूफी इस्लामिक बोर्ड के साथ अपने 14वें समझौता ज्ञापन (MoU) पर हस्ताक्षर किए, और नशा मुक्ति सहायता के लिए टोल-फ्री हेल्पलाइन 14446 पर प्रकाश डाला गया।",
+    "points": [
+     "पूरे भारत में पहला नशा मुक्ति संकल्प दिवस मनाया गया।",
+     "हर महीने की 10 तारीख को नशा मुक्ति संकल्प दिवस के रूप में मनाया जाएगा।",
+     "नशा मुक्त भारत अभियान के तहत सूफी इस्लामिक बोर्ड के साथ 14वें समझौता ज्ञापन पर हस्ताक्षर किए गए।",
+     "टोल-फ्री राष्ट्रीय नशा मुक्ति हेल्पलाइन नंबर 14446 है।"
+    ],
+    "static_gk": "नशा मुक्त भारत अभियान के तहत शुरू किया गया टोल-फ्री राष्ट्रीय नशा मुक्ति हेल्पलाइन नंबर 14446 है।",
+    "mcqs": [
+     {
+      "question": "हर महीने की किस तारीख को 'नशा मुक्ति संकल्प दिवस' के रूप में मनाने के लिए नामित किया गया है?",
+      "options": [
+       "हर महीने की 5 तारीख",
+       "हर महीने की 10 तारीख",
+       "हर महीने की 15 तारीख",
+       "हर महीने की 20 तारीख"
+      ],
+      "explanation": "केंद्रीय मंत्री ने घोषणा की कि अब से हर महीने की 10 तारीख को 'नशा मुक्ति संकल्प दिवस' के रूप में मनाया जाएगा।"
+     },
+     {
+      "question": "अभियान के तहत प्रदान किया गया टोल-फ्री राष्ट्रीय नशा मुक्ति हेल्पलाइन नंबर क्या है?",
+      "options": [
+       "14446",
+       "1098",
+       "181",
+       "112"
+      ],
+      "explanation": "टोल-फ्री राष्ट्रीय नशा मुक्ति हेल्पलाइन 14446 है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "देशात पहिला नशा मुक्ती संकल्प दिवस पाळण्यात आला",
+    "one_liner": "भारताने आपला पहिला नशा मुक्ती संकल्प दिवस पाळला, ज्यामध्ये देशभरात दारूमुक्त प्रतिज्ञेसाठी दर महिन्याच्या १० तारखेची घोषणा करण्यात आली.",
+    "summary": "सामाजिक न्याय आणि अधिकारिता मंत्रालयाने देशभरात पहिल्या 'नशा मुक्ती संकल्प दिवस'चे आयोजन केले, ज्यामध्ये केंद्रीय मंत्र्यांनी नवी दिल्ली येथे प्रतिज्ञेचे नेतृत्व केले. दर महिन्याची १० तारीख ही नशा मुक्ती संकल्प दिवस म्हणून पाळली जाईल अशी घोषणा करण्यात आली. याशिवाय, विभागाने नशा मुक्त भारत अभियानांतर्गत सुफी इस्लामिक बोर्डाशी १४ वा सामंजस्य करार केला आणि व्यसनमुक्त समर्थनासाठी १४४४६ या टोल-फ्री हेल्पलाइनवर भर देण्यात आला.",
+    "points": [
+     "भारताभर पहिला नशा मुक्ती संकल्प दिवस पाळण्यात आला.",
+     "दर महिन्याची १० तारीख नशा मुक्ती संकल्प दिवस म्हणून पाळली जाईल.",
+     "नशा मुक्त भारत अभियानांतर्गत सुफी इस्लामिक बोर्डाशी १४ वा सामंजस्य करार स्वाक्षरी केला.",
+     "टोल-फ्री राष्ट्रीय व्यसनमुक्ती हेल्पलाइन क्रमांक १४४४६ आहे."
+    ],
+    "static_gk": "नशा मुक्त भारत अभियानांतर्गत सुरू करण्यात आलेला टोल-फ्री राष्ट्रीय व्यसनमुक्ती हेल्पलाइन क्रमांक १४४४६ आहे.",
+    "mcqs": [
+     {
+      "question": "दर महिन्याच्या कोणत्या तारखेला 'नशा मुक्ती संकल्प दिवस' म्हणून पाळण्याचे ठरवण्यात आले आहे?",
+      "options": [
+       "प्रत्येक महिन्याची ५ तारीख",
+       "प्रत्येक महिन्याची १० तारीख",
+       "प्रत्येक महिन्याची १५ तारीख",
+       "प्रत्येक महिन्याची २० तारीख"
+      ],
+      "explanation": "केंद्रीय मंत्र्यांनी घोषणा केली की आतापासून दर महिन्याची १० तारीख 'नशा मुक्ती संकल्प दिवस' म्हणून पाळली जाईल."
+     },
+     {
+      "question": "अभियानांतर्गत प्रदान करण्यात आलेला टोल-फ्री राष्ट्रीय व्यसनमुक्ती हेल्पलाइन क्रमांक कोणता आहे?",
+      "options": [
+       "१४४४६",
+       "१०९८",
+       "१८१",
+       "११२"
+      ],
+      "explanation": "टोल-फ्री राष्ट्रीय व्यसनमुक्ती हेल्पलाइन १४४४६ आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Social Justice and Empowerment",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Sufi Islamic Board",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
   "id": "323ca78c5de5",
   "date": "2026-12-09",
   "time": "2026-12-10T03:18+05:30",
