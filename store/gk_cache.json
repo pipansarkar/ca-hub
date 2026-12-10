@@ -2909,5 +2909,24 @@
 "organisation:True:sufi islamic board": {
 "at": "2026-12-10",
 "facts": []
+},
+"organisation:True:national commission for protection of child rights": {
+"at": "2026-12-10",
+"facts": []
+},
+"organisation:True:indian institute of technology mandi": {
+"at": "2026-12-10",
+"facts": []
+},
+"organisation:False:university of electro-communications": {
+"at": "2026-12-10",
+"facts": [
+{
+"en": "Headquarters of University of Electro-Communications: Tokyo"
+},
+{
+"en": "University of Electro-Communications was established in 1949"
+}
+]
 }
 }
