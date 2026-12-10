@@ -292,7 +292,6 @@ def main() -> None:
         if now_ist() - last < dt.timedelta(hours=gap):
             log(f"[wait] last generate {last:%H:%M}; next after {gap:g}h")
             return
-    LAST_RUN.write_text(now_ist().isoformat(timespec="seconds"))
     pool = load(POOL, {})
     cands = [v for v in pool.values() if v["status"] == "new" and len(v["body"]) >= MIN_BODY_CHARS]
     for v in pool.values():
@@ -302,6 +301,7 @@ def main() -> None:
     now = now_ist()
     date, time = now.date().isoformat(), now.isoformat(timespec="minutes")
     published = []
+    finished = True  # False if the AI was busy or out of quota: then the next run may try again at once
     try:
         if cands:
             chosen_idx = shortlist(cands[:150])
@@ -313,11 +313,15 @@ def main() -> None:
             for k in range(0, len(chosen), BATCH):
                 published += make_items(chosen[k:k + BATCH], date, time)
     except QuotaExhausted as exc:
+        finished = False
         log(f"[quota] free quota used up; the rest waits for the next run ({exc})")
     except RuntimeError as exc:  # models busy (503) etc.: keep what's done, retry the rest next run
+        finished = False
         log(f"[busy] AI unavailable, the rest waits for the next run ({str(exc)[:200]})")
     finally:
         save(POOL, pool)
+        if finished:
+            LAST_RUN.write_text(now_ist().isoformat(timespec="seconds"))
 
     filled = 0
     try:

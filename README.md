@@ -13,10 +13,10 @@ hourly         hub/collect.py   PIB "All Releases" pages of all 28 offices (Delh
 
 | App | Reads | Gets |
 |---|---|---|
-| current_affairs_today | `apps/today/` | English; categories + West Bengal, Tripura/NE, States (with state name) |
-| current_affairs_in_bengali | `apps/bengali/` | Bengali; categories + west_bengal, tripura, north_east, states |
+| current_affairs_today | `apps/today/` | English, all-India; categories + one States section (with state name) |
+| current_affairs_in_bengali | `apps/bengali/` | Bengali, all-India; categories + one states section |
 | current_affairs_hindi | `apps/hindi/` | Hindi; same sections |
-| current_affairs_marathi | `apps/marathi/` | Marathi; categories + महाराष्ट्र (own tab), इतर राज्ये |
+| current_affairs_marathi | `apps/marathi/` | Marathi, all-India; categories + one states section |
 
 Every app gets national news **and news from every state/UT**. Each item has a `region` (`national` or a
 state key from `STATES` in `hub/config.py`). The AI picks the state, and if it can't, the PIB office's state is used.
@@ -56,7 +56,7 @@ in `hub/collect.py`.
 - New app: write an `export_<name>()` in `hub/export.py` and register it in `EXPORTERS`. Point the app at `apps/<name>/`.
 
 ## Limits
-- Gemini free tier: about 16 calls a run (up to 20 items), about 64 a day. Lower `MAX_PER_RUN` if you hit limits. If the quota runs out, unprocessed releases wait for the next run.
+- Gemini free tier: about 16 calls a run (up to 20 items), about 64 a day. When models are "503 busy" a run keeps retrying for up to `AI_BUSY_WAIT_MIN` (45) minutes and falls back to any other Flash model the key can use; a run that could not finish does not block the next one. If the quota runs out, unprocessed releases wait for the next run.
 - The repo grows by roughly 100–250 MB a year. Archive old `store/items` months when it gets big.
 - The apps' old standalone pipelines were moved to `_legacy_pipeline/` in each app and no longer run.
 - PIB's regional RSS feeds are empty, so the collector reads the HTML release lists. If PIB redesigns
