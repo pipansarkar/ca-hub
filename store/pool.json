@@ -5630,5 +5630,15 @@
   "first_seen": "2026-12-10T22:34:18+05:30",
   "status": "skipped",
   "day": "2026-12-10"
+ },
+ "https://pib.gov.in/PressReleasePage.aspx?PRID=2348099": {
+  "source": "PIB Delhi",
+  "region": "",
+  "title": "Messaging app providers to ensure graded implementation of SIM binding",
+  "body": "Ministry of Communications \n Messaging app providers to ensure graded implementation of SIM binding \n Posted On: \n 10 DEC 2026 10:40PM by PIB Delhi \n Major app-based communication service providers in India were directed to implement SIM binding by 31 December 2026 to prevent misuse of mobile number and safeguard users from cybercriminals. \n To facilitate smooth transition for users existing on 31 December 2026, app providers have been asked to adopt a graded, non-intrusive approach, including automated SIM verification, in-app guidance, online assistance and phased restrictions for users before making continued use of the app conditional on SIM binding. \n **** \n PSF/ ARJ",
+  "link": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348099",
+  "first_seen": "2026-12-10T23:36:33+05:30",
+  "status": "new",
+  "day": "2026-12-10"
  }
 }
