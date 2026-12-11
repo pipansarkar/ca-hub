@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "collect | generate | static_gk | retract"
+        description: "collect | generate | auto (generate if 3h passed) | static_gk | retract"
         default: generate
       days:
         description: "days of PIB releases to (re)collect"
@@ -59,16 +59,16 @@ jobs:
 
       - name: Generate and publish
         id: gen
-        if: inputs.task == 'generate' || (github.event_name == 'schedule' && github.event.schedule != '0 22 * * 6')
+        if: inputs.task == 'generate' || inputs.task == 'auto' || (github.event_name == 'schedule' && github.event.schedule != '0 22 * * 6')
         run: python hub/generate.py
         env:
-          GEN_MIN_GAP_H: ${{ github.event_name == 'schedule' && '3' || '' }}
+          GEN_MIN_GAP_H: ${{ (github.event_name == 'schedule' || inputs.task == 'auto') && '3' || '' }}
           AI_PROVIDER: ${{ vars.AI_PROVIDER || 'gemini' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 
       - name: Monthly PDFs
-        if: inputs.task == 'generate' || (github.event_name == 'schedule' && github.event.schedule != '0 22 * * 6')
+        if: inputs.task == 'generate' || inputs.task == 'auto' || (github.event_name == 'schedule' && github.event.schedule != '0 22 * * 6')
         run: |
           sudo apt-get install -y -qq fonts-noto-core > /dev/null
           python hub/monthly_pdf.py

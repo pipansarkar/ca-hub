@@ -1,0 +1,37 @@
+name: Heartbeat
+
+# GitHub skips many scheduled runs (sometimes for 9+ hours). This job starts the CA Hub workflow
+# every hour itself, then hands over to a fresh copy of itself before the 6-hour job limit.
+# The cron lines only restart the chain if it ever breaks. Free: Actions minutes are unlimited on a public repo.
+on:
+  schedule:
+    - cron: "5 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+concurrency:
+  group: heartbeat          # only one heartbeat at a time; extra starts wait, then exit at once
+  cancel-in-progress: false
+
+jobs:
+  beat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R: ${{ github.repository }}
+    steps:
+      - name: Start CA Hub every hour for 5 hours
+        run: |
+          # another heartbeat finished just before us (queued start): let it be the only chain
+          others=$(gh run list -R "$R" -w heartbeat.yml -s in_progress --json databaseId -q "[.[]|select(.databaseId != ${{ github.run_id }})]|length")
+          [ "$others" -gt 0 ] && { echo "another heartbeat is running"; exit 0; }
+          for i in 1 2 3 4 5; do
+            gh workflow run hub.yml -R "$R" -f task=auto || echo "dispatch failed"
+            sleep 3540
+          done
+      - name: Hand over to a new heartbeat
+        if: always()
+        run: gh workflow run heartbeat.yml -R "$R"
