@@ -2932,5 +2932,42 @@
 "organisation:True:rubber board": {
 "at": "2026-12-10",
 "facts": []
+},
+"country:False:czech republic": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Capital of Czech Republic: Prague",
+"bn": "চেক প্রজাতন্ত্র-এর রাজধানী: প্রাগ",
+"hi": "चेक गणराज्य की राजधानी: प्राग",
+"mr": "चेक प्रजासत्ताक ची राजधानी: प्राग"
+},
+{
+"en": "Currency of Czech Republic: Czech koruna",
+"bn": "চেক প্রজাতন্ত্র-এর মুদ্রা: চেক কোরুনা",
+"mr": "चेक प्रजासत्ताक चे चलन: चेक कोरुना"
+}
+]
+},
+"organisation:False:united nations security council": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of United Nations Security Council: New York City",
+"bn": "জাতিসংঘ নিরাপত্তা পরিষদ-এর সদর দপ্তর: নিউ ইয়র্ক সিটি",
+"hi": "संयुक्त राष्ट्र सुरक्षा परिषद का मुख्यालय: न्यूयॉर्क नगर",
+"mr": "संयुक्त राष्ट्रे सुरक्षा परिषद चे मुख्यालय: न्यू यॉर्क शहर"
+},
+{
+"en": "United Nations Security Council was established in 1945",
+"bn": "জাতিসংঘ নিরাপত্তা পরিষদ প্রতিষ্ঠিত হয় 1945 সালে",
+"hi": "संयुक्त राष्ट्र सुरक्षा परिषद की स्थापना: 1945",
+"mr": "संयुक्त राष्ट्रे सुरक्षा परिषद ची स्थापना: 1945"
+}
+]
+},
+"organisation:True:society of indian defence manufacturers": {
+"at": "2026-12-11",
+"facts": []
 }
 }

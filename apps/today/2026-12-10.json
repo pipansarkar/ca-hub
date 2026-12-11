@@ -2,6 +2,83 @@
  "date": "2026-12-10",
  "items": [
   {
+   "id": "4d564e8cb678",
+   "date": "2026-12-10",
+   "time": "2026-12-11T08:50+05:30",
+   "category": "science",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348099",
+   "text": {
+    "title": "Messaging App Providers to Ensure Graded Implementation of SIM Binding",
+    "one_liner": "Major communication app providers in India must implement SIM binding by 31 December 2026 to prevent mobile number misuse.",
+    "summary": "Major app-based communication service providers in India were directed by the Ministry of Communications to implement SIM binding by 31 December 2026 to prevent misuse of mobile numbers and safeguard users from cybercriminals. To ensure a smooth user transition, providers were asked to adopt a graded, non-intrusive approach, which includes automated SIM verification, in-app guidance, online assistance, and phased restrictions before making continued app use conditional on SIM binding.",
+    "key_points": [
+     "Deadline for SIM binding implementation is 31 December 2026.",
+     "Directed by the Ministry of Communications.",
+     "Aims to prevent mobile number misuse and protect users from cybercriminals.",
+     "Graded approach includes automated SIM verification and phased user restrictions."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "By which date are major communication app providers required to implement SIM binding in India?",
+     "options": [
+      "31 December 2026",
+      "31 March 2027",
+      "31 December 2025",
+      "15 August 2026"
+     ],
+     "answer": 0,
+     "explanation": "App-based communication service providers were directed to implement SIM binding by 31 December 2026."
+    },
+    {
+     "question": "Which ministry directed messaging app providers to implement SIM binding?",
+     "options": [
+      "Ministry of Electronics and Information Technology",
+      "Ministry of Home Affairs",
+      "Ministry of Communications",
+      "Ministry of Information and Broadcasting"
+     ],
+     "answer": 2,
+     "explanation": "The Ministry of Communications issued directions regarding the implementation of SIM binding."
+    }
+   ],
+   "mcq": {
+    "question": "By which date are major communication app providers required to implement SIM binding in India?",
+    "options": [
+     "31 December 2026",
+     "31 March 2027",
+     "31 December 2025",
+     "15 August 2026"
+    ],
+    "answer": 0,
+    "explanation": "App-based communication service providers were directed to implement SIM binding by 31 December 2026."
+   },
+   "gk": [
+    "Headquarters of Ministry of Communications: New Delhi"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Messaging App Providers to Ensure Graded Implementation of SIM Binding",
+    "one_liner": "Major communication app providers in India must implement SIM binding by 31 December 2026 to prevent mobile number misuse.",
+    "summary": "Major app-based communication service providers in India were directed by the Ministry of Communications to implement SIM binding by 31 December 2026 to prevent misuse of mobile numbers and safeguard users from cybercriminals. To ensure a smooth user transition, providers were asked to adopt a graded, non-intrusive approach, which includes automated SIM verification, in-app guidance, online assistance, and phased restrictions before making continued app use conditional on SIM binding.",
+    "key_points": [
+     "Deadline for SIM binding implementation is 31 December 2026.",
+     "Directed by the Ministry of Communications.",
+     "Aims to prevent mobile number misuse and protect users from cybercriminals.",
+     "Graded approach includes automated SIM verification and phased user restrictions."
+    ]
+   }
+  },
+  {
    "id": "48c24240970b",
    "date": "2026-12-10",
    "time": "2026-12-10T22:35+05:30",
