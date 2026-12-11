@@ -2,6 +2,163 @@
  "date": "2026-12-10",
  "items": [
   {
+   "id": "f866306ce208",
+   "date": "2026-12-10",
+   "time": "2026-12-11T12:47+05:30",
+   "category": "economy",
+   "region": "maharashtra",
+   "state": "Maharashtra",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Mumbai",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348146",
+   "text": {
+    "title": "MoS Mines Reviews Critical Mineral Initiatives at JNARDDC Nagpur",
+    "one_liner": "Union Minister Satish Dubey reviewed R&D and critical mineral recycling at JNARDDC Nagpur.",
+    "summary": "Union Minister of State for Coal and Mines Satish Dubey visited JNARDDC in Nagpur on 9 December 2026 to review R&D and critical mineral recycling. The centre serves as the Project Monitoring Agency for the Scheme for Promotion of Critical Mineral Recycling under the National Critical Mineral Mission. The Minister highlighted the necessity of domestic metal scrap recycling, noting expected EU restrictions on metal scrap exports to India starting in May 2027.",
+    "key_points": [
+     "JNARDDC acts as Project Monitoring Agency under the Scheme for Promotion of Critical Mineral Recycling.",
+     "Focus placed on extracting critical minerals from secondary sources like e-waste and lithium-ion batteries.",
+     "European Union restrictions on metal scrap exports to India are anticipated from May 2027.",
+     "The Minister also participated in the 'Ek Ped Maa Ke Naam' plantation drive at the Nagpur facility."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which autonomous body functions as the Project Monitoring Agency for the Scheme for Promotion of Critical Mineral Recycling under NCMM?",
+     "options": [
+      "NINL",
+      "JNARDDC",
+      "NLC India",
+      "NMDC"
+     ],
+     "answer": 1,
+     "explanation": "JNARDDC serves as the Project Monitoring Agency for the Scheme for Promotion of Critical Mineral Recycling under the National Critical Mineral Mission."
+    },
+    {
+     "question": "From which month and year is the European Union expected to impose restrictions on metal scrap exports to India?",
+     "options": [
+      "December 2026",
+      "January 2027",
+      "May 2027",
+      "October 2027"
+     ],
+     "answer": 2,
+     "explanation": "The release notes that the European Union is likely to impose restrictions on metal scrap exports to India starting from May 2027."
+    }
+   ],
+   "mcq": {
+    "question": "Which autonomous body functions as the Project Monitoring Agency for the Scheme for Promotion of Critical Mineral Recycling under NCMM?",
+    "options": [
+     "NINL",
+     "JNARDDC",
+     "NLC India",
+     "NMDC"
+    ],
+    "answer": 1,
+    "explanation": "JNARDDC serves as the Project Monitoring Agency for the Scheme for Promotion of Critical Mineral Recycling under the National Critical Mineral Mission."
+   },
+   "gk": [
+    "Headquarters of Ministry of Mines: New Delhi",
+    "Headquarters of European Union: Brussels",
+    "European Union was established in 1993"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "MoS Mines Reviews Critical Mineral Initiatives at JNARDDC Nagpur",
+    "one_liner": "Union Minister Satish Dubey reviewed R&D and critical mineral recycling at JNARDDC Nagpur.",
+    "summary": "Union Minister of State for Coal and Mines Satish Dubey visited JNARDDC in Nagpur on 9 December 2026 to review R&D and critical mineral recycling. The centre serves as the Project Monitoring Agency for the Scheme for Promotion of Critical Mineral Recycling under the National Critical Mineral Mission. The Minister highlighted the necessity of domestic metal scrap recycling, noting expected EU restrictions on metal scrap exports to India starting in May 2027.",
+    "key_points": [
+     "JNARDDC acts as Project Monitoring Agency under the Scheme for Promotion of Critical Mineral Recycling.",
+     "Focus placed on extracting critical minerals from secondary sources like e-waste and lithium-ion batteries.",
+     "European Union restrictions on metal scrap exports to India are anticipated from May 2027.",
+     "The Minister also participated in the 'Ek Ped Maa Ke Naam' plantation drive at the Nagpur facility."
+    ]
+   }
+  },
+  {
+   "id": "abcd4b18735a",
+   "date": "2026-12-10",
+   "time": "2026-12-11T12:47+05:30",
+   "category": "national",
+   "region": "maharashtra",
+   "state": "Maharashtra",
+   "tags": [
+    "State PSC",
+    "MPSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Mumbai",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348160",
+   "text": {
+    "title": "KEM Hospital and Tata Memorial Centre Sign MoU for Healthcare Collaboration",
+    "one_liner": "KEM Hospital and Tata Memorial Centre signed an MoU to enhance patient care, medical education, and research through institutional collaboration in Mumbai.",
+    "summary": "The Brihanmumbai Municipal Corporation (BMC), through Seth G.S. Medical College & K.E.M. Hospital, and the Tata Memorial Centre (TMC) have signed an umbrella Memorandum of Understanding (MoU). This partnership aims to integrate KEM's multispecialty expertise with TMC's cancer care specialisation. The collaboration focuses on improving patient access to care, facilitating faculty and student exchanges for medical training, and conducting joint research, including the development of a hospital-based cancer registry at KEM Hospital.",
+    "key_points": [
+     "MoU signed on 10 December 2026 in Mumbai.",
+     "Focus areas include patient care, medical education, and research.",
+     "Includes development of a hospital-based cancer registry at KEM Hospital.",
+     "Aims to reduce treatment delays and financial burdens for patients."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which two institutions signed an umbrella MoU on 10 December 2026 to strengthen healthcare in Mumbai?",
+     "options": [
+      "KEM Hospital and AIIMS Delhi",
+      "KEM Hospital and Tata Memorial Centre",
+      "BMC and Tata Institute of Social Sciences",
+      "Tata Memorial Centre and JJ Hospital"
+     ],
+     "answer": 1,
+     "explanation": "The MoU was signed between KEM Hospital (under BMC) and Tata Memorial Centre to collaborate on patient care, education, and research."
+    },
+    {
+     "question": "What is a key research objective of the MoU between KEM Hospital and Tata Memorial Centre?",
+     "options": [
+      "Development of a hospital-based cancer registry at KEM Hospital",
+      "Establishment of a new medical university in Parel",
+      "Privatization of diagnostic services at KEM",
+      "Joint management of all municipal hospitals in Mumbai"
+     ],
+     "answer": 0,
+     "explanation": "The framework includes the development of a hospital-based cancer registry at KEM Hospital with technical guidance from TMC."
+    }
+   ],
+   "mcq": {
+    "question": "Which two institutions signed an umbrella MoU on 10 December 2026 to strengthen healthcare in Mumbai?",
+    "options": [
+     "KEM Hospital and AIIMS Delhi",
+     "KEM Hospital and Tata Memorial Centre",
+     "BMC and Tata Institute of Social Sciences",
+     "Tata Memorial Centre and JJ Hospital"
+    ],
+    "answer": 1,
+    "explanation": "The MoU was signed between KEM Hospital (under BMC) and Tata Memorial Centre to collaborate on patient care, education, and research."
+   },
+   "gk": [
+    "Headquarters of Brihanmumbai Municipal Corporation: Aachen",
+    "Brihanmumbai Municipal Corporation was established in 1888",
+    "Headquarters of Tata Memorial Centre: Mumbai",
+    "Tata Memorial Centre was established in 1941"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "KEM Hospital and Tata Memorial Centre Sign MoU for Healthcare Collaboration",
+    "one_liner": "KEM Hospital and Tata Memorial Centre signed an MoU to enhance patient care, medical education, and research through institutional collaboration in Mumbai.",
+    "summary": "The Brihanmumbai Municipal Corporation (BMC), through Seth G.S. Medical College & K.E.M. Hospital, and the Tata Memorial Centre (TMC) have signed an umbrella Memorandum of Understanding (MoU). This partnership aims to integrate KEM's multispecialty expertise with TMC's cancer care specialisation. The collaboration focuses on improving patient access to care, facilitating faculty and student exchanges for medical training, and conducting joint research, including the development of a hospital-based cancer registry at KEM Hospital.",
+    "key_points": [
+     "MoU signed on 10 December 2026 in Mumbai.",
+     "Focus areas include patient care, medical education, and research.",
+     "Includes development of a hospital-based cancer registry at KEM Hospital.",
+     "Aims to reduce treatment delays and financial burdens for patients."
+    ]
+   }
+  },
+  {
    "id": "4d564e8cb678",
    "date": "2026-12-10",
    "time": "2026-12-11T08:50+05:30",

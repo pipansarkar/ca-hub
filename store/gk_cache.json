@@ -2969,5 +2969,182 @@
 "organisation:True:society of indian defence manufacturers": {
 "at": "2026-12-11",
 "facts": []
+},
+"country:False:israel": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Capital of Israel: Jerusalem",
+"bn": "ইসরায়েল-এর রাজধানী: জেরুসালেম",
+"hi": "इज़राइल की राजधानी: यरुशलम",
+"mr": "इस्रायल ची राजधानी: जेरुसलेम"
+},
+{
+"en": "Currency of Israel: new shekel",
+"bn": "ইসরায়েল-এর মুদ্রা: ইসরায়েলি শেকেল",
+"hi": "इज़राइल की मुद्रा: इसराइली नई शेकेल",
+"mr": "इस्रायल चे चलन: इस्रायेली नवा शेकेल"
+}
+]
+},
+"organisation:False:g20": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of G20: Chilly-Mazarin"
+},
+{
+"en": "G20 was established in 1975"
+}
+]
+},
+"organisation:False:african union": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of African Union: Addis Ababa",
+"bn": "আফ্রিকান ইউনিয়ন-এর সদর দপ্তর: আদ্দিস আবাবা",
+"hi": "अफ़्रीकी संघ का मुख्यालय: अदीस अबाबा",
+"mr": "आफ्रिकन संघ चे मुख्यालय: अदिस अबाबा"
+},
+{
+"en": "African Union was established in 1999",
+"bn": "আফ্রিকান ইউনিয়ন প্রতিষ্ঠিত হয় 1999 সালে",
+"hi": "अफ़्रीकी संघ की स्थापना: 1999",
+"mr": "आफ्रिकन संघ ची स्थापना: 1999"
+}
+]
+},
+"organisation:True:ministry of tourism": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:india convention promotion bureau": {
+"at": "2026-12-11",
+"facts": []
+},
+"country:False:republic of gabon": {
+"at": "2026-12-11",
+"facts": []
+},
+"country:False:republic of niger": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Capital of Niger: Niamey",
+"bn": "নাইজার-এর রাজধানী: নিয়ামে",
+"hi": "नाइजर की राजधानी: नियामे",
+"mr": "नायजर ची राजधानी: नियामे"
+},
+{
+"en": "Currency of Niger: West African CFA franc",
+"hi": "नाइजर की मुद्रा: वेस्ट अफ्रीकन सीएफए फ्रांक",
+"mr": "नायजर चे चलन: पश्चिम आफ्रिकन सीएफए फ्रँक"
+}
+]
+},
+"country:False:kingdom of belgium": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Capital of Belgium: Brussels",
+"bn": "বেলজিয়াম-এর রাজধানী: ব্রাসেলস",
+"hi": "बेल्जियम की राजधानी: ब्रसेल्स",
+"mr": "बेल्जियम ची राजधानी: ब्रसेल्स"
+},
+{
+"en": "Currency of Belgium: euro",
+"bn": "বেলজিয়াম-এর মুদ্রা: ইউরো",
+"hi": "बेल्जियम की मुद्रा: यूरो",
+"mr": "बेल्जियम चे चलन: युरो"
+}
+]
+},
+"organisation:True:jawaharlal nehru aluminium research development and design centre": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:ministry of mines": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of Ministry of Mines: New Delhi",
+"bn": "খনিজসম্পদ বিষয়ক মন্ত্রক (ভারত)-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "खान मंत्रालय (भारत) का मुख्यालय: नई दिल्ली",
+"mr": "खाण मंत्रालय (भारत) चे मुख्यालय: नवी दिल्ली"
+}
+]
+},
+"organisation:True:all india institute of medical sciences": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:brihanmumbai municipal corporation": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of Brihanmumbai Municipal Corporation: Aachen",
+"bn": "বৃহত্তর মুম্বাই পৌর নিগম-এর সদর দপ্তর: আখেন",
+"hi": "बृहन्मुंबई महानगरपालिका का मुख्यालय: आख़न",
+"mr": "बृहन्मुंबई महानगरपालिका चे मुख्यालय: आखन"
+},
+{
+"en": "Brihanmumbai Municipal Corporation was established in 1888",
+"bn": "বৃহত্তর মুম্বাই পৌর নিগম প্রতিষ্ঠিত হয় 1888 সালে",
+"hi": "बृहन्मुंबई महानगरपालिका की स्थापना: 1888",
+"mr": "बृहन्मुंबई महानगरपालिका ची स्थापना: 1888"
+}
+]
+},
+"organisation:True:tata memorial centre": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of Tata Memorial Centre: Mumbai",
+"hi": "टाटा मेमोरियल सेंटर का मुख्यालय: मुम्बई",
+"mr": "टाटा मेमोरियल सेंटर चे मुख्यालय: मुंबई"
+},
+{
+"en": "Tata Memorial Centre was established in 1941",
+"hi": "टाटा मेमोरियल सेंटर की स्थापना: 1941",
+"mr": "टाटा मेमोरियल सेंटर ची स्थापना: 1941"
+}
+]
+},
+"organisation:True:seth g.s. medical college & k.e.m. hospital": {
+"at": "2026-12-11",
+"facts": []
+},
+"country:False:egypt": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Capital of Egypt: Cairo",
+"bn": "মিশর-এর রাজধানী: কায়রো",
+"hi": "मिस्र की राजधानी: क़ाहिरा",
+"mr": "इजिप्त ची राजधानी: कैरो"
+},
+{
+"en": "Currency of Egypt: Egyptian pound",
+"bn": "মিশর-এর মুদ্রা: মিশরীয় পাউন্ড",
+"hi": "मिस्र की मुद्रा: लीबिया पाउंड",
+"mr": "इजिप्त चे चलन: इजिप्शियन पाऊंड"
+}
+]
+},
+"country:False:palestine": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Capital of Palestine: East Jerusalem",
+"bn": "ফিলিস্তিন-এর রাজধানী: পূর্ব জেরুসালেম",
+"hi": "फ़िलिस्तीन की राजधानी: पूर्व यरुशलम"
+},
+{
+"en": "Currency of Palestine: new shekel",
+"bn": "ফিলিস্তিন-এর মুদ্রা: ইসরায়েলি শেকেল",
+"hi": "फ़िलिस्तीन की मुद्रा: इसराइली नई शेकेल"
+}
+]
 }
 }
