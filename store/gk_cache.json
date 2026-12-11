@@ -3379,5 +3379,75 @@
 "organisation:True:consolidated finvest and holdings limited": {
 "at": "2026-12-11",
 "facts": []
+},
+"organisation:True:the art of living": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:national bal bhavan": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:ministry of law and justice": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Ministry of Law and Justice was established in 1833",
+"bn": "বিধি ও ন্যায় মন্ত্রক প্রতিষ্ঠিত হয় 1833 সালে",
+"hi": "क़ानून एवं न्याय मंत्रालय, भारत सरकार की स्थापना: 1833",
+"mr": "कायदा आणि न्याय मंत्रालय, भारत सरकार ची स्थापना: 1833"
+}
+]
+},
+"organisation:True:national testing agency": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of National Testing Agency: New Delhi",
+"hi": "राष्ट्रीय परीक्षण सेवा का मुख्यालय: नई दिल्ली"
+}
+]
+},
+"organisation:True:national informatics centre services incorporated": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:council of scientific and industrial research-national institute of science communication and policy research": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:hdfc bank": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of HDFC Bank‬: Mumbai",
+"bn": "এইচডিএফসি ব্যাংক-এর সদর দপ্তর: মুম্বই",
+"hi": "एचडीएफसी बैंक का मुख्यालय: मुम्बई",
+"mr": "एचडीएफसी बँक चे मुख्यालय: मुंबई"
+},
+{
+"en": "HDFC Bank‬ was established in 1994",
+"bn": "এইচডিএফসি ব্যাংক প্রতিষ্ঠিত হয় 1994 সালে",
+"hi": "एचडीएफसी बैंक की स्थापना: 1994",
+"mr": "एचडीएफसी बँक ची स्थापना: 1994"
+}
+]
+},
+"organisation:True:icici bank": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of ICICI Bank: Mumbai City district",
+"bn": "আইসিআইসিআই ব্যাঙ্ক-এর সদর দপ্তর: মুম্বই শহর জেলা",
+"hi": "आईसीआईसीआई बैंक का मुख्यालय: मुंबई शहर जिला",
+"mr": "आयसीआयसीआय बँक चे मुख्यालय: मुंबई जिल्हा"
+},
+{
+"en": "ICICI Bank was established in 1994",
+"bn": "আইসিআইসিআই ব্যাঙ্ক প্রতিষ্ঠিত হয় 1994 সালে",
+"hi": "आईसीआईसीआई बैंक की स्थापना: 1994",
+"mr": "आयसीआयसीआय बँक ची स्थापना: 1994"
+}
+]
 }
 }

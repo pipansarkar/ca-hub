@@ -2,8 +2,768 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-12",
+   "items": [
+    {
+     "id": "282682768262",
+     "date": "2026-12-12",
+     "time": "2026-12-12T00:35+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "UPSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028",
+     "text": {
+      "title": "RBI Issues Final Amendment Directions for Securitisation Transactions",
+      "one_liner": "The Reserve Bank of India has issued final amendment directions for securitisation transactions, effective from April 01, 2027.",
+      "summary": "The Reserve Bank of India (RBI) has released final amendment directions regarding securitisation transactions for commercial banks, small finance banks, non-banking financial companies (NBFCs), and all India financial institutions. These directions follow a draft issued on July 27, 2026, and incorporate feedback received from various stakeholders. The new guidelines are scheduled to come into force on April 01, 2027, aiming to streamline the regulatory framework for these financial entities.",
+      "key_points": [
+       "Final directions issued for commercial banks, small finance banks, NBFCs, and financial institutions.",
+       "Draft directions were originally released for public feedback on July 27, 2026.",
+       "The new guidelines will become effective from April 01, 2027."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When will the RBI's final Amendment Directions for Securitisation Transactions come into force?",
+       "options": [
+        "January 01, 2027",
+        "April 01, 2027",
+        "July 27, 2026",
+        "December 14, 2026"
+       ],
+       "answer": 1,
+       "explanation": "The RBI press release states that the guidelines will come into force from April 01, 2027."
+      },
+      {
+       "question": "Which entities are covered under the RBI's final Amendment Directions for Securitisation Transactions?",
+       "options": [
+        "Commercial Banks, Small Finance Banks, NBFCs, and All India Financial Institutions",
+        "Only Commercial Banks and Payments Banks",
+        "Regional Rural Banks and Urban Co-operative Banks only",
+        "All private sector banks only"
+       ],
+       "answer": 0,
+       "explanation": "The directions apply to commercial banks, small finance banks, NBFCs, and all India financial institutions."
+      }
+     ],
+     "mcq": {
+      "question": "When will the RBI's final Amendment Directions for Securitisation Transactions come into force?",
+      "options": [
+       "January 01, 2027",
+       "April 01, 2027",
+       "July 27, 2026",
+       "December 14, 2026"
+      ],
+      "answer": 1,
+      "explanation": "The RBI press release states that the guidelines will come into force from April 01, 2027."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "RBI Issues Final Amendment Directions for Securitisation Transactions",
+      "one_liner": "The Reserve Bank of India has issued final amendment directions for securitisation transactions, effective from April 01, 2027.",
+      "summary": "The Reserve Bank of India (RBI) has released final amendment directions regarding securitisation transactions for commercial banks, small finance banks, non-banking financial companies (NBFCs), and all India financial institutions. These directions follow a draft issued on July 27, 2026, and incorporate feedback received from various stakeholders. The new guidelines are scheduled to come into force on April 01, 2027, aiming to streamline the regulatory framework for these financial entities.",
+      "key_points": [
+       "Final directions issued for commercial banks, small finance banks, NBFCs, and financial institutions.",
+       "Draft directions were originally released for public feedback on July 27, 2026.",
+       "The new guidelines will become effective from April 01, 2027."
+      ]
+     }
+    },
+    {
+     "id": "543649302138",
+     "date": "2026-12-12",
+     "time": "2026-12-12T00:35+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64026",
+     "text": {
+      "title": "RBI Proposes Draft Amendments for Preventive Safeguards in Electronic Banking",
+      "one_liner": "RBI has issued draft amendment directions to enhance preventive safeguards and customer control over electronic banking transactions.",
+      "summary": "The Reserve Bank of India has released draft amendment directions to strengthen preventive safeguards for electronic banking transactions (EBTs). The proposal aims to provide customers with greater control over digital payment channels and expands the definition of 'negligence by a bank' to ensure better customer protection. Stakeholders can submit feedback on these draft directions through the 'Connect 2 Regulate' portal or via email until December 14, 2026.",
+      "key_points": [
+       "Draft amendments focus on preventive safeguards for electronic banking transactions.",
+       "Scope of 'negligence by a bank' definition is being expanded.",
+       "Feedback deadline for stakeholders is December 14, 2026.",
+       "Submissions can be made via the 'Connect 2 Regulate' website section."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the deadline for submitting feedback on the RBI's draft Amendment Directions for Electronic Banking Transactions?",
+       "options": [
+        "June 24, 2026",
+        "April 01, 2027",
+        "December 14, 2026",
+        "July 27, 2026"
+       ],
+       "answer": 2,
+       "explanation": "The press release specifies that comments must be submitted on or before December 14, 2026."
+      },
+      {
+       "question": "What is the primary objective of the proposed RBI draft amendments regarding electronic banking?",
+       "options": [
+        "To increase transaction fees for digital payments",
+        "To strengthen preventive safeguards and customer control over digital channels",
+        "To mandate the closure of all local area banks",
+        "To reduce the capital requirements for payments banks"
+       ],
+       "answer": 1,
+       "explanation": "The amendments aim to strengthen the framework from a preventive perspective by providing customers with greater control over digital payment channels."
+      }
+     ],
+     "mcq": {
+      "question": "What is the deadline for submitting feedback on the RBI's draft Amendment Directions for Electronic Banking Transactions?",
+      "options": [
+       "June 24, 2026",
+       "April 01, 2027",
+       "December 14, 2026",
+       "July 27, 2026"
+      ],
+      "answer": 2,
+      "explanation": "The press release specifies that comments must be submitted on or before December 14, 2026."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "RBI Proposes Draft Amendments for Preventive Safeguards in Electronic Banking",
+      "one_liner": "RBI has issued draft amendment directions to enhance preventive safeguards and customer control over electronic banking transactions.",
+      "summary": "The Reserve Bank of India has released draft amendment directions to strengthen preventive safeguards for electronic banking transactions (EBTs). The proposal aims to provide customers with greater control over digital payment channels and expands the definition of 'negligence by a bank' to ensure better customer protection. Stakeholders can submit feedback on these draft directions through the 'Connect 2 Regulate' portal or via email until December 14, 2026.",
+      "key_points": [
+       "Draft amendments focus on preventive safeguards for electronic banking transactions.",
+       "Scope of 'negligence by a bank' definition is being expanded.",
+       "Feedback deadline for stakeholders is December 14, 2026.",
+       "Submissions can be made via the 'Connect 2 Regulate' website section."
+      ]
+     }
+    },
+    {
+     "id": "6c1fe5b6ba4a",
+     "date": "2026-12-12",
+     "time": "2026-12-12T00:35+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025",
+     "text": {
+      "title": "RBI Announces 2026 List of Domestic Systemically Important Banks",
+      "one_liner": "SBI, HDFC Bank, and ICICI Bank remain identified as Domestic Systemically Important Banks (D-SIBs) for 2026.",
+      "summary": "The Reserve Bank of India has released the 2026 list of Domestic Systemically Important Banks (D-SIBs), retaining State Bank of India, HDFC Bank, and ICICI Bank. These banks are subject to additional Common Equity Tier 1 (CET1) capital requirements based on their systemic importance buckets. SBI is in bucket 4, HDFC Bank in bucket 2, and ICICI Bank in bucket 1. This classification is based on data collected as of March 31, 2026.",
+      "key_points": [
+       "SBI, HDFC Bank, and ICICI Bank are identified as D-SIBs.",
+       "SBI is in bucket 4 (0.80% CET1), HDFC Bank in bucket 2 (0.40%), and ICICI Bank in bucket 1 (0.20%).",
+       "Classification is based on data as of March 31, 2026.",
+       "D-SIB framework was originally issued on July 22, 2014."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which bank is placed in bucket 4 in the RBI's 2026 list of D-SIBs?",
+       "options": [
+        "ICICI Bank",
+        "HDFC Bank",
+        "State Bank of India",
+        "Axis Bank"
+       ],
+       "answer": 2,
+       "explanation": "According to the RBI list, State Bank of India is placed in bucket 4."
+      },
+      {
+       "question": "What is the additional Common Equity Tier 1 (CET1) requirement for ICICI Bank as a D-SIB?",
+       "options": [
+        "0.20%",
+        "0.40%",
+        "0.80%",
+        "1.0%"
+       ],
+       "answer": 0,
+       "explanation": "ICICI Bank is in bucket 1, which requires an additional CET1 of 0.20%."
+      }
+     ],
+     "mcq": {
+      "question": "Which bank is placed in bucket 4 in the RBI's 2026 list of D-SIBs?",
+      "options": [
+       "ICICI Bank",
+       "HDFC Bank",
+       "State Bank of India",
+       "Axis Bank"
+      ],
+      "answer": 2,
+      "explanation": "According to the RBI list, State Bank of India is placed in bucket 4."
+     },
+     "gk": [
+      "Headquarters of State Bank of India: Mumbai",
+      "State Bank of India was established in 1806",
+      "Headquarters of HDFC Bank‬: Mumbai",
+      "HDFC Bank‬ was established in 1994",
+      "Headquarters of ICICI Bank: Mumbai City district",
+      "ICICI Bank was established in 1994"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "RBI Announces 2026 List of Domestic Systemically Important Banks",
+      "one_liner": "SBI, HDFC Bank, and ICICI Bank remain identified as Domestic Systemically Important Banks (D-SIBs) for 2026.",
+      "summary": "The Reserve Bank of India has released the 2026 list of Domestic Systemically Important Banks (D-SIBs), retaining State Bank of India, HDFC Bank, and ICICI Bank. These banks are subject to additional Common Equity Tier 1 (CET1) capital requirements based on their systemic importance buckets. SBI is in bucket 4, HDFC Bank in bucket 2, and ICICI Bank in bucket 1. This classification is based on data collected as of March 31, 2026.",
+      "key_points": [
+       "SBI, HDFC Bank, and ICICI Bank are identified as D-SIBs.",
+       "SBI is in bucket 4 (0.80% CET1), HDFC Bank in bucket 2 (0.40%), and ICICI Bank in bucket 1 (0.20%).",
+       "Classification is based on data as of March 31, 2026.",
+       "D-SIB framework was originally issued on July 22, 2014."
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "items": [
+    {
+     "id": "0911311f3bae",
+     "date": "2026-12-11",
+     "time": "2026-12-12T00:35+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348629",
+     "text": {
+      "title": "Nasha Mukt Bharat Abhiyaan Observes Nasha Mukti Sankalp Diwas",
+      "one_liner": "The Ministry of Social Justice and Empowerment observed the first Nasha Mukti Sankalp Diwas on 10 December 2026 under the NMBA.",
+      "summary": "Nasha Mukt Bharat Abhiyaan has completed six years of nationwide implementation. The Ministry of Social Justice and Empowerment launched the nationwide 'Nasha Mukti Sankalp Diwas' on 10 December 2026, announcing that the 10th of every month will be observed as Nasha Mukti Sankalp Diwas. The department also exchanged its 14th MoU with the Sufi Islamic Board, Mumbai, to expand grassroots outreach and awareness against substance abuse.",
+      "key_points": [
+       "Launched on 15 August 2020 under the National Action Plan for Drug Demand Reduction.",
+       "First Nasha Mukti Sankalp Diwas launched on 10 December 2026 at Kendriya Vidyalaya, Andrews Ganj, New Delhi.",
+       "The 10th of every month will be observed as Nasha Mukti Sankalp Diwas.",
+       "Department of Social Justice and Empowerment exchanged its 14th MoU with the Sufi Islamic Board, Mumbai."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When was the Nasha Mukt Bharat Abhiyaan (NMBA) originally launched?",
+       "options": [
+        "15 August 2020",
+        "26 January 2021",
+        "10 December 2026",
+        "15 August 2022"
+       ],
+       "answer": 0,
+       "explanation": "NMBA was launched on 15 August 2020 by the Ministry of Social Justice and Empowerment."
+      },
+      {
+       "question": "The Department of Social Justice and Empowerment exchanged its 14th MoU with which organisation on 10 December 2026?",
+       "options": [
+        "The Art of Living",
+        "Sufi Islamic Board",
+        "Ramakrishna Mission",
+        "Isha Foundation"
+       ],
+       "answer": 1,
+       "explanation": "The 14th MoU was exchanged with the Sufi Islamic Board, Mumbai."
+      }
+     ],
+     "mcq": {
+      "question": "When was the Nasha Mukt Bharat Abhiyaan (NMBA) originally launched?",
+      "options": [
+       "15 August 2020",
+       "26 January 2021",
+       "10 December 2026",
+       "15 August 2022"
+      ],
+      "answer": 0,
+      "explanation": "NMBA was launched on 15 August 2020 by the Ministry of Social Justice and Empowerment."
+     },
+     "gk": [],
+     "importance": 9,
+     "en": {
+      "title": "Nasha Mukt Bharat Abhiyaan Observes Nasha Mukti Sankalp Diwas",
+      "one_liner": "The Ministry of Social Justice and Empowerment observed the first Nasha Mukti Sankalp Diwas on 10 December 2026 under the NMBA.",
+      "summary": "Nasha Mukt Bharat Abhiyaan has completed six years of nationwide implementation. The Ministry of Social Justice and Empowerment launched the nationwide 'Nasha Mukti Sankalp Diwas' on 10 December 2026, announcing that the 10th of every month will be observed as Nasha Mukti Sankalp Diwas. The department also exchanged its 14th MoU with the Sufi Islamic Board, Mumbai, to expand grassroots outreach and awareness against substance abuse.",
+      "key_points": [
+       "Launched on 15 August 2020 under the National Action Plan for Drug Demand Reduction.",
+       "First Nasha Mukti Sankalp Diwas launched on 10 December 2026 at Kendriya Vidyalaya, Andrews Ganj, New Delhi.",
+       "The 10th of every month will be observed as Nasha Mukti Sankalp Diwas.",
+       "Department of Social Justice and Empowerment exchanged its 14th MoU with the Sufi Islamic Board, Mumbai."
+      ]
+     }
+    },
+    {
+     "id": "c4c72e1adcf1",
+     "date": "2026-12-11",
+     "time": "2026-12-12T00:35+05:30",
+     "category": "culture",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348634",
+     "text": {
+      "title": "Bharatiya Bhasha Utsav 2026 Celebrated at National Bal Bhavan",
+      "one_liner": "Department of School Education and Literacy celebrated Bharatiya Bhasha Utsav 2026 at National Bal Bhavan, New Delhi.",
+      "summary": "The Department of School Education and Literacy celebrated Bharatiya Bhasha Utsav 2026 at National Bal Bhavan, New Delhi, commemorating the birth anniversary of Mahakavi Subramania Bharati. Organized under the theme 'अभिव्यक्तियाँ अनेक, संस्कृति एक', the event showcased India's linguistic diversity through multilingual cultural performances, student-led games, and exhibitions. Senior officials including Secretary Shri T. K. Anil Kumar and NCERT Director Prof. Dinesh Prasad Saklani attended the event.",
+      "key_points": [
+       "Celebrated on the birth anniversary of Mahakavi Subramania Bharati.",
+       "Theme of the festival was 'अभिव्यक्तियाँ अनेक, संस्कृति एक'.",
+       "Organized by the Department of School Education and Literacy at National Bal Bhavan, New Delhi.",
+       "Featured student teams from KVS, NVS, EMRS, and National Bal Bhavan."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was the theme of Bharatiya Bhasha Utsav 2026?",
+       "options": [
+        "Ek Bharat Shreshtha Bharat",
+        "अभिव्यक्तियाँ अनेक, संस्कृति एक",
+        "Bhasha Sangam",
+        "Viksit Bharat Bhasha"
+       ],
+       "answer": 1,
+       "explanation": "The event was organized under the theme 'अभिव्यक्तियाँ अनेक, संस्कृति एक' (Many Expressions, One Culture)."
+      },
+      {
+       "question": "Whose birth anniversary is commemorated during Bharatiya Bhasha Utsav?",
+       "options": [
+        "Rabindranath Tagore",
+        "Bankim Chandra Chattopadhyay",
+        "Mahakavi Subramania Bharati",
+        "Premchand"
+       ],
+       "answer": 2,
+       "explanation": "The festival commemorates the birth anniversary of eminent poet and freedom fighter Mahakavi Subramania Bharati."
+      }
+     ],
+     "mcq": {
+      "question": "What was the theme of Bharatiya Bhasha Utsav 2026?",
+      "options": [
+       "Ek Bharat Shreshtha Bharat",
+       "अभिव्यक्तियाँ अनेक, संस्कृति एक",
+       "Bhasha Sangam",
+       "Viksit Bharat Bhasha"
+      ],
+      "answer": 1,
+      "explanation": "The event was organized under the theme 'अभिव्यक्तियाँ अनेक, संस्कृति एक' (Many Expressions, One Culture)."
+     },
+     "gk": [
+      "Headquarters of National Council of Educational Research and Training: New Delhi",
+      "National Council of Educational Research and Training was established in 1961"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Bharatiya Bhasha Utsav 2026 Celebrated at National Bal Bhavan",
+      "one_liner": "Department of School Education and Literacy celebrated Bharatiya Bhasha Utsav 2026 at National Bal Bhavan, New Delhi.",
+      "summary": "The Department of School Education and Literacy celebrated Bharatiya Bhasha Utsav 2026 at National Bal Bhavan, New Delhi, commemorating the birth anniversary of Mahakavi Subramania Bharati. Organized under the theme 'अभिव्यक्तियाँ अनेक, संस्कृति एक', the event showcased India's linguistic diversity through multilingual cultural performances, student-led games, and exhibitions. Senior officials including Secretary Shri T. K. Anil Kumar and NCERT Director Prof. Dinesh Prasad Saklani attended the event.",
+      "key_points": [
+       "Celebrated on the birth anniversary of Mahakavi Subramania Bharati.",
+       "Theme of the festival was 'अभिव्यक्तियाँ अनेक, संस्कृति एक'.",
+       "Organized by the Department of School Education and Literacy at National Bal Bhavan, New Delhi.",
+       "Featured student teams from KVS, NVS, EMRS, and National Bal Bhavan."
+      ]
+     }
+    },
+    {
+     "id": "e0b687d093f5",
+     "date": "2026-12-11",
+     "time": "2026-12-12T00:35+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348635",
+     "text": {
+      "title": "Legislative Department Observes Nasha Mukti Sankalp Diwas",
+      "one_liner": "The Legislative Department under the Ministry of Law and Justice observed Nasha Mukti Sankalp Diwas with a pledge-taking ceremony.",
+      "summary": "The Legislative Department, Ministry of Law and Justice, organized a pledge-taking ceremony at Kartavya Bhawan-2 to observe 'Nasha Mukti Sankalp Diwas'. Led by Secretary Dr. Rajiv Mani, officers and officials reaffirmed their commitment to staying away from drugs, promoting a healthy lifestyle, and contributing to the vision of a 'Nasha Mukt Bharat'.",
+      "key_points": [
+       "Observed by the Legislative Department, Ministry of Law and Justice.",
+       "Pledge-taking ceremony held at Kartavya Bhawan-2.",
+       "Led by Dr. Rajiv Mani, Secretary of the Legislative Department.",
+       "Aimed to promote a healthy, disciplined, and drug-free lifestyle."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Who led the pledge-taking ceremony in the Legislative Department for Nasha Mukti Sankalp Diwas?",
+       "options": [
+        "Dr. Rajiv Mani",
+        "Dr. Virendra Kumar",
+        "Shri T. K. Anil Kumar",
+        "Shri Ramdas Athawale"
+       ],
+       "answer": 0,
+       "explanation": "The pledge-taking event in the Legislative Department was led by Secretary Dr. Rajiv Mani."
+      },
+      {
+       "question": "At which venue did the Legislative Department organize the pledge-taking ceremony?",
+       "options": [
+        "Shastri Bhawan",
+        "Kartavya Bhawan - 2",
+        "Vigyan Bhawan",
+        "Kendriya Vidyalaya"
+       ],
+       "answer": 1,
+       "explanation": "The event was organized at Kartavya Bhawan - 2."
+      }
+     ],
+     "mcq": {
+      "question": "Who led the pledge-taking ceremony in the Legislative Department for Nasha Mukti Sankalp Diwas?",
+      "options": [
+       "Dr. Rajiv Mani",
+       "Dr. Virendra Kumar",
+       "Shri T. K. Anil Kumar",
+       "Shri Ramdas Athawale"
+      ],
+      "answer": 0,
+      "explanation": "The pledge-taking event in the Legislative Department was led by Secretary Dr. Rajiv Mani."
+     },
+     "gk": [
+      "Ministry of Law and Justice was established in 1833"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "Legislative Department Observes Nasha Mukti Sankalp Diwas",
+      "one_liner": "The Legislative Department under the Ministry of Law and Justice observed Nasha Mukti Sankalp Diwas with a pledge-taking ceremony.",
+      "summary": "The Legislative Department, Ministry of Law and Justice, organized a pledge-taking ceremony at Kartavya Bhawan-2 to observe 'Nasha Mukti Sankalp Diwas'. Led by Secretary Dr. Rajiv Mani, officers and officials reaffirmed their commitment to staying away from drugs, promoting a healthy lifestyle, and contributing to the vision of a 'Nasha Mukt Bharat'.",
+      "key_points": [
+       "Observed by the Legislative Department, Ministry of Law and Justice.",
+       "Pledge-taking ceremony held at Kartavya Bhawan-2.",
+       "Led by Dr. Rajiv Mani, Secretary of the Legislative Department.",
+       "Aimed to promote a healthy, disciplined, and drug-free lifestyle."
+      ]
+     }
+    },
+    {
+     "id": "6ef65143f1ca",
+     "date": "2026-12-11",
+     "time": "2026-12-12T00:35+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348645",
+     "text": {
+      "title": "Progress of SHRESHTA Scheme for Scheduled Caste Students",
+      "one_liner": "The SHRESHTA scheme recorded an expenditure of Rs 106.39 crore as of 30 November 2026 for Scheduled Caste students' education.",
+      "summary": "The Ministry of Social Justice and Empowerment continued implementing the Scheme for Residential Education for Students in High Schools in Targeted Areas (SHRESHTA) during 2026. For FY 2026-27, an expenditure of Rs 106.39 crore was recorded as of 30 November 2026. Over 2,985 fresh Scheduled Caste students were admitted to private residential schools for Classes IX and XI following the National Entrance Test for SHRESHTA (NETS) conducted by NTA.",
+      "key_points": [
+       "Expenditure of Rs 106.39 crore recorded under SHRESHTA as of 30 November 2026 for FY 2026-27.",
+       "National Entrance Test for SHRESHTA (NETS) conducted by NTA on 14 November 2025.",
+       "More than 2,985 fresh Scheduled Caste students admitted to Classes IX and XI under Mode-I.",
+       "Total of 7,077 Scheduled Caste students supported through fee reimbursement to private schools."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which agency conducted the National Entrance Test for SHRESHTA (NETS) for academic year 2026-27?",
+       "options": [
+        "Union Public Service Commission",
+        "National Testing Agency",
+        "National Informatics Centre",
+        "Central Board of Secondary Education"
+       ],
+       "answer": 1,
+       "explanation": "NETS was conducted by the National Testing Agency (NTA)."
+      },
+      {
+       "question": "What was the total expenditure recorded under the SHRESHTA Scheme as on 30 November 2026 for FY 2026-27?",
+       "options": [
+        "Rs 150.00 crore",
+        "Rs 127.93 crore",
+        "Rs 106.39 crore",
+        "Rs 67.17 crore"
+       ],
+       "answer": 2,
+       "explanation": "An expenditure of Rs 106.39 crore was recorded under the SHRESHTA Scheme as on 30 November 2026."
+      }
+     ],
+     "mcq": {
+      "question": "Which agency conducted the National Entrance Test for SHRESHTA (NETS) for academic year 2026-27?",
+      "options": [
+       "Union Public Service Commission",
+       "National Testing Agency",
+       "National Informatics Centre",
+       "Central Board of Secondary Education"
+      ],
+      "answer": 1,
+      "explanation": "NETS was conducted by the National Testing Agency (NTA)."
+     },
+     "gk": [
+      "Headquarters of National Testing Agency: New Delhi"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Progress of SHRESHTA Scheme for Scheduled Caste Students",
+      "one_liner": "The SHRESHTA scheme recorded an expenditure of Rs 106.39 crore as of 30 November 2026 for Scheduled Caste students' education.",
+      "summary": "The Ministry of Social Justice and Empowerment continued implementing the Scheme for Residential Education for Students in High Schools in Targeted Areas (SHRESHTA) during 2026. For FY 2026-27, an expenditure of Rs 106.39 crore was recorded as of 30 November 2026. Over 2,985 fresh Scheduled Caste students were admitted to private residential schools for Classes IX and XI following the National Entrance Test for SHRESHTA (NETS) conducted by NTA.",
+      "key_points": [
+       "Expenditure of Rs 106.39 crore recorded under SHRESHTA as of 30 November 2026 for FY 2026-27.",
+       "National Entrance Test for SHRESHTA (NETS) conducted by NTA on 14 November 2025.",
+       "More than 2,985 fresh Scheduled Caste students admitted to Classes IX and XI under Mode-I.",
+       "Total of 7,077 Scheduled Caste students supported through fee reimbursement to private schools."
+      ]
+     }
+    },
+    {
+     "id": "01474b0a5521",
+     "date": "2026-12-11",
+     "time": "2026-12-12T00:35+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348636",
+     "text": {
+      "title": "NAMASTE Scheme Progress in 2026 for Sanitation Workers",
+      "one_liner": "The NAMASTE scheme disbursed ₹91.46 crore in 2026 to enhance safety, healthcare, and livelihood opportunities for sanitation workers and waste pickers.",
+      "summary": "The NAMASTE scheme, managed by the Ministry of Social Justice and Empowerment, focused on the safety and socio-economic empowerment of sanitation workers and waste pickers in 2026. Key achievements include profiling thousands of workers, providing PPE kits, and offering occupational safety training. The scheme expanded to include sewage and drain cleaners and rural areas. Additionally, it facilitated healthcare access via AB-PMJAY and promoted entrepreneurship through the Swachhta Udyami Yojana and skill development programs.",
+      "key_points": [
+       "₹91.46 crore disbursed under the scheme in 2026.",
+       "1,498 sewer and septic tank workers profiled and 8,731 trained.",
+       "1.79 lakh waste pickers covered under Ayushman Bharat-PMJAY.",
+       "NAMASTE Day celebrated on 14 July 2026 across 695 districts."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which ministry implements the NAMASTE scheme?",
+       "options": [
+        "Ministry of Housing and Urban Affairs",
+        "Ministry of Social Justice and Empowerment",
+        "Ministry of Rural Development",
+        "Ministry of Labour and Employment"
+       ],
+       "answer": 1,
+       "explanation": "The NAMASTE scheme is implemented by the Ministry of Social Justice and Empowerment."
+      },
+      {
+       "question": "On which date was NAMASTE Day 2026 celebrated?",
+       "options": [
+        "11 December 2026",
+        "2 October 2026",
+        "14 July 2026",
+        "25 May 2026"
+       ],
+       "answer": 2,
+       "explanation": "NAMASTE Day was celebrated nationwide on 14 July 2026."
+      }
+     ],
+     "mcq": {
+      "question": "Which ministry implements the NAMASTE scheme?",
+      "options": [
+       "Ministry of Housing and Urban Affairs",
+       "Ministry of Social Justice and Empowerment",
+       "Ministry of Rural Development",
+       "Ministry of Labour and Employment"
+      ],
+      "answer": 1,
+      "explanation": "The NAMASTE scheme is implemented by the Ministry of Social Justice and Empowerment."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "NAMASTE Scheme Progress in 2026 for Sanitation Workers",
+      "one_liner": "The NAMASTE scheme disbursed ₹91.46 crore in 2026 to enhance safety, healthcare, and livelihood opportunities for sanitation workers and waste pickers.",
+      "summary": "The NAMASTE scheme, managed by the Ministry of Social Justice and Empowerment, focused on the safety and socio-economic empowerment of sanitation workers and waste pickers in 2026. Key achievements include profiling thousands of workers, providing PPE kits, and offering occupational safety training. The scheme expanded to include sewage and drain cleaners and rural areas. Additionally, it facilitated healthcare access via AB-PMJAY and promoted entrepreneurship through the Swachhta Udyami Yojana and skill development programs.",
+      "key_points": [
+       "₹91.46 crore disbursed under the scheme in 2026.",
+       "1,498 sewer and septic tank workers profiled and 8,731 trained.",
+       "1.79 lakh waste pickers covered under Ayushman Bharat-PMJAY.",
+       "NAMASTE Day celebrated on 14 July 2026 across 695 districts."
+      ]
+     }
+    },
+    {
+     "id": "68d2148d9ce6",
+     "date": "2026-12-11",
+     "time": "2026-12-12T00:35+05:30",
+     "category": "science",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348656",
+     "text": {
+      "title": "CSIR-NIScPR Hosts Curtain Raiser for IISF 2026",
+      "one_liner": "CSIR-NIScPR organized the IISF 2026 curtain raiser and a Student Science Parliament to promote scientific temperament among youth.",
+      "summary": "The CSIR-National Institute of Science Communication and Policy Research (CSIR-NIScPR) held the curtain raiser for the India International Science Festival (IISF) 2026 in New Delhi. The event featured a 'Student Science Parliament' under the Jigyasa program, engaging students in discussions on science and technology. Experts highlighted the significance of IISF, which aims to bring science to society and inspire students to pursue scientific careers. The upcoming main festival is scheduled to be held in Pune.",
+      "key_points": [
+       "Curtain raiser held on 11 December 2026 at CSIR-NIScPR, New Delhi.",
+       "IISF 2026 main event to be organized in Pune.",
+       "Over 65 students participated in the mock Student Science Parliament.",
+       "Event included sessions on climate change and the qualities of a scientist."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where is the India International Science Festival (IISF) 2026 scheduled to be held?",
+       "options": [
+        "New Delhi",
+        "Hyderabad",
+        "Pune",
+        "Mumbai"
+       ],
+       "answer": 2,
+       "explanation": "The IISF 2026 is scheduled to be organized in Pune."
+      },
+      {
+       "question": "Which program of CSIR-NIScPR includes the Student Science Parliament?",
+       "options": [
+        "SVASTIK",
+        "Jigyasa",
+        "Jigyasa-Policy",
+        "Science-Connect"
+       ],
+       "answer": 1,
+       "explanation": "The Student Science Parliament was conducted under the Jigyasa program of CSIR-NIScPR."
+      }
+     ],
+     "mcq": {
+      "question": "Where is the India International Science Festival (IISF) 2026 scheduled to be held?",
+      "options": [
+       "New Delhi",
+       "Hyderabad",
+       "Pune",
+       "Mumbai"
+      ],
+      "answer": 2,
+      "explanation": "The IISF 2026 is scheduled to be organized in Pune."
+     },
+     "gk": [],
+     "importance": 5,
+     "en": {
+      "title": "CSIR-NIScPR Hosts Curtain Raiser for IISF 2026",
+      "one_liner": "CSIR-NIScPR organized the IISF 2026 curtain raiser and a Student Science Parliament to promote scientific temperament among youth.",
+      "summary": "The CSIR-National Institute of Science Communication and Policy Research (CSIR-NIScPR) held the curtain raiser for the India International Science Festival (IISF) 2026 in New Delhi. The event featured a 'Student Science Parliament' under the Jigyasa program, engaging students in discussions on science and technology. Experts highlighted the significance of IISF, which aims to bring science to society and inspire students to pursue scientific careers. The upcoming main festival is scheduled to be held in Pune.",
+      "key_points": [
+       "Curtain raiser held on 11 December 2026 at CSIR-NIScPR, New Delhi.",
+       "IISF 2026 main event to be organized in Pune.",
+       "Over 65 students participated in the mock Student Science Parliament.",
+       "Event included sessions on climate change and the qualities of a scientist."
+      ]
+     }
+    },
+    {
+     "id": "a1ea845183fd",
+     "date": "2026-12-11",
+     "time": "2026-12-12T00:35+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348655",
+     "text": {
+      "title": "SMILE Scheme Initiatives for Transgender Welfare in 2026",
+      "one_liner": "The SMILE scheme advanced transgender welfare in 2026 through legal reforms, shelter homes, healthcare access, and entrepreneurship training.",
+      "summary": "The SMILE scheme continued its efforts in 2026 to support transgender persons through comprehensive rehabilitation and social inclusion. Key developments included the enforcement of the Transgender Persons (Protection of Rights) Amendment Act, 2026, and the establishment of new Garima Grehs. The scheme also facilitated healthcare via AB PM-JAY, issued thousands of identity cards, and promoted entrepreneurship training. Additionally, 28 states/UTs established Transgender Protection Cells to monitor crimes and ensure safety.",
+      "key_points": [
+       "Transgender Persons (Protection of Rights) Amendment Act, 2026 effective from 25 May 2026.",
+       "33,303 Transgender Identity Cards issued via the National Portal.",
+       "147 Ayushman Bharat PM-JAY Transgender Cards issued for healthcare.",
+       "28 States/UTs established Transgender Protection Cells."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When did the Transgender Persons (Protection of Rights) Amendment Act, 2026 come into force?",
+       "options": [
+        "11 December 2026",
+        "5 January 2026",
+        "25 May 2026",
+        "14 July 2026"
+       ],
+       "answer": 2,
+       "explanation": "The Act came into force on 25 May 2026."
+      },
+      {
+       "question": "How many Garima Grehs were sanctioned in 2026 under the SMILE scheme?",
+       "options": [
+        "4",
+        "6",
+        "28",
+        "30"
+       ],
+       "answer": 1,
+       "explanation": "Six new Garima Grehs were sanctioned in 2026."
+      }
+     ],
+     "mcq": {
+      "question": "When did the Transgender Persons (Protection of Rights) Amendment Act, 2026 come into force?",
+      "options": [
+       "11 December 2026",
+       "5 January 2026",
+       "25 May 2026",
+       "14 July 2026"
+      ],
+      "answer": 2,
+      "explanation": "The Act came into force on 25 May 2026."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "SMILE Scheme Initiatives for Transgender Welfare in 2026",
+      "one_liner": "The SMILE scheme advanced transgender welfare in 2026 through legal reforms, shelter homes, healthcare access, and entrepreneurship training.",
+      "summary": "The SMILE scheme continued its efforts in 2026 to support transgender persons through comprehensive rehabilitation and social inclusion. Key developments included the enforcement of the Transgender Persons (Protection of Rights) Amendment Act, 2026, and the establishment of new Garima Grehs. The scheme also facilitated healthcare via AB PM-JAY, issued thousands of identity cards, and promoted entrepreneurship training. Additionally, 28 states/UTs established Transgender Protection Cells to monitor crimes and ensure safety.",
+      "key_points": [
+       "Transgender Persons (Protection of Rights) Amendment Act, 2026 effective from 25 May 2026.",
+       "33,303 Transgender Identity Cards issued via the National Portal.",
+       "147 Ayushman Bharat PM-JAY Transgender Cards issued for healthcare.",
+       "28 States/UTs established Transgender Protection Cells."
+      ]
+     }
+    },
     {
      "id": "0ce56420a2fa",
      "date": "2026-12-11",
