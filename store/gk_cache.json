@@ -3227,5 +3227,157 @@
 "organisation:True:petroleum and natural gas regulatory board": {
 "at": "2026-12-11",
 "facts": []
+},
+"organisation:True:department of empowerment of persons with disabilities": {
+"at": "2026-12-11",
+"facts": []
+},
+"state:True:delhi": {
+"at": "2026-12-11",
+"facts": []
+},
+"country:False:kenya": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Capital of Kenya: Nairobi",
+"bn": "কেনিয়া-এর রাজধানী: নাইরোবি",
+"hi": "केन्या की राजधानी: नायरोबी",
+"mr": "केनिया ची राजधानी: नैरोबी"
+},
+{
+"en": "Currency of Kenya: Kenyan shilling",
+"hi": "केन्या की मुद्रा: कीनियन शिलिंग",
+"mr": "केनिया चे चलन: केनियन शिलिंग"
+}
+]
+},
+"organisation:True:inland waterways authority of india": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:national institute of electronics and information technology": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of National Institute of Electronics & Information Technology: New Delhi",
+"hi": "राष्ट्रीय इलेक्ट्रॉनिकी एवं सूचना प्रौद्योगिकी संस्थान का मुख्यालय: नई दिल्ली"
+},
+{
+"en": "National Institute of Electronics & Information Technology was established in 1994",
+"hi": "राष्ट्रीय इलेक्ट्रॉनिकी एवं सूचना प्रौद्योगिकी संस्थान की स्थापना: 1994"
+}
+]
+},
+"organisation:True:ministry of minority affairs": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of Ministry of Minority Affairs: New Delhi",
+"bn": "সংখ্যালঘু বিষয়ক মন্ত্রক-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "सहकारी एवं अल्पसंख्यक मामलों से संबंधित मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+"mr": "अल्पसंख्याक व्यवहार मंत्रालय (भारत) चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Ministry of Minority Affairs was established in 2006",
+"bn": "সংখ্যালঘু বিষয়ক মন্ত্রক প্রতিষ্ঠিত হয় 2006 সালে",
+"hi": "सहकारी एवं अल्पसंख्यक मामलों से संबंधित मंत्रालय, भारत सरकार की स्थापना: 2006",
+"mr": "अल्पसंख्याक व्यवहार मंत्रालय (भारत) ची स्थापना: 2006"
+}
+]
+},
+"country:False:saudi arabia": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Capital of Saudi Arabia: Riyadh",
+"bn": "সৌদি আরব-এর রাজধানী: রিয়াদ",
+"hi": "सऊदी अरब की राजधानी: रियाद",
+"mr": "सौदी अरेबिया ची राजधानी: रियाध"
+},
+{
+"en": "Currency of Saudi Arabia: Saudi riyal",
+"bn": "সৌদি আরব-এর মুদ্রা: সৌদি রিয়াল",
+"hi": "सऊदी अरब की मुद्रा: सऊदी रियाल",
+"mr": "सौदी अरेबिया चे चलन: सौदी रियाल"
+}
+]
+},
+"organisation:True:state bank of india": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of State Bank of India: Mumbai",
+"bn": "ভারতীয় স্টেট ব্যাঙ্ক-এর সদর দপ্তর: মুম্বই",
+"hi": "एसबीआई का मुख्यालय: मुम्बई",
+"mr": "भारतीय स्टेट बँक चे मुख्यालय: मुंबई"
+},
+{
+"en": "State Bank of India was established in 1806",
+"bn": "ভারতীয় স্টেট ব্যাঙ্ক প্রতিষ্ঠিত হয় 1806 সালে",
+"hi": "एसबीआई की स्थापना: 1806",
+"mr": "भारतीय स्टेट बँक ची स्थापना: 1806"
+}
+]
+},
+"organisation:True:pension fund regulatory and development authority": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of Pension Fund Regulatory and Development Authority: New Delhi",
+"hi": "पेंशन फंड रेगुलेटरी एंड डेवलपमेंट अथॉरिटी का मुख्यालय: नई दिल्ली"
+},
+{
+"en": "Pension Fund Regulatory and Development Authority was established in 2003",
+"hi": "पेंशन फंड रेगुलेटरी एंड डेवलपमेंट अथॉरिटी की स्थापना: 2003"
+}
+]
+},
+"organisation:True:national jal jeevan mission": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:council of scientific and industrial research - national institute for interdisciplinary science and technology": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:False:league of arab states": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Arab League was established in 1945",
+"bn": "আরব লিগ প্রতিষ্ঠিত হয় 1945 সালে",
+"hi": "अरब लीग की स्थापना: 1945",
+"mr": "अरब संघ ची स्थापना: 1945"
+}
+]
+},
+"organisation:True:ali yavar jung national institute of speech and hearing disabilities": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:kerala development and innovation strategic council": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:survey of india": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:rajan dental institute": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:globe fincap limited": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:srg housing finance limited": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:consolidated finvest and holdings limited": {
+"at": "2026-12-11",
+"facts": []
 }
 }
