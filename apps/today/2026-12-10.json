@@ -2,6 +2,161 @@
  "date": "2026-12-10",
  "items": [
   {
+   "id": "5e81d1da0dcc",
+   "date": "2026-12-10",
+   "time": "2026-12-11T16:43+05:30",
+   "category": "science",
+   "region": "west_bengal",
+   "state": "West Bengal",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Bank",
+    "State PSC"
+   ],
+   "source_name": "PIB Kolkata",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348201",
+   "text": {
+    "title": "IIT Kharagpur and BSNL Partner to Develop 5G Smart Campus",
+    "one_liner": "IIT Kharagpur and BSNL signed an MoU to establish a private 5G-enabled smart campus and modernise digital infrastructure.",
+    "summary": "Indian Institute of Technology (IIT) Kharagpur and Bharat Sanchar Nigam Limited (BSNL) signed a Memorandum of Understanding to modernise the institute's digital infrastructure. The collaboration focuses on deploying a dedicated private 5G network, expanding campus optical fibre cables, and setting up an integrated CCTV surveillance system. Signed during IIT Kharagpur's Platinum Jubilee year, the initiative also explores Internet of Things (IoT) applications and intelligent infrastructure management.",
+    "key_points": [
+     "MoU signed by IIT Kharagpur Director Prof. Suman Chakraborty and BSNL Principal GM Arumaya Dakua.",
+     "Key focus includes establishing a dedicated private 5G network and expanding optical fibre infrastructure.",
+     "Aims to support smart campus solutions, campus security, IoT applications, and next-gen telecommunication research.",
+     "Initiative coincides with the Platinum Jubilee celebrations of IIT Kharagpur."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "IIT Kharagpur collaborated with which telecom operator to build a private 5G-enabled smart campus?",
+     "options": [
+      "Reliance Jio",
+      "Bharti Airtel",
+      "Bharat Sanchar Nigam Limited",
+      "Vodafone Idea"
+     ],
+     "answer": 2,
+     "explanation": "IIT Kharagpur signed an MoU with Bharat Sanchar Nigam Limited (BSNL) to establish a private 5G network."
+    },
+    {
+     "question": "Which key digital infrastructure component is planned under the MoU between IIT Kharagpur and BSNL?",
+     "options": [
+      "Dedicated private 5G network",
+      "Quantum computing facility",
+      "Satellite ground station",
+      "Commercial 6G network testbed"
+     ],
+     "answer": 0,
+     "explanation": "The MoU proposes developing a dedicated private 5G network, modernising optical fibre cable, and expanding CCTV surveillance."
+    }
+   ],
+   "mcq": {
+    "question": "IIT Kharagpur collaborated with which telecom operator to build a private 5G-enabled smart campus?",
+    "options": [
+     "Reliance Jio",
+     "Bharti Airtel",
+     "Bharat Sanchar Nigam Limited",
+     "Vodafone Idea"
+    ],
+    "answer": 2,
+    "explanation": "IIT Kharagpur signed an MoU with Bharat Sanchar Nigam Limited (BSNL) to establish a private 5G network."
+   },
+   "gk": [
+    "Headquarters of Indian Institute of Technology Kharagpur: Kharagpur",
+    "Indian Institute of Technology Kharagpur was established in 1951",
+    "Headquarters of Bharat Sanchar Nigam Limited: New Delhi",
+    "Bharat Sanchar Nigam Limited was established in 2000"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "IIT Kharagpur and BSNL Partner to Develop 5G Smart Campus",
+    "one_liner": "IIT Kharagpur and BSNL signed an MoU to establish a private 5G-enabled smart campus and modernise digital infrastructure.",
+    "summary": "Indian Institute of Technology (IIT) Kharagpur and Bharat Sanchar Nigam Limited (BSNL) signed a Memorandum of Understanding to modernise the institute's digital infrastructure. The collaboration focuses on deploying a dedicated private 5G network, expanding campus optical fibre cables, and setting up an integrated CCTV surveillance system. Signed during IIT Kharagpur's Platinum Jubilee year, the initiative also explores Internet of Things (IoT) applications and intelligent infrastructure management.",
+    "key_points": [
+     "MoU signed by IIT Kharagpur Director Prof. Suman Chakraborty and BSNL Principal GM Arumaya Dakua.",
+     "Key focus includes establishing a dedicated private 5G network and expanding optical fibre infrastructure.",
+     "Aims to support smart campus solutions, campus security, IoT applications, and next-gen telecommunication research.",
+     "Initiative coincides with the Platinum Jubilee celebrations of IIT Kharagpur."
+    ]
+   }
+  },
+  {
+   "id": "777e6cad0e8c",
+   "date": "2026-12-10",
+   "time": "2026-12-11T16:43+05:30",
+   "category": "culture",
+   "region": "maharashtra",
+   "state": "Maharashtra",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "WBCS"
+   ],
+   "source_name": "PIB Mumbai",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348219",
+   "text": {
+    "title": "Tribes Art Fest 2026 Concludes at NGMA Mumbai",
+    "one_liner": "The Tribes Art Fest 2026, organised by TRIFED and NGMA Mumbai, concluded with participation from 30 tribal artists across six states.",
+    "summary": "The Tribes Art Fest 2026 concluded at the National Gallery of Modern Art (NGMA) in Mumbai with a valedictory ceremony addressed by Union Minister of State for Tribal Affairs, Shri Durgadas Uikey. Organised by TRIFED, Ministry of Tribal Affairs, in collaboration with NGMA Mumbai, the event showcased indigenous tribal art and traditional craftsmanship. The festival featured 30 tribal artists representing six states, offering live demonstrations, curated exhibitions, and cultural exchanges.",
+    "key_points": [
+     "Organised by TRIFED in collaboration with National Gallery of Modern Art (NGMA), Mumbai.",
+     "Union Minister of State for Tribal Affairs Durgadas Uikey attended as Chief Guest.",
+     "Featured 30 tribal artists and traditional craftsmen from 6 Indian states.",
+     "Aimed at preserving indigenous tribal art forms and creating sustainable livelihood opportunities for artisans."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which institution collaborated with TRIFED to organise the Tribes Art Fest 2026 in Mumbai?",
+     "options": [
+      "Lalit Kala Akademi",
+      "National Gallery of Modern Art",
+      "Sangeet Natak Akademi",
+      "National Museum"
+     ],
+     "answer": 1,
+     "explanation": "The Tribes Art Fest 2026 was organised by TRIFED in collaboration with the National Gallery of Modern Art (NGMA), Mumbai."
+    },
+    {
+     "question": "How many tribal artists participated in the Tribes Art Fest 2026 representing six states?",
+     "options": [
+      "15",
+      "30",
+      "50",
+      "100"
+     ],
+     "answer": 1,
+     "explanation": "The festival provided a platform to 30 tribal artists representing six states to showcase indigenous art traditions."
+    }
+   ],
+   "mcq": {
+    "question": "Which institution collaborated with TRIFED to organise the Tribes Art Fest 2026 in Mumbai?",
+    "options": [
+     "Lalit Kala Akademi",
+     "National Gallery of Modern Art",
+     "Sangeet Natak Akademi",
+     "National Museum"
+    ],
+    "answer": 1,
+    "explanation": "The Tribes Art Fest 2026 was organised by TRIFED in collaboration with the National Gallery of Modern Art (NGMA), Mumbai."
+   },
+   "gk": [],
+   "importance": 6,
+   "en": {
+    "title": "Tribes Art Fest 2026 Concludes at NGMA Mumbai",
+    "one_liner": "The Tribes Art Fest 2026, organised by TRIFED and NGMA Mumbai, concluded with participation from 30 tribal artists across six states.",
+    "summary": "The Tribes Art Fest 2026 concluded at the National Gallery of Modern Art (NGMA) in Mumbai with a valedictory ceremony addressed by Union Minister of State for Tribal Affairs, Shri Durgadas Uikey. Organised by TRIFED, Ministry of Tribal Affairs, in collaboration with NGMA Mumbai, the event showcased indigenous tribal art and traditional craftsmanship. The festival featured 30 tribal artists representing six states, offering live demonstrations, curated exhibitions, and cultural exchanges.",
+    "key_points": [
+     "Organised by TRIFED in collaboration with National Gallery of Modern Art (NGMA), Mumbai.",
+     "Union Minister of State for Tribal Affairs Durgadas Uikey attended as Chief Guest.",
+     "Featured 30 tribal artists and traditional craftsmen from 6 Indian states.",
+     "Aimed at preserving indigenous tribal art forms and creating sustainable livelihood opportunities for artisans."
+    ]
+   }
+  },
+  {
    "id": "f866306ce208",
    "date": "2026-12-10",
    "time": "2026-12-11T12:47+05:30",

@@ -3146,5 +3146,86 @@
 "hi": "फ़िलिस्तीन की मुद्रा: इसराइली नई शेकेल"
 }
 ]
+},
+"organisation:True:bureau of energy efficiency": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:central leather research institute": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:vijnana bharati": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:indian institute of technology kharagpur": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of Indian Institute of Technology Kharagpur: Kharagpur",
+"bn": "ইন্ডিয়ান ইনস্টিটিউট অফ টেকনোলজি, খড়গপুর-এর সদর দপ্তর: খড়্গপুর",
+"hi": "भारतीय प्रौद्योगिकी संस्थान खड़गपुर का मुख्यालय: खड़गपुर",
+"mr": "भारतीय तंत्रज्ञान संस्था, खड्गपूर चे मुख्यालय: खरगपूर"
+},
+{
+"en": "Indian Institute of Technology Kharagpur was established in 1951",
+"bn": "ইন্ডিয়ান ইনস্টিটিউট অফ টেকনোলজি, খড়গপুর প্রতিষ্ঠিত হয় 1951 সালে",
+"hi": "भारतीय प्रौद्योगिकी संस्थान खड़गपुर की स्थापना: 1951",
+"mr": "भारतीय तंत्रज्ञान संस्था, खड्गपूर ची स्थापना: 1951"
+}
+]
+},
+"organisation:True:bharat sanchar nigam limited": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of Bharat Sanchar Nigam Limited: New Delhi",
+"bn": "ভারত সঞ্চার নিগম লিমিটেড-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "भारत संचार निगम लिमिटेड का मुख्यालय: नई दिल्ली",
+"mr": "भारत संचार निगम लिमिटेड चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Bharat Sanchar Nigam Limited was established in 2000",
+"bn": "ভারত সঞ্চার নিগম লিমিটেড প্রতিষ্ঠিত হয় 2000 সালে",
+"hi": "भारत संचार निगम लिमिटेड की स्थापना: 2000",
+"mr": "भारत संचार निगम लिमिटेड ची स्थापना: 2000"
+}
+]
+},
+"organisation:True:tribal cooperative marketing development federation of india": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:national gallery of modern art": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:ministry of cooperation": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:bihar state cooperative bank": {
+"at": "2026-12-11",
+"facts": []
+},
+"organisation:True:bharat petroleum corporation limited": {
+"at": "2026-12-11",
+"facts": [
+{
+"en": "Headquarters of Bharat Petroleum: Mumbai",
+"hi": "भारत पेट्रोलियम कॉर्पोरेशन लिमिटेड का मुख्यालय: मुम्बई",
+"mr": "भारत पेट्रोलियम चे मुख्यालय: मुंबई"
+},
+{
+"en": "Bharat Petroleum was established in 1903",
+"hi": "भारत पेट्रोलियम कॉर्पोरेशन लिमिटेड की स्थापना: 1903",
+"mr": "भारत पेट्रोलियम ची स्थापना: 1903"
+}
+]
+},
+"organisation:True:petroleum and natural gas regulatory board": {
+"at": "2026-12-11",
+"facts": []
 }
 }
