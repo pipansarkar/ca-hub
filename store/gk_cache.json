@@ -3690,5 +3690,29 @@
 "organisation:True:lok sabha": {
 "at": "2026-12-12",
 "facts": []
+},
+"organisation:True:gati shakti vishwavidyalaya": {
+"at": "2026-12-12",
+"facts": []
+},
+"organisation:True:csir-national institute for interdisciplinary science and technology": {
+"at": "2026-12-12",
+"facts": []
+},
+"organisation:True:office of the principal scientific adviser to the government of india": {
+"at": "2026-12-12",
+"facts": []
+},
+"organisation:True:regional plant quarantine station": {
+"at": "2026-12-12",
+"facts": []
+},
+"country:False:china": {
+"at": "2026-12-12",
+"facts": []
+},
+"place:True:mumbai": {
+"at": "2026-12-12",
+"facts": []
 }
 }

@@ -5,6 +5,467 @@
    "date": "2026-12-12",
    "items": [
     {
+     "id": "9d9c51fff78f",
+     "date": "2026-12-12",
+     "time": "2026-12-12T23:13+05:30",
+     "category": "national",
+     "region": "bihar",
+     "state": "Bihar",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC",
+      "Bank"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348851",
+     "text": {
+      "title": "Union Home Minister Lays Foundation Stones for Cooperative Sugar Mills",
+      "one_liner": "Union Home Minister and Minister of Cooperation Shri Amit Shah laid foundation stones for Rayam and Sakri Cooperative Sugar Mills in Bihar.",
+      "summary": "Union Home Minister and Minister of Cooperation Shri Amit Shah laid foundation stones for the establishment of Rayam and Sakri Cooperative Sugar Mills in Darbhanga district, Bihar. Built at a cost of 2,000 crore rupees, the mills aim to achieve a daily crushing capacity of 5,000 tonnes. During the event, he also unveiled the Bihar State Cooperative Policy, 2026, and launched the cooperative transport service 'Bharat Taxi' across five cities in Bihar.",
+      "key_points": [
+       "Foundation stones laid for Rayam and Sakri Cooperative Sugar Mills in Darbhanga district, Bihar.",
+       "The two sugar mills are established at a cost of ₹2,000 crore with a 5,000-tonne daily crushing capacity.",
+       "Unveiled the Bihar State Cooperative Policy, 2026.",
+       "Launched the cooperative transport service 'Bharat Taxi' in five cities of Bihar."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "In which district are the Rayam and Sakri Cooperative Sugar Mills being established?",
+       "options": [
+        "Patna",
+        "Darbhanga",
+        "Muzaffarpur",
+        "Gaya"
+       ],
+       "answer": 1,
+       "explanation": "The foundation stones for Rayam and Sakri Cooperative Sugar Mills were laid at Rayam in Darbhanga district, Bihar."
+      },
+      {
+       "question": "What is the name of the cooperative transport service launched in five cities of Bihar during the event?",
+       "options": [
+        "Bharat Sewa",
+        "Bharat Taxi",
+        "Sahkar Cab",
+        "Mithila Vahan"
+       ],
+       "answer": 1,
+       "explanation": "Union Home Minister Shri Amit Shah launched the cooperative transport service 'Bharat Taxi' in five cities of Bihar."
+      }
+     ],
+     "mcq": {
+      "question": "In which district are the Rayam and Sakri Cooperative Sugar Mills being established?",
+      "options": [
+       "Patna",
+       "Darbhanga",
+       "Muzaffarpur",
+       "Gaya"
+      ],
+      "answer": 1,
+      "explanation": "The foundation stones for Rayam and Sakri Cooperative Sugar Mills were laid at Rayam in Darbhanga district, Bihar."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "Union Home Minister Lays Foundation Stones for Cooperative Sugar Mills",
+      "one_liner": "Union Home Minister and Minister of Cooperation Shri Amit Shah laid foundation stones for Rayam and Sakri Cooperative Sugar Mills in Bihar.",
+      "summary": "Union Home Minister and Minister of Cooperation Shri Amit Shah laid foundation stones for the establishment of Rayam and Sakri Cooperative Sugar Mills in Darbhanga district, Bihar. Built at a cost of 2,000 crore rupees, the mills aim to achieve a daily crushing capacity of 5,000 tonnes. During the event, he also unveiled the Bihar State Cooperative Policy, 2026, and launched the cooperative transport service 'Bharat Taxi' across five cities in Bihar.",
+      "key_points": [
+       "Foundation stones laid for Rayam and Sakri Cooperative Sugar Mills in Darbhanga district, Bihar.",
+       "The two sugar mills are established at a cost of ₹2,000 crore with a 5,000-tonne daily crushing capacity.",
+       "Unveiled the Bihar State Cooperative Policy, 2026.",
+       "Launched the cooperative transport service 'Bharat Taxi' in five cities of Bihar."
+      ]
+     }
+    },
+    {
+     "id": "a0dc6e16c43d",
+     "date": "2026-12-12",
+     "time": "2026-12-12T23:13+05:30",
+     "category": "science",
+     "region": "maharashtra",
+     "state": "Maharashtra",
+     "tags": [
+      "UPSC",
+      "MPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Mumbai",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348873",
+     "text": {
+      "title": "BHASHINI and Maharashtra Sign MoU for Multilingual Agricultural Advisory Services",
+      "one_liner": "Digital India BHASHINI Division and Maharashtra's Nanaji Deshmukh Krishi Sanjivani Project signed an MoU to enable multilingual voice-first agricultural advisories.",
+      "summary": "The Digital India BHASHINI Division and Maharashtra's Nanaji Deshmukh Krishi Sanjivani Project signed a Memorandum of Understanding to integrate AI-powered language and voice technologies with MahaVISTAAR. The collaboration enables farmers to access agricultural advisory services in Marathi, Bhilli, and English through voice-first interactions. The system is designed to support around 15,000 farmer-facing voice calls per day and approximately 2 lakh Large Language Model inference requests daily during the initial period.",
+      "key_points": [
+       "MoU signed between Digital India BHASHINI Division and Nanaji Deshmukh Krishi Sanjivani Project.",
+       "Integrates AI language technologies with the MahaVISTAAR digital platform.",
+       "Initially supports Marathi, Bhilli, and English languages with voice-first interaction capabilities.",
+       "Targeted to support 15,000 daily voice calls and 2 lakh LLM inference requests."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which languages are initially supported under the BHASHINI and MahaVISTAAR agricultural advisory collaboration?",
+       "options": [
+        "Hindi, Sanskrit, and English",
+        "Marathi, Bhilli, and English",
+        "Gujarati, Marathi, and Hindi",
+        "Marathi, Hindi, and Bhilli"
+       ],
+       "answer": 1,
+       "explanation": "The voice technology stack initially supports Marathi, Bhilli, and English as per the signed MoU."
+      },
+      {
+       "question": "What is the name of the farmer-facing digital platform of Maharashtra's Nanaji Deshmukh Krishi Sanjivani Project integrated in this MoU?",
+       "options": [
+        "MahaAgri",
+        "MahaVISTAAR",
+        "KrishiSeva",
+        "Mahavikas"
+       ],
+       "answer": 1,
+       "explanation": "The collaboration integrates BHASHINI's technologies with MahaVISTAAR, the project's farmer-facing digital platform."
+      }
+     ],
+     "mcq": {
+      "question": "Which languages are initially supported under the BHASHINI and MahaVISTAAR agricultural advisory collaboration?",
+      "options": [
+       "Hindi, Sanskrit, and English",
+       "Marathi, Bhilli, and English",
+       "Gujarati, Marathi, and Hindi",
+       "Marathi, Hindi, and Bhilli"
+      ],
+      "answer": 1,
+      "explanation": "The voice technology stack initially supports Marathi, Bhilli, and English as per the signed MoU."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "BHASHINI and Maharashtra Sign MoU for Multilingual Agricultural Advisory Services",
+      "one_liner": "Digital India BHASHINI Division and Maharashtra's Nanaji Deshmukh Krishi Sanjivani Project signed an MoU to enable multilingual voice-first agricultural advisories.",
+      "summary": "The Digital India BHASHINI Division and Maharashtra's Nanaji Deshmukh Krishi Sanjivani Project signed a Memorandum of Understanding to integrate AI-powered language and voice technologies with MahaVISTAAR. The collaboration enables farmers to access agricultural advisory services in Marathi, Bhilli, and English through voice-first interactions. The system is designed to support around 15,000 farmer-facing voice calls per day and approximately 2 lakh Large Language Model inference requests daily during the initial period.",
+      "key_points": [
+       "MoU signed between Digital India BHASHINI Division and Nanaji Deshmukh Krishi Sanjivani Project.",
+       "Integrates AI language technologies with the MahaVISTAAR digital platform.",
+       "Initially supports Marathi, Bhilli, and English languages with voice-first interaction capabilities.",
+       "Targeted to support 15,000 daily voice calls and 2 lakh LLM inference requests."
+      ]
+     }
+    },
+    {
+     "id": "1242b0751ef1",
+     "date": "2026-12-12",
+     "time": "2026-12-12T23:13+05:30",
+     "category": "national",
+     "region": "rajasthan",
+     "state": "Rajasthan",
+     "tags": [
+      "UPSC",
+      "Railways",
+      "SSC",
+      "Bank"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348885",
+     "text": {
+      "title": "71st Ati Vishisht Rail Seva Puraskar 2026 Held in Jaipur",
+      "one_liner": "Railway Minister Shri Ashwini Vaishnaw felicitated railway personnel at the 71st Ati Vishisht Rail Seva Puraskar 2026 ceremony in Jaipur.",
+      "summary": "The 71st Ati Vishisht Rail Seva Puraskar 2026 ceremony took place at the Rajasthan International Centre in Jaipur. Union Minister for Railways Shri Ashwini Vaishnaw conferred awards upon railway officers and staff for exemplary work and presented efficiency shields to top-performing railway zones and production units. During the event, a 14-point priority framework for 2027 was laid out, focusing heavily on safety, track maintenance, coach upkeep, and zero accidents.",
+      "key_points": [
+       "The 71st Ati Vishisht Rail Seva Puraskar 2026 was held at the Rajasthan International Centre in Jaipur.",
+       "Conferred by Union Minister for Railways Shri Ashwini Vaishnaw.",
+       "Efficiency shields and innovation awards were presented to high-performing railway zones and personnel.",
+       "A 14-point priority list for 2027 was outlined, keeping safety as the supreme priority."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the 71st Ati Vishisht Rail Seva Puraskar 2026 ceremony held?",
+       "options": [
+        "New Delhi",
+        "Jaipur",
+        "Mumbai",
+        "Varanasi"
+       ],
+       "answer": 1,
+       "explanation": "The 71st Ati Vishisht Rail Seva Puraskar 2026 ceremony was held at the Rajasthan International Centre in Jaipur."
+      },
+      {
+       "question": "Which division was selected to build a world-class model for track maintenance under the new railway priorities?",
+       "options": [
+        "Prayagraj Division",
+        "Jaipur Division",
+        "Mumbai Division",
+        "New Delhi Division"
+       ],
+       "answer": 0,
+       "explanation": "The Prayagraj Division has been selected to build a world-class model for track maintenance due to its high complexities."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the 71st Ati Vishisht Rail Seva Puraskar 2026 ceremony held?",
+      "options": [
+       "New Delhi",
+       "Jaipur",
+       "Mumbai",
+       "Varanasi"
+      ],
+      "answer": 1,
+      "explanation": "The 71st Ati Vishisht Rail Seva Puraskar 2026 ceremony was held at the Rajasthan International Centre in Jaipur."
+     },
+     "gk": [
+      "Ministry of Railways was established in 1905"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "71st Ati Vishisht Rail Seva Puraskar 2026 Held in Jaipur",
+      "one_liner": "Railway Minister Shri Ashwini Vaishnaw felicitated railway personnel at the 71st Ati Vishisht Rail Seva Puraskar 2026 ceremony in Jaipur.",
+      "summary": "The 71st Ati Vishisht Rail Seva Puraskar 2026 ceremony took place at the Rajasthan International Centre in Jaipur. Union Minister for Railways Shri Ashwini Vaishnaw conferred awards upon railway officers and staff for exemplary work and presented efficiency shields to top-performing railway zones and production units. During the event, a 14-point priority framework for 2027 was laid out, focusing heavily on safety, track maintenance, coach upkeep, and zero accidents.",
+      "key_points": [
+       "The 71st Ati Vishisht Rail Seva Puraskar 2026 was held at the Rajasthan International Centre in Jaipur.",
+       "Conferred by Union Minister for Railways Shri Ashwini Vaishnaw.",
+       "Efficiency shields and innovation awards were presented to high-performing railway zones and personnel.",
+       "A 14-point priority list for 2027 was outlined, keeping safety as the supreme priority."
+      ]
+     }
+    },
+    {
+     "id": "e2f3d808a786",
+     "date": "2026-12-12",
+     "time": "2026-12-12T23:13+05:30",
+     "category": "science",
+     "region": "kerala",
+     "state": "Kerala",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Thiruvananthapuram",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348909",
+     "text": {
+      "title": "Principal Scientific Adviser inaugurates Bio-Bottle Production Plant at CSIR-NIIST",
+      "one_liner": "Principal Scientific Adviser Prof. Ajay Kumar Sood inaugurated a Bio-Bottle Production Plant at CSIR-NIIST in Thiruvananthapuram.",
+      "summary": "Principal Scientific Adviser Prof. Ajay Kumar Sood inaugurated the Bio-Bottle Production Plant at CSIR-NIIST, Thiruvananthapuram, highlighting the translation of scientific inventions into enterprises. The new facility produces sustainable, plant-based, biodegradable bottles using renewable resources as an alternative to PET packaging. He also introduced the TRL Compass, a self-evaluation tool developed to assess technology readiness levels accurately. CSIR-NIIST Director Dr. C. AnandaramaKrishnan noted the institute's ongoing research initiatives and focus on deep-tech solutions.",
+      "key_points": [
+       "Inaugurated by Prof. Ajay Kumar Sood, Principal Scientific Adviser to the Government of India.",
+       "Set up at CSIR-National Institute for Interdisciplinary Science and Technology (CSIR-NIIST) in Thiruvananthapuram.",
+       "Produces plant-based, biodegradable alternative bottles to PET packaging using resources like corn, sugarcane, cassava, and sugar beet.",
+       "Introduced the TRL Compass self-evaluation tool to help innovators assess Technology Readiness Levels."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the Bio-Bottle Production Plant recently inaugurated by Prof. Ajay Kumar Sood?",
+       "options": [
+        "CSIR-NIIST, Thiruvananthapuram",
+        "IIT Delhi",
+        "IISc Bengaluru",
+        "CSIR-NCL, Pune"
+       ],
+       "answer": 0,
+       "explanation": "The Bio-Bottle Production Plant was inaugurated at CSIR-NIIST, Thiruvananthapuram."
+      },
+      {
+       "question": "What is the name of the self-evaluation tool introduced for assessing Technology Readiness Levels?",
+       "options": [
+        "TRL Compass",
+        "Tech Readiness Tracker",
+        "Invention Index",
+        "Startup Pathway"
+       ],
+       "answer": 0,
+       "explanation": "The TRL Compass is a self-evaluation tool developed to assess Technology Readiness Levels."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the Bio-Bottle Production Plant recently inaugurated by Prof. Ajay Kumar Sood?",
+      "options": [
+       "CSIR-NIIST, Thiruvananthapuram",
+       "IIT Delhi",
+       "IISc Bengaluru",
+       "CSIR-NCL, Pune"
+      ],
+      "answer": 0,
+      "explanation": "The Bio-Bottle Production Plant was inaugurated at CSIR-NIIST, Thiruvananthapuram."
+     },
+     "gk": [
+      "Capital of Kerala: Thiruvananthapuram",
+      "Capital of Japan: Tokyo",
+      "Currency of Japan: yen"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "Principal Scientific Adviser inaugurates Bio-Bottle Production Plant at CSIR-NIIST",
+      "one_liner": "Principal Scientific Adviser Prof. Ajay Kumar Sood inaugurated a Bio-Bottle Production Plant at CSIR-NIIST in Thiruvananthapuram.",
+      "summary": "Principal Scientific Adviser Prof. Ajay Kumar Sood inaugurated the Bio-Bottle Production Plant at CSIR-NIIST, Thiruvananthapuram, highlighting the translation of scientific inventions into enterprises. The new facility produces sustainable, plant-based, biodegradable bottles using renewable resources as an alternative to PET packaging. He also introduced the TRL Compass, a self-evaluation tool developed to assess technology readiness levels accurately. CSIR-NIIST Director Dr. C. AnandaramaKrishnan noted the institute's ongoing research initiatives and focus on deep-tech solutions.",
+      "key_points": [
+       "Inaugurated by Prof. Ajay Kumar Sood, Principal Scientific Adviser to the Government of India.",
+       "Set up at CSIR-National Institute for Interdisciplinary Science and Technology (CSIR-NIIST) in Thiruvananthapuram.",
+       "Produces plant-based, biodegradable alternative bottles to PET packaging using resources like corn, sugarcane, cassava, and sugar beet.",
+       "Introduced the TRL Compass self-evaluation tool to help innovators assess Technology Readiness Levels."
+      ]
+     }
+    },
+    {
+     "id": "30eb0d11558b",
+     "date": "2026-12-12",
+     "time": "2026-12-12T23:13+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348933",
+     "text": {
+      "title": "DRI busts smuggling of prohibited Chinese agricultural produce worth Rs. 19 crore",
+      "one_liner": "Directorate of Revenue Intelligence seized approximately 668 MTs of prohibited Chinese agricultural produce valued at Rs. 19 crore in two operations.",
+      "summary": "The Directorate of Revenue Intelligence (DRI) busted two major smuggling rackets involving prohibited Chinese agricultural produce valued at approximately Rs. 19 crore across 33 refrigerated containers. Operating within a fortnight, DRI intercepted containers falsely declared as fresh grapes, oranges, and plums, behind which prohibited items such as Chinese garlic, apples, pears, walnuts, and kiwi were concealed. The Regional Plant Quarantine Station in Mumbai confirmed the items were prohibited under the Plant Quarantine Order, 2003.",
+      "key_points": [
+       "Total seized prohibited Chinese agricultural produce valued at around Rs. 19 crore across two operations.",
+       "Around 668 metric tons (668 MTs) seized across 33 refrigerated containers.",
+       "Goods were concealed behind a first layer of declared fresh fruits like grapes, oranges, and plums.",
+       "Items verified as prohibited by the Regional Plant Quarantine Station (RPQS), Mumbai."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the total estimated value of the prohibited Chinese agricultural produce seized by DRI in the two operations?",
+       "options": [
+        "Rs. 10.37 crore",
+        "Rs. 19 crore",
+        "Rs. 8.31 crore",
+        "Rs. 67.76 lakh"
+       ],
+       "answer": 1,
+       "explanation": "The DRI busted smuggling rackets collectively valued at around Rs. 19 crore in two operations."
+      },
+      {
+       "question": "Which organization verified that the seized commodities were prohibited for import into India from China?",
+       "options": [
+        "Regional Plant Quarantine Station, Mumbai",
+        "Food Safety and Standards Authority of India",
+        "Directorate General of Foreign Trade",
+        "Bureau of Indian Standards"
+       ],
+       "answer": 0,
+       "explanation": "Verification by the Regional Plant Quarantine Station (RPQS), Mumbai, confirmed the items were prohibited."
+      }
+     ],
+     "mcq": {
+      "question": "What is the total estimated value of the prohibited Chinese agricultural produce seized by DRI in the two operations?",
+      "options": [
+       "Rs. 10.37 crore",
+       "Rs. 19 crore",
+       "Rs. 8.31 crore",
+       "Rs. 67.76 lakh"
+      ],
+      "answer": 1,
+      "explanation": "The DRI busted smuggling rackets collectively valued at around Rs. 19 crore in two operations."
+     },
+     "gk": [
+      "Headquarters of Directorate of Revenue Intelligence: New Delhi"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "DRI busts smuggling of prohibited Chinese agricultural produce worth Rs. 19 crore",
+      "one_liner": "Directorate of Revenue Intelligence seized approximately 668 MTs of prohibited Chinese agricultural produce valued at Rs. 19 crore in two operations.",
+      "summary": "The Directorate of Revenue Intelligence (DRI) busted two major smuggling rackets involving prohibited Chinese agricultural produce valued at approximately Rs. 19 crore across 33 refrigerated containers. Operating within a fortnight, DRI intercepted containers falsely declared as fresh grapes, oranges, and plums, behind which prohibited items such as Chinese garlic, apples, pears, walnuts, and kiwi were concealed. The Regional Plant Quarantine Station in Mumbai confirmed the items were prohibited under the Plant Quarantine Order, 2003.",
+      "key_points": [
+       "Total seized prohibited Chinese agricultural produce valued at around Rs. 19 crore across two operations.",
+       "Around 668 metric tons (668 MTs) seized across 33 refrigerated containers.",
+       "Goods were concealed behind a first layer of declared fresh fruits like grapes, oranges, and plums.",
+       "Items verified as prohibited by the Regional Plant Quarantine Station (RPQS), Mumbai."
+      ]
+     }
+    },
+    {
+     "id": "783975a0e707",
+     "date": "2026-12-12",
+     "time": "2026-12-12T23:13+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "UPSC",
+      "SSC"
+     ],
+     "source_name": "SEBI",
+     "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/advisory-regarding-investment-in-unregulated-products-including-foreign-securities_106036.html",
+     "text": {
+      "title": "SEBI issues advisory regarding investment in unregulated products and foreign securities",
+      "one_liner": "SEBI issued an advisory warning investors against investing in unregulated products, including foreign securities.",
+      "summary": "The Securities and Exchange Board of India (SEBI) issued an official advisory on December 2, 2026, bearing PR No. 84/2026. The advisory cautions investors regarding the risks associated with putting funds into unregulated products, specifically highlighting foreign securities that do not fall under standard regulatory frameworks.",
+      "key_points": [
+       "Issued by the Securities and Exchange Board of India (SEBI).",
+       "Dated December 2, 2026.",
+       "Press Release Reference: PR No. 84/2026.",
+       "Focuses on cautions related to unregulated products and foreign securities."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When was the SEBI advisory regarding investment in unregulated products released?",
+       "options": [
+        "December 2, 2026",
+        "November 12, 2026",
+        "January 2, 2026",
+        "December 12, 2026"
+       ],
+       "answer": 0,
+       "explanation": "The advisory was released on Dec 02, 2026."
+      },
+      {
+       "question": "What is the press release number for SEBI's advisory on unregulated products?",
+       "options": [
+        "PR No. 84/2026",
+        "PR No. 12/2026",
+        "PR No. 48/2026",
+        "PR No. 99/2026"
+       ],
+       "answer": 0,
+       "explanation": "The PR number associated with the SEBI advisory is 84/2026."
+      }
+     ],
+     "mcq": {
+      "question": "When was the SEBI advisory regarding investment in unregulated products released?",
+      "options": [
+       "December 2, 2026",
+       "November 12, 2026",
+       "January 2, 2026",
+       "December 12, 2026"
+      ],
+      "answer": 0,
+      "explanation": "The advisory was released on Dec 02, 2026."
+     },
+     "gk": [
+      "Headquarters of Securities and Exchange Board of India: Mumbai",
+      "Securities and Exchange Board of India was established in 1992"
+     ],
+     "importance": 5,
+     "en": {
+      "title": "SEBI issues advisory regarding investment in unregulated products and foreign securities",
+      "one_liner": "SEBI issued an advisory warning investors against investing in unregulated products, including foreign securities.",
+      "summary": "The Securities and Exchange Board of India (SEBI) issued an official advisory on December 2, 2026, bearing PR No. 84/2026. The advisory cautions investors regarding the risks associated with putting funds into unregulated products, specifically highlighting foreign securities that do not fall under standard regulatory frameworks.",
+      "key_points": [
+       "Issued by the Securities and Exchange Board of India (SEBI).",
+       "Dated December 2, 2026.",
+       "Press Release Reference: PR No. 84/2026.",
+       "Focuses on cautions related to unregulated products and foreign securities."
+      ]
+     }
+    },
+    {
      "id": "45e38870bc62",
      "date": "2026-12-12",
      "time": "2026-12-12T19:17+05:30",
