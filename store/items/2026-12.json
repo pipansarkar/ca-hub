@@ -1,5 +1,2500 @@
 [
  {
+  "id": "45e38870bc62",
+  "date": "2026-12-12",
+  "time": "2026-12-12T19:17+05:30",
+  "region": "national",
+  "category": "environment",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348765",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "SOILATHON 2026 Held to Promote Soil Conservation and Sustainable Land Management",
+    "one_liner": "SLUSI organized SOILATHON 2026 in New Delhi on December 12, 2026, to foster awareness about soil conservation and sustainable agriculture.",
+    "summary": "The Soil and Land Use Survey of India (SLUSI) under the Ministry of Agriculture and Farmers Welfare organized SOILATHON 2026 on December 12, 2026. The event featured a 7-kilometre run flagged off from the Nehru Experimental Centre, ICAR-IARI, with participation from approximately 200 individuals. Additionally, a soil monolith was inaugurated at the SLUSI Headquarters in New Delhi to promote awareness regarding soil profiles, diversity, and conservation.",
+    "points": [
+     "Organized by: Soil and Land Use Survey of India (SLUSI), DA&FW.",
+     "Date of event: December 12, 2026.",
+     "Flag-off location: Nehru Experimental Centre, ICAR-IARI, New Delhi.",
+     "Participants: Approximately 200 individuals including officials, scientists, and students."
+    ],
+    "static_gk": "The headquarters of the Indian Agricultural Research Institute (ICAR-IARI) is located in New Delhi.",
+    "mcqs": [
+     {
+      "question": "Which organization organized SOILATHON 2026?",
+      "options": [
+       "Soil and Land Use Survey of India",
+       "NITI Aayog",
+       "Wildlife Institute of India",
+       "Central Pollution Control Board"
+      ],
+      "explanation": "SOILATHON 2026 was organized by the Soil and Land Use Survey of India (SLUSI)."
+     },
+     {
+      "question": "On which date was SOILATHON 2026 organized?",
+      "options": [
+       "12 January 2026",
+       "12 December 2026",
+       "15 August 2026",
+       "26 January 2026"
+      ],
+      "explanation": "SOILATHON 2026 was organized on December 12, 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মৃত্তিকা সংরক্ষণ এবং টেকসই ভূমি ব্যবস্থাপনার প্রচারের জন্য সয়েলাথন ২০২৬ (SOILATHON 2026) অনুষ্ঠিত হয়েছে",
+    "one_liner": "মৃত্তিকা সংরক্ষণ এবং টেকসই কৃষির বিষয়ে সচেতনতা বৃদ্ধির জন্য মৃত্তিকা ও ভূমি ব্যবহার সমীক্ষা ভারত (SLUSI) ১২ ডিসেম্বর ২০২৬ তারিখে নতুন দিল্লিতে সয়েলাথন ২০২৬ (SOILATHON 2026) আয়োজন করেছে।",
+    "summary": "কৃষি ও কৃষক কল্যাণ মন্ত্রকের অধীনে মৃত্তিকা ও ভূমি ব্যবহার সমীক্ষা ভারত (SLUSI) ১২ ডিসেম্বর ২০২৬ তারিখে সয়েলাথন ২০২৬ (SOILATHON 2026) আয়োজন করে। এই ইভেন্টে আইসিএআর-আইএআরআই (ICAR-IARI)-এর নেহরু পরীক্ষামূলক কেন্দ্র থেকে পতাকা নেড়ে একটি ৭ কিলোমিটার দৌড়ের সূচনা করা হয়, যাতে প্রায় ২০০ জন ব্যক্তি অংশগ্রহণ করেন। এছাড়াও, মৃত্তিকার প্রফাইল, বৈচিত্র্য এবং সংরক্ষণ সম্পর্কে সচেতনতা প্রচারের জন্য নতুন দিল্লিতে এসএলইউএসআই (SLUSI) সদর দপ্তরে একটি মৃত্তিকা মনোলিথ উদ্বোধন করা হয়।",
+    "points": [
+     "আয়োজক: মৃত্তিকা ও ভূমি ব্যবহার সমীক্ষা ভারত (SLUSI), ডিএএন্ডএফডব্লিউ (DA&FW)।",
+     "অনুষ্ঠানের তারিখ: ১২ ডিসেম্বর ২০২৬।",
+     "পতাকা উত্তোলনের স্থান: নেহরু এক্সপেরিমেন্টাল সেন্টার, আইসিএআর-আইএআরআই (ICAR-IARI), নতুন দিল্লি।",
+     "অংশগ্রহণকারী: কর্মকর্তা, বিজ্ঞানী এবং ছাত্রছাত্রী সহ প্রায় ২০০ জন ব্যক্তি।"
+    ],
+    "static_gk": "ভারতীয় কৃষি গবেষণা ইনস্টিটিউট (ICAR-IARI)-এর সদর দপ্তর নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন সংস্থা সয়েলাথন ২০২৬ (SOILATHON 2026) আয়োজন করেছে?",
+      "options": [
+       "সয়েল অ্যান্ড ল্যান্ড ইউজ সার্ভে অফ ইন্ডিয়া (Soil and Land Use Survey of India)",
+       "নীতি আয়োগ (NITI Aayog)",
+       "ওয়াইল্ডলাইফ ইনস্টিটিউট অফ ইন্ডিয়া (Wildlife Institute of India)",
+       "সেন্ট্রাল পলিউশন কন্ট্রোল বোর্ড (Central Pollution Control Board)"
+      ],
+      "explanation": "সয়েলাথন ২০২৬ (SOILATHON 2026) মৃত্তিকা ও ভূমি ব্যবহার সমীক্ষা ভারত (SLUSI) দ্বারা আয়োজিত হয়েছিল।"
+     },
+     {
+      "question": "কোন তারিখে সয়েলাথন ২০২৬ (SOILATHON 2026) আয়োজিত হয়েছিল?",
+      "options": [
+       "১২ জানুয়ারি ২০২৬",
+       "১২ ডিসেম্বর ২০২৬",
+       "১৫ আগস্ট ২০২৬",
+       "২৬ জানুয়ারি ২০২৬"
+      ],
+      "explanation": "সয়েলাথন ২০২৬ (SOILATHON 2026) ১২ ডিসেম্বর ২০২৬ তারিখে আয়োজিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मृदा संरक्षण और सतत भूमि प्रबंधन को बढ़ावा देने के लिए 'सॉयलाथॉन 2026' आयोजित",
+    "one_liner": "SLUSI ने मृदा संरक्षण और टिकाऊ कृषि के बारे में जागरूकता बढ़ाने के लिए 12 दिसंबर 2026 को नई दिल्ली में 'सॉयलाथॉन 2026' का आयोजन किया।",
+    "summary": "कृषि एवं किसान कल्याण मंत्रालय के तहत भारतीय मृदा एवं भूमि उपयोग सर्वेक्षण (SLUSI) ने 12 दिसंबर 2026 को सॉयलाथॉन 2026 (SOILATHON 2026) का आयोजन किया। इस कार्यक्रम में नेहरू प्रायोगिक केंद्र, ICAR-IARI से 7 किलोमीटर की दौड़ को हरी झंडी दिखाई गई, जिसमें लगभग 200 लोगों ने भाग लिया। इसके अलावा, मृदा परिच्छेदिका (सॉइल प्रोफाइल), विविधता और संरक्षण के बारे में जागरूकता बढ़ाने के लिए नई दिल्ली स्थित SLUSI मुख्यालय में एक मृदा मोनोलिथ का उद्घाटन किया गया।",
+    "points": [
+     "आयोजक: भारतीय मृदा एवं भूमि उपयोग सर्वेक्षण (Soil and Land Use Survey of India - SLUSI), DA&FW।",
+     "आयोजन की तिथि: 12 दिसंबर 2026।",
+     "फ्लैग-ऑफ स्थल: नेहरू प्रायोगिक केंद्र, ICAR-IARI, नई दिल्ली।",
+     "प्रतिभागी: अधिकारियों, वैज्ञानिकों और छात्रों सहित लगभग 200 व्यक्ति।"
+    ],
+    "static_gk": "भारतीय कृषि अनुसंधान संस्थान (ICAR-IARI) का मुख्यालय नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "सॉयलाथॉन 2026 का आयोजन किस संगठन द्वारा किया गया?",
+      "options": [
+       "भारतीय मृदा एवं भूमि उपयोग सर्वेक्षण",
+       "नीति आयोग",
+       "भारतीय वन्यजीव संस्थान",
+       "केंद्रीय प्रदूषण नियंत्रण बोर्ड"
+      ],
+      "explanation": "सॉयलाथॉन 2026 का आयोजन भारतीय मृदा एवं भूमि उपयोग सर्वेक्षण (SLUSI) द्वारा किया गया था।"
+     },
+     {
+      "question": "सॉयलाथॉन 2026 किस तारीख को आयोजित किया गया था?",
+      "options": [
+       "12 जनवरी 2026",
+       "12 दिसंबर 2026",
+       "15 अगस्त 2026",
+       "26 जनवरी 2026"
+      ],
+      "explanation": "सॉयलाथॉन 2026 का आयोजन 12 दिसंबर 2026 को किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "मृदा संधारण आणि शाश्वत जमीन व्यवस्थापनाला प्रोत्साहन देण्यासाठी सॉइलॅथन २०२६ (SOILATHON 2026) चे आयोजन",
+    "one_liner": "मृदा संधारण आणि शाश्वत शेतीबद्दल जागरूकता वाढवण्यासाठी एसएलयूएसआय (SLUSI) ने १२ डिसेंबर २०२६ रोजी नवी दिल्ली येथे सॉइलॅथन २०२६ चे आयोजन केले.",
+    "summary": "कृषी आणि शेतकरी कल्याण मंत्रालयांतर्गत मृदा आणि जमीन वापर सर्वेक्षण (Soil and Land Use Survey of India - SLUSI) ने १२ डिसेंबर २०२६ रोजी सॉइलॅथन २०२६ चे आयोजन केले. या कार्यक्रमात आयसीएआर-आयएआरआय (ICAR-IARI) च्या नेहरू प्रायोगिक केंद्रातून झेंडा दाखवून सुरू झालेली ७ किलोमीटरची धाव स्पर्धा झाली, ज्यामध्ये सुमारे २०० व्यक्तींनी सहभाग घेतला. याशिवाय, मृदा प्रोफाइल, विविधता आणि संवर्धनाव्यतिरिक्त जागरूकता промо करण्यासाठी नवी दिल्ली येथील एसएलयूएसआय (SLUSI) मुख्यालयात एक मृदा मोनोलिथचे उद्घाटन करण्यात आले.",
+    "points": [
+     "आयोजक: मृदा आणि जमीन वापर सर्वेक्षण (Soil and Land Use Survey of India - SLUSI), डीएअँडएफडब्ल्यू (DA&FW).",
+     "कार्यक्रमाची तारीख: १२ डिसेंबर २०२६.",
+     "झेंडा दाखवण्याचे ठिकाण: नेहरू प्रायोगिक केंद्र, आयसीएआर-आयएआरआय (ICAR-IARI), नवी दिल्ली.",
+     "सहभागी: अधिकारी, शास्त्रज्ञ आणि विद्यार्थी यांच्यासह सुमारे २०० व्यक्ती."
+    ],
+    "static_gk": "भारतीय कृषी संशोधन संस्था (ICAR-IARI) चे मुख्यालय नवी दिल्ली येथे आहे.",
+    "mcqs": [
+     {
+      "question": "सॉइलॅथन २०२६ चे आयोजन कोणत्या संस्थेने केले?",
+      "options": [
+       "मृदा आणि जमीन वापर सर्वेक्षण (Soil and Land Use Survey of India)",
+       "नीती आयोग (NITI Aayog)",
+       "भारतीय वन्यजीव संस्था (Wildlife Institute of India)",
+       "केंद्रीय प्रदूषण नियंत्रण मंडळ (Central Pollution Control Board)"
+      ],
+      "explanation": "सॉइलॅथन २०२६ चे आयोजन मृदा आणि जमीन वापर सर्वेक्षण (SLUSI) द्वारे केले गेले."
+     },
+     {
+      "question": "सॉइलॅथन २०२६ चे आयोजन कोणत्या तारखेला करण्यात आले?",
+      "options": [
+       "१२ जानेवारी २०२६",
+       "१२ डिसेंबर २०२६",
+       "१५ ऑगस्ट २०२६",
+       "२६ जानेवारी २०२६"
+      ],
+      "explanation": "सॉइलॅथन २०२६ चे आयोजन १२ डिसेंबर २०२६ रोजी करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Soil and Land Use Survey of India",
+    "short": "SLUSI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Agriculture and Farmers Welfare",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Agricultural Research Institute",
+    "short": "ICAR-IARI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "3ccdc653f780",
+  "date": "2026-12-12",
+  "time": "2026-12-12T19:17+05:30",
+  "region": "national",
+  "category": "reports_indices",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348773",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Health Ministry Celebrates India's Achievement of Lifting 50 Crore Out of Poverty",
+    "one_liner": "Union Health Ministry hosted a celebratory event marking India lifting nearly 50 crore people out of poverty through accessible healthcare.",
+    "summary": "Union Minister for Health and Family Welfare Shri Jagat Prakash Nadda hosted an event celebrating India's achievement of lifting nearly 50 crore citizens out of poverty. Highlighted factors include increased government health expenditure reaching ₹4.14 lakh crore in 2023-24, reduction in out-of-pocket expenditure from 64.2% to 42.7%, Ayushman Bharat PM-JAY facilitating over 14.19 crore hospital admissions, and the expansion of over 1.87 lakh Ayushman Arogya Mandirs.",
+    "points": [
+     "Government health expenditure increased from ₹1.30 lakh crore in 2013-14 to ₹4.14 lakh crore in 2023-24.",
+     "Out-of-pocket expenditure declined from 64.2% to 42.7%.",
+     "Ayushman Bharat PM-JAY facilitated over 14.19 crore hospital admissions with ₹2.21 lakh crore in pre-authorised treatment.",
+     "Over 1.87 lakh Ayushman Arogya Mandirs expanded primary healthcare access."
+    ],
+    "static_gk": "The headquarters of the World Bank is located in Washington, D.C., United States.",
+    "mcqs": [
+     {
+      "question": "What was the government health expenditure in 2023-24 as per the release?",
+      "options": [
+       "₹1.30 lakh crore",
+       "₹2.21 lakh crore",
+       "₹4.14 lakh crore",
+       "₹5.00 lakh crore"
+      ],
+      "explanation": "Government health expenditure rose to ₹4.14 lakh crore in 2023-24."
+     },
+     {
+      "question": "How many hospital admissions were facilitated by Ayushman Bharat PM-JAY?",
+      "options": [
+       "Over 14.19 crore",
+       "Over 10.50 crore",
+       "Nearly 50 crore",
+       "Over 1.87 lakh"
+      ],
+      "explanation": "Ayushman Bharat PM-JAY facilitated over 14.19 crore hospital admissions."
+     }
+    ]
+   },
+   "bn": {
+    "title": "স্বাস্থ্য মন্ত্রক ৫০ কোটি মানুষকে দারিদ্র্যমুক্ত করার ভারতের অর্জন উদযাপন করেছে",
+    "one_liner": "কেন্দ্রীয় স্বাস্থ্য মন্ত্রক সুলভ স্বাস্থ্যসেবার মাধ্যমে ভারতের প্রায় ৫০ কোটি মানুষকে দারিদ্র্য থেকে মুক্ত করার অর্জনকে চিহ্নিত করে একটি উদযাপনমূলক অনুষ্ঠানের আয়োজন করেছে।",
+    "summary": "কেন্দ্রীয় স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রী শ্রী জগৎ প্রকাশ নাড্ডা ভারতের প্রায় ৫০ কোটি নাগরিককে দারিদ্র্য থেকে মুক্ত করার অর্জনকে উদযাপন করে একটি অনুষ্ঠানের আয়োজন করেছেন। হাইলাইট করা বিষয়গুলির মধ্যে রয়েছে ২০২৩-২৪ সালে সরকারি স্বাস্থ্য ব্যয় বৃদ্ধি পেয়ে ৪.১৪ লক্ষ কোটি টাকায় পৌঁছানো, পকেট থেকে খরচ ৬৪.২% থেকে কমে ৪২.৭% হওয়া, আয়ুষ্মান ভারত পিএম-জেওয়াই (Ayushman Bharat PM-JAY)-এর মাধ্যমে ১৪.১৯ কোটিরও বেশি হাসপাতালে ভর্তি হওয়া এবং ১.৮৭ লক্ষেরও বেশি আয়ুষ্মান আরোগ্য মন্দির সম্প্রসারণ করা।",
+    "points": [
+     "সরকারি স্বাস্থ্য ব্যয় ২০১৩-১৪ সালের ১.৩০ লক্ষ কোটি টাকা থেকে বৃদ্ধি পেয়ে ২০২৩-২৪ সালে ৪.১৪ লক্ষ কোটি টাকা হয়েছে।",
+     "পকেট থেকে চিকিৎসা খরচ ৬৪.২% থেকে কমে ৪২.৭% হয়েছে।",
+     "আয়ুষ্মান ভারত পিএম-জেওয়াই (Ayushman Bharat PM-JAY) ২.২১ লক্ষ কোটি টাকার প্রাক-অনুমোদিত চিকিৎসার মাধ্যমে ১৪.১৯ কোটিরও বেশি হাসপাতালে ভর্তি সহজতর করেছে।",
+     "১.৮৭ লক্ষেরও বেশি আয়ুষ্মান আরোগ্য মন্দির প্রাথমিক স্বাস্থ্যসেবার সুযোগ সম্প্রসারিত করেছে।"
+    ],
+    "static_gk": "বিশ্বব্যাংকের সদর দপ্তর মার্কিন যুক্তরাষ্ট্রের ওয়াশিংটন ডি.সি.-তে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "প্রকাশিত তথ্য অনুযায়ী ২০২৩-২৪ সালে সরকারি স্বাস্থ্য ব্যয় কত ছিল?",
+      "options": [
+       "১.৩০ লক্ষ কোটি টাকা",
+       "২.২১ লক্ষ কোটি টাকা",
+       "৪.১৪ লক্ষ কোটি টাকা",
+       "৫.০০ লক্ষ কোটি টাকা"
+      ],
+      "explanation": "২০২৩-২৪ সালে সরকারি স্বাস্থ্য ব্যয় বৃদ্ধি পেয়ে ৪.১৪ লক্ষ কোটি টাকা হয়েছে।"
+     },
+     {
+      "question": "আয়ুষ্মান ভারত পিএম-জেওয়াই (Ayushman Bharat PM-JAY)-এর মাধ্যমে কতগুলি হাসপাতালে ভর্তির ব্যবস্থা করা হয়েছে?",
+      "options": [
+       "১৪.১৯ কোটির বেশি",
+       "১০.৫০ কোটির বেশি",
+       "প্রায় ৫০ কোটি",
+       "১.৮৭ লক্ষের বেশি"
+      ],
+      "explanation": "আয়ুষ্মান ভারত পিএম-জেওয়াই (Ayushman Bharat PM-JAY) ১৪.১৯ কোটিরও বেশি হাসপাতালে ভর্তি সহজতর করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "स्वास्थ्य मंत्रालय ने भारत द्वारा 50 करोड़ लोगों को गरीबी से बाहर निकालने की उपलब्धि का जश्न मनाया",
+    "one_liner": "केंद्रीय स्वास्थ्य मंत्रालय ने सुलभ स्वास्थ्य सेवाओं के माध्यम से भारत द्वारा लगभग 50 करोड़ लोगों को गरीबी से बाहर निकालने के उपलक्ष्य में एक उत्सव कार्यक्रम आयोजित किया।",
+    "summary": "केंद्रीय स्वास्थ्य एवं परिवार कल्याण मंत्री श्री जगत प्रकाश नड्डा ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की भारत की उपलब्धि का जश्न मनाने के लिए एक कार्यक्रम आयोजित किया। प्रमुख कारकों में सरकारी स्वास्थ्य व्यय का 2023-24 में बढ़कर ₹4.14 लाख करोड़ तक पहुंचना, जेब से होने वाले खर्च (out-of-pocket expenditure) का 64.2% से घटकर 42.7% होना, आयुष्मान भारत PM-JAY द्वारा 14.19 करोड़ से अधिक अस्पताल भर्तीयों को सुगम बनाना और 1.87 लाख से अधिक आयुष्मान आरोग्य मंदिरों का विस्तार शामिल है।",
+    "points": [
+     "सरकारी स्वास्थ्य व्यय 2013-14 में ₹1.30 लाख करोड़ से बढ़कर 2023-24 में ₹4.14 लाख करोड़ हो गया।",
+     "जेब से होने वाला खर्च 64.2% से घटकर 42.7% रह गया।",
+     "आयुष्मान भारत PM-JAY ने ₹2.21 लाख करोड़ के पूर्व-अधिकृत उपचार के साथ 14.19 करोड़ से अधिक अस्पताल भर्तीयों की सुविधा प्रदान की।",
+     "1.87 लाख से अधिक आयुष्मान आरोग्य मंदिरों ने प्राथमिक स्वास्थ्य सेवाओं की पहुंच का विस्तार किया।"
+    ],
+    "static_gk": "विश्व बैंक (World Bank) का मुख्यालय वाशिंगटन, डी.सी., संयुक्त राज्य अमेरिका में स्थित है।",
+    "mcqs": [
+     {
+      "question": "विज्ञप्ति के अनुसार वर्ष 2023-24 में सरकारी स्वास्थ्य व्यय कितना था?",
+      "options": [
+       "₹1.30 लाख करोड़",
+       "₹2.21 लाख करोड़",
+       "₹4.14 लाख करोड़",
+       "₹5.00 लाख करोड़"
+      ],
+      "explanation": "सरकारी स्वास्थ्य व्यय 2023-24 में बढ़कर ₹4.14 लाख करोड़ हो गया।"
+     },
+     {
+      "question": "आयुष्मान भारत PM-JAY द्वारा अस्पताल में कितने दाखिले (एडमिशन) सुगम बनाए गए?",
+      "options": [
+       "14.19 करोड़ से अधिक",
+       "10.50 करोड़ से अधिक",
+       "लगभग 50 करोड़",
+       "1.87 लाख से अधिक"
+      ],
+      "explanation": "आयुष्मान भारत PM-JAY ने 14.19 करोड़ से अधिक अस्पताल भर्तीयों की सुविधा प्रदान की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आरोग्य मंत्रालयाने भारताच्या ५० कोटी लोकांना गरिबीतून बाहेर काढण्याच्या यशाचा उत्सव साजरा केला",
+    "one_liner": "केंद्रीय आरोग्य मंत्रालयाने सुलभ आरोग्यसेवेच्या माध्यमातून भारताने जवळपास ५० कोटी लोकांना गरिबीतून बाहेर काढल्याबद्दल एक उत्सव साजरा केला.",
+    "summary": "केंद्रीय आरोग्य आणि कुटुंब कल्याण मंत्री श्री जगत प्रकाश नड्डा यांनी भारताने जवळपास ५० कोटी नागरिकांना गरिबीतून बाहेर काढण्याच्या यशाचा उत्सव साजरा करण्यासाठी एका कार्यक्रमाचे यजमानपद भूषवले. यामध्ये नमूद केलेल्या महत्त्वाच्या घटकांमध्ये २०२३-२४ मध्ये वाढलेला सरकारी आरोग्य खर्च जो ₹४.१४ लाख कोटींवर पोहोचला आहे, खिशातून होणारा आरोग्य खर्च (out-of-pocket expenditure) ६४.२% वरून ४२.७% पर्यंत घटणे, आयुष्मान भारत पीएम-जेएवाय (Ayushman Bharat PM-JAY) द्वारे १४.१९ कोटींहून अधिक रुग्णालय प्रवेश सुलभ करणे आणि १.৮७ लाखांहून अधिक आयुष्मान आरोग्य मंदिरांचा (Ayushman Arogya Mandirs) विस्तार करणे यांचा समावेश आहे.",
+    "points": [
+     "सरकारी आरोग्य खर्च २०१३-१४ मधील ₹१.३० लाख कोटींवरून २०२३-२४ मध्ये ₹४.१४ लाख कोटींपर्यंत वाढला.",
+     "खिशातून होणारा आरोग्य खर्च ६४.२% वरून ४२.७% पर्यंत घसरला.",
+     "आयुष्मान भारत पीएम-जेएवाय (Ayushman Bharat PM-JAY) ने ₹२.२१ लाख कोटींच्या पूर्व-अधिकृत उपचारांसह १४.१९ कोटींहून अधिक रुग्णालय प्रवेश सुलभ केले.",
+     "प्राथमिक आरोग्य सेवेचा विस्तार करण्यासाठी १.८७ लाखांहून अधिक आयुष्मान आरोग्य मंदिरे (Ayushman Arogya Mandirs) तयार केली गेली."
+    ],
+    "static_gk": "जागतिक बँकेचे (World Bank) मुख्यालय युनायटेड स्टेट्समधील वॉशिंग्टन, डी.सी. येथे आहे.",
+    "mcqs": [
+     {
+      "question": "प्रकटनानुसार २०२३-२४ मध्ये सरकारी आरोग्य खर्च किती होता?",
+      "options": [
+       "₹१.३० लाख कोटी",
+       "₹२.२१ लाख कोटी",
+       "₹४.१४ लाख कोटी",
+       "₹५.०० लाख कोटी"
+      ],
+      "explanation": "२०२३-२४ मध्ये सरकारी आरोग्य खर्च वाढून ₹४.१४ लाख कोटी झाला."
+     },
+     {
+      "question": "आयुष्मान भारत पीएम-जेएवाय (Ayushman Bharat PM-JAY) द्वारे किती रुग्णालय प्रवेश सुलभ करण्यात आले?",
+      "options": [
+       "१४.१९ कोटींहून अधिक",
+       "१०.५० कोटींहून अधिक",
+       "जवळपास ५० कोटी",
+       "१.८७ लाखांहून अधिक"
+      ],
+      "explanation": "आयुष्मान भारत पीएम-जेएवाय (Ayushman Bharat PM-JAY) ने १४.१९ कोटींहून अधिक रुग्णालय प्रवेश सुलभ केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Health and Family Welfare",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "World Bank",
+    "short": "",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "United Nations Development Programme",
+    "short": "UNDP",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Ministry of Health and Family Welfare was established in 1976",
+    "bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রক (ভারত) প্রতিষ্ঠিত হয় 1976 সালে",
+    "hi": "स्वास्थ्य एवं परिवार कल्याण मन्त्रालय, भारत सरकार की स्थापना: 1976",
+    "mr": "आरोग्य व कुटुंब कल्याण मंत्रालय ची स्थापना: 1976"
+   },
+   {
+    "en": "World Bank was established in 1945",
+    "bn": "বিশ্ব ব্যাংক প্রতিষ্ঠিত হয় 1945 সালে",
+    "hi": "विश्व बैंक की स्थापना: 1945",
+    "mr": "जागतिक बँक ची स्थापना: 1945"
+   },
+   {
+    "en": "Headquarters of United Nations Development Programme: New York City",
+    "bn": "জাতিসংঘ উন্নয়ন কর্মসূচী-এর সদর দপ্তর: নিউ ইয়র্ক সিটি",
+    "hi": "संयुक्त राष्ट्र विकास कार्यक्रम का मुख्यालय: न्यूयॉर्क नगर",
+    "mr": "संयुक्त राष्ट्रे विकास कार्यक्रम चे मुख्यालय: न्यू यॉर्क शहर"
+   },
+   {
+    "en": "United Nations Development Programme was established in 1965",
+    "bn": "জাতিসংঘ উন্নয়ন কর্মসূচী প্রতিষ্ঠিত হয় 1965 সালে",
+    "hi": "संयुक्त राष्ट्र विकास कार्यक्रम की स्थापना: 1965",
+    "mr": "संयुक्त राष्ट्रे विकास कार्यक्रम ची स्थापना: 1965"
+   }
+  ]
+ },
+ {
+  "id": "6c558df57a96",
+  "date": "2026-12-12",
+  "time": "2026-12-12T19:17+05:30",
+  "region": "gujarat",
+  "category": "polity",
+  "tags": [
+   "SSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348763",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "New ITAT Building Inaugurated at Science City in Ahmedabad",
+    "one_liner": "Union Minister Shri Arjun Ram Meghwal inaugurated the new state-of-the-art Income Tax Appellate Tribunal building in Ahmedabad.",
+    "summary": "Union Minister of State for Law and Justice Shri Arjun Ram Meghwal inaugurated the new state-of-the-art building of the Income Tax Appellate Tribunal (ITAT) at Science City, Ahmedabad on December 12, 2026. The Ahmedabad Zone of ITAT, covering Ahmedabad, Surat, Rajkot, and Indore benches, shifted from rented premises to the new facility equipped to handle both physical and online hearings.",
+    "points": [
+     "Inaugurated by: Shri Arjun Ram Meghwal, Union Minister of State for Law and Justice.",
+     "Location: Science City, Ahmedabad, Gujarat.",
+     "Benches covered under Ahmedabad Zone: Ahmedabad, Surat, Rajkot, and Indore.",
+     "Facilities: State-of-the-art infrastructure supporting online and physical hearings."
+    ],
+    "static_gk": "Ahmedabad is situated on the banks of the Sabarmati River in Gujarat.",
+    "mcqs": [
+     {
+      "question": "Where is the newly inaugurated ITAT building located?",
+      "options": [
+       "Gandhinagar",
+       "Science City, Ahmedabad",
+       "Surat",
+       "Rajkot"
+      ],
+      "explanation": "The new ITAT building was inaugurated at Science City, Ahmedabad."
+     },
+     {
+      "question": "Who inaugurated the new ITAT building at Ahmedabad?",
+      "options": [
+       "Shri Narendra Modi",
+       "Shri Ravi Agrawal",
+       "Shri Arjun Ram Meghwal",
+       "Justice C.V. Bhadang"
+      ],
+      "explanation": "Shri Arjun Ram Meghwal, Union Minister of State for Law and Justice, inaugurated the building."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আমেরিকার সায়েন্স সিটিতে নতুন আইটিএটি (ITAT) ভবন উদ্বোধন করা হলো",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী শ্রী অর্জুন রাম মেঘওয়াল আমেদাবাদের সায়েন্স সিটিতে নতুন অত্যাধুনিক ইনকাম ট্যাক্স আপেলেট ট্রাইব্যুনাল ভবন উদ্বোধন করেছেন।",
+    "summary": "আইন ও বিচার মন্ত্রকয়ের কেন্দ্রীয় রাষ্ট্রমন্ত্রী শ্রী অর্জুন রাম মেঘওয়াল ১২ ডিসেম্বর ২০২৬ তারিখে আমেদাবাদের সায়েন্স সিটিতে ইনকাম ট্যাক্স আপেলেট ট্রাইব্যুনাল (ITAT)-এর নতুন অত্যাধুনিক ভবন উদ্বোধন করেন। আইটিএটি (ITAT)-এর আমেদাবাদ জোন, যার মধ্যে আমেদাবাদ, সুরাট, রাজকোট এবং ইন্দোর বেঞ্চ রয়েছে, ভাড়াবাড়ি থেকে নতুন সুবিধাযুক্ত এই ভবনে স্থানান্তরিত হয়েছে যা শারীরিক এবং অনলাইন উভয় শুনানি পরিচালনা করতে সক্ষম।",
+    "points": [
+     "উদ্বোধক: শ্রী অর্জুন রাম মেঘওয়াল, আইন ও বিচার মন্ত্রকের কেন্দ্রীয় রাষ্ট্রমন্ত্রী।",
+     "স্থান: সায়েন্স সিটি, আমেদাবাদ, গুজরাট।",
+     "আমেদাবাদ জোনের অন্তর্ভুক্ত বেঞ্চগুলি: আমেদাবাদ, সুরাট, রাজকোট এবং ইন্দোর।",
+     "সুবিধাসমূহ: অনলাইন এবং শারীরিক উভয় শুনানির সহায়ক অত্যাধুনিক পরিকাঠামো।"
+    ],
+    "static_gk": "আমেদাবাদ গুজরাটের সবরমতী নদীর তীরে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "নবনির্মিত আইটিএটি (ITAT) ভবনটি কোথায় অবস্থিত?",
+      "options": [
+       "গান্ধীনগর",
+       "সায়েন্স সিটি, আমেদাবাদ",
+       "সুরাট",
+       "রাজকোট"
+      ],
+      "explanation": "নতুন আইটিএটি (ITAT) ভবনটি আমেদাবাদের সায়েন্স সিটিতে উদ্বোধন করা হয়েছে।"
+     },
+     {
+      "question": "আমেদাবাদের নতুন আইটিএটি (ITAT) ভবনটি কে উদ্বোধন করেছেন?",
+      "options": [
+       "শ্রী নরেন্দ্র মোদী",
+       "শ্রী রবি আগরওয়াল",
+       "শ্রী অর্জুন রাম মেঘওয়াল",
+       "বিচারপতি সি.ভি. ভাদাং"
+      ],
+      "explanation": "আইন ও বিচার মন্ত্রকের কেন্দ্রীয় রাষ্ট্রমন্ত্রী শ্রী অর্জুন রাম মেঘওয়াল ভবনটি উদ্বোধন করেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अहमदाबाद के साइंस सिटी में नए ITAT भवन का उद्घाटन",
+    "one_liner": "केंद्रीय मंत्री श्री अर्जुन राम मेघवाल ने अहमदाबाद में आयकर अपीलीय न्यायाधिकरण के नए अत्याधुनिक भवन का उद्घाटन किया।",
+    "summary": "केंद्रीय विधि एवं न्याय राज्य मंत्री श्री अर्जुन राम मेघवाल ने 12 दिसंबर 2026 को साइंस सिटी, अहमदाबाद में आयकर अपीलीय न्यायाधिकरण (Income Tax Appellate Tribunal - ITAT) के नए अत्याधुनिक भवन का उद्घाटन किया। ITAT का अहमदाबाद ज़ोन, जिसके अंतर्गत अहमदाबाद, सूरत, राजकोट और इंदौर पीठ (बेंच) आते हैं, किराए के परिसर से इस नई सुविधा में स्थानांतरित हो गया है, जो भौतिक और ऑनलाइन दोनों प्रकार की सुनवाई आयोजित करने के लिए सुसज्जित है।",
+    "points": [
+     "उद्घाटनकर्ता: श्री अर्जुन राम मेघवाल, केंद्रीय विधि एवं न्याय राज्य मंत्री।",
+     "स्थान: साइंस सिटी, अहमदाबाद, गुजरात।",
+     "अहमदाबाद ज़ोन के अंतर्गत आने वाले पीठ: अहमदाबाद, सूरत, राजकोट और इंदौर।",
+     "सुविधाएं: ऑनलाइन और भौतिक सुनवाई का समर्थन करने वाला अत्याधुनिक बुनियादी ढांचा।"
+    ],
+    "static_gk": "अहमदाबाद गुजरात में साबरमती नदी के तट पर स्थित है।",
+    "mcqs": [
+     {
+      "question": "नवनिर्मित ITAT भवन कहाँ स्थित है?",
+      "options": [
+       "गांधीनगर",
+       "साइंस सिटी, अहमदाबाद",
+       "सूरत",
+       "राजकोट"
+      ],
+      "explanation": "नए ITAT भवन का उद्घाटन साइंस सिटी, अहमदाबाद में किया गया।"
+     },
+     {
+      "question": "अहमदाबाद में नए ITAT भवन का उद्घाटन किसने किया?",
+      "options": [
+       "श्री नरेंद्र मोदी",
+       "श्री रवि अग्रवाल",
+       "श्री अर्जुन राम मेघवाल",
+       "न्यायमूर्ति सी.वी. भदांग"
+      ],
+      "explanation": "केंद्रीय विधि एवं न्याय राज्य मंत्री श्री अर्जुन राम मेघवाल ने इस भवन का उद्घाटन किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "अहमदाबादमधील सायन्स सिटी येथे आयकर अपीलीय न्यायाधिकरणाच्या (ITAT) नवीन इमारतीचे उद्घाटन",
+    "one_liner": "केंद्रीय मंत्री श्री अर्जुन राम मेघवाल यांनी अहमदाबादमधील अत्याधुनिक आयकर अपीलीय न्यायाधिकरण इमारतीचे उद्घाटन केले.",
+    "summary": "कायदे आणि न्याय राज्यमंत्री श्री अर्जुन राम मेघवाल यांनी १२ डिसेंबर २०२६ रोजी अहमदाबादमधील सायन्स सिटी येथे आयकर अपीलीय न्यायाधिकरण (Income Tax Appellate Tribunal - ITAT) च्या नवीन अत्याधुनिक इमारतीचे उद्घाटन केले. आयटीएटी (ITAT) च्या अहमदाबाद झोनमध्ये अहमदाबाद, सुरत, राजकोट आणि इंदूर बेंचचा समावेश आहे, ज्यांनी प्रत्यक्ष आणि ऑनलाइन दोन्ही सुनावण्या हाताळण्यासाठी सुसज्ज अशा नवीन सुविधेत स्थलांतर केले.",
+    "points": [
+     "उद्घाटनकर्ता: श्री अर्जुन राम मेघवाल, कायदे आणि न्याय केंद्रीय राज्यमंत्री.",
+     "ठिकाण: सायन्स सिटी, अहमदाबाद, गुजरात.",
+     "अहमदाबाद झोन अंतर्गत येणारे बेंच: अहमदाबाद, सुरत, राजकोट आणि इंदूर.",
+     "सुविधा: ऑनलाइन आणि प्रत्यक्ष सुनावण्यांना समर्थन देणारी अत्याधुनिक पायाभूत सुविधा."
+    ],
+    "static_gk": "अहमदाबाद हे गुजरातमध्ये साबरमती नदीच्या काठावर वसलेले आहे.",
+    "mcqs": [
+     {
+      "question": "नुकत्याच उद्घात्लित झालेल्या आयटीएटी (ITAT) इमारतीचे ठिकाण कुठे आहे?",
+      "options": [
+       "गांधीनगर",
+       "सायन्स सिटी, अहमदाबाद",
+       "सुरत",
+       "राजकोट"
+      ],
+      "explanation": "नवीन आयटीएटी (ITAT) इमारतीचे उद्घाटन अहमदाबादमधील सायन्स सिटी येथे झाले."
+     },
+     {
+      "question": "अहमदाबाद येथील नवीन आयटीएटी (ITAT) इमारतीचे उद्घाटन कोणी केले?",
+      "options": [
+       "श्री नरेंद्र मोदी",
+       "श्री रवी अग्रवाल",
+       "श्री अर्जुन राम मेघवाल",
+       "न्यायमूर्ती सी. व्ही. भाडंग"
+      ],
+      "explanation": "कायदे आणि न्याय राज्यमंत्री श्री अर्जुन राम मेघवाल यांनी या इमारतीचे उद्घाटन केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Income Tax Appellate Tribunal",
+    "short": "ITAT",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Central Board of Direct Taxes",
+    "short": "CBDT",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": []
+ },
+ {
+  "id": "7d47e71aa1ec",
+  "date": "2026-12-12",
+  "time": "2026-12-12T19:17+05:30",
+  "region": "uttar_pradesh",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "WBCS"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348781",
+  "answers": [
+   0,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Raksha Mantri Addresses Closing Ceremony of Fifth Kashi Tamil Sangamam",
+    "one_liner": "Raksha Mantri Shri Rajnath Singh addressed the fifth edition's closing ceremony of Kashi Tamil Sangamam in Varanasi.",
+    "summary": "Raksha Mantri Shri Rajnath Singh addressed the closing ceremony of the fifth edition of Kashi Tamil Sangamam (KTS 5.0) in Varanasi, Uttar Pradesh on December 12, 2026. Highlighting the civilisational connections between Kashi and Tamil Nadu, the event centered around the theme 'Tirukkural Payilvom' (Let us learn Tirukkural). Around 1,400 participants from Tamil Nadu represented diverse segments of society during the programme.",
+    "points": [
+     "Event: Fifth edition of Kashi Tamil Sangamam (KTS 5.0) closing ceremony.",
+     "Location: Varanasi, Uttar Pradesh.",
+     "Theme of the edition: 'Tirukkural Payilvom' (Let us learn Tirukkural).",
+     "Participants from Tamil Nadu: Around 1,400 individuals."
+    ],
+    "static_gk": "Varanasi is located on the left bank of the Ganges River in Uttar Pradesh.",
+    "mcqs": [
+     {
+      "question": "What was the theme of the fifth edition of Kashi Tamil Sangamam?",
+      "options": [
+       "Tirukkural Payilvom",
+       "Varanasi Sanskriti",
+       "Bhakti Aur Gyan",
+       "Akhand Bharat"
+      ],
+      "explanation": "The theme of this year's Kashi Tamil Sangamam was 'Tirukkural Payilvom'."
+     },
+     {
+      "question": "Approximately how many participants from Tamil Nadu attended KTS 5.0?",
+      "options": [
+       "500",
+       "1,000",
+       "1,400",
+       "2,000"
+      ],
+      "explanation": "Around 1,400 participants from Tamil Nadu participated in this edition."
+     }
+    ]
+   },
+   "bn": {
+    "title": "পঞ্চম কাশী তামিল সঙ্গমমের সমাপনী অনুষ্ঠানে বক্তব্য রাখলেন রক্ষা মন্ত্রী",
+    "one_liner": "রক্ষা মন্ত্রী শ্রী রাজনাথ সিং বারাণসীতে কাশী তামিল সঙ্গমমের পঞ্চম সংস্করণের সমাপনী অনুষ্ঠানে ভাষণ দিয়েছেন।",
+    "summary": "রক্ষা মন্ত্রী শ্রী রাজনাথ সিং ১২ ডিসেম্বর ২০২৬ তারিখে উত্তরপ্রদেশের বারাণসীতে কাশী তামিল সঙ্গমম (KTS 5.0)-এর পঞ্চম সংস্করণের সমাপনী অনুষ্ঠানে ভাষণ দিয়েছেন। কাশী এবং তামিলনাড়ুর মধ্যে ঐতিহাসিক সভ্যতার সংযোগগুলিকে তুলে ধরে, এই অনুষ্ঠানটি 'তিরুক্কুরাল পাইলভম' (আসুন তিরুক্কুরাল শিখি) থিমের উপর কেন্দ্র করে আয়োজিত হয়েছিল। তামিলনাড়ু থেকে প্রায় ১,৪০০ জন অংশগ্রহণকারী এই কর্মসূচির সময় সমাজের বিভিন্ন অংশের প্রতিনিধিত্ব করেছিলেন।",
+    "points": [
+     "অনুষ্ঠান: কাশী তামিল সঙ্গমম (KTS 5.0)-এর পঞ্চম সংস্করণের সমাপনী অনুষ্ঠান।",
+     "স্থান: বারাণসী, উত্তরপ্রদেশ।",
+     "এই সংস্করণের থিম: 'তিরুক্কুরাল পাইলভম' (Tirukkural Payilvom - আসুন তিরুক্কুরাল শিখি)।",
+     "তামিলনাড়ু থেকে অংশগ্রহণকারী: প্রায় ১,৪০০ জন।"
+    ],
+    "static_gk": "বারাণসী উত্তরপ্রদেশের গঙ্গা নদীর বাম তীরে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কাশী তামিল সঙ্গমমের পঞ্চম সংস্করণের থিম কী ছিল?",
+      "options": [
+       "তিরুক্কুরাল পাইলভম (Tirukkural Payilvom)",
+       "বারাণসী সংস্কৃতি",
+       "ভক্তি ও জ্ঞান",
+       "অখণ্ড ভারত"
+      ],
+      "explanation": "এ বছরের কাশী তামিল সঙ্গমমের থিম ছিল 'তিরুক্কুরাল পাইলভম'।"
+     },
+     {
+      "question": "কেটিএস ৫.০ (KTS 5.0)-এ তামিলনাড়ু থেকে আনুমানিক কতজন অংশগ্রহণকারী উপস্থিত ছিলেন?",
+      "options": [
+       "৫০০",
+       "১,০০০",
+       "১,৪০০",
+       "২,০০০"
+      ],
+      "explanation": "তামিলনাড়ু থেকে প্রায় ১,৪০০ জন অংশগ্রহণকারী এই সংস্করণে অংশগ্রহণ করেছিলেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "रक्षा मंत्री ने पांचवें काशी तमिल संगमम के समापन समारोह को संबोधित किया",
+    "one_liner": "रक्षा मंत्री श्री राजनाथ सिंह ने वाराणसी में काशी तमिल संगमम के पांचवें संस्करण के समापन समारोह को संबोधित किया।",
+    "summary": "रक्षा मंत्री श्री राजनाथ सिंह ने 12 दिसंबर 2026 को वाराणसी, उत्तर प्रदेश में काशी तमिल संगमम (KTS 5.0) के पांचवें संस्करण के समापन समारोह को संबोधित किया। काशी और तमिलनाडु के बीच सभ्यतागत संबंधों को रेखांकित करते हुए, यह कार्यक्रम 'तिरुक्कुरल पयिल्वोम' (आइए तिरुक्कुरल सीखें) विषय पर केंद्रित था। इस कार्यक्रम में तमिलनाडु के समाज के विभिन्न वर्गों का प्रतिनिधित्व करने वाले लगभग 1,400 प्रतिभागियों ने भाग लिया।",
+    "points": [
+     "कार्यक्रम: काशी तमिल संगमम (KTS 5.0) के पांचवें संस्करण का समापन समारोह।",
+     "स्थान: वाराणसी, उत्तर प्रदेश।",
+     "इस संस्करण का विषय: 'तिरुक्कुरल पयिल्वोम' (आइए तिरुक्कुरल सीखें)।",
+     "तमिलनाडु से प्रतिभागी: लगभग 1,400 व्यक्ति।"
+    ],
+    "static_gk": "वाराणसी उत्तर प्रदेश में गंगा नदी के बाएं तट पर स्थित है।",
+    "mcqs": [
+     {
+      "question": "काशी तमिल संगमम के पांचवें संस्करण का विषय (थीम) क्या था?",
+      "options": [
+       "तिरुक्कुरल पयिल्वोम",
+       "वाराणसी संस्कृति",
+       "भक्ति और ज्ञान",
+       "अखंड भारत"
+      ],
+      "explanation": "इस वर्ष के काशी तमिल संगमम का विषय 'तिरुक्कुरल पयिल्वोम' था।"
+     },
+     {
+      "question": "KTS 5.0 में तमिलनाडु से लगभग कितने प्रतिभागियों ने भाग लिया?",
+      "options": [
+       "500",
+       "1,000",
+       "1,400",
+       "2,000"
+      ],
+      "explanation": "इस संस्करण में तमिलनाडु के लगभग 1,400 प्रतिभागियों ने हिस्सा लिया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पाचव्या काशी तमिळ संगममच्या समारोप समारंभाला संरक्षण मंत्र्यांचे संबोधन",
+    "one_liner": "रक्षामंत्री श्री राजनाथ सिंह यांनी वाराणसीमध्ये काशी तमिळ संगममच्या पाचव्या आवृत्तीच्या समारोप समारंभाला संबोधित केले.",
+    "summary": "रक्षामंत्री श्री राजनाथ सिंह यांनी १२ डिसेंबर २०२६ रोजी उत्तर प्रदेशमधील वाराणसी येथे काशी तमिळ संगमम (Kashi Tamil Sangamam - KTS 5.0) च्या पाचव्या आवृत्तीच्या समारोप समारंभाला संबोधित केले. काशी आणि तमिळनाडू यांच्यातील सभ्यतेच्या संबंधांवर प्रकाश टाकत, हा कार्यक्रम 'तिरुक्कुराई पयिल्वोम' (Tirukkural Payilvom - चला तिरुक्कुराई शिकूया) या थीमभोवती केंद्रित होता. कार्यक्रमादरम्यान तमिळनाडूतील सुमारे १,४०० सहभागींनी समाजाच्या विविध घटकांचे प्रतिनिधित्व केले.",
+    "points": [
+     "कार्यक्रम: काशी तमिळ संगमम (KTS 5.0) च्या पाचव्या आवृत्तीचा समारोप समारंभ.",
+     "ठिकाण: वाराणसी, उत्तर प्रदेश.",
+     "आवृत्तीची थीम: 'तिरुक्कुराई पयिल्वोम' (Tirukkural Payilvom - चला तिरुक्कुराई शिकूया).",
+     "तमिळनाडूतील सहभागी: सुमारे १,४०० व्यक्ती."
+    ],
+    "static_gk": "वाराणसी उत्तर प्रदेशमध्ये गंगेच्या नदीच्या डाव्या तीरावर स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "काशी तमिळ संगममच्या पाचव्या आवृत्तीची थीम काय होती?",
+      "options": [
+       "तिरुक्कुराई पयिल्वोम (Tirukkural Payilvom)",
+       "वाराणसी संस्कृती",
+       "भक्ती आणि ज्ञान",
+       "अखंड भारत"
+      ],
+      "explanation": "या वर्षीच्या काशी तमिळ संगममची थीम 'तिरुक्कुराई पयिल्वोम' ही होती."
+     },
+     {
+      "question": "केटीएस ५.० (KTS 5.0) मध्ये तमिळनाडूतून अंदाजे किती सहभागी झाले होते?",
+      "options": [
+       "५००",
+       "१,०००",
+       "१,४००",
+       "२,०००"
+      ],
+      "explanation": "या आवृत्तीत तमिळनाडूतील सुमारे १,४०० सहभागींनी सहभाग घेतला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Defence",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Varanasi",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   },
+   {
+    "name": "Tamil Nadu",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   },
+   {
+    "en": "Capital of Tamil Nadu: Chennai",
+    "bn": "তামিলনাড়ু-এর রাজধানী: চেন্নাই",
+    "hi": "तमिल नाडु की राजधानी: चेन्नई",
+    "mr": "तमिळनाडू ची राजधानी: चेन्नई"
+   }
+  ]
+ },
+ {
+  "id": "cb5bef7a3e72",
+  "date": "2026-12-12",
+  "time": "2026-12-12T19:17+05:30",
+  "region": "sikkim",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348779",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Finance Minister Nirmala Sitharaman Reviews PSBs Performance in Gangtok",
+    "one_liner": "Union Finance Minister Nirmala Sitharaman chaired a review meeting of Public Sector Banks in Gangtok, Sikkim, focusing on credit-deposit ratios and priority sector lending.",
+    "summary": "Union Finance Minister and Corporate Affairs Smt. Nirmala Sitharaman reviewed the performance of Public Sector Banks in Gangtok, Sikkim. She advised banks to improve the state's Credit-Deposit ratio, accelerate Priority Sector Lending in agriculture, animal husbandry, fisheries, and tourism, and maximise enrolment under financial inclusion schemes till 15th January 2027. Priority Sector Lending crossed ₹1,300 crore in FY 2025-26. She also flagged off an ambulance and handed over financial assistance for TB patients and a children's home.",
+    "points": [
+     "Union Finance Minister Smt. Nirmala Sitharaman chaired the review meeting in Gangtok, Sikkim.",
+     "Priority Sector Lending in Sikkim crossed ₹1,300 crore against a target of ₹850 crore in FY 2025-26.",
+     "Financial inclusion campaign enrolment deadline was extended till 15th January 2027.",
+     "An ambulance was flagged off for STNM Hospital, Gangtok, along with financial aid for 200 TB patients and Bojoghari Children's Home."
+    ],
+    "static_gk": "Gangtok is the capital city of the Indian state of Sikkim.",
+    "mcqs": [
+     {
+      "question": "In which city did Union Finance Minister Nirmala Sitharaman chair the review meeting of Public Sector Banks?",
+      "options": [
+       "Guwahati",
+       "Gangtok",
+       "Shillong",
+       "Darjeeling"
+      ],
+      "explanation": "Union Finance Minister Smt. Nirmala Sitharaman chaired the review meeting of Public Sector Banks in Gangtok, Sikkim."
+     },
+     {
+      "question": "What was the Priority Sector Lending amount in Sikkim during FY 2025-26 against a target of ₹850 crore?",
+      "options": [
+       "₹1,100 crore",
+       "₹1,500 crore",
+       "₹1,300 crore",
+       "₹950 crore"
+      ],
+      "explanation": "Priority Sector Lending in Sikkim crossed ₹1,300 crore against a target of ₹850 crore in FY 2025-26."
+     }
+    ]
+   },
+   "bn": {
+    "title": "অর্থমন্ত্রী নির্মলা সীতারমন গ্যাংটকে পিএসবি-র কার্যকারিতা পর্যালোচনা করলেন",
+    "one_liner": "কেন্দ্রীয় অর্থমন্ত্রী নির্মলা সীতারমন সিকিমের গ্যাংটকে পাবলিক সেক্টর ব্যাংকগুলির (PSB) একটি পর্যালোচনা বৈঠক পরিচালনা করেন, যেখানে ঋণ-আমানত অনুপাত এবং অগ্রাধিকার প্রাপ্ত ক্ষেত্রে ঋণ বিতরণের ওপর জোর দেওয়া হয়।",
+    "summary": "কেন্দ্রীয় অর্থমন্ত্রী এবং কর্পোরেট বিষয়ক মন্ত্রী শ্রীমতী নির্মলা সীতারমন সিকিমের গ্যাংটকে পাবলিক সেক্টর ব্যাংকগুলির কার্যকারিতা পর্যালোচনা করেছেন। তিনি ব্যাংকগুলিকে রাজ্যের ঋণ-আমানত (Credit-Deposit) অনুপাত উন্নত করতে, কৃষি, পশু পালন, মৎস্য চাষ এবং পর্যটনে অগ্রাধিকার প্রাপ্ত ক্ষেত্রে ঋণ প্রদান (Priority Sector Lending) ত্বরান্বিত করতে এবং ১৫ জানুয়ারি ২০২৭ পর্যন্ত আর্থিক অন্তর্ভুক্তি স্কিমগুলির অধীনে সর্বাধিক নাম নথিভুক্তকরণ নিশ্চিত করার পরামর্শ দিয়েছেন। ২০২৫-২৬ অর্থবর্ষে অগ্রাধিকার প্রাপ্ত ক্ষেত্রে ঋণ প্রদান ১,৩০০ কোটি টাকা অতিক্রম করেছে। তিনি একটি অ্যাম্বুল্যান্সের পতাকা নেড়ে শুভারম্ভ করেন এবং টিবি রোগী ও একটি শিশু গৃহের জন্য আর্থিক সহায়তা হস্তান্তর করেন।",
+    "points": [
+     "কেন্দ্রীয় অর্থমন্ত্রী শ্রীমতী নির্মলা সীতারমন সিকিমের গ্যাংটকে পর্যালোচনা বৈঠক পরিচালনা করেন।",
+     "২০২৫-২৬ অর্থবর্ষে ৮৫০ কোটি টাকার লক্ষ্যের বিপরীতে সিকিমে অগ্রাধিকার প্রাপ্ত ক্ষেত্রে ঋণ প্রদান ১,৩০০ কোটি টাকা অতিক্রম করেছে।",
+     "আর্থিক অন্তর্ভুক্তি অভিযান নাম নথিভুক্তকরণের শেষ তারিখ বাড়িয়ে ১৫ জানুয়ারি ২০২৭ করা হয়েছে।",
+     "গ্যাংটকের এসটিএনএম (STNM) হাসপাতালের জন্য একটি অ্যাম্বুল্যান্সের শুভারম্ভ করা হয়, সাথে ২০০ জন টিবি রোগী এবং বোজোগরি চিলড্রেনস হোমকে (Bojoghari Children's Home) আর্থিক সহায়তা দেওয়া হয়।"
+    ],
+    "static_gk": "গ্যাংটকম ভারতীয় রাজ্য সিকিমের রাজধানী শহর।",
+    "mcqs": [
+     {
+      "question": "কোন শহরে কেন্দ্রীয় অর্থমন্ত্রী নির্মলা সীতারমন পাবলিক সেক্টর ব্যাংকগুলির পর্যালোচনা বৈঠক পরিচালনা করেছিলেন?",
+      "options": [
+       "গুয়াহাটি",
+       "গ্যাংটুক",
+       "শিলং",
+       "দার্জিলিং"
+      ],
+      "explanation": "কেন্দ্রীয় অর্থমন্ত্রী শ্রীমতী নির্মলা সীতারমন সিকিমের গ্যাংটকে পাবলিক সেক্টর ব্যাংকগুলির পর্যালোচনা বৈঠক পরিচালনা করেন।"
+     },
+     {
+      "question": "২০২৫-২৬ অর্থবর্ষে ৮৫০ কোটি টাকার লক্ষ্যের বিপরীতে সিকিমে অগ্রাধিকার প্রাপ্ত ক্ষেত্রে ঋণ প্রদানের পরিমাণ কত ছিল?",
+      "options": [
+       "১,১০০ কোটি টাকা",
+       "১,৫০০ কোটি টাকা",
+       "১,৩০০ কোটি টাকা",
+       "৯৫০ কোটি টাকা"
+      ],
+      "explanation": "২০২৫-২৬ অর্থবর্ষে ৮৫০ কোটি টাকার লক্ষ্যের বিপরীতে সিকিমে অগ্রাধিকার প্রাপ্ত ক্ষেত্রে ঋণ প্রদান ১,৩০০ কোটি টাকা অতিক্রম করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "वित्त मंत्री निर्मला सीतारमण ने गंगटोक में सार्वजनिक क्षेत्र के बैंकों के प्रदर्शन की समीक्षा की",
+    "one_liner": "केंद्रीय वित्त मंत्री निर्मला सीतारमण ने सिक्किम के गंगटोक में क्रेडिट-डिपॉजिट अनुपात और प्राथमिकता प्राप्त क्षेत्र को ऋण (Priority Sector Lending) पर ध्यान केंद्रित करते हुए सार्वजनिक क्षेत्र के बैंकों की समीक्षा बैठक की अध्यक्षता की।",
+    "summary": "केंद्रीय वित्त और कॉर्पोरेट मामलों की मंत्री श्रीमती निर्मला सीतारमण ने सिक्किम के गंगटोक में सार्वजनिक क्षेत्र के बैंकों (Public Sector Banks) के प्रदर्शन की समीक्षा की। उन्होंने बैंकों को राज्य के क्रेडिट-डिपॉजिट (CD) अनुपात में सुधार करने, कृषि, पशुपालन, मत्स्य पालन और पर्यटन में प्राथमिकता प्राप्त क्षेत्र को ऋण (Priority Sector Lending) में तेजी लाने और 15 जनवरी 2027 तक वित्तीय समावेशन योजनाओं के तहत अधिकतम नामांकन सुनिश्चित करने की सलाह दी। वित्तीय वर्ष 2025-26 में प्राथमिकता प्राप्त क्षेत्र को ऋण (Priority Sector Lending) ₹1,300 करोड़ को पार कर गया। उन्होंने एक एम्बुलेंस को हरी झंडी दिखाई और टीबी के मरीजों तथा एक बाल गृह को वित्तीय सहायता भी सौंपी।",
+    "points": [
+     "केंद्रीय वित्त मंत्री श्रीमती निर्मला सीतारमण ने सिक्किम के गंगटोक में समीक्षा बैठक की अध्यक्षता की।",
+     "वित्तीय वर्ष 2025-26 में ₹850 करोड़ के लक्ष्य के मुकाबले सिक्किम में प्राथमिकता प्राप्त क्षेत्र को ऋण (Priority Sector Lending) ₹1,300 करोड़ को पार कर गया।",
+     "वित्तीय समावेशन अभियान नामांकन की समय सीमा 15 जनवरी 2027 तक बढ़ा दी गई थी।",
+     "एसटीएनएम अस्पताल (STNM Hospital), गंगटोक के लिए एक एम्बुलेंस को हरी झंडी दिखाई गई, साथ ही 200 टीबी रोगियों और बोजोगहरी बाल गृह (Bojoghari Children's Home) के लिए वित्तीय सहायता दी गई।"
+    ],
+    "static_gk": "गंगटोक भारतीय राज्य सिक्किम की राजधानी है।",
+    "mcqs": [
+     {
+      "question": "केंद्रीय वित्त मंत्री निर्मला सीतारमण ने किस शहर में सार्वजनिक क्षेत्र के बैंकों की समीक्षा बैठक की अध्यक्षता की?",
+      "options": [
+       "गुवाहाटी",
+       "गंगटोक",
+       "शिलांग",
+       "दार्जिलिंग"
+      ],
+      "explanation": "केंद्रीय वित्त मंत्री श्रीमती निर्मला सीतारमण ने सिक्किम के गंगटोक में सार्वजनिक क्षेत्र के बैंकों की समीक्षा बैठक की अध्यक्षता की।"
+     },
+     {
+      "question": "₹850 करोड़ के लक्ष्य के मुकाबले वित्तीय वर्ष 2025-26 के दौरान सिक्किम में प्राथमिकता प्राप्त क्षेत्र को ऋण (Priority Sector Lending) की राशि कितनी थी?",
+      "options": [
+       "₹1,100 करोड़",
+       "₹1,500 करोड़",
+       "₹1,300 करोड़",
+       "₹950 करोड़"
+      ],
+      "explanation": "वित्तीय वर्ष 2025-26 में ₹850 करोड़ के लक्ष्य के मुकाबले सिक्किम में प्राथमिकता प्राप्त क्षेत्र को ऋण (Priority Sector Lending) ₹1,300 करोड़ को पार कर गया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "अर्थमंत्री निर्मला सीतारामन यांनी गंगटोक येथे सार्वजनिक क्षेत्रातील बँकांच्या कामगिरीचा आढावा घेतला",
+    "one_liner": "केंद्रीय अर्थमंत्री निर्मला सीतारामन यांनी सिक्कीममधील गंगटोक येथे सार्वजनिक क्षेत्रातील बँकांच्या (Public Sector Banks) आढावा बैठकीचे अध्यक्षपद भूषवले, ज्यामध्ये क्रेडिट-डिपॉझिट गुणोत्तर आणि प्राधान्य क्षेत्र कर्जावर लक्ष केंद्रित करण्यात आले.",
+    "summary": "केंद्रीय अर्थमंत्री आणि कॉर्पोरेट व्यवहार मंत्री श्रीमती निर्मला सीतारामन यांनी सिक्कीममधील गंगटोक येथे सार्वजनिक क्षेत्रातील बँकांच्या कामगिरीचा आढावा घेतला. त्यांनी बँकांना राज्याचे क्रेडिट-डिपॉझिट गुणोत्तर सुधारण्याचा, कृषी, पशुसंवर्धन, मत्स्यव्यवसाय आणि पर्यटन या क्षेत्रातील प्राधान्य क्षेत्र कर्जाला (Priority Sector Lending) गती देण्याचा आणि १५ जानेवारी २०२७ पर्यंत वित्तीय समावेशन योजनांतर्गत जास्तीत जास्त नावनोंदणी करण्याचे सुचवले. आर्थिक वर्ष २०२५-२६ मध्ये प्राधान्य क्षेत्र कर्ज १,३०० कोटी रुपयांपेक्षा जास्त झाले. त्यांनी एका रुग्णवाहिकेला हिरवा झेंडा दाखवला आणि क्षयरोग (TB) रुग्णांना तसेच बालसुधारगृहाला आर्थिक मदत सुपूर्द केली.",
+    "points": [
+     "केंद्रीय अर्थमंत्री श्रीमती निर्मला सीतारामन यांनी सिक्कीममधील गंगटोक येथे आढावा बैठकीचे अध्यक्षपद भूषवले.",
+     "आर्थिक वर्ष २०२५-२६ मध्ये सिक्कीममधील प्राधान्य क्षेत्र कर्ज हे ८५० कोटी रुपयांच्या लक्ष्याविरुद्ध १,३०० कोटी रुपयांपेक्षा जास्त झाले.",
+     "वित्तीय समावेशन मोहिमेच्या नावनोंदणीची अंतिम मुदत १५ जानेवारी २०२७ पर्यंत वाढवण्यात आली.",
+     "गंगटोक येथील एसटीएनएम (STNM) रुग्णालयासाठी रुग्णवाहिकेला हिरवा झेंडा दाखवण्यात आला, सोबतच २०० क्षयरोग रुग्णांना आणि बोजोगहारी बालसुधारगृहाला आर्थिक मदत देण्यात आली."
+    ],
+    "static_gk": "गंगटोक हे भारताच्या सिक्कीम राज्याची राजधानीचे शहर आहे.",
+    "mcqs": [
+     {
+      "question": "केंद्रीय अर्थमंत्री निर्मला सीतारामन यांनी सार्वजनिक क्षेत्रातील बँकांच्या आढावा बैठकीचे अध्यक्षपद कोणत्या शहरात भूषवले?",
+      "options": [
+       "गुवाहाटी",
+       "गंगटोक",
+       "शिलॉँग",
+       "दार्जिलिंग"
+      ],
+      "explanation": "केंद्रीय अर्थमंत्री श्रीमती निर्मला सीतारामन यांनी सिक्कीममधील गंगटोक येथे सार्वजनिक क्षेत्रातील बँकांच्या आढावा बैठकीचे अध्यक्षपद भूषवले."
+     },
+     {
+      "question": "आर्थिक वर्ष २०२५-२६ मध्ये ८५० कोटी रुपयांच्या लक्ष्याविरुद्ध सिक्कीममधील प्राधान्य क्षेत्र कर्जाची रक्कम किती होती?",
+      "options": [
+       "१,१०० कोटी रुपये",
+       "१,५०० कोटी रुपये",
+       "१,३०० कोटी रुपये",
+       "९५० कोटी रुपये"
+      ],
+      "explanation": "आर्थिक वर्ष २०२५-२६ मध्ये ८५० कोटी रुपयांच्या लक्ष्याविरुद्ध सिक्कीममधील प्राधान्य क्षेत्र कर्ज १,३०० कोटी रुपयांपेक्षा जास्त झाले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Finance",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Public Sector Banks",
+    "short": "PSBs",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "State Bank of India",
+    "short": "SBI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Bank for Agriculture and Rural Development",
+    "short": "NABARD",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of State Bank of India: Mumbai",
+    "bn": "ভারতীয় স্টেট ব্যাঙ্ক-এর সদর দপ্তর: মুম্বই",
+    "hi": "एसबीआई का मुख्यालय: मुम्बई",
+    "mr": "भारतीय स्टेट बँक चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "State Bank of India was established in 1806",
+    "bn": "ভারতীয় স্টেট ব্যাঙ্ক প্রতিষ্ঠিত হয় 1806 সালে",
+    "hi": "एसबीआई की स्थापना: 1806",
+    "mr": "भारतीय स्टेट बँक ची स्थापना: 1806"
+   },
+   {
+    "en": "Headquarters of National Bank for Agriculture and Rural Development: Mumbai",
+    "bn": "ন্যাশনাল ব্যাংক ফর এগ্রিকালচার অ্যান্ড রুরাল ডেভেলপমেন্ট-এর সদর দপ্তর: মুম্বই",
+    "hi": "राष्ट्रीय कृषि और ग्रामीण विकास बैंक का मुख्यालय: मुम्बई",
+    "mr": "राष्ट्रीय शेती व ग्रामीण विकास बँक चे मुख्यालय: मुंबई"
+   }
+  ]
+ },
+ {
+  "id": "ddffaa6f9e61",
+  "date": "2026-12-12",
+  "time": "2026-12-12T19:17+05:30",
+  "region": "gujarat",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348782",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Alang Ship Recycling Yards Move Towards EU-Approved List",
+    "one_liner": "European Union member states backed the inclusion of two Indian ship recycling yards from Alang, Gujarat, into the European List of Approved Ship Recycling Facilities.",
+    "summary": "EU member states supported the European Commission's proposal to include two ship recycling yards with three facilities at Alang-Sosiya, Gujarat, in the European List of Approved Ship Recycling Facilities. This marks a first for a non-OECD country. The inclusion features YSI Recyclers LLP and Shree Ram Vessel Scrap Pvt. Ltd., opening access to the European maritime market which accounts for 30 percent of global tonnage. India emerged as the world's leading ship recycling nation in 2025, accounting for 35.4 percent of global recycling.",
+    "points": [
+     "Two Indian ship recycling yards with three facilities at Alang-Sosiya, Gujarat, were backed for inclusion in the EU list.",
+     "This is the first time a non-OECD country's ship recycling facilities received such backing from the European Union.",
+     "The approved facilities are YSI Recyclers LLP and Shree Ram Vessel Scrap Pvt. Ltd.",
+     "India accounted for 35.4 percent of global ship recycling in the year 2025."
+    ],
+    "static_gk": "Alang is located in the Bhavnagar district of Gujarat and is known as the world's largest ship recycling yard.",
+    "mcqs": [
+     {
+      "question": "Which Indian ship recycling hub secured backing for inclusion in the European List of Approved Ship Recycling Facilities?",
+      "options": [
+       "Kochi",
+       "Alang",
+       "Visakhapatnam",
+       "Mumbai"
+      ],
+      "explanation": "Facilities at Alang-Sosiya in Gujarat received backing for inclusion in the European List of Approved Ship Recycling Facilities."
+     },
+     {
+      "question": "What percentage of global ship recycling did India account for in 2025?",
+      "options": [
+       "30.1 per cent",
+       "35.4 per cent",
+       "21.0 per cent",
+       "44.0 per cent"
+      ],
+      "explanation": "India emerged as the world's leading ship recycling nation in 2025, accounting for 35.4 per cent of global ship recycling."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আলাং জাহাজ পুনর্ব্যবহারের ইয়ার্ডগুলি ইইউ-অনুমোদিত তালিকার দিকে এগোচ্ছে",
+    "one_liner": "ইউরোপীয় ইউনিয়নের সদস্য রাষ্ট্রগুলি গুজরাটের আলাং-এর দুটি ভারতীয় জাহাজ পুনর্ব্যবহারের ইয়ার্ডকে ইউরোপীয় অনুমোদিত জাহাজ পুনর্ব্যবহার সুবিধাগুলির তালিকায় অন্তর্ভুক্ত করার পক্ষে সমর্থন জানিয়েছে।",
+    "summary": "ইইউ সদস্য রাষ্ট্রগুলি গুজরাটের আলাং-সোশিয়ায় তিনটি সুবিধা সহ দুটি জাহাজ পুনর্ব্যবহারের ইয়ার্ডকে ইউরোপীয় অনুমোদিত জাহাজ পুনর্ব্যবহার সুবিধাগুলির তালিকায় (European List of Approved Ship Recycling Facilities) অন্তর্ভুক্ত করার ইউরোপীয় কমিশনের প্রস্তাবকে সমর্থন করেছে। এটি ওএইসিডি (OECD) বহির্ভূত দেশের জন্য প্রথম ঘটনা। এই অন্তর্ভুক্তিতে ওয়াইএসআই রিসাইকলার্স এলএলপি (YSI Recyclers LLP) এবং শ্রী রাম ভেসেল স্ক্র্যাপ প্রাইভেট লিমিটেড (Shree Ram Vessel Scrap Pvt. Ltd.) অন্তর্ভুক্ত রয়েছে, যা ইউরোপীয় সামুদ্রিক বাজারে প্রবেশের পথ খুলে দিয়েছে যা বৈশ্বিক টননেজের ৩০ শতাংশ। ভারত ২০২৫ সালে বিশ্বের শীর্ষস্থানীয় জাহাজ পুনর্ব্যবহারকারী দেশ হিসেবে আবির্ভূত হয়েছে, যা বৈশ্বিক পুনর্ব্যবহারের ৩৫.৪ শতাংশ দখল করেছে।",
+    "points": [
+     "গুজরাটের আলাং-সোশিয়ায় তিনটি সুবিধা সহ দুটি ভারতীয় জাহাজ পুনর্ব্যবহারের ইয়ার্ডকে ইইউ তালিকায় অন্তর্ভুক্ত করার জন্য সমর্থন দেওয়া হয়েছিল।",
+     "এই প্রথম ওএইসিডি বহির্ভূত কোনো দেশের জাহাজ পুনর্ব্যবহারের সুবিধাগুলি ইউরোপীয় ইউনিয়ন থেকে এমন সমর্থন পেল।",
+     "অনুমোদিত সুবিধাগুলি হল ওয়াইএসআই রিসাইকলার্স এলএলপি এবং শ্রী রাম ভেসেল স্ক্র্যাপ প্রাইভেট লিমিটেড।",
+     "ভারত ২০২৫ সালে বৈশ্বিক জাহাজ পুনর্ব্যবহারের ৩৫.৪ শতাংশের জন্য দায়ী ছিল।"
+    ],
+    "static_gk": "আলাং গুজরাটের ভাবনগর জেলায় অবস্থিত এবং বিশ্বের বৃহত্তম জাহাজ পুনর্ব্যবহারের ইয়ার্ড হিসেবে পরিচিত।",
+    "mcqs": [
+     {
+      "question": "কোন ভারতীয় জাহাজ পুনর্ব্যবহারের কেন্দ্র ইউরোপীয় অনুমোদিত জাহাজ পুনর্ব্যবহার সুবিধাগুলির তালিকায় অন্তর্ভুক্তির জন্য সমর্থন অর্জন করেছে?",
+      "options": [
+       "কোচি",
+       "আলাং",
+       "বিশাখাপত্তনম",
+       "মুম্বই"
+      ],
+      "explanation": "গুজরাটের আলাং-সোশিয়ার সুবিধাগুলি ইউরোপীয় অনুমোদিত জাহাজ পুনর্ব্যবহার সুবিধাগুলির তালিকায় অন্তর্ভুক্তির জন্য সমর্থন পেয়েছে।"
+     },
+     {
+      "question": "২০২৫ সালে বিশ্বব্যাপী জাহাজ পুনর্ব্যবহারের কত শতাংশ ভারতের অংশ ছিল?",
+      "options": [
+       "৩০.১ শতাংশ",
+       "৩৫.৪ শতাংশ",
+       "২১.০ শতাংশ",
+       "৪৪.০ শতাংশ"
+      ],
+      "explanation": "ভারত ২০২৫ সালে বিশ্বের শীর্ষস্থানীয় জাহাজ পুনর্ব্যবহারকারী দেশ হিসেবে আবির্ভূত হয়েছে, যা বৈশ্বিক জাহাজ পুনর্ব্যবহারের ৩৫.৪ শতাংশ দখল করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अलंग जहाज पुनर्चक्रण यार्ड ईयू-अनुमोदित सूची की ओर बढ़े",
+    "one_liner": "यूरोपीय संघ के सदस्य देशों ने गुजरात के अलंग से दो भारतीय जहाज पुनर्चक्रण यार्डों को यूरोपीय अनुमोदित जहाज पुनर्चक्रण सुविधाओं की सूची में शामिल करने का समर्थन किया।",
+    "summary": "ईयू (EU) के सदस्य देशों ने गुजरात के अलंग-सोसिया में तीन सुविधाओं वाले दो जहाज पुनर्चक्रण यार्डों को यूरोपीय अनुमोदित जहाज पुनर्चक्रण सुविधाओं की सूची में शामिल करने के यूरोपीय आयोग के प्रस्ताव का समर्थन किया। यह किसी गैर-ओईसीडी (OECD) देश के लिए पहला मामला है। इस समावेशन में वाईएसआई रीसायकलर्स एलएलपी (YSI Recyclers LLP) और श्री राम वेसल स्क्रैप प्राइवेट लिमिटेड (Shree Ram Vessel Scrap Pvt. Ltd.) शामिल हैं, जिससे यूरोपीय समुद्री बाजार तक पहुंच खुल गई है जो वैश्विक टनेज का 30 प्रतिशत हिस्सा है। भारत 2025 में दुनिया का अग्रणी जहाज पुनर्चक्रण राष्ट्र बनकर उभरा, जिसका वैश्विक पुनर्चक्रण में 35.4 प्रतिशत हिस्सा था।",
+    "points": [
+     "गुजरात के अलंग-सोसिया में तीन सुविधाओं वाले दो भारतीय जहाज पुनर्चक्रण यार्डों को ईयू सूची में शामिल करने के लिए समर्थन मिला।",
+     "यह पहली बार है जब किसी गैर-ओईसीडी (OECD) देश की जहाज पुनर्चक्रण सुविधाओं को यूरोपीय संघ से ऐसा समर्थन प्राप्त हुआ है।",
+     "अनुमोदित सुविधाएं वाईएसआई रीसायकलर्स एलएलपी (YSI Recyclers LLP) और श्री राम वेसल स्क्रैप प्राइवेट लिमिटेड (Shree Ram Vessel Scrap Pvt. Ltd.) हैं।",
+     "वर्ष 2025 में वैश्विक जहाज पुनर्चक्रण में भारत की हिस्सेदारी 35.4 प्रतिशत थी।"
+    ],
+    "static_gk": "अलंग गुजरात के भावनगर जिले में स्थित है और इसे दुनिया के सबसे बड़े जहाज पुनर्चक्रण यार्ड के रूप में जाना जाता है।",
+    "mcqs": [
+     {
+      "question": "किस भारतीय जहाज पुनर्चक्रण केंद्र ने यूरोपीय अनुमोदित जहाज पुनर्चक्रण सुविधाओं की सूची में शामिल होने के लिए समर्थन प्राप्त किया?",
+      "options": [
+       "कोच्चि",
+       "अलंग",
+       "विशाखापत्तनम",
+       "मुंबई"
+      ],
+      "explanation": "गुजरात में अलंग-सोसिया की सुविधाओं को यूरोपीय अनुमोदित जहाज पुनर्चक्रण सुविधाओं की सूची में शामिल करने के लिए समर्थन प्राप्त हुआ।"
+     },
+     {
+      "question": "2025 में वैश्विक जहाज पुनर्चक्रण में भारत का हिस्सा कितना प्रतिशत था?",
+      "options": [
+       "30.1 प्रतिशत",
+       "35.4 प्रतिशत",
+       "21.0 प्रतिशत",
+       "44.0 प्रतिशत"
+      ],
+      "explanation": "भारत 2025 में दुनिया का अग्रणी जहाज पुनर्चक्रण राष्ट्र बनकर उभरा, जिसका वैश्विक जहाज पुनर्चक्रण में 35.4 प्रतिशत हिस्सा था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आलांग जहाज पुनर्वापर कारखाने (Alang Ship Recycling Yards) EU-मान्य यादीच्या दिशेने",
+    "one_liner": "युरोपियन युनियनच्या (EU) सदस्य देशांनी गुजरातच्या आलांगमधील दोन भारतीय जहाज पुनर्वापर कारखान्यांचा युरोपियन मान्यताप्राप्त जहाज पुनर्वापर सुविधांच्या यादीत समावेश करण्यास पाठिंबा दिला.",
+    "summary": "EU सदस्य देशांनी गुजरातच्या आलांग-सोसिया येथील तीन सुविधांसह दोन जहाज पुनर्वापर कारखान्यांचा युरोपियन मान्यताप्राप्त जहाज पुनर्वापर सुविधांच्या यादीत समावेश करण्याच्या युरोपियन आयोगाच्या प्रस्तावाला पाठिंबा दिला. OECD नसलेल्या देशासाठी ही पहिलीच वेळ आहे. या समावेशामध्ये वायएसआय रीसायकलर्स एलएलपी (YSI Recyclers LLP) आणि श्री राम व्हेसल स्क्रॅप प्रायव्हेट लिमिटेड (Shree Ram Vessel Scrap Pvt. Ltd.) यांचा समावेश असून, यामुळे जागतिक टनेजच्या ३० टक्के हिस्सा असलेल्या युरोपियन सागरी बाजारपेठेत प्रवेश मिळाला आहे. भारत २०२५ मध्ये जागतिक स्तरावर ३५.४ टक्के पुनर्वापर करून जगातील आघाडीचा जहाज पुनर्वापर करणारा देश म्हणून पुढे आला.",
+    "points": [
+     "गुजरातच्या आलांग-सोसिया येथील तीन सुविधांसह दोन भारतीय जहाज पुनर्वापर कारखान्यांना EU यादीत समाविष्ट करण्यासाठी पाठिंबा मिळाला.",
+     "OECD नसलेल्या देशाच्या जहाज पुनर्वापर सुविधांना युरोपियन युनियनकडून अशा प्रकारचा पाठिंबा मिळण्याची ही पहिलीच वेळ आहे.",
+     "मान्यताप्राप्त सुविधा वायएसआय रीसायकलर्स एलएलपी (YSI Recyclers LLP) आणि श्री राम व्हेसल स्क्रॅप प्रायव्हेट लिमिटेड (Shree Ram Vessel Scrap Pvt. Ltd.) या आहेत.",
+     "भारताने २०२५ या वर्षात जागतिक जहाज पुनर्वापराच्या ३५.४ टक्के हिस्सा साध्य केला."
+    ],
+    "static_gk": "आलांग हे गुजरातच्या भावनगर जिल्ह्यात स्थित असून ते जगातील सर्वात मोठे जहाज पुनर्वापर केंद्र म्हणून ओळखले जाते.",
+    "mcqs": [
+     {
+      "question": "कोणत्या भारतीय जहाज पुनर्वापर केंद्राने युरोपियन मान्यताप्राप्त जहाज पुनर्वापर सुविधांच्या यादीत समाविष्ट होण्यासाठी पाठिंबा मिळवला?",
+      "options": [
+       "कोची",
+       "आलांग",
+       "विशाखापट्टणम",
+       "मुंबई"
+      ],
+      "explanation": "गुजरातच्या आलांग-सोसिया येथील सुविधांना युरोपियन मान्यताप्राप्त जहाज पुनर्वापर सुविधांच्या यादीत समाविष्ट करण्यासाठी पाठिंबा मिळाला."
+     },
+     {
+      "question": "२०२५ मध्ये भारताने जागतिक जहाज पुनर्वापराचा किती टक्के हिस्सा साध्य केला?",
+      "options": [
+       "३०.१ टक्के",
+       "३५.४ टक्के",
+       "२१.० टक्के",
+       "४४.० टक्के"
+      ],
+      "explanation": "भारत २०२५ मध्ये जागतिक स्तरावर ३५.४ टक्के जहाज पुनर्वापर करून जगातील आघाडीचा देश म्हणून पुढे आला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Ports, Shipping and Waterways",
+    "short": "MoPSW",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "European Commission",
+    "short": "",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "Organisation for Economic Co-operation and Development",
+    "short": "OECD",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "Gujarat",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of European Commission: Brussels",
+    "bn": "ইউরোপীয় কমিশন-এর সদর দপ্তর: ব্রাসেলস"
+   },
+   {
+    "en": "European Commission was established in 1958",
+    "bn": "ইউরোপীয় কমিশন প্রতিষ্ঠিত হয় 1958 সালে"
+   },
+   {
+    "en": "Headquarters of Organization for Economic Cooperation and Development: Paris",
+    "bn": "অর্থনৈতিক সহযোগিতা ও উন্নয়ন সংস্থা-এর সদর দপ্তর: প্যারিস",
+    "hi": "आर्थिक सहयोग और विकास संगठन का मुख्यालय: पेरिस",
+    "mr": "आर्थिक सहयोग व विकास संघटना चे मुख्यालय: पॅरिस"
+   },
+   {
+    "en": "Organization for Economic Cooperation and Development was established in 1948",
+    "bn": "অর্থনৈতিক সহযোগিতা ও উন্নয়ন সংস্থা প্রতিষ্ঠিত হয় 1948 সালে",
+    "hi": "आर्थिक सहयोग और विकास संगठन की स्थापना: 1948",
+    "mr": "आर्थिक सहयोग व विकास संघटना ची स्थापना: 1948"
+   },
+   {
+    "en": "Capital of Gujarat: Gandhinagar",
+    "bn": "গুজরাত-এর রাজধানী: গান্ধীনগর",
+    "hi": "गुजरात की राजधानी: गाँधीनगर",
+    "mr": "गुजरात ची राजधानी: गांधीनगर"
+   }
+  ]
+ },
+ {
+  "id": "c553a678bc38",
+  "date": "2026-12-12",
+  "time": "2026-12-12T19:17+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "Bank",
+   "SSC",
+   "UPSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348812",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "SIM Binding Directions for Messaging App Providers Effective January 1, 2027",
+    "one_liner": "Major app-based communication service providers in India were directed to implement SIM binding starting January 1, 2027 to prevent mobile number misuse.",
+    "summary": "Major app-based communication service providers in India must implement SIM binding by December 31, 2026, with directions becoming effective from January 1, 2027. This measure aims to prevent mobile number misuse and protect users from cybercriminals. App providers are required to create new user accounts only with SIM binding and automate SIM binding for existing accounts through app verification. Phased restrictions and eventual logout apply to non-compliant accounts after due support and notification.",
+    "points": [
+     "SIM binding directions for messaging app providers become effective from January 1, 2027.",
+     "The measure is designed to prevent mobile number misuse and safeguard users from cybercriminals.",
+     "New accounts must be created with SIM binding, and existing accounts undergo automated verification.",
+     "Non-compliant accounts face phased restrictions and eventual logout after adequate opportunities."
+    ],
+    "static_gk": "The Ministry of Communications oversees telecommunications and postal services in India.",
+    "mcqs": [
+     {
+      "question": "From which date do the SIM binding directions for messaging app providers become effective in India?",
+      "options": [
+       "1st January 2027",
+       "31st December 2026",
+       "1st April 2027",
+       "15th January 2027"
+      ],
+      "explanation": "Effective 1st January 2027, app providers are required to create new user accounts only with SIM binding and execute automated checks."
+     },
+     {
+      "question": "What is the primary objective of implementing SIM binding for messaging apps?",
+      "options": [
+       "To increase mobile data speed",
+       "To prevent mobile number misuse and safeguard users from cybercriminals",
+       "To reduce messaging app subscription fees",
+       "To upgrade web version accessibility"
+      ],
+      "explanation": "SIM binding is implemented to prevent misuse of mobile numbers and safeguard messaging app users from cybercriminals."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মেসেজিং অ্যাপ প্রদানকারীদের জন্য সিম বাইন্ডিং নির্দেশিকা ১ জানুয়ারি, ২০২৭ থেকে কার্যকর হবে",
+    "one_liner": "মোবাইল নম্বরের অপব্যবহার রোধ করতে ভারতের প্রধান অ্যাপ-ভিত্তিক যোগাযোগ পরিষেবা প্রদানকারীদের ১ জানুয়ারি, ২০২৭ থেকে সিম বাইন্ডিং বাস্তবায়নের নির্দেশ দেওয়া হয়েছে।",
+    "summary": "ভারতের প্রধান অ্যাপ-ভিত্তিক যোগাযোগ পরিষেবা প্রদানকারীদের ৩১ ডিসেম্বর, ২০২৬ এর মধ্যে সিম বাইন্ডিং বাস্তবায়ন করতে হবে, এবং ১ জানুয়ারি, ২০২৭ থেকে নির্দেশিকা কার্যকর হবে। এই পদক্ষেপের উদ্দেশ্য হল মোবাইল নম্বরের অপব্যবহার রোধ করা এবং ব্যবহারকারীদের সাইবার অপরাধীদের হাত থেকে রক্ষা করা। অ্যাপ প্রদানকারীদের শুধুমাত্র সিম বাইন্ডিংয়ের মাধ্যমে নতুন ব্যবহারকারী অ্যাকাউন্ট তৈরি করতে হবে এবং অ্যাপ যাচাইকরণের মাধ্যমে বিদ্যমান অ্যাকাউন্টগুলির জন্য সিম বাইন্ডিং স্বয়ংক্রিয় করতে হবে। যথাযথ সহায়তা এবং বিজ্ঞপ্তির পরে অ-সঙ্গতিপূর্ণ অ্যাকাউন্টগুলিতে পর্যায়ক্রমিক নিষেধাজ্ঞা এবং চূড়ান্ত লগআউট প্রযোজ্য হবে।",
+    "points": [
+     "মেসেজিং অ্যাপ প্রদানকারীদের জন্য সিম বাইন্ডিং নির্দেশিকা ১ জানুয়ারি, ২০২৭ থেকে কার্যকর হবে।",
+     "এই ব্যবস্থাটি মোবাইল নম্বরের অপব্যবহার রোধ করতে এবং সাইবার অপরাধীদের থেকে ব্যবহারকারীদের সুরক্ষা দিতে তৈরি করা হয়েছে।",
+     "নতুন অ্যাকাউন্টগুলি সিম বাইন্ডিং সহ তৈরি করতে হবে, এবং বিদ্যমান অ্যাকাউন্টগুলি স্বয়ংক্রিয় যাচাইকরণের মধ্য দিয়ে যাবে।",
+     "পর্যাপ্ত সুযোগের পর অ-সঙ্গতিপূর্ণ অ্যাকাউন্টগুলি পর্যায়ক্রমিক নিষেধাজ্ঞার এবং চূড়ান্ত লগআউটের সম্মুখীন হবে।"
+    ],
+    "static_gk": "যোগাযোগ মন্ত্রক ভারতে টেলিযোগাযোগ এবং ডাক পরিষেবাগুলির তত্ত্বাবধান করে।",
+    "mcqs": [
+     {
+      "question": "কোন তারিখ থেকে ভারতে মেসেজিং অ্যাপ প্রদানকারীদের জন্য সিম বাইন্ডিং নির্দেশিকা কার্যকর হবে?",
+      "options": [
+       "১ জানুয়ারি ২০২৭",
+       "৩১ ডিসেম্বর ২০২৬",
+       "১ এপ্রিল ২০২৭",
+       "১৫ জানুয়ারি ২০২৭"
+      ],
+      "explanation": "১ জানুয়ারি ২০২৭ থেকে কার্যকর হয়ে, অ্যাপ প্রদানকারীদের শুধুমাত্র সিম বাইন্ডিংয়ের মাধ্যমে নতুন ব্যবহারকারী অ্যাকাউন্ট তৈরি করতে হবে এবং স্বয়ংক্রিয় চেকগুলি চালাতে হবে।"
+     },
+     {
+      "question": "মেসেজিং অ্যাপের জন্য সিম বাইন্ডিং বাস্তবায়নের প্রাথমিক উদ্দেশ্য কী?",
+      "options": [
+       "মোবাইল ডেটা গতি বৃদ্ধি করা",
+       "মোবাইল নম্বরের অপব্যবহার রোধ করা এবং সাইবার অপরাধীদের থেকে ব্যবহারকারীদের সুরক্ষা দেওয়া",
+       "মেসেজিং অ্যাপের সদস্যতা ফি কমানো",
+       "ওয়েব সংস্করণের অ্যাক্সেসযোগ্যতা উন্নত করা"
+      ],
+      "explanation": "মোবাইল নম্বরের অপব্যবহার রোধ করতে এবং সাইবার অপরাধীদের থেকে মেসেজিং অ্যাপ ব্যবহারকারীদের সুরক্ষা দিতে সিম বাইন্ডিং বাস্তবায়িত করা হয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मैसेजिंग ऐप प्रदाताओं के लिए सिम बाइंडिंग निर्देश 1 जनवरी, 2027 से प्रभावी",
+    "one_liner": "भारत में प्रमुख ऐप-आधारित संचार सेवा प्रदाताओं को मोबाइल नंबर के दुरुपयोग को रोकने के लिए 1 जनवरी, 2027 से सिम बाइंडिंग लागू करने का निर्देश दिया गया।",
+    "summary": "भारत में प्रमुख ऐप-आधारित संचार सेवा प्रदाताओं को 31 दिसंबर, 2026 तक सिम बाइंडिंग लागू करनी होगी, और निर्देश 1 जनवरी, 2027 से प्रभावी होंगे। इस उपाय का उद्देश्य मोबाइल नंबर के दुरुपयोग को रोकना और उपयोगकर्ताओं को साइबर अपराधियों से बचाना है। ऐप प्रदाताओं को केवल सिम बाइंडिंग के साथ नए उपयोगकर्ता खाते बनाने और ऐप सत्यापन के माध्यम से मौजूदा खातों के लिए सिम बाइंडिंग को स्वचालित करने की आवश्यकता है। उचित सहायता और सूचना के बाद गैर-अनुपालन वाले खातों पर चरणबद्ध प्रतिबंध और अंततः लॉगआउट लागू होता है।",
+    "points": [
+     "मैसेजिंग ऐप प्रदाताओं के लिए सिम बाइंडिंग निर्देश 1 जनवरी, 2027 से प्रभावी होंगे।",
+     "इस उपाय को मोबाइल नंबर के दुरुपयोग को रोकने और उपयोगकर्ताओं को साइबर अपराधियों से बचाने के लिए डिज़ाइन किया गया है।",
+     "नए खाते सिम बाइंडिंग के साथ बनाए जाने चाहिए, और मौजूदा खातों का स्वचालित सत्यापन किया जाना चाहिए।",
+     "पर्याप्त अवसर मिलने के बाद गैर-अनुपालन वाले खातों को चरणबद्ध प्रतिबंधों और अंततः लॉगआउट का सामना करना पड़ेगा।"
+    ],
+    "static_gk": "संचार मंत्रालय (Ministry of Communications) भारत में दूरसञ्चार और डाक सेवाओं की देखरेख करता है।",
+    "mcqs": [
+     {
+      "question": "भारत में मैसेजिंग ऐप प्रदाताओं के लिए सिम बाइंडिंग निर्देश किस तारीख से प्रभावी होते हैं?",
+      "options": [
+       "1 जनवरी 2027",
+       "31 दिसंबर 2026",
+       "1 अप्रैल 2027",
+       "15 जनवरी 2027"
+      ],
+      "explanation": "1 जनवरी 2027 से प्रभावी, ऐप प्रदाताओं को केवल सिम बाइंडिंग के साथ नए उपयोगकर्ता खाते बनाने और स्वचालित जांच निष्पादित करने की आवश्यकता है।"
+     },
+     {
+      "question": "मैसेजिंग ऐप के लिए सिम बाइंडिंग लागू करने का प्राथमिक उद्देश्य क्या है?",
+      "options": [
+       "मोबाइल डेटा स्पीड बढ़ाना",
+       "मोबाइल नंबर के दुरुपयोग को रोकना और उपयोगकर्ताओं को साइबर अपराधियों से बचाना",
+       "मैसेजिंग ऐप सब्सक्रिप्शन शुल्क कम करना",
+       "वेब संस्करण की पहुंच को अपग्रेड करना"
+      ],
+      "explanation": "मोबाइल नंबरों के दुरुपयोग को रोकने और मैसेजिंग ऐप उपयोगकर्ताओं को साइबर अपराधियों से बचाने के लिए सिम बाइंडिंग लागू की जाती है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "मेसेजिंग अ‍ॅप प्रदात्यांसाठी सिम बाउंडिंगचे निर्देश १ जानेवारी २०२७ पासून लागू",
+    "one_liner": "भारतातील प्रमुख अ‍ॅप-आधारित संप्रेषण सेवा प्रदात्यांना मोबाईल नंबरचा गैरवापर रोखण्यासाठी १ जानेवारी २०२७ पासून सिम बाउंडिंग लागू करण्याचे निर्देश देण्यात आले.",
+    "summary": "भारतातील प्रमुख अ‍ॅप-आधारित संप्रेषण सेवा प्रदात्यांनी ३१ डिसेंबर २०२६ पर्यंत सिम बाउंडिंग लागू करणे आवश्यक आहे, आणि हे निर्देश १ जानेवारी २०२७ पासून प्रभावी ठरतील. या उपायाचा उद्देश मोबाईल नंबरचा गैरवापर रोखणे आणि वापरकर्त्यांना सायबर गुन्हेगारांपासून वाचवणे हा आहे. अ‍ॅप प्रदात्यांना केवळ सिम बाउंडिंगसह नवीन वापरकर्ता खाती तयार करणे आणि अ‍ॅप पडताळणीद्वारे विद्यमान खात्यांसाठी सिम बाउंडिंग स्वयंचलित करणे आवश्यक आहे. योग्य समर्थन आणि सूचनेनंतर नियमांचे पालन न करणाऱ्या खात्यांवर टप्पyटप्प्याने प्रतिबंध आणि अखेर लॉगआउट लागू होईल.",
+    "points": [
+     "मेसेजिंग अ‍ॅप प्रदात्यांसाठी सिम बाउंडिंगचे निर्देश १ जानेवारी २०२७ पासून प्रभावी ठरतात.",
+     "मोबाईल नंबरचा गैरवापर रोखण्यासाठी आणि वापरकर्त्यांना सायबर गुन्हेगारांपासून सुरक्षित ठेवण्यासाठी हा उपाय तयार करण्यात आला आहे.",
+     "नवीन खाती सिम बाउंडिंगसह तयार केली जावीत आणि विद्यमान खात्यांची स्वयंचलित पडताळणी केली जावी.",
+     "योग्य संधी दिल्यानंतर नियमांचे पालन न करणारी खाती टप्पyटप्प्याने निर्बंध आणि अंतिम लॉगआउटचा सामना करतील."
+    ],
+    "static_gk": "संचार मंत्रालय भारतातील दळणवळण आणि टपाल सेवांचे निरीक्षण करते.",
+    "mcqs": [
+     {
+      "question": "भारतात मेसेजिंग अ‍ॅप प्रदात्यांसाठी सिम बाउंडिंगचे निर्देश कोणत्या तारखेपासून प्रभावी होतात?",
+      "options": [
+       "१ जानेवारी २०२७",
+       "३१ डिसेंबर २०२६",
+       "१ एप्रिल २०२७",
+       "१५ जानेवारी २०२७"
+      ],
+      "explanation": "१ जानेवारी २०२७ पासून प्रभावीपणे, अ‍ॅप प्रदात्यांना केवळ सिम बाउंडिंगसह नवीन वापरकर्ता खाती तयार करणे आणि स्वयंचलित तपासणी अंमलात आणणे आवश्यक आहे."
+     },
+     {
+      "question": "मेसेजिंग अ‍ॅप्ससाठी सिम बाउंडिंग लागू करण्याचा प्राथमिक उद्देश काय आहे?",
+      "options": [
+       "मोबाईल डेटा स्पीड वाढवणे",
+       "मोबाईल नंबरचा गैरवापर रोखणे आणि वापरकर्त्यांना सायबर गुन्हेगारांपासून सुरक्षित ठेवणे",
+       "मेसेजिंग अ‍ॅप सबस्क्रिप्शन फी कमी करणे",
+       "वेब आवृत्ती प्रवेशयोग्यता श्रेणीसुधारित करणे"
+      ],
+      "explanation": "मोबाईल नंबरचा गैरवापर रोखण्यासाठी आणि मेसेजिंग अ‍ॅप वापरकर्त्यांना सायबर गुन्हेगारांपासून सुरक्षित ठेवण्यासाठी सिम बाउंडिंग लागू केले जाते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Communications",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Communications: New Delhi",
+    "mr": "दूरसंचार मंत्रालय चे मुख्यालय: नवी दिल्ली"
+   }
+  ]
+ },
+ {
+  "id": "cbe167d36a94",
+  "date": "2026-12-12",
+  "time": "2026-12-12T19:17+05:30",
+  "region": "bihar",
+  "category": "polity",
+  "tags": [
+   "State PSC",
+   "WBCS",
+   "SSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348809",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Union Home Minister Amit Shah Presents President's Colour to Bihar Police",
+    "one_liner": "Union Home Minister Amit Shah presented the President's Colour to the Bihar Police in Patna, recognising its service and modernization.",
+    "summary": "Union Home Minister and Minister of Cooperation Shri Amit Shah presented the President's Colour to the Bihar Police in Patna. He highlighted the historic role and contributions of Bihar Police, which originated in 1861 and became the 21st police force in the country to receive this highest honour. He noted significant declines in crime rates in Bihar since 2005, the complete eradication of Naxalism by March 31, 2026, and ongoing efforts against cybercrime and drug abuse.",
+    "points": [
+     "Union Home Minister Shri Amit Shah presented the President's Colour to the Bihar Police in Patna.",
+     "Bihar Police became the 21st police force in the country to receive the President's Colour.",
+     "Murders decreased by 25 percent and kidnappings for ransom by 77 percent in Bihar compared to 2005.",
+     "Bihar, along with the rest of India, became completely free from Naxalism as of March 31, 2026."
+    ],
+    "static_gk": "The President's Colour is the highest honour bestowed upon a military or police unit in India for exemplary service.",
+    "mcqs": [
+     {
+      "question": "Which police force was presented with the President's Colour by Union Home Minister Amit Shah in Patna?",
+      "options": [
+       "Uttar Pradesh Police",
+       "Bihar Police",
+       "Madhya Pradesh Police",
+       "Delhi Police"
+      ],
+      "explanation": "Union Home Minister Amit Shah presented the President’s Colour to the Bihar Police in Patna."
+     },
+     {
+      "question": "Bihar Police became which number police force in the country to receive the President's Colour?",
+      "options": [
+       "11th",
+       "15th",
+       "21st",
+       "25th"
+      ],
+      "explanation": "Bihar Police is the 21st police force to receive the President's Colour."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী অমিত শাহ বিহার পুলিশকে রাষ্ট্রপতির পতাকা প্রদান করলেন",
+    "one_liner": "কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী অমিত শাহ পাটনায় বিহার পুলিশকে তাদের সেবা ও আধুনিকীকরণের স্বীকৃতিস্বরূপ রাষ্ট্রপতির পতাকা (President's Colour) প্রদান করেন।",
+    "summary": "কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী এবং সমবায় মন্ত্রী শ্রী অমিত শাহ পাটনায় বিহার পুলিশকে রাষ্ট্রপতির পতাকা প্রদান করেন। তিনি বিহার পুলিশের ঐতিহাসিক ভূমিকা এবং অবদানের ওপর আলোকপাত করেন, যার উৎপত্তি ১৮৬১ সালে হয়েছিল এবং এটি এই সর্বোচ্চ সম্মান প্রাপ্ত দেশের ২১তম পুলিশ বাহিনীতে পরিণত হয়েছে। তিনি উল্লেখ করেন যে ২০০৫ সাল থেকে বিহারে অপরাধের হার উল্লেখযোগ্যভাবে হ্রাস পেয়েছে, ৩১ মার্চ, ২০২৬ সালের মধ্যে মাওবাদ (Naxalism) সম্পূর্ণ নির্মূল করা হয়েছে এবং সাইবার অপরাধ ও মাদক অপব্যবহারের বিরুদ্ধে চলমান প্রচেষ্টা অব্যাহত রয়েছে।",
+    "points": [
+     "কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী শ্রী অমিত শাহ পাটনায় বিহার পুলিশকে রাষ্ট্রপতির পতাকা প্রদান করেন।",
+     "বিহার পুলিশ রাষ্ট্রপতির পতাকা পাওয়া দেশের ২১তম পুলিশ বাহিনীতে পরিণত হয়েছে।",
+     "২০০৫ সালের তুলনায় বিহারে খুন ২৫ শতাংশ এবং মুক্তির জন্য অপহরণ ৭৭ শতাংশ হ্রাস পেয়েছে।",
+     "৩১ মার্চ, ২০২৬ পর্যন্ত বিহার এবং ভারতের বাকি অংশ মাওবাদ থেকে সম্পূর্ণ মুক্ত হয়েছে।"
+    ],
+    "static_gk": "রাষ্ট্রপতির পতাকা হল ভারতের যেকোনো সামরিক বা পুলিশ ইউনিটকে অনুকরণীয় সেবার জন্য প্রদত্ত সর্বোচ্চ সম্মান।",
+    "mcqs": [
+     {
+      "question": "কোন পুলিশ বাহিনীকে পাটনায় কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী অমিত শাহ রাষ্ট্রপতির পতাকা প্রদান করেছিলেন?",
+      "options": [
+       "উত্তরপ্রদেশ পুলিশ",
+       "বিহার পুলিশ",
+       "মধ্যপ্রদেশ পুলিশ",
+       "দিল্লি পুলিশ"
+      ],
+      "explanation": "কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী অমিত শাহ পাটনায় বিহার পুলিশকে রাষ্ট্রপতির পতাকা প্রদান করেন।"
+     },
+     {
+      "question": "রাষ্ট্রপতির পতাকা পাওয়া বিহার পুলিশ দেশের কততম পুলিশ বাহিনীতে পরিণত হয়েছে?",
+      "options": [
+       "১১তম",
+       "১৫তম",
+       "২১তম",
+       "২৫তম"
+      ],
+      "explanation": "বিহার পুলিশ রাষ্ট্রপতির পতাকা প্রাপ্ত ২১তম পুলিশ বাহিনী।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय गृह मंत्री अमित शाह ने बिहार पुलिस को राष्ट्रपति का रंग (President's Colour) प्रदान किया",
+    "one_liner": "केंद्रीय गृह मंत्री अमित शाह ने पटना में बिहार पुलिस को उसकी सेवा और आधुनिकरण को मान्यता देते हुए राष्ट्रपति का रंग (President's Colour) प्रदान किया।",
+    "summary": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने पटना में बिहार पुलिस को राष्ट्रपति का रंग (President's Colour) प्रदान किया। उन्होंने बिहार पुलिस की ऐतिहासिक भूमिका और योगदान पर प्रकाश डाला, जिसकी शुरुआत 1861 में हुई थी और जो यह सर्वोच्च सम्मान प्राप्त करने वाली देश की 21वीं पुलिस बल बन गई। उन्होंने 2005 के बाद से बिहार में अपराध दर में आई महत्वपूर्ण गिरावट, 31 मार्च 2026 तक नक्सलवाद के पूर्ण उन्मूलन और साइबर अपराध तथा नशीली दवाओं के दुरुपयोग के खिलाफ चल रहे प्रयासों का उल्लेख किया।",
+    "points": [
+     "केंद्रीय गृह मंत्री श्री अमित शाह ने पटना में बिहार पुलिस को राष्ट्रपति का रंग (President's Colour) प्रदान किया।",
+     "बिहार पुलिस राष्ट्रपति का रंग (President's Colour) प्राप्त करने वाली देश की 21वीं पुलिस बल बन गई।",
+     "2005 की तुलना में बिहार में हत्याओं में 25 प्रतिशत और फिरौती के लिए अपहरण में 77 प्रतिशत की कमी आई।",
+     "31 मार्च 2026 तक बिहार, भारत के बाकी हिस्सों के साथ, नक्सलवाद से पूरी तरह मुक्त हो गया।"
+    ],
+    "static_gk": "राष्ट्रपति का रंग (President's Colour) अनुकरणीय सेवा के लिए भारत में किसी सैन्य या पुलिस इकाई को दिया जाने वाला सर्वोच्च सम्मान है।",
+    "mcqs": [
+     {
+      "question": "केंद्रीय गृह मंत्री अमित शाह द्वारा पटना में किस पुलिस बल को राष्ट्रपति का रंग (President's Colour) प्रदान किया गया?",
+      "options": [
+       "उत्तर प्रदेश पुलिस",
+       "बिहार पुलिस",
+       "मध्य प्रदेश पुलिस",
+       "दिल्ली पुलिस"
+      ],
+      "explanation": "केंद्रीय गृह मंत्री अमित शाह ने पटना में बिहार पुलिस को राष्ट्रपति का रंग (President's Colour) प्रदान किया।"
+     },
+     {
+      "question": "बिहार पुलिस राष्ट्रपति का रंग (President's Colour) प्राप्त करने वाली देश की कौन से नंबर की पुलिस बल बन गई है?",
+      "options": [
+       "11वीं",
+       "15वीं",
+       "21वीं",
+       "25वीं"
+      ],
+      "explanation": "बिहार पुलिस राष्ट्रपति का रंग (President's Colour) प्राप्त करने वाली 21वीं पुलिस बल है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्रीय गृहमंत्री अमित शहा यांनी बिहार पोलिसांना राष्ट्रपती पदक (President's Colour) प्रदान केले",
+    "one_liner": "केंद्रीय गृहमंत्री अमित शहा यांनी पाटणा येथे बिहार पोलिसांच्या सेवा आणि आधुनिकीकरणाची दखल घेऊन त्यांना राष्ट्रपती पदक प्रदान केले.",
+    "summary": "केंद्रीय गृहमंत्री आणि सहकार मंत्री श्री अमित शहा यांनी पाटणा येथे बिहार पोलिसांना राष्ट्रपती पदक प्रदान केले. त्यांनी बिहार पोलिसांच्या ऐतिहासिक भूमिकेवर आणि योगदानावर प्रकाश टाकला, ज्याची सुरुवात १८६१ मध्ये झाली आणि ते हा सर्वोच्च सन्मान मिळवणारे देशातील २१ वे पोलीस दल बनले. त्यांनी २००५ पासून बिहारमधील गुन्हेगारी दरात झालेली लक्षणीय घट, ३१ मार्च २०२६ पर्यंत नक्षलवादाचे संपूर्ण उच्चाटन आणि सायबर गुन्हे व ड्रग्सच्या गैरवापरा विरुद्ध सुरू असलेल्या प्रयत्नांची नोंद घेतली.",
+    "points": [
+     "केंद्रीय गृहमंत्री श्री अमित शहा यांनी पाटणा येथे बिहार पोलिसांना राष्ट्रपती पदक प्रदान केले.",
+     "राष्ट्रपती पदक मिळवणारे बिहार पोलीस हे देशातील २१ वे पोलीस दल ठरले.",
+     "२००५ च्या तुलनेत बिहारमध्ये खुनाच्या घटनांमध्ये २५ टक्क्यांनी आणि खंडणीसाठी अपहरणाच्या घटनांमध्ये ७७ टक्क्यांनी घट झाली.",
+     "३१ मार्च २०२६ नुसार बिहार आणि उर्वरित भारत नक्षलवादापासून पूर्णपणे मुक्त झाला."
+    ],
+    "static_gk": "राष्ट्रपती पदक हा भारतातील लष्करी किंवा पोलीस युनिटला अनुकरणीय सेवेसाठी दिला जाणारे सर्वोच्च सन्मान आहे.",
+    "mcqs": [
+     {
+      "question": "केंद्रीय गृहमंत्री अमित शहा यांनी पाटणा येथे कोणत्या पोलीस दलास राष्ट्रपती पदक प्रदान केले?",
+      "options": [
+       "उत्तर प्रदेश पोलीस",
+       "बिहार पोलीस",
+       "मध्य प्रदेश पोलीस",
+       "दिल्ली पोलीस"
+      ],
+      "explanation": "केंद्रीय गृहमंत्री अमित शहा यांनी पाटणा येथे बिहार पोलिसांना राष्ट्रपती पदक प्रदान केले."
+     },
+     {
+      "question": "राष्ट्रपती पदक प्राप्त करणारे बिहार पोलीस हे देशातील कितवे पोलीस दल बनले आहे?",
+      "options": [
+       "११ वे",
+       "१५ वे",
+       "२१ वे",
+       "२५ वे"
+      ],
+      "explanation": "बिहार पोलीस हे राष्ट्रपती पदक मिळवणारे २१ वे पोलीस दल आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Home Affairs",
+    "short": "MHA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Bihar Police",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Intelligence Bureau",
+    "short": "IB",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Bihar",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Bihar Police was established in 1935",
+    "hi": "बिहार पुलिस की स्थापना: 1935"
+   },
+   {
+    "en": "Headquarters of Intelligence Bureau: New Delhi",
+    "bn": "গোয়েন্দা ব্যুরো-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "इंटेलिजेंस ब्यूरो का मुख्यालय: नई दिल्ली",
+    "mr": "इंटेलिजन्स ब्युरो चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Intelligence Bureau was established in 1887",
+    "bn": "গোয়েন্দা ব্যুরো প্রতিষ্ঠিত হয় 1887 সালে",
+    "hi": "इंटेलिजेंस ब्यूरो की स्थापना: 1887",
+    "mr": "इंटेलिजन्स ब्युरो ची स्थापना: 1887"
+   },
+   {
+    "en": "Capital of Bihar: Patna",
+    "bn": "বিহার-এর রাজধানী: পাটনা",
+    "hi": "बिहार की राजधानी: पटना",
+    "mr": "बिहार ची राजधानी: पटना"
+   }
+  ]
+ },
+ {
+  "id": "afdb32ac45c2",
+  "date": "2026-12-12",
+  "time": "2026-12-12T19:17+05:30",
+  "region": "rajasthan",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Railways",
+   "State PSC"
+  ],
+  "source_name": "PIB Jaipur",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348824",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "IIT Jodhpur to Launch Rishabh Centre for Clean Energy Research",
+    "one_liner": "Union Minister Nitin Gadkari will inaugurate the Rishabh Centre for Research and Innovation in Clean Energy at IIT Jodhpur.",
+    "summary": "IIT Jodhpur is set to inaugurate the Rishabh Centre for Research and Innovation in Clean Energy on 14 December 2026. Funded through a philanthropic commitment of Rs. 70 crore by Shri Narendra Goliya of Rishabh Instruments Limited via the Ivaan Foundation, the centre will focus on energy harvesting, storage materials, energy efficiency, alternative fuels, and smart grids to boost India's indigenous clean-energy ecosystem.",
+    "points": [
+     "Inauguration Date: 14 December 2026 by Union Minister Shri Nitin Gadkari.",
+     "Philanthropic Commitment: Rs. 70 crore by Shri Narendra Goliya through Ivaan Foundation.",
+     "Focus Verticals: Energy Harvesting, Energy Storage Materials, Energy Efficiency, Alternative Fuels, and Smart Grid.",
+     "Location: Indian Institute of Technology Jodhpur (IIT Jodhpur)."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Who will inaugurate the Rishabh Centre for Research and Innovation in Clean Energy at IIT Jodhpur?",
+      "options": [
+       "Narendra Modi",
+       "Nitin Gadkari",
+       "Dharmendra Pradhan",
+       "Piyush Goyal"
+      ],
+      "explanation": "Union Minister Shri Nitin Gadkari will formally inaugurate the centre on 14 December 2026."
+     },
+     {
+      "question": "What is the total philanthropic funding provided by Rishabh Instruments through Ivaan Foundation for the new centre?",
+      "options": [
+       "Rs. 50 crore",
+       "Rs. 70 crore",
+       "Rs. 100 crore",
+       "Rs. 150 crore"
+      ],
+      "explanation": "The centre was established through a philanthropic commitment of Rs. 70 crore by Shri Narendra Goliya."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইআইটি যোধপুর ক্লিন এনার্জি গবেষণার জন্য ঋষভ কেন্দ্র চালু করতে চলেছে",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী নীতিন গড়করী আইআইটি যোধপুরে ক্লিন এনার্জিতে গবেষণা ও উদ্ভাবনের জন্য ঋষভ কেন্দ্রটি উদ্বোধন করবেন।",
+    "summary": "আইআইটি যোধপুর (IIT Jodhpur) ১৪ ডিসেম্বর ২০২৬ তারিখে ক্লিন এনার্জিতে গবেষণা ও উদ্ভাবনের জন্য ঋষভ কেন্দ্র উদ্বোধন করতে চলেছে। ঋষভ ইনস্ট্রুমেন্টস লিমিটেডের (Rishabh Instruments Limited) শ্রী নরেন্দ্র গোলিয়া আইভান ফাউন্ডেশনের (Ivaan Foundation) মাধ্যমে ৭০ কোটি টাকার সমাজকল্যাণমূলক অনুদানের সাহায্যে কেন্দ্রটি তৈরি করেছেন। ভারতের নিজস্ব পরিচ্ছন্ন শক্তি পরিকাঠামোকে শক্তিশালী করার জন্য কেন্দ্রটি শক্তি আহরণ, সঞ্চয় উপকরণ, শক্তি দক্ষতা, বিকল্প জ্বালানি এবং স্মার্ট গ্রিডের ওপর গুরুত্ব দেবে।",
+    "points": [
+     "উদ্বোধনের তারিখ: ১৪ ডিসেম্বর ২০২৬, কেন্দ্রীয় মন্ত্রী শ্রী নীতিন গড়করী কর্তৃক উদ্বোধন।",
+     "সমাজকল্যাণমূলক অনুদান: আইভান ফাউন্ডেশনের মাধ্যমে শ্রী নরেন্দ্র গোলিয়া কর্তৃক ৭০ কোটি টাকা।",
+     "প্রধান ক্ষেত্রগুলি: শক্তি আহরণ, শক্তি সঞ্চয় উপকরণ, শক্তি দক্ষতা, বিকল্প জ্বালানি এবং স্মার্ট গ্রিড।",
+     "অবস্থান: ইন্ডিয়ান ইনস্টিটিউট অফ টেকনোলজি যোধপুর (IIT Jodhpur)।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "আইআইটি যোধপুরে ক্লিন এনার্জিতে গবেষণা ও উদ্ভাবনের জন্য ঋষভ কেন্দ্রটি কে উদ্বোধন করবেন?",
+      "options": [
+       "নরেন্দ্র মোদী",
+       "নীতিন গড়করী",
+       "ধর্মেন্দ্র প্রধান",
+       "পীযূষ গোয়েল"
+      ],
+      "explanation": "কেন্দ্রীয় মন্ত্রী শ্রী নীতিন গড়করী ১৪ ডিসেম্বর ২০২৬ তারিখে আনুষ্ঠানিকভাবে কেন্দ্রটি উদ্বোধন করবেন।"
+     },
+     {
+      "question": "নতুন কেন্দ্রের জন্য আইভান ফাউন্ডেশনের মাধ্যমে ঋষভ ইনস্ট্রুমেন্টস কত টাকা মোট সমাজকল্যাণমূলক অনুদান প্রদান করেছে?",
+      "options": [
+       "৫০ কোটি টাকা",
+       "৭০ কোটি টাকা",
+       "১০০ কোটি টাকা",
+       "১৫০ কোটি টাকা"
+      ],
+      "explanation": "শ্রী নরেন্দ্র গোলিয়া ৭০ কোটি টাকার সমাজকল্যাণমূলক অনুদানের মাধ্যমে কেন্দ্রটি স্থাপন করেছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आईआईटी जोधपुर स्वच्छ ऊर्जा अनुसंधान के लिए ऋषभ केंद्र शुरू करेगा",
+    "one_liner": "केंद्रीय मंत्री नितिन गडकरी आईआईटी जोधपुर में स्वच्छ ऊर्जा अनुसंधान और नवाचार के लिए ऋषभ केंद्र का उद्घाटन करेंगे।",
+    "summary": "आईआईटी जोधपुर (IIT Jodhpur) 14 दिसंबर 2026 को स्वच्छ ऊर्जा में अनुसंधान और नवाचार के लिए ऋषभ केंद्र का उद्घाटन करने के लिए तैयार है। इवान फाउंडेशन (Ivaan Foundation) के माध्यम से ऋषभ इंस्ट्रूमेंट्स लिमिटेड के श्री नरेंद्र गोलिया द्वारा 70 करोड़ रुपये की परोपकारी प्रतिबद्धता के माध्यम से वित्त पोषण किया गया, यह केंद्र भारत के स्वदेशी स्वच्छ-ऊर्जा पारिस्थितिकी तंत्र को बढ़ावा देने के लिए ऊर्जा संचयन, भंडारण सामग्री, ऊर्जा दक्षता, वैकल्पिक ईंधन और स्मार्ट ग्रिड पर ध्यान केंद्रित करेगा।",
+    "points": [
+     "उद्घाटन की तिथि: केंद्रीय मंत्री श्री नितिन गडकरी द्वारा 14 दिसंबर 2026।",
+     "परोपकारी प्रतिबद्धता: इवान फाउंडेशन (Ivaan Foundation) के माध्यम से श्री नरेंद्र गोलिया द्वारा 70 करोड़ रुपये।",
+     "फोकस वर्टिकल: ऊर्जा संचयन, ऊर्जा भंडारण सामग्री, ऊर्जा दक्षता, वैकल्पिक ईंधन और स्मार्ट ग्रिड।",
+     "स्थान: भारतीय प्रौद्योगिकी संस्थान जोधपुर (IIT Jodhpur)।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "आईआईटी जोधपुर में स्वच्छ ऊर्जा में अनुसंधान और नवाचार के लिए ऋषभ केंद्र का उद्घाटन कौन करेगा?",
+      "options": [
+       "नरेंद्र मोदी",
+       "नितिन गडकरी",
+       "धर्मेंद्र प्रधान",
+       "पीयूष गोयल"
+      ],
+      "explanation": "केंद्रीय मंत्री श्री नितिन गडकरी 14 दिसंबर 2026 को औपचारिक रूप से केंद्र का उद्घाटन करेंगे।"
+     },
+     {
+      "question": "नए केंद्र के लिए इवान फाउंडेशन के माध्यम से ऋषभ इंस्ट्रूमेंट्स द्वारा प्रदान की जाने वाली कुल परोपकारी फंडिंग कितनी है?",
+      "options": [
+       "50 करोड़ रुपये",
+       "70 करोड़ रुपये",
+       "100 करोड़ रुपये",
+       "150 करोड़ रुपये"
+      ],
+      "explanation": "यह केंद्र श्री नरेंद्र गोलिया द्वारा 70 करोड़ रुपये की परोपकारी प्रतिबद्धता के माध्यम से स्थापित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "IIT जोधपूर स्वच्छ ऊर्जा संशोधनासाठी ऋषभ केंद्र सुरू करणार",
+    "one_liner": "केंद्रीय मंत्री नितीन गडकरी IIT जोधपूर येथे ऋषभ सेंटर फॉर रिसर्च अँड इनोव्हेशन इन क्लिन एनर्जीचे उद्घाटन करतील.",
+    "summary": "IIT जोधपूर (Indian Institute of Technology Jodhpur) येथे १४ डिसेंबर २०२६ रोजी ऋषभ सेंटर फॉर रिसर्च अँड इनोव्हेशन इन क्लिन एनर्जीचे उद्घाटन होणार आहे. इव्हान फाउंडेशनच्या (Ivaan Foundation) माध्यमातून ऋषभ इन्स्ट्रुमेंट्स लिमिटेडचे (Rishabh Instruments Limited) श्री नरेंद्र गोलिया यांच्या ७० कोटी रुपयांच्या परोपकारी निधीतून हे केंद्र ऊर्जा साठवण (energy harvesting), साठवण साहित्य, ऊर्जा दक्षता, पर्यायी इंधन आणि स्मार्ट ग्रीडवर लक्ष केंद्रित करून भारताची स्वदेशी स्वच्छ ऊर्जा परिसंस्था बळकट करेल.",
+    "points": [
+     "उद्घाटनाची तारीख: १४ डिसेंबर २०२६ केंद्रीय मंत्री श्री नितीन गडकरी यांच्या हस्ते.",
+     "परोपकारी निधी: इव्हान फाउंडेशनमार्फत श्री नरेंद्र गोलिया यांच्याकडून ७० कोटी रुपये.",
+     "मुख्य क्षेत्रे: ऊर्जा साठवण, ऊर्जा साठवण साहित्य, ऊर्जा दक्षता, पर्यायी इंधन आणि स्मार्ट ग्रीड.",
+     "स्थान: भारतीय तंत्रज्ञान संस्थान जोधपूर (IIT Jodhpur)."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "IIT जोधपूर येथे ऋषभ सेंटर फॉर रिसर्च अँड इनोव्हेशन इन क्लिन एनर्जीचे उद्घाटन कोण करणार आहे?",
+      "options": [
+       "नरेंद्र मोदी",
+       "नितीन गडकरी",
+       "धर्मेंद्र प्रधान",
+       "पियुष गोयल"
+      ],
+      "explanation": "केंद्रीय मंत्री श्री नितीन गडकरी १४ डिसेंबर २०२६ रोजी या केंद्राचे औपचारिक उद्घाटन करणार आहेत."
+     },
+     {
+      "question": "नवीन केंद्रासाठी ऋषभ इन्स्ट्रुमेंट्सने इव्हान फाउंडेशनद्वारे किती परोपकारी निधी दिला आहे?",
+      "options": [
+       "५० कोटी रुपये",
+       "७० कोटी रुपये",
+       "१०० कोटी रुपये",
+       "१५० कोटी रुपये"
+      ],
+      "explanation": "श्री नरेंद्र गोलिया यांच्या ७० कोटी रुपयांच्या परोपकारी निधीतून या केंद्राची स्थापना करण्यात आली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Institute of Technology Jodhpur",
+    "short": "IIT Jodhpur",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Road Transport and Highways",
+    "short": "MoRTH",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Rishabh Instruments Limited",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ivaan Foundation",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "7807fdd514e4",
+  "date": "2026-12-12",
+  "time": "2026-12-12T19:17+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "IRDAI",
+  "source_url": "https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80%E0%A4%8F%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A5%8B+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+Press+Release+-+Order+in+the+matter+of+HDFC+Ergo+General+Insurance+Company+Limited.pdf/24ecec67-15de-abc4-3728-dacb7a1da728?version=1.0&t=1797079183909&download=true",
+  "answers": [
+   2,
+   3
+  ],
+  "langs": {
+   "en": {
+    "title": "IRDAI Imposes Penalty on HDFC Ergo General Insurance",
+    "one_liner": "IRDAI penalized HDFC Ergo General Insurance Company Limited Rs. 2 crore for overcharging premiums and disguised commissions.",
+    "summary": "The Insurance Regulatory and Development Authority of India passed an order on 11 December 2026 against HDFC Ergo General Insurance Company Limited. The insurer was penalized a total of Rs. 2 crore for charging premiums higher than filed rates by up to 70% on Sarv Suraksha Plan policies sold through HDFC Bank and for paying Rs. 44.76 crore as disguised commission under joint promotional charges.",
+    "points": [
+     "Total Penalty: Rs. 2 crore imposed under Section 102 and Section 102(b) of the Insurance Act, 1938.",
+     "Violation Details: Overcharged premiums by 70% for gold and personal loan customers and 20% for security loan customers.",
+     "Disguised Commission: Paid Rs. 44.76 crore to HDFC Bank as joint promotional charges in FY 2017-18 and FY 2018-19.",
+     "Directive: Insurer must review and refund excess premiums charged from FY 2017-18 onwards within six months."
+    ],
+    "static_gk": "The Insurance Regulatory and Development Authority of India (IRDAI) is headquartered in Hyderabad, Telangana.",
+    "mcqs": [
+     {
+      "question": "What is the total penalty imposed by IRDAI on HDFC Ergo General Insurance Company Limited?",
+      "options": [
+       "Rs. 50 lakh",
+       "Rs. 1 crore",
+       "Rs. 2 crore",
+       "Rs. 5 crore"
+      ],
+      "explanation": "IRDAI imposed a total penalty of Rs. 2 crore for multiple violations including overcharging premiums and paying disguised commissions."
+     },
+     {
+      "question": "Through which corporate agent was the Sarv Suraksha Plan sold by HDFC Ergo?",
+      "options": [
+       "ICICI Bank Limited",
+       "Axis Bank Limited",
+       "State Bank of India",
+       "HDFC Bank Limited"
+      ],
+      "explanation": "The Sarv Suraksha Plan was sold through its corporate agent, HDFC Bank Limited."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইআরডিএআই ایচডিএফসি এরগো জেনারেল ইন্স্যুরেন্সের ওপর জরিমানা আরোপ করেছে",
+    "one_liner": "আইআরডিএআই অতিরিক্ত প্রিমিয়াম আদায় এবং প্রচ্ছন্ন কমিশনের জন্য ایচডিএফসি এরগো জেনারেল ইন্স্যুরেন্স কোম্পানি লিমিটেডকে ২ কোটি টাকা জরিমানা করেছে।",
+    "summary": "ভারতের বীমা নিয়ন্ত্রক ও উন্নয়ন কর্তৃপক্ষ (IRDAI) ১১ ডিসেম্বর ২০২৬ তারিখে ایচডিএফসি এরগো জেনারেল ইন্স্যুরেন্স কোম্পানি লিমিটেডের বিরুদ্ধে একটি আদেশ জারি করেছে। ایচডিএফসি ব্যাঙ্কের (HDFC Bank) মাধ্যমে বিক্রি হওয়া সর্ব সুরক্ষা পরিকল্পনা নীতিগুলিতে নির্ধারিত হারের চেয়ে ৭০% পর্যন্ত বেশি প্রিমিয়াম চার্জ করার জন্য এবং যৌথ প্রচারমূলক খরচের অধীনে প্রচ্ছন্ন কমিশন হিসাবে ৪৪.৭৬ কোটি টাকা প্রদান করার জন্য বীমাকারীকে মোট ২ কোটি টাকা জরিমানা করা হয়েছে।",
+    "points": [
+     "মোট জরিমানা: ১৯৩৮ সালের বীমা আইনের ১০২ এবং ১০২(বি) ধারা অনুযায়ী ২ কোটি টাকা জরিমানা করা হয়েছে।",
+     "লঙ্ঘনের বিবরণ: সোনা এবং ব্যক্তিগত ঋণ গ্রাহকদের জন্য ৭০% এবং নিরাপত্তা ঋণ গ্রাহকদের জন্য ২০% বেশি প্রিমিয়াম নেওয়া হয়েছে।",
+     "প্রচ্ছন্ন কমিশন: ২০১৭-১৮ এবং ২০১৮-১৯ অর্থবছরে যৌথ প্রচারমূলক চার্জ হিসেবে ایচডিএফসি ব্যাঙ্ককে ৪৪.৭৬ কোটি টাকা দেওয়া হয়েছে।",
+     "নির্দেশনা: বীমাকারীকে ২০১৭-১৮ অর্থবছর থেকে অতিরিক্ত আদায় করা প্রিমিয়াম ছয় মাসের মধ্যে পর্যালোচনা করে ফেরত দিতে হবে।"
+    ],
+    "static_gk": "ইনস্যুরেন্স রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি অফ ইন্ডিয়ার (IRDAI) সদর দপ্তর তেলেঙ্গানার হায়দ্রাবাদে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "ایচডিএফসি এরগো জেনারেল ইন্স্যুরেন্স কোম্পানি লিমিটেডের ওপর আইআরডিএআই মোট কত জরিমানা আরোপ করেছে?",
+      "options": [
+       "৫০ লক্ষ টাকা",
+       "১ কোটি টাকা",
+       "২ কোটি টাকা",
+       "৫ কোটি টাকা"
+      ],
+      "explanation": "অতিরিক্ত প্রিমিয়াম আদায় এবং প্রচ্ছন্ন কমিশন প্রদানের মতো একাধিক নিয়ম লঙ্ঘনের জন্য আইআরডিএআই মোট ২ কোটি টাকা জরিমানা আরোপ করেছে।"
+     },
+     {
+      "question": "কোন কর্পোরেট এজেন্টের মাধ্যমে ایচডিএফসি এরগো সর্ব সুরক্ষা পরিকল্পনা বিক্রি করেছিল?",
+      "options": [
+       "আইসিআইসিআই ব্যাঙ্ক লিমিটেড",
+       "অ্যাক্সিস ব্যাঙ্ক লিমিটেড",
+       "স্টেট ব্যাঙ্ক অফ ইন্ডিয়া",
+       "ایচডিএফসি ব্যাঙ্ক লিমিটেড"
+      ],
+      "explanation": "সর্ব সুরক্ষা পরিকল্পনাটি তার কর্পোরেট এজেন্ট ایচডিএফসি ব্যাঙ্ক লিমিটেডের মাধ্যমে বিক্রি করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "इरडा (IRDAI) ने एचडीएफसी एर्गो जनरल इंश्योरेंस पर जुर्माना लगाया",
+    "one_liner": "इरडा (IRDAI) ने अत्यधिक प्रीमियम वसूलने और छिपे हुए कमीशन के लिए एचडीएफसी एर्गो जनरल इंश्योरेंस कंपनी लिमिटेड पर 2 करोड़ रुपये का जुर्माना लगाया।",
+    "summary": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) ने एचडीएफसी एर्गो जनरल इंश्योरेंस कंपनी लिमिटेड के खिलाफ 11 दिसंबर 2026 को एक आदेश पारित किया। एचडीएफसी बैंक के माध्यम से बेची जाने वाली सर्व सुरक्षा योजना पॉलिसियों पर 70% तक दायर दरों से अधिक प्रीमियम वसूलने और संयुक्त संवर्धन शुल्कों के तहत छिपे हुए कमीशन के रूप में 44.76 करोड़ रुपये का भुगतान करने के लिए बीमाकर्ता पर कुल 2 करोड़ रुपये का जुर्माना लगाया गया था।",
+    "points": [
+     "कुल जुर्माना: बीमा अधिनियम, 1938 की धारा 102 और धारा 102(बी) के तहत 2 करोड़ रुपये का जुर्माना लगाया गया।",
+     "उल्लंघन का विवरण: स्वर्ण और व्यक्तिगत ऋण ग्राहकों के लिए 70% और सुरक्षा ऋण ग्राहकों के लिए 20% अधिक प्रीमियम वसूला गया।",
+     "छिपा हुआ कमीशन: वित्त वर्ष 2017-18 और वित्त वर्ष 2018-19 में संयुक्त प्रचार शुल्कों के रूप में एचडीएफसी बैंक को 44.76 करोड़ रुपये का भुगतान किया गया।",
+     "निर्देश: बीमाकर्ता को वित्त वर्ष 2017-18 से छह महीने के भीतर वसूले गए अतिरिक्त प्रीमियम की समीक्षा करनी होगी और वापस करना होगा।"
+    ],
+    "static_gk": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) का मुख्यालय हैदराबाद, तेलंगाना में है।",
+    "mcqs": [
+     {
+      "question": "इरडा (IRDAI) द्वारा एचडीएफसी एर्गो जनरल इंश्योरेंस कंपनी लिमिटेड पर लगाया गया कुल जुर्माना कितना है?",
+      "options": [
+       "50 लाख रुपये",
+       "1 करोड़ रुपये",
+       "2 करोड़ रुपये",
+       "5 करोड़ रुपये"
+      ],
+      "explanation": "इरडा (IRDAI) ने अधिक प्रीमियम वसूलने और छिपे हुए कमीशन का भुगतान करने सहित कई उल्लंघनों के लिए कुल 2 करोड़ रुपये का जुर्माना लगाया।"
+     },
+     {
+      "question": "एचडीएफसी एर्गो द्वारा सर्व सुरक्षा योजना किस कॉर्पोरेट एजेंट के माध्यम से बेची गई थी?",
+      "options": [
+       "आईसीआईसीआई बैंक लिमिटेड",
+       "एक्सिस बैंक लिमिटेड",
+       "भारतीय स्टेट बैंक",
+       "एचडीएफसी बैंक लिमिटेड"
+      ],
+      "explanation": "सर्व सुरक्षा योजना इसके कॉर्पोरेट एजेंट, एचडीएफसी बैंक लिमिटेड के माध्यम से बेची गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "IRDAI ची एचडीएफसी एर्गो जनरल इन्शुरन्सवर दंडात्मक कारवाई",
+    "one_liner": "IRDAI ने जास्त प्रिमियम आकारल्याप्रकरणी आणि छुपे कमिशन दिल्याबद्दल एचडीएफसी एर्गो जनरल इन्शुरन्स कंपनी लिमिटेडला २ कोटी रुपयांचा दंड ठोெठावला.",
+    "summary": "विमा नियामक आणि विकास प्राधिकरणाने (IRDAI) ११ डिसेंबर २०२६ रोजी एचडीएफसी एर्गो जनरल इन्शुरन्स कंपनी लिमिटेडविरुद्ध आदेश पारित केला. एचडीएफसी बँकेद्वारे विकल्या गेलेल्या 'सर्व सुरक्षा योजना' पॉलिसींवर नोंदणीकृत दरांपेक्षा ७०% पर्यंत जास्त प्रिमियम आकारल्याबद्दल आणि संयुक्त प्रचारात्मक शुल्काअंतर्गत छुपे कमिशन म्हणून ४४.७६ कोटी रुपये दिल्याबद्दल या विमा कंपनीला एकूण २ कोटी रुपयांचा दंड ठोठावण्यात आला.",
+    "points": [
+     "एकूण दंड: विमा कायदा, १९३८ च्या कलम १०२ आणि कलम १०२(ब) अंतर्गत २ कोटी रुपयांचा दंड ठोठावण्यात आला.",
+     "उल्लङ्घनाचा तपशील: सुवर्ण आणि वैयक्तिक कर्ज ग्राहकांसाठी ७०% आणि सुरक्षा कर्ज ग्राहकांसाठी २०% जास्त प्रिमियम आकारला.",
+     "छुपे कमिशन: आर्थिक वर्ष २०१७-१८ आणि आर्थिक वर्ष २०१८-१९ मध्ये संयुक्त प्रचारात्मक शुल्क म्हणून एचडीएफसी बँकेला ४४.७६ कोटी रुपये दिले.",
+     "निर्देश: विमा कंपनीने आर्थिक वर्ष २०१७-१८ पासून आकारलेला जादा प्रिमियम सहा महिन्यांच्या आत तपासून परत करावा."
+    ],
+    "static_gk": "भारतीय विमा नियामक आणि विकास प्राधिकरणाचे (IRDAI) मुख्यालय हैदराबाद, तेलंगणा येथे आहे.",
+    "mcqs": [
+     {
+      "question": "IRDAI ने एचडीएफसी एर्गो जनरल इन्शुरन्स कंपनी लिमिटेडवर एकूण किती दंड ठोठावला आहे?",
+      "options": [
+       "५० लाख रुपये",
+       "१ कोटी रुपये",
+       "२ कोटी रुपये",
+       "५ कोटी रुपये"
+      ],
+      "explanation": "जास्त प्रिमियम आकारणे आणि छुपे कमिशन देणे यांसारख्या अनेक उल्लंघनांसाठी IRDAI ने एकूण २ कोटी रुपयांचा दंड ठोठावला."
+     },
+     {
+      "question": "एचडीएफसी एर्गोद्वारे 'सर्व सुरक्षा योजना' कोणत्या कॉर्पोरेट एजंटमार्फत विकली गेली?",
+      "options": [
+       "आयसीआयसीआय बँक लिमिटेड (ICICI Bank Limited)",
+       "अ‍ॅक्सिस बँक लिमिटेड (Axis Bank Limited)",
+       "स्टेट बँक ऑफ इंडिया (State Bank of India)",
+       "एचडीएफसी बँक लिमिटेड (HDFC Bank Limited)"
+      ],
+      "explanation": "सर्व सुरक्षा योजना तिच्या कॉर्पोरेट एजंट, एचडीएफसी बँक लिमिटेड मार्फत विकली गेली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Insurance Regulatory and Development Authority of India",
+    "short": "IRDAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "HDFC Ergo General Insurance Company Limited",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "HDFC Bank Limited",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Insurance Regulatory and Development Authority: Hyderabad",
+    "hi": "बीमा विनियामक और विकास प्राधिकरण का मुख्यालय: हैदराबाद",
+    "mr": "विमा नियामक आणि विकास प्राधिकरण चे मुख्यालय: हैदराबाद"
+   }
+  ]
+ },
+ {
+  "id": "502682f7b349",
+  "date": "2026-12-12",
+  "time": "2026-12-12T19:17+05:30",
+  "region": "tamil_nadu",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "WBCS"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348842",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Tamil Nadu Hosts First-Ever National Tribal Food Festival in Ooty",
+    "one_liner": "The first-ever National Tribal Food Festival began in Ooty, Tamil Nadu, featuring a tribal food repository portal and publications.",
+    "summary": "The Ministry of Tribal Affairs inaugurated the first-ever National Tribal Food Festival in Ooty, Nilgiris District, Tamil Nadu, on 12 December 2026. Organized in collaboration with the Tamil Nadu government and Tribal Research Centre, the event featured the launch of the MoTA National Tribal Cuisine Repository Portal, the 'Nilgiris Served' publication, and Toda community artisanal ghee.",
+    "points": [
+     "Venue: Ooty in the Nilgiris District of Tamil Nadu.",
+     "Dates: 12 and 13 December 2026.",
+     "Dignitary: Inaugurated by Union MoS for Tribal Affairs Shri Durgadas Uikey.",
+     "Key Launches: National Tribal Cuisine Repository Portal, 'Nilgiris Served' publication, and Toda Community Ghee."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Where was the first-ever National Tribal Food Festival held?",
+      "options": [
+       "Ranchi, Jharkhand",
+       "Ooty, Tamil Nadu",
+       "Guwahati, Assam",
+       "Bhopal, Madhya Pradesh"
+      ],
+      "explanation": "The festival was inaugurated in Ooty in the Nilgiris District of Tamil Nadu."
+     },
+     {
+      "question": "Which community's artisanal ghee was launched during the National Tribal Food Festival?",
+      "options": [
+       "Toda Community",
+       "Santhal Community",
+       "Gond Community",
+       "Bhil Community"
+      ],
+      "explanation": "Toda Community Ghee, made from milk of naturally grazing Toda buffaloes, was launched at the event."
+     }
+    ]
+   },
+   "bn": {
+    "title": "তামিলনাড়ু উদয়মন্ডলমে প্রথম জাতীয় উপজাতীয় খাদ্য উৎসব আয়োজন করেছে",
+    "one_liner": "তামিলনাড়ুর উদয়মন্ডলমে প্রথম জাতীয় উপজাতীয় খাদ্য উৎসব শুরু হয়েছে, যেখানে একটি উপজাতীয় খাদ্য সংগ্রহশালা পোর্টাল এবং প্রকাশনা উন্মোচন করা হয়েছে।",
+    "summary": "উপজাতীয় বিষয়ক মন্ত্রক ১২ ডিসেম্বর ২০২৬ তারিখে তামিলনাড়ুর নীলগিরি জেলার উদয়মন্ডলমে প্রথম জাতীয় উপজাতীয় খাদ্য উৎসবের উদ্বোধন করেছে। তামিলনাড়ু সরকার এবং উপজাতীয় গবেষণা কেন্দ্রের সহযোগিতায় আয়োজিত এই ইভেন্টে MoTA জাতীয় উপজাতীয় ক্যুইজিন রিপোজিটরি পোর্টাল, 'নীলগিরিজ সার্ভড' প্রকাশনা এবং তোদা সম্প্রদায়ের কারুশিল্পের ঘি লঞ্চ করা হয়েছে।",
+    "points": [
+     "ভেন্যু: তামিলনাড়ুর নীলগিরি জেলার উদয়মন্ডলম।",
+     "তারিখ: ১২ এবং ১৩ ডিসেম্বর ২০২৬।",
+     "বিশিষ্ট ব্যক্তি: উপজাতীয় বিষয়ক কেন্দ্রীয় প্রতিমন্ত্রী শ্রী দুর্গাদাস উইকে কর্তৃক উদ্বোধিত।",
+     "প্রধান সূচনা: জাতীয় উপজাতীয় ক্যুইজিন রিপোজিটরি পোর্টাল, 'নীলগিরিজ সার্ভড' প্রকাশনা এবং তোদা সম্প্রদায়ের ঘি।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "প্রথম জাতীয় উপজাতীয় খাদ্য উৎসব কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "রাঁচি, ঝাড়খণ্ড",
+       "উদয়মন্ডলম, তামিলনাড়ু",
+       "গুয়াহাটি, আসাম",
+       "ভোপাল, মধ্যপ্রদেশ"
+      ],
+      "explanation": "তামিলনাড়ুর নীলগিরি জেলার উদয়মন্ডলমে এই উৎসবের উদ্বোধন করা হয়।"
+     },
+     {
+      "question": "জাতীয় উপজাতীয় খাদ্য উৎসবের সময় কোন সম্প্রদায়ের কারুশিল্পের ঘি চালু করা হয়েছিল?",
+      "options": [
+       "তোদা সম্প্রদায়",
+       "সাঁওতাল সম্প্রদায়",
+       "গোন্ড সম্প্রদায়",
+       "ভীল সম্প্রদায়"
+      ],
+      "explanation": "প্রাকৃতিক উপায়ে চারণকারী তোদা মহিষের দুধ থেকে তৈরি তোদা সম্প্রদায়ের ঘি এই অনুষ্ঠানে চালু করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "तमिलनाडु के ऊटी में पहले राष्ट्रीय जनजातीय खाद्य महोत्सव की मेजबानी",
+    "one_liner": "तमिलनाडु के ऊटी में पहला राष्ट्रीय जनजातीय खाद्य महोत्सव शुरू हुआ, जिसमें एक जनजातीय खाद्य रिपॉजिटरी पोर्टल और प्रकाशन शामिल हैं।",
+    "summary": "जनजाति कार्य मंत्रालय (Ministry of Tribal Affairs) ने 12 दिसंबर 2026 को तमिलनाडु के नीलगिरी जिले के ऊटी में पहले राष्ट्रीय जनजातीय खाद्य महोत्सव का उद्घाटन किया। तमिलनाडु सरकार और जनजातीय अनुसंधान केंद्र के सहयोग से आयोजित, इस कार्यक्रम में MoTA राष्ट्रीय जनजातीय व्यंजन रिपॉजिटरी पोर्टल, 'नीलगिरी सर्व्ड' प्रकाशन और Toda समुदाय के पारंपरिक घी का शुभारंभ किया गया।",
+    "points": [
+     "स्थान: तमिलनाडु के नीलगिरी जिले में ऊटी।",
+     "तारीखें: 12 और 13 दिसंबर 2026।",
+     "गणमान्य व्यक्ति: जनजाति मामलों के केंद्रीय राज्य मंत्री श्री दुर्गादास उइके द्वारा उद्घाटन किया गया।",
+     "प्रमुख लॉन्च: राष्ट्रीय जनजातीय व्यंजन रिपॉजिटरी पोर्टल, 'नीलगिरी सर्व्ड' प्रकाशन और Toda समुदाय का घी।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "पहला राष्ट्रीय जनजातीय खाद्य महोत्सव कहाँ आयोजित किया गया था?",
+      "options": [
+       "रांची, झारखंड",
+       "ऊटी, तमिलनाडु",
+       "गुवाहाटी, असम",
+       "भोपाल, मध्य प्रदेश"
+      ],
+      "explanation": "इस महोत्सव का उद्घाटन तमिलनाडु के नीलगिरी जिले के ऊटी में किया गया था।"
+     },
+     {
+      "question": "राष्ट्रीय जनजातीय खाद्य महोत्सव के दौरान किस समुदाय का पारंपरिक घी लॉन्च किया गया था?",
+      "options": [
+       "Toda समुदाय",
+       "संथाल समुदाय",
+       "गोंड समुदाय",
+       "भील समुदाय"
+      ],
+      "explanation": "स्वाभाविक रूप से चरने वाली Toda भैंसों के दूध से बने Toda समुदाय के घी को इस कार्यक्रम में लॉन्च किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "तमिळनाडूमध्ये उटी येथे पहिल्यांदाच राष्ट्रीय आदिवासी अन्न महोत्सवाचे आयोजन",
+    "one_liner": "तमिळनाडूतील उटी येथे पहिल्यांदाच राष्ट्रीय आदिवासी अन्न महोत्सवास सुरुवात झाली, ज्यामध्ये आदिवासी अन्न भांडार पोर्टल आणि प्रकाशनांचे अनावरण करण्यात आले.",
+    "summary": "आदिवासी व्यवहार मंत्रालयाने १२ डिसेंबर २०२६ रोजी तमिळनाडूच्या निलगिरी जिल्ह्यातील उटी येथे पहिल्यांदाच राष्ट्रीय आदिवासी अन्न महोत्सवाचे उद्घाटन केले. तमिळनाडू सरकार आणि आदिवासी संशोधन केंद्र यांच्या सहकार्याने आयोजित या कार्यक्रमात MoTA राष्ट्रीय आदिवासी खाद्य भांडार पोर्टल, 'निलगिरी सर्व्हड' प्रकाशन आणि तोडा समुदायाच्या हस्तनिर्मित तुपाचे लोकार्पण करण्यात आले.",
+    "points": [
+     "स्थळ: तमिळनाडूच्या निलगिरी जिल्ह्यातील उटी.",
+     "तारीख: १२ आणि १३ डिसेंबर २०२६.",
+     "प्रमुख पाहुणे: आदिवासी व्यवहार मंत्रालयाचे केंद्रीय राज्यमंत्री श्री. दुर्गादास उईके यांच्या हस्ते उद्घाटन.",
+     "प्रमुख लाँच: राष्ट्रीय आदिवासी खाद्य भांडार पोर्टल, 'निलगिरी सर्व्हड' प्रकाशन आणि तोडा समुदायाचे तूप."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "पहिला राष्ट्रीय आदिवासी अन्न महोत्सव कुठे आयोजित करण्यात आला होता?",
+      "options": [
+       "रांची, झारखंड",
+       "उटी, तमिळनाडू",
+       "गुवाहाटी, आसाम",
+       "भोपाळ, मध्य प्रदेश"
+      ],
+      "explanation": "तमिळनाडूच्या निलगिरी जिल्ह्यातील उटी येथे महोत्सवाचे उद्घाटन झाले."
+     },
+     {
+      "question": "राष्ट्रीय आदिवासी अन्न महोत्सवादरम्यान कोणत्या समुदायाच्या हस्तनिर्मित तुपाचे अनावरण करण्यात आले?",
+      "options": [
+       "तोडा समुदाय",
+       "संथळ समुदाय",
+       "गोंड समुदाय",
+       "भिल्ल समुदाय"
+      ],
+      "explanation": "कार्यक्रमात नैसर्गिकरीत्या चरणाऱ्या तोडा म्हशींच्या दुधापासून तयार केलेले तोडा समुदायाचे तूप लाँच करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Tribal Affairs",
+    "short": "MoTA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Tribal Cooperative Marketing Development Federation of India",
+    "short": "TRIFED",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Tamil Nadu",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Tamil Nadu: Chennai",
+    "bn": "তামিলনাড়ু-এর রাজধানী: চেন্নাই",
+    "hi": "तमिल नाडु की राजधानी: चेन्नई",
+    "mr": "तमिळनाडू ची राजधानी: चेन्नई"
+   }
+  ]
+ },
+ {
+  "id": "8051f7c56c9a",
+  "date": "2026-12-12",
+  "time": "2026-12-12T19:17+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "WBCS",
+   "TPSC",
+   "MPSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348833",
+  "answers": [
+   3,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "President Assents Legislative Package for Delimitation and Women Reservation",
+    "one_liner": "The President assented to a three-Act legislative package providing immediate one-third reservation for women and fresh constituency delimitation.",
+    "summary": "The President of India gave assent to three historical enactments: the Constitution (One Hundred and Seventh Amendment) Act, 2026, the Delimitation (Second) Act, 2026, and the Union Territories Laws (Amendment) Second Act, 2026. Passed by Parliament in December 2026, the legislative package provides immediate effect to one-third reservation for women in the Lok Sabha and State Legislative Assemblies by increasing seats by fifty percent over existing numbers.",
+    "points": [
+     "Enactments: Constitution (107th Amendment) Act, 2026, Delimitation (Second) Act, 2026, and UT Laws (Amendment) Second Act, 2026.",
+     "Presidential Assent Date: 12 December 2026.",
+     "Seat Increase: Uniform increase of fifty percent over existing seats to accommodate women reservation immediately.",
+     "Validity: New seat allocation and boundaries remain unchanged until the year 2051."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "When did the President give assent to the three-Act legislative package on delimitation and women's reservation?",
+      "options": [
+       "30 November 2026",
+       "1 December 2026",
+       "3 December 2026",
+       "12 December 2026"
+      ],
+      "explanation": "The President gave assent to all three Bills on 12 December 2026."
+     },
+     {
+      "question": "By what percentage are the seats in the Lok Sabha and Legislative Assemblies increased under the new Acts to accommodate women's reservation?",
+      "options": [
+       "Twenty-five percent",
+       "Thirty-three percent",
+       "Fifty percent",
+       "Seventy-five percent"
+      ],
+      "explanation": "The Acts provide for a uniform increase of fifty per cent in seats over and above existing numbers."
+     }
+    ]
+   },
+   "bn": {
+    "title": "রাষ্ট্রপতি সীমানা পুনর্নির্ধারণ এবং নারী সংরক্ষণের জন্য আইনগত প্যাকেজে সম্মতি দিয়েছেন",
+    "one_liner": "রাষ্ট্রপতি একটি তিন-আইনের প্যাকেজে সম্মতি দিয়েছেন যা মহিলাদের জন্য অবিলম্বে এক-তৃতীয়াংশ সংরক্ষণ এবং নতুন নির্বাচনী এলাকা সীমানা পুনর্নির্ধারণের ব্যবস্থা করে।",
+    "summary": "ভারতের রাষ্ট্রপতি তিনটি ঐতিহাসিক আইন প্রণয়নে সম্মতি দিয়েছেন: সংবিধান (একশ সাতম সংশোধন) আইন, ২০২৬, সীমানা পুনর্নির্ধারণ (দ্বিতীয়) আইন, ২০২৬ এবং কেন্দ্রশাসিত অঞ্চল আইন (সংশোধন) দ্বিতীয় আইন, ২০২৬। ২০২৬ সালের ডিসেম্বরে সংসদ কর্তৃক পাস হওয়া এই আইনগত প্যাকেজটি বিদ্যমান সংখ্যার ওপর আসন পঞ্চাশ শতাংশ বৃদ্ধি করে লোকসভা এবং রাজ্য বিধানসভাগুলিতে মহিলাদের জন্য এক-তৃতীয়াংশ সংরক্ষণ অবিলম্বে কার্যকর করে।",
+    "points": [
+     "আইন প্রণয়ন: সংবিধান (১০৭তম সংশোধনী) আইন, ২০২৬, সীমানা পুনর্নির্ধারণ (দ্বিতীয়) আইন, ২০২৬ এবং কেন্দ্রশাসিত অঞ্চল আইন (সংশোধন) দ্বিতীয় আইন, ২০২৬।",
+     "রাষ্ট্রপতির সম্মতির তারিখ: ১২ ডিসেম্বর ২০২৬।",
+     "আসন বৃদ্ধি: মহিলা সংরক্ষণের তাৎক্ষণিক ব্যবস্থা করার জন্য বিদ্যমান আসনের ওপর পঞ্চাশ শতাংশ সুষম বৃদ্ধি।",
+     "বৈধতা: ২০৫১ সাল পর্যন্ত নতুন আসন বরাদ্দ এবং সীমানা অপরিবর্তিত থাকবে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "সীমানা পুনর্নির্ধারণ এবং নারী সংরক্ষণ সংক্রান্ত তিন-আইনের প্যাকেজে রাষ্ট্রপতি কবে সম্মতি দেন?",
+      "options": [
+       "৩০ নভেম্বর ২০২৬",
+       "১ ডিসেম্বর ২০২৬",
+       "৩ ডিসেম্বর ২০২৬",
+       "১২ ডিসেম্বর ২০২৬"
+      ],
+      "explanation": "রাষ্ট্রপতি ১২ ডিসেম্বর ২০২৬ তারিখে তিনটি বিলেই সম্মতি দেন।"
+     },
+     {
+      "question": "মহিলাদের সংরক্ষণ দেওয়ার জন্য নতুন আইনগুলির অধীনে লোকসভা এবং বিধানসভার আসনগুলি কত শতাংশ বৃদ্ধি করা হয়েছে?",
+      "options": [
+       "পঁচিশ শতাংশ",
+       "তেত্রিশ শতাংশ",
+       "পঞ্চাশ শতাংশ",
+       "পঁচাত্তর শতাংশ"
+      ],
+      "explanation": "আইনগুলিতে বিদ্যমান সংখ্যার ওপর আসনে পঞ্চাশ শতাংশ সুষম বৃদ্ধির বিধান রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "राष्ट्रपति ने परिसीमन और महिला आरक्षण के लिए विधायी पैकेज को दी मंजूरी",
+    "one_liner": "राष्ट्रपति ने महिलाओं के लिए तत्काल एक तिहाई आरक्षण और नए निर्वाचन क्षेत्र परिसीमन प्रदान करने वाले तीन-अधिनियम विधायी पैकेज को मंजूरी दी।",
+    "summary": "भारत के राष्ट्रपति ने तीन ऐतिहासिक अधिनियमों को अपनी सहमति दी: संविधान (एक सौ सातवां संशोधन) अधिनियम, 2026, परिसीमन (दूसरा) अधिनियम, 2026, और केंद्र शासित प्रदेश विधि (संशोधन) दूसरा अधिनियम, 2026। दिसंबर 2026 में संसद द्वारा पारित, विधायी पैकेज मौजूदा संख्या की तुलना में सीटों में पचास प्रतिशत की वृद्धि करके लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए एक तिहाई आरक्षण को तत्काल प्रभाव प्रदान करता है।",
+    "points": [
+     "अधिनियम: संविधान (107वां संशोधन) अधिनियम, 2026, परिसीमन (दूसरा) अधिनियम, 2026, और UT विधि (संशोधन) दूसरा अधिनियम, 2026।",
+     "राष्ट्रपति की सहमति की तिथि: 12 दिसंबर 2026।",
+     "सीटों में वृद्धि: महिला आरक्षण को तुरंत समायोजित करने के लिए मौजूदा सीटों पर पचास प्रतिशत की एक समान वृद्धि।",
+     "वैधता: नई सीट का आवंटन और सीमाएं वर्ष 2051 तक अपरिवर्तित रहेंगी।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "राष्ट्रपति ने परिसीमन और महिला आरक्षण पर तीन-अधिनियम विधायी पैकेज को कब अपनी मंजूरी दी?",
+      "options": [
+       "30 नवंबर 2026",
+       "1 दिसंबर 2026",
+       "3 दिसंबर 2026",
+       "12 दिसंबर 2026"
+      ],
+      "explanation": "राष्ट्रपति ने 12 दिसंबर 2026 को सभी तीन विधेयकों को अपनी मंजूरी दे दी।"
+     },
+     {
+      "question": "महिला आरक्षण को समायोजित करने के लिए नए अधिनियमों के तहत लोकसभा और विधानसभाओं में सीटें कितने प्रतिशत बढ़ाई गई हैं?",
+      "options": [
+       "पच्चीस प्रतिशत",
+       "तैंतीस प्रतिशत",
+       "पचास प्रतिशत",
+       "पचहत्तर प्रतिशत"
+      ],
+      "explanation": "अधिनियम मौजूदा संख्याओं से अधिक सीटों में पचास प्रतिशत की एक समान वृद्धि का प्रावधान करते हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "राष्ट्रपतींकडून सिमांकन आणि महिला आरक्षणासाठीच्या कायदेविषयक पॅकेजला मंजुरी",
+    "one_liner": "राष्ट्रपतींनी महिलांसाठी तात्काळ एक-तीर्थांश आरक्षण आणि नवीन मतदारसंघ सिमांकन देणाऱ्या तीन-कायद्यांच्या पॅकेजला मंजुरी दिली.",
+    "summary": "भारताच्या राष्ट्रपतींनी तीन ऐतिहासिक अधिनियमांना मंजुरी दिली: संविधान (एक शेत सातवा संशोधन) अधिनियम, २०२६, सिमांकन (दुसरा) अधिनियम, २०२६ आणि केंद्रशासित प्रदेश कायदे (सुधारणा) दुसरा अधिनियम, २०२६. डिसेंबर २०२६ मध्ये संसदेने मंजूर केलेल्या या कायदेविषयक पॅकेजमुळे विद्यमान संख्येवर पन्नास टक्क्यांनी जागा वाढवून लोकसभा आणि राज्य विधानसभांमध्ये महिलांसाठी तात्काळ एक-तीर्थांश (एक-तृतीयांश) आरक्षण लागू होते.",
+    "points": [
+     "अधिनियम: संविधान (१०७ वी घटनादुरुस्ती) अधिनियम, २०२६, सिमांकन (दुसरा) अधिनियम, २०२६ आणि युटी कायदे (सुधारणा) दुसरा अधिनियम, २०२६.",
+     "राष्ट्रपतींच्या मंजुरीची तारीख: १२ डिसेंबर २०२६.",
+     "जागांमध्ये वाढ: महिला आरक्षण तात्काळ सामावून घेण्यासाठी विद्यमान जागांवर पन्नास टक्क्यांची एकसमान वाढ.",
+     "वैधता: वर्ष २०५१ पर्यंत नवीन जागांचे वाटप आणि सीमा अपरिवर्तित राहतील."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "राष्ट्रपतींनी सिमांकन आणि महिला आरक्षणावरील तीन-कायद्यांच्या पॅकेजला कधी मंजुरी दिली?",
+      "options": [
+       "३० नोव्हेंबर २०२६",
+       "१ डिसेंबर २०२६",
+       "३ डिसेंबर २०२६",
+       "१२ डिसेंबर २०२६"
+      ],
+      "explanation": "राष्ट्रपतींनी १२ डिसेंबर २०२६ रोजी तिन्ही विधेयकांना मंजुरी दिली."
+     },
+     {
+      "question": "नवीन कायद्यांतर्गत महिला आरक्षण सामावून घेण्यासाठी लोकसभा आणि विधानसभांमधील जागांमध्ये किती टक्क्यांनी वाढ करण्यात आली आहे?",
+      "options": [
+       "पंचवीस टक्के",
+       "तेहेतीस टक्के",
+       "पन्नास टक्के",
+       "पंच्याहत्तर टक्के"
+      ],
+      "explanation": "अधिनियमांमध्ये विद्यमान संख्येच्या वर आणि पलीकडे जागांमध्ये पन्नास टक्क्यांची एकसमान वाढ करण्याची तरतूद आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Parliament of India",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Supreme Court of India",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Lok Sabha",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 10,
+  "gk": [
+   {
+    "en": "Parliament of India was established in 1951",
+    "bn": "ভারতীয় সংসদ প্রতিষ্ঠিত হয় 1951 সালে",
+    "hi": "भारतीय संसद की स्थापना: 1951",
+    "mr": "भारतीय संसद ची स्थापना: 1951"
+   },
+   {
+    "en": "Headquarters of Supreme Court of India: New Delhi",
+    "bn": "ভারতের সর্বোচ্চ আদালত-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारत का उच्चतम न्यायालय का मुख्यालय: नई दिल्ली",
+    "mr": "भारताचे सर्वोच्च न्यायालय चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Supreme Court of India was established in 1950",
+    "bn": "ভারতের সর্বোচ্চ আদালত প্রতিষ্ঠিত হয় 1950 সালে",
+    "hi": "भारत का उच्चतम न्यायालय की स्थापना: 1950",
+    "mr": "भारताचे सर्वोच्च न्यायालय ची स्थापना: 1950"
+   }
+  ]
+ },
+ {
+  "id": "0abb09d68a03",
+  "date": "2026-12-12",
+  "time": "2026-12-12T19:17+05:30",
+  "region": "national",
+  "category": "reports_indices",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348836",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Union Minister Shri J.P. Nadda Celebrates 50 Crore Poverty Reduction",
+    "one_liner": "Union Minister Shri J.P. Nadda led a celebration marking nearly 50 crore citizens being lifted out of poverty as per the World Bank report.",
+    "summary": "Union Minister Shri J.P. Nadda celebrated India's milestone of lifting nearly 50 crore citizens out of poverty, highlighted in the World Bank's October 2026 Poverty and Equity Brief. Speaking in New Delhi, he emphasized the role of structural reforms, affordable fertilizers, and direct benefit transfers in insulating farmers and driving rural prosperity over the past 12 years.",
+    "points": [
+     "Nearly 50 crore (49.6 crore) citizens lifted out of poverty over 12 years, according to the World Bank October 2026 report.",
+     "Event led by Union Minister Shri J.P. Nadda in New Delhi.",
+     "Annual fertilizer subsidy stands at ₹2 to ₹3 lakh crore supporting nearly 9 crore farmers.",
+     "Urea price maintained at ₹266.50 per 45 kg bag and DAP at ₹1,350 per 50 kg bag."
+    ],
+    "static_gk": "World Bank Headquarters is located in Washington, D.C., United States.",
+    "mcqs": [
+     {
+      "question": "According to the World Bank October 2026 Poverty and Equity Brief, approximately how many Indian citizens were lifted out of poverty?",
+      "options": [
+       "Nearly 30 crore",
+       "Nearly 40 crore",
+       "Nearly 50 crore",
+       "Nearly 60 crore"
+      ],
+      "explanation": "The World Bank October 2026 Poverty and Equity Brief for India highlighted that nearly 50 crore citizens have been lifted out of poverty."
+     },
+     {
+      "question": "What is the subsidized price of Urea per 45 kg bag mentioned by the Department of Fertilizers?",
+      "options": [
+       "₹266.50",
+       "₹350.00",
+       "₹1,350.00",
+       "₹500.00"
+      ],
+      "explanation": "The Department of Fertilizers maintains Urea at ₹266.50 per 45 kg bag."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কেন্দ্রীয় মন্ত্রী শ্রী জে.পি. নাড্ডা ৫০ কোটি মানুষের দারিদ্র্য দূরীকরণ উদযাপন করেছেন",
+    "one_liner": "বিশ্বব্যাংকের প্রতিবেদন অনুযায়ী প্রায় ৫০ কোটি নাগরিককে দারিদ্র্যসীমার উপরে তুলে আনার মাইলফলক উদযাপনে নেতৃত্ব দিয়েছেন কেন্দ্রীয় মন্ত্রী শ্রী জে.পি. নাড্ডা।",
+    "summary": "বিশ্বব্যাংকের অক্টোবর ২০২৬ সালের দারিদ্র্য ও সমতা সংক্রান্ত সংকলন (Poverty and Equity Brief)-এ প্রকাশিত প্রায় ৫০ কোটি নাগরিককে দারিদ্র্যসীমার উপরে তুলে আনার ভারতের এই সাফল্য উদযাপন করেছেন কেন্দ্রীয় মন্ত্রী শ্রী জে.পি. নাড্ডা। নতুন দিল্লিতে বক্তব্য রাখতে গিয়ে তিনি গত ১২ বছরে কৃষকদের সুরক্ষিত রাখতে এবং গ্রামীণ সমৃদ্ধি ঘটাতে কাঠামোগত সংস্কার, সাশ্রয়ী মূল্যের সার এবং সরাসরি সুবিধা হস্তান্তরের (Direct Benefit Transfer) ভূমিকার উপর জোর দেন।",
+    "points": [
+     "বিশ্বব্যাংকের অক্টোবর ২০২৬ সালের প্রতিবেদন অনুযায়ী গত ১২ বছরে প্রায় ৫০ কোটি (৪৯.৬ কোটি) নাগরিককে দারিদ্র্যসীমার উপরে তুলে আনা হয়েছে।",
+     "নয়া দিল্লিতে কেন্দ্রীয় মন্ত্রী শ্রী জে.পি. নাড্ডার নেতৃত্বে এই অনুষ্ঠানটি পরিচালিত হয়।",
+     "প্রায় ৯ কোটি কৃষককে সহায়তা করতে বার্ষিক সার ভর্তুকির পরিমাণ ২ থেকে ৩ লক্ষ কোটি টাকা।",
+     "ইউরিয়ার দাম প্রতি ৪৫ কেজির বস্তায় ২৬৬.৫০ টাকা এবং ডিএপি (DAP)-এর দাম প্রতি ৫০ কেজির বস্তায় ১,৩৫০ টাকা রাখা হয়েছে।"
+    ],
+    "static_gk": "বিশ্বব্যাঙ্কের (World Bank) সদর দফতর মার্কিন যুক্তরাষ্ট্রের ওয়াশিংটন ডি.সি.-তে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "বিশ্বব্যাংকের অক্টোবর ২০২৬ সালের দারিদ্র্য ও সমতা সংক্রান্ত সংকলন (Poverty and Equity Brief) অনুযায়ী, প্রায় কতজন ভারতীয় নাগরিককে দারিদ্র্যসীমার উপরে তুলে আনা হয়েছে?",
+      "options": [
+       "প্রায় ৩০ কোটি",
+       "প্রায় ৪০ কোটি",
+       "প্রায় ৫০ কোটি",
+       "প্রায় ৬০ কোটি"
+      ],
+      "explanation": "ভারতের জন্য বিশ্বব্যাংকের অক্টোবর ২০২৬ সালের দারিদ্র্য ও সমতা সংক্রান্ত সংকলন (Poverty and Equity Brief)-এ তুলে ধরা হয়েছে যে প্রায় ৫০ কোটি নাগরিককে দারিদ্র্যসীমার উপরে নিয়ে আসা হয়েছে।"
+     },
+     {
+      "question": "সার বিভাগ (Department of Fertilizers) কর্তৃক উল্লেখিত প্রতি ৪৫ কেজি ইউরিয়া বস্তার ভর্তুকিযুক্ত মূল্য কত?",
+      "options": [
+       "২৬৬.৫০ টাকা",
+       "৩৫০.০০ টাকা",
+       "১,৩৫০.০০ টাকা",
+       "৫০০.০০ টাকা"
+      ],
+      "explanation": "সার বিভাগ (Department of Fertilizers) প্রতি ৪৫ কেজি ইউরিয়ার বস্তার দাম ২৬৬.৫০ টাকা বজায় রেখেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय मंत्री श्री जे.पी. नड्डा ने 50 करोड़ लोगों के गरीबी से बाहर निकलने का जश्न मनाया",
+    "one_liner": "विश्व बैंक की रिपोर्ट के अनुसार लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकाले जाने के अवसर पर केंद्रीय मंत्री श्री जे.पी. नड्डा ने एक उत्सव का नेतृत्व किया।",
+    "summary": "केंद्रीय मंत्री श्री जे.पी. नड्डा ने विश्व बैंक (World Bank) की अक्टूबर 2026 की गरीबी और इक्विटी संक्षिप्त रिपोर्ट (Poverty and Equity Brief) में उजागर किए गए भारत के उस महत्वपूर्ण मील के पत्थर का जश्न मनाया जिसमें लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकाला गया है। नई दिल्ली में बोलते हुए, उन्होंने पिछले 12 वर्षों में किसानों को सुरक्षित रखने और ग्रामीण समृद्धि को बढ़ावा देने में संरचनात्मक सुधारों, सस्ती खादों और प्रत्यक्ष लाभ हस्तांतरण (DBT) की भूमिका पर जोर दिया।",
+    "points": [
+     "विश्व बैंक की अक्टूबर 2026 की रिपोर्ट के अनुसार 12 वर्षों में लगभग 50 करोड़ (49.6 करोड़) नागरिकों को गरीबी से बाहर निकाला गया।",
+     "नई दिल्ली में केंद्रीय मंत्री श्री जे.पी. नड्डा द्वारा इस कार्यक्रम का नेतृत्व किया गया।",
+     "लगभग 9 करोड़ किसानों का समर्थन करते हुए वार्षिक उर्वरक सब्सिडी ₹2 से ₹3 लाख करोड़ है।",
+     "यूरिया का मूल्य ₹266.50 प्रति 45 किलोग्राम बोरी और डीएपी (DAP) ₹1,350 प्रति 50 किलोग्राम बोरी पर बनाए रखा गया।"
+    ],
+    "static_gk": "विश्व बैंक (World Bank) का मुख्यालय संयुक्त राज्य अमेरिका के वाशिंगटन, डी.सी. (Washington, D.C.) में स्थित है।",
+    "mcqs": [
+     {
+      "question": "विश्व बैंक की अक्टूबर 2026 की गरीबी और इक्विटी संक्षिप्त रिपोर्ट के अनुसार, लगभग कितने भारतीय नागरिकों को गरीबी से बाहर निकाला गया?",
+      "options": [
+       "लगभग 30 करोड़",
+       "लगभग 40 करोड़",
+       "लगभग 50 करोड़",
+       "लगभग 60 करोड़"
+      ],
+      "explanation": "भारत के लिए विश्व बैंक की अक्टूबर 2026 की गरीबी और इक्विटी संक्षिप्त रिपोर्ट में यह बात सामने आई कि लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकाला गया है।"
+     },
+     {
+      "question": "उर्वरक विभाग द्वारा उल्लिखित 45 किलोग्राम की प्रति बोरी यूरिया का रियायती मूल्य क्या है?",
+      "options": [
+       "₹266.50",
+       "₹350.00",
+       "₹1,350.00",
+       "₹500.00"
+      ],
+      "explanation": "उर्वरक विभाग यूरिया को ₹266.50 प्रति 45 किलोग्राम बोरी के हिसाब से बनाए रखता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्रीय मंत्री श्री जे.पी. नड्डा यांनी ५० कोटी लोकांच्या दारिद्र्य निर्मूलनाचा उत्सव साजरा केला",
+    "one_liner": "वर्ल्ड बँकेच्या अहवालानुसार जवळपास ५० कोटी नागरिकांना दारिद्र्यातून बाहेर काढल्याबद्दल केंद्रीय मंत्री श्री जे.पी. नड्डा यांनी उत्सव साजरा केला.",
+    "summary": "केंद्रीय मंत्री श्री जे.पी. नड्डा यांनी भारताच्या जवळपास ५० कोटी नागरिकांना दारिद्र्यातून बाहेर काढण्याच्या टप्प्याचा उत्सव साजरा केला, ज्याचा उल्लेख वर्ल्ड बँक (World Bank) च्या ऑक्टोबर २०२६ च्या पाव्हर्टरी अँड इक्विटी ब्रीफ (Poverty and Equity Brief) मध्ये करण्यात आला आहे. नवी दिल्ली येथे बोलताना त्यांनी मागील १२ वर्षांत शेतकऱ्यांना संरक्षण देण्यात आणि ग्रामीण समृद्धी चालना देण्यात स्ट्रक्चरल रिफॉर्म्स (structural reforms), परवडणारी खते आणि डायरेक्ट बेनिफिट ट्रान्सफर (Direct Benefit Transfers) यांच्या भूमिकेवर भर दिला.",
+    "points": [
+     "वर्ल्ड बँकेच्या ऑक्टोबर २०२६ च्या अहवालानुसार, १२ वर्षांत जवळपास ५० कोटी (४९.६ कोटी) नागरिकांना दारिद्र्यातून बाहेर काढण्यात आले.",
+     "नवी दिल्ली येथे केंद्रीय मंत्री श्री जे.पी. नड्डा यांच्या नेतृत्वाखाली कार्यक्रम पार पडला.",
+     "वार्षिक खत अनुदान २ ते ३ लाख कोटी रुपयांवर असून यामुळे जवळपास ९ कोटी शेतकऱ्यांना आधार मिळत आहे.",
+     "युरियाची किंमत ४५ किलोच्या गोणीसाठी २६६.५० रुपये आणि डीएपीची (DAP) किंमत ५० किलोच्या गोणीसाठी १,३५० रुपये राखण्यात आली आहे."
+    ],
+    "static_gk": "वर्ल्ड बँकचे (World Bank) मुख्यालय युनायटेड स्टेट्समधील वॉशिंग्टन, डी.सी. येथे आहे.",
+    "mcqs": [
+     {
+      "question": "वर्ल्ड बँकेच्या ऑक्टोबर २०२६ च्या पाव्हर्टरी अँड इक्विटी ब्रीफ (Poverty and Equity Brief) नुसार, अंदाजे किती भारतीय नागरिकांना दारिद्र्यातून बाहेर काढण्यात आले?",
+      "options": [
+       "जवळपास ३० कोटी",
+       "जवळपास ४० कोटी",
+       "जवळपास ५० कोटी",
+       "जवळपास ६० कोटी"
+      ],
+      "explanation": "भारतावरील वर्ल्ड बँकेच्या ऑक्टोबर २०२६ च्या पाव्हर्टरी अँड इक्विटी ब्रीफ (Poverty and Equity Brief) मध्ये प्रकाश टाकला गेला की जवळपास ५० कोटी नागरिकांना दारिद्र्यातून बाहेर काढण्यात आले आहे."
+     },
+     {
+      "question": "खत विभागाने (Department of Fertilizers) नमूद केल्यानुसार ४५ किलोच्या युरियाच्या गोणीची अनुदानित किंमत किती आहे?",
+      "options": [
+       "₹२६६.५०",
+       "₹३५०.००",
+       "₹१,३५०.००",
+       "₹५००.००"
+      ],
+      "explanation": "खत विभागाने (Department of Fertilizers) युरियाची किंमत ४५ किलोच्या गोणीसाठी २६६.५० रुपये कायम ठेवल्याचे नमूद केले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Chemicals and Fertilizers",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Health and Family Welfare",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "World Bank",
+    "short": "",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "New Delhi",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Ministry of Health and Family Welfare was established in 1976",
+    "bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রক (ভারত) প্রতিষ্ঠিত হয় 1976 সালে",
+    "hi": "स्वास्थ्य एवं परिवार कल्याण मन्त्रालय, भारत सरकार की स्थापना: 1976",
+    "mr": "आरोग्य व कुटुंब कल्याण मंत्रालय ची स्थापना: 1976"
+   },
+   {
+    "en": "World Bank was established in 1945",
+    "bn": "বিশ্ব ব্যাংক প্রতিষ্ঠিত হয় 1945 সালে",
+    "hi": "विश्व बैंक की स्थापना: 1945",
+    "mr": "जागतिक बँक ची स्थापना: 1945"
+   }
+  ]
+ },
+ {
   "id": "74232b87463d",
   "date": "2026-12-12",
   "time": "2026-12-12T15:21+05:30",

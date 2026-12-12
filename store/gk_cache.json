@@ -3571,5 +3571,124 @@
 "organisation:True:indian institute of technology gandhinagar": {
 "at": "2026-12-12",
 "facts": []
+},
+"organisation:True:soil and land use survey of india": {
+"at": "2026-12-12",
+"facts": []
+},
+"organisation:True:indian agricultural research institute": {
+"at": "2026-12-12",
+"facts": []
+},
+"organisation:True:income tax appellate tribunal": {
+"at": "2026-12-12",
+"facts": []
+},
+"organisation:True:central board of direct taxes": {
+"at": "2026-12-12",
+"facts": []
+},
+"place:True:varanasi": {
+"at": "2026-12-12",
+"facts": []
+},
+"organisation:True:public sector banks": {
+"at": "2026-12-12",
+"facts": []
+},
+"organisation:False:organisation for economic co-operation and development": {
+"at": "2026-12-12",
+"facts": [
+{
+"en": "Headquarters of Organization for Economic Cooperation and Development: Paris",
+"bn": "অর্থনৈতিক সহযোগিতা ও উন্নয়ন সংস্থা-এর সদর দপ্তর: প্যারিস",
+"hi": "आर्थिक सहयोग और विकास संगठन का मुख्यालय: पेरिस",
+"mr": "आर्थिक सहयोग व विकास संघटना चे मुख्यालय: पॅरिस"
+},
+{
+"en": "Organization for Economic Cooperation and Development was established in 1948",
+"bn": "অর্থনৈতিক সহযোগিতা ও উন্নয়ন সংস্থা প্রতিষ্ঠিত হয় 1948 সালে",
+"hi": "आर्थिक सहयोग और विकास संगठन की स्थापना: 1948",
+"mr": "आर्थिक सहयोग व विकास संघटना ची स्थापना: 1948"
+}
+]
+},
+"organisation:True:bihar police": {
+"at": "2026-12-12",
+"facts": [
+{
+"en": "Bihar Police was established in 1935",
+"hi": "बिहार पुलिस की स्थापना: 1935"
+}
+]
+},
+"organisation:True:intelligence bureau": {
+"at": "2026-12-12",
+"facts": [
+{
+"en": "Headquarters of Intelligence Bureau: New Delhi",
+"bn": "গোয়েন্দা ব্যুরো-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "इंटेलिजेंस ब्यूरो का मुख्यालय: नई दिल्ली",
+"mr": "इंटेलिजन्स ब्युरो चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Intelligence Bureau was established in 1887",
+"bn": "গোয়েন্দা ব্যুরো প্রতিষ্ঠিত হয় 1887 সালে",
+"hi": "इंटेलिजेंस ब्यूरो की स्थापना: 1887",
+"mr": "इंटेलिजन्स ब्युरो ची स्थापना: 1887"
+}
+]
+},
+"organisation:True:indian institute of technology jodhpur": {
+"at": "2026-12-12",
+"facts": []
+},
+"organisation:True:rishabh instruments limited": {
+"at": "2026-12-12",
+"facts": []
+},
+"organisation:True:ivaan foundation": {
+"at": "2026-12-12",
+"facts": []
+},
+"organisation:True:hdfc ergo general insurance company limited": {
+"at": "2026-12-12",
+"facts": []
+},
+"organisation:True:hdfc bank limited": {
+"at": "2026-12-12",
+"facts": []
+},
+"organisation:True:parliament of india": {
+"at": "2026-12-12",
+"facts": [
+{
+"en": "Parliament of India was established in 1951",
+"bn": "ভারতীয় সংসদ প্রতিষ্ঠিত হয় 1951 সালে",
+"hi": "भारतीय संसद की स्थापना: 1951",
+"mr": "भारतीय संसद ची स्थापना: 1951"
+}
+]
+},
+"organisation:True:supreme court of india": {
+"at": "2026-12-12",
+"facts": [
+{
+"en": "Headquarters of Supreme Court of India: New Delhi",
+"bn": "ভারতের সর্বোচ্চ আদালত-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "भारत का उच्चतम न्यायालय का मुख्यालय: नई दिल्ली",
+"mr": "भारताचे सर्वोच्च न्यायालय चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Supreme Court of India was established in 1950",
+"bn": "ভারতের সর্বোচ্চ আদালত প্রতিষ্ঠিত হয় 1950 সালে",
+"hi": "भारत का उच्चतम न्यायालय की स्थापना: 1950",
+"mr": "भारताचे सर्वोच्च न्यायालय ची स्थापना: 1950"
+}
+]
+},
+"organisation:True:lok sabha": {
+"at": "2026-12-12",
+"facts": []
 }
 }
