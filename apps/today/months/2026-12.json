@@ -5,6 +5,85 @@
    "date": "2026-12-12",
    "items": [
     {
+     "id": "23625eb4f28d",
+     "date": "2026-12-12",
+     "time": "2026-12-12T11:25+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "MEA",
+     "source_url": "https://www.mea.gov.in/press-releases?dtl/42051/External_Affairs_Minister_attends_CanadaIndia_AI_Hackathon_in_Toronto",
+     "text": {
+      "title": "External Affairs Minister attends Canada-India AI Hackathon in Toronto",
+      "one_liner": "External Affairs Minister Dr. S. Jaishankar attended the closing ceremony of the Canada-India AI Hackathon in Toronto.",
+      "summary": "External Affairs Minister Dr. S. Jaishankar attended the closing ceremony of the Canada-India AI Hackathon in Toronto on 12 December 2026. The event brought together 40 young innovators from India and Canada across 10 multidisciplinary teams to create AI-based healthcare solutions. Co-organised by institutions including the University of Waterloo and IIT Tirupati, the initiative seeks to promote responsible AI and strengthen bilateral cooperation.",
+      "key_points": [
+       "Event held in Toronto on 12 December 2026.",
+       "Involved 40 young innovators from India and Canada in 10 multidisciplinary teams.",
+       "Focused on developing AI-based solutions for shared healthcare challenges.",
+       "Organised by the University of Waterloo, Government of Canada, Cohere, VITAL, Unity Health Toronto, WIPRO and IIT Tirupati."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many young innovators participated in the Canada-India AI Hackathon?",
+       "options": [
+        "20",
+        "40",
+        "60",
+        "80"
+       ],
+       "answer": 1,
+       "explanation": "The Hackathon brought together 40 young innovators from India and Canada."
+      },
+      {
+       "question": "Which Indian Institute of Technology was among the organisers of the hackathon?",
+       "options": [
+        "IIT Delhi",
+        "IIT Bombay",
+        "IIT Tirupati",
+        "IIT Madras"
+       ],
+       "answer": 2,
+       "explanation": "The event was organised in partnership with IIT Tirupati among other institutions."
+      }
+     ],
+     "mcq": {
+      "question": "How many young innovators participated in the Canada-India AI Hackathon?",
+      "options": [
+       "20",
+       "40",
+       "60",
+       "80"
+      ],
+      "answer": 1,
+      "explanation": "The Hackathon brought together 40 young innovators from India and Canada."
+     },
+     "gk": [
+      "Headquarters of University of Waterloo: Waterloo",
+      "University of Waterloo was established in 1956",
+      "Capital of Canada: Ottawa",
+      "Currency of Canada: Canadian dollar"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "External Affairs Minister attends Canada-India AI Hackathon in Toronto",
+      "one_liner": "External Affairs Minister Dr. S. Jaishankar attended the closing ceremony of the Canada-India AI Hackathon in Toronto.",
+      "summary": "External Affairs Minister Dr. S. Jaishankar attended the closing ceremony of the Canada-India AI Hackathon in Toronto on 12 December 2026. The event brought together 40 young innovators from India and Canada across 10 multidisciplinary teams to create AI-based healthcare solutions. Co-organised by institutions including the University of Waterloo and IIT Tirupati, the initiative seeks to promote responsible AI and strengthen bilateral cooperation.",
+      "key_points": [
+       "Event held in Toronto on 12 December 2026.",
+       "Involved 40 young innovators from India and Canada in 10 multidisciplinary teams.",
+       "Focused on developing AI-based solutions for shared healthcare challenges.",
+       "Organised by the University of Waterloo, Government of Canada, Cohere, VITAL, Unity Health Toronto, WIPRO and IIT Tirupati."
+      ]
+     }
+    },
+    {
      "id": "282682768262",
      "date": "2026-12-12",
      "time": "2026-12-12T00:35+05:30",

@@ -3449,5 +3449,39 @@
 "mr": "आयसीआयसीआय बँक ची स्थापना: 1994"
 }
 ]
+},
+"organisation:False:university of waterloo": {
+"at": "2026-12-12",
+"facts": [
+{
+"en": "Headquarters of University of Waterloo: Waterloo",
+"bn": "ওয়াটারলু বিশ্ববিদ্যালয়-এর সদর দপ্তর: ওয়াটারলু"
+},
+{
+"en": "University of Waterloo was established in 1956",
+"bn": "ওয়াটারলু বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয় 1956 সালে"
+}
+]
+},
+"organisation:True:indian institute of technology tirupati": {
+"at": "2026-12-12",
+"facts": []
+},
+"country:False:canada": {
+"at": "2026-12-12",
+"facts": [
+{
+"en": "Capital of Canada: Ottawa",
+"bn": "কানাডা-এর রাজধানী: অটোয়া",
+"hi": "कनाडा की राजधानी: ओटावा",
+"mr": "कॅनडा ची राजधानी: ओटावा"
+},
+{
+"en": "Currency of Canada: Canadian dollar",
+"bn": "কানাডা-এর মুদ্রা: কানাডীয় ডলার",
+"hi": "कनाडा की मुद्रा: कनाडाई डॉलर",
+"mr": "कॅनडा चे चलन: कॅनेडियन डॉलर"
+}
+]
 }
 }

@@ -1,5 +1,204 @@
 [
  {
+  "id": "23625eb4f28d",
+  "date": "2026-12-12",
+  "time": "2026-12-12T11:25+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "MEA",
+  "source_url": "https://www.mea.gov.in/press-releases?dtl/42051/External_Affairs_Minister_attends_CanadaIndia_AI_Hackathon_in_Toronto",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "External Affairs Minister attends Canada-India AI Hackathon in Toronto",
+    "one_liner": "External Affairs Minister Dr. S. Jaishankar attended the closing ceremony of the Canada-India AI Hackathon in Toronto.",
+    "summary": "External Affairs Minister Dr. S. Jaishankar attended the closing ceremony of the Canada-India AI Hackathon in Toronto on 12 December 2026. The event brought together 40 young innovators from India and Canada across 10 multidisciplinary teams to create AI-based healthcare solutions. Co-organised by institutions including the University of Waterloo and IIT Tirupati, the initiative seeks to promote responsible AI and strengthen bilateral cooperation.",
+    "points": [
+     "Event held in Toronto on 12 December 2026.",
+     "Involved 40 young innovators from India and Canada in 10 multidisciplinary teams.",
+     "Focused on developing AI-based solutions for shared healthcare challenges.",
+     "Organised by the University of Waterloo, Government of Canada, Cohere, VITAL, Unity Health Toronto, WIPRO and IIT Tirupati."
+    ],
+    "static_gk": "Toronto is the capital of Ontario province in Canada.",
+    "mcqs": [
+     {
+      "question": "How many young innovators participated in the Canada-India AI Hackathon?",
+      "options": [
+       "20",
+       "40",
+       "60",
+       "80"
+      ],
+      "explanation": "The Hackathon brought together 40 young innovators from India and Canada."
+     },
+     {
+      "question": "Which Indian Institute of Technology was among the organisers of the hackathon?",
+      "options": [
+       "IIT Delhi",
+       "IIT Bombay",
+       "IIT Tirupati",
+       "IIT Madras"
+      ],
+      "explanation": "The event was organised in partnership with IIT Tirupati among other institutions."
+     }
+    ]
+   },
+   "bn": {
+    "title": "টরন্টোতে কানাডা-ভারত এআই হ্যাকাথনে যোগ দিলেন পররাষ্ট্রমন্ত্রী",
+    "one_liner": "পররাষ্ট্রমন্ত্রী ড. এস. জয়শঙ্কর টরন্টোতে কানাডা-ভারত এআই (AI) হ্যাকাথনের সমাপনী অনুষ্ঠানে যোগ দিয়েছেন।",
+    "summary": "পররাষ্ট্রমন্ত্রী ড. এস. জয়শঙ্কর ২০২৬ সালের ১২ ডিসেম্বর টরন্টোতে কানাডা-ভারত এআই (AI) হ্যাকাথনের সমাপনী অনুষ্ঠানে যোগ দেন। এই অনুষ্ঠানে ভারত ও কানাডার ৪০ জন তরুণ উদ্ভাবক ১০টি বহু-বিভাগীয় দলের মাধ্যমে এআই-ভিত্তিক স্বাস্থ্যসেবা সমাধান তৈরি করতে একত্রিত হন। ইউনিভার্সিটি অব ওয়াটারলু এবং আইআইটি তিরুপতি (IIT Tirupati)-সহ বিভিন্ন প্রতিষ্ঠানের যৌথ উদ্যোগে আয়োজিত এই উদ্যোগটি দায়িত্বশীল এআই (AI) প্রচলন এবং দ্বিপাক্ষিক সহযোগিতা জোরদার করার চেষ্টা করে।",
+    "points": [
+     "২০২৬ সালের ১২ ডিসেম্বর টরন্টোতে অনুষ্ঠানটি অনুষ্ঠিত হয়।",
+     "এতে ভারত ও কানাডার ৪০ জন তরুণ উদ্ভাবক ১০টি বহু-বিভাগীয় দলে অংশ নেন।",
+     "অংশীদারি স্বাস্থ্যসেবার চ্যালেঞ্জগুলোর জন্য এআই-ভিত্তিক সমাধান বিকাশের ওপর ফোকাস করা হয়েছে।",
+     "ইউনিভার্সিটি অব ওয়াটারলু, কানাডা সরকার, কোহেরে (Cohere), ভাইটাল (VITAL), ইউনিটি হেলথ টরন্টো, উইপ্রো (WIPRO) এবং আইআইটি তিরুপতি (IIT Tirupati) এর দ্বারা আয়োজিত।"
+    ],
+    "static_gk": "টরন্টো হলো কানাডার অন্টারিও প্রদেশের রাজধানী।",
+    "mcqs": [
+     {
+      "question": "কানাডা-ভারত এআই হ্যাকাথনে কতজন তরুণ উদ্ভাবক অংশগ্রহণ করেছিলেন?",
+      "options": [
+       "২০",
+       "৪০",
+       "৬০",
+       "৮০"
+      ],
+      "explanation": "এই হ্যাকাথনে ভারত ও কানাডার ৪০ জন তরুণ উদ্ভাবক একসঙ্গে অংশ নিয়েছিলেন।"
+     },
+     {
+      "question": "কোন ভারতীয় প্রযুক্তি প্রতিষ্ঠান এই হ্যাকাথনের আয়োজকদের মধ্যে ছিল?",
+      "options": [
+       "আইআইটি দিল্লি (IIT Delhi)",
+       "আইআইটি বোম্বে (IIT Bombay)",
+       "আইআইটি তিরুপতি (IIT Tirupati)",
+       "আইআইটি মাদ্রাজ (IIT Madras)"
+      ],
+      "explanation": "অন্যান্য প্রতিষ্ঠানের পাশাপাশি আইআইটি তিরুপতি (IIT Tirupati)-র অংশীদারিত্বে এই অনুষ্ঠানটি আয়োজিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "विदेश मंत्री ने टोरंटो में कनाडा-भारत एआई हैकथॉन में भाग लिया",
+    "one_liner": "विदेश मंत्री डॉ. एस. जयशंकर ने टोरंटो में कनाडा-भारत एआई हैकथॉन के समापन समारोह में भाग लिया।",
+    "summary": "विदेश मंत्री डॉ. एस. जयशंकर ने 12 दिसंबर 2026 को टोरंटो में कनाडा-भारत एआई हैकथॉन के समापन समारोह में भाग लिया। इस कार्यक्रम में एआई-आधारित स्वास्थ्य सेवा समाधान तैयार करने के लिए 10 बहुविषयक टीमों में भारत और कनाडा के 40 युवा नवप्रवर्तकों को एक साथ लाया गया। वाटरलू विश्वविद्यालय और आईआईटी (IIT) तिरुपति सहित संस्थानों द्वारा सह-आयोजित इस पहल का उद्देश्य जिम्मेदार एआई को बढ़ावा देना और द्विपक्षीय सहयोग को मजबूत करना है।",
+    "points": [
+     "यह आयोजन 12 दिसंबर 2026 को टोरंटो में हुआ।",
+     "इसमें 10 बहुविषयक टीमों में भारत और कनाडा के 40 युवा नवप्रवर्तक शामिल हुए।",
+     "यह साझा स्वास्थ्य सेवा चुनौतियों के लिए एआई-आधारित समाधान विकसित करने पर केंद्रित था।",
+     "इसे वाटरलू विश्वविद्यालय, कनाडा सरकार, कोहेरे (Cohere), विटल (VITAL), यूनिटी हेल्थ टोरंटो (Unity Health Toronto), विप्रो (WIPRO) और आईआईटी तिरुपति द्वारा आयोजित किया गया था।"
+    ],
+    "static_gk": "टोरंटो कनाडा के ओंटारियो प्रांत की राजधानी है।",
+    "mcqs": [
+     {
+      "question": "कनाडा-भारत एआई हैकथॉन में कितने युवा नवप्रवर्तकों ने भाग लिया?",
+      "options": [
+       "20",
+       "40",
+       "60",
+       "80"
+      ],
+      "explanation": "हैकथॉन में भारत और कनाडा के 40 युवा नवप्रवर्तक एक साथ आए थे।"
+     },
+     {
+      "question": "हैकथॉन के आयोजकों में से कौन सा भारतीय प्रौद्योगिकी संस्थान (IIT) शामिल था?",
+      "options": [
+       "आईआईटी दिल्ली",
+       "आईआईटी बॉम्बे",
+       "आईआईटी तिरुपति",
+       "आईआईटी मद्रास"
+      ],
+      "explanation": "इस कार्यक्रम का आयोजन अन्य संस्थानों के साथ-साथ आईआईटी तिरुपति की साझेदारी में किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "परराष्ट्र मंत्री टोरंटोमधील कॅनडा-इंडिया एआय हॅकाथॉनला उपस्थित",
+    "one_liner": "परराष्ट्र मंत्री डॉ. एस. जयशंकर यांनी टोरंटोमधील कॅनडा-इंडिया एआय हॅकाथॉनच्या समारोप समारंभाला हजेरी लावली.",
+    "summary": "परराष्ट्र मंत्री डॉ. एस. जयशंकर यांनी १२ डिसेंबर २०२६ रोजी टोरंटो येथे कॅनडा-इंडिया एआय हॅकाथॉनच्या (Canada-India AI Hackathon) समारोप समारंभाला हजेरी लावली. या कार्यक्रमात भारत आणि कॅनडाच्या १० बहुविद्याशाखीय संघांमधील ४० तरुण नवोन्मेषकांनी कृत्रिम बुद्धिमत्ता (AI) आधारित आरोग्य सेवा उपायांसाठी सहभाग घेतला. युनिव्हर्सिटी ऑफ वाटरलू (University of Waterloo) आणि आयआयटी तिरुपती (IIT Tirupati) यांसारख्या संस्थांद्वारे सह-आयोजित केलेल्या या उपक्रमाचा उद्देश जबाबदार एआयला प्रोत्साहन देणे आणि द्विपक्षीय सहकार्य मजबूत करणे हा आहे.",
+    "points": [
+     "हा कार्यक्रम १२ डिसेंबर २०२६ रोजी टोरंटो येथे आयोजित करण्यात आला होता.",
+     "यात भारत आणि कॅनडाच्या १० बहुविद्याशाखीय संघांमधील ४० तरुण नवोन्मेषकांनी सहभाग घेतला होता.",
+     "सहकारी आरोग्य सेवा आव्हानांसाठी एआय-आधारित उपाय विकसित करण्यावर लक्ष केंद्रित केले.",
+     "युनिव्हर्सिटी ऑफ वाटरलू, कॅनडा सरकार, कोहेरे (Cohere), व्हायटल (VITAL), युनिटी हेल्थ टोरंटो (Unity Health Toronto), विप्रो (WIPRO) आणि आयआयटी तिरुपती द्वारे आयोजित."
+    ],
+    "static_gk": "टोरंटो हे कॅनडाच्या ओंटारिओ प्रांताची राजधानी आहे.",
+    "mcqs": [
+     {
+      "question": "कнадा-इंडिया एआय हॅकाथॉनमध्ये किती तरुण नवोन्मेषकांनी सहभाग घेतला?",
+      "options": [
+       "२०",
+       "४०",
+       "६०",
+       "८०"
+      ],
+      "explanation": "हॅकाथॉनमध्ये भारत आणि कॅनडाच्या ४० तरुण नवोन्मेषकांनी सहभाग घेतला होता."
+     },
+     {
+      "question": "कोणती भारतीय तंत्रज्ञान संस्था (IIT) हॅकाथॉनच्या आयोजकांपैकी एक होती?",
+      "options": [
+       "आयआयटी दिल्ली",
+       "आयआयटी बॉम्बे",
+       "आयआयटी तिरुपती",
+       "आयआयटी मद्रास"
+      ],
+      "explanation": "हा कार्यक्रम इतर संस्थांसोबत आयआयटी तिरुपतीच्या भागीदारीत आयोजित करण्यात आला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "University of Waterloo",
+    "short": "",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "Indian Institute of Technology Tirupati",
+    "short": "IIT Tirupati",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Canada",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of University of Waterloo: Waterloo",
+    "bn": "ওয়াটারলু বিশ্ববিদ্যালয়-এর সদর দপ্তর: ওয়াটারলু"
+   },
+   {
+    "en": "University of Waterloo was established in 1956",
+    "bn": "ওয়াটারলু বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয় 1956 সালে"
+   },
+   {
+    "en": "Capital of Canada: Ottawa",
+    "bn": "কানাডা-এর রাজধানী: অটোয়া",
+    "hi": "कनाडा की राजधानी: ओटावा",
+    "mr": "कॅनडा ची राजधानी: ओटावा"
+   },
+   {
+    "en": "Currency of Canada: Canadian dollar",
+    "bn": "কানাডা-এর মুদ্রা: কানাডীয় ডলার",
+    "hi": "कनाडा की मुद्रा: कनाडाई डॉलर",
+    "mr": "कॅनडा चे चलन: कॅनेडियन डॉलर"
+   }
+  ]
+ },
+ {
   "id": "0911311f3bae",
   "date": "2026-12-11",
   "time": "2026-12-12T00:35+05:30",
