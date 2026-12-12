@@ -3483,5 +3483,93 @@
 "mr": "कॅनडा चे चलन: कॅनेडियन डॉलर"
 }
 ]
+},
+"organisation:True:central water commission": {
+"at": "2026-12-12",
+"facts": [
+{
+"en": "Headquarters of Central Water Commission: New Delhi"
+}
+]
+},
+"organisation:False:asian infrastructure investment bank": {
+"at": "2026-12-12",
+"facts": [
+{
+"en": "Headquarters of Asian Infrastructure Investment Bank: Beijing",
+"bn": "এশীয় পরিকাঠামো বিনিয়োগ ব্যাংক-এর সদর দপ্তর: বেইজিং",
+"hi": "एशियाई इन्फ्रास्ट्रक्चर इनवेस्टमेंट बैंक का मुख्यालय: बीजिंग"
+},
+{
+"en": "Asian Infrastructure Investment Bank was established in 2014",
+"bn": "এশীয় পরিকাঠামো বিনিয়োগ ব্যাংক প্রতিষ্ঠিত হয় 2014 সালে",
+"hi": "एशियाई इन्फ्रास्ट्रक्चर इनवेस्टमेंट बैंक की स्थापना: 2014"
+}
+]
+},
+"organisation:False:united nations world tourism organization": {
+"at": "2026-12-12",
+"facts": [
+{
+"en": "Headquarters of United Nations World Tourism Organization: Madrid",
+"bn": "বিশ্ব পর্যটন সংস্থা-এর সদর দপ্তর: মাদ্রিদ",
+"hi": "विश्व पर्यटन संगठन का मुख्यालय: मद्रिद"
+},
+{
+"en": "United Nations World Tourism Organization was established in 1975",
+"bn": "বিশ্ব পর্যটন সংস্থা প্রতিষ্ঠিত হয় 1975 সালে",
+"hi": "विश्व पर्यटन संगठन की स्थापना: 1975"
+}
+]
+},
+"organisation:True:air force academy": {
+"at": "2026-12-12",
+"facts": []
+},
+"organisation:False:sri lanka air force": {
+"at": "2026-12-12",
+"facts": []
+},
+"country:False:sri lanka": {
+"at": "2026-12-12",
+"facts": [
+{
+"en": "Capital of Sri Lanka: Sri Jayawardenepura Kotte",
+"bn": "শ্রীলঙ্কা-এর রাজধানী: শ্রী জয়বর্ধনপুর কোট্টে",
+"hi": "श्रीलंका की राजधानी: श्री जयवर्धनेपुरा कोट्टी",
+"mr": "श्रीलंका ची राजधानी: श्री जयवर्धनेपुरा कोट"
+},
+{
+"en": "Currency of Sri Lanka: Sri Lankan rupee",
+"bn": "শ্রীলঙ্কা-এর মুদ্রা: শ্রীলঙ্কান রুপি",
+"hi": "श्रीलंका की मुद्रा: श्रीलंकाई रुपया",
+"mr": "श्रीलंका चे चलन: श्रीलंकी रूपया"
+}
+]
+},
+"organisation:True:indo-russian rifles private limited": {
+"at": "2026-12-12",
+"facts": []
+},
+"country:False:russia": {
+"at": "2026-12-12",
+"facts": [
+{
+"en": "Capital of Russia: Moscow",
+"bn": "রাশিয়া-এর রাজধানী: মস্কো",
+"hi": "रूस की राजधानी: मास्को",
+"mr": "रशिया ची राजधानी: मॉस्को"
+},
+{
+"en": "Currency of Russia: Russian ruble",
+"bn": "রাশিয়া-এর মুদ্রা: রুশ রুবল",
+"hi": "रूस की मुद्रा: रूसी रूबल",
+"mr": "रशिया चे चलन: रशियन रूबल"
+}
+]
+},
+"organisation:True:indian institute of technology gandhinagar": {
+"at": "2026-12-12",
+"facts": []
 }
 }

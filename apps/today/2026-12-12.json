@@ -2,6 +2,541 @@
  "date": "2026-12-12",
  "items": [
   {
+   "id": "74232b87463d",
+   "date": "2026-12-12",
+   "time": "2026-12-12T15:21+05:30",
+   "category": "environment",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348690",
+   "text": {
+    "title": "13th National Committee on Dam Safety Meeting Held in New Delhi",
+    "one_liner": "The 13th Meeting of the National Committee on Dam Safety was convened in New Delhi.",
+    "summary": "The 13th meeting of the National Committee on Dam Safety took place under the chairmanship of the Chairman, Central Water Commission, at New Delhi. Discussions focused on Dam Safety Act, 2021 compliances due by December 31, 2026, reservoir sedimentation challenges, and incorporating low-level sluices for sediment flushing. Major outcomes included the adoption of Standard Operating Procedures for Initial Filling of Reservoirs and the need for accrediting investigation, design, construction, and dam safety agencies.",
+    "key_points": [
+     "The 13th NCDS meeting was chaired by the Chairman of the Central Water Commission in New Delhi.",
+     "Mandatory compliances under the Dam Safety Act, 2021 have a set deadline of December 31, 2026.",
+     "Adopted Standard Operating Procedures for Initial Filling of Reservoirs to strengthen dam safety.",
+     "Discussed dam failures across states including Karranalla, Khoki, Bodalkasa, and Venkamma Cheroo."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the deadline for mandatory compliances reviewed during the 13th National Committee on Dam Safety (NCDS) meeting?",
+     "options": [
+      "December 31, 2025",
+      "December 31, 2026",
+      "March 31, 2027",
+      "December 31, 2027"
+     ],
+     "answer": 1,
+     "explanation": "The current progress on mandatory compliances under the Dam Safety Act, 2021 carried a deadline of December 31, 2026."
+    },
+    {
+     "question": "Which of the following was a major outcome adopted during the 13th NCDS meeting?",
+     "options": [
+      "Standard Operating Procedures for Initial Filling of Reservoirs",
+      "Complete ban on concrete gravity dams across seismic zones",
+      "Mandatory decommissioning of all dams older than 50 years",
+      "Privatisation of state dam safety organisations"
+     ],
+     "answer": 0,
+     "explanation": "A major outcome of the meeting was the adoption of Standard Operating Procedures (SoP) for Initial Filling of Reservoirs."
+    }
+   ],
+   "mcq": {
+    "question": "What is the deadline for mandatory compliances reviewed during the 13th National Committee on Dam Safety (NCDS) meeting?",
+    "options": [
+     "December 31, 2025",
+     "December 31, 2026",
+     "March 31, 2027",
+     "December 31, 2027"
+    ],
+    "answer": 1,
+    "explanation": "The current progress on mandatory compliances under the Dam Safety Act, 2021 carried a deadline of December 31, 2026."
+   },
+   "gk": [
+    "Headquarters of Central Water Commission: New Delhi"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "13th National Committee on Dam Safety Meeting Held in New Delhi",
+    "one_liner": "The 13th Meeting of the National Committee on Dam Safety was convened in New Delhi.",
+    "summary": "The 13th meeting of the National Committee on Dam Safety took place under the chairmanship of the Chairman, Central Water Commission, at New Delhi. Discussions focused on Dam Safety Act, 2021 compliances due by December 31, 2026, reservoir sedimentation challenges, and incorporating low-level sluices for sediment flushing. Major outcomes included the adoption of Standard Operating Procedures for Initial Filling of Reservoirs and the need for accrediting investigation, design, construction, and dam safety agencies.",
+    "key_points": [
+     "The 13th NCDS meeting was chaired by the Chairman of the Central Water Commission in New Delhi.",
+     "Mandatory compliances under the Dam Safety Act, 2021 have a set deadline of December 31, 2026.",
+     "Adopted Standard Operating Procedures for Initial Filling of Reservoirs to strengthen dam safety.",
+     "Discussed dam failures across states including Karranalla, Khoki, Bodalkasa, and Venkamma Cheroo."
+    ]
+   }
+  },
+  {
+   "id": "9cf9a05bb25d",
+   "date": "2026-12-12",
+   "time": "2026-12-12T15:21+05:30",
+   "category": "banking",
+   "region": "maharashtra",
+   "state": "Maharashtra",
+   "tags": [
+    "Bank",
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Mumbai",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348691",
+   "text": {
+    "title": "NABARD and AIIB Sign USD 200 Million Climate Financing Agreement",
+    "one_liner": "NABARD and AIIB signed a USD 200 million loan pact for India's green transition.",
+    "summary": "NABARD and the Asian Infrastructure Investment Bank have entered into a USD 200 million loan agreement under AIIB's India Climate Mitigation On-Lending Program. The facility aims to expand access to long-term funding for climate mitigation and low-carbon infrastructure projects in India, including renewable energy, storage, power transmission, and electric mobility. Under the agreement, NABARD will provide Indian rupee sub-loans, with AIIB covering up to 50 percent of the principal amount.",
+    "key_points": [
+     "Agreement signed for a USD 200 million loan under AIIB's India Climate Mitigation On-Lending Program.",
+     "AIIB funding can cover up to 50% of the principal amount of an eligible sub-loan.",
+     "For financing linked to a specific project or program, coverage is up to 35% of overall cost.",
+     "Loan proceeds will be disbursed by NABARD via sub-loans denominated in Indian rupees."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the total value of the loan agreement signed between NABARD and AIIB for climate mitigation?",
+     "options": [
+      "USD 100 Million",
+      "USD 200 Million",
+      "USD 500 Million",
+      "USD 150 Million"
+     ],
+     "answer": 1,
+     "explanation": "NABARD and AIIB signed a USD 200 million loan agreement under AIIB's India Climate Mitigation On-Lending Program."
+    },
+    {
+     "question": "Under the NABARD-AIIB agreement, up to what percentage of a sub-loan's principal amount can AIIB funding cover?",
+     "options": [
+      "25 per cent",
+      "35 per cent",
+      "50 per cent",
+      "75 per cent"
+     ],
+     "answer": 2,
+     "explanation": "AIIB funding allocated to an eligible sub-loan may cover up to 50 per cent of its principal amount."
+    }
+   ],
+   "mcq": {
+    "question": "What is the total value of the loan agreement signed between NABARD and AIIB for climate mitigation?",
+    "options": [
+     "USD 100 Million",
+     "USD 200 Million",
+     "USD 500 Million",
+     "USD 150 Million"
+    ],
+    "answer": 1,
+    "explanation": "NABARD and AIIB signed a USD 200 million loan agreement under AIIB's India Climate Mitigation On-Lending Program."
+   },
+   "gk": [
+    "Headquarters of National Bank for Agriculture and Rural Development: Mumbai",
+    "Headquarters of Asian Infrastructure Investment Bank: Beijing",
+    "Asian Infrastructure Investment Bank was established in 2014"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "NABARD and AIIB Sign USD 200 Million Climate Financing Agreement",
+    "one_liner": "NABARD and AIIB signed a USD 200 million loan pact for India's green transition.",
+    "summary": "NABARD and the Asian Infrastructure Investment Bank have entered into a USD 200 million loan agreement under AIIB's India Climate Mitigation On-Lending Program. The facility aims to expand access to long-term funding for climate mitigation and low-carbon infrastructure projects in India, including renewable energy, storage, power transmission, and electric mobility. Under the agreement, NABARD will provide Indian rupee sub-loans, with AIIB covering up to 50 percent of the principal amount.",
+    "key_points": [
+     "Agreement signed for a USD 200 million loan under AIIB's India Climate Mitigation On-Lending Program.",
+     "AIIB funding can cover up to 50% of the principal amount of an eligible sub-loan.",
+     "For financing linked to a specific project or program, coverage is up to 35% of overall cost.",
+     "Loan proceeds will be disbursed by NABARD via sub-loans denominated in Indian rupees."
+    ]
+   }
+  },
+  {
+   "id": "eed676aae047",
+   "date": "2026-12-12",
+   "time": "2026-12-12T15:21+05:30",
+   "category": "culture",
+   "region": "gujarat",
+   "state": "Gujarat",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348713",
+   "text": {
+    "title": "Gujarat's Dholavira Named Best Tourism Village 2026 by UNWTO",
+    "one_liner": "Dholavira in Gujarat has been recognised as a Best Tourism Village 2026 by UNWTO.",
+    "summary": "Dholavira, situated in the Kutch district of Gujarat, has been honoured as a 'Best Tourism Village 2026' by the United Nations World Tourism Organization. Prime Minister Narendra Modi praised the recognition, observing that it adds another major milestone for Kutch following Dhordo's recognition in 2023. The achievement highlights the vibrant culture, rich heritage, and hospitality of the region while bolstering tourism potential in Gujarat.",
+    "key_points": [
+     "UNWTO recognized Dholavira in Gujarat as a 'Best Tourism Village 2026'.",
+     "Dholavira is located in the Kutch district of Gujarat.",
+     "Dhordo, also located in Kutch, received UNWTO recognition earlier in 2023.",
+     "Prime Minister Narendra Modi hailed the tribute to Kutch's heritage and hospitality."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which village in Gujarat was recognised as a 'Best Tourism Village 2026' by the UNWTO?",
+     "options": [
+      "Dhordo",
+      "Mandvi",
+      "Dholavira",
+      "Lothal"
+     ],
+     "answer": 2,
+     "explanation": "Dholavira was selected as a 'Best Tourism Village 2026' by the United Nations World Tourism Organization (UNWTO)."
+    },
+    {
+     "question": "Which other village in Kutch, Gujarat previously received Best Tourism Village recognition from UNWTO in 2023?",
+     "options": [
+      "Dhordo",
+      "Bhujodi",
+      "Khavda",
+      "Lakhpat"
+     ],
+     "answer": 0,
+     "explanation": "Dhordo from Kutch received the UNWTO Best Tourism Village recognition in 2023."
+    }
+   ],
+   "mcq": {
+    "question": "Which village in Gujarat was recognised as a 'Best Tourism Village 2026' by the UNWTO?",
+    "options": [
+     "Dhordo",
+     "Mandvi",
+     "Dholavira",
+     "Lothal"
+    ],
+    "answer": 2,
+    "explanation": "Dholavira was selected as a 'Best Tourism Village 2026' by the United Nations World Tourism Organization (UNWTO)."
+   },
+   "gk": [
+    "Headquarters of United Nations World Tourism Organization: Madrid",
+    "United Nations World Tourism Organization was established in 1975",
+    "Capital of Gujarat: Gandhinagar"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Gujarat's Dholavira Named Best Tourism Village 2026 by UNWTO",
+    "one_liner": "Dholavira in Gujarat has been recognised as a Best Tourism Village 2026 by UNWTO.",
+    "summary": "Dholavira, situated in the Kutch district of Gujarat, has been honoured as a 'Best Tourism Village 2026' by the United Nations World Tourism Organization. Prime Minister Narendra Modi praised the recognition, observing that it adds another major milestone for Kutch following Dhordo's recognition in 2023. The achievement highlights the vibrant culture, rich heritage, and hospitality of the region while bolstering tourism potential in Gujarat.",
+    "key_points": [
+     "UNWTO recognized Dholavira in Gujarat as a 'Best Tourism Village 2026'.",
+     "Dholavira is located in the Kutch district of Gujarat.",
+     "Dhordo, also located in Kutch, received UNWTO recognition earlier in 2023.",
+     "Prime Minister Narendra Modi hailed the tribute to Kutch's heritage and hospitality."
+    ]
+   }
+  },
+  {
+   "id": "b9c1902907a2",
+   "date": "2026-12-12",
+   "time": "2026-12-12T15:21+05:30",
+   "category": "awards",
+   "region": "gujarat",
+   "state": "Gujarat",
+   "tags": [
+    "SSC",
+    "Police Bharti",
+    "State PSC"
+   ],
+   "source_name": "PIB Ahmedabad",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348708",
+   "text": {
+    "title": "NFSU Recognized in DSCI Excellence Awards in Cybersecurity and Forensics",
+    "one_liner": "NFSU was named a finalist in the DSCI Excellence Awards in cybersecurity and digital forensics.",
+    "summary": "The National Forensic Sciences University has been recognized as a finalist for the prestigious DSCI Excellence Award in Cybersecurity and Digital Forensics, marking its third consecutive year of recognition. Dr. Archana Patel received the honour on behalf of the university in New Delhi. Vice Chancellor (In-charge) Prof. (Dr.) S. O. Junare commended the School of Cyber Security and Digital Forensics for sustaining top-tier national excellence.",
+    "key_points": [
+     "NFSU was named a finalist at the DSCI Excellence Awards in Cybersecurity and Digital Forensics.",
+     "This marks the third consecutive year of DSCI award recognition for the university.",
+     "NFSU previously won the top honour in this category for two straight years.",
+     "The recognition was received in New Delhi by Dr. Archana Patel on behalf of NFSU."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which university earned recognition at the DSCI Excellence Awards for the third consecutive year in Cybersecurity and Digital Forensics?",
+     "options": [
+      "Rashtriya Raksha University",
+      "National Forensic Sciences University",
+      "Indian Institute of Science",
+      "Jawaharlal Nehru University"
+     ],
+     "answer": 1,
+     "explanation": "National Forensic Sciences University (NFSU) was recognized for the third consecutive year at the DSCI Excellence Awards."
+    },
+    {
+     "question": "Under which domain did National Forensic Sciences University receive the DSCI Excellence Award recognition?",
+     "options": [
+      "Cybersecurity and Digital Forensics",
+      "Ballistics and DNA Profiling",
+      "Forensic Toxicology and Pharmacology",
+      "Document Verification and Fingerprinting"
+     ],
+     "answer": 0,
+     "explanation": "The recognition was conferred in the category of Cybersecurity and Digital Forensics."
+    }
+   ],
+   "mcq": {
+    "question": "Which university earned recognition at the DSCI Excellence Awards for the third consecutive year in Cybersecurity and Digital Forensics?",
+    "options": [
+     "Rashtriya Raksha University",
+     "National Forensic Sciences University",
+     "Indian Institute of Science",
+     "Jawaharlal Nehru University"
+    ],
+    "answer": 1,
+    "explanation": "National Forensic Sciences University (NFSU) was recognized for the third consecutive year at the DSCI Excellence Awards."
+   },
+   "gk": [],
+   "importance": 5,
+   "en": {
+    "title": "NFSU Recognized in DSCI Excellence Awards in Cybersecurity and Forensics",
+    "one_liner": "NFSU was named a finalist in the DSCI Excellence Awards in cybersecurity and digital forensics.",
+    "summary": "The National Forensic Sciences University has been recognized as a finalist for the prestigious DSCI Excellence Award in Cybersecurity and Digital Forensics, marking its third consecutive year of recognition. Dr. Archana Patel received the honour on behalf of the university in New Delhi. Vice Chancellor (In-charge) Prof. (Dr.) S. O. Junare commended the School of Cyber Security and Digital Forensics for sustaining top-tier national excellence.",
+    "key_points": [
+     "NFSU was named a finalist at the DSCI Excellence Awards in Cybersecurity and Digital Forensics.",
+     "This marks the third consecutive year of DSCI award recognition for the university.",
+     "NFSU previously won the top honour in this category for two straight years.",
+     "The recognition was received in New Delhi by Dr. Archana Patel on behalf of NFSU."
+    ]
+   }
+  },
+  {
+   "id": "81c72cc60d4f",
+   "date": "2026-12-12",
+   "time": "2026-12-12T15:21+05:30",
+   "category": "defence",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348742",
+   "text": {
+    "title": "Combined Graduation Parade Held at Air Force Academy Hyderabad",
+    "one_liner": "A total of 252 Flight Cadets were commissioned into the IAF at AFA Dundigal's Combined Graduation Parade.",
+    "summary": "The Combined Graduation Parade of the 218th Course took place at the Air Force Academy in Dundigal, Hyderabad. Air Marshal VB Edirisinghe, Commander of the Sri Lanka Air Force, reviewed the parade and conferred the President's Commission. A total of 252 Flight Cadets, including 53 women, joined the IAF, while trainees from Kenya, Vietnam, the Indian Navy, and the Indian Coast Guard received flying wings. Flying Officer Lakshay Sachdeva earned the Nawanagar Sword of Honour.",
+    "key_points": [
+     "252 Flight Cadets (including 53 women) commissioned into the Indian Air Force at AFA Dundigal.",
+     "Air Marshal VB Edirisinghe, Commander of the Sri Lanka Air Force, served as the Reviewing Officer.",
+     "Flying Officer Lakshay Sachdeva received the President's Plaque and Nawanagar Sword of Honour for the Flying branch.",
+     "Flying Officer Mohit Yadav won the President's Plaque for topping the Ground Duty branches."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Who served as the Reviewing Officer at the Combined Graduation Parade of No. 218 Course at the Air Force Academy, Dundigal?",
+     "options": [
+      "Air Marshal Rahul Bhasin",
+      "Air Marshal S Shrinivas",
+      "Air Chief Marshal Amar Preet Singh",
+      "Air Marshal VB Edirisinghe"
+     ],
+     "answer": 3,
+     "explanation": "Air Marshal VB Edirisinghe, Commander of the Sri Lanka Air Force, reviewed the parade and conferred the President's Commission."
+    },
+    {
+     "question": "Which officer was awarded the 'Nawanagar Sword of Honour' at the Combined Graduation Parade at Dundigal?",
+     "options": [
+      "Flying Officer Lakshay Sachdeva",
+      "Flying Officer Mohit Yadav",
+      "Flying Officer Spandan Satpathy",
+      "Flying Officer Madhu Vadali"
+     ],
+     "answer": 0,
+     "explanation": "Flying Officer Lakshay Sachdeva from the Flying branch won the President's Plaque and the Nawanagar Sword of Honour."
+    }
+   ],
+   "mcq": {
+    "question": "Who served as the Reviewing Officer at the Combined Graduation Parade of No. 218 Course at the Air Force Academy, Dundigal?",
+    "options": [
+     "Air Marshal Rahul Bhasin",
+     "Air Marshal S Shrinivas",
+     "Air Chief Marshal Amar Preet Singh",
+     "Air Marshal VB Edirisinghe"
+    ],
+    "answer": 3,
+    "explanation": "Air Marshal VB Edirisinghe, Commander of the Sri Lanka Air Force, reviewed the parade and conferred the President's Commission."
+   },
+   "gk": [
+    "Headquarters of Indian Air Force: New Delhi",
+    "Indian Air Force was established in 1932",
+    "Capital of Sri Lanka: Sri Jayawardenepura Kotte",
+    "Currency of Sri Lanka: Sri Lankan rupee"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "Combined Graduation Parade Held at Air Force Academy Hyderabad",
+    "one_liner": "A total of 252 Flight Cadets were commissioned into the IAF at AFA Dundigal's Combined Graduation Parade.",
+    "summary": "The Combined Graduation Parade of the 218th Course took place at the Air Force Academy in Dundigal, Hyderabad. Air Marshal VB Edirisinghe, Commander of the Sri Lanka Air Force, reviewed the parade and conferred the President's Commission. A total of 252 Flight Cadets, including 53 women, joined the IAF, while trainees from Kenya, Vietnam, the Indian Navy, and the Indian Coast Guard received flying wings. Flying Officer Lakshay Sachdeva earned the Nawanagar Sword of Honour.",
+    "key_points": [
+     "252 Flight Cadets (including 53 women) commissioned into the Indian Air Force at AFA Dundigal.",
+     "Air Marshal VB Edirisinghe, Commander of the Sri Lanka Air Force, served as the Reviewing Officer.",
+     "Flying Officer Lakshay Sachdeva received the President's Plaque and Nawanagar Sword of Honour for the Flying branch.",
+     "Flying Officer Mohit Yadav won the President's Plaque for topping the Ground Duty branches."
+    ]
+   }
+  },
+  {
+   "id": "97ba2b36ada7",
+   "date": "2026-12-12",
+   "time": "2026-12-12T15:21+05:30",
+   "category": "defence",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348740",
+   "text": {
+    "title": "First Fully Indigenous AK-203 Rifle Handed to Defence Minister",
+    "one_liner": "India's first fully indigenous AK-203 assault rifle, named 'SHER', was presented to Raksha Mantri Rajnath Singh in Amethi.",
+    "summary": "Indo-Russian Rifles Private Limited handed over 'SHER', the first fully indigenous AK-203 assault rifle, to Raksha Mantri Rajnath Singh in Amethi, Uttar Pradesh. Indigenous content in the rifle reached 100% within three years, rising from 5% at production launch. Weighing about 3.5 kg, the rifle passed 76 technical tests and 15,000-round lifecycle testing. The joint venture project at Korwa aims to manufacture over 6 lakh rifles.",
+    "key_points": [
+     "The first 100% indigenous AK-203 rifle, named 'SHER', was handed over to the Defence Minister in Amethi.",
+     "Manufactured by Indo-Russian Rifles Private Limited (IRRPL) at its Korwa facility.",
+     "Weighs approximately 3.5 kg and successfully completed life-cycle testing of 15,000 rounds.",
+     "The overall AK-203 project envisages domestic production of more than 6 lakh rifles."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the name given to the first fully indigenous AK-203 assault rifle presented to the Raksha Mantri?",
+     "options": [
+      "CHETAK",
+      "SHER",
+      "RUDRA",
+      "PRITHVI"
+     ],
+     "answer": 1,
+     "explanation": "'SHER' is the name of the first fully indigenous AK-203 assault rifle manufactured by Indo-Russian Rifles Private Limited."
+    },
+    {
+     "question": "At which facility is the Indo-Russian Rifles Private Limited (IRRPL) manufacturing the AK-203 assault rifles?",
+     "options": [
+      "Korwa, Uttar Pradesh",
+      "Avadi, Tamil Nadu",
+      "Ishapore, West Bengal",
+      "Jabalpur, Madhya Pradesh"
+     ],
+     "answer": 0,
+     "explanation": "IRRPL manufactures the AK-203 assault rifles at its manufacturing facility in Korwa, Amethi, Uttar Pradesh."
+    }
+   ],
+   "mcq": {
+    "question": "What is the name given to the first fully indigenous AK-203 assault rifle presented to the Raksha Mantri?",
+    "options": [
+     "CHETAK",
+     "SHER",
+     "RUDRA",
+     "PRITHVI"
+    ],
+    "answer": 1,
+    "explanation": "'SHER' is the name of the first fully indigenous AK-203 assault rifle manufactured by Indo-Russian Rifles Private Limited."
+   },
+   "gk": [
+    "Ministry of Defence was established in 1776",
+    "Capital of Russia: Moscow",
+    "Currency of Russia: Russian ruble"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "First Fully Indigenous AK-203 Rifle Handed to Defence Minister",
+    "one_liner": "India's first fully indigenous AK-203 assault rifle, named 'SHER', was presented to Raksha Mantri Rajnath Singh in Amethi.",
+    "summary": "Indo-Russian Rifles Private Limited handed over 'SHER', the first fully indigenous AK-203 assault rifle, to Raksha Mantri Rajnath Singh in Amethi, Uttar Pradesh. Indigenous content in the rifle reached 100% within three years, rising from 5% at production launch. Weighing about 3.5 kg, the rifle passed 76 technical tests and 15,000-round lifecycle testing. The joint venture project at Korwa aims to manufacture over 6 lakh rifles.",
+    "key_points": [
+     "The first 100% indigenous AK-203 rifle, named 'SHER', was handed over to the Defence Minister in Amethi.",
+     "Manufactured by Indo-Russian Rifles Private Limited (IRRPL) at its Korwa facility.",
+     "Weighs approximately 3.5 kg and successfully completed life-cycle testing of 15,000 rounds.",
+     "The overall AK-203 project envisages domestic production of more than 6 lakh rifles."
+    ]
+   }
+  },
+  {
+   "id": "2706c9e08192",
+   "date": "2026-12-12",
+   "time": "2026-12-12T15:21+05:30",
+   "category": "science",
+   "region": "gujarat",
+   "state": "Gujarat",
+   "tags": [
+    "UPSC",
+    "SSC"
+   ],
+   "source_name": "PIB Ahmedabad",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348754",
+   "text": {
+    "title": "IIT Gandhinagar Hosts Inaugural Soft Robotics Winter School",
+    "one_liner": "IIT Gandhinagar conducted the inaugural Winter School in Soft and Continuum Robotics focused on bio-inspired robotic designs.",
+    "summary": "The Indian Institute of Technology Gandhinagar hosted the first edition of the Winter School in Soft and Continuum Robotics (WISCr). Centred on bio-inspiration, 25 selected engineering students designed flexible robotic prototypes inspired by animals such as snails, cats, octopuses, and hydras. Led by Prof Madhu Vadali, the five-day hands-on event explored practical mechanisms for narrow, hard-to-reach environments like surgical navigation and pipe inspections, supported by ANRF funds.",
+    "key_points": [
+     "Inaugural Winter School in Soft and Continuum Robotics (WISCr) organised at IIT Gandhinagar.",
+     "25 students selected to build bio-inspired soft and continuum robotic prototypes.",
+     "Prototypes were inspired by the locomotion of snails, octopus tentacles, cat righting reflex, and hydras.",
+     "Event was partially supported through Anusandhan National Research Foundation (ANRF) Social Scientific Responsibility funds."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which institution organised the inaugural edition of the Winter School in Soft and Continuum Robotics (WISCr)?",
+     "options": [
+      "IIT Bombay",
+      "IIT Gandhinagar",
+      "IIT Delhi",
+      "IIT Madras"
+     ],
+     "answer": 1,
+     "explanation": "The inaugural Winter School in Soft and Continuum Robotics (WISCr) was held at the Indian Institute of Technology Gandhinagar."
+    },
+    {
+     "question": "What was the core theme of the inaugural Winter School in Soft and Continuum Robotics (WISCr) at IITGN?",
+     "options": [
+      "Industrial automation",
+      "Bio-inspiration",
+      "Space exploration",
+      "Quantum sensors"
+     ],
+     "answer": 1,
+     "explanation": "The primary theme of WISCr was bio-inspiration, drawing design concepts from the movement and mechanics of living organisms."
+    }
+   ],
+   "mcq": {
+    "question": "Which institution organised the inaugural edition of the Winter School in Soft and Continuum Robotics (WISCr)?",
+    "options": [
+     "IIT Bombay",
+     "IIT Gandhinagar",
+     "IIT Delhi",
+     "IIT Madras"
+    ],
+    "answer": 1,
+    "explanation": "The inaugural Winter School in Soft and Continuum Robotics (WISCr) was held at the Indian Institute of Technology Gandhinagar."
+   },
+   "gk": [],
+   "importance": 5,
+   "en": {
+    "title": "IIT Gandhinagar Hosts Inaugural Soft Robotics Winter School",
+    "one_liner": "IIT Gandhinagar conducted the inaugural Winter School in Soft and Continuum Robotics focused on bio-inspired robotic designs.",
+    "summary": "The Indian Institute of Technology Gandhinagar hosted the first edition of the Winter School in Soft and Continuum Robotics (WISCr). Centred on bio-inspiration, 25 selected engineering students designed flexible robotic prototypes inspired by animals such as snails, cats, octopuses, and hydras. Led by Prof Madhu Vadali, the five-day hands-on event explored practical mechanisms for narrow, hard-to-reach environments like surgical navigation and pipe inspections, supported by ANRF funds.",
+    "key_points": [
+     "Inaugural Winter School in Soft and Continuum Robotics (WISCr) organised at IIT Gandhinagar.",
+     "25 students selected to build bio-inspired soft and continuum robotic prototypes.",
+     "Prototypes were inspired by the locomotion of snails, octopus tentacles, cat righting reflex, and hydras.",
+     "Event was partially supported through Anusandhan National Research Foundation (ANRF) Social Scientific Responsibility funds."
+    ]
+   }
+  },
+  {
    "id": "23625eb4f28d",
    "date": "2026-12-12",
    "time": "2026-12-12T11:25+05:30",

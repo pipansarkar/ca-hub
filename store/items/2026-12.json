@@ -1,5 +1,1307 @@
 [
  {
+  "id": "74232b87463d",
+  "date": "2026-12-12",
+  "time": "2026-12-12T15:21+05:30",
+  "region": "national",
+  "category": "environment",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348690",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "13th National Committee on Dam Safety Meeting Held in New Delhi",
+    "one_liner": "The 13th Meeting of the National Committee on Dam Safety was convened in New Delhi.",
+    "summary": "The 13th meeting of the National Committee on Dam Safety took place under the chairmanship of the Chairman, Central Water Commission, at New Delhi. Discussions focused on Dam Safety Act, 2021 compliances due by December 31, 2026, reservoir sedimentation challenges, and incorporating low-level sluices for sediment flushing. Major outcomes included the adoption of Standard Operating Procedures for Initial Filling of Reservoirs and the need for accrediting investigation, design, construction, and dam safety agencies.",
+    "points": [
+     "The 13th NCDS meeting was chaired by the Chairman of the Central Water Commission in New Delhi.",
+     "Mandatory compliances under the Dam Safety Act, 2021 have a set deadline of December 31, 2026.",
+     "Adopted Standard Operating Procedures for Initial Filling of Reservoirs to strengthen dam safety.",
+     "Discussed dam failures across states including Karranalla, Khoki, Bodalkasa, and Venkamma Cheroo."
+    ],
+    "static_gk": "The Dam Safety Act was passed by the Parliament of India in 2021.",
+    "mcqs": [
+     {
+      "question": "What is the deadline for mandatory compliances reviewed during the 13th National Committee on Dam Safety (NCDS) meeting?",
+      "options": [
+       "December 31, 2025",
+       "December 31, 2026",
+       "March 31, 2027",
+       "December 31, 2027"
+      ],
+      "explanation": "The current progress on mandatory compliances under the Dam Safety Act, 2021 carried a deadline of December 31, 2026."
+     },
+     {
+      "question": "Which of the following was a major outcome adopted during the 13th NCDS meeting?",
+      "options": [
+       "Standard Operating Procedures for Initial Filling of Reservoirs",
+       "Complete ban on concrete gravity dams across seismic zones",
+       "Mandatory decommissioning of all dams older than 50 years",
+       "Privatisation of state dam safety organisations"
+      ],
+      "explanation": "A major outcome of the meeting was the adoption of Standard Operating Procedures (SoP) for Initial Filling of Reservoirs."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নতুন দিল্লিতে অনুষ্ঠিত হলো বাঁধ সুরক্ষা সংক্রান্ত জাতীয় কমিটির ১৩তম বৈঠক",
+    "one_liner": "বাঁধ সুরক্ষা সংক্রান্ত জাতীয় কমিটির ১৩তম বৈঠক নতুন দিল্লিতে অনুষ্ঠিত হয়েছে।",
+    "summary": "নতুন দিল্লিতে কেন্দ্রীয় জল কমিশনের (CWC) চেয়ারম্যানের সভাপতিত্বে বাঁধ সুরক্ষা সংক্রান্ত জাতীয় কমিটি (National Committee on Dam Safety - NCDS)-র ১৩তম বৈঠক অনুষ্ঠিত হয়েছে। এই বৈঠকে বাঁধ সুরক্ষা আইন, ২০২১ (Dam Safety Act, 2021)-এর অধীনে ২০২৬ সালের ৩১ ডিসেম্বরের মধ্যে পূরণীয় বাধ্যতামূলক নির্দেশাবলী, জলাশয়ে পলি জমার সমস্যা এবং পলি নিষ্কাশনের জন্য নিম্নস্তরের স্লুইস গেট অন্তর্ভুক্ত করার বিষয়ে আলোচনা করা হয়। প্রধান সিদ্ধান্তের মধ্যে ছিল জলাশয় প্রথমবার পূর্ণ করার প্রমিত পরিচালন পদ্ধতি (Standard Operating Procedures) গ্রহণ এবং তদন্ত, নকশা, নির্মাণ ও বাঁধ সুরক্ষা সংস্থাগুলির স্বীকৃতির প্রয়োজনীয়তা।",
+    "points": [
+     "নতুন দিল্লিতে কেন্দ্রীয় জল কমিশনের চেয়ারম্যানের সভাপতিত্বে ১৩তম NCDS বৈঠকটি অনুষ্ঠিত হয়।",
+     "বাঁধ সুরক্ষা আইন, ২০২১-এর অধীনে বাধ্যতামূলক সম্মতি পূরণের সময়সীমা ২০২৬ সালের ৩১ ডিসেম্বর নির্ধারণ করা হয়েছে।",
+     "বাঁধের নিরাপত্তা জোরদার করতে জলাশয় প্রথমবার পূর্ণ করার প্রমিত পরিচালন পদ্ধতি (SOP) গৃহীত হয়েছে।",
+     "কর্রানালা, খোকি, বোদালকাষা এবং ভেঙ্কাম্মা চেরু সহ বিভিন্ন রাজ্যে বাঁধ বিপর্যয়ের ঘটনা নিয়ে আলোচনা করা হয়েছে।"
+    ],
+    "static_gk": "বাঁধ সুরক্ষা আইনটি ২০২১ সালে ভারতের সংসদ দ্বারা পাস হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "বাঁধ সুরক্ষা সংক্রান্ত জাতীয় কমিটি (NCDS)-র ১৩তম বৈঠকে পর্যালোচনা করা বাধ্যতামূলক সম্মতিগুলির সময়সীমা কী?",
+      "options": [
+       "৩১ ডিসেম্বর, ২০২৫",
+       "৩১ ডিসেম্বর, ২০২৬",
+       "৩১ মার্চ, ২০২৭",
+       "৩১ ডিসেম্বর, ২০২৭"
+      ],
+      "explanation": "বাঁধ সুরক্ষা আইন, ২০২১-এর অধীনে বাধ্যতামূলক সম্মতিগুলির বর্তমান অগ্রগতির জন্য ২০২৬ সালের ৩১ ডিসেম্বর সময়সীমা নির্ধারণ করা হয়েছিল।"
+     },
+     {
+      "question": "১৩তম NCDS বৈঠকে গৃহীত একটি প্রধান সিদ্ধান্ত নিচের কোনটি?",
+      "options": [
+       "জলাশয় প্রথমবার পূর্ণ করার প্রমিত পরিচালন পদ্ধতি",
+       "ভূমিকম্প প্রবণ অঞ্চল জুড়ে কংক্রিট গ্র্যাভিটি বাঁধের ওপর সম্পূর্ণ নিষেধাজ্ঞা",
+       "৫০ বছরের বেশি পুরোনো সমস্ত বাঁধের বাধ্যতামূলক নিষ্ক্রিয়করণ",
+       "রাজ্য বাঁধ সুরক্ষা সংস্থাগুলির বেসরকারীকরণ"
+      ],
+      "explanation": "বৈঠকের একটি প্রধান ফলাফল ছিল জলাশয় প্রথমবার পূর্ণ করার প্রমিত পরিচালন পদ্ধতি (SoP) গ্রহণ করা।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "नई दिल्ली में बांध सुरक्षा पर राष्ट्रीय समिति की 13वीं बैठक आयोजित हुई",
+    "one_liner": "बांध सुरक्षा पर राष्ट्रीय समिति की 13वीं बैठक नई दिल्ली में आयोजित की गई।",
+    "summary": "बांध सुरक्षा पर राष्ट्रीय समिति (National Committee on Dam Safety) की 13वीं बैठक केंद्रीय जल आयोग के अध्यक्ष की अध्यक्षता में नई दिल्ली में आयोजित हुई। बैठक में 31 दिसंबर 2026 तक पूरे किए जाने वाले बांध सुरक्षा अधिनियम, 2021 के अनुपालनों, जलाशयों में गाद जमा होने की चुनौतियों और गाद बहाने के लिए निचले स्तर के स्लूइस को शामिल करने पर चर्चा की गई। प्रमुख परिणामों में जलाशयों को प्रारंभिक रूप से भरने के लिए मानक संचालन प्रक्रिया को अपनाना और जांच, डिजाइन, निर्माण तथा बांध सुरक्षा एजेंसियों को मान्यता देने की आवश्यकता शामिल थी।",
+    "points": [
+     "13वीं NCDS बैठक की अध्यक्षता नई दिल्ली में केंद्रीय जल आयोग के अध्यक्ष द्वारा की गई।",
+     "बांध सुरक्षा अधिनियम, 2021 के तहत अनिवार्य अनुपालनों की समय सीमा 31 दिसंबर 2026 निर्धारित है।",
+     "बांध सुरक्षा को मजबूत करने के लिए जलाशयों को प्रारंभिक रूप से भरने की मानक संचालन प्रक्रियाएं अपनाई गईं।",
+     "विभिन्न राज्यों में कर्रानल्ला, खोकी, बोदलकासा और वेंकम्मा चेरू सहित बांधों के टूटने पर चर्चा की गई।"
+    ],
+    "static_gk": "बांध सुरक्षा अधिनियम भारत की संसद द्वारा वर्ष 2021 में पारित किया गया था।",
+    "mcqs": [
+     {
+      "question": "बांध सुरक्षा पर राष्ट्रीय समिति (NCDS) की 13वीं बैठक के दौरान समीक्षा किए गए अनिवार्य अनुपालनों की समय सीमा क्या है?",
+      "options": [
+       "31 दिसंबर 2025",
+       "31 दिसंबर 2026",
+       "31 मार्च 2027",
+       "31 दिसंबर 2027"
+      ],
+      "explanation": "बांध सुरक्षा अधिनियम, 2021 के तहत अनिवार्य अनुपालनों पर वर्तमान प्रगति की समय सीमा 31 दिसंबर 2026 निर्धारित की गई थी।"
+     },
+     {
+      "question": "13वीं NCDS बैठक के दौरान अपनाया गया प्रमुख परिणाम निम्नलिखित में से कौन सा था?",
+      "options": [
+       "जलाशयों को प्रारंभिक रूप से भरने के लिए मानक संचालन प्रक्रियाएं",
+       "भूकंपीय क्षेत्रों में कंक्रीट गुरुत्वाकर्षण बांधों पर पूर्ण प्रतिबंध",
+       "50 वर्ष से अधिक पुराने सभी बांधों को अनिवार्य रूप से सेवामुक्त करना",
+       "राज्य बांध सुरक्षा संगठनों का निजीकरण"
+      ],
+      "explanation": "बैठक का एक प्रमुख परिणाम जलाशयों को प्रारंभिक रूप से भरने के लिए मानक संचालन प्रक्रियाओं (SoP) को अपनाना था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "धरण सुरक्षेवरील राष्ट्रीय समितीची 13 वी बैठक नवी दिल्ली येथे संपन्न",
+    "one_liner": "धरण सुरक्षेवरील राष्ट्रीय समितीची 13 वी बैठक नवी दिल्ली येथे आयोजित करण्यात आली.",
+    "summary": "धरण सुरक्षेवरील राष्ट्रीय समितीची (National Committee on Dam Safety - NCDS) 13 वी बैठक केंद्रीय जल आयोगाच्या अध्यक्षांच्या अध्यक्षतेखाली नवी दिल्ली येथे पार पडली. या बैठकीत धरण सुरक्षा कायदा, 2021 अंतर्गत 31 डिसेंबर 2026 पर्यंत पूर्ण करावयाच्या अनिवार्य अनुपालनांवर, जलाशयातील गाळ साचण्याच्या आव्हानांवर आणि गाळ बाहेर काढण्यासाठी लो-लेव्हल स्लूस समाविष्ट करण्यावर चर्चा करण्यात आली. जलाशये पहिल्यांदा भरण्यासाठीच्या मानक कार्यप्रणालीचा (SOP) स्वीकार करणे आणि अन्वेषण, डिझाइन, बांधकाम तसेच धरण सुरक्षा संस्थांचे प्रमाणीकरण करणे हे या बैठकीचे प्रमुख फलित ठरले.",
+    "points": [
+     "NCDS ची 13 वी बैठक नवी दिल्लीत केंद्रीय जल आयोगाच्या अध्यक्षांच्या अध्यक्षतेखाली पार पडली.",
+     "धरण सुरक्षा कायदा, 2021 अंतर्गत अनिवार्य अनुपालनांची अंतिम मुदत 31 डिसेंबर 2026 निश्चित करण्यात आली आहे.",
+     "धरण सुरक्षा बळकट करण्यासाठी 'जलाशये पहिल्यांदा भरण्यासाठीच्या मानक कार्यप्रणाली'चा (SOP) स्वीकार करण्यात आला.",
+     "करणनाला, खोकी, बोदलकसा आणि वेंकम्मा चेरू यांसह विविध राज्यांतील धरण दुर्घटनांवर चर्चा झाली."
+    ],
+    "static_gk": "धरण सुरक्षा कायदा (Dam Safety Act) भारताच्या संसदेने 2021 मध्ये मंजूर केला होता.",
+    "mcqs": [
+     {
+      "question": "धरण सुरक्षेवरील राष्ट्रीय समितीच्या (NCDS) 13 व्या बैठकीत आढावा घेतलेल्या अनिवार्य अनुपालनांची अंतिम मुदत काय आहे?",
+      "options": [
+       "31 डिसेंबर 2025",
+       "31 डिसेंबर 2026",
+       "31 मार्च 2027",
+       "31 डिसेंबर 2027"
+      ],
+      "explanation": "धरण सुरक्षा कायदा, 2021 अंतर्गत अनिवार्य अनुपालनांच्या सध्याच्या प्रगतीसाठी 31 डिसेंबर 2026 ही अंतिम मुदत निश्चित करण्यात आली आहे."
+     },
+     {
+      "question": "13 व्या NCDS बैठकीत स्वीकारलेला महत्त्वाचा निर्णय खालीलपैकी कोणता होता?",
+      "options": [
+       "जलाशये पहिल्यांदा भरण्यासाठी मानक कार्यप्रणाली (SOP)",
+       "भूकंप प्रवण क्षेत्रांमध्ये काँक्रीट ग्रॅव्हिटी धरणांवर पूर्ण बंदी",
+       "50 वर्षांपेक्षा जुन्या सर्व धरणांचे अनिवार्य डीकमिशनिंग",
+       "राज्य धरण सुरक्षा संस्थांचे खाजगीकरण"
+      ],
+      "explanation": "या बैठकीचा एक मुख्य निर्णय म्हणजे 'जलाशये पहिल्यांदा भरण्यासाठी मानक कार्यप्रणाली' (Standard Operating Procedures - SoP) स्वीकारणे हा होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Central Water Commission",
+    "short": "CWC",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Jal Shakti",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Central Water Commission: New Delhi"
+   }
+  ]
+ },
+ {
+  "id": "9cf9a05bb25d",
+  "date": "2026-12-12",
+  "time": "2026-12-12T15:21+05:30",
+  "region": "maharashtra",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Mumbai",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348691",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "NABARD and AIIB Sign USD 200 Million Climate Financing Agreement",
+    "one_liner": "NABARD and AIIB signed a USD 200 million loan pact for India's green transition.",
+    "summary": "NABARD and the Asian Infrastructure Investment Bank have entered into a USD 200 million loan agreement under AIIB's India Climate Mitigation On-Lending Program. The facility aims to expand access to long-term funding for climate mitigation and low-carbon infrastructure projects in India, including renewable energy, storage, power transmission, and electric mobility. Under the agreement, NABARD will provide Indian rupee sub-loans, with AIIB covering up to 50 percent of the principal amount.",
+    "points": [
+     "Agreement signed for a USD 200 million loan under AIIB's India Climate Mitigation On-Lending Program.",
+     "AIIB funding can cover up to 50% of the principal amount of an eligible sub-loan.",
+     "For financing linked to a specific project or program, coverage is up to 35% of overall cost.",
+     "Loan proceeds will be disbursed by NABARD via sub-loans denominated in Indian rupees."
+    ],
+    "static_gk": "The Asian Infrastructure Investment Bank (AIIB) is headquartered in Beijing, China.",
+    "mcqs": [
+     {
+      "question": "What is the total value of the loan agreement signed between NABARD and AIIB for climate mitigation?",
+      "options": [
+       "USD 100 Million",
+       "USD 200 Million",
+       "USD 500 Million",
+       "USD 150 Million"
+      ],
+      "explanation": "NABARD and AIIB signed a USD 200 million loan agreement under AIIB's India Climate Mitigation On-Lending Program."
+     },
+     {
+      "question": "Under the NABARD-AIIB agreement, up to what percentage of a sub-loan's principal amount can AIIB funding cover?",
+      "options": [
+       "25 per cent",
+       "35 per cent",
+       "50 per cent",
+       "75 per cent"
+      ],
+      "explanation": "AIIB funding allocated to an eligible sub-loan may cover up to 50 per cent of its principal amount."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নাবার্ড এবং AIIB ২০০ মিলিয়ন মার্কিন ডলারের জলবায়ু অর্থায়ন চুক্তি স্বাক্ষর করেছে",
+    "one_liner": "ভারতের পরিবেশবান্ধব রূপান্তরের জন্য নাবার্ড এবং AIIB একটি ২০০ মিলিয়ন মার্কিন ডলারের ঋণ চুক্তি স্বাক্ষর করেছে।",
+    "summary": "ন্যাশনাল ব্যাংক ফর এগ্রিকালচার অ্যান্ড রুরাল ডেভেলপমেন্ট (NABARD) এবং এশিয়ান ইনফ্রাস্ট্রাকচার ইনভেস্টমেন্ট ব্যাংক (AIIB) ভারতের জলবায়ু প্রশমন সংক্রান্ত ঋণদান কর্মসূচির আওতায় ২০০ মিলিয়ন মার্কিন ডলারের একটি ঋণ চুক্তি স্বাক্ষর করেছে। এই সুবিধার লক্ষ্য হলো ভারতে পুনর্নবীকরণযোগ্য শক্তি, শক্তি সঞ্চয়, বিদ্যুৎ সঞ্চালন এবং বৈদ্যুতিক যান চলাচলসহ জলবায়ু প্রশমন ও স্বল্প-কার্বন পরিকাঠামো প্রকল্পগুলির জন্য দীর্ঘমেয়াদী তহবিলের সুযোগ বৃদ্ধি করা। এই চুক্তির অধীনে নাবার্ড ভারতীয় রুপিতে উপ-ঋণ প্রদান করবে, যেখানে AIIB মূল পরিমাণের ৫০ শতাংশ পর্যন্ত অর্থায়ন করবে।",
+    "points": [
+     "AIIB-এর ভারত জলবায়ু প্রশমন অন-লেন্ডিং প্রোগ্রামের অধীনে ২০০ মিলিয়ন মার্কিন ডলারের ঋণের জন্য চুক্তি স্বাক্ষরিত হয়েছে।",
+     "AIIB-এর অর্থায়ন যেকোনো যোগ্য উপ-ঋণের মূল পরিমাণের ৫০% পর্যন্ত হতে পারে।",
+     "একটি নির্দিষ্ট প্রকল্প বা কর্মসূচির সাথে যুক্ত অর্থায়নের জন্য মোট ব্যয়ের ৩৫% পর্যন্ত কভার করা হবে।",
+     "ঋণের অর্থ নাবার্ড ভারতীয় রুপিতে উপ-ঋণের মাধ্যমে বিতরণ করবে।"
+    ],
+    "static_gk": "এশিয়ান ইনফ্রাস্ট্রাকচার ইনভেস্টমেন্ট ব্যাংক (AIIB)-এর সদর দপ্তর চীনের বেইজিংয়ে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "জলবায়ু প্রশমনের জন্য NABARD এবং AIIB-এর মধ্যে স্বাক্ষরিত ঋণ চুক্তির মোট মূল্য কত?",
+      "options": [
+       "১০০ মিলিয়ন মার্কিন ডলার",
+       "২০০ মিলিয়ন মার্কিন ডলার",
+       "৫০০ মিলিয়ন মার্কিন ডলার",
+       "১৫০ মিলিয়ন মার্কিন ডলার"
+      ],
+      "explanation": "NABARD এবং AIIB তাদের ভারত জলবায়ু প্রশমন অন-লেন্ডিং প্রোগ্রামের অধীনে একটি ২০০ মিলিয়ন মার্কিন ডলারের ঋণ চুক্তি স্বাক্ষর করেছে।"
+     },
+     {
+      "question": "NABARD-AIIB চুক্তির অধীনে AIIB-এর অর্থায়ন একটি উপ-ঋণের মূল পরিমাণের সর্বোচ্চ কত শতাংশ পর্যন্ত হতে পারে?",
+      "options": [
+       "২৫ শতাংশ",
+       "৩৫ শতাংশ",
+       "৫০ শতাংশ",
+       "৭৫ শতাংশ"
+      ],
+      "explanation": "একটি যোগ্য উপ-ঋণে বরাদ্দ AIIB অর্থায়ন তার মূল পরিমাণের ৫০ শতাংশ পর্যন্ত হতে পারে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "नाबार्ड और AIIB ने 200 मिलियन अमेरिकी डॉलर के जलवायु वित्तपोषण समझौते पर हस्ताक्षर किए",
+    "one_liner": "नाबार्ड और AIIB ने भारत के हरित परिवर्तन के लिए 200 मिलियन अमेरिकी डॉलर के ऋण समझौते पर हस्ताक्षर किए।",
+    "summary": "नाबार्ड (NABARD) और एशियन इन्फ्रास्ट्रक्चर इन्वेस्टमेंट बैंक (AIIB) ने AIIB के भारत जलवायु शमन ऑन-लेंडिंग कार्यक्रम के तहत 200 मिलियन अमेरिकी डॉलर के ऋण समझौते पर हस्ताक्षर किए हैं। इस सुविधा का उद्देश्य भारत में जलवायु शमन और कम कार्बन वाले बुनियादी ढांचे की परियोजनाओं, जिनमें नवीकरणीय ऊर्जा, भंडारण, बिजली पारेषण और इलेक्ट्रिक गतिशीलता शामिल हैं, के लिए दीर्घकालिक वित्तपोषण तक पहुंच का विस्तार करना है। समझौते के तहत, नाबार्ड भारतीय रुपये में उप-ऋण प्रदान करेगा, जिसमें AIIB मूल राशि का 50 प्रतिशत तक कवर करेगा।",
+    "points": [
+     "AIIB के भारत जलवायु शमन ऑन-लेंडिंग कार्यक्रम के तहत 200 मिलियन अमेरिकी डॉलर के ऋण समझौते पर हस्ताक्षर किए गए।",
+     "AIIB का वित्तपोषण पात्र उप-ऋण की मूल राशि का 50% तक कवर कर सकता है।",
+     "किसी विशिष्ट परियोजना या कार्यक्रम से जुड़े वित्तपोषण के लिए, यह कवरेज कुल लागत का 35% तक है।",
+     "ऋण राशि नाबार्ड द्वारा भारतीय रुपये में उप-ऋण के माध्यम से वितरित की जाएगी।"
+    ],
+    "static_gk": "एशियन इन्फ्रास्ट्रक्चर इन्वेस्टमेंट बैंक (AIIB) का मुख्यालय बीजिंग, चीन में स्थित है।",
+    "mcqs": [
+     {
+      "question": "जलवायु शमन के लिए नाबार्ड और AIIB के बीच हस्ताक्षरित ऋण समझौते का कुल मूल्य कितना है?",
+      "options": [
+       "100 मिलियन अमेरिकी डॉलर",
+       "200 मिलियन अमेरिकी डॉलर",
+       "500 मिलियन अमेरिकी डॉलर",
+       "150 मिलियन अमेरिकी डॉलर"
+      ],
+      "explanation": "नाबार्ड और AIIB ने AIIB के भारत जलवायु शमन ऑन-लेंडिंग कार्यक्रम के तहत 200 मिलियन अमेरिकी डॉलर के ऋण समझौते पर हस्ताक्षर किए।"
+     },
+     {
+      "question": "नाबार्ड-AIIB समझौते के तहत, AIIB वित्तपोषण किसी उप-ऋण की मूल राशि का कितने प्रतिशत तक कवर कर सकता है?",
+      "options": [
+       "25 प्रतिशत",
+       "35 प्रतिशत",
+       "50 प्रतिशत",
+       "75 प्रतिशत"
+      ],
+      "explanation": "पात्र उप-ऋण के लिए आवंटित AIIB वित्तपोषण उसकी मूल राशि का 50 प्रतिशत तक कवर कर सकता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नाबार्ड आणि AIIB यांच्यात 200 दशलक्ष अमेरिकन डॉलर्सच्या हवामान वित्तपुरवठा करारावर स्वाक्षरी",
+    "one_liner": "भारताच्या हरित संक्रमणासाठी नाबार्ड आणि AIIB ने 200 दशलक्ष अमेरिकन डॉलर्सच्या कर्ज करारावर स्वाक्षरी केली.",
+    "summary": "नाबार्ड (NABARD) आणि एशियन इन्फ्रास्ट्रक्चर इन्व्हेस्टमेंट बँक (AIIB) यांनी AIIB च्या 'इंडिया क्लायमेट मिटिगेशन ऑन-लेंडिंग प्रोग्राम' अंतर्गत 200 दशलक्ष अमेरिकन डॉलर्सच्या कर्ज करारावर स्वाक्षरी केली आहे. या सुविधेचा उद्देश भारतातील अक्षय ऊर्जा, ऊर्जा साठवणूक, वीज पारेषण आणि इलेक्ट्रिक मोबिलिटी यांसारख्या हवामान बदल कमी करणाऱ्या आणि कमी-कार्बन उत्सर्जन पायाभूत सुविधा प्रकल्पांसाठी दीर्घकालीन निधी उपलब्ध करून देणे आहे. या करारांतर्गत, नाबार्ड भारतीय रुपयांमध्ये उप-कर्ज देईल, ज्यामध्ये AIIB मूळ मुद्दलाच्या 50 टक्क्यांपर्यंत निधी पुरवेल.",
+    "points": [
+     "AIIB च्या इंडिया क्लायमेट मिटिगेशन ऑन-लेंडिंग प्रोग्राम अंतर्गत 200 दशलक्ष अमेरिकन डॉलर्सच्या कर्जासाठी करार करण्यात आला.",
+     "AIIB चा निधी पात्र उप-कर्जाच्या मूळ मुद्दलाच्या 50% पर्यंत भाग कव्हर करू शकतो.",
+     "विशिष्ट प्रकल्प किंवा कार्यक्रमाशी जोडलेल्या वित्तपुरवठ्यासाठी, एकूण खर्चाच्या 35% पर्यंत कव्हरेज दिले जाईल.",
+     "कर्जाची रक्कम नाबार्डद्वारे भारतीय रुपयांमध्ये उप-कर्जाच्या स्वरूपात वितरित केली जाईल."
+    ],
+    "static_gk": "एशियन इन्फ्रास्ट्रक्चर इन्व्हेस्टमेंट बँक (AIIB) चे मुख्यालय बीजिंग, चीन येथे आहे.",
+    "mcqs": [
+     {
+      "question": "हवामान बदल रोखण्यासाठी नाबार्ड आणि AIIB यांच्यात स्वाक्षरी झालेल्या कर्ज कराराचे एकूण मूल्य किती आहे?",
+      "options": [
+       "100 दशलक्ष अमेरिकन डॉलर्स",
+       "200 दशलक्ष अमेरिकन डॉलर्स",
+       "500 दशलक्ष अमेरिकन डॉलर्स",
+       "150 दशलक्ष अमेरिकन डॉलर्स"
+      ],
+      "explanation": "नाबार्ड आणि AIIB यांनी AIIB च्या 'इंडिया क्लायमेट मिटिगेशन ऑन-लेंडिंग प्रोग्राम' अंतर्गत 200 दशलक्ष अमेरिकन डॉलर्सच्या कर्ज करारावर स्वाक्षरी केली."
+     },
+     {
+      "question": "नाबार्ड-AIIB करारानुसार, उप-कर्जाच्या मूळ रकमेच्या किती टक्क्यांपर्यंत निधी AIIB कव्हर करू शकते?",
+      "options": [
+       "25 टक्के",
+       "35 टक्के",
+       "50 टक्के",
+       "75 टक्के"
+      ],
+      "explanation": "पात्र उप-कर्जासाठी वाटप करण्यात आलेला AIIB चा निधी त्याच्या मूळ मुद्दलाच्या 50 टक्क्यांपर्यंत भाग कव्हर करू शकतो."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Bank for Agriculture and Rural Development",
+    "short": "NABARD",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Asian Infrastructure Investment Bank",
+    "short": "AIIB",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of National Bank for Agriculture and Rural Development: Mumbai",
+    "bn": "ন্যাশনাল ব্যাংক ফর এগ্রিকালচার অ্যান্ড রুরাল ডেভেলপমেন্ট-এর সদর দপ্তর: মুম্বই",
+    "hi": "राष्ट्रीय कृषि और ग्रामीण विकास बैंक का मुख्यालय: मुम्बई",
+    "mr": "राष्ट्रीय शेती व ग्रामीण विकास बँक चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Headquarters of Asian Infrastructure Investment Bank: Beijing",
+    "bn": "এশীয় পরিকাঠামো বিনিয়োগ ব্যাংক-এর সদর দপ্তর: বেইজিং",
+    "hi": "एशियाई इन्फ्रास्ट्रक्चर इनवेस्टमेंट बैंक का मुख्यालय: बीजिंग"
+   },
+   {
+    "en": "Asian Infrastructure Investment Bank was established in 2014",
+    "bn": "এশীয় পরিকাঠামো বিনিয়োগ ব্যাংক প্রতিষ্ঠিত হয় 2014 সালে",
+    "hi": "एशियाई इन्फ्रास्ट्रक्चर इनवेस्टमेंट बैंक की स्थापना: 2014"
+   }
+  ]
+ },
+ {
+  "id": "eed676aae047",
+  "date": "2026-12-12",
+  "time": "2026-12-12T15:21+05:30",
+  "region": "gujarat",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348713",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Gujarat's Dholavira Named Best Tourism Village 2026 by UNWTO",
+    "one_liner": "Dholavira in Gujarat has been recognised as a Best Tourism Village 2026 by UNWTO.",
+    "summary": "Dholavira, situated in the Kutch district of Gujarat, has been honoured as a 'Best Tourism Village 2026' by the United Nations World Tourism Organization. Prime Minister Narendra Modi praised the recognition, observing that it adds another major milestone for Kutch following Dhordo's recognition in 2023. The achievement highlights the vibrant culture, rich heritage, and hospitality of the region while bolstering tourism potential in Gujarat.",
+    "points": [
+     "UNWTO recognized Dholavira in Gujarat as a 'Best Tourism Village 2026'.",
+     "Dholavira is located in the Kutch district of Gujarat.",
+     "Dhordo, also located in Kutch, received UNWTO recognition earlier in 2023.",
+     "Prime Minister Narendra Modi hailed the tribute to Kutch's heritage and hospitality."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which village in Gujarat was recognised as a 'Best Tourism Village 2026' by the UNWTO?",
+      "options": [
+       "Dhordo",
+       "Mandvi",
+       "Dholavira",
+       "Lothal"
+      ],
+      "explanation": "Dholavira was selected as a 'Best Tourism Village 2026' by the United Nations World Tourism Organization (UNWTO)."
+     },
+     {
+      "question": "Which other village in Kutch, Gujarat previously received Best Tourism Village recognition from UNWTO in 2023?",
+      "options": [
+       "Dhordo",
+       "Bhujodi",
+       "Khavda",
+       "Lakhpat"
+      ],
+      "explanation": "Dhordo from Kutch received the UNWTO Best Tourism Village recognition in 2023."
+     }
+    ]
+   },
+   "bn": {
+    "title": "গুজরাটের ধোলাভিরা UNWTO দ্বারা 'সেরা পর্যটন গ্রাম ২০২৬' হিসেবে স্বীকৃতি পেয়েছে",
+    "one_liner": "গুজরাটের ধোলাভিরা UNWTO কর্তৃক 'সেরা পর্যটন গ্রাম ২০২৬' হিসেবে স্বীকৃতি পেয়েছে।",
+    "summary": "গুজরাটের কচ্ছ জেলায় অবস্থিত ধোলাভিরা রাষ্ট্রসংঘের বিশ্ব পর্যটন সংস্থা (UNWTO) দ্বারা 'সেরা পর্যটন গ্রাম ২০২৬' হিসেবে সম্মানিত হয়েছে। প্রধানমন্ত্রী নরেন্দ্র মোদী এই স্বীকৃতির প্রশংসা করে উল্লেখ করেছেন যে, ২০২৩ সালে ধোরদোর স্বীকৃতির পর এটি কচ্ছের জন্য আরেকটি বড় মাইলফলক। এই অর্জন গুজরাটের পর্যটন সম্ভাবনাকে সমৃদ্ধ করার পাশাপাশি এই অঞ্চলের প্রাণবন্ত সংস্কৃতি, সমৃদ্ধ ঐতিহ্য এবং আতিথেয়তাকে তুলে ধরে।",
+    "points": [
+     "UNWTO গুজরাটের ধোলাভিরাকে 'সেরা পর্যটন গ্রাম ২০২৬' হিসেবে স্বীকৃতি দিয়েছে।",
+     "ধোলাভিরা গুজরাটের কচ্ছ জেলায় অবস্থিত।",
+     "কচ্ছের ধোরদো এর আগে ২০২৩ সালে UNWTO স্বীকৃতি পেয়েছিল।",
+     "প্রধানমন্ত্রী নরেন্দ্র মোদী কচ্ছের ঐতিহ্য ও আতিথেয়তার এই সম্মানকে সাধুবাদ জানিয়েছেন।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "গুজরাটের কোন গ্রামটিকে UNWTO 'সেরা পর্যটন গ্রাম ২০২৬' হিসেবে স্বীকৃতি দিয়েছে?",
+      "options": [
+       "ধোরদো",
+       "মান্ডভি",
+       "ধোলাভিরা",
+       "লোথাল"
+      ],
+      "explanation": "ধোলাভিরা রাষ্ট্রসংঘের বিশ্ব পর্যটন সংস্থা (UNWTO) দ্বারা 'সেরা পর্যটন গ্রাম ২০২৬' হিসেবে নির্বাচিত হয়েছে।"
+     },
+     {
+      "question": "গুজরাটের কচ্ছের অন্য কোন গ্রামটি এর আগে ২০২৩ সালে UNWTO থেকে সেরা পর্যটন গ্রামের স্বীকৃতি পেয়েছিল?",
+      "options": [
+       "ধোরদো",
+       "ভুজোড়ি",
+       "খাভদা",
+       "লাখপত"
+      ],
+      "explanation": "কচ্ছের ধোরদো গ্রামটি ২০২৩ সালে UNWTO সেরা পর্যটন গ্রামের স্বীকৃতি পেয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "गुजरात के धोलावीरा को UNWTO द्वारा सर्वश्रेष्ठ पर्यटन गांव 2026 घोषित किया गया",
+    "one_liner": "गुजरात के धोलावीरा को UNWTO द्वारा सर्वश्रेष्ठ पर्यटन गांव 2026 के रूप में मान्यता दी गई है।",
+    "summary": "गुजरात के कच्छ जिले में स्थित धोलावीरा को संयुक्त राष्ट्र विश्व पर्यटन संगठन (UNWTO) द्वारा 'सर्वश्रेष्ठ पर्यटन गांव 2026' के रूप में सम्मानित किया गया है। प्रधानमंत्री नरेंद्र मोदी ने इस मान्यता की सराहना करते हुए कहा कि 2023 में धोर्डो की मान्यता के बाद यह कच्छ के लिए एक और बड़ी उपलब्धि है। यह उपलब्धि गुजरात में पर्यटन की संभावनाओं को बढ़ावा देते हुए क्षेत्र की जीवंत संस्कृति, समृद्ध विरासत और आतिथ्य सत्कार को उजागर करती है।",
+    "points": [
+     "UNWTO ने गुजरात के धोलावीरा को 'सर्वश्रेष्ठ पर्यटन गांव 2026' के रूप में मान्यता दी।",
+     "धोलावीरा गुजरात के कच्छ जिले में स्थित है।",
+     "कच्छ में ही स्थित धोर्डो को इससे पहले 2023 में UNWTO से मान्यता मिली थी।",
+     "प्रधानमंत्री नरेंद्र मोदी ने कच्छ की विरासत और आतिथ्य सत्कार के इस सम्मान की सराहना की।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "गुजरात के किस गांव को UNWTO द्वारा 'सर्वश्रेष्ठ पर्यटन गांव 2026' के रूप में मान्यता दी गई?",
+      "options": [
+       "धोर्डो",
+       "मांडवी",
+       "धोलावीरा",
+       "लोथल"
+      ],
+      "explanation": "धोलावीरा को संयुक्त राष्ट्र विश्व पर्यटन संगठन (UNWTO) द्वारा 'सर्वश्रेष्ठ पर्यटन गांव 2026' के रूप में चुना गया।"
+     },
+     {
+      "question": "गुजरात के कच्छ के किस अन्य गांव को पूर्व में 2023 में UNWTO से सर्वश्रेष्ठ पर्यटन गांव की मान्यता मिली थी?",
+      "options": [
+       "धोर्डो",
+       "भुजोड़ी",
+       "खावड़ा",
+       "लखपत"
+      ],
+      "explanation": "कच्छ के धोर्डो को वर्ष 2023 में UNWTO सर्वश्रेष्ठ पर्यटन गांव की मान्यता प्राप्त हुई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "गुजरातमधील धोलाविरा UNWTO द्वारे 'सर्वोत्कृष्ट पर्यटन गाव 2026' म्हणून घोषित",
+    "one_liner": "गुजरातमधील धोलाविरा गावाला UNWTO द्वारे सर्वोत्कृष्ट पर्यटन गाव 2026 चा बहुमान मिळाला आहे.",
+    "summary": "गुजरातमधील कच्छ जिल्ह्यात असलेल्या धोलाविरा गावाला संयुक्त राष्ट्र जागतिक पर्यटन संघटनेने (United Nations World Tourism Organization - UNWTO) 'सर्वोत्कृष्ट पर्यटन गाव 2026' (Best Tourism Village 2026) म्हणून सन्मानित केले आहे. पंतप्रधान नरेंद्र मोदी यांनी या सन्मानाचे कौतुक केले असून, 2023 मध्ये धोर्डोला मिळालेल्या मान्यतेनंतर कच्छसाठी हा आणखी एक मोठा टप्पा असल्याचे नमूद केले. हे यश या प्रदेशाची दोलायमान संस्कृती, समृद्ध वारसा आणि आदरातिथ्य अधोरेखित करते तसेच गुजरातमधील पर्यटन क्षमतेला चालना देते.",
+    "points": [
+     "UNWTO ने गुजरातमधील धोलाविरा गावाला 'सर्वोत्कृष्ट पर्यटन गाव 2026' म्हणून मान्यता दिली.",
+     "धोलाविरा हे गुजरातमधील कच्छ जिल्ह्यात स्थित आहे.",
+     "कच्छमधीलच धोर्डो या गावाला यापूर्वी 2023 मध्ये UNWTO कडून मान्यता मिळाली होती.",
+     "पंतप्रधान नरेंद्र मोदी यांनी कच्छचा वारसा आणि आदरातिथ्याला मिळालेल्या या सन्मानाचे स्वागत केले."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "गुजरातमधील कोणत्या गावाला UNWTO द्वारे 'सर्वोत्कृष्ट पर्यटन गाव 2026' म्हणून घोषित करण्यात आले?",
+      "options": [
+       "धोर्डो",
+       "मांडवी",
+       "धोलाविरा",
+       "लोथल"
+      ],
+      "explanation": "संयुक्त राष्ट्र जागतिक पर्यटन संघटनेने (UNWTO) धोलाविरा गावाची 'सर्वोत्कृष्ट पर्यटन गाव 2026' म्हणून निवड केली आहे."
+     },
+     {
+      "question": "कच्छ, गुजरातमधील इतर कोणत्या गावाला यापूर्वी 2023 मध्ये UNWTO कडून सर्वोत्कृष्ट पर्यटन गाव म्हणून सन्मान मिळाला होता?",
+      "options": [
+       "धोर्डो",
+       "भुजोडी",
+       "खावडा",
+       "लखपत"
+      ],
+      "explanation": "कच्छमधील धोर्डो गावाला 2023 मध्ये UNWTO सर्वोत्कृष्ट पर्यटन गावाचा सन्मान मिळाला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "United Nations World Tourism Organization",
+    "short": "UNWTO",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "Gujarat",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of United Nations World Tourism Organization: Madrid",
+    "bn": "বিশ্ব পর্যটন সংস্থা-এর সদর দপ্তর: মাদ্রিদ",
+    "hi": "विश्व पर्यटन संगठन का मुख्यालय: मद्रिद"
+   },
+   {
+    "en": "United Nations World Tourism Organization was established in 1975",
+    "bn": "বিশ্ব পর্যটন সংস্থা প্রতিষ্ঠিত হয় 1975 সালে",
+    "hi": "विश्व पर्यटन संगठन की स्थापना: 1975"
+   },
+   {
+    "en": "Capital of Gujarat: Gandhinagar",
+    "bn": "গুজরাত-এর রাজধানী: গান্ধীনগর",
+    "hi": "गुजरात की राजधानी: गाँधीनगर",
+    "mr": "गुजरात ची राजधानी: गांधीनगर"
+   }
+  ]
+ },
+ {
+  "id": "b9c1902907a2",
+  "date": "2026-12-12",
+  "time": "2026-12-12T15:21+05:30",
+  "region": "gujarat",
+  "category": "awards",
+  "tags": [
+   "SSC",
+   "Police Bharti",
+   "State PSC"
+  ],
+  "source_name": "PIB Ahmedabad",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348708",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "NFSU Recognized in DSCI Excellence Awards in Cybersecurity and Forensics",
+    "one_liner": "NFSU was named a finalist in the DSCI Excellence Awards in cybersecurity and digital forensics.",
+    "summary": "The National Forensic Sciences University has been recognized as a finalist for the prestigious DSCI Excellence Award in Cybersecurity and Digital Forensics, marking its third consecutive year of recognition. Dr. Archana Patel received the honour on behalf of the university in New Delhi. Vice Chancellor (In-charge) Prof. (Dr.) S. O. Junare commended the School of Cyber Security and Digital Forensics for sustaining top-tier national excellence.",
+    "points": [
+     "NFSU was named a finalist at the DSCI Excellence Awards in Cybersecurity and Digital Forensics.",
+     "This marks the third consecutive year of DSCI award recognition for the university.",
+     "NFSU previously won the top honour in this category for two straight years.",
+     "The recognition was received in New Delhi by Dr. Archana Patel on behalf of NFSU."
+    ],
+    "static_gk": "The National Forensic Sciences University is an institution of national importance headquartered in Gandhinagar, Gujarat.",
+    "mcqs": [
+     {
+      "question": "Which university earned recognition at the DSCI Excellence Awards for the third consecutive year in Cybersecurity and Digital Forensics?",
+      "options": [
+       "Rashtriya Raksha University",
+       "National Forensic Sciences University",
+       "Indian Institute of Science",
+       "Jawaharlal Nehru University"
+      ],
+      "explanation": "National Forensic Sciences University (NFSU) was recognized for the third consecutive year at the DSCI Excellence Awards."
+     },
+     {
+      "question": "Under which domain did National Forensic Sciences University receive the DSCI Excellence Award recognition?",
+      "options": [
+       "Cybersecurity and Digital Forensics",
+       "Ballistics and DNA Profiling",
+       "Forensic Toxicology and Pharmacology",
+       "Document Verification and Fingerprinting"
+      ],
+      "explanation": "The recognition was conferred in the category of Cybersecurity and Digital Forensics."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সাইবার নিরাপত্তা ও ফরেনসিক্সে DSCI উৎকর্ষ পুরস্কারে স্বীকৃতি পেল NFSU",
+    "one_liner": "সাইবার নিরাপত্তা এবং ডিজিটাল ফরেনসিক্সে DSCI এক্সিলেন্স অ্যাওয়ার্ডে ফাইনালিস্ট হিসেবে নাম উঠেছে NFSU-এর।",
+    "summary": "ন্যাশনাল ফরেনসিক সায়েন্সেস ইউনিভার্সিটি (NFSU) সাইবার নিরাপত্তা ও ডিজিটাল ফরেনসিক্সে মর্যাদাপূর্ণ DSCI এক্সিলেন্স অ্যাওয়ার্ডের জন্য ফাইনালিস্ট হিসেবে মনোনীত হয়েছে, যা বিশ্ববিদ্যালয়টির টানা তৃতীয় বছরের স্বীকৃতি। নতুন দিল্লিতে বিশ্ববিদ্যালয়ের পক্ষে এই সম্মাননা গ্রহণ করেন ড. অর্চনা প্যাটেল। ভারপ্রাপ্ত উপাচার্য অধ্যাপক (ড.) এস. ও. জুনাড়ে শীর্ষস্তরের জাতীয় উৎকর্ষতা বজায় রাখার জন্য স্কুল অফ সাইবার সিকিউরিটি অ্যান্ড ডিজিটাল ফরেনসিক্সের প্রশংসা করেছেন।",
+    "points": [
+     "সাইবার নিরাপত্তা ও ডিজিটাল ফরেনসিক্সে DSCI এক্সিলেন্স অ্যাওয়ার্ডে NFSU ফাইনালিস্ট হিসেবে নির্বাচিত হয়েছে।",
+     "এটি বিশ্ববিদ্যালয়ের জন্য টানা তৃতীয় বছরের DSCI পুরষ্কার স্বীকৃতি।",
+     "NFSU এর আগে টানা দুই বছর এই বিভাগে শীর্ষ সম্মান অর্জন করেছিল।",
+     "নতুন দিল্লিতে NFSU-এর পক্ষ থেকে এই সম্মাননা গ্রহণ করেন ড. অর্চনা প্যাটেল।"
+    ],
+    "static_gk": "ন্যাশনাল ফরেনসিক সায়েন্সেস ইউনিভার্সিটি হলো একটি জাতীয় গুরুত্বসম্পন্ন প্রতিষ্ঠান, যার সদর দপ্তর গুজরাটের গান্ধীনগরে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "সাইবার নিরাপত্তা ও ডিজিটাল ফরেনসিক্সে টানা তৃতীয় বছরের জন্য কোন বিশ্ববিদ্যালয় DSCI এক্সিলেন্স অ্যাওয়ার্ডে স্বীকৃতি অর্জন করেছে?",
+      "options": [
+       "রাষ্ট্রীয় রক্ষা বিশ্ববিদ্যালয়",
+       "ন্যাশনাল ফরেনসিক সায়েন্সেস ইউনিভার্সিটি",
+       "ইন্ডিয়ান ইনস্টিটিউট অফ সায়েন্স",
+       "জওহরলাল নেহরু বিশ্ববিদ্যালয়"
+      ],
+      "explanation": "ন্যাশনাল ফরেনসিক সায়েন্সেস ইউনিভার্সিটি (NFSU) টানা তৃতীয় বছরের জন্য DSCI এক্সিলেন্স অ্যাওয়ার্ডে স্বীকৃতি পেয়েছে।"
+     },
+     {
+      "question": "কোন ক্ষেত্রে ন্যাশনাল ফরেনসিক সায়েন্সেস ইউনিভার্সিটি DSCI এক্সিলেন্স অ্যাওয়ার্ডের স্বীকৃতি পেয়েছে?",
+      "options": [
+       "সাইবার নিরাপত্তা এবং ডিজিটাল ফরেনসিক্স",
+       "ব্যালিস্টিক এবং ডিএনএ প্রোফাইলিং",
+       "ফরেনসিক টক্সিকোলজি এবং ফার্মাকোলজি",
+       "নথি যাচাইকরণ এবং ফিঙ্গারপ্রিন্টিং"
+      ],
+      "explanation": "এই স্বীকৃতিটি সাইবার নিরাপত্তা এবং ডিজিটাল ফরেনসিক্স বিভাগে প্রদান করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NFSU को साइबर सुरक्षा और फोरेंसिक में DSCI उत्कृष्टता पुरस्कारों में मिली मान्यता",
+    "one_liner": "NFSU को साइबर सुरक्षा और डिजिटल फोरेंसिक में DSCI उत्कृष्टता पुरस्कारों में फाइनलिस्ट नामित किया गया।",
+    "summary": "राष्ट्रीय फोरेंसिक विज्ञान विश्वविद्यालय (National Forensic Sciences University) को साइबर सुरक्षा और डिजिटल फोरेंसिक में प्रतिष्ठित DSCI उत्कृष्टता पुरस्कार के लिए फाइनलिस्ट के रूप में मान्यता दी गई है, जो इसकी लगातार तीसरे वर्ष की मान्यता है। नई दिल्ली में विश्वविद्यालय की ओर से डॉ. अर्चना पटेल ने यह सम्मान प्राप्त किया। प्रभारी कुलपति प्रो. (डॉ.) एस. ओ. जुनारे ने शीर्ष स्तर की राष्ट्रीय उत्कृष्टता बनाए रखने के लिए स्कूल ऑफ साइबर सिक्योरिटी एंड डिजिटल फोरेंसिक की सराहना की।",
+    "points": [
+     "NFSU को साइबर सुरक्षा और डिजिटल फोरेंसिक में DSCI उत्कृष्टता पुरस्कारों में फाइनलिस्ट नामित किया गया।",
+     "यह विश्वविद्यालय के लिए DSCI पुरस्कार मान्यता का लगातार तीसरा वर्ष है।",
+     "NFSU ने पहले लगातार दो वर्षों तक इस श्रेणी में शीर्ष सम्मान जीता था।",
+     "यह मान्यता नई दिल्ली में NFSU की ओर से डॉ. अर्चना पटेल द्वारा प्राप्त की गई।"
+    ],
+    "static_gk": "राष्ट्रीय फोरेंसिक विज्ञान विश्वविद्यालय राष्ट्रीय महत्व का एक संस्थान है, जिसका मुख्यालय गांधीनगर, गुजरात में है।",
+    "mcqs": [
+     {
+      "question": "किस विश्वविद्यालय ने साइबर सुरक्षा और डिजिटल फोरेंसिक में लगातार तीसरे वर्ष DSCI उत्कृष्टता पुरस्कारों में मान्यता प्राप्त की?",
+      "options": [
+       "राष्ट्रीय रक्षा विश्वविद्यालय",
+       "राष्ट्रीय फोरेंसिक विज्ञान विश्वविद्यालय",
+       "भारतीय विज्ञान संस्थान",
+       "जवाहरलाल नेहरू विश्वविद्यालय"
+      ],
+      "explanation": "राष्ट्रीय फोरेंसिक विज्ञान विश्वविद्यालय (NFSU) को DSCI उत्कृष्टता पुरस्कारों में लगातार तीसरे वर्ष मान्यता प्रदान की गई।"
+     },
+     {
+      "question": "राष्ट्रीय फोरेंसिक विज्ञान विश्वविद्यालय को किस क्षेत्र के तहत DSCI उत्कृष्टता पुरस्कार मान्यता प्राप्त हुई?",
+      "options": [
+       "साइबर सुरक्षा और डिजिटल फोरेंसिक",
+       "बैलिस्टिक्स और डीएनए प्रोफाइलिंग",
+       "फोरेंसिक विष विज्ञान और फार्माकोलॉजी",
+       "दस्तावेज़ सत्यापन और फिंगरप्रिंटिंग"
+      ],
+      "explanation": "यह मान्यता साइबर सुरक्षा और डिजिटल फोरेंसिक की श्रेणी में प्रदान की गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "सायबर सुरक्षा आणि फॉरेन्सिक्समधील DSCI एक्सलन्स अवॉर्ड्समध्ये NFSU चा गौरव",
+    "one_liner": "सायबर सुरक्षा आणि डिजिटल फॉरेन्सिक्समधील DSCI एक्सलन्स अवॉर्ड्समध्ये NFSU ची अंतिम फेरीत (फायनलिस्ट) निवड झाली.",
+    "summary": "नॅशनल फॉरेन्सिक सायन्सेस युनिव्हर्सिटीने (National Forensic Sciences University - NFSU) सायबर सुरक्षा आणि डिजिटल फॉरेन्सिक्समधील प्रतिष्ठित DSCI एक्सलन्स अवॉर्डसाठी फायनलिस्ट म्हणून स्थान मिळवले असून, या पुरस्कारांमध्ये मान्यता मिळण्याचे हे तिचे सलग तिसरे वर्ष आहे. नवी दिल्ली येथे विद्यापीठाच्या वतीने डॉ. अर्चना पटेल यांनी हा सन्मान स्वीकारला. प्रभारी कुलगुरू प्रा. (डॉ.) एस. ओ. जुनाऱ्यांनी उच्च दर्जाचे राष्ट्रीय उत्कृष्टतेचे सातत्य राखल्याबद्दल स्कूल ऑफ सायबर सिक्युरिटी अँड डिजिटल फॉरेन्सिक्सचे अभिनंदन केले.",
+    "points": [
+     "सायबर सुरक्षा आणि डिजिटल फॉरेन्सिक्समधील DSCI एक्सलन्स अवॉर्ड्समध्ये NFSU ची फायनलिस्ट म्हणून निवड झाली.",
+     "विद्यापीठाला DSCI पुरस्कार सन्मान मिळण्याचे हे सलग तिसरे वर्ष आहे.",
+     "NFSU ने यापूर्वी सलग दोन वर्षे या श्रेणीतील सर्वोच्च बहुमान पटकावला होता.",
+     "हा सन्मान नवी दिल्ली येथे NFSU च्या वतीने डॉ. अर्चना पटेल यांनी स्वीकारला."
+    ],
+    "static_gk": "नॅशनल फॉरेन्सिक सायन्सेस युनिव्हर्सिटी ही गांधीनगर, गुजरात येथे मुख्यालय असलेली राष्ट्रीय महत्त्वाचे संस्था (Institute of National Importance) आहे.",
+    "mcqs": [
+     {
+      "question": "सायबर सुरक्षा आणि डिजिटल फॉरेन्सिक्समध्ये सलग तिसऱ्या वर्षी DSCI एक्सलन्स अवॉर्ड्समध्ये कोणत्या विद्यापीठाचा गौरव झाला?",
+      "options": [
+       "राष्ट्रीय रक्षा विद्यापीठ",
+       "नॅशनल फॉरेन्सिक सायन्सेस युनिव्हर्सिटी",
+       "भारतीय विज्ञान संस्था (IISc)",
+       "जवाहरलाल नेहरू विद्यापीठ"
+      ],
+      "explanation": "नॅशनल फॉरेन्सिक सायन्सेस युनिव्हर्सिटीने (NFSU) DSCI एक्सलन्स अवॉर्ड्समध्ये सलग तिसऱ्या वर्षी हा बहुमान मिळवला."
+     },
+     {
+      "question": "नॅशनल फॉरेन्सिक सायन्सेस युनिव्हर्सिटीला कोणत्या क्षेत्रात DSCI एक्सलन्स अवॉर्ड सन्मान मिळाला?",
+      "options": [
+       "सायबर सुरक्षा आणि डिजिटल फॉरेन्सिक्स",
+       "बॅलिस्टिक्स आणि डीएनए प्रोफाइलिंग",
+       "फॉरेन्सिक टॉक्सिकॉलॉजी आणि फार्माकोलॉजी",
+       "दस्तऐवज पडताळणी आणि फिंगरप्रिंटिंग"
+      ],
+      "explanation": "हा सन्मान 'सायबर सुरक्षा आणि डिजिटल फॉरेन्सिक्स' या श्रेणीत प्रदान करण्यात आला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Forensic Sciences University",
+    "short": "NFSU",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Home Affairs",
+    "short": "MHA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": []
+ },
+ {
+  "id": "81c72cc60d4f",
+  "date": "2026-12-12",
+  "time": "2026-12-12T15:21+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348742",
+  "answers": [
+   3,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Combined Graduation Parade Held at Air Force Academy Hyderabad",
+    "one_liner": "A total of 252 Flight Cadets were commissioned into the IAF at AFA Dundigal's Combined Graduation Parade.",
+    "summary": "The Combined Graduation Parade of the 218th Course took place at the Air Force Academy in Dundigal, Hyderabad. Air Marshal VB Edirisinghe, Commander of the Sri Lanka Air Force, reviewed the parade and conferred the President's Commission. A total of 252 Flight Cadets, including 53 women, joined the IAF, while trainees from Kenya, Vietnam, the Indian Navy, and the Indian Coast Guard received flying wings. Flying Officer Lakshay Sachdeva earned the Nawanagar Sword of Honour.",
+    "points": [
+     "252 Flight Cadets (including 53 women) commissioned into the Indian Air Force at AFA Dundigal.",
+     "Air Marshal VB Edirisinghe, Commander of the Sri Lanka Air Force, served as the Reviewing Officer.",
+     "Flying Officer Lakshay Sachdeva received the President's Plaque and Nawanagar Sword of Honour for the Flying branch.",
+     "Flying Officer Mohit Yadav won the President's Plaque for topping the Ground Duty branches."
+    ],
+    "static_gk": "The Air Force Academy of India is located at Dundigal near Hyderabad in Telangana.",
+    "mcqs": [
+     {
+      "question": "Who served as the Reviewing Officer at the Combined Graduation Parade of No. 218 Course at the Air Force Academy, Dundigal?",
+      "options": [
+       "Air Marshal Rahul Bhasin",
+       "Air Marshal S Shrinivas",
+       "Air Chief Marshal Amar Preet Singh",
+       "Air Marshal VB Edirisinghe"
+      ],
+      "explanation": "Air Marshal VB Edirisinghe, Commander of the Sri Lanka Air Force, reviewed the parade and conferred the President's Commission."
+     },
+     {
+      "question": "Which officer was awarded the 'Nawanagar Sword of Honour' at the Combined Graduation Parade at Dundigal?",
+      "options": [
+       "Flying Officer Lakshay Sachdeva",
+       "Flying Officer Mohit Yadav",
+       "Flying Officer Spandan Satpathy",
+       "Flying Officer Madhu Vadali"
+      ],
+      "explanation": "Flying Officer Lakshay Sachdeva from the Flying branch won the President's Plaque and the Nawanagar Sword of Honour."
+     }
+    ]
+   },
+   "bn": {
+    "title": "হায়দ্রাবাদের এয়ার ফোর্স একাডেমিতে কম্বাইন্ড গ্র্যাজুয়েশন প্যারেড অনুষ্ঠিত হলো",
+    "one_liner": "এএফএ দুন্দিগালের কম্বাইন্ড গ্র্যাজুয়েশন প্যারেডে মোট ২৫২ জন ফ্লাইট ক্যাডেট ভারতীয় বিমানবাহিনীতে (IAF) কমিশন লাভ করলেন।",
+    "summary": "হায়দ্রাবাদের দুন্দিগালের এয়ার ফোর্স একাডেমিতে (AFA) ২১৮তম কোর্সের কম্বাইন্ড গ্র্যাজুয়েশন প্যারেড অনুষ্ঠিত হলো। শ্রীলঙ্কা বিমানবাহিনীর প্রধান এয়ার মার্শাল ভিবি এদিরিসিংহে প্যারেড পরিদর্শন করেন এবং রাষ্ট্রপতির কমিশন প্রদান করেন। ৫৩ জন মহিলা সহ মোট ২৫২ জন ফ্লাইট ক্যাডেট ভারতীয় বিমানবাহিনীতে যোগ দেন, পাশাপাশি কেনিয়া, ভিয়েতনাম, ভারতীয় নৌবাহিনী এবং ভারতীয় উপকূলরক্ষী বাহিনীর প্রশিক্ষণার্থীরা ফ্লাইং উইংস লাভ করেন। ফ্লাইং অফিসার লক্ষ্য সচদেব নওয়ানগর সোর্ড অব অনার লাভ করেন।",
+    "points": [
+     "এএফএ দুন্দিগালে ৫৩ জন মহিলা সহ ২৫২ জন ফ্লাইট ক্যাডেট ভারতীয় বিমানবাহিনীতে কমিশন পেলেন।",
+     "শ্রীলঙ্কা বিমানবাহিনীর প্রধান এয়ার মার্শাল ভিবি এদিরিসিংহে রিভিউয়িং অফিসার হিসেবে দায়িত্ব পালন করেন।",
+     "ফ্লাইং অফিসার লক্ষ্য সচদেব ফ্লাইং ব্রাঞ্চের জন্য রাষ্ট্রপতির স্মারক ফলক এবং নওয়ানগর সোর্ড অব অনার লাভ করেন।",
+     "গ্রাউন্ড ডিউটি ব্রাঞ্চে প্রথম স্থান অধিকার করার জন্য ফ্লাইং অফিসার মোহিত যাদব রাষ্ট্রপতির স্মারক ফলক লাভ করেন।"
+    ],
+    "static_gk": "ভারতের এয়ার ফোর্স একাডেমি তেলেঙ্গানার হায়দ্রাবাদের নিকটে দুন্দিগালে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "এয়ার ফোর্স একাডেমি দুন্দিগালে অনুষ্ঠিত ২১৮তম কোর্সের কম্বাইন্ড গ্র্যাজুয়েশন প্যারেডে কে রিভিউয়িং অফিসার হিসেবে দায়িত্ব পালন করেছিলেন?",
+      "options": [
+       "এয়ার মার্শাল রাহুল ভাসিন",
+       "এয়ার মার্শাল এস শ্রীনিবাস",
+       "এয়ার চিফ মার্শাল অমর প্রীত সিং",
+       "এয়ার মার্শাল ভিবি এদিরিসিংহে"
+      ],
+      "explanation": "শ্রীলঙ্কা বিমানবাহিনীর প্রধান এয়ার মার্শাল ভিবি এদিরিসিংহে প্যারেড পরিদর্শন করেন এবং রাষ্ট্রপতির কমিশন প্রদান করেন।"
+     },
+     {
+      "question": "দুন্দিগালের কম্বাইন্ড গ্র্যাজুয়েশন প্যারেডে কোন অফিসার 'নওয়ানগর সোর্ড অব অনার'-এ ভূষিত হন?",
+      "options": [
+       "ফ্লাইং অফিসার লক্ষ্য সচদেব",
+       "ফ্লাইং অফিসার মোহিত যাদব",
+       "ফ্লাইং অফিসার স্পন্দন সৎপথী",
+       "ফ্লাইং অফিসার মধু ভাদালি"
+      ],
+      "explanation": "ফ্লাইং ব্রাঞ্চের ফ্লাইং অফিসার লক্ষ্য সচদেব রাষ্ট্রপতির স্মারক ফলক এবং নওয়ানগর সোর্ড অব অনার লাভ করেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "एयर फोर्स एकेडमी (Air Force Academy), हैदराबाद में संयुक्त स्नातक परेड आयोजित",
+    "one_liner": "एएफए (AFA) डुंडीगल की संयुक्त स्नातक परेड में कुल 252 फ्लाइट कैडेट्स को भारतीय वायु सेना (IAF) में कमीशन किया गया।",
+    "summary": "डुंडीगल, हैदराबाद स्थित एयर फोर्स एकेडमी में 218वें कोर्स की संयुक्त स्नातक परेड आयोजित की गई। श्रीलंका वायु सेना के कमांडर, एयर मार्शल वीबी एडिरिसिंघे ने परेड की समीक्षा की और राष्ट्रपति का कमीशन प्रदान किया। कुल 252 फ्लाइट कैडेट्स, जिनमें 53 महिलाएं शामिल हैं, ने भारतीय वायु सेना (IAF) में प्रवेश किया, जबकि केन्या, वियतनाम, भारतीय नौसेना और भारतीय तटरक्षक बल के प्रशिक्षुओं को फ्लाइंग विंग्स प्राप्त हुए। फ्लाइंग ऑफिसर लक्ष्य सचदेवा ने नवा नगर स्वॉर्ड ऑफ ऑनर अर्जित किया।",
+    "points": [
+     "एएफए (AFA) डुंडीगल में 252 फ्लाइट कैडेट्स (53 महिलाओं सहित) को भारतीय वायु सेना में कमीशन किया गया।",
+     "श्रीलंका वायु सेना के कमांडर, एयर मार्शल वीबी एडिरिसिंघे ने समीक्षा अधिकारी के रूप में कार्य किया।",
+     "फ्लाइंग ऑफिसर लक्ष्य सचदेवा को फ्लाइंग ब्रांच के लिए राष्ट्रपति की पट्टिका और नवा नगर स्वॉर्ड ऑफ ऑनर प्राप्त हुआ।",
+     "फ्लाइंग ऑफिसर मोहित यादव ने ग्राउंड ड्यूटी ब्रांच में शीर्ष स्थान प्राप्त करने के लिए राष्ट्रपति की पट्टिका जीती।"
+    ],
+    "static_gk": "भारत की एयर फोर्स एकेडमी तेलंगाना के हैदराबाद के पास डुंडीगल में स्थित है।",
+    "mcqs": [
+     {
+      "question": "एयर फोर्स एकेडमी, डुंडीगल में संख्या 218 कोर्स की संयुक्त स्नातक परेड में समीक्षा अधिकारी के रूप में किसने कार्य किया?",
+      "options": [
+       "एयर मार्शल राहुल भसीन",
+       "एयर मार्शल एस श्रीनिवास",
+       "एयर चीफ मार्शल अमर प्रीत सिंह",
+       "एयर मार्शल वीबी एडिरिसिंघे"
+      ],
+      "explanation": "श्रीलंका वायु सेना के कमांडर, एयर मार्शल वीबी एडिरिसिंघे ने परेड की समीक्षा की और राष्ट्रपति का कमीशन प्रदान किया।"
+     },
+     {
+      "question": "डुंडीगल में संयुक्त स्नातक परेड में किस अधिकारी को 'नवा नगर स्वॉर्ड ऑफ ऑनर' से सम्मानित किया गया?",
+      "options": [
+       "फ्लाइंग ऑफिसर लक्ष्य सचदेवा",
+       "फ्लाइंग ऑफिसर मोहित यादव",
+       "फ्लाइंग ऑफिसर स्पंदन सतपथी",
+       "फ्लाइंग ऑफिसर मधु वडाली"
+      ],
+      "explanation": "फ्लाइंग ब्रांच के फ्लाइंग ऑफिसर लक्ष्य सचदेवा ने राष्ट्रपति की पट्टिका और नवा नगर स्वॉर्ड ऑफ ऑनर जीता।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एअर फोर्स अकादमी हैदराबाद येथे संयुक्त पदवीदान संचलन पार पडले",
+    "one_liner": "एएफए (Air Force Academy - AFA) डुंडीगल येथील संयुक्त पदवीदान संचलनात एकूण २५२ फ्लाईट कॅडेट्स भारतीय हवाई दलात (IAF) समाविष्ट झाले.",
+    "summary": "डुंडीगल, हैदराबाद येथील एअर फोर्स अकादमीमध्ये २१८ व्या सत्राचे संयुक्त पदवीदान संचलन झाले. श्रीलंका हवाई दलाचे कमांडर, एअर मार्शल व्हीबी एदिरीसिंगे यांनी संचलनाचे पुनरावलोकन केले आणि राष्ट्रपतींचे कमिशन प्रदान केले. एकूण २५२ फ्लाईट कॅडेट्स, ज्यामध्ये ५३ महिलांचा समावेश आहे, आयएएफमध्ये (IAF) रुजू झाले, तर केनिया, व्हिएतनाम, भारतीय नौदल आणि भारतीय तटरक्षक दलाच्या प्रशिक्षणार्थ्यांनी फ्लाईंग विंग्स प्राप्त केले. फ्लाईंग ऑफिसर लक्षय सचदेवा यांनी नवानगर तलवार ऑफ ऑनर (Sword of Honour) मिळवली.",
+    "points": [
+     "एएफए (AFA) डुंडीगल येथे २५२ फ्लाईट कॅडेट्स (५३ महिलांसह) भारतीय हवाई दलात कमिशन्ड झाले.",
+     "श्रीलंका हवाई दलाचे कमांडर एअर मार्शल व्हीबी एदिरीसिंगे हे पुनरावलोकन अधिकारी म्हणून उपस्थित होते.",
+     "फ्लाईंग शाखेसाठी फ्लाईंग ऑफिसर लक्षय सचदेवा यांना राष्ट्रपती पदक आणि नवानगर तलवार ऑफ ऑनर मिळाले.",
+     "ग्राउंड ड्युटी शाखांमध्ये अव्वल स्थान मिळवल्याबद्दल फ्लाईंग ऑफिसर मोहित यादव यांनी राष्ट्रपती पदक जिंकले."
+    ],
+    "static_gk": "भारताची एअर फोर्स अकादमी तेलंगणामधील हैदराबादजवळ डुंडीगल येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "एअर फोर्स अकादमी, डुंडीगल येथील २१८ व्या सत्राच्या संयुक्त पदवीदान संचलनात पुनरावलोकन अधिकारी म्हणून कोणी काम पाहिले?",
+      "options": [
+       "एअर मार्शल राहुल भसीन",
+       "एअर मार्शल एस श्रीनिवास",
+       "एअर चीफ मार्शल अमर प्रित सिंग",
+       "एअर मार्शल व्हीबी एदिरीसिंगे"
+      ],
+      "explanation": "श्रीलंका हवाई दलाचे कमांडर एअर मार्शल व्हीबी एदिरीसिंगे यांनी संचलनाचे पुनरावलोकन केले आणि राष्ट्रपतींचे कमिशन प्रदान केले."
+     },
+     {
+      "question": "डुंडीगल येथील संयुक्त पदवीदान संचलनात कोणत्या अधिकाऱ्याला 'नवानगर तलवार ऑफ ऑनर' प्रदान करण्यात आली?",
+      "options": [
+       "फ्लाईंग ऑफिसर लक्षय सचदेवा",
+       "फ्लाईंग ऑफिसर मोहित यादव",
+       "फ्लाईंग ऑफिसर स्पंदन सत्पथी",
+       "फ्लाईंग ऑफिसर मधू वडाली"
+      ],
+      "explanation": "फ्लाईंग शाखेतील फ्लाईंग ऑफिसर लक्षय सचदेवा यांनी राष्ट्रपती पदक आणि नवानगर तलवार ऑफ ऑनर जिंकली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Air Force",
+    "short": "IAF",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Air Force Academy",
+    "short": "AFA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Sri Lanka Air Force",
+    "short": "SLAF",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "Sri Lanka",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Air Force: New Delhi",
+    "bn": "ভারতীয় বিমানবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय वायुसेना का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय वायुसेना चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Air Force was established in 1932",
+    "bn": "ভারতীয় বিমানবাহিনী প্রতিষ্ঠিত হয় 1932 সালে",
+    "hi": "भारतीय वायुसेना की स्थापना: 1932",
+    "mr": "भारतीय वायुसेना ची स्थापना: 1932"
+   },
+   {
+    "en": "Capital of Sri Lanka: Sri Jayawardenepura Kotte",
+    "bn": "শ্রীলঙ্কা-এর রাজধানী: শ্রী জয়বর্ধনপুর কোট্টে",
+    "hi": "श्रीलंका की राजधानी: श्री जयवर्धनेपुरा कोट्टी",
+    "mr": "श्रीलंका ची राजधानी: श्री जयवर्धनेपुरा कोट"
+   },
+   {
+    "en": "Currency of Sri Lanka: Sri Lankan rupee",
+    "bn": "শ্রীলঙ্কা-এর মুদ্রা: শ্রীলঙ্কান রুপি",
+    "hi": "श्रीलंका की मुद्रा: श्रीलंकाई रुपया",
+    "mr": "श्रीलंका चे चलन: श्रीलंकी रूपया"
+   }
+  ]
+ },
+ {
+  "id": "97ba2b36ada7",
+  "date": "2026-12-12",
+  "time": "2026-12-12T15:21+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348740",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "First Fully Indigenous AK-203 Rifle Handed to Defence Minister",
+    "one_liner": "India's first fully indigenous AK-203 assault rifle, named 'SHER', was presented to Raksha Mantri Rajnath Singh in Amethi.",
+    "summary": "Indo-Russian Rifles Private Limited handed over 'SHER', the first fully indigenous AK-203 assault rifle, to Raksha Mantri Rajnath Singh in Amethi, Uttar Pradesh. Indigenous content in the rifle reached 100% within three years, rising from 5% at production launch. Weighing about 3.5 kg, the rifle passed 76 technical tests and 15,000-round lifecycle testing. The joint venture project at Korwa aims to manufacture over 6 lakh rifles.",
+    "points": [
+     "The first 100% indigenous AK-203 rifle, named 'SHER', was handed over to the Defence Minister in Amethi.",
+     "Manufactured by Indo-Russian Rifles Private Limited (IRRPL) at its Korwa facility.",
+     "Weighs approximately 3.5 kg and successfully completed life-cycle testing of 15,000 rounds.",
+     "The overall AK-203 project envisages domestic production of more than 6 lakh rifles."
+    ],
+    "static_gk": "Indo-Russian Rifles Private Limited (IRRPL) is an Indo-Russian joint venture established at Korwa in the Amethi district of Uttar Pradesh.",
+    "mcqs": [
+     {
+      "question": "What is the name given to the first fully indigenous AK-203 assault rifle presented to the Raksha Mantri?",
+      "options": [
+       "CHETAK",
+       "SHER",
+       "RUDRA",
+       "PRITHVI"
+      ],
+      "explanation": "'SHER' is the name of the first fully indigenous AK-203 assault rifle manufactured by Indo-Russian Rifles Private Limited."
+     },
+     {
+      "question": "At which facility is the Indo-Russian Rifles Private Limited (IRRPL) manufacturing the AK-203 assault rifles?",
+      "options": [
+       "Korwa, Uttar Pradesh",
+       "Avadi, Tamil Nadu",
+       "Ishapore, West Bengal",
+       "Jabalpur, Madhya Pradesh"
+      ],
+      "explanation": "IRRPL manufactures the AK-203 assault rifles at its manufacturing facility in Korwa, Amethi, Uttar Pradesh."
+     }
+    ]
+   },
+   "bn": {
+    "title": "প্রথম সম্পূর্ণ দেশীয় একে-২০৩ রাইফেল প্রতিরক্ষামন্ত্রীর হাতে তুলে দেওয়া হলো",
+    "one_liner": "আমেঠিতে ভারতের প্রথম সম্পূর্ণ দেশীয় একে-২০৩ অ্যাসল্ট রাইফেল, যার নাম দেওয়া হয়েছে 'শের' (SHER), প্রতিরক্ষামন্ত্রী রাজনাথ সিংয়ের হাতে তুলে দেওয়া হলো।",
+    "summary": "ইন্দো-রাশিয়ান রাইফেলস প্রাইভেট লিমিটেড (IRRPL) উত্তরপ্রদেশের আমেঠিতে ভারতের প্রতিরক্ষামন্ত্রী রাজনাথ সিংয়ের হাতে প্রথম সম্পূর্ণ দেশীয় একে-২০৩ অ্যাসল্ট রাইফেল 'শের' তুলে দিয়েছে। উৎপাদন শুরুর সময় ৫% থেকে বৃদ্ধি পেয়ে তিন বছরের মধ্যে এই রাইফেলের দেশীয় উপাদানের পরিমাণ ১০০%-এ পৌঁছেছে। প্রায় ৩.৫ কেজি ওজনের এই রাইফেলটি ৭৬টি প্রযুক্তিগত পরীক্ষা এবং ১৫,০০০ রাউন্ডের লাইফসাইকেল পরীক্ষা সফলভাবে উত্তীর্ণ হয়েছে। কোরওয়ার এই যৌথ উদ্যোগ প্রকল্পের লক্ষ্য ৬ লক্ষেরও বেশি রাইফেল তৈরি করা।",
+    "points": [
+     "'শের' নামের প্রথম ১০০% দেশীয় একে-২০৩ রাইফেলটি আমেঠিতে প্রতিরক্ষামন্ত্রীর হাতে তুলে দেওয়া হয়।",
+     "ইন্দো-রাশিয়ান রাইফেলস প্রাইভেট লিমিটেড (IRRPL) তাদের কোরওয়া কারখানায় এটি তৈরি করেছে।",
+     "এর ওজন প্রায় ৩.৫ কেজি এবং এটি ১৫,০০০ রাউন্ডের লাইফ-সাইকেল পরীক্ষা সফলভাবে সম্পন্ন করেছে।",
+     "সামগ্রিক একে-২০৩ প্রকল্পের আওতায় দেশে ৬ লক্ষেরও বেশি রাইফেল উৎপাদনের পরিকল্পনা রয়েছে।"
+    ],
+    "static_gk": "ইন্দো-রাশিয়ান রাইফেলস প্রাইভেট লিমিটেড (IRRPL) হলো একটি ভারত-রাশিয়া যৌথ উদ্যোগ, যা উত্তরপ্রদেশের আমেঠি জেলার কোরওয়াতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "প্রতিরক্ষামন্ত্রীর হাতে তুলে দেওয়া প্রথম সম্পূর্ণ দেশীয় একে-২০৩ অ্যাসল্ট রাইফেলের কী নাম দেওয়া হয়েছে?",
+      "options": [
+       "CHETAK",
+       "SHER",
+       "RUDRA",
+       "PRITHVI"
+      ],
+      "explanation": "ইন্দো-রাশিয়ান রাইফেলস প্রাইভেট লিমিটেডের তৈরি প্রথম সম্পূর্ণ দেশীয় একে-২০৩ অ্যাসল্ট রাইফেলের নাম 'SHER'।"
+     },
+     {
+      "question": "কোন কারখানায় ইন্দো-রাশিয়ান রাইফেলস প্রাইভেট লিমিটেড (IRRPL) একে-২০৩ অ্যাসল্ট রাইফেল তৈরি করছে?",
+      "options": [
+       "কোরওয়া, উত্তরপ্রদেশ",
+       "আভাদি, তামিলনাড়ু",
+       "ইছাপুর, পশ্চিমবঙ্গ",
+       "জবলপুর, মধ্যপ্রদেশ"
+      ],
+      "explanation": "উত্তরপ্রদেশের আমেঠির কোরওয়া কারখানায় IRRPL একে-২০৩ অ্যাসল্ট রাইফেল তৈরি করছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "पहली पूर्णतः स्वदेशी एके-203 (AK-203) राइफल रक्षा मंत्री को सौंपी गई",
+    "one_liner": "भारत की पहली पूर्णतः स्वदेशी एके-203 असॉल्ट राइफल, जिसका नाम 'शेर' (SHER) है, अमेठी में रक्षा मंत्री राजनाथ सिंह को भेंट की गई।",
+    "summary": "इंडो-रशियन राइफल्स प्राइवेट लिमिटेड (IRRPL) ने अमेठी, उत्तर प्रदेश में रक्षा मंत्री राजनाथ सिंह को पहली पूर्णतः स्वदेशी एके-203 असॉल्ट राइफल 'शेर' सौंपी। राइफल में स्वदेशी सामग्री उत्पादन शुरू होने के तीन वर्षों के भीतर 5% से बढ़कर 100% तक पहुंच गई है। लगभग 3.5 किलोग्राम वजन वाली इस राइफल ने 76 तकनीकी परीक्षण और 15,000 राउंड के लाइफसाइकिल परीक्षण को सफलतापूर्वक पूरा किया है। कोरवा में संयुक्त उद्यम परियोजना का लक्ष्य 6 लाख से अधिक राइफलों का निर्माण करना है।",
+    "points": [
+     "पहली 100% स्वदेशी एके-203 राइफल, जिसका नाम 'शेर' है, अमेठी में रक्षा मंत्री को सौंपी गई।",
+     "इसका निर्माण इंडो-रशियन राइफल्स प्राइवेट लिमिटेड (IRRPL) द्वारा अपनी कोरवा सुविधा में किया गया है।",
+     "इसका वजन लगभग 3.5 किलोग्राम है और इसने 15,000 राउंड का लाइफ-साइकिल परीक्षण सफलतापूर्वक पूरा किया है।",
+     "समग्र एके-203 परियोजना में 6 लाख से अधिक राइफलों के घरेलू उत्पादन की परिकल्पना की गई है।"
+    ],
+    "static_gk": "इंडो-रशियन राइफल्स प्राइवेट लिमिटेड (IRRPL) एक भारत-रूस संयुक्त उद्यम है जो उत्तर प्रदेश के अमेठी जिले के कोरवा में स्थापित है।",
+    "mcqs": [
+     {
+      "question": "रक्षा मंत्री को प्रस्तुत की गई पहली पूर्णतः स्वदेशी एके-203 असॉल्ट राइफल को क्या नाम दिया गया है?",
+      "options": [
+       "चेतक",
+       "शेर",
+       "रुद्र",
+       "पृथ्वी"
+      ],
+      "explanation": "'शेर' इंडो-रशियन राइफल्स प्राइवेट लिमिटेड द्वारा निर्मित पहली पूर्णतः स्वदेशी एके-203 असॉल्ट राइफल का नाम है।"
+     },
+     {
+      "question": "इंडो-रशियन राइफल्स प्राइवेट लिमिटेड (IRRPL) किस सुविधा केंद्र में एके-203 असॉल्ट राइफलों का निर्माण कर रही है?",
+      "options": [
+       "कोरवा, उत्तर प्रदेश",
+       "अवाडी, तमिलनाडु",
+       "इशापुर, पश्चिम बंगाल",
+       "जबलपुर, मध्य प्रदेश"
+      ],
+      "explanation": "IRRPL कोरवा, अमेठी, उत्तर प्रदेश में स्थित अपनी निर्माण सुविधा में एके-203 असॉल्ट राइफलों का निर्माण करती है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पहिली पूर्णपणे स्वदेशी एके-२०३ रायफल संरक्षण मंत्र्यांकडे सुपूर्द",
+    "one_liner": "भारताची पहिली पूर्णपणे स्वदेशी एके-२०३ असॉल्ट रायफल, जिचे नाव 'शेर' आहे, अमेठीमध्ये संरक्षण मंत्री राजनाथ सिंग यांना सादर करण्यात आली.",
+    "summary": "इंडो-रशियन रायफल्स प्रायव्हेट लिमिटेडने उत्तर प्रदेशमधील अमेठी येथे 'शेर' ही पहिली पूर्णपणे स्वदेशी एके-२०३ असॉल्ट रायफल संरक्षण मंत्री राजनाथ सिंग यांना सुपूर्द केली. उत्पादन सुरू करताना ५% असलेल्या रायफलमधील स्वदेशी सामग्री तीन वर्षांत वाढून १००% पर्यंत पोहोचली. सुमारे ३.५ किलो वजनाची ही रायफल ७६ तांत्रिक चाचण्या आणि १५,००० फेऱ्यांच्या जीवनचक्र चाचणीमध्ये यशस्वी ठरली आहे. कोरवा येथील या संयुक्त उपक्रम प्रकल्पाचे उद्दिष्ट ६ लाखांहून अधिक रायफल तयार करणे आहे.",
+    "points": [
+     "पहिली १००% स्वदेशी एके-२०३ रायफल, जिचे नाव 'शेर' आहे, अमेठीमध्ये संरक्षण मंत्र्यांकडे सुपूर्द करण्यात आली.",
+     "इंडो-रशियन रायफल्स प्रायव्हेट लिमिटेड (IRRPL) द्वारे त्यांच्या कोरवा सुविधेमध्ये तयार केली गेली.",
+     "अंदाजे ३.५ किलो वजन आहे आणि १५,००० फेऱ्यांची जीवनचक्र चाचणी यशस्वीपणे पूर्ण केली आहे.",
+     "एकूण एके-२०३ प्रकल्पामध्ये ६ लाखांहून अधिक रायफलच्या देशांतर्गत उत्पादनाची कल्पना आहे."
+    ],
+    "static_gk": "इंडो-रशियन रायफल्स प्रायव्हेट लिमिटेड (IRRPL) हा उत्तर प्रदेशमधील अमेठी जिल्ह्यातील कोरवा येथे स्थापन करण्यात आलेला भारत-रशियन संयुक्त उपक्रम आहे.",
+    "mcqs": [
+     {
+      "question": "संरक्षण मंत्र्यांना सादर केलेल्या पहिल्या पूर्णपणे स्वदेशी एके-२०३ असॉल्ट रायफलचे नाव काय आहे?",
+      "options": [
+       "चेतक",
+       "शेर",
+       "रुद्र",
+       "पृथ्वी"
+      ],
+      "explanation": "'शेर' हे इंडो-रशियन रायफल्स प्रायव्हेट लिमिटेड द्वारे उत्पादित केलेल्या पहिल्या पूर्णपणे स्वदेशी एके-२०३ असॉल्ट रायफलचे नाव आहे."
+     },
+     {
+      "question": "इंडो-रशियन रायफल्स प्रायव्हेट लिमिटेड (IRRPL) कोणत्या सुविधेमध्ये एके-२०३ असॉल्ट रायफलचे उत्पादन करत आहे?",
+      "options": [
+       "कोरवा, उत्तर प्रदेश",
+       "आवादी, तामिळनाडू",
+       "इशामपूर, पश्चिम बंगाल",
+       "जबलपूर, मध्य प्रदेश"
+      ],
+      "explanation": "IRRPL उत्तर प्रदेशमधील अमेठी येथील कोरवा येथील उत्पादन सुविधेमध्ये एके-२०३ रायफल तयार करते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Defence",
+    "short": "MoD",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indo-Russian Rifles Private Limited",
+    "short": "IRRPL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Russia",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   },
+   {
+    "en": "Capital of Russia: Moscow",
+    "bn": "রাশিয়া-এর রাজধানী: মস্কো",
+    "hi": "रूस की राजधानी: मास्को",
+    "mr": "रशिया ची राजधानी: मॉस्को"
+   },
+   {
+    "en": "Currency of Russia: Russian ruble",
+    "bn": "রাশিয়া-এর মুদ্রা: রুশ রুবল",
+    "hi": "रूस की मुद्रा: रूसी रूबल",
+    "mr": "रशिया चे चलन: रशियन रूबल"
+   }
+  ]
+ },
+ {
+  "id": "2706c9e08192",
+  "date": "2026-12-12",
+  "time": "2026-12-12T15:21+05:30",
+  "region": "gujarat",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC"
+  ],
+  "source_name": "PIB Ahmedabad",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348754",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "IIT Gandhinagar Hosts Inaugural Soft Robotics Winter School",
+    "one_liner": "IIT Gandhinagar conducted the inaugural Winter School in Soft and Continuum Robotics focused on bio-inspired robotic designs.",
+    "summary": "The Indian Institute of Technology Gandhinagar hosted the first edition of the Winter School in Soft and Continuum Robotics (WISCr). Centred on bio-inspiration, 25 selected engineering students designed flexible robotic prototypes inspired by animals such as snails, cats, octopuses, and hydras. Led by Prof Madhu Vadali, the five-day hands-on event explored practical mechanisms for narrow, hard-to-reach environments like surgical navigation and pipe inspections, supported by ANRF funds.",
+    "points": [
+     "Inaugural Winter School in Soft and Continuum Robotics (WISCr) organised at IIT Gandhinagar.",
+     "25 students selected to build bio-inspired soft and continuum robotic prototypes.",
+     "Prototypes were inspired by the locomotion of snails, octopus tentacles, cat righting reflex, and hydras.",
+     "Event was partially supported through Anusandhan National Research Foundation (ANRF) Social Scientific Responsibility funds."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which institution organised the inaugural edition of the Winter School in Soft and Continuum Robotics (WISCr)?",
+      "options": [
+       "IIT Bombay",
+       "IIT Gandhinagar",
+       "IIT Delhi",
+       "IIT Madras"
+      ],
+      "explanation": "The inaugural Winter School in Soft and Continuum Robotics (WISCr) was held at the Indian Institute of Technology Gandhinagar."
+     },
+     {
+      "question": "What was the core theme of the inaugural Winter School in Soft and Continuum Robotics (WISCr) at IITGN?",
+      "options": [
+       "Industrial automation",
+       "Bio-inspiration",
+       "Space exploration",
+       "Quantum sensors"
+      ],
+      "explanation": "The primary theme of WISCr was bio-inspiration, drawing design concepts from the movement and mechanics of living organisms."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইআইটি গান্ধীনগর উদ্বোধনী সফট রোবোটিক্স উইন্টার স্কুলের আয়োজন করল",
+    "one_liner": "জৈব-অনুপ্রাণিত রোবোটিক নকশার ওপর দৃষ্টি নিবদ্ধ করে আইআইটি গান্ধীনগর সফট অ্যান্ড কন্টিনুয়াম রোবোটিক্সের উদ্বোধনী উইন্টার স্কুল পরিচালনা করল।",
+    "summary": "ইন্ডিয়ান ইনস্টিটিউট অব টেকনোলজি গান্ধীনগর সফট অ্যান্ড কন্টিনুয়াম রোবোটিক্সের প্রথম সংস্করণের উইন্টার স্কুলের (WISCr) আয়োজন করেছে। জৈব-অনুপ্রেরণাকে কেন্দ্র করে, ২৫ জন নির্বাচিত ইঞ্জিনিয়ারিং শিক্ষার্থী শামুক, বিড়াল, অক্টোপাস এবং হাইড্রার মতো প্রাণীদের দ্বারা অনুপ্রাণিত হয়ে নমনীয় রোবোটিক প্রোটোটাইপ নকশা করেছে। প্রফেসর মধু ভাদালির নেতৃত্বে এই পাঁচ দিনের ব্যবহারিক অনুষ্ঠানে সার্জিক্যাল নেভিগেশন এবং পাইপ পরিদর্শনের মতো সংকীর্ণ ও দুর্গম পরিবেশের জন্য কার্যকর প্রক্রিয়া অন্বেষণ করা হয়, যা এএনআরএফ (ANRF) তহবিল দ্বারা সমর্থিত ছিল।",
+    "points": [
+     "আইআইটি গান্ধীনগরে সফট অ্যান্ড কন্টিনুয়াম রোবোটিক্সের উদ্বোধনী উইন্টার স্কুল (WISCr) আয়োজিত হলো।",
+     "জৈব-অনুপ্রাণিত সফট এবং কন্টিনুয়াম রোবোটিক প্রোটোটাইপ তৈরির জন্য ২৫ জন শিক্ষার্থী নির্বাচিত হন।",
+     "প্রোটোটাইপগুলি শামুকের চলন, অক্টোপাসের কর্ষিকা, বিড়ালের ভারসাম্য ফিরে পাওয়ার প্রতিবর্ত ক্রিয়া এবং হাইড্রা দ্বারা অনুপ্রাণিত ছিল।",
+     "অনুষ্ঠানটি অনুসন্ধান ন্যাশনাল রিসার্চ ফাউন্ডেশনের (ANRF) সোশ্যাল সায়েন্টিফিক রেসপনসিবিলিটি ফান্ডের মাধ্যমে আংশিকভাবে সমর্থিত ছিল।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "কোন প্রতিষ্ঠান উইন্টার স্কুল ইন সফট অ্যান্ড কন্টিনুয়াম রোবোটিক্সের (WISCr) প্রথম সংস্করণের আয়োজন করেছিল?",
+      "options": [
+       "আইআইটি বোম্বে",
+       "আইআইটি গান্ধীনগর",
+       "আইআইটি দিল্লি",
+       "আইআইটি মাদ্রাজ"
+      ],
+      "explanation": "ইন্ডিয়ান ইনস্টিটিউট অব টেকনোলজি গান্ধীনগরে উদ্বোধনী উইন্টার স্কুল ইন সফট অ্যান্ড কন্টিনুয়াম রোবোটিক্স (WISCr) অনুষ্ঠিত হয়।"
+     },
+     {
+      "question": "আইআইটিজিএন-এ অনুষ্ঠিত সফট অ্যান্ড কন্টিনুয়াম রোবোটিক্সের উইন্টার স্কুলের (WISCr) মূল বিষয় কী ছিল?",
+      "options": [
+       "শিল্প অটোমেশন",
+       "জৈব-অনুপ্রেরণা",
+       "মহাকাশ অন্বেষণ",
+       "কোয়ান্টাম সেন্সর"
+      ],
+      "explanation": "WISCr-এর মূল বিষয় ছিল জৈব-অনুপ্রেরণা (bio-inspiration), যা বিভিন্ন জীবদেহের চলন ও গঠনপদ্ধতি থেকে নকশার ধারণা গ্রহণ করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आईआईटी गांधीनगर (IIT Gandhinagar) ने पहले सॉफ्ट रोबोटिक्स विंटर स्कूल की मेजबानी की",
+    "one_liner": "आईआईटी गांधीनगर ने जैव-प्रेरित रोबोटिक डिजाइनों पर केंद्रित सॉफ्ट और कॉन्टीनम रोबोटिक्स में पहले विंटर स्कूल का आयोजन किया।",
+    "summary": "भारतीय प्रौद्योगिकी संस्थान (IIT) गांधीनगर ने सॉफ्ट और कॉन्टीनम रोबोटिक्स (WISCr) में विंटर स्कूल के पहले संस्करण की मेजबानी की। जैव-प्रेरणा पर केंद्रित, 25 चयनित इंजीनियरिंग छात्रों ने घोंघे, बिल्लियों, ऑक्टोपस और हाइड्रा जैसे जानवरों से प्रेरित लचीले रोबोटिक प्रोटोटाइप डिजाइन किए। प्रोफेसर मधु वडाली के नेतृत्व में, पांच दिवसीय व्यावहारिक कार्यक्रम ने सर्जिकल नेविगेशन और पाइप निरीक्षण जैसे संकीर्ण, कठिन-से-पहुंच वाले वातावरण के लिए व्यावहारिक तंत्र का पता लगाया, जिसे एएनआरएफ (ANRF) फंड द्वारा समर्थित किया गया था।",
+    "points": [
+     "आईआईटी गांधीनगर में सॉफ्ट और कॉन्टीनम रोबोटिक्स (WISCr) में उद्घाटन विंटर स्कूल का आयोजन किया गया।",
+     "जैव-प्रेरित सॉफ्ट और कॉन्टीनम रोबोटिक प्रोटोटाइप बनाने के लिए 25 छात्रों का चयन किया गया।",
+     "प्रोटोटाइप घोंघे की गति, ऑक्टोपस के टेंटेकल्स, बिल्ली के राइटिंग रिफ्लेक्स और हाइड्रा से प्रेरित थे।",
+     "कार्यक्रम को आनुसंधान नेशनल रिसर्च फाउंडेशन (ANRF) सोशल साइंटिफिक रिस्पॉन्सिबिलिटी फंड के माध्यम से आंशिक रूप से समर्थित किया गया था।"
+    ],
+    "static_gk": "लागू नहीं",
+    "mcqs": [
+     {
+      "question": "सॉफ्ट और कॉन्टीनम रोबोटिक्स (WISCr) में विंटर स्कूल के उद्घाटन संस्करण का आयोजन किस संस्थान ने किया?",
+      "options": [
+       "आईआईटी बॉम्बे",
+       "आईआईटी गांधीनगर",
+       "आईआईटी दिल्ली",
+       "आईआईटी मद्रास"
+      ],
+      "explanation": "सॉफ्ट और कॉन्टीनम रोबोटिक्स (WISCr) में उद्घाटन विंटर स्कूल भारतीय प्रौद्योगिकी संस्थान गांधीनगर में आयोजित किया गया था।"
+     },
+     {
+      "question": "आईआईटीजीएन (IITGN) में सॉफ्ट और कॉन्टीनम रोबोटिक्स (WISCr) में विंटर स्कूल का मुख्य विषय क्या था?",
+      "options": [
+       "औद्योगिक स्वचालन",
+       "जैव-प्रेरणा",
+       "अंतरिक्ष अन्वेषण",
+       "क्वांटम सेंसर"
+      ],
+      "explanation": "WISCr का प्राथमिक विषय जैव-प्रेरणा था, जो जीवित जीवों की गति और यांत्रिकी से डिजाइन अवधारणाओं को लेता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आयआयटी गांधीनगरतर्फे पहिल्या सॉफ्ट रोबोटिक्स विंटर स्कूलचे आयोजन",
+    "one_liner": "आयआयटी गांधीनगरने प्राण्यांपासून प्रेरित रोबोटिक डिझाईन्सवर लक्ष केंद्रित करून सॉफ्ट आणि कंटीन्यूअम रोबोटिक्समधील पहिली विंटर स्कूल आयोजित केली.",
+    "summary": "इंडियन इन्स्टिट्यूट ऑफ टेक्नॉलॉजी गांधीनगर (IIT Gandhinagar) ने सॉफ्ट आणि कंटीन्यूअम रोबोटिक्समधील विंटर स्कूलची (WISCr) पहिली आवृत्ती आयोजित केली. बायो-इन्स्पिरेशनवर केंद्रित, २५ निवडक अभियांत्रिकी विद्यार्थ्यांनी गोगलगाई, मांजर, ऑक्टोपस आणि हायड्रा यांसारख्या प्राण्यांपासून प्रेरित लवचिक रोबोटिक प्रोटोटाइप डिझाईन केले. प्रा. मधू वडाली यांच्या नेतृत्वाखालील पाच दिवसीय हँड्स-ऑन इव्हेंटने ANRF च्या निधीच्या साहाय्याने शस्त्रक्रिया नेव्हिगेशन आणि पाईप तपासणी यांसारख्या अरुंद, पोहोचण्यास कठीण वातावरणासाठी व्यावहारिक यंत्रणेचा शोध घेतला.",
+    "points": [
+     "आयआयटी गांधीनगर येथे सॉफ्ट आणि कंटीन्यूअम रोबोटिक्समधील पहिली विंटर स्कूल (WISCr) आयोजित केली.",
+     "बायो-इन्स्पायर्ड सॉफ्ट आणि कंटीन्यूअम रोबोटिक प्रोटोटाइप तयार करण्यासाठी २५ विद्यार्थ्यांची निवड करण्यात आली.",
+     "प्रोटोटाइप गोगलगाईची गती, ऑक्टोपसचे स्पर्शक, मांजर सरळ करण्याचा प्रतिक्षेप आणि हायड्रापासून प्रेरित होते.",
+     "कार्यक्रमाला अनुसन्धान नॅशनल रिसर्च फाऊंडेशन (ANRF) सोशल सायंटिफिक रिस्पॉन्सिबिलिटी निधीद्वारे अंशतः मदत मिळाली."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "सॉफ्ट आणि कंटीन्यूअम रोबोटिक्स विंटर स्कूलची (WISCr) पहिली आवृत्ती कोणत्या संस्थेने आयोजित केली?",
+      "options": [
+       "आयआयटी बॉंबे",
+       "आयआयटी गांधीनगर",
+       "आयआयटी दिल्ली",
+       "आयआयटी मद्रास"
+      ],
+      "explanation": "सॉफ्ट आणि कंटीन्यूअम रोबोटिक्समधील पहिली विंटर स्कूल (WISCr) इंडियन इन्स्टिट्यूट ऑफ टेक्नॉलॉजी गांधीनगर येथे आयोजित करण्यात आली होती."
+     },
+     {
+      "question": "IITGN मधील सॉफ्ट आणि कंटीन्यूअम रोबोटिक्स विंटर स्कूलचा (WISCr) मुख्य विषय काय होता?",
+      "options": [
+       "औद्योगिक स्वयंचलितीकरण (Industrial automation)",
+       "बायो-इन्स्पिरेशन (जिवसृष्टीपासून प्रेरणा)",
+       "अवकाश शोध",
+       "क्वांटम सेन्सर"
+      ],
+      "explanation": "WISCr चा प्राथमिक विषय बायो-इन्स्पिरेशन हा होता, ज्यामध्ये सजीवांच्या हालचाली आणि मेकॅनिक्सवरून डिझाइन संकल्पना घेण्यात आल्या."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Institute of Technology Gandhinagar",
+    "short": "IITGN",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Anusandhan National Research Foundation",
+    "short": "ANRF",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": []
+ },
+ {
   "id": "23625eb4f28d",
   "date": "2026-12-12",
   "time": "2026-12-12T11:25+05:30",
