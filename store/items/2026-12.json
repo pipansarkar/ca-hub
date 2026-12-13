@@ -1,5 +1,205 @@
 [
  {
+  "id": "966f2ed26e60",
+  "date": "2026-12-14",
+  "time": "2026-12-14T02:47+05:30",
+  "region": "west_bengal",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "WBCS",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349197",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "West Bengal Chinakuri Colliery Explosion Triggers Multi-Agency Rescue",
+    "one_liner": "An explosion at the Chinakuri No. 3 Colliery in West Bengal on December 13, 2026, prompted coordinated rescue operations by IAF, NDRF, and coal companies.",
+    "summary": "Following an explosion at the Chinakuri No. 3 Colliery in Kulti near Asansol, West Bengal, on December 13, 2026, central and state governments are coordinating rescue operations. Approximately 40 workers are believed to be trapped inside the underground mine. Teams from the Indian Air Force, NDRF, Western Coalfields Limited, and other subsidiaries of Coal India Limited have been deployed. An expert committee has also been formed to guide the operations.",
+    "points": [
+     "Event: Explosion at Chinakuri No. 3 Colliery in Kulti near Asansol, West Bengal.",
+     "Date: Sunday evening, 13 December 2026.",
+     "Affected Workers: Approximately 40 workers are believed to be in the underground mine.",
+     "Agencies Involved: Indian Air Force, NDRF, WCL, ECL, BCCL, CCL, SECL, and MCL."
+    ],
+    "static_gk": "Coal India Limited (CIL) is headquartered in Kolkata, West Bengal.",
+    "mcqs": [
+     {
+      "question": "Where did the colliery explosion occur on December 13, 2026?",
+      "options": [
+       "Dhanbad, Jharkhand",
+       "Chinakuri No. 3 Colliery near Asansol, West Bengal",
+       "Sambalpur, Odisha",
+       "Bilaspur, Chhattisgarh"
+      ],
+      "explanation": "The explosion occurred at Chinakuri No. 3 Colliery in Kulti near Asansol, West Bengal."
+     },
+     {
+      "question": "Approximately how many workers are believed to be in the underground mine during the incident?",
+      "options": [
+       "20 workers",
+       "60 workers",
+       "40 workers",
+       "100 workers"
+      ],
+      "explanation": "Preliminary assessments by Coal India Limited experts indicate approximately 40 workers are believed to be inside."
+     }
+    ]
+   },
+   "bn": {
+    "title": "পশ্চিমবঙ্গ চিনাকুড়ি কোলিয়ারি বিস্ফোরণে বহু-সংস্থার উদ্ধার অভিযান শুরু",
+    "one_liner": "13 ডিসেম্বর 2026-এ পশ্চিমবঙ্গের চিনাকুড়ি 3 নম্বর কোলিয়ারিতে একটি বিস্ফোরণের ফলে IAF, NDRF এবং কয়লা সংস্থাগুলির সমন্বিত উদ্ধার অভিযান শুরু হয়েছে।",
+    "summary": "13 ডিসেম্বর 2026-এ পশ্চিমবঙ্গের আসানসোলের কাছে কুলটি অঞ্চলের চিনাকুড়ি 3 নম্বর কোলিয়ারিতে বিস্ফোরণের পর কেন্দ্র ও রাজ্য সরকার যৌথভাবে উদ্ধার অভিযান পরিচালনা করছে। ভূগর্ভস্থ খনিতে প্রায় 40 জন শ্রমিক আটকে আছেন বলে ধারণা করা হচ্ছে। ইন্ডিয়ান এয়ার ফোর্স (IAF), NDRF, ওয়েস্টার্ন কোলফিল্ডস লিমিটেড এবং কোল ইন্ডিয়া লিমিটেড (CIL)-এর অন্যান্য অঙ্গসংস্থার টিমে মোতায়েন করা হয়েছে। এই অভিযান পরিচালনার জন্য একটি বিশেষজ্ঞ কমিটিও গঠন করা হয়েছে।",
+    "points": [
+     "ঘটনা: পশ্চিমবঙ্গের আসানসোলের কাছে কুলটিতে চিনাকুড়ি 3 নম্বর কোলিয়ারিতে বিস্ফোরণ।",
+     "তারিখ: রবিবার সন্ধ্যা, 13 ডিসেম্বর 2026।",
+     "ক্ষতিগ্রস্ত শ্রমিক: ভূগর্ভস্থ খনিতে প্রায় 40 জন শ্রমিক আটকে আছেন বলে ধারণা করা হচ্ছে।",
+     "জড়িত সংস্থাসমূহ: ইন্ডিয়ান এয়ার ফোর্স (IAF), NDRF, WCL, ECL, BCCL, CCL, SECL এবং MCL।"
+    ],
+    "static_gk": "কোল ইন্ডিয়া লিমিটেড (CIL)-এর সদর দপ্তর পশ্চিমবঙ্গের কলকাতায় অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "13 ডিসেম্বর 2026-এ কোলিয়ারি বিস্ফোরণটি কোথায় ঘটেছিল?",
+      "options": [
+       "ধানবাদ, ঝাড়খণ্ড",
+       "পশ্চিমবঙ্গের আসানসোলের কাছে চিনাকুড়ি 3 নম্বর কোলিয়ারি",
+       "সম্বলপুর, ওড়িশা",
+       "বিলাসপুর, ছত্তিশগড়"
+      ],
+      "explanation": "বিস্ফোরণটি পশ্চিমবঙ্গের আসানসোলের কাছে কুলটির চিনাকুড়ি 3 নম্বর কোলিয়ারিতে ঘটেছিল।"
+     },
+     {
+      "question": "ঘটনার সময় ভূগর্ভস্থ খনিতে আনুমানিক কতজন শ্রমিক আটকে আছেন বলে ধারণা করা হচ্ছে?",
+      "options": [
+       "20 জন শ্রমিক",
+       "60 জন শ্রমিক",
+       "40 জন শ্রমিক",
+       "100 জন শ্রমিক"
+      ],
+      "explanation": "কোল ইন্ডিয়া লিমিটেডের বিশেষজ্ঞদের প্রাথমিক মূল্যায়ন অনুযায়ী আনুমানিক 40 জন শ্রমিক ভেতরে আটকে আছেন বলে ধারণা করা হচ্ছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "पश्चिम बंगाल की चिनाकुड़ी खदान विस्फोट के बाद बहु-एजेंसी बचाव अभियान शुरू",
+    "one_liner": "13 दिसंबर 2026 को पश्चिम बंगाल की चिनाकुड़ी नंबर 3 खदान में हुए विस्फोट के बाद IAF, NDRF और कोयला कंपनियों द्वारा समन्वित बचाव अभियान शुरू किया गया।",
+    "summary": "13 दिसंबर 2026 को पश्चिम बंगाल में आसनसोल के पास कुल्टी स्थित चिनाकुड़ी नंबर 3 खदान में हुए विस्फोट के बाद, केंद्र और राज्य सरकारें बचाव अभियानों का समन्वय कर रही हैं। लगभग 40 श्रमिकों के भूमिगत खदान के अंदर फंसे होने की आशंका है। भारतीय वायु सेना (IAF), NDRF, वेस्टर्न कोलफील्ड्स लिमिटेड (Western Coalfields Limited) और कोल इंडिया लिमिटेड (Coal India Limited) की अन्य सहायक कंपनियों की टीमों को तैनात किया गया है। अभियानों का मार्गदर्शन करने के लिए एक विशेषज्ञ समिति का भी गठन किया गया है।",
+    "points": [
+     "घटना: पश्चिम बंगाल में आसनसोल के पास कुल्टी में चिनाकुड़ी नंबर 3 खदान में विस्फोट।",
+     "तिथि: रविवार शाम, 13 दिसंबर 2026।",
+     "प्रभावित श्रमिक: भूमिगत खदान में लगभग 40 श्रमिकों के होने की आशंका है।",
+     "शामिल एजेंसियां: भारतीय वायु सेना, NDRF, WCL, ECL, BCCL, CCL, SECL और MCL।"
+    ],
+    "static_gk": "कोल इंडिया लिमिटेड (Coal India Limited - CIL) का मुख्यालय कोलकाता, पश्चिम बंगाल में स्थित है।",
+    "mcqs": [
+     {
+      "question": "13 दिसंबर 2026 को कोयला खदान विस्फोट कहाँ हुआ था?",
+      "options": [
+       "धनबाद, झारखंड",
+       "पश्चिम बंगाल में आसनसोल के पास चिनाकुड़ी नंबर 3 खदान",
+       "संबलपुर, ओडिशा",
+       "बिलासपुर, छत्तीसगढ़"
+      ],
+      "explanation": "यह विस्फोट पश्चिम बंगाल में आसनसोल के पास कुल्टी स्थित चिनाकुड़ी नंबर 3 खदान में हुआ था।"
+     },
+     {
+      "question": "घटना के दौरान भूमिगत खदान में लगभग कितने श्रमिकों के होने की आशंका है?",
+      "options": [
+       "20 श्रमिक",
+       "60 श्रमिक",
+       "40 श्रमिक",
+       "100 श्रमिक"
+      ],
+      "explanation": "कोल इंडिया लिमिटेड के विशेषज्ञों के प्रारंभिक आकलन से संकेत मिलता है कि लगभग 40 श्रमिकों के अंदर होने की आशंका है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पश्चिम बंगालमधील चिनाकुरी कोळसा खाणीतील स्फोटानंतर बहु-संस्था बचावकार्य सुरू",
+    "one_liner": "पश्चिम बंगालमधील चिनाकुरी क्र. ३ कोळसा खाणीत १३ डिसेंबर २०२६ रोजी झालेल्या स्फोटामुळे भारतीय वायू दल (IAF), राष्ट्रीय आपत्ती मोचन दल (NDRF) आणि कोळसा कंपन्यांद्वारे समन्वित बचाव कार्य सुरू करण्यात आले.",
+    "summary": "पश्चिम बंगालमधील आसनसोलजवळील कुल्टी येथील चिनाकुरी क्र. ३ कोळसा खाणीत १३ डिसेंबर २०२६ रोजी झालेल्या स्फोटानंतर केंद्र आणि राज्य सरकारतर्फे बचाव कार्याचा समन्वय साधला जात आहे. अंदाजे ४० कामगार भूमिगत खाणीत अडकल्याची शक्यता आहे. भारतीय वायू दल, एनडीआरएफ (NDRF), वेस्टर्न कोलफिल्ड्स लिमिटेड (WCL) आणि कोल इंडिया लिमिटेडच्या (CIL) इतर उपकंपन्यांची पथके तैनात करण्यात आली आहेत. बचाव कार्याचे मार्गदर्शन करण्यासाठी एका तज्ज्ञ समितीची देखील स्थापना करण्यात आली आहे.",
+    "points": [
+     "घटना: पश्चिम बंगालमधील आसनसोलजवळील कुल्टी येथील चिनाकुरी क्र. ३ कोळसा खाणीत स्फोट.",
+     "दिनांक: रविवार संध्याकाळ, १३ डिसेंबर २०२६.",
+     "प्रभावित कामगार: अंदाजे ४० कामगार भूमिगत खाणीत असण्याचा अंदाज आहे.",
+     "सहभागी संस्था: भारतीय वायू दल, एनडीआरएफ (NDRF), डब्ल्यूसीएल (WCL), ईसीएल (ECL), बीसीसीएल (BCCL), सीसीएल (CCL), एसईसीएल (SECL) आणि एमसीएल (MCL)."
+    ],
+    "static_gk": "कोल इंडिया लिमिटेडचे (CIL) मुख्यालय कोलकाता, पश्चिम बंगाल येथे आहे.",
+    "mcqs": [
+     {
+      "question": "१३ डिसेंबर २०२६ रोजी कोळसा खाणीत स्फोट कुठे झाला?",
+      "options": [
+       "धनबाद, झारखंड",
+       "आसनसोलजवळील चिनाकुरी क्र. ३ कोळसा खाणी, पश्चिम बंगाल",
+       "संबलपूर, ओडिशा",
+       "बिलासपूर, छत्तीसगड"
+      ],
+      "explanation": "हा स्फोट पश्चिम बंगालमधील आसनसोलजवळील कुल्टी येथील चिनाकुरी क्र. ३ कोळसा खाणीत झाला."
+     },
+     {
+      "question": "या दुर्घटनेच्या वेळी भूमिगत खाणीत अंदाजे किती कामगार असल्याची शक्यता आहे?",
+      "options": [
+       "२० कामगार",
+       "६० कामगार",
+       "४० कामगार",
+       "१०० कामगार"
+      ],
+      "explanation": "कोल इंडिया लिमिटेडच्या तज्ज्ञांच्या प्राथमिक अंदाजानुसार सुमारे ४० कामगार आत असल्याचे मानले जात आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Coal",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Eastern Coalfields Limited",
+    "short": "ECL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Disaster Response Force",
+    "short": "NDRF",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "West Bengal",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Eastern Coalfields: Asansol",
+    "hi": "ईस्टर्न कोलफील्ड्स लिमिटेड का मुख्यालय: आसनसोल"
+   },
+   {
+    "en": "Eastern Coalfields was established in 1975",
+    "hi": "ईस्टर्न कोलफील्ड्स लिमिटेड की स्थापना: 1975"
+   },
+   {
+    "en": "Capital of West Bengal: Kolkata",
+    "bn": "পশ্চিমবঙ্গ-এর রাজধানী: কলকাতা",
+    "hi": "पश्चिम बंगाल की राजधानी: कोलकाता",
+    "mr": "पश्चिम बंगाल ची राजधानी: कोलकाता"
+   }
+  ]
+ },
+ {
   "id": "4d618ea18a8c",
   "date": "2026-12-13",
   "time": "2026-12-13T22:51+05:30",

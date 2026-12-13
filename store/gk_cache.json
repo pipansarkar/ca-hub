@@ -3798,5 +3798,22 @@
 "organisation:True:csir-central food technological research institute": {
 "at": "2026-12-13",
 "facts": []
+},
+"organisation:True:eastern coalfields limited": {
+"at": "2026-12-13",
+"facts": [
+{
+"en": "Headquarters of Eastern Coalfields: Asansol",
+"hi": "ईस्टर्न कोलफील्ड्स लिमिटेड का मुख्यालय: आसनसोल"
+},
+{
+"en": "Eastern Coalfields was established in 1975",
+"hi": "ईस्टर्न कोलफील्ड्स लिमिटेड की स्थापना: 1975"
+}
+]
+},
+"organisation:True:national disaster response force": {
+"at": "2026-12-13",
+"facts": []
 }
 }

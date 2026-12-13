@@ -2,6 +2,90 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-14",
+   "items": [
+    {
+     "id": "966f2ed26e60",
+     "date": "2026-12-14",
+     "time": "2026-12-14T02:47+05:30",
+     "category": "national",
+     "region": "west_bengal",
+     "state": "West Bengal",
+     "tags": [
+      "UPSC",
+      "WBCS",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349197",
+     "text": {
+      "title": "West Bengal Chinakuri Colliery Explosion Triggers Multi-Agency Rescue",
+      "one_liner": "An explosion at the Chinakuri No. 3 Colliery in West Bengal on December 13, 2026, prompted coordinated rescue operations by IAF, NDRF, and coal companies.",
+      "summary": "Following an explosion at the Chinakuri No. 3 Colliery in Kulti near Asansol, West Bengal, on December 13, 2026, central and state governments are coordinating rescue operations. Approximately 40 workers are believed to be trapped inside the underground mine. Teams from the Indian Air Force, NDRF, Western Coalfields Limited, and other subsidiaries of Coal India Limited have been deployed. An expert committee has also been formed to guide the operations.",
+      "key_points": [
+       "Event: Explosion at Chinakuri No. 3 Colliery in Kulti near Asansol, West Bengal.",
+       "Date: Sunday evening, 13 December 2026.",
+       "Affected Workers: Approximately 40 workers are believed to be in the underground mine.",
+       "Agencies Involved: Indian Air Force, NDRF, WCL, ECL, BCCL, CCL, SECL, and MCL."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where did the colliery explosion occur on December 13, 2026?",
+       "options": [
+        "Dhanbad, Jharkhand",
+        "Chinakuri No. 3 Colliery near Asansol, West Bengal",
+        "Sambalpur, Odisha",
+        "Bilaspur, Chhattisgarh"
+       ],
+       "answer": 1,
+       "explanation": "The explosion occurred at Chinakuri No. 3 Colliery in Kulti near Asansol, West Bengal."
+      },
+      {
+       "question": "Approximately how many workers are believed to be in the underground mine during the incident?",
+       "options": [
+        "20 workers",
+        "60 workers",
+        "40 workers",
+        "100 workers"
+       ],
+       "answer": 2,
+       "explanation": "Preliminary assessments by Coal India Limited experts indicate approximately 40 workers are believed to be inside."
+      }
+     ],
+     "mcq": {
+      "question": "Where did the colliery explosion occur on December 13, 2026?",
+      "options": [
+       "Dhanbad, Jharkhand",
+       "Chinakuri No. 3 Colliery near Asansol, West Bengal",
+       "Sambalpur, Odisha",
+       "Bilaspur, Chhattisgarh"
+      ],
+      "answer": 1,
+      "explanation": "The explosion occurred at Chinakuri No. 3 Colliery in Kulti near Asansol, West Bengal."
+     },
+     "gk": [
+      "Headquarters of Eastern Coalfields: Asansol",
+      "Eastern Coalfields was established in 1975",
+      "Capital of West Bengal: Kolkata"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "West Bengal Chinakuri Colliery Explosion Triggers Multi-Agency Rescue",
+      "one_liner": "An explosion at the Chinakuri No. 3 Colliery in West Bengal on December 13, 2026, prompted coordinated rescue operations by IAF, NDRF, and coal companies.",
+      "summary": "Following an explosion at the Chinakuri No. 3 Colliery in Kulti near Asansol, West Bengal, on December 13, 2026, central and state governments are coordinating rescue operations. Approximately 40 workers are believed to be trapped inside the underground mine. Teams from the Indian Air Force, NDRF, Western Coalfields Limited, and other subsidiaries of Coal India Limited have been deployed. An expert committee has also been formed to guide the operations.",
+      "key_points": [
+       "Event: Explosion at Chinakuri No. 3 Colliery in Kulti near Asansol, West Bengal.",
+       "Date: Sunday evening, 13 December 2026.",
+       "Affected Workers: Approximately 40 workers are believed to be in the underground mine.",
+       "Agencies Involved: Indian Air Force, NDRF, WCL, ECL, BCCL, CCL, SECL, and MCL."
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-13",
    "items": [
     {
