@@ -1,5 +1,885 @@
 [
  {
+  "id": "bc107007f794",
+  "date": "2026-12-13",
+  "time": "2026-12-13T18:54+05:30",
+  "region": "odisha",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349048",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "CCRAS launches Expression of Interest for AGNI 4.0 in Bhubaneswar",
+    "one_liner": "CCRAS launched the Expression of Interest for AGNI 4.0 at the 11th World Ayurveda Congress in Bhubaneswar.",
+    "summary": "The Central Council for Research in Ayurvedic Sciences (CCRAS) launched the Expression of Interest for the fourth edition of its initiative, AGNI 4.0, during the 11th World Ayurveda Congress in Bhubaneswar, Odisha. AGNI 4.0 provides a structured platform for Ayurveda practitioners to share clinical experiences, innovative practices, and observations in managing diseases, facilitating scientific evaluation and validation to strengthen evidence-based Ayurveda.",
+    "points": [
+     "Initiative launched: CCRAS-Ayurved Gyan Naipunya Initiative (AGNI 4.0).",
+     "Event venue: 11th World Ayurveda Congress in Bhubaneswar, Odisha.",
+     "Launch date: 13 December 2026.",
+     "Submission deadline: 9 January 2027."
+    ],
+    "static_gk": "The headquarters of the Ministry of Ayush is located in New Delhi.",
+    "mcqs": [
+     {
+      "question": "At which event was the Expression of Interest for AGNI 4.0 launched?",
+      "options": [
+       "10th World Ayurveda Congress",
+       "11th World Ayurveda Congress",
+       "National Ayurveda Summit 2026",
+       "Global AYUSH Conference"
+      ],
+      "explanation": "AGNI 4.0 was launched at the 11th World Ayurveda Congress held in Bhubaneswar, Odisha."
+     },
+     {
+      "question": "Until which date is the Expression of Interest for AGNI 4.0 open for submission?",
+      "options": [
+       "9 January 2027",
+       "15 December 2026",
+       "31 January 2027",
+       "26 January 2027"
+      ],
+      "explanation": "The Expression of Interest for AGNI 4.0 will remain open until 9 January 2027."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভুবনেশ্বরে অগ্নি ৪.০-এর জন্য এক্সপ্রেশন অফ ইন্টারেস্ট চালু করল সিসিসিআরএএস (CCRAS)",
+    "one_liner": "ভুবনেশ্বরে ১১তম বিশ্ব আয়ুর্বেদ কংগ্রেসে অগ্নি ৪.০-এর জন্য এক্সপ্রেশন অফ ইন্টারেস্ট চালু করেছে সিসিসিআরএএস (CCRAS)।",
+    "summary": "সেন্ট্রাল কাউন্সিল ফর রিসার্চ ইন আয়ুর্বেদিক সায়েন্সেস (CCRAS) ওড়িশার ভুবনেশ্বরে ১১তম বিশ্ব আয়ুর্বেদ কংগ্রেস চলাকালীন তাদের উদ্যোগ অগ্নি ৪.০ (AGNI 4.0)-এর চতুর্থ সংস্করণের জন্য এক্সপ্রেশন অফ ইন্টারেস্ট চালু করেছে। অগ্নি ৪.০ (AGNI 4.0) আয়ুর্বেদ চিকিৎসকদের রোগ ব্যবস্থাপনায় তাদের ক্লিনিক্যাল অভিজ্ঞতা, উদ্ভাবনী অনুশীলন এবং পর্যবেক্ষণগুলি ভাগ করে নেওয়ার জন্য একটি কাঠামোগত প্ল্যাটফর্ম প্রদান করে, যা প্রমাণ-ভিত্তিক আয়ুর্বেদকে শক্তিশালী করতে বৈজ্ঞানিক মূল্যায়ন এবং বৈধতাকে সহজতর করে।",
+    "points": [
+     "শুরু করা উদ্যোগ: সিসিসিআরএএস-আয়ুর্বেদ জ্ঞান নৈপুণ্য উদ্যোগ (CCRAS-Ayurved Gyan Naipunya Initiative বা AGNI 4.0)।",
+     "অনুষ্ঠানের স্থান: ওড়িশার ভুবনেশ্বরে ১১তম বিশ্ব আয়ুর্বেদ কংগ্রেস।",
+     "শুরুর তারিখ: ১৩ ডিসেম্বর ২০২৬।",
+     "জমা দেওয়ার শেষ তারিখ: ৯ জানুয়ারি ২০২৭।"
+    ],
+    "static_gk": "আয়ুষ মন্ত্রকের (Ministry of Ayush) সদর দফতর নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন অনুষ্ঠানে অগ্নি ৪.০ (AGNI 4.0)-এর জন্য এক্সপ্রেশন অফ ইন্টারেস্ট চালু করা হয়েছিল?",
+      "options": [
+       "১০তম বিশ্ব আয়ুর্বেদ কংগ্রেস",
+       "১১তম বিশ্ব আয়ুর্বেদ কংগ্রেস",
+       "জাতীয় আয়ুর্বেদ শীর্ষ সম্মেলন ২০২৬",
+       "বৈশ্বিক আয়ুষ সম্মেলন"
+      ],
+      "explanation": "ওড়িশার ভুবনেশ্বরে অনুষ্ঠিত ১১তম বিশ্ব আয়ুর্বেদ কংগ্রেসে অগ্নি ৪.০ (AGNI 4.0) চালু করা হয়েছিল।"
+     },
+     {
+      "question": "কত তারিখ পর্যন্ত অগ্নি ৪.০ (AGNI 4.0)-এর এক্সপ্রেশন অফ ইন্টারেস্ট জমা দেওয়ার জন্য খোলা থাকবে?",
+      "options": [
+       "৯ জানুয়ারি ২০২৭",
+       "১৫ ডিসেম্বর ২০২৬",
+       "৩১ জানুয়ারি ২০২৭",
+       "২৬ জানুয়ারি ২০২৭"
+      ],
+      "explanation": "অগ্নি ৪.০ (AGNI 4.0)-এর এক্সপ্রেশন অফ ইন্টারেস্ট ৯ জানুয়ারি ২০২৭ পর্যন্ত খোলা থাকবে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "CCRAS ने भुवनेश्वर में AGNI 4.0 के लिए अभिरुचि की अभिव्यक्ति (Expression of Interest) लॉन्च की",
+    "one_liner": "CCRAS ने भुवनेश्वर में 11वें विश्व आयुर्वेद कांग्रेस में AGNI 4.0 के लिए अभिरुचि की अभिव्यक्ति लॉन्च की।",
+    "summary": "केंद्रीय आयुर्वेद विज्ञान अनुसंधान परिषद (Central Council for Research in Ayurvedic Sciences - CCRAS) ने ओडिशा के भुवनेश्वर में 11वें विश्व आयुर्वेद कांग्रेस के दौरान अपनी पहल AGNI 4.0 के चौथे संस्करण के लिए अभिरुचि की अभिव्यक्ति (Expression of Interest) लॉन्च की। AGNI 4.0 आयुर्वेद चिकित्सकों को बीमारियों के प्रबंधन में नैदानिक अनुभवों, नवीन प्रथाओं और अवलोकनों को साझा करने के लिए एक संरचित मंच प्रदान करता है, जो साक्ष्य-आधारित आयुर्वेद को मजबूत करने के लिए वैज्ञानिक मूल्यांकन और सत्यापन की सुविधा प्रदान करता है।",
+    "points": [
+     "लॉन्च की गई पहल: CCRAS-आयुर्वेद ज्ञान नैपुण्य पहल (AGNI 4.0)।",
+     "कार्यक्रम स्थल: ओडिशा के भुवनेश्वर में 11वीं विश्व आयुर्वेद कांग्रेस।",
+     "लॉन्च की तारीख: 13 दिसंबर 2026।",
+     "प्रस्तुति की समय सीमा: 9 जनवरी 2027।"
+    ],
+    "static_gk": "आयुष मंत्रालय (Ministry of Ayush) का मुख्यालय नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "AGNI 4.0 के लिए अभिरुचि की अभिव्यक्ति किस कार्यक्रम में लॉन्च की गई थी?",
+      "options": [
+       "10वीं विश्व आयुर्वेद कांग्रेस",
+       "11वीं विश्व आयुर्वेद कांग्रेस",
+       "राष्ट्रीय आयुर्वेद शिखर सम्मेलन 2026",
+       "वैश्विक AYUSH सम्मेलन"
+      ],
+      "explanation": "ओडिशा के भुवनेश्वर में आयोजित 11वीं विश्व आयुर्वेद कांग्रेस में AGNI 4.0 लॉन्च किया गया था।"
+     },
+     {
+      "question": "AGNI 4.0 के लिए अभिरुचि की अभिव्यक्ति किस तारीख तक जमा करने के लिए खुली है?",
+      "options": [
+       "9 जनवरी 2027",
+       "15 दिसंबर 2026",
+       "31 जनवरी 2027",
+       "26 जनवरी 2027"
+      ],
+      "explanation": "AGNI 4.0 के लिए अभिरुचि की अभिव्यक्ति 9 जनवरी 2027 तक खुली रहेगी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "CCRAS द्वारे भुवनेश्वरमध्ये AGNI ४.० साठी स्वारस्य अभिव्यक्ती (Expression of Interest) सादर",
+    "one_liner": "CCRAS ने भुवनेश्वर येथे ११ व्या जागतिक आयुर्वेद काँग्रेसमध्ये AGNI ४.० साठी स्वारस्य अभिव्यक्ती (Expression of Interest) सुरू केली.",
+    "summary": "केंद्रीय आयुर्वेद विज्ञान संशोधन परिषदेने (CCRAS - Central Council for Research in Ayurvedic Sciences) ओडिशातील भुवनेश्वर येथे ११ व्या जागतिक आयुर्वेद काँग्रेस दरम्यान त्यांच्या AGNI ४.० या उपक्रमाच्या चौथ्या आवृत्तीसाठी स्वारस्य अभिव्यक्ती (Expression of Interest) सुरू केली. AGNI ४.० हे आयुर्वेद वैद्यांना आजार व्यवस्थापनातील त्यांचे क्लिनिकल अनुभव, नाविन्यपूर्ण पद्धती आणि निरीक्षणे सामायिक करण्यासाठी एक संरचित व्यासपीठ प्रदान करते, ज्यामुळे पुराव्या-आधारित आयुर्वेद बळकट करण्यासाठी वैज्ञानिक मूल्यमापन आणि प्रमाणीकरण सुलभ होते.",
+    "points": [
+     "सुरू केलेला उपक्रम: CCRAS-आयुर्वेद ज्ञान नैपुण्य iniciativa (AGNI 4.0).",
+     "कार्यक्रम स्थळ: भुवनेश्वर, ओडिशा येथे ११ वी जागतिक आयुर्वेद काँग्रेस.",
+     "सुरू करण्याची तारीख: १३ डिसेंबर २०२६.",
+     "सादर करण्याची अंतिम तारीख: ९ जानेवारी २०२७."
+    ],
+    "static_gk": "आयुष मंत्रालयाचे मुख्यालय नवी दिल्ली येथे आहे.",
+    "mcqs": [
+     {
+      "question": "AGNI ४.० साठी स्वारस्य अभिव्यक्ती (Expression of Interest) कोणत्या कार्यक्रमात सुरू करण्यात आली?",
+      "options": [
+       "१० वी जागतिक आयुर्वेद काँग्रेस",
+       "११ वी जागतिक आयुर्वेद काँग्रेस",
+       "राष्ट्रीय आयुर्वेद शिखर परिषद २०२६",
+       "जागतिक आयुष परिषद"
+      ],
+      "explanation": "ओडिशातील भुवनेश्वर येथे झालेल्या ११ व्या जागतिक आयुर्वेद काँग्रेसमध्ये AGNI ४.० सुरू करण्यात आली."
+     },
+     {
+      "question": "AGNI ४.० साठी स्वारस्य अभिव्यक्ती (Expression of Interest) सादर करण्यासाठी कोणती तारीख खुली आहे?",
+      "options": [
+       "९ जानेवारी २०२७",
+       "१५ डिसेंबर २०२६",
+       "३१ जानेवारी २०२७",
+       "२६ जानेवारी २०२७"
+      ],
+      "explanation": "AGNI ४.० साठीची स्वारस्य अभिव्यक्ती ९ जानेवारी २०२७ पर्यंत खुली राहणार आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Central Council for Research in Ayurvedic Sciences",
+    "short": "CCRAS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Ayush",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "1eb859256e19",
+  "date": "2026-12-13",
+  "time": "2026-12-13T18:54+05:30",
+  "region": "telangana",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Hyderabad",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349088",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "India and Canada Conclude CEPA Negotiations; Turmeric Board Expands Linkages",
+    "one_liner": "India and Canada successfully concluded negotiations on the Comprehensive Economic Partnership Agreement, boosting agricultural export opportunities.",
+    "summary": "India and Canada concluded negotiations on the Comprehensive Economic Partnership Agreement (CEPA), where Canada will eliminate tariffs on 97.77 percent of its tariff lines. The National Turmeric Board highlighted this as a boost for agricultural exports and turmeric market linkages. The Board is conducting Buyer-Seller Meets across India, including upcoming events in Maharashtra, to promote GI-tagged turmeric varieties.",
+    "points": [
+     "Agreement concluded: India-Canada Comprehensive Economic Partnership Agreement (CEPA).",
+     "Tariff elimination by Canada: 97.77 per cent of tariff lines.",
+     "Upcoming Buyer-Seller Meet location: Sangli, Maharashtra on 15 December 2026.",
+     "Featured GI-tagged varieties: Sangli Turmeric, Waigaon Turmeric, and Vasmat Haldi."
+    ],
+    "static_gk": "Sangli in Maharashtra is historically known as one of the largest and most important trading centers for turmeric in Asia.",
+    "mcqs": [
+     {
+      "question": "What percentage of tariff lines will Canada eliminate under the India-Canada CEPA?",
+      "options": [
+       "95.50 per cent",
+       "97.77 per cent",
+       "99.64 per cent",
+       "100 per cent"
+      ],
+      "explanation": "Under the Agreement, Canada will eliminate tariffs on 97.77 per cent of its tariff lines."
+     },
+     {
+      "question": "Which of the following is a GI-tagged turmeric variety of Maharashtra highlighted by the National Turmeric Board?",
+      "options": [
+       "Lakadong Turmeric",
+       "Kandhamal Haldi",
+       "Vasmat Haldi",
+       "Alleppey Turmeric"
+      ],
+      "explanation": "Vasmat Haldi of Hingoli district is one of Maharashtra's Geographical Indication-tagged turmeric varieties."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারত ও কানাডা সিইপিএ (CEPA) আলোচনা সম্পন্ন করল; হলুদ বোর্ডের সংযোগ প্রসারিত হচ্ছে",
+    "one_liner": "ভারত ও কানাডা ব্যাপক অর্থনৈতিক অংশীদারিত্ব চুক্তি নিয়ে আলোচনা সফলভাবে সম্পন্ন করেছে, যা কৃষি রপ্তানির সুযোগ বাড়িয়ে দিচ্ছে।",
+    "summary": "ভারত ও কানাডা ব্যাপক অর্থনৈতিক অংশীদারিত্ব চুক্তি বা কম্প্রিহেনসিভ ইকোনমিক পার্টনারশিপ এগ্রিমেন্ট (CEPA) সম্পর্কিত আলোচনা সম্পন্ন করেছে, যেখানে কানাডা তার ৯৭.৭৭ শতাংশ শুল্ক লাইনে শুল্ক মওকুফ করবে। ন্যাশনাল ট্যুরিজম বোর্ড বা জাতীয় হলুদ বোর্ড এটিকে কৃষি রপ্তানি এবং হলুদ বাজার সংযোগের জন্য একটি উৎসাহ হিসেবে তুলে ধরেছে। জিআই (GI)-ট্যাগযুক্ত হলুদ জাতগুলিকে প্রচার করার জন্য বোর্ড সারা ভারতে ক্রেতা-বিক্রেতা বৈঠক বা বায়ার-সেলার মিট পরিচালনা করছে, যার মধ্যে মহারাষ্ট্রের আসন্ন ইভেন্টগুলিও অন্তর্ভুক্ত রয়েছে।",
+    "points": [
+     "সমাপ্ত চুক্তি: ভারত-কানাডা ব্যাপক অর্থনৈতিক অংশীদারিত্ব চুক্তি (CEPA)।",
+     "কানাডা কর্তৃক শুল্ক মওকুফ: ৯৭.৭৭ শতাংশ শুল্ক লাইন।",
+     "আসন্ন ক্রেতা-বিক্রেতা বৈঠকের স্থান: ১৫ ডিসেম্বর ২০২৬ তারিখে মহারাষ্ট্রের সাঙ্গলি।",
+     "বৈশিষ্ট্যযুক্ত জিআই-ট্যাগযুক্ত জাত: সাঙ্গলি হলুদ, ওয়াইগাঁও হলুদ এবং বসমত হালদি।"
+    ],
+    "static_gk": "মহারাষ্ট্রের সাঙ্গলি ঐতিহাসিকভাবে এশিয়ার অন্যতম বৃহত্তম এবং সবচেয়ে গুরুত্বপূর্ণ হলুদের বাণিজ্য কেন্দ্র হিসাবে পরিচিত।",
+    "mcqs": [
+     {
+      "question": "ভারত-কানাডা সিইপিএ (CEPA)-র অধীনে কানাডা কত শতাংশ শুল্ক লাইন মওকুফ করবে?",
+      "options": [
+       "৯৫.৫০ শতাংশ",
+       "৯৭.৭৭ শতাংশ",
+       "৯৯.৬৪ শতাংশ",
+       "১০০ শতাংশ"
+      ],
+      "explanation": "চুক্তির অধীনে, কানাডা তার ৯৭.৭৭ শতাংশ শুল্ক লাইনে শুল্ক মওকুফ করবে।"
+     },
+     {
+      "question": "জাতীয় হলুদ বোর্ড দ্বারা হাইলাইট করা মহারাষ্ট্রের জিআই-ট্যাগযুক্ত হলুদের বৈচিত্র্য নিচের কোনটি?",
+      "options": [
+       "লাকডং হলুদ",
+       "কান্ধামাল হালদি",
+       "বসমত হালদি",
+       "আলেপ্পি হলুদ"
+      ],
+      "explanation": "হিংগুলি জেলার বসমত হালদি হল মহারাষ্ট্রের ভৌগোলিক নির্দেশক বা জিআই (GI)-ট্যাগযুক্ত হলুদ জাতগুলির মধ্যে একটি।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत और कनाडा ने CEPA वार्ताओं को निष्कर्ष तक पहुँचाया; मसाला बोर्ड ने संबंधों का विस्तार किया",
+    "one_liner": "भारत और कनाडा ने व्यापक आर्थिक भागीदारी समझौते पर सफलताપूर्वक् वार्ताएं समाप्त कीं, जिससे कृषि निर्यात के अवसरों को बढ़ावा मिला।",
+    "summary": "भारत और कनाडा ने व्यापक आर्थिक भागीदारी समझौते (Comprehensive Economic Partnership Agreement - CEPA) पर वार्ताएं समाप्त कीं, जहाँ कनाडा अपने 97.77 प्रतिशत टैरिफ लाइनों पर टैरिफ समाप्त कर देगा। राष्ट्रीय हल्दी बोर्ड (National Turmeric Board) ने इसे कृषि निर्यात और हल्दी बाजार संबंधों के लिए एक बढ़ावा बताया। बोर्ड GI-टैग वाली हल्दी किस्मों को बढ़ावा देने के लिए महाराष्ट्र में आगामी कार्यक्रमों सहित पूरे भारत में क्रेता-विक्रेता बैठकों (Buyer-Seller Meets) का आयोजन कर रहा है।",
+    "points": [
+     "संपन्न समझौता: भारत-कनाडा व्यापक आर्थिक भागीदारी समझौता (CEPA)।",
+     "कनाडा द्वारा टैरिफ समाप्ति: 97.77 प्रतिशत टैरिफ लाइनें।",
+     "आगामी क्रेता-विक्रेता बैठक का स्थान: 15 दिसंबर 2026 को सांगली, महाराष्ट्र।",
+     "विशेष रुप से प्रदर्शित GI-टैग वाली किस्में: सांगली हल्दी, वाईगाँव हल्दी और वसमत हल्दी।"
+    ],
+    "static_gk": "महाराष्ट्र में सांगली ऐतिहासिक रूप से एशिया में हल्दी के लिए सबसे बड़े और सबसे महत्वपूर्ण व्यापारिक केंद्रों में से एक के रूप में जाना जाता है।",
+    "mcqs": [
+     {
+      "question": "भारत-कनाडा CEPA के तहत कनाडा कितने प्रतिशत टैरिफ लाइनों को समाप्त करेगा?",
+      "options": [
+       "95.50 प्रतिशत",
+       "97.77 प्रतिशत",
+       "99.64 प्रतिशत",
+       "100 प्रतिशत"
+      ],
+      "explanation": "समझौते के तहत, कनाडा अपनी 97.77 प्रतिशत टैरिफ लाइनों पर टैरिफ समाप्त कर देगा।"
+     },
+     {
+      "question": "राष्ट्रीय हल्दी बोर्ड द्वारा हाइलाइट की गई महाराष्ट्र की GI-टैग वाली हल्दी की किस्म निम्नलिखित में से कौन सी है?",
+      "options": [
+       "लकाडोंग हल्दी",
+       "कंधमाल हल्दी",
+       "वसमत हल्दी",
+       "अलेप्पी हल्दी"
+      ],
+      "explanation": "हिंगोली जिले की वसमत हल्दी महाराष्ट्र की भौगोलिक संकेत (Geographical Indication) टैग वाली हल्दी किस्मों में से एक है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारत आणि कॅनडा यांच्यात CEPA वाटाघाटी पूर्ण; धान्य मंडळामार्फत संबंधांचा विस्तार",
+    "one_liner": "भारत आणि कॅनडाने सर्वसमावेशक आर्थिक भागीदारी करारावरील (CEPA) वाटाघाटी यशस्वीपणे पूर्ण केल्या, ज्यामुळे कृषी निर्यात संधींना चालना मिळाली.",
+    "summary": "भारत आणि कॅनडाने सर्वसमावेशक आर्थिक भागीदारी करारावरील (CEPA - Comprehensive Economic Partnership Agreement) वाटाघाटी पूर्ण केल्या, ज्यामध्ये कॅनडा त्याच्या ९७.७७ टक्के टॅरिफ लाईन्सवरील शुल्क रद्द करेल. राष्ट्रीय हळद बोर्डाने कृषी निर्यात आणि हळद बाजारपेठेतील संबंधांना मिळालेले बळ म्हणून याकडे पाहिले आहे. GI-टॅग केलेल्या हळदीच्या वाणांना प्रोत्साहन देण्यासाठी बोर्ड भारतभर खरेदीदार-विक्रेता बैठका (Buyer-Seller Meets) घेत आहे, ज्यामध्ये महाराष्ट्रातील आगामी कार्यक्रमांचाही समावेश आहे.",
+    "points": [
+     "कराराची पूर्तता: भारत-कनाडा सर्वसमावेशक आर्थिक भागीदारी करार (CEPA).",
+     "कॅनडाद्वारे टॅरिफ रद्द करणे: ९७.७७ टक्के टॅरिफ लाईन्स.",
+     "आगामी खरेदीदार-विक्रेता भेट स्थळ: सांगली, महाराष्ट्र १५ डिसेंबर २०२६.",
+     "वैशिष्ट्यीकृत GI-टॅग केलेले प्रकार: सांगली हळद, वायगाव हळद आणि वसमत हळदी."
+    ],
+    "static_gk": "महाराष्ट्रातील सांगली हे आशियातील हळदीसाठी सर्वात मोठे आणि महत्त्वाचे व्यापारी केंद्र म्हणून ऐतिहासिकदृष्ट्या ओळखले जाते.",
+    "mcqs": [
+     {
+      "question": "भारत-कनाडा CEPA अंतर्गत कॅनडा किती टक्के टॅरिफ लाईन्सवरील शुल्क रद्द करेल?",
+      "options": [
+       "९५.५० टक्के",
+       "९७.७७ टक्के",
+       "९९.६४ टक्के",
+       "१०० टक्के"
+      ],
+      "explanation": "करारांतर्गत, कॅनडा त्याच्या ९७.७७ टक्के टॅरिफ लाईन्सवरील शुल्क रद्द करेल."
+     },
+     {
+      "question": "राष्ट्रीय हळद बोर्डाने अधोरेखित केलेली महाराष्ट्राची GI-टॅग केलेली हळद खालीलपैकी कोणती आहे?",
+      "options": [
+       "लकाडोंग हळद",
+       "कंधमाल हळद",
+       "वसमत हळदी",
+       "अलेप्पी हळद"
+      ],
+      "explanation": "हिंगोली जिल्ह्यातील वसमत हळद हा महाराष्ट्राच्या भौगोलिक मानांकन (GI) प्राप्त हळदीच्या वाणांपैकी एक आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Turmeric Board",
+    "short": "NTB",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Canada",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Canada: Ottawa",
+    "bn": "কানাডা-এর রাজধানী: অটোয়া",
+    "hi": "कनाडा की राजधानी: ओटावा",
+    "mr": "कॅनडा ची राजधानी: ओटावा"
+   },
+   {
+    "en": "Currency of Canada: Canadian dollar",
+    "bn": "কানাডা-এর মুদ্রা: কানাডীয় ডলার",
+    "hi": "कनाडा की मुद्रा: कनाडाई डॉलर",
+    "mr": "कॅनडा चे चलन: कॅनेडियन डॉलर"
+   }
+  ]
+ },
+ {
+  "id": "05cc3594e250",
+  "date": "2026-12-13",
+  "time": "2026-12-13T18:54+05:30",
+  "region": "odisha",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349112",
+  "answers": [
+   2,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "CCRAS and NCISM Launch PG-STAR Session 5.0 for Ayurveda Research",
+    "one_liner": "CCRAS and NCISM launched PG-STAR Session 5.0 offering 200 scholarships to strengthen postgraduate research in Ayurveda.",
+    "summary": "The Central Council for Research in Ayurvedic Sciences (CCRAS), alongside the National Commission for Indian System of Medicine (NCISM), launched Session 5.0 of the PG-STAR initiative at the 11th World Ayurveda Congress in Bhubaneswar, Odisha. The scheme aims to foster research aptitude among postgraduate Ayurveda scholars by providing financial assistance, mentorship, and technical guidance. A total of 200 scholarships will be awarded, each offering up to ₹1,00,000.",
+    "points": [
+     "Scheme launched: CCRAS-PG-STAR Session 5.0.",
+     "Collaborating body: National Commission for Indian System of Medicine (NCISM).",
+     "Total scholarships: 200 (100 by CCRAS and 100 by NCISM).",
+     "Financial assistance: Up to ₹1,00,000 per selected scholar."
+    ],
+    "static_gk": "The National Commission for Indian System of Medicine (NCISM) regulates education and practice in Indian systems of medicine in India.",
+    "mcqs": [
+     {
+      "question": "How many total scholarships are being awarded under PG-STAR Session 5.0?",
+      "options": [
+       "100",
+       "150",
+       "200",
+       "250"
+      ],
+      "explanation": "A total of 200 scholarships will be awarded under PG-STAR Session 5.0, equally divided between CCRAS and NCISM."
+     },
+     {
+      "question": "What is the maximum financial assistance provided to each selected scholar under PG-STAR Session 5.0?",
+      "options": [
+       "₹50,000",
+       "₹75,000",
+       "₹1,00,000",
+       "₹2,00,000"
+      ],
+      "explanation": "Each selected scholar is eligible for financial assistance of up to ₹1,00,000 towards their approved postgraduate research work."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সিসিসিআরএএস (CCRAS) এবং এনসিআইএসএম (NCISM) আয়ুর্বেদ গবেষণার জন্য পিজি-স্টার সেশন ৫.০ চালু করল",
+    "one_liner": "আয়ুর্বেদে স্নাতকোত্তর গবেষণাকে শক্তিশালী করতে সিসিসিআরএএস (CCRAS) এবং এনসিআইএসএম (NCISM) ২০০টি স্কলারশিপ প্রদান করে পিজি-স্টার সেশন ৫.০ চালু করেছে।",
+    "summary": "সেন্ট্রাল কাউন্সিল ফর রিসার্চ ইন আয়ুর্বেদিক সায়েন্সেস (CCRAS), ন্যাশনাল কমিশন ফর ইন্ডিয়ান সিস্টেম অফ মেডিসিন (NCISM)-এর সাথে মিলে ওড়িশার ভুবনেশ্বরে ১১তম বিশ্ব আয়ুর্বেদ কংগ্রেসে পিজি-স্টার (PG-STAR) উদ্যোগের সেশন ৫.০ চালু করেছে। এই স্কিমটির লক্ষ্য হল আর্থিক সহায়তা, পরামর্শ এবং প্রযুক্তিগত নির্দেশিকা প্রদানের মাধ্যমে স্নাতকোত্তর আয়ুর্বেদ গবেষকদের মধ্যে গবেষণার আগ্রহ বৃদ্ধি করা। মোট ২০০টি স্কলারশিপ প্রদান করা হবে, যার প্রতিটিতে ১,০০,০০০ টাকা পর্যন্ত অফার করা হচ্ছে।",
+    "points": [
+     "চালু করা স্কিম: সিসিসিআরএএস-পিজি-স্টার সেশন ৫.০ (CCRAS-PG-STAR Session 5.0)।",
+     "সহযোগী সংস্থা: ন্যাশনাল কমিশন ফর ইন্ডিয়ান সিস্টেম অফ মেডিসিন (NCISM)।",
+     "মোট স্কলারশিপ: ২০০টি (সিসিসিআরএএস দ্বারা ১০০টি এবং এনসিআইএসএম দ্বারা ১০০টি)।",
+     "আর্থিক সহায়তা: নির্বাচিত প্রতিটি গবেষককে ১,০০,০০০ টাকা পর্যন্ত।"
+    ],
+    "static_gk": "ন্যাশনাল কমিশন ফর ইন্ডিয়ান সিস্টেম অফ মেডিসিন (NCISM) ভারতের ভারতীয় চিকিৎসা পদ্ধতিগুলির শিক্ষা ও অনুশীলন নিয়ন্ত্রণ করে।",
+    "mcqs": [
+     {
+      "question": "পিজি-স্টার (PG-STAR) সেশন ৫.০-এর অধীনে মোট কতটি স্কলারশিপ প্রদান করা হচ্ছে?",
+      "options": [
+       "১০০",
+       "১৫০",
+       "২০০",
+       "২৫০"
+      ],
+      "explanation": "পিজি-স্টার (PG-STAR) সেশন ৫.০-এর অধীনে মোট ২০০টি স্কলারশিপ প্রদান করা হবে, যা সিসিসিআরএএস এবং এনসিআইএসএম-এর মধ্যে সমানভাবে বিভক্ত।"
+     },
+     {
+      "question": "পিজি-স্টার (PG-STAR) সেশন ৫.০-এর অধীনে প্রতিটি নির্বাচিত গবেষককে সর্বাধিক কত আর্থিক সহায়তা প্রদান করা হয়?",
+      "options": [
+       "৫০,০০০ টাকা",
+       "৭৫,০০০ টাকা",
+       "১,০০,০০০ টাকা",
+       "২,০০,০০০ টাকা"
+      ],
+      "explanation": "প্রতিটি নির্বাচিত গবেষক তাদের অনুমোদিত স্নাতকোত্তর গবেষণা কাজের জন্য ১,০০,০০০ টাকা পর্যন্ত আর্থিক সহায়তার জন্য যোগ্য।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "CCRAS और NCISM ने आयुर्वेद अनुसंधान के लिए PG-STAR सत्र 5.0 लॉन्च किया",
+    "one_liner": "CCRAS और NCISM ने आयुर्वेद में स्नातकोत्तर अनुसंधान को मजबूत करने के लिए 200 छात्रवृत्तियों की पेशकश करते हुए PG-STAR सत्र 5.0 लॉन्च किया।",
+    "summary": "केंद्रीय आयुर्वेद विज्ञान अनुसंधान परिषद (CCRAS) ने भारतीय चिकित्सा पद्धति राष्ट्रीय आयोग (National Commission for Indian System of Medicine - NCISM) के साथ मिलकर, ओडिशा के भुवनेश्वर में 11वें विश्व आयुर्वेद कांग्रेस में PG-STAR पहल का सत्र 5.0 लॉन्च किया। इस योजना का उद्देश्य वित्तीय सहायता, मेंटरशिप और तकनीकी मार्गदर्शन प्रदान करके स्नातकोत्तर आयुर्वेद विद्वानों के बीच अनुसंधान योग्यता को बढ़ावा देना है। कुल 200 छात्रवृत्तियाँ प्रदान की जाएंगी, जिनमें से प्रत्येक ₹1,00,000 तक की पेशकश करती है।",
+    "points": [
+     "लॉन्च की गई योजना: CCRAS-PG-STAR सत्र 5.0।",
+     "सहयोगी निकाय: भारतीय चिकित्सा पद्धति राष्ट्रीय आयोग (NCISM)।",
+     "कुल छात्रवृत्तियाँ: 200 (CCRAS द्वारा 100 और NCISM द्वारा 100)।",
+     "वित्तीय सहायता: चयनित विद्वान को प्रति विद्वान ₹1,00,000 तक।"
+    ],
+    "static_gk": "भारतीय चिकित्सा पद्धति राष्ट्रीय आयोग (NCISM) भारत में भारतीय चिकित्सा प्रणालियों में शिक्षा और अभ्यास को नियंत्रित करता है।",
+    "mcqs": [
+     {
+      "question": "PG-STAR सत्र 5.0 के तहत कुल कितनी छात्रवृत्तियाँ दी जा रही हैं?",
+      "options": [
+       "100",
+       "150",
+       "200",
+       "250"
+      ],
+      "explanation": "PG-STAR सत्र 5.0 के तहत कुल 200 छात्रवृत्तियाँ प्रदान की जाएंगी, जिन्हें CCRAS और NCISM के बीच समान रूप से विभाजित किया गया है।"
+     },
+     {
+      "question": "PG-STAR सत्र 5.0 के तहत प्रत्येक चयनित विद्वान को दी जाने वाली अधिकतम वित्तीय सहायता क्या है?",
+      "options": [
+       "₹50,000",
+       "₹75,000",
+       "₹1,00,000",
+       "₹2,00,000"
+      ],
+      "explanation": "प्रत्येक चयनित विद्वान अपने स्वीकृत स्नातकोत्तर अनुसंधान कार्य के लिए ₹1,00,000 तक की वित्तीय सहायता के लिए पात्र है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आयुर्वेदिक संशोधनासाठी CCRAS आणि NCISM द्वारे पीजी-स्टार सत्र ५.० (PG-STAR Session 5.0) सुरू",
+    "one_liner": "आयुर्वेदमधील पदव्युत्तर संशोधनाला बळ देण्यासाठी CCRAS आणि NCISM ने २०० शिष्यवृत्त्यांसह पीजी-स्टार सत्र ५.० (PG-STAR Session 5.0) सुरू केले.",
+    "summary": "सेंट्रल कौन्सिल फॉर रिसर्च इन आयुर्वेदिक सायन्सेस (CCRAS) ने नॅशनल कमिशन फॉर इंडियन सिस्टम ऑफ मेडिसिन (NCISM) च्या सहकार्याने भुवनेश्वर, ओडिशा येथे ११ व्या विश्व आयुर्वेद काँग्रेसमध्ये पीजी-स्टार (PG-STAR) उपक्रमाचे सत्र ५.० सुरू केले. या योजनेचा उद्देश पदव्युत्तर आयुर्वेद विद्वानांमध्ये संशोधनाची आवड निर्माण करणे आणि त्यांना आर्थिक मदत, मार्गदर्शन व तांत्रिक सहाय्य पुरवणे हा आहे. एकूण २०० शिष्यवृत्त्या दिल्या जातील, ज्यापैकी प्रत्येक शिष्यवृत्ती ₹१,००,००० पर्यंत असेल.",
+    "points": [
+     "सुरू केलेली योजना: CCRAS-PG-STAR सत्र ५.० (CCRAS-PG-STAR Session 5.0).",
+     "सहकारी संस्था: नॅशनल कमिशन फॉर इंडियन सिस्टम ऑफ मेडिसिन (NCISM).",
+     "एकूण शिष्यवृत्त्या: २०० (CCRAS द्वारे १०० आणि NCISM द्वारे १००).",
+     "आर्थिक मदत: प्रत्येक निवडलेल्या विद्वानासाठी ₹१,००,००० पर्यंत."
+    ],
+    "static_gk": "नॅशनल कमिशन फॉर इंडियन सिस्टम ऑफ मेडिसिन (NCISM) भारतातील भारतीय वैद्यकीय पद्धतींमधील शिक्षण आणि व्यवसायाचे नियमन करते.",
+    "mcqs": [
+     {
+      "question": "पीजी-स्टार सत्र ५.० (PG-STAR Session 5.0) अंतर्गत एकूण किती शिष्यवृत्त्या दिल्या जात आहेत?",
+      "options": [
+       "१००",
+       "१५०",
+       "२००",
+       "२५०"
+      ],
+      "explanation": "पीजी-स्टार सत्र ५.० (PG-STAR Session 5.0) अंतर्गत एकूण २०० शिष्यवृत्त्या दिल्या जातील, ज्या CCRAS आणि NCISM मध्ये समान वाटल्या गेल्या आहेत."
+     },
+     {
+      "question": "पीजी-स्टार सत्र ५.० (PG-STAR Session 5.0) अंतर्गत प्रत्येक निवडलेल्या विद्वानाला जास्तीत जास्त किती आर्थिक मदत दिली जाते?",
+      "options": [
+       "₹५०,०००",
+       "₹७५,०००",
+       "₹१,००,०००",
+       "₹२,००,०००"
+      ],
+      "explanation": "प्रत्येक निवडलेला विद्वान त्यांच्या मंजूर पदव्युत्तर संशोधन कार्यासाठी ₹१,००,००० पर्यंतच्या आर्थिक मदतीसाठी पात्र आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Central Council for Research in Ayurvedic Sciences",
+    "short": "CCRAS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Commission for Indian System of Medicine",
+    "short": "NCISM",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "efbe65852665",
+  "date": "2026-12-13",
+  "time": "2026-12-13T18:54+05:30",
+  "region": "uttar_pradesh",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349107",
+  "answers": [
+   0,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Overhauled AN-32 transport aircraft handed over to IAF in Kanpur",
+    "one_liner": "Raksha Mantri Shri Rajnath Singh formally handed over an overhauled AN-32 transport aircraft to the Indian Air Force at Kanpur.",
+    "summary": "Raksha Mantri Shri Rajnath Singh handed over an overhauled AN-32 transport aircraft to the Indian Air Force at 1 Base Repair Depot, Air Force Station Kanpur in Uttar Pradesh on December 13, 2026. The event highlighted India's focus on indigenous maintenance, repair, and overhaul (MRO) capabilities, greater private sector participation in defence, and the vision of achieving Aatmanirbharta and becoming a major global defence exporter by 2047.",
+    "points": [
+     "An overhauled AN-32 transport aircraft was handed over to the IAF on December 13, 2026.",
+     "The event took place at 1 Base Repair Depot, Air Force Station Kanpur, Uttar Pradesh.",
+     "Raksha Mantri Shri Rajnath Singh attended the ceremony and stressed defence Aatmanirbharta.",
+     "India aims to become a major global defence exporter by 2047 in line with Viksit Bharat."
+    ],
+    "static_gk": "The headquarters of the Indian Air Force is located in New Delhi.",
+    "mcqs": [
+     {
+      "question": "Where was the overhauled AN-32 transport aircraft handed over to the IAF?",
+      "options": [
+       "Air Force Station, Kanpur",
+       "Air Force Station, Hindon",
+       "Air Force Station, Palam",
+       "Air Force Station, Pune"
+      ],
+      "explanation": "The overhauled AN-32 transport aircraft was handed over at Air Force Station, Kanpur in Uttar Pradesh."
+     },
+     {
+      "question": "By which year does India aim to emerge as a major global defence exporter?",
+      "options": [
+       "2030",
+       "2040",
+       "2047",
+       "2050"
+      ],
+      "explanation": "India aims to emerge as a major global defence exporter by 2047, in line with the vision of Viksit Bharat."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কানপুরে আইএএফ (IAF)-এর হাতে তুলে দেওয়া হলো পুনর্নির্মিত এএন-৩২ (AN-32) পরিবহন বিমান",
+    "one_liner": "রক্ষা মন্ত্রী শ্রী রাজনাথ সিং কানপুরে ভারতীয় বিমানবাহিনীর হাতে আনুষ্ঠানিকভাবে একটি পুনর্নির্মিত এএন-৩২ (AN-32) পরিবহন বিমান তুলে দিয়েছেন।",
+    "summary": "২০২৬ সালের ১৩ ডিসেম্বর উত্তরপ্রদেশের কানপুরের এয়ার ফোর্স স্টেশন ১ বেস রিপেয়ার ডিপোতে রক্ষা মন্ত্রী শ্রী রাজনাথ সিং ভারতীয় বিমানবাহিনীর হাতে একটি পুনর্নির্মিত এএন-৩২ (AN-32) পরিবহন বিমান তুলে দেন। এই অনুষ্ঠানটি দেশীয় রক্ষণাবেক্ষণ, মেরামত এবং ওভারহোল (এমআরও - MRO) ক্ষমতা, প্রতিরক্ষায় বৃহত্তর বেসরকারি খাতের অংশগ্রহণ এবং ২০৪৭ সালের মধ্যে আত্মনির্ভরতা অর্জন ও একটি প্রধান বৈশ্বিক প্রতিরক্ষা রপ্তানিকারক হওয়ার স্বপ্নকে তুলে ধরেছে।",
+    "points": [
+     "২০২৬ সালের ১৩ ডিসেম্বর আইএএফ (IAF)-এর হাতে একটি পুনর্নির্মিত এএন-৩২ (AN-32) পরিবহন বিমান তুলে দেওয়া হয়।",
+     "এই অনুষ্ঠানটি উত্তরপ্রদেশের কানপুরের এয়ার ফোর্স স্টেশন ১ বেস রিপেয়ার ডিপোতে অনুষ্ঠিত হয়।",
+     "রক্ষা মন্ত্রী শ্রী রাজনাথ সিং অনুষ্ঠানে উপস্থিত ছিলেন এবং প্রতিরক্ষা ক্ষেত্রে আত্মনির্ভরতার ওপর জোর দেন।",
+     "বিকশিত ভারতের সাথে সামঞ্জস্য রেখে ভারত ২০৪৭ সালের মধ্যে একটি প্রধান বৈশ্বিক প্রতিরক্ষা রপ্তানিকারক হয়ে উঠতে চায়।"
+    ],
+    "static_gk": "ভারতীয় বিমানবাহিনীর সদর দপ্তর নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "পুনর্নির্মিত এএন-৩২ (AN-32) পরিবহন বিমানটি কোথায় আইএএফ (IAF)-এর হাতে তুলে দেওয়া হয়েছিল?",
+      "options": [
+       "এয়ার ফোর্স স্টেশন, কানপুর",
+       "এয়ার ফোর্স স্টেশন, হিন্দন",
+       "এয়ার ফোর্স স্টেশন, পালাম",
+       "এয়ার ফোর্স স্টেশন, পুনে"
+      ],
+      "explanation": "উত্তরপ্রদেশের এয়ার ফোর্স স্টেশন, কানপুরে পুনর্নির্মিত এএন-৩২ (AN-32) পরিবহন বিমানটি তুলে দেওয়া হয়েছিল।"
+     },
+     {
+      "question": "কোন সালের মধ্যে ভারত একটি প্রধান বৈশ্বিক প্রতিরক্ষা রপ্তানিকারক হিসেবে আত্মপ্রকাশ করার লক্ষ্যমাত্রা স্থির করেছে?",
+      "options": [
+       "২০৩০",
+       "২০৪০",
+       "২০৪৭",
+       "২০৫০"
+      ],
+      "explanation": "বিকশিত ভারতের দৃষ্টিভঙ্গির সাথে সামঞ্জস্য রেখে ভারত ২০৪৭ সালের মধ্যে একটি প্রধান বৈশ্বিক প্রতিরক্ষা রপ্তানিকারক হিসেবে আত্মপ্রকাশ করার লক্ষ্যমাত্রা স্থির করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "कानपुर में ओवरहॉल किया गया AN-32 परिवहन विमान IAF को सौंपा गया",
+    "one_liner": "रक्षा मंत्री श्री राजनाथ सिंह ने कानपुर में भारतीय वायु सेना (IAF) को औपचारिक रूप से ओवरहॉल किया गया AN-32 परिवहन विमान सौंपा।",
+    "summary": "रक्षा मंत्री श्री राजनाथ सिंह ने 13 दिसंबर 2026 को उत्तर प्रदेश में एयर फोर्स स्टेशन कानपुर के 1 बेस रिपेयर डिपो में भारतीय वायु सेना को ओवरहॉल किया गया AN-32 परिवहन विमान सौंपा। इस कार्यक्रम में स्वदेशी रखरखाव, मरम्मत और ओवरहॉल (MRO) क्षमताओं, रक्षा में अधिक निजी क्षेत्र की भागीदारी और आत्मनिर्भरता प्राप्त करने तथा 2047 तक एक प्रमुख वैश्विक रक्षा निर्यातक बनने के विजन पर प्रकाश डाला गया।",
+    "points": [
+     "13 दिसंबर 2026 को IAF को एक ओवरहॉल किया गया AN-32 परिवहन विमान सौंपा गया।",
+     "यह कार्यक्रम 1 बेस रिपेयर डिपो, एयर फोर्स स्टेशन कानपुर, उत्तर प्रदेश में आयोजित किया गया था।",
+     "रक्षा मंत्री श्री राजनाथ सिंह ने समारोह में भाग लिया और रक्षा आत्मनिर्भरता पर जोर दिया।",
+     "भारत का लक्ष्य विकसित भारत के अनुरूप 2047 तक एक प्रमुख वैश्विक रक्षा निर्यातक बनना है।"
+    ],
+    "static_gk": "भारतीय वायु सेना का मुख्यालय नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "ओवरहॉल किया गया AN-32 परिवहन विमान IAF को कहाँ सौंपा गया?",
+      "options": [
+       "एयर फोर्स स्टेशन, कानपुर",
+       "एयर फोर्स स्टेशन, हिंडन",
+       "एयर फोर्स स्टेशन, पालम",
+       "एयर फोर्स स्टेशन, पुणे"
+      ],
+      "explanation": "ओवरहॉल किया गया AN-32 परिवहन विमान उत्तर प्रदेश के एयर फोर्स स्टेशन, कानपुर में सौंपा गया था।"
+     },
+     {
+      "question": "भारत किस वर्ष तक एक प्रमुख वैश्विक रक्षा निर्यातक के रूप में उभरने का लक्ष्य रखता है?",
+      "options": [
+       "2030",
+       "2040",
+       "2047",
+       "2050"
+      ],
+      "explanation": "भारत का लक्ष्य विकसित भारत के विजन के अनुरूप 2047 तक एक प्रमुख वैश्विक रक्षा निर्यातक के रूप में उभरना है।"
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Defence",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Air Force",
+    "short": "IAF",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Uttar Pradesh",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   },
+   {
+    "en": "Headquarters of Indian Air Force: New Delhi",
+    "bn": "ভারতীয় বিমানবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय वायुसेना का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय वायुसेना चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Air Force was established in 1932",
+    "bn": "ভারতীয় বিমানবাহিনী প্রতিষ্ঠিত হয় 1932 সালে",
+    "hi": "भारतीय वायुसेना की स्थापना: 1932",
+    "mr": "भारतीय वायुसेना ची स्थापना: 1932"
+   },
+   {
+    "en": "Capital of Uttar Pradesh: Lucknow",
+    "bn": "উত্তরপ্রদেশ-এর রাজধানী: লক্ষ্ণৌ",
+    "hi": "उत्तर प्रदेश की राजधानी: लखनऊ",
+    "mr": "उत्तर प्रदेश ची राजधानी: लखनौ"
+   }
+  ]
+ },
+ {
+  "id": "5c8617952c52",
+  "date": "2026-12-13",
+  "time": "2026-12-13T18:54+05:30",
+  "region": "maharashtra",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Mumbai",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349108",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "AIIMS Nagpur Performs Rare Bilateral Whole Lung Lavage on Child",
+    "one_liner": "AIIMS Nagpur successfully performed a rare bilateral whole lung lavage in a single sitting on a 4-year-old child with Lysinuric Protein Intolerance.",
+    "summary": "The Pediatric Pulmonology and Intensive Care division at AIIMS Nagpur successfully performed a rare bilateral whole lung lavage in a single sitting on a 4-year-old child suffering from Lysinuric Protein Intolerance, a rare inherited condition. The child had been dependent on home oxygen for years due to chronic respiratory failure. Using a modified breathing tube and a multidisciplinary approach, doctors washed both lungs in the same sitting, allowing the child to breathe normal room air successfully.",
+    "points": [
+     "AIIMS Nagpur performed a rare bilateral whole lung lavage in a single sitting on a 4-year-old child.",
+     "The child was diagnosed with Lysinuric Protein Intolerance (LPI), a rare inherited condition.",
+     "Pediatric anesthesiologists used a modified breathing tube since standard double-barreled tubes are not available in small sizes.",
+     "This is the first time this specific whole lung lavage technique on both lungs in a single session has been performed on a young child in India."
+    ],
+    "static_gk": "AIIMS Nagpur is one of the premier medical institutes established under Pradhan Mantri Swasthya Suraksha Yojana (PMSSY).",
+    "mcqs": [
+     {
+      "question": "Which medical institute successfully performed a rare bilateral whole lung lavage on a 4-year-old child?",
+      "options": [
+       "AIIMS Delhi",
+       "AIIMS Nagpur",
+       "AIIMS Bhopal",
+       "AIIMS Patna"
+      ],
+      "explanation": "AIIMS Nagpur successfully performed the rare bilateral whole lung lavage in a single sitting on a 4-year-old child."
+     },
+     {
+      "question": "The 4-year-old child treated at AIIMS Nagpur was diagnosed with which rare condition?",
+      "options": [
+       "Cystic Fibrosis",
+       "Lysinuric Protein Intolerance",
+       "Pulmonary Alveolar Proteinosis",
+       "Primary Ciliary Dyskinesia"
+      ],
+      "explanation": "The child was born with Lysinuric Protein Intolerance (LPI), an extremely rare inherited condition."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এইমস নাগপুর (AIIMS Nagpur)-এ শিশুর ওপর বিরল দ্বিপাক্ষিক সম্পূর্ণ ফুসফুস ল্যাভেজ (Bilateral Whole Lung Lavage) সফলভাবে সম্পন্ন",
+    "one_liner": "এইমস নাগপুর (AIIMS Nagpur) লাইসিনুরিক প্রোটিন ইন্টলারেন্স (Lysinuric Protein Intolerance) আক্রান্ত একটি ৪ বছরের শিশুর ওপর এক বৈঠকেই সফলভাবে একটি বিরল দ্বিপাক্ষিক সম্পূর্ণ ফুসফুস ল্যাভেজ সম্পন্ন করেছে।",
+    "summary": "এইমস নাগপুর (AIIMS Nagpur)-এর পেডিয়াট্রিক পালমোনোলজি এবং ইন্টেনসিভ কেয়ার বিভাগ একটি বিরল জন্মগত রোগ লাইসিনুরিক প্রোটিন ইন্টলারেন্সে আক্রান্ত ৪ বছরের শিশুর ওপর এক বৈঠকেই সফলভাবে একটি বিরল দ্বিপাক্ষিক সম্পূর্ণ ফুসফুস ল্যাভেজ সম্পন্ন করেছে। দীর্ঘস্থায়ী শ্বাসকষ্টের কারণে শিশুটি বছরের পর বছর ধরে ঘরের অক্সিজেনের ওপর নির্ভরশীল ছিল। চিকিৎসকরা একটি পরিবর্তিত শ্বাস নল এবং বহু-শৃঙ্খলা পদ্ধতি ব্যবহার করে একই বৈঠকে দুটি ফুসফুস পরিষ্কার করেন, যার ফলে শিশুটি সফলভাবে স্বাভাবিক বাতাসে শ্বাস নিতে সক্ষম হয়।",
+    "points": [
+     "এইমস নাগপুর (AIIMS Nagpur) একটি ৪ বছরের শিশুর ওপর এক বৈঠকে একটি বিরল দ্বিপাক্ষিক সম্পূর্ণ ফুসফুস ল্যাভেজ সফলভাবে সম্পন্ন করেছে।",
+     "শিশুটির লাইসিনুরিক প্রোটিন ইন্টলারেন্স (LPI) নামক একটি বিরল জন্মগত রোগ ধরা পড়েছিল।",
+     "ছোট আকারের স্ট্যান্ডার্ড ডাবল-ব্যারেলযুক্ত টিউব উপলব্ধ না থাকায় পেডিয়াট্রিক অ্যানেশেটিওলজিস্টরা একটি পরিবর্তিত শ্বাস নল ব্যবহার করেছিলেন।",
+     "ভারতেও কোনো ছোট শিশুর ওপর একই সেশনে উভয় ফুসফুসে এই নির্দিষ্ট সম্পূর্ণ ফুসফুস ল্যাভেজ কৌশলটি এই প্রথমবার প্রয়োগ করা হলো।"
+    ],
+    "static_gk": "এইমস নাগপুর (AIIMS Nagpur) হলো প্রধানমন্ত্রী স্বাস্থ্য সুরক্ষা যোজনা (PMSSY)-র অধীনে প্রতিষ্ঠিত অন্যতম প্রধান চিকিৎসা প্রতিষ্ঠান।",
+    "mcqs": [
+     {
+      "question": "কোন চিকিৎসা প্রতিষ্ঠান ৪ বছরের শিশুর ওপর সফলভাবে একটি বিরল দ্বিপাক্ষিক সম্পূর্ণ ফুসফুস ল্যাভেজ সম্পন্ন করেছে?",
+      "options": [
+       "এইমস দিল্লি (AIIMS Delhi)",
+       "এইমস নাগপুর (AIIMS Nagpur)",
+       "এইমস ভোপাল (AIIMS Bhopal)",
+       "এইমস পাটনা (AIIMS Patna)"
+      ],
+      "explanation": "এইমস নাগপুর (AIIMS Nagpur) ৪ বছরের শিশুর ওপর এক বৈঠকেই সফলভাবে বিরল দ্বিপাক্ষিক সম্পূর্ণ ফুসফুস ল্যাভেজ সম্পন্ন করেছে।"
+     },
+     {
+      "question": "এইমস নাগপুর (AIIMS Nagpur)-এ চিকিৎসাধীন ৪ বছরের শিশুটির কোন বিরল রোগ ধরা পড়েছিল?",
+      "options": [
+       "সিস্টিক ফাইব্রোসিস",
+       "লাইসিনুরিক প্রোটিন ইন্টলারেন্স",
+       "পালমোনারি অ্যালভিওলার প্রোটিনোসিস",
+       "প্রাইমারি সিলিয়ারি ডিসকাইডেসিয়া"
+      ],
+      "explanation": "শিশুটির লাইসিনুরিক প্রোটিন ইন্টলারেন্স (LPI) নামক একটি অত্যন্ত বিরল জন্মগত রোগ ছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "AIIMS नागपुर ने बच्चे पर दुर्लभ द्विपक्षीय संपूर्ण फेफड़े की लेवेज (Bilateral Whole Lung Lavage) प्रक्रिया की",
+    "one_liner": "AIIMS नागपुर ने लाइसिनुरिक प्रोटीन इंटॉलेरेंस से पीड़ित 4 साल के बच्चे पर एक ही बैठक में दुर्लभ द्विपक्षीय संपूर्ण फेफड़े की लेवेज सफलतापूर्वक की।",
+    "summary": "AIIMS नागपुर के बाल पल्मोनोलॉजी और क्रिटिकल केयर विभाग ने एक दुर्लभ आनुवंशिक स्थिति लाइसिनुरिक प्रोटीन इंटॉलेरेंस से पीड़ित 4 साल के बच्चे पर एक ही बैठक में एक दुर्लभ द्विपक्षीय संपूर्ण फेफड़े की लेवेज सफलतापूर्वक की। बच्चा पुरानी सांस की विफलता के कारण वर्षों से घरेलू ऑक्सीजन पर निर्भर था। एक संशोधित श्वास नली और बहु-विषयक दृष्टिकोण का उपयोग करते हुए, डॉक्टरों ने एक ही बैठक में दोनों फेफड़ों को धोया, जिससे बच्चा सफलतापूर्वक सामान्य कमरे की हवा में सांस ले सका।",
+    "points": [
+     "AIIMS नागपुर ने 4 साल के बच्चे पर एक ही बैठक में दुर्लभ द्विपक्षीय संपूर्ण फेफड़े की लेवेज की।",
+     "बच्चे में लाइसिनुरिक प्रोटीन इंटॉलेरेंस (LPI) का पता चला था, जो एक दुर्लभ आनुवंशिक स्थिति है।",
+     "बाल चिकित्सा एनेस्थेसियोलॉजिस्ट ने एक संशोधित श्वास नली का इस्तेमाल किया क्योंकि छोटे आकार में मानक डबल-बैरल नली उपलब्ध नहीं होती है।",
+     "भारत में किसी छोटे बच्चे पर एक ही सत्र में दोनों फेफड़ों पर इस विशिष्ट संपूर्ण फेफड़े की लेवेज तकनीक को पहली बार निष्पादित किया गया है।"
+    ],
+    "static_gk": "AIIMS नागपुर प्रधानमंत्री स्वास्थ्य सुरक्षा योजना (PMSSY) के तहत स्थापित प्रमुख चिकित्सा संस्थानों में से एक है।",
+    "mcqs": [
+     {
+      "question": "किस चिकित्सा संस्थान ने 4 साल के बच्चे पर दुर्लभ द्विपक्षीय संपूर्ण फेफड़े की लेवेज सफलतापूर्वक की?",
+      "options": [
+       "AIIMS दिल्ली",
+       "AIIMS नागपुर",
+       "AIIMS भोपाल",
+       "AIIMS पटना"
+      ],
+      "explanation": "AIIMS नागपुर ने 4 साल के बच्चे पर एक ही बैठक में दुर्लभ द्विपक्षीय संपूर्ण फेफड़े की लेवेज सफलतापूर्वक की।"
+     },
+     {
+      "question": "AIIMS नागपुर में इलाज किए गए 4 साल के बच्चे में किस दुर्लभ स्थिति का पता चला था?",
+      "options": [
+       "सिस्टिक फाइब्रोसिस",
+       "लाइसिनुरिक प्रोटीन इंटॉलेरेंस",
+       "पल्मोनरी alveolar प्रोटीनोसिस",
+       "प्राइमरी सिलिअरी डिस्किनेशिया"
+      ],
+      "explanation": "बच्चा लाइसिनुरिक प्रोटीन इंटॉलेरेंस (LPI) के साथ पैदा हुआ था, जो एक अत्यधिक दुर्लभ आनुवंशिक स्थिति है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एम्स नागपूर (AIIMS Nagpur) द्वारे एका मुलावर दुर्मिळ द्विपक्षी लंग लवेज (Bilateral Whole Lung Lavage) यशस्वी",
+    "one_liner": "एम्स नागपूर (AIIMS Nagpur) मधील डॉक्टरांनी लायसिन्युरिक प्रोटीन इनटॉलरन्स (Lysinuric Protein Intolerance) असलेल्या ४ वर्षांच्या मुलावर एकाच बैठकीत दुर्मिळ द्विपक्षी संपूर्ण फुफ्फुस धुण्याची प्रक्रिया (bilateral whole lung lavage) यशस्वीपणे पार पाडली.",
+    "summary": "एम्स नागपूर (AIIMS Nagpur) मधील बालरोग पल्मोनोलॉजी आणि इंटेन्सिव्ह केअर विभागाने एका दुर्मिळ अनुवंशिक आजाराने ग्रस्त असलेल्या ४ वर्षांच्या मुलावर एकाच बैठकीत दुर्मिळ द्विपक्षी संपूर्ण फुफ्फुस धुण्याची प्रक्रिया (bilateral whole lung lavage) यशस्वीरीत्या पार पाडली. हा मुल दीर्घकालीन श्वसनाच्या समस्येमुळे अनेक वर्षांपासून घरच्या ऑक्सिजनवर अवलंबून होता. सुधारित श्वास नळी आणि बहुविद्याशाखीय दृष्टिकोनाचा वापर करून डॉक्टरांनी एकाच बैठकीत दोन्ही फुफ्फुसे धुऊन काढली, ज्यामुळे तो मुलगा आता सामान्य खोलीच्या हवेत यशस्वीपणे श्वास घेऊ शकत आहे.",
+    "points": [
+     "एम्स नागपूर (AIIMS Nagpur) ने ४ वर्षांच्या मुलावर एकाच बैठकीत दुर्मिळ द्विपक्षी संपूर्ण फुफ्फुस धुण्याची प्रक्रिया यशस्वीरीत्या पार पाडली.",
+     "या मुलाला लायसिन्युरिक प्रोटीन इनटॉलरन्स (Lysinuric Protein Intolerance - LPI) हा दुर्मिळ अनुवंशिक आजार झाल्याचे निदान झाले होते.",
+     "लहान आकाराच्या दुहेरी नळ्या उपलब्ध नसल्यामुळे बालरोग भूलतज्ज्ञांनी सुधारित श्वास नळीचा वापर केला.",
+     "भारतात लहान मुलावर एकाच सत्रात दोन्ही फुफ्फुसांवर ही विशिष्ट संपूर्ण फुफ्फुस धुण्याची तंत्रज्ञान वापरण्याची ही पहिलीच वेळ आहे."
+    ],
+    "static_gk": "एम्स नागपूर (AIIMS Nagpur) हे प्रधानमंत्री स्वास्थ्य सुरक्षा योजना (PMSSY) अंतर्गत स्थापन केलेल्या प्रमुख वैद्यकीय संस्थांपैकी एक आहे.",
+    "mcqs": [
+     {
+      "question": "कोणत्या वैद्यकीय संस्थेने ४ वर्षांच्या मुलावर दुर्मिळ द्विपक्षी संपूर्ण फुफ्फुस धुण्याची प्रक्रिया यशस्वीपणे पार पाडली?",
+      "options": [
+       "एम्स दिल्ली (AIIMS Delhi)",
+       "एम्स नागपूर (AIIMS Nagpur)",
+       "एम्स भोपाळ (AIIMS Bhopal)",
+       "एम्स पटना (AIIMS Patna)"
+      ],
+      "explanation": "एम्स नागपूर (AIIMS Nagpur) ने ४ वर्षांच्या मुलावर एकाच बैठकीत दुर्मिळ द्विपक्षी संपूर्ण फुफ्फुस धुण्याची प्रक्रिया यशस्वीरीत्या पार पाडली."
+     },
+     {
+      "question": "एम्स नागपूर (AIIMS Nagpur) येथे उपचार घेतलेल्या ४ वर्षांच्या मुलाला कोणता दुर्मिळ आजार झाल्याचे निदान झाले होते?",
+      "options": [
+       "सिस्टिक फायब्रोसिस (Cystic Fibrosis)",
+       "लायसिन्युरिक प्रोटीन इनटॉलरन्स (Lysinuric Protein Intolerance)",
+       "पल्मोनरी अल्विओलर प्रोटीनोसिस (Pulmonary Alveolar Proteinosis)",
+       "प्रायमरी सिलिअरी डिस्किनेशिया (Primary Ciliary Dyskinesia)"
+      ],
+      "explanation": "हा मुलगा अत्यंत दुर्मिळ अनुवंशिक आजार असलेल्या लायसिन्युरिक प्रोटीन इनटॉलरन्स (LPI) सह जन्मला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "All India Institute of Medical Sciences Nagpur",
+    "short": "AIIMS Nagpur",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Maharashtra",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Maharashtra: Mumbai",
+    "bn": "মহারাষ্ট্র-এর রাজধানী: মুম্বই",
+    "hi": "महाराष्ट्र की राजधानी: मुम्बई",
+    "mr": "महाराष्ट्र ची राजधानी: मुंबई"
+   }
+  ]
+ },
+ {
   "id": "a420591a223f",
   "date": "2026-12-13",
   "time": "2026-12-13T14:58+05:30",
