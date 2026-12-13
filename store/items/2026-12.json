@@ -1,5 +1,760 @@
 [
  {
+  "id": "a420591a223f",
+  "date": "2026-12-13",
+  "time": "2026-12-13T14:58+05:30",
+  "region": "uttar_pradesh",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349045",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "National Military Drone Technology Hub Launched at IIT Kanpur",
+    "one_liner": "Raksha Mantri and UP Chief Minister launched the National Military Drone Technology Hub at IIT Kanpur with Rs 500 crore initial MoD funding.",
+    "summary": "Raksha Mantri Shri Rajnath Singh and Uttar Pradesh Chief Minister Shri Yogi Adityanath launched the National Military Drone Technology Hub at IIT Kanpur during Vimana Sutram 2026. The Ministry of Defence sanctioned an initial funding of Rs 500 crore for the hub to drive indigenous development of drone and counter-drone technologies, autonomous systems, and electronic warfare by uniting the armed forces, DRDO, industry, and academia.",
+    "points": [
+     "Hub launched at IIT Kanpur during Vimana Sutram 2026 on December 13, 2026.",
+     "Initial funding of Rs 500 crore sanctioned by the Ministry of Defence.",
+     "Aims to foster indigenous production of drones, counter-drones, and autonomous systems."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the initial funding sanctioned by the Ministry of Defence for the National Military Drone Technology Hub?",
+      "options": [
+       "Rs 200 crore",
+       "Rs 500 crore",
+       "Rs 1000 crore",
+       "Rs 250 crore"
+      ],
+      "explanation": "The Ministry of Defence sanctioned an initial funding of Rs 500 crore for the National Military Drone Technology Hub."
+     },
+     {
+      "question": "At which institute was the National Military Drone Technology Hub launched?",
+      "options": [
+       "IIT Delhi",
+       "IIT Bombay",
+       "IIT Kanpur",
+       "IIT Madras"
+      ],
+      "explanation": "The hub was launched at IIT Kanpur during Vimana Sutram 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইআইটি কানপুরে ন্যাশনাল মিলিটারি ড্রোন টেকনোলজি হাব চালু",
+    "one_liner": "প্রতিরক্ষামন্ত্রী এবং উত্তরপ্রদেশের মুখ্যমন্ত্রী প্রতিরক্ষা মন্ত্রকের ৫০০ কোটি টাকার প্রাথমিক অর্থায়নে আইআইটি কানপুরে ন্যাশনাল মিলিটারি ড্রোন টেকনোলজি হাব চালু করেছেন।",
+    "summary": "বিমান সূত্রম ২০২৬ চলাকালীন প্রতিরক্ষামন্ত্রী শ্রী রাজনাথ সিং এবং উত্তরপ্রদেশের মুখ্যমন্ত্রী শ্রী যোগী আদিত্যনাথ আইআইটি কানপুরে ন্যাশনাল মিলিটারি ড্রোন টেকনোলজি হাব চালু করেছেন। সশস্ত্র বাহিনী, ডিআরডিও (DRDO), শিল্প এবং শিক্ষাপ্রতিষ্ঠানকে একত্রিত করে ড্রোন ও কাউন্টার-ড্রোন প্রযুক্তি, স্বায়ত্তশাসিত ব্যবস্থা এবং ইলেকট্রনিক যুদ্ধের স্বদেশী বিকাশকে উৎসাহিত করতে প্রতিরক্ষা মন্ত্রক এই হাবের জন্য ৫০০ কোটি টাকার প্রাথমিক তহবিল অনুমোদন করেছে।",
+    "points": [
+     "১৩ ডিসেম্বর, ২০২৬ তারিখে বিমান সূত্রম ২০২৬ চলাকালীন আইআইটি কানপুরে এই হাব চালু করা হয়।",
+     "প্রতিরক্ষা মন্ত্রক ৫০০ কোটি টাকার প্রাথমিক তহবিল অনুমোদন করেছে।",
+     "ড্রোন, কাউন্টার-ড্রোন এবং স্বায়ত্তশাসিত ব্যবস্থার স্বদেশী উৎপাদন বৃদ্ধি করাই এর লক্ষ্য।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ন্যাশনাল মিলিটারি ড্রোন টেকনোলজি হাবের জন্য প্রতিরক্ষা মন্ত্রক কত টাকার প্রাথমিক তহবিল অনুমোদন করেছে?",
+      "options": [
+       "২০০ কোটি টাকা",
+       "৫০০ কোটি টাকা",
+       "১০০০ কোটি টাকা",
+       "২৫০ কোটি টাকা"
+      ],
+      "explanation": "প্রতিরক্ষা মন্ত্রক ন্যাশনাল মিলিটারি ড্রোন টেকনোলজি হাবের জন্য ৫০০ কোটি টাকার প্রাথমিক তহবিল অনুমোদন করেছে।"
+     },
+     {
+      "question": "কোন প্রতিষ্ঠানে ন্যাশনাল মিলিটারি ড্রোন টেকনোলজি হাব চালু করা হয়েছিল?",
+      "options": [
+       "আইআইটি দিল্লি",
+       "আইআইটি বোম্বে",
+       "আইআইটি কানপুর",
+       "আইআইটি মাদ্রাজ"
+      ],
+      "explanation": "বিমান সূত্রম ২০২৬ চলাকালীন আইআইটি কানপুরে এই হাব চালু করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "IIT कानपुर में राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी हब का शुभारंभ",
+    "one_liner": "रक्षा मंत्री और उत्तर प्रदेश के मुख्यमंत्री ने 500 करोड़ रुपये के MoD के प्रारंभिक वित्तपोषण के साथ IIT कानपुर में राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी हब का शुभारंभ किया।",
+    "summary": "रक्षा मंत्री श्री राजनाथ सिंह और उत्तर प्रदेश के मुख्यमंत्री श्री योगी आदित्यनाथ ने 'विमान सूत्रम 2026' के दौरान IIT कानपुर में राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी हब (National Military Drone Technology Hub) का शुभारंभ किया। रक्षा मंत्रालय ने सशस्त्र बलों, DRDO, उद्योग और शिक्षाविदों को एक साथ लाकर ड्रोन और काउंटर-ड्रोन प्रौद्योगिकियों, स्वायत्त प्रणालियों और इलेक्ट्रॉनिक युद्ध के स्वदेशी विकास को गति देने के लिए इस हब हेतु 500 करोड़ रुपये की प्रारंभिक धनराशि स्वीकृत की।",
+    "points": [
+     "13 दिसंबर 2026 को 'विमान सूत्रम 2026' के दौरान IIT कानपुर में हब का शुभारंभ किया गया।",
+     "रक्षा मंत्रालय द्वारा 500 करोड़ रुपये का प्रारंभिक वित्तपोषण स्वीकृत किया गया।",
+     "इसका उद्देश्य ड्रोन, काउंटर-ड्रोन और स्वायत्त प्रणालियों के स्वदेशी उत्पादन को बढ़ावा देना है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी हब के लिए रक्षा मंत्रालय द्वारा स्वीकृत प्रारंभिक वित्तपोषण कितना है?",
+      "options": [
+       "200 करोड़ रुपये",
+       "500 करोड़ रुपये",
+       "1000 करोड़ रुपये",
+       "250 करोड़ रुपये"
+      ],
+      "explanation": "रक्षा मंत्रालय ने राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी हब के लिए 500 करोड़ रुपये का प्रारंभिक वित्तपोषण स्वीकृत किया।"
+     },
+     {
+      "question": "राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी हब का शुभारंभ किस संस्थान में किया गया?",
+      "options": [
+       "IIT दिल्ली",
+       "IIT बॉम्बे",
+       "IIT कानपुर",
+       "IIT मद्रास"
+      ],
+      "explanation": "इस हब का शुभारंभ 'विमान सूत्रम 2026' के दौरान IIT कानपुर में किया गया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "IIT कानपूर येथे राष्ट्रीय लष्करी ड्रोन तंत्रज्ञान केंद्राचे उद्घाटन",
+    "one_liner": "संरक्षण मंत्री आणि उत्तर प्रदेशच्या मुख्यमंत्र्यांनी संरक्षण मंत्रालयाच्या 500 कोटी रुपयांच्या सुरुवातीच्या निधीसह IIT कानपूर येथे राष्ट्रीय लष्करी ड्रोन तंत्रज्ञान केंद्राचे उद्घाटन केले.",
+    "summary": "संरक्षण मंत्री श्री राजनाथ सिंह आणि उत्तर प्रदेशचे मुख्यमंत्री श्री योगी आदित्यनाथ यांनी 'विमान सूत्रम 2026' (Vimana Sutram 2026) दरम्यान IIT कानपूर येथे राष्ट्रीय लष्करी ड्रोन तंत्रज्ञान केंद्राचे (National Military Drone Technology Hub) उद्घाटन केले. सशस्त्र दल, DRDO, उद्योग आणि शैक्षणिक संस्थांना एकत्र आणून ड्रोन आणि काउंटर-ड्रोन तंत्रज्ञान, स्वायत्त प्रणाली आणि इलेक्ट्रॉनिक वॉरफेअरच्या स्वदेशी विकासाला चालना देण्यासाठी संरक्षण मंत्रालयाने या केंद्रासाठी 500 कोटी रुपयांचा सुरुवातीचा निधी मंजूर केला आहे.",
+    "points": [
+     "13 डिसेंबर 2026 रोजी 'विमान सूत्रम 2026' दरम्यान IIT कानपूर येथे या केंद्राचे उद्घाटन करण्यात आले.",
+     "संरक्षण मंत्रालयाने 500 कोटी रुपयांचा सुरुवातीचा निधी मंजूर केला.",
+     "ड्रोन, काउंटर-ड्रोन आणि स्वायत्त प्रणालींच्या स्वदेशी उत्पादनाला चालना देणे हे याचे उद्दिष्ट आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "राष्ट्रीय लष्करी ड्रोन तंत्रज्ञान केंद्रासाठी संरक्षण मंत्रालयाने किती सुरुवातीचा निधी मंजूर केला आहे?",
+      "options": [
+       "200 कोटी रुपये",
+       "500 कोटी रुपये",
+       "1000 कोटी रुपये",
+       "250 कोटी रुपये"
+      ],
+      "explanation": "संरक्षण मंत्रालयाने राष्ट्रीय लष्करी ड्रोन तंत्रज्ञान केंद्रासाठी 500 कोटी रुपयांचा सुरुवातीचा निधी मंजूर केला आहे."
+     },
+     {
+      "question": "राष्ट्रीय लष्करी ड्रोन तंत्रज्ञान केंद्राचे उद्घाटन कोणत्या संस्थेत करण्यात आले?",
+      "options": [
+       "IIT दिल्ली",
+       "IIT मुंबई",
+       "IIT कानपूर",
+       "IIT मद्रास"
+      ],
+      "explanation": "'विमान सूत्रम 2026' दरम्यान IIT कानपूर येथे या केंद्राचे उद्घाटन करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Defence",
+    "short": "MoD",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Institute of Technology Kanpur",
+    "short": "IIT Kanpur",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Uttar Pradesh",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Defence Research and Development Organisation",
+    "short": "DRDO",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   },
+   {
+    "en": "Capital of Uttar Pradesh: Lucknow",
+    "bn": "উত্তরপ্রদেশ-এর রাজধানী: লক্ষ্ণৌ",
+    "hi": "उत्तर प्रदेश की राजधानी: लखनऊ",
+    "mr": "उत्तर प्रदेश ची राजधानी: लखनौ"
+   },
+   {
+    "en": "Headquarters of Defence Research and Development Organisation: New Delhi",
+    "bn": "প্রতিরক্ষা গবেষণা ও উন্নয়ন সংস্থা-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "रक्षा अनुसंधान एवं विकास संगठन का मुख्यालय: नई दिल्ली",
+    "mr": "संरक्षण संशोधन आणि विकास संस्था चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Defence Research and Development Organisation was established in 1958",
+    "bn": "প্রতিরক্ষা গবেষণা ও উন্নয়ন সংস্থা প্রতিষ্ঠিত হয় 1958 সালে",
+    "hi": "रक्षा अनुसंधान एवं विकास संगठन की स्थापना: 1958",
+    "mr": "संरक्षण संशोधन आणि विकास संस्था ची स्थापना: 1958"
+   }
+  ]
+ },
+ {
+  "id": "482ed68e4c4b",
+  "date": "2026-12-13",
+  "time": "2026-12-13T14:58+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348984",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "India and Canada Conclude Negotiations for CEPA",
+    "one_liner": "India and Canada successfully concluded negotiations for a Comprehensive Economic Partnership Agreement targeting CAD 70 billion bilateral trade by 2030.",
+    "summary": "India and Canada successfully concluded negotiations for a Comprehensive Economic Partnership Agreement. The agreement aims to support a shared bilateral trade target of CAD 70 billion by 2030. Canada will eliminate tariffs on 97.77 percent of tariff lines covering 99.64 percent of trade value, while India will provide preferential access on 84 percent of tariff lines covering 96.6 percent of trade value. Both countries plan to sign the agreement in 2027.",
+    "points": [
+     "Negotiations concluded after seven rounds following the start in March 2026.",
+     "Aims to support bilateral trade target of CAD 70 billion by 2030.",
+     "Canada to eliminate tariffs on 97.77 percent of tariff lines.",
+     "Both countries to work towards signing the agreement in 2027."
+    ],
+    "static_gk": "The capital of Canada is Ottawa and its official currency is the Canadian Dollar.",
+    "mcqs": [
+     {
+      "question": "What is the shared bilateral trade target set by India and Canada for 2030 under the CEPA?",
+      "options": [
+       "CAD 50 billion",
+       "CAD 70 billion",
+       "CAD 100 billion",
+       "CAD 60 billion"
+      ],
+      "explanation": "The agreement supports a shared bilateral trade target of CAD 70 billion by 2030."
+     },
+     {
+      "question": "By which year do India and Canada intend to sign the concluded CEPA?",
+      "options": [
+       "2026",
+       "2027",
+       "2028",
+       "2030"
+      ],
+      "explanation": "Both countries will work towards signing the CEPA in 2027."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারত ও কানাডার মধ্যে সেপা (CEPA) সংক্রান্ত আলোচনা সম্পন্ন",
+    "one_liner": "ভারত এবং কানাডা ২০৩০ সালের মধ্যে ৭০ বিলিয়ন কানাডিয়ান ডলার দ্বিপাক্ষিক বাণিজ্যের লক্ষ্যে কম্প্রিহেনসিভ ইকোনমিক পার্টনারশিপ এগ্রিমেন্ট (CEPA)-এর আলোচনা সফলভাবে সম্পন্ন করেছে।",
+    "summary": "ভারত এবং কানাডা সফলভাবে একটি কম্প্রিহেনসিভ ইকোনমিক পার্টনারশিপ এগ্রিমেন্ট (CEPA)-এর আলোচনা সম্পন্ন করেছে। এই চুক্তির লক্ষ্য ২০৩০ সালের মধ্যে ৭০ বিলিয়ন কানাডিয়ান ডলার দ্বিপাক্ষিক বাণিজ্যের যৌথ লক্ষ্যকে সমর্থন করা। কানাডা বাণিজ্য মূল্যের ৯৯.৬৪ শতাংশ অন্তর্ভুক্ত করে এমন ৯৭.৭৭ শতাংশ শুল্ক লাইনের উপর শুল্ক প্রত্যাহার করবে, অন্যদিকে ভারত বাণিজ্য মূল্যের ৯৬.৬ শতাংশ অন্তর্ভুক্ত করে এমন ৮৪ শতাংশ শুল্ক লাইনে অগ্রাধিকারমূলক প্রবেশাধিকার দেবে। উভয় দেশ ২০২৭ সালে এই চুক্তি স্বাক্ষর করার পরিকল্পনা করেছে।",
+    "points": [
+     "মার্চ ২০২৬-এ শুরুর পর সাত দফা আলোচনার শেষে আলোচনা সম্পন্ন হয়েছে।",
+     "২০৩০ সালের মধ্যে ৭০ বিলিয়ন কানাডিয়ান ডলার দ্বিপাক্ষিক বাণিজ্যের লক্ষ্যকে সমর্থন করাই এর উদ্দেশ্য।",
+     "কানাডা ৯৭.৭৭ শতাংশ শুল্ক লাইনের উপর শুল্ক প্রত্যাহার করবে।",
+     "উভয় দেশ ২০২৭ সালে চুক্তিটিতে স্বাক্ষর করার লক্ষ্যে কাজ করবে।"
+    ],
+    "static_gk": "কানাডার রাজধানী হলো অটোয়া এবং এর সরকারি মুদ্রা হলো কানাডিয়ান ডলার।",
+    "mcqs": [
+     {
+      "question": "সেপা (CEPA)-এর অধীনে ভারত ও কানাডার মধ্যে ২০৩০ সালের জন্য দ্বিপাক্ষিক বাণিজ্যের যৌথ লক্ষ্য কত নির্ধারণ করা হয়েছে?",
+      "options": [
+       "৫০ বিলিয়ন কানাডিয়ান ডলার",
+       "৭০ বিলিয়ন কানাডিয়ান ডলার",
+       "১০০ বিলিয়ন কানাডিয়ান ডলার",
+       "৬০ বিলিয়ন কানাডিয়ান ডলার"
+      ],
+      "explanation": "এই চুক্তিটি ২০৩০ সালের মধ্যে ৭০ বিলিয়ন কানাডিয়ান ডলারের দ্বিপাক্ষিক বাণিজ্যের যৌথ লক্ষ্যকে সমর্থন করে।"
+     },
+     {
+      "question": "কোন বছরের মধ্যে ভারত এবং কানাডা সম্পন্ন হওয়া সেপা (CEPA) স্বাক্ষর করার ইচ্ছা প্রকাশ করেছে?",
+      "options": [
+       "২০২৬",
+       "২০২৭",
+       "২০২৮",
+       "২০৩০"
+      ],
+      "explanation": "উভয় দেশ ২০২৭ সালে সেপা (CEPA) স্বাক্ষরের লক্ষ্যে কাজ করবে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत और कनाडा ने CEPA के लिए वार्ता संपन्न की",
+    "one_liner": "भारत और कनाडा ने वर्ष 2030 तक 70 अरब CAD के द्विपक्षीय व्यापार लक्ष्य के साथ व्यापक आर्थिक भागीदारी समझौते के लिए वार्ता सफलतापूर्वक संपन्न की।",
+    "summary": "भारत और कनाडा ने व्यापक आर्थिक भागीदारी समझौते (Comprehensive Economic Partnership Agreement - CEPA) के लिए वार्ता सफलतापूर्वक संपन्न की। इस समझौते का उद्देश्य 2030 तक 70 अरब CAD के साझा द्विपक्षीय व्यापार लक्ष्य का समर्थन करना है। कनाडा व्यापार मूल्य के 99.64 प्रतिशत को कवर करने वाली 97.77 प्रतिशत टैरिफ लाइनों पर शुल्क समाप्त करेगा, जबकि भारत व्यापार मूल्य के 96.6 प्रतिशत को कवर करने वाली 84 प्रतिशत टैरिफ लाइनों पर तरजीही पहुंच प्रदान करेगा। दोनों देशों की योजना 2027 में इस समझौते पर हस्ताक्षर करने की है।",
+    "points": [
+     "मार्च 2026 में शुरुआत के बाद सात दौरों के पश्चात वार्ता संपन्न हुई।",
+     "इसका उद्देश्य 2030 तक 70 अरब CAD के द्विपक्षीय व्यापार लक्ष्य का समर्थन करना है।",
+     "कनाडा 97.77 प्रतिशत टैरिफ लाइनों पर शुल्क समाप्त करेगा।",
+     "दोनों देश 2027 में समझौते पर हस्ताक्षर करने की दिशा में कार्य करेंगे।"
+    ],
+    "static_gk": "कनाडा की राजधानी ओटावा है और इसकी आधिकारिक मुद्रा कैनेडियन डॉलर है।",
+    "mcqs": [
+     {
+      "question": "CEPA के तहत भारत और कनाडा द्वारा 2030 के लिए निर्धारित साझा द्विपक्षीय व्यापार लक्ष्य क्या है?",
+      "options": [
+       "50 अरब CAD",
+       "70 अरब CAD",
+       "100 अरब CAD",
+       "60 अरब CAD"
+      ],
+      "explanation": "यह समझौता 2030 तक 70 अरब CAD के साझा द्विपक्षीय व्यापार लक्ष्य का समर्थन करता है।"
+     },
+     {
+      "question": "भारत और कनाडा किस वर्ष तक संपन्न हुए CEPA पर हस्ताक्षर करने की योजना बना रहे हैं?",
+      "options": [
+       "2026",
+       "2027",
+       "2028",
+       "2030"
+      ],
+      "explanation": "दोनों देश 2027 में CEPA पर हस्ताक्षर करने की दिशा में कार्य करेंगे।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारत आणि कॅनडा यांच्यात CEPA साठीच्या वाटाघाटी पूर्ण",
+    "one_liner": "भारत आणि कॅनडाने 2030 पर्यंत 70 अब्ज कॅनेडियन डॉलरच्या द्विपक्षीय व्यापाराचे उद्दिष्ट ठेवून सर्वसमावेशक आर्थिक भागीदारी कराराच्या (CEPA) वाटाघाटी यशस्वीरीत्या पूर्ण केल्या.",
+    "summary": "भारत आणि कॅनडाने सर्वसमावेशक आर्थिक भागीदारी करारासाठीच्या (Comprehensive Economic Partnership Agreement - CEPA) वाटाघाटी यशस्वीरीत्या पूर्ण केल्या आहेत. या कराराचे उद्दिष्ट 2030 पर्यंत 70 अब्ज कॅनेडियन डॉलरच्या (CAD) सामायिक द्विपक्षीय व्यापाराच्या उद्दिष्टाला पाठबळ देणे हे आहे. कॅनडा व्यापार मूल्याच्या 99.64 टक्के व्यापणाऱ्या 97.77 टक्के शुल्क ओळींवरील शुल्क रद्द करेल, तर भारत व्यापार मूल्याच्या 96.6 टक्के व्यापणाऱ्या 84 टक्के शुल्क ओळींवर प्राधान्य प्रवेश देईल. दोन्ही देश 2027 मध्ये या करारावर स्वाक्षरी करण्याचे नियोजन करत आहेत.",
+    "points": [
+     "मार्च 2026 मध्ये सुरुवात झाल्यानंतर सात फेऱ्यांनंतर या वाटाघाटी पूर्ण झाल्या.",
+     "2030 पर्यंत 70 अब्ज कॅनेडियन डॉलरच्या द्विपक्षीय व्यापाराच्या उद्दिष्टाला पाठबळ देणे हे उद्दिष्ट आहे.",
+     "कॅनडा 97.77 टक्के शुल्क ओळींवरील शुल्क रद्द करणार आहे.",
+     "दोन्ही देश 2027 मध्ये करारावर स्वाक्षरी करण्याच्या दिशेने काम करतील."
+    ],
+    "static_gk": "कॅनडाची राजधानी ओटावा (Ottawa) आहे आणि त्याचे अधिकृत चलन कॅनेडियन डॉलर आहे.",
+    "mcqs": [
+     {
+      "question": "CEPA अंतर्गत 2030 साठी भारत आणि कॅनडाने निश्चित केलेले सामायिक द्विपक्षीय व्यापाराचे उद्दिष्ट काय आहे?",
+      "options": [
+       "50 अब्ज कॅनेडियन डॉलर",
+       "70 अब्ज कॅनेडियन डॉलर",
+       "100 अब्ज कॅनेडियन डॉलर",
+       "60 अब्ज कॅनेडियन डॉलर"
+      ],
+      "explanation": "हा करार 2030 पर्यंत 70 अब्ज कॅनेडियन डॉलरच्या सामायिक द्विपक्षीय व्यापार उद्दिष्टाला पाठबळ देतो."
+     },
+     {
+      "question": "भारत आणि कॅनडा कोणत्या वर्षापर्यंत पूर्ण झालेल्या CEPA वर स्वाक्षरी करण्याचा मानस ठेवतात?",
+      "options": [
+       "2026",
+       "2027",
+       "2028",
+       "2030"
+      ],
+      "explanation": "दोन्ही देश 2027 मध्ये CEPA वर स्वाक्षरी करण्याच्या दिशेने काम करतील."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Canada",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   },
+   {
+    "name": "India",
+    "short": "",
+    "kind": "country",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Capital of Canada: Ottawa",
+    "bn": "কানাডা-এর রাজধানী: অটোয়া",
+    "hi": "कनाडा की राजधानी: ओटावा",
+    "mr": "कॅनडा ची राजधानी: ओटावा"
+   },
+   {
+    "en": "Currency of Canada: Canadian dollar",
+    "bn": "কানাডা-এর মুদ্রা: কানাডীয় ডলার",
+    "hi": "कनाडा की मुद्रा: कनाडाई डॉलर",
+    "mr": "कॅनडा चे चलन: कॅनेडियन डॉलर"
+   }
+  ]
+ },
+ {
+  "id": "489d401cd8a6",
+  "date": "2026-12-13",
+  "time": "2026-12-13T14:58+05:30",
+  "region": "delhi",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349013",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "National RAMP Conclave Held in New Delhi",
+    "one_liner": "The Ministry of MSME organized the National RAMP Conclave-cum-sixth meeting of the National MSME Council in New Delhi.",
+    "summary": "The Ministry of Micro, Small and Medium Enterprises organized the National RAMP Conclave-cum-sixth meeting of the National MSME Council at Dr. Ambedkar International Centre in New Delhi. The Raising and Accelerating MSME Performance programme is a World Bank-supported Central Sector Scheme running from FY 2022-23 to FY 2026-27 to enhance the resilience and competitiveness of MSMEs.",
+    "points": [
+     "Conclave held at Dr. Ambedkar International Centre, New Delhi.",
+     "Chaired by Union Minister for MSME Shri Jitan Ram Manjhi.",
+     "RAMP is a World Bank-supported Central Sector Scheme implemented from FY 2022-23 to FY 2026-27."
+    ],
+    "static_gk": "The headquarters of the World Bank is located in Washington, D.C., United States.",
+    "mcqs": [
+     {
+      "question": "Which international financial institution supports the Raising and Accelerating MSME Performance (RAMP) programme?",
+      "options": [
+       "Asian Development Bank",
+       "World Bank",
+       "International Monetary Fund",
+       "New Development Bank"
+      ],
+      "explanation": "RAMP is a World Bank-supported Central Sector Scheme."
+     },
+     {
+      "question": "Who chaired the National RAMP Conclave in New Delhi?",
+      "options": [
+       "Shri Narendra Modi",
+       "Shri Jitan Ram Manjhi",
+       "Sushri Shobha Karandlaje",
+       "Shri Rajnath Singh"
+      ],
+      "explanation": "The Conclave was chaired by Shri Jitan Ram Manjhi, Union Minister for MSME."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নতুন দিল্লিতে জাতীয় র‍্যাম্প কনক্লেভ অনুষ্ঠিত",
+    "one_liner": "এমএসএমই মন্ত্রক নতুন দিল্লিতে জাতীয় র‍্যাম্প কনক্লেভ তথা জাতীয় এমএসএমই কাউন্সিলের ষষ্ঠ বৈঠকের আয়োজন করেছে।",
+    "summary": "অণূ, ক্ষুদ্র ও মাঝারি শিল্প (MSME) মন্ত্রক নতুন দিল্লির ড. আম্বেদকর ইন্টারন্যাশনাল সেন্টারে জাতীয় র‍্যাম্প কনক্লেভ তথা জাতীয় এমএসএমই কাউন্সিলের ষষ্ঠ বৈঠকের আয়োজন করেছে। রেজিং অ্যান্ড অ্যাক্সিলারেটিং এমএসএমই পারফরম্যান্স (RAMP) কর্মসূচিটি হলো বিশ্বব্যাংক-সমর্থিত একটি সেন্ট্রাল সেক্টর স্কিম, যা এমএসএমই-গুলির স্থিতিস্থাপকতা ও প্রতিযোগিতা সক্ষমতা বৃদ্ধির লক্ষ্যে ২০২২-২৩ অর্থবর্ষ থেকে ২০২৬-২৭ অর্থবর্ষ পর্যন্ত পরিচালিত হচ্ছে।",
+    "points": [
+     "নতুন দিল্লির ড. আম্বেদকর ইন্টারন্যাশনাল সেন্টারে এই কনক্লেভ অনুষ্ঠিত হয়েছে।",
+     "কেন্দ্রীয় এমএসএমই মন্ত্রী শ্রী জিতন রাম মাঝি এতে সভাপতিত্ব করেন।",
+     "র‍্যাম্প (RAMP) হলো বিশ্বব্যাংক-সমর্থিত একটি সেন্ট্রাল সেক্টর স্কিম যা ২০২২-২৩ অর্থবর্ষ থেকে ২০২৬-২৭ অর্থবর্ষ পর্যন্ত বাস্তবায়িত হচ্ছে।"
+    ],
+    "static_gk": "বিশ্বব্যাংকের সদর দপ্তর মার্কিন যুক্তরাষ্ট্রের ওয়াশিংটন, ডি.সি.-তে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন আন্তর্জাতিক আর্থিক প্রতিষ্ঠান রেজিং অ্যান্ড অ্যাক্সিলারেটিং এমএসএমই পারফরম্যান্স (RAMP) কর্মসূচিটিতে সহায়তা প্রদান করে?",
+      "options": [
+       "এশীয় উন্নয়ন ব্যাংক",
+       "বিশ্বব্যাংক",
+       "আন্তর্জাতিক মুদ্রা তহবিল",
+       "নিউ ডেভেলপমেন্ট ব্যাংক"
+      ],
+      "explanation": "র‍্যাম্প (RAMP) হলো বিশ্বব্যাংক-সমর্থিত একটি সেন্ট্রাল সেক্টর স্কিম।"
+     },
+     {
+      "question": "নতুন দিল্লিতে জাতীয় র‍্যাম্প কনক্লেভে কে সভাপতিত্ব করেন?",
+      "options": [
+       "শ্রী নরেন্দ্র মোদী",
+       "শ্রী জিতন রাম মাঝি",
+       "সুশ্রী শোভা কারান্দলাজে",
+       "শ্রী রাজনাথ সিং"
+      ],
+      "explanation": "কনক্লেভটিতে সভাপতিত্ব করেন কেন্দ্রীয় এমএসএমই মন্ত্রী শ্রী জিতন রাম মাঝি।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "नई दिल्ली में राष्ट्रीय RAMP कॉन्क्लेव आयोजित",
+    "one_liner": "MSME मंत्रालय ने नई दिल्ली में राष्ट्रीय RAMP कॉन्क्लेव-सह-राष्ट्रीय MSME परिषद की छठी बैठक आयोजित की।",
+    "summary": "सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय ने नई दिल्ली के डॉ. अंबेडकर अंतर्राष्ट्रीय केंद्र में राष्ट्रीय RAMP कॉन्क्लेव-सह-राष्ट्रीय MSME परिषद की छठी बैठक आयोजित की। 'रेजिंग एंड एक्सीलरेटिंग MSME परफॉर्मेंस' (Raising and Accelerating MSME Performance - RAMP) कार्यक्रम MSMEs के लचीलेपन और प्रतिस्पर्धात्मकता को बढ़ाने के लिए वित्त वर्ष 2022-23 से वित्त वर्ष 2026-27 तक संचालित एक विश्व बैंक समर्थित केंद्रीय क्षेत्र योजना है।",
+    "points": [
+     "कॉन्क्लेव का आयोजन डॉ. अंबेडकर अंतर्राष्ट्रीय केंद्र, नई दिल्ली में किया गया।",
+     "इसकी अध्यक्षता केंद्रीय MSME मंत्री श्री जीतन राम मांझी ने की।",
+     "RAMP विश्व बैंक समर्थित केंद्रीय क्षेत्र योजना है जिसे वित्त वर्ष 2022-23 से वित्त वर्ष 2026-27 तक लागू किया जा रहा है।"
+    ],
+    "static_gk": "विश्व बैंक का मुख्यालय वाशिंगटन, डी.सी., संयुक्त राज्य अमेरिका में स्थित है।",
+    "mcqs": [
+     {
+      "question": "कौन सा अंतर्राष्ट्रीय वित्तीय संस्थान 'रेजिंग एंड एक्सीलरेटिंग MSME परफॉर्मेंस' (RAMP) कार्यक्रम का समर्थन करता है?",
+      "options": [
+       "एशियाई विकास बैंक",
+       "विश्व बैंक",
+       "अंतर्राष्ट्रीय मुद्रा कोष",
+       "न्यू डेवलपमेंट बैंक"
+      ],
+      "explanation": "RAMP एक विश्व बैंक समर्थित केंद्रीय क्षेत्र योजना है।"
+     },
+     {
+      "question": "नई दिल्ली में राष्ट्रीय RAMP कॉन्क्लेव की अध्यक्षता किसने की?",
+      "options": [
+       "श्री नरेंद्र मोदी",
+       "श्री जीतन राम मांझी",
+       "सुश्री शोभा करंदलाजे",
+       "श्री राजनाथ सिंह"
+      ],
+      "explanation": "कॉन्क्लेव की अध्यक्षता केंद्रीय MSME मंत्री श्री जीतन राम मांझी ने की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नवी दिल्लीत राष्ट्रीय RAMP परिषदेचे आयोजन",
+    "one_liner": "MSME मंत्रालयाने नवी दिल्लीत राष्ट्रीय RAMP परिषद आणि राष्ट्रीय MSME परिषदेच्या सहाव्या बैठकीचे आयोजन केले.",
+    "summary": "सूक्ष्म, लघु आणि मध्यम उद्योग मंत्रालयाने (Ministry of MSME) नवी दिल्लीतील डॉ. आंबेडकर आंतरराष्ट्रीय केंद्रात राष्ट्रीय RAMP परिषद आणि राष्ट्रीय MSME परिषदेच्या सहाव्या बैठकीचे आयोजन केले. 'रेझिंग अँड ॲक्सिलरेटिंग एमएसएमई परफॉर्मन्स' (Raising and Accelerating MSME Performance - RAMP) हा कार्यक्रम MSME ची लवचिकता आणि स्पर्धात्मकता वाढवण्यासाठी आर्थिक वर्ष 2022-23 ते 2026-27 या कालावधीत राबवली जाणारी जागतिक बँक सहाय्यित केंद्रीय क्षेत्र योजना आहे.",
+    "points": [
+     "ही परिषद डॉ. आंबेडकर आंतरराष्ट्रीय केंद्र, नवी दिल्ली येथे आयोजित करण्यात आली.",
+     "केंद्रीय MSME मंत्री श्री जीतन राम मांझी यांनी या परिषदेचे अध्यक्षस्थान भूषवले.",
+     "RAMP ही जागतिक बँकेचे सहाय्य लाभलेली केंद्रीय क्षेत्र योजना असून ती आर्थिक वर्ष 2022-23 ते 2026-27 या कालावधीत राबवली जात आहे."
+    ],
+    "static_gk": "जागतिक बँकेचे मुख्यालय वॉशिंग्टन, डी.सी., युनायटेड स्टेट्स येथे आहे.",
+    "mcqs": [
+     {
+      "question": "'रेझिंग अँड ॲक्सिलरेटिंग एमएसएमई परफॉर्मन्स' (RAMP) कार्यक्रमाला कोणती आंतरराष्ट्रीय वित्तीय संस्था सहाय्य करते?",
+      "options": [
+       "आशियाई विकास बँक",
+       "जागतिक बँक",
+       "आंतरराष्ट्रीय नाणेनिधी",
+       "न्यू डेव्हलपमेंट बँक"
+      ],
+      "explanation": "RAMP ही जागतिक बँकेचे सहाय्य लाभलेली केंद्रीय क्षेत्र योजना आहे."
+     },
+     {
+      "question": "नवी दिल्लीतील राष्ट्रीय RAMP परिषदेचे अध्यक्षस्थान कोणी भूषवले?",
+      "options": [
+       "श्री नरेंद्र मोदी",
+       "श्री जीतन राम मांझी",
+       "सुश्री शोभा करंदलाजे",
+       "श्री राजनाथ सिंह"
+      ],
+      "explanation": "या परिषदेचे अध्यक्षस्थान केंद्रीय MSME मंत्री श्री जीतन राम मांझी यांनी भूषवले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Micro, Small and Medium Enterprises",
+    "short": "MoMSME",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "World Bank",
+    "short": "",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "World Bank was established in 1945",
+    "bn": "বিশ্ব ব্যাংক প্রতিষ্ঠিত হয় 1945 সালে",
+    "hi": "विश्व बैंक की स्थापना: 1945",
+    "mr": "जागतिक बँक ची स्थापना: 1945"
+   }
+  ]
+ },
+ {
+  "id": "cda3e98b37c6",
+  "date": "2026-12-13",
+  "time": "2026-12-13T14:58+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349042",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "India and Canada Issue Joint Statement to Enhance Strategic Partnership",
+    "one_liner": "Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney issued a joint statement following talks in Canada.",
+    "summary": "Prime Minister Narendra Modi paid an official visit to Canada from December 11-12, 2026, at the invitation of Canadian Prime Minister Mark Carney. Both leaders agreed to transform their relationship into an ambitious Strategic Partnership. They welcomed the conclusion of the General Security of Information Agreement and negotiations for a Defence Cooperation Arrangement, alongside establishing a time-bound Joint Security Task Force.",
+    "points": [
+     "PM Modi visited Canada on December 11-12, 2026.",
+     "Welcomed the General Security of Information Agreement.",
+     "Agreed to establish a time-bound Joint Security Task Force against terrorism and transnational crime."
+    ],
+    "static_gk": "The Indian Ocean Rim Association (IORA) has its secretariat located in Ebene, Mauritius.",
+    "mcqs": [
+     {
+      "question": "When did Prime Minister Narendra Modi pay an official visit to Canada?",
+      "options": [
+       "11-12 December 2026",
+       "11-12 November 2026",
+       "1-2 March 2026",
+       "13-14 December 2026"
+      ],
+      "explanation": "Prime Minister Shri Narendra Modi paid an official visit to Canada on 11-12 December 2026."
+     },
+     {
+      "question": "What agreement was welcomed as an enabling framework for exchanging classified information between India and Canada?",
+      "options": [
+       "Defence Cooperation Arrangement",
+       "General Security of Information Agreement",
+       "Comprehensive Economic Partnership Agreement",
+       "Mutual Legal Assistance Treaty"
+      ],
+      "explanation": "Both leaders welcomed the conclusion of the General Security of Information Agreement."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কৌশলগত অংশীদারিত্ব বৃদ্ধির লক্ষ্যে ভারত ও কানাডার যৌথ বিবৃতি জারি",
+    "one_liner": "কানাডায় দ্বিপাক্ষিক আলোচনার পর প্রধানমন্ত্রী নরেন্দ্র মোদী এবং কানাডার প্রধানমন্ত্রী মার্ক কার্নি একটি যৌথ বিবৃতি প্রকাশ করেছেন।",
+    "summary": "কানাডার প্রধানমন্ত্রী মার্ক কার্নির আমন্ত্রণে প্রধানমন্ত্রী নরেন্দ্র মোদী ১১-১২ ডিসেম্বর ২০২৬ কানাডায় আনুষ্ঠানিক সফর করেন। উভয় নেতাই তাদের সম্পর্ককে একটি উচ্চাভিলাষী কৌশলগত অংশীদারিত্বে রূপান্তরিত করতে সম্মত হয়েছেন। তারা জেনারেল সিকিউরিটি অফ ইনফরমেশন এগ্রিমেন্ট এবং প্রতিরক্ষা সহযোগিতা ব্যবস্থার আলোচনা সমাপ্তিকে স্বাগত জানানোর পাশাপাশি একটি সময়সীমাবদ্ধ যৌথ নিরাপত্তা টাস্ক ফোর্স গঠনের সিদ্ধান্ত নেন।",
+    "points": [
+     "প্রধানমন্ত্রী মোদী ১১-১২ ডিসেম্বর, ২০২৬ তারিখে কানাডা সফর করেন।",
+     "জেনারেল সিকিউরিটি অফ ইনফরমেশন এগ্রিমেন্ট সম্পন্ন হওয়াকে স্বাগত জানানো হয়।",
+     "সন্ত্রাসবাদ এবং আন্তঃদেশীয় অপরাধের বিরুদ্ধে সময়সীমাবদ্ধ যৌথ নিরাপত্তা টাস্ক ফোর্স গঠনে সম্মত হয়েছেন।"
+    ],
+    "static_gk": "ইন্ডিয়ান ওশান রিম অ্যাসোসিয়েশন (IORA)-এর সচিবালয় মরিশাসের এবেনে-তে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "প্রধানমন্ত্রী নরেন্দ্র মোদী কবে কানাডায় আনুষ্ঠানিক সফর করেন?",
+      "options": [
+       "১১-১২ ডিসেম্বর ২০২৬",
+       "১১-১২ নভেম্বর ২০২৬",
+       "১-২ মার্চ ২০২৬",
+       "১৩-১৪ ডিসেম্বর ২০২৬"
+      ],
+      "explanation": "প্রধানমন্ত্রী শ্রী নরেন্দ্র মোদী ১১-১২ ডিসেম্বর ২০২৬ তারিখে কানাডায় আনুষ্ঠানিক সফর করেন।"
+     },
+     {
+      "question": "ভারত ও কানাডার মধ্যে গোপন তথ্য বিনিময়ের সহায়ক কাঠামো হিসেবে কোন চুক্তিটিকে স্বাগত জানানো হয়েছে?",
+      "options": [
+       "ডিফেন্স কো-অপারেশন অ্যারেঞ্জমেন্ট",
+       "জেনারেল সিকিউরিটি অফ ইনফরমেশন এগ্রিমেন্ট",
+       "কম্প্রিহেনসিভ ইকোনমিক পার্টনারশিপ এগ্রিমেন্ট",
+       "মিউচুয়াল লিগ্যাল অ্যাসিস্ট্যান্স ট্রিটি"
+      ],
+      "explanation": "উভয় নেতা জেনারেল সিকিউরিটি অফ ইনফরমেশন এগ্রিমেন্ট সম্পন্ন হওয়াকে স্বাগত জানান।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "रणनीतिक साझेदारी बढ़ाने के लिए भारत और कनाडा ने संयुक्त वक्तव्य जारी किया",
+    "one_liner": "प्रधानमंत्री नरेंद्र मोदी और कनाडा के प्रधानमंत्री मार्क कार्नी ने कनाडा में वार्ता के बाद संयुक्त वक्तव्य जारी किया।",
+    "summary": "प्रधानमंत्री नरेंद्र मोदी ने कनाडा के प्रधानमंत्री मार्क कार्नी के निमंत्रण पर 11-12 दिसंबर 2026 तक कनाडा की आधिकारिक यात्रा की। दोनों नेताओं ने अपने संबंधों को एक महत्वाकांक्षी रणनीतिक साझेदारी में बदलने पर सहमति व्यक्त की। उन्होंने सूचना की सामान्य सुरक्षा समझौते (General Security of Information Agreement) के समापन और रक्षा सहयोग व्यवस्था के लिए वार्ता का स्वागत किया, साथ ही एक समयबद्ध संयुक्त सुरक्षा कार्य बल की स्थापना का भी स्वागत किया।",
+    "points": [
+     "प्रधानमंत्री मोदी ने 11-12 दिसंबर 2026 को कनाडा का दौरा किया।",
+     "सूचना की सामान्य सुरक्षा समझौते के समापन का स्वागत किया।",
+     "आतंकवाद और अंतरराष्ट्रीय संगठित अपराध के विरुद्ध एक समयबद्ध संयुक्त सुरक्षा कार्य बल स्थापित करने पर सहमति व्यक्त की।"
+    ],
+    "static_gk": "हिंद महासागर रिम एसोसिएशन (IORA) का सचिवालय एबेन, मॉरीशस में स्थित है।",
+    "mcqs": [
+     {
+      "question": "प्रधानमंत्री नरेंद्र मोदी ने कनाडा की आधिकारिक यात्रा कब की?",
+      "options": [
+       "11-12 दिसंबर 2026",
+       "11-12 नवंबर 2026",
+       "1-2 मार्च 2026",
+       "13-14 दिसंबर 2026"
+      ],
+      "explanation": "प्रधानमंत्री श्री नरेंद्र मोदी ने 11-12 दिसंबर 2026 को कनाडा की आधिकारिक यात्रा की।"
+     },
+     {
+      "question": "भारत और कनाडा के बीच वर्गीकृत जानकारी के आदान-प्रदान हेतु एक सक्षम ढांचे के रूप में किस समझौते का स्वागत किया गया?",
+      "options": [
+       "रक्षा सहयोग व्यवस्था",
+       "सूचना की सामान्य सुरक्षा समझौता",
+       "व्यापक आर्थिक भागीदारी समझौता",
+       "पारस्परिक कानूनी सहायता संधि"
+      ],
+      "explanation": "दोनों नेताओं ने सूचना की सामान्य सुरक्षा समझौते (General Security of Information Agreement) के समापन का स्वागत किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "धोरणात्मक भागीदारी वाढवण्यासाठी भारत आणि कॅनडाचे संयुक्त निवेदन प्रसिद्ध",
+    "one_liner": "पंतप्रधान नरेंद्र मोदी आणि कॅनडाचे पंतप्रधान मार्क कार्नी यांनी कॅनडामधील चर्चेनंतर संयुक्त निवेदन जारी केले.",
+    "summary": "कॅनडाचे पंतप्रधान मार्क कार्नी यांच्या निमंत्रणावरून पंतप्रधान नरेंद्र मोदी यांनी 11-12 डिसेंबर 2026 दरम्यान कॅनडाला अधिकृत भेट दिली. दोन्ही नेत्यांनी आपल्या संबंधांचे एका महत्त्वाकांक्षी धोरणात्मक भागीदारीमध्ये रूपांतर करण्याचे मान्य केले. त्यांनी माहितीच्या सामान्य सुरक्षिततेविषयक कराराची (General Security of Information Agreement) पूर्तता आणि संरक्षण सहकार्य व्यवस्थेवरील वाटाघाटींचे स्वागत केले, तसेच दहशतवाद आणि आंतरराष्ट्रीय गुन्हेगारीविरोधात वेळेत काम करणाऱ्या संयुक्त सुरक्षा कृती दलाची (Joint Security Task Force) स्थापना करण्यास सहमती दर्शवली.",
+    "points": [
+     "पंतप्रधान मोदींनी 11-12 डिसेंबर 2026 रोजी कॅनडाला भेट दिली.",
+     "माहितीच्या सामान्य सुरक्षिततेविषयक कराराचे स्वागत करण्यात आले.",
+     "दहशतवाद आणि आंतरराष्ट्रीय गुन्हेगारीविरुद्ध वेळेत काम करणारे संयुक्त सुरक्षा कृती दल स्थापन करण्यास सहमती दर्शवली."
+    ],
+    "static_gk": "इंडियन ओशन रिम असोसिएशन (IORA) चे सचिवालय एबेन, मॉरिशस येथे आहे.",
+    "mcqs": [
+     {
+      "question": "पंतप्रधान नरेंद्र मोदी यांनी कॅनडाला अधिकृत भेट कधी दिली?",
+      "options": [
+       "11-12 डिसेंबर 2026",
+       "11-12 नोव्हेंबर 2026",
+       "1-2 मार्च 2026",
+       "13-14 डिसेंबर 2026"
+      ],
+      "explanation": "पंतप्रधान श्री नरेंद्र मोदी यांनी 11-12 डिसेंबर 2026 रोजी कॅनडाला अधिकृत भेट दिली."
+     },
+     {
+      "question": "भारत आणि कॅनडामधील गोपनीय माहितीच्या देवाणघेवाणीसाठी सक्षम चौकट म्हणून कोणत्या कराराचे स्वागत करण्यात आले?",
+      "options": [
+       "संरक्षण सहकार्य व्यवस्था",
+       "माहितीच्या सामान्य सुरक्षिततेचा करार (General Security of Information Agreement)",
+       "सर्वसमावेशक आर्थिक भागीदारी करार",
+       "परस्पर कायदेशीर सहाय्य करार"
+      ],
+      "explanation": "दोन्ही नेत्यांनी माहितीच्या सामान्य सुरक्षिततेविषयक कराराची (General Security of Information Agreement) पूर्तता झाल्याचे स्वागत केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "India",
+    "short": "",
+    "kind": "country",
+    "indian": true
+   },
+   {
+    "name": "Canada",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   },
+   {
+    "name": "Indian Ocean Rim Association",
+    "short": "IORA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Canada: Ottawa",
+    "bn": "কানাডা-এর রাজধানী: অটোয়া",
+    "hi": "कनाडा की राजधानी: ओटावा",
+    "mr": "कॅनडा ची राजधानी: ओटावा"
+   },
+   {
+    "en": "Currency of Canada: Canadian dollar",
+    "bn": "কানাডা-এর মুদ্রা: কানাডীয় ডলার",
+    "hi": "कनाडा की मुद्रा: कनाडाई डॉलर",
+    "mr": "कॅनडा चे चलन: कॅनेडियन डॉलर"
+   }
+  ]
+ },
+ {
   "id": "5c0854bc9404",
   "date": "2026-12-13",
   "time": "2026-12-13T11:02+05:30",

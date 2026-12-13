@@ -5,6 +5,312 @@
    "date": "2026-12-13",
    "items": [
     {
+     "id": "a420591a223f",
+     "date": "2026-12-13",
+     "time": "2026-12-13T14:58+05:30",
+     "category": "defence",
+     "region": "uttar_pradesh",
+     "state": "Uttar Pradesh",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349045",
+     "text": {
+      "title": "National Military Drone Technology Hub Launched at IIT Kanpur",
+      "one_liner": "Raksha Mantri and UP Chief Minister launched the National Military Drone Technology Hub at IIT Kanpur with Rs 500 crore initial MoD funding.",
+      "summary": "Raksha Mantri Shri Rajnath Singh and Uttar Pradesh Chief Minister Shri Yogi Adityanath launched the National Military Drone Technology Hub at IIT Kanpur during Vimana Sutram 2026. The Ministry of Defence sanctioned an initial funding of Rs 500 crore for the hub to drive indigenous development of drone and counter-drone technologies, autonomous systems, and electronic warfare by uniting the armed forces, DRDO, industry, and academia.",
+      "key_points": [
+       "Hub launched at IIT Kanpur during Vimana Sutram 2026 on December 13, 2026.",
+       "Initial funding of Rs 500 crore sanctioned by the Ministry of Defence.",
+       "Aims to foster indigenous production of drones, counter-drones, and autonomous systems."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the initial funding sanctioned by the Ministry of Defence for the National Military Drone Technology Hub?",
+       "options": [
+        "Rs 200 crore",
+        "Rs 500 crore",
+        "Rs 1000 crore",
+        "Rs 250 crore"
+       ],
+       "answer": 1,
+       "explanation": "The Ministry of Defence sanctioned an initial funding of Rs 500 crore for the National Military Drone Technology Hub."
+      },
+      {
+       "question": "At which institute was the National Military Drone Technology Hub launched?",
+       "options": [
+        "IIT Delhi",
+        "IIT Bombay",
+        "IIT Kanpur",
+        "IIT Madras"
+       ],
+       "answer": 2,
+       "explanation": "The hub was launched at IIT Kanpur during Vimana Sutram 2026."
+      }
+     ],
+     "mcq": {
+      "question": "What is the initial funding sanctioned by the Ministry of Defence for the National Military Drone Technology Hub?",
+      "options": [
+       "Rs 200 crore",
+       "Rs 500 crore",
+       "Rs 1000 crore",
+       "Rs 250 crore"
+      ],
+      "answer": 1,
+      "explanation": "The Ministry of Defence sanctioned an initial funding of Rs 500 crore for the National Military Drone Technology Hub."
+     },
+     "gk": [
+      "Ministry of Defence was established in 1776",
+      "Capital of Uttar Pradesh: Lucknow",
+      "Headquarters of Defence Research and Development Organisation: New Delhi",
+      "Defence Research and Development Organisation was established in 1958"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "National Military Drone Technology Hub Launched at IIT Kanpur",
+      "one_liner": "Raksha Mantri and UP Chief Minister launched the National Military Drone Technology Hub at IIT Kanpur with Rs 500 crore initial MoD funding.",
+      "summary": "Raksha Mantri Shri Rajnath Singh and Uttar Pradesh Chief Minister Shri Yogi Adityanath launched the National Military Drone Technology Hub at IIT Kanpur during Vimana Sutram 2026. The Ministry of Defence sanctioned an initial funding of Rs 500 crore for the hub to drive indigenous development of drone and counter-drone technologies, autonomous systems, and electronic warfare by uniting the armed forces, DRDO, industry, and academia.",
+      "key_points": [
+       "Hub launched at IIT Kanpur during Vimana Sutram 2026 on December 13, 2026.",
+       "Initial funding of Rs 500 crore sanctioned by the Ministry of Defence.",
+       "Aims to foster indigenous production of drones, counter-drones, and autonomous systems."
+      ]
+     }
+    },
+    {
+     "id": "482ed68e4c4b",
+     "date": "2026-12-13",
+     "time": "2026-12-13T14:58+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348984",
+     "text": {
+      "title": "India and Canada Conclude Negotiations for CEPA",
+      "one_liner": "India and Canada successfully concluded negotiations for a Comprehensive Economic Partnership Agreement targeting CAD 70 billion bilateral trade by 2030.",
+      "summary": "India and Canada successfully concluded negotiations for a Comprehensive Economic Partnership Agreement. The agreement aims to support a shared bilateral trade target of CAD 70 billion by 2030. Canada will eliminate tariffs on 97.77 percent of tariff lines covering 99.64 percent of trade value, while India will provide preferential access on 84 percent of tariff lines covering 96.6 percent of trade value. Both countries plan to sign the agreement in 2027.",
+      "key_points": [
+       "Negotiations concluded after seven rounds following the start in March 2026.",
+       "Aims to support bilateral trade target of CAD 70 billion by 2030.",
+       "Canada to eliminate tariffs on 97.77 percent of tariff lines.",
+       "Both countries to work towards signing the agreement in 2027."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the shared bilateral trade target set by India and Canada for 2030 under the CEPA?",
+       "options": [
+        "CAD 50 billion",
+        "CAD 70 billion",
+        "CAD 100 billion",
+        "CAD 60 billion"
+       ],
+       "answer": 1,
+       "explanation": "The agreement supports a shared bilateral trade target of CAD 70 billion by 2030."
+      },
+      {
+       "question": "By which year do India and Canada intend to sign the concluded CEPA?",
+       "options": [
+        "2026",
+        "2027",
+        "2028",
+        "2030"
+       ],
+       "answer": 1,
+       "explanation": "Both countries will work towards signing the CEPA in 2027."
+      }
+     ],
+     "mcq": {
+      "question": "What is the shared bilateral trade target set by India and Canada for 2030 under the CEPA?",
+      "options": [
+       "CAD 50 billion",
+       "CAD 70 billion",
+       "CAD 100 billion",
+       "CAD 60 billion"
+      ],
+      "answer": 1,
+      "explanation": "The agreement supports a shared bilateral trade target of CAD 70 billion by 2030."
+     },
+     "gk": [
+      "Capital of Canada: Ottawa",
+      "Currency of Canada: Canadian dollar"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "India and Canada Conclude Negotiations for CEPA",
+      "one_liner": "India and Canada successfully concluded negotiations for a Comprehensive Economic Partnership Agreement targeting CAD 70 billion bilateral trade by 2030.",
+      "summary": "India and Canada successfully concluded negotiations for a Comprehensive Economic Partnership Agreement. The agreement aims to support a shared bilateral trade target of CAD 70 billion by 2030. Canada will eliminate tariffs on 97.77 percent of tariff lines covering 99.64 percent of trade value, while India will provide preferential access on 84 percent of tariff lines covering 96.6 percent of trade value. Both countries plan to sign the agreement in 2027.",
+      "key_points": [
+       "Negotiations concluded after seven rounds following the start in March 2026.",
+       "Aims to support bilateral trade target of CAD 70 billion by 2030.",
+       "Canada to eliminate tariffs on 97.77 percent of tariff lines.",
+       "Both countries to work towards signing the agreement in 2027."
+      ]
+     }
+    },
+    {
+     "id": "489d401cd8a6",
+     "date": "2026-12-13",
+     "time": "2026-12-13T14:58+05:30",
+     "category": "schemes",
+     "region": "delhi",
+     "state": "Delhi",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349013",
+     "text": {
+      "title": "National RAMP Conclave Held in New Delhi",
+      "one_liner": "The Ministry of MSME organized the National RAMP Conclave-cum-sixth meeting of the National MSME Council in New Delhi.",
+      "summary": "The Ministry of Micro, Small and Medium Enterprises organized the National RAMP Conclave-cum-sixth meeting of the National MSME Council at Dr. Ambedkar International Centre in New Delhi. The Raising and Accelerating MSME Performance programme is a World Bank-supported Central Sector Scheme running from FY 2022-23 to FY 2026-27 to enhance the resilience and competitiveness of MSMEs.",
+      "key_points": [
+       "Conclave held at Dr. Ambedkar International Centre, New Delhi.",
+       "Chaired by Union Minister for MSME Shri Jitan Ram Manjhi.",
+       "RAMP is a World Bank-supported Central Sector Scheme implemented from FY 2022-23 to FY 2026-27."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which international financial institution supports the Raising and Accelerating MSME Performance (RAMP) programme?",
+       "options": [
+        "Asian Development Bank",
+        "World Bank",
+        "International Monetary Fund",
+        "New Development Bank"
+       ],
+       "answer": 1,
+       "explanation": "RAMP is a World Bank-supported Central Sector Scheme."
+      },
+      {
+       "question": "Who chaired the National RAMP Conclave in New Delhi?",
+       "options": [
+        "Shri Narendra Modi",
+        "Shri Jitan Ram Manjhi",
+        "Sushri Shobha Karandlaje",
+        "Shri Rajnath Singh"
+       ],
+       "answer": 1,
+       "explanation": "The Conclave was chaired by Shri Jitan Ram Manjhi, Union Minister for MSME."
+      }
+     ],
+     "mcq": {
+      "question": "Which international financial institution supports the Raising and Accelerating MSME Performance (RAMP) programme?",
+      "options": [
+       "Asian Development Bank",
+       "World Bank",
+       "International Monetary Fund",
+       "New Development Bank"
+      ],
+      "answer": 1,
+      "explanation": "RAMP is a World Bank-supported Central Sector Scheme."
+     },
+     "gk": [
+      "World Bank was established in 1945"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "National RAMP Conclave Held in New Delhi",
+      "one_liner": "The Ministry of MSME organized the National RAMP Conclave-cum-sixth meeting of the National MSME Council in New Delhi.",
+      "summary": "The Ministry of Micro, Small and Medium Enterprises organized the National RAMP Conclave-cum-sixth meeting of the National MSME Council at Dr. Ambedkar International Centre in New Delhi. The Raising and Accelerating MSME Performance programme is a World Bank-supported Central Sector Scheme running from FY 2022-23 to FY 2026-27 to enhance the resilience and competitiveness of MSMEs.",
+      "key_points": [
+       "Conclave held at Dr. Ambedkar International Centre, New Delhi.",
+       "Chaired by Union Minister for MSME Shri Jitan Ram Manjhi.",
+       "RAMP is a World Bank-supported Central Sector Scheme implemented from FY 2022-23 to FY 2026-27."
+      ]
+     }
+    },
+    {
+     "id": "cda3e98b37c6",
+     "date": "2026-12-13",
+     "time": "2026-12-13T14:58+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349042",
+     "text": {
+      "title": "India and Canada Issue Joint Statement to Enhance Strategic Partnership",
+      "one_liner": "Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney issued a joint statement following talks in Canada.",
+      "summary": "Prime Minister Narendra Modi paid an official visit to Canada from December 11-12, 2026, at the invitation of Canadian Prime Minister Mark Carney. Both leaders agreed to transform their relationship into an ambitious Strategic Partnership. They welcomed the conclusion of the General Security of Information Agreement and negotiations for a Defence Cooperation Arrangement, alongside establishing a time-bound Joint Security Task Force.",
+      "key_points": [
+       "PM Modi visited Canada on December 11-12, 2026.",
+       "Welcomed the General Security of Information Agreement.",
+       "Agreed to establish a time-bound Joint Security Task Force against terrorism and transnational crime."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When did Prime Minister Narendra Modi pay an official visit to Canada?",
+       "options": [
+        "11-12 December 2026",
+        "11-12 November 2026",
+        "1-2 March 2026",
+        "13-14 December 2026"
+       ],
+       "answer": 0,
+       "explanation": "Prime Minister Shri Narendra Modi paid an official visit to Canada on 11-12 December 2026."
+      },
+      {
+       "question": "What agreement was welcomed as an enabling framework for exchanging classified information between India and Canada?",
+       "options": [
+        "Defence Cooperation Arrangement",
+        "General Security of Information Agreement",
+        "Comprehensive Economic Partnership Agreement",
+        "Mutual Legal Assistance Treaty"
+       ],
+       "answer": 1,
+       "explanation": "Both leaders welcomed the conclusion of the General Security of Information Agreement."
+      }
+     ],
+     "mcq": {
+      "question": "When did Prime Minister Narendra Modi pay an official visit to Canada?",
+      "options": [
+       "11-12 December 2026",
+       "11-12 November 2026",
+       "1-2 March 2026",
+       "13-14 December 2026"
+      ],
+      "answer": 0,
+      "explanation": "Prime Minister Shri Narendra Modi paid an official visit to Canada on 11-12 December 2026."
+     },
+     "gk": [
+      "Capital of Canada: Ottawa",
+      "Currency of Canada: Canadian dollar"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "India and Canada Issue Joint Statement to Enhance Strategic Partnership",
+      "one_liner": "Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney issued a joint statement following talks in Canada.",
+      "summary": "Prime Minister Narendra Modi paid an official visit to Canada from December 11-12, 2026, at the invitation of Canadian Prime Minister Mark Carney. Both leaders agreed to transform their relationship into an ambitious Strategic Partnership. They welcomed the conclusion of the General Security of Information Agreement and negotiations for a Defence Cooperation Arrangement, alongside establishing a time-bound Joint Security Task Force.",
+      "key_points": [
+       "PM Modi visited Canada on December 11-12, 2026.",
+       "Welcomed the General Security of Information Agreement.",
+       "Agreed to establish a time-bound Joint Security Task Force against terrorism and transnational crime."
+      ]
+     }
+    },
+    {
      "id": "5c0854bc9404",
      "date": "2026-12-13",
      "time": "2026-12-13T11:02+05:30",
