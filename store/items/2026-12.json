@@ -1,5 +1,383 @@
 [
  {
+  "id": "baf6bf30e5b7",
+  "date": "2026-12-13",
+  "time": "2026-12-13T07:06+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348957",
+  "answers": [
+   2,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Prime Minister Narendra Modi Pays Official Visit to Canada",
+    "one_liner": "Prime Minister Narendra Modi visited Canada from 11-12 December 2026, resulting in 21 agreements and the conclusion of the CEPA.",
+    "summary": "Prime Minister Narendra Modi undertook an official visit to Canada from 11 to 12 December 2026 at the invitation of Canadian Prime Minister Mark Carney. This was Modi's second bilateral visit to Canada. The leaders finalized 21 agreements including the CEPA, Defence Cooperation Arrangement, and an agreement on classified information. They declared 2027 as the India-Canada Year of Culture to commemorate 80 years of diplomatic relations.",
+    "points": [
+     "Prime Minister Modi visited Canada from 11-12 December 2026.",
+     "The visit yielded 21 agreements including the CEPA and Defence Cooperation Arrangement.",
+     "2027 was announced as the India-Canada Year of Culture to mark 80 years of diplomatic relations.",
+     "The leaders agreed to institutionalise annual summits held alternately in both countries."
+    ],
+    "static_gk": "Mark Carney serves as the Prime Minister of Canada.",
+    "mcqs": [
+     {
+      "question": "Which year was announced as the India-Canada Year of Culture during the Prime Minister's visit?",
+      "options": [
+       "2025",
+       "2026",
+       "2027",
+       "2030"
+      ],
+      "explanation": "The two Leaders announced 2027 as the India-Canada Year of Culture to commemorate the 80th anniversary of diplomatic relations."
+     },
+     {
+      "question": "How many agreements, arrangements, and initiatives resulted from Prime Minister Modi's visit to Canada?",
+      "options": [
+       "10",
+       "15",
+       "21",
+       "25"
+      ],
+      "explanation": "The visit resulted in a substantive package of 21 agreements, arrangements, and initiatives."
+     }
+    ]
+   },
+   "bn": {
+    "title": "প্রধানমন্ত্রী নরেন্দ্র মোদীর কানাডা সরকারি সফর",
+    "one_liner": "প্রধানমন্ত্রী নরেন্দ্র মোদী ২০২৬ সালের ১১-১২ ডিসেম্বর কানাডা সফর করেন, যার ফলে ২১টি চুক্তি স্বাক্ষরিত হয় এবং CEPA চূড়ান্ত হয়।",
+    "summary": "প্রধানমন্ত্রী নরেন্দ্র মোদী কানাডার প্রধানমন্ত্রী মার্ক কার্নি (Mark Carney)-র আমন্ত্রণে ২০২৬ সালের ১১ থেকে ১২ ডিসেম্বর কানাডায় একটি সরকারি সফর করেন। এটি ছিল মোদীর কানাডায় দ্বিতীয় দ্বিপাক্ষিক সফর। দুই নেতা CEPA, প্রতিরক্ষা সহযোগিতা ব্যবস্থা (Defence Cooperation Arrangement) এবং শ্রেণীবদ্ধ তথ্য সংক্রান্ত চুক্তি সহ ২১টি চুক্তি চূড়ান্ত করেন। কূটনৈতিক সম্পর্কের ৮০ বছর পূর্তি উপলক্ষে তাঁরা ২০২৭ সালকে ভারত-কানাডা সংস্কৃতি বছর (India-Canada Year of Culture) হিসেবে ঘোষণা করেন।",
+    "points": [
+     "প্রধানমন্ত্রী মোদী ২০২৬ সালের ১১-১২ ডিসেম্বর কানাডা সফর করেন।",
+     "এই সফরের ফলে CEPA এবং প্রতিরক্ষা সহযোগিতা ব্যবস্থা সহ ২১টি চুক্তি স্বাক্ষরিত হয়।",
+     "কূটনৈতিক সম্পর্কের ৮০ বছর পূর্তি উপলক্ষে ২০২৭ সালকে ভারত-কানাডা সংস্কৃতি বছর হিসেবে ঘোষণা করা হয়।",
+     "উভয় দেশে পর্যায়ক্রমে অনুষ্ঠিত বার্ষিক শীর্ষ সম্মেলনগুলিকে প্রাতিষ্ঠানিক রূপ দিতে দুই নেতা সম্মত হন।"
+    ],
+    "static_gk": "মার্ক কার্নি (Mark Carney) কানাডার প্রধানমন্ত্রী হিসেবে দায়িত্ব পালন করছেন।",
+    "mcqs": [
+     {
+      "question": "প্রধানমন্ত্রীর সফরকালে কোন বছরটিকে ভারত-কানাডা সংস্কৃতি বছর হিসেবে ঘোষণা করা হয়?",
+      "options": [
+       "২০২৫",
+       "২০২৬",
+       "২০২৭",
+       "২০৩০"
+      ],
+      "explanation": "কূটনৈতিক সম্পর্কের ৮০তম বার্ষিকী উদযাপনের জন্য দুই নেতা ২০২৭ সালকে ভারত-কানাডা সংস্কৃতি বছর হিসেবে ঘোষণা করেন।"
+     },
+     {
+      "question": "প্রধানমন্ত্রী মোদীর কানাডা সফরের ফলে কয়টি চুক্তি, ব্যবস্থা এবং উদ্যোগ স্বাক্ষরিত হয়?",
+      "options": [
+       "১০",
+       "১৫",
+       "২১",
+       "২৫"
+      ],
+      "explanation": "এই সফরের ফলে ২১টি চুক্তি, ব্যবস্থা এবং উদ্যোগের একটি উল্লেখযোগ্য প্যাকেজ বাস্তবায়িত হয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "प्रधान मंत्री नरेंद्र मोदी की कनाडा की आधिकारिक यात्रा",
+    "one_liner": "प्रधान मंत्री नरेंद्र मोदी ने 11 से 12 दिसंबर 2026 तक कनाडा का दौरा किया, जिसके परिणामस्वरूप 21 समझौते हुए और CEPA संपन्न हुआ।",
+    "summary": "प्रधान मंत्री नरेंद्र मोदी ने कनाडा के प्रधान मंत्री मार्क कार्नी के निमंत्रण पर 11 से 12 दिसंबर 2026 तक कनाडा की आधिकारिक यात्रा की। यह मोदी की कनाडा की दूसरी द्विपक्षीय यात्रा थी। नेताओं ने CEPA (व्यापक आर्थिक साझेदारी समझौता), रक्षा सहयोग व्यवस्था और वर्गीकृत जानकारी पर एक समझौते सहित 21 समझौतों को अंतिम रूप दिया। उन्होंने राजनयिक संबंधों के 80 वर्ष पूरे होने के उपलक्ष्य में 2027 को भारत-कनाडा संस्कृति वर्ष घोषित किया।",
+    "points": [
+     "प्रधान मंत्री मोदी ने 11 से 12 दिसंबर 2026 तक कनाडा का दौरा किया।",
+     "इस यात्रा से CEPA और रक्षा सहयोग व्यवस्था सहित 21 समझौते हुए।",
+     "राजनयिक संबंधों के 80 वर्ष पूरे होने के उपलक्ष्य में 2027 को भारत-कनाडा संस्कृति वर्ष घोषित किया गया।",
+     "नेता दोनों देशों में बारी-बारी से आयोजित होने वाले वार्षिक शिखर सम्मेलनों को संस्थागत बनाने पर सहमत हुए।"
+    ],
+    "static_gk": "मार्क कार्नी कनाडा के प्रधान मंत्री के रूप में कार्य करते हैं।",
+    "mcqs": [
+     {
+      "question": "प्रधान मंत्री की यात्रा के दौरान किस वर्ष को भारत-कनाडा संस्कृति वर्ष के रूप में घोषित किया गया?",
+      "options": [
+       "2025",
+       "2026",
+       "2027",
+       "2030"
+      ],
+      "explanation": "दोनों नेताओं ने राजनयिक संबंधों की 80वीं वर्षगांठ मनाने के लिए 2027 को भारत-कनाडा संस्कृति वर्ष घोषित किया।"
+     },
+     {
+      "question": "प्रधान मंत्री मोदी की कनाडा यात्रा के परिणामस्वरूप कितने समझौते, व्यवस्थाएँ और पहल हुईं?",
+      "options": [
+       "10",
+       "15",
+       "21",
+       "25"
+      ],
+      "explanation": "इस यात्रा के परिणामस्वरूप 21 समझौतों, व्यवस्थाओं और पहलों का एक महत्वपूर्ण पैकेज सामने आया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पंतप्रधान नरेंद्र मोदी यांची कॅनडाची अधिकृत भेट",
+    "one_liner": "पंतप्रधान नरेंद्र मोदी यांनी ११-१२ डिसेंबर २०२६ रोजी कॅनडाचा दौरा केला, ज्यामुळे २१ करार झाले आणि CEPA चे कामकाज पूर्ण झाले.",
+    "summary": "कॅनडाचे पंतप्रधान मार्क कार्नी (Mark Carney) यांच्या आमंत्रणावरून पंतप्रधान नरेंद्र मोदी यांनी ११ ते १२ डिसेंबर २०२६ रोजी कॅनडाची अधिकृत भेट दिली. मोदींची कॅनडाची ही दुसरी द्विपक्षीय भेट होती. नेत्यांनी CEPA, संरक्षण सहकार्य व्यवस्था (Defence Cooperation Arrangement) आणि वर्गीकृत माहितीवरील करारासह २१ करारांना अंतिम रूप दिले. राजनैतिक संबंधांच्या ८० वर्षांच्या पूर्तीनिमित्त त्यांनी २०२७ हे वर्ष भारत-कॅनडा संस्कृती वर्ष (India-Canada Year of Culture) म्हणून घोषित केले.",
+    "points": [
+     "पंतप्रधान मोदींनी ११-१२ डिसेंबर २०२६ रोजी कॅनडाला भेट दिली.",
+     "या भेटीमुळे CEPA आणि संरक्षण सहकार्य व्यवस्थेसह (Defence Cooperation Arrangement) २१ करार झाले.",
+     "राजनैतिक संबंधांच्या ८० वर्षांच्या पूर्तीनिमित्त २०२७ हे वर्ष भारत-कॅनडा संस्कृती वर्ष म्हणून घोषित करण्यात आले.",
+     "दोन्ही देशांमध्ये अनुक्रमे आलटून-पालटून होणाऱ्या वार्षिक शिखर परिषदा संस्थात्मक करण्याचे नेत्यांनी मान्य केले."
+    ],
+    "static_gk": "मार्क कार्नी (Mark Carney) हे कॅनडाचे पंतप्रधान म्हणून काम पाहतात.",
+    "mcqs": [
+     {
+      "question": "पंतप्रधानांच्या भेटीदरम्यान कोणते वर्ष भारत-कॅनडा संस्कृती वर्ष म्हणून घोषित करण्यात आले?",
+      "options": [
+       "२०२५",
+       "२०२६",
+       "२०२७",
+       "२०३०"
+      ],
+      "explanation": "राजनैतिक संबंधांच्या ८० व्या वर्धापन दिनानिमित्त दोन्ही नेत्यांनी २०२७ हे वर्ष भारत-कॅनडा संस्कृती वर्ष म्हणून घोषित केले."
+     },
+     {
+      "question": "पंतप्रधान मोदींच्या कॅनडा भेटीमुळे किती करार, व्यवस्था आणि उपक्रम साध्य झाले?",
+      "options": [
+       "१०",
+       "१५",
+       "२१",
+       "२५"
+      ],
+      "explanation": "या भेटीमुळे २१ करार, व्यवस्था आणि उपक्रमांचे भरीव पॅकेज साध्य झाले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Prime Minister's Office",
+    "short": "PMO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Canada",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 10,
+  "gk": [
+   {
+    "en": "Capital of Canada: Ottawa",
+    "bn": "কানাডা-এর রাজধানী: অটোয়া",
+    "hi": "कनाडा की राजधानी: ओटावा",
+    "mr": "कॅनडा ची राजधानी: ओटावा"
+   },
+   {
+    "en": "Currency of Canada: Canadian dollar",
+    "bn": "কানাডা-এর মুদ্রা: কানাডীয় ডলার",
+    "hi": "कनाडा की मुद्रा: कनाडाई डॉलर",
+    "mr": "कॅनडा चे चलन: कॅनेडियन डॉलर"
+   }
+  ]
+ },
+ {
+  "id": "3b58cf79dcf3",
+  "date": "2026-12-13",
+  "time": "2026-12-13T07:06+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348956",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Key Outcomes and Pacts Signed During Prime Minister's Canada Visit",
+    "one_liner": "India and Canada signed multiple pacts across trade, nuclear cooperation, space, and skill development during the Prime Minister's visit.",
+    "summary": "The official visit of India's Prime Minister to Canada produced numerous cooperative outcomes across sectors like trade, energy, space, and skill development. Key outcomes included a Letter of Intent between ISRO and the Canadian Space Agency, elevating the Nuclear Cooperation Working Group to the NSA-level, and partnerships between NCVET and Colleges and Institutes Canada for skill development.",
+    "points": [
+     "ISRO and the Canadian Space Agency signed a Letter of Intent.",
+     "The Nuclear Cooperation Working Group was elevated to the NSA-level.",
+     "NCVET and Colleges and Institutes Canada signed a Letter of Intent on skill development.",
+     "Canada was invited as a Partner Country in WAVES 2027."
+    ],
+    "static_gk": "ISRO headquarters is located in Bengaluru, Karnataka.",
+    "mcqs": [
+     {
+      "question": "Which space agencies signed a Letter of Intent during the visit?",
+      "options": [
+       "ISRO and NASA",
+       "ISRO and Canadian Space Agency",
+       "ISRO and ESA",
+       "ISRO and JAXA"
+      ],
+      "explanation": "A Letter of Intent was signed between the Indian Space Research Organization (ISRO) and the Canadian Space Agency (CSA)."
+     },
+     {
+      "question": "Which Indian institution partnered with the Petroleum Technology Research Centre for a Virtual Centre of Excellence on Carbon Management?",
+      "options": [
+       "IIT Delhi",
+       "IIT Bombay",
+       "IIT Madras",
+       "IIT Kharagpur"
+      ],
+      "explanation": "A Virtual Centre of Excellence on Carbon Management was established between the Petroleum Technology Research Centre and IIT Bombay."
+     }
+    ]
+   },
+   "bn": {
+    "title": "প্রধানমন্ত্রীর কানাডা সফরকালে স্বাক্ষরিত প্রধান ফলাফল ও চুক্তিগুলি",
+    "one_liner": "প্রধানমন্ত্রীর সফরকালে ভারত ও কানাডা বাণিজ্য, পারমাণবিক সহযোগিতা, মহাকাশ এবং দক্ষতা উন্নয়ন ক্ষেত্রে একাধিক চুক্তি স্বাক্ষর করে।",
+    "summary": "ভারতের প্রধানমন্ত্রীর কানাডা সফর বাণিজ্য, শক্তি, মহাকাশ এবং দক্ষতা উন্নয়নের মতো ক্ষেত্রে অসংখ্য সহযোগিতামূলক ফলাফল বয়ে আনে। প্রধান ফলাফলগুলির মধ্যে ছিল ISRO এবং কানাডিয়ান স্পেস এজেন্সির মধ্যে একটি অভিপ্রায়পত্র (Letter of Intent), পারমাণবিক সহযোগিতা ওয়ার্কিং গ্রুপকে NSA-স্তরে উন্নীত করা এবং দক্ষতা উন্নয়নের জন্য NCVET ও কলেজস অ্যান্ড ইনস্টিটিউটস কানাডার মধ্যে অংশীদারিত্ব।",
+    "points": [
+     "ISRO এবং কানাডিয়ান স্পেস এজেন্সি একটি অভিপ্রায়পত্র স্বাক্ষর করেছে।",
+     "পারমাণবিক সহযোগিতা ওয়ার্কিং গ্রুপকে NSA-স্তরে উন্নীত করা হয়েছে।",
+     "NCVET এবং কলেজস অ্যান্ড ইনস্টিটিউটস কানাডা দক্ষতা উন্নয়নের ওপর একটি অভিপ্রায়পত্র স্বাক্ষর করেছে।",
+     "কানাডাকে WAVES 2027-এ অংশীদার দেশ (Partner Country) হিসেবে আমন্ত্রণ জানানো হয়েছে।"
+    ],
+    "static_gk": "ISRO-র সদর দফতর কর্ণাটকের বেঙ্গালুরুতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "সফরের সময় কোন মহাকাশ গবেষণা সংস্থাগুলি একটি অভিপ্রায়পত্র স্বাক্ষর করেছে?",
+      "options": [
+       "ISRO এবং NASA",
+       "ISRO এবং কানাডিয়ান স্পেস এজেন্সি",
+       "ISRO এবং ESA",
+       "ISRO এবং JAXA"
+      ],
+      "explanation": "ভারতীয় মহাকাশ গবেষণা সংস্থা (ISRO) এবং কানাডিয়ান স্পেস এজেন্সি (CSA)-র মধ্যে একটি অভিপ্রায়পত্র স্বাক্ষরিত হয়।"
+     },
+     {
+      "question": "কার্বন ম্যানেজমেন্টের ওপর একটি ভার্চুয়াল সেন্টার অফ এক্সিলেন্সের জন্য কোন ভারতীয় প্রতিষ্ঠান পেট্রোলিয়াম টেকনোলজি রিসার্চ সেন্টারের সাথে অংশীদারিত্ব করেছে?",
+      "options": [
+       "IIT দিল্লি",
+       "IIT বোম্বে",
+       "IIT মাদ্রাজ",
+       "IIT খড়্গপুর"
+      ],
+      "explanation": "পেট্রোলিয়াম টেকনোলজি রিসার্চ সেন্টার এবং IIT বোম্বে-র মধ্যে কার্বন ম্যানেজমেন্টের ওপর একটি ভার্চুয়াল সেন্টার অফ এক্সিলেন্স প্রতিষ্ঠিত হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "प्रधान मंत्री की कनाडा यात्रा के दौरान हस्ताक्षरित प्रमुख परिणाम और समझौते",
+    "one_liner": "प्रधान मंत्री की यात्रा के दौरान भारत और कनाडा ने व्यापार, परमाणु सहयोग, अंतरिक्ष और कौशल विकास के क्षेत्रों में कई समझौतों पर हस्ताक्षर किए।",
+    "summary": "भारत के प्रधान मंत्री की कनाडा की आधिकारिक यात्रा से व्यापार, ऊर्जा, अंतरिक्ष और कौशल विकास जैसे क्षेत्रों में कई सहयोगात्मक परिणाम सामने आए। प्रमुख परिणामों में ISRO (भारतीय अंतरिक्ष अनुसंधान संगठन) और कनाडाई अंतरिक्ष एजेंसी के बीच आशय पत्र, परमाणु सहयोग कार्य समूह को NSA-स्तर पर उन्नत करना, और कौशल विकास के लिए NCVET तथा कॉलेज एंड इंस्टिट्यूट्स कनाडा के बीच साझेदारियाँ शामिल थीं।",
+    "points": [
+     "ISRO और कनाडाई अंतरिक्ष एजेंसी ने एक आशय पत्र पर हस्ताक्षर किए।",
+     "परमाणु सहयोग कार्य समूह को NSA-स्तर पर उन्नत किया गया।",
+     "NCVET और कॉलेज एंड इंस्टिट्यूट्स कनाडा ने कौशल विकास पर एक आशय पत्र पर हस्ताक्षर किए।",
+     "कनाडा को WAVES 2027 में पार्टनर देश के रूप में आमंत्रित किया गया।"
+    ],
+    "static_gk": "ISRO का मुख्यालय बेंगलुरु, कर्नाटक में स्थित है।",
+    "mcqs": [
+     {
+      "question": "यात्रा के दौरान किन अंतरिक्ष एजेंसियों ने आशय पत्र पर हस्ताक्षर किए?",
+      "options": [
+       "ISRO और NASA",
+       "ISRO और कनाडाई अंतरिक्ष एजेंसी",
+       "ISRO और ESA",
+       "ISRO और JAXA"
+      ],
+      "explanation": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) और कनाडाई अंतरिक्ष एजेंसी (CSA) के बीच एक आशय पत्र पर हस्ताक्षर किए गए।"
+     },
+     {
+      "question": "कार्बन प्रबंधन पर वर्चुअल सेंटर ऑफ एक्सीलेंस के लिए किस भारतीय संस्थान ने पेट्रोलियम टेक्नोलॉजी रिसर्च सेंटर के साथ साझेदारी की?",
+      "options": [
+       "IIT दिल्ली",
+       "IIT बॉम्बे",
+       "IIT मद्रास",
+       "IIT खड़गपुर"
+      ],
+      "explanation": "पेट्रोलियम टेक्नोलॉजी रिसर्च सेंटर और IIT बॉम्बे के बीच कार्बन प्रबंधन पर एक वर्चुअल सेंटर ऑफ एक्सीलेंस की स्थापना की गई।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पंतप्रधानांच्या कॅनडा भेटीदरम्यान साध्य झालेले महत्त्वाचे निष्कर्ष आणि करारावर स्वाक्षऱ्या",
+    "one_liner": "पंतप्रधानांच्या भेटीदरम्यान भारत आणि कॅनडाने व्यापार, अणु सहकार्य, अंतराळ आणि कौशल्य विकास या क्षेत्रांत अनेक करारांवर स्वाक्षऱ्या केल्या.",
+    "summary": "भारताच्या पंतप्रधानांच्या कॅनडाच्या अधिकृत भेटीमुळे व्यापार, ऊर्जा, अंतराळ आणि कौशल्य विकास यांसारख्या क्षेत्रांमध्ये अनेक सहकारी निष्पत्ती समोर आल्या. ISRO आणि कॅनेडियन स्पेस एजन्सी (Canadian Space Agency) मधील इरादा पत्र (Letter of Intent), अणु सहकार्य कार्यगटाचा (Nuclear Cooperation Working Group) NSA स्तरावर दर्जा वाढवणे आणि कौशल्य विकासासाठी NCVET आणि कॉलेजेस अँड इन्स्टिट्यूट्स कॅनडा (Colleges and Institutes Canada) यांच्यातील भागीदारी या प्रमुख निष्पत्ती होत्या.",
+    "points": [
+     "ISRO आणि कॅनेडियन स्पेस एजन्सीने (Canadian Space Agency) इरादा पत्त्यावर स्वाक्षरी केली.",
+     "अणु सहकार्य कार्यगटाचा (Nuclear Cooperation Working Group) दर्जा NSA स्तरापर्यंत वाढवण्यात आला.",
+     "कौशल्य विकासावर NCVET आणि कॉलेजेस अँड इन्स्टिट्यूट्स कॅनडाने (Colleges and Institutes Canada) इरादा पत्त्यावर स्वाक्षरी केली.",
+     "कॅनडाला WAVES २०२७ मध्ये भागीदार देश (Partner Country) म्हणून आमंत्रित करण्यात आले."
+    ],
+    "static_gk": "ISRO चे मुख्यालय कर्नाटक राज्यातील बेंगळुरू येथे आहे.",
+    "mcqs": [
+     {
+      "question": "भेटीदरम्यान कोणत्या अंतराळ संस्थांनी इरादा पत्त्यावर (Letter of Intent) स्वाक्षरी केली?",
+      "options": [
+       "ISRO आणि NASA",
+       "ISRO आणि कॅनेडियन स्पेस एजन्सी",
+       "ISRO आणि ESA",
+       "ISRO आणि JAXA"
+      ],
+      "explanation": "इंडियन स्पेस रिसर्च ऑर्गनायझेशन (ISRO) आणि कॅनेडियन स्पेस एजन्सी (CSA) यांच्यात इरादा पत्त्यावर स्वाक्षरी करण्यात आली."
+     },
+     {
+      "question": "कार्बन व्यवस्थापनावरील व्हर्च्युअल सेंटर ऑफ एक्सलन्ससाठी (Virtual Centre of Excellence on Carbon Management) कोणत्या भारतीय संस्थेने पेट्रोलियम टेक्नॉलॉजी रिसर्च सेंटरसोबत भागीदारी केली?",
+      "options": [
+       "IIT दिल्ली",
+       "IIT बॉम्बे",
+       "IIT मद्रास",
+       "IIT खडकपूर"
+      ],
+      "explanation": "पेट्रोलियम टेक्नॉलॉजी रिसर्च सेंटर आणि IIT बॉम्बे यांच्यात कार्बन व्यवस्थापनावर व्हर्च्युअल सेंटर ऑफ एक्सलन्स स्थापित करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Space Research Organisation",
+    "short": "ISRO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Canadian Space Agency",
+    "short": "CSA",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Space Research Organisation: Bengaluru",
+    "bn": "ভারতীয় মহাকাশ গবেষণা সংস্থা-এর সদর দপ্তর: বেঙ্গালুরু",
+    "hi": "भारतीय अंतरिक्ष अनुसंधान संगठन का मुख्यालय: बेंगलुरु",
+    "mr": "भारतीय अंतराळ संशोधन संस्था चे मुख्यालय: बंगळूर"
+   },
+   {
+    "en": "Indian Space Research Organisation was established in 1969",
+    "bn": "ভারতীয় মহাকাশ গবেষণা সংস্থা প্রতিষ্ঠিত হয় 1969 সালে",
+    "hi": "भारतीय अंतरिक्ष अनुसंधान संगठन की स्थापना: 1969",
+    "mr": "भारतीय अंतराळ संशोधन संस्था ची स्थापना: 1969"
+   },
+   {
+    "en": "Headquarters of Canadian Space Agency: Longueuil",
+    "bn": "কানাডীয় মহাকাশ সংস্থা-এর সদর দপ্তর: লংগুইল"
+   },
+   {
+    "en": "Canadian Space Agency was established in 1989",
+    "bn": "কানাডীয় মহাকাশ সংস্থা প্রতিষ্ঠিত হয় 1989 সালে"
+   }
+  ]
+ },
+ {
   "id": "9d9c51fff78f",
   "date": "2026-12-12",
   "time": "2026-12-12T23:13+05:30",

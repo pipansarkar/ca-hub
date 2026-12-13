@@ -3714,5 +3714,35 @@
 "place:True:mumbai": {
 "at": "2026-12-12",
 "facts": []
+},
+"organisation:True:indian space research organisation": {
+"at": "2026-12-13",
+"facts": [
+{
+"en": "Headquarters of Indian Space Research Organisation: Bengaluru",
+"bn": "ভারতীয় মহাকাশ গবেষণা সংস্থা-এর সদর দপ্তর: বেঙ্গালুরু",
+"hi": "भारतीय अंतरिक्ष अनुसंधान संगठन का मुख्यालय: बेंगलुरु",
+"mr": "भारतीय अंतराळ संशोधन संस्था चे मुख्यालय: बंगळूर"
+},
+{
+"en": "Indian Space Research Organisation was established in 1969",
+"bn": "ভারতীয় মহাকাশ গবেষণা সংস্থা প্রতিষ্ঠিত হয় 1969 সালে",
+"hi": "भारतीय अंतरिक्ष अनुसंधान संगठन की स्थापना: 1969",
+"mr": "भारतीय अंतराळ संशोधन संस्था ची स्थापना: 1969"
+}
+]
+},
+"organisation:False:canadian space agency": {
+"at": "2026-12-13",
+"facts": [
+{
+"en": "Headquarters of Canadian Space Agency: Longueuil",
+"bn": "কানাডীয় মহাকাশ সংস্থা-এর সদর দপ্তর: লংগুইল"
+},
+{
+"en": "Canadian Space Agency was established in 1989",
+"bn": "কানাডীয় মহাকাশ সংস্থা প্রতিষ্ঠিত হয় 1989 সালে"
+}
+]
 }
 }
