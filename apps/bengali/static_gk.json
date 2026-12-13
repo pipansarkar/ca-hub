@@ -4091,20 +4091,6 @@
    "source_url": "https://www.wikidata.org/wiki/Q912"
   },
   {
-   "id": "e1310c33d5",
-   "topic": "country_capital",
-   "question": "অ্যাঙ্গোলা-এর রাজধানী কোনটি?",
-   "options": [
-    "লুয়ান্ডা",
-    "দক্ষিণ তারাওয়া",
-    "তিরানা",
-    "ব্যাংকক"
-   ],
-   "answer": 0,
-   "fact": "অ্যাঙ্গোলা-এর রাজধানী কোনটি? উত্তর: লুয়ান্ডা।",
-   "source_url": "https://www.wikidata.org/wiki/Q916"
-  },
-  {
    "id": "8f0e01dee9",
    "topic": "country_capital",
    "question": "ভুটান-এর রাজধানী কোনটি?",
@@ -9381,20 +9367,6 @@
    "answer": 3,
    "fact": "মালি কোন মহাদেশে অবস্থিত? উত্তর: আফ্রিকা।",
    "source_url": "https://www.wikidata.org/wiki/Q912"
-  },
-  {
-   "id": "d08f77ee64",
-   "topic": "country_continent",
-   "question": "অ্যাঙ্গোলা কোন মহাদেশে অবস্থিত?",
-   "options": [
-    "উত্তর আমেরিকা",
-    "ইউরোপ",
-    "এশিয়া",
-    "আফ্রিকা"
-   ],
-   "answer": 3,
-   "fact": "অ্যাঙ্গোলা কোন মহাদেশে অবস্থিত? উত্তর: আফ্রিকা।",
-   "source_url": "https://www.wikidata.org/wiki/Q916"
   },
   {
    "id": "28c6ce800f",

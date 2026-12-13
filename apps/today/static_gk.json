@@ -5253,20 +5253,6 @@
    "source_url": "https://www.wikidata.org/wiki/Q912"
   },
   {
-   "id": "e1310c33d5",
-   "topic": "country_capital",
-   "question": "What is the capital of Angola?",
-   "options": [
-    "Bangkok",
-    "South Tarawa",
-    "Luanda",
-    "Tirana"
-   ],
-   "answer": 2,
-   "fact": "What is the capital of Angola? Answer: Luanda.",
-   "source_url": "https://www.wikidata.org/wiki/Q916"
-  },
-  {
    "id": "8f0e01dee9",
    "topic": "country_capital",
    "question": "What is the capital of Bhutan?",
@@ -7983,20 +7969,6 @@
    "source_url": "https://www.wikidata.org/wiki/Q912"
   },
   {
-   "id": "cd4aeddb82",
-   "topic": "country_currency",
-   "question": "What is the currency of Angola?",
-   "options": [
-    "Nepalese rupee",
-    "Algerian dinar",
-    "kwanza",
-    "boliviano"
-   ],
-   "answer": 2,
-   "fact": "What is the currency of Angola? Answer: kwanza.",
-   "source_url": "https://www.wikidata.org/wiki/Q916"
-  },
-  {
    "id": "36f81db3be",
    "topic": "country_currency",
    "question": "What is the currency of Bhutan?",
@@ -10589,7 +10561,7 @@
   {
    "id": "c438bee842",
    "topic": "river_mouth",
-   "question": "Into which river or sea does the Sharavathi flow?",
+   "question": "Into which river or sea does the Sharavati flow?",
    "options": [
     "Jhelum River",
     "Alaknanda River",
@@ -10597,7 +10569,7 @@
     "Arabian Sea"
    ],
    "answer": 3,
-   "fact": "Into which river or sea does the Sharavathi flow? Answer: Arabian Sea.",
+   "fact": "Into which river or sea does the Sharavati flow? Answer: Arabian Sea.",
    "source_url": "https://www.wikidata.org/wiki/Q3519817"
   },
   {
@@ -14953,20 +14925,6 @@
    "answer": 2,
    "fact": "Mali is in which continent? Answer: Africa.",
    "source_url": "https://www.wikidata.org/wiki/Q912"
-  },
-  {
-   "id": "d08f77ee64",
-   "topic": "country_continent",
-   "question": "Angola is in which continent?",
-   "options": [
-    "Asia",
-    "Europe",
-    "North America",
-    "Africa"
-   ],
-   "answer": 3,
-   "fact": "Angola is in which continent? Answer: Africa.",
-   "source_url": "https://www.wikidata.org/wiki/Q916"
   },
   {
    "id": "28c6ce800f",
