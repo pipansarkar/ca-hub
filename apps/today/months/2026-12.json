@@ -5,6 +5,165 @@
    "date": "2026-12-13",
    "items": [
     {
+     "id": "5c0854bc9404",
+     "date": "2026-12-13",
+     "time": "2026-12-13T11:02+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "MEA",
+     "source_url": "https://www.mea.gov.in/press-releases?dtl/42053/Prime_Ministers_Visit_to_Canada_December_1112_2026",
+     "text": {
+      "title": "Prime Minister Narendra Modi Visits Canada in December 2026",
+      "one_liner": "Prime Minister Narendra Modi paid an official visit to Canada from 11–12 December 2026, holding talks with Canadian Prime Minister Mark Carney.",
+      "summary": "Prime Minister Shri Narendra Modi made an official visit to Canada from 11 to 12 December 2026 at the invitation of Canadian Prime Minister Mark Carney. Both leaders reviewed bilateral relations, agreed to institutionalize annual summits, and concluded the India-Canada Comprehensive Economic Partnership Agreement (CEPA) aiming for USD 50 billion in bilateral trade by 2030. A package of 21 agreements was finalized, including defense cooperation and a joint task force on transnational crime.",
+      "key_points": [
+       "Prime Minister Modi visited Canada from 11–12 December 2026.",
+       "The visit included the finalization of the India-Canada Comprehensive Economic Partnership Agreement (CEPA).",
+       "Both nations aim to achieve USD 50 billion in bilateral trade by 2030.",
+       "A total of 21 agreements, arrangements, and initiatives were finalized during the visit."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the target set for bilateral trade between India and Canada by 2030 under the new agreement?",
+       "options": [
+        "USD 25 billion",
+        "USD 50 billion",
+        "USD 75 billion",
+        "USD 100 billion"
+       ],
+       "answer": 1,
+       "explanation": "The India-Canada Comprehensive Economic Partnership Agreement aims to take bilateral trade to USD 50 billion by 2030."
+      },
+      {
+       "question": "Who is the Prime Minister of Canada who hosted Prime Minister Narendra Modi in December 2026?",
+       "options": [
+        "Justin Trudeau",
+        "Mark Carney",
+        "Pierre Poilievre",
+        "Chrystia Freeland"
+       ],
+       "answer": 1,
+       "explanation": "The visit took place at the invitation of the Prime Minister of Canada, the Right Honourable Mark Carney."
+      }
+     ],
+     "mcq": {
+      "question": "What is the target set for bilateral trade between India and Canada by 2030 under the new agreement?",
+      "options": [
+       "USD 25 billion",
+       "USD 50 billion",
+       "USD 75 billion",
+       "USD 100 billion"
+      ],
+      "answer": 1,
+      "explanation": "The India-Canada Comprehensive Economic Partnership Agreement aims to take bilateral trade to USD 50 billion by 2030."
+     },
+     "gk": [
+      "Capital of Canada: Ottawa",
+      "Currency of Canada: Canadian dollar"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "Prime Minister Narendra Modi Visits Canada in December 2026",
+      "one_liner": "Prime Minister Narendra Modi paid an official visit to Canada from 11–12 December 2026, holding talks with Canadian Prime Minister Mark Carney.",
+      "summary": "Prime Minister Shri Narendra Modi made an official visit to Canada from 11 to 12 December 2026 at the invitation of Canadian Prime Minister Mark Carney. Both leaders reviewed bilateral relations, agreed to institutionalize annual summits, and concluded the India-Canada Comprehensive Economic Partnership Agreement (CEPA) aiming for USD 50 billion in bilateral trade by 2030. A package of 21 agreements was finalized, including defense cooperation and a joint task force on transnational crime.",
+      "key_points": [
+       "Prime Minister Modi visited Canada from 11–12 December 2026.",
+       "The visit included the finalization of the India-Canada Comprehensive Economic Partnership Agreement (CEPA).",
+       "Both nations aim to achieve USD 50 billion in bilateral trade by 2030.",
+       "A total of 21 agreements, arrangements, and initiatives were finalized during the visit."
+      ]
+     }
+    },
+    {
+     "id": "e01555cbde2b",
+     "date": "2026-12-13",
+     "time": "2026-12-13T11:02+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348968",
+     "text": {
+      "title": "Backgrounder on the Global Care Economy and India's Demographic Role",
+      "one_liner": "Union Budget 2026-27 announced training for 1.5 lakh caregivers as India's demographic advantage positions it to meet domestic and global care needs.",
+      "summary": "The global care economy is expanding due to ageing populations, urbanization, and changing family structures. According to MoSPI and NITI Aayog data, India's population aged 60 and above is projected to rise from 104 million in 2011 to 347 million by 2050. To capitalize on demographic advantages and address workforce shortages globally, the Union Budget 2026-27 has announced the training of 1.5 lakh caregivers in the coming year.",
+      "key_points": [
+       "Union Budget 2026-27 announced the training of 1.5 lakh caregivers in the coming year.",
+       "India's elderly population aged 60 and above is projected to increase from 104 million in 2011 to 347 million by 2050.",
+       "Unpaid domestic and care work worldwide accounts for over 16 billion hours daily or about 9% of global GDP.",
+       "The total dependency ratio for India is projected to reach 61.22 by 2050."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many caregivers does the Union Budget 2026-27 propose to train in the coming year?",
+       "options": [
+        "1 lakh",
+        "1.5 lakh",
+        "2 lakh",
+        "2.5 lakh"
+       ],
+       "answer": 1,
+       "explanation": "The Union Budget 2026-27 announced the training of 1.5 lakh caregivers in the coming year."
+      },
+      {
+       "question": "According to MoSPI and NITI Aayog data, what is India's projected population aged 60 and above by 2050?",
+       "options": [
+        "104 million",
+        "200 million",
+        "347 million",
+        "500 million"
+       ],
+       "answer": 2,
+       "explanation": "India's population aged 60 and above is projected to increase from 104 million in 2011 to 347 million by 2050."
+      }
+     ],
+     "mcq": {
+      "question": "How many caregivers does the Union Budget 2026-27 propose to train in the coming year?",
+      "options": [
+       "1 lakh",
+       "1.5 lakh",
+       "2 lakh",
+       "2.5 lakh"
+      ],
+      "answer": 1,
+      "explanation": "The Union Budget 2026-27 announced the training of 1.5 lakh caregivers in the coming year."
+     },
+     "gk": [
+      "Headquarters of World Health Organization: Geneva",
+      "World Health Organization was established in 1948",
+      "Headquarters of International Labour Organization: Geneva",
+      "International Labour Organization was established in 1913",
+      "Headquarters of Organization for Economic Cooperation and Development: Paris",
+      "Organization for Economic Cooperation and Development was established in 1948"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Backgrounder on the Global Care Economy and India's Demographic Role",
+      "one_liner": "Union Budget 2026-27 announced training for 1.5 lakh caregivers as India's demographic advantage positions it to meet domestic and global care needs.",
+      "summary": "The global care economy is expanding due to ageing populations, urbanization, and changing family structures. According to MoSPI and NITI Aayog data, India's population aged 60 and above is projected to rise from 104 million in 2011 to 347 million by 2050. To capitalize on demographic advantages and address workforce shortages globally, the Union Budget 2026-27 has announced the training of 1.5 lakh caregivers in the coming year.",
+      "key_points": [
+       "Union Budget 2026-27 announced the training of 1.5 lakh caregivers in the coming year.",
+       "India's elderly population aged 60 and above is projected to increase from 104 million in 2011 to 347 million by 2050.",
+       "Unpaid domestic and care work worldwide accounts for over 16 billion hours daily or about 9% of global GDP.",
+       "The total dependency ratio for India is projected to reach 61.22 by 2050."
+      ]
+     }
+    },
+    {
      "id": "baf6bf30e5b7",
      "date": "2026-12-13",
      "time": "2026-12-13T07:06+05:30",
