@@ -3815,5 +3815,54 @@
 "organisation:True:national disaster response force": {
 "at": "2026-12-13",
 "facts": []
+},
+"country:False:federal republic of germany": {
+"at": "2026-12-14",
+"facts": [
+{
+"en": "Capital of Germany: Berlin",
+"bn": "জার্মানি-এর রাজধানী: বার্লিন",
+"hi": "जर्मनी की राजधानी: बर्लिन",
+"mr": "जर्मनी ची राजधानी: बर्लिन"
+},
+{
+"en": "Currency of Germany: euro",
+"bn": "জার্মানি-এর মুদ্রা: ইউরো",
+"hi": "जर्मनी की मुद्रा: यूरो",
+"mr": "जर्मनी चे चलन: युरो"
+}
+]
+},
+"organisation:False:group of twenty": {
+"at": "2026-12-14",
+"facts": [
+{
+"en": "Headquarters of G20: Chilly-Mazarin"
+},
+{
+"en": "G20 was established in 1975"
+}
+]
+},
+"country:False:united kingdom": {
+"at": "2026-12-14",
+"facts": [
+{
+"en": "Capital of United Kingdom: London",
+"bn": "যুক্তরাজ্য-এর রাজধানী: লন্ডন",
+"hi": "यूनाइटेड किंगडम की राजधानी: लंदन",
+"mr": "युनायटेड किंग्डम ची राजधानी: लंडन"
+},
+{
+"en": "Currency of United Kingdom: pound sterling",
+"bn": "যুক্তরাজ্য-এর মুদ্রা: পাউন্ড স্টার্লিং",
+"hi": "यूनाइटेड किंगडम की मुद्रा: पाउण्ड स्टर्लिंग",
+"mr": "युनायटेड किंग्डम चे चलन: ब्रिटिश पाउंड"
+}
+]
+},
+"organisation:False:commonwealth of nations": {
+"at": "2026-12-14",
+"facts": []
 }
 }
