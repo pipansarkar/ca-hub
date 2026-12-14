@@ -3864,5 +3864,9 @@
 "organisation:False:commonwealth of nations": {
 "at": "2026-12-14",
 "facts": []
+},
+"organisation:True:national small industries corporation": {
+"at": "2026-12-14",
+"facts": []
 }
 }

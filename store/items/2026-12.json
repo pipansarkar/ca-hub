@@ -1,5 +1,1071 @@
 [
  {
+  "id": "4a5c027089fc",
+  "date": "2026-12-14",
+  "time": "2026-12-14T14:35+05:30",
+  "region": "meghalaya",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "WBCS"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349219",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Union MoS Dr. Pemmasani Chandra Sekhar Reviews Meghalaya Rural Schemes",
+    "one_liner": "Union MoS Dr. Pemmasani Chandra Sekhar concluded a two-day review of rural development projects and flagship schemes in Meghalaya.",
+    "summary": "Union Minister of State for Communications and Rural Development, Dr. Pemmasani Chandra Sekhar, concluded a two-day official visit to Meghalaya on December 13, 2026. He inspected rural infrastructure, Pradhan Minister Awaas Yojana - Gramin houses, MGNREGA water-harvesting ponds, and health facilities in Ri-Bhoi and East Khasi Hills districts. He also interacted with Self-Help Group members, VEC functionaries, and local beneficiaries to review grassroots implementation of Centrally Sponsored Schemes.",
+    "points": [
+     "Dr. Pemmasani Chandra Sekhar visited Mawlein Mawkhan village in Ri-Bhoi district on December 13, 2026.",
+     "PMAY-G financial assistance stands at ₹1.30 lakh per beneficiary.",
+     "The visit covers districts like Ri-Bhoi and East Khasi Hills under the special outreach initiative for North Eastern States.",
+     "Mawkdok village inspections included MGNREGA water-harvesting ponds at Wah Ktieh costing approximately ₹20.7 lakh."
+    ],
+    "static_gk": "Meghalaya shares its international border with Bangladesh and has Shillong as its capital.",
+    "mcqs": [
+     {
+      "question": "In which district is Mawlein Mawkhan village located where Dr. Pemmasani Chandra Sekhar conducted his review?",
+      "options": [
+       "East Khasi Hills",
+       "Ri-Bhoi",
+       "West Garo Hills",
+       "Jaintia Hills"
+      ],
+      "explanation": "The Union MoS inspected rural projects in Mawlein Mawkhan village under the Umsning C&RD Block of Ri-Bhoi district."
+     },
+     {
+      "question": "What is the financial assistance provided per beneficiary under the Pradhan Mantri Awaas Yojana – Gramin (PMAY-G)?",
+      "options": [
+       "₹1.00 lakh",
+       "₹1.50 lakh",
+       "₹1.30 lakh",
+       "₹2.00 lakh"
+      ],
+      "explanation": "Completed houses built under the PMAY-G received financial assistance of ₹1.30 lakh per beneficiary."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কেন্দ্রীয় প্রতিমন্ত্রী ডঃ পেম্মাসানি চন্দ্র শেখর মেঘালয়ের গ্রামীণ প্রকল্পগুলি পর্যালোচনা করেছেন",
+    "one_liner": "কেন্দ্রীয় যোগাযোগ ও গ্রামীণ উন্নয়ন প্রতিমন্ত্রী ডঃ পেম্মাসানি চন্দ্র শেখর মেঘালয়ে গ্রামীণ উন্নয়ন প্রকল্প এবং ফ্ল্যাগশিপ স্কিমগুলির দুই দিনের পর্যালোচনা শেষ করেছেন।",
+    "summary": "কেন্দ্রীয় যোগাযোগ ও গ্রামীণ উন্নয়ন প্রতিমন্ত্রী ডঃ পেম্মাসানি চন্দ্র শেখর ১৩ ডিসেম্বর, ২০২৬ তারিখে মেঘালয়ে তার দুই দিনের সরকারি সফর শেষ করেছেন। তিনি রি-ভোই এবং পূর্ব খাসি পাহাড় জেলায় গ্রামীণ পরিকাঠামো, প্রধানমন্ত্রী আবাস যোজনা - গ্রামীণ (PMAY-G) ঘর, MGNREGA জল সংগ্রহের পুকুর এবং স্বাস্থ্য সুবিধাগুলি পরিদর্শন করেছেন। তিনি কেন্দ্রীয়ভাবে স্পনসর করা প্রকল্পগুলির তৃণমূল স্তরের বাস্তবায়ন পর্যালোচনা করার জন্য স্বনির্ভর গোষ্ঠীর সদস্য, ভিইসি (VEC) কর্মকর্তা এবং স্থানীয় সুবিধাভোগীদের সাথেও কথা বলেছেন।",
+    "points": [
+     "ডঃ পেম্মাসানি চন্দ্র শেখর ১৩ ডিসেম্বর, ২০২৬ তারিখে রি-ভোই জেলার মাওলিন মাওখান গ্রামে পরিদর্শন করেছেন।",
+     "PMAY-G-এর অধীনে আর্থিক সহায়তা প্রতি সুবিধাভোগী ১.৩০ লক্ষ টাকা।",
+     "এই সফরটি উত্তর-পূর্ব রাজ্যগুলির জন্য বিশেষ প্রচার উদ্যোগের অধীনে রি-ভোই এবং পূর্ব খাসি পাহাড়ের মতো জেলাগুলিকে কভার করে।",
+     "মাওকডক গ্রামের পরিদর্শনের মধ্যে ছিল ওয়াহ কটিয়েহ-তে MGNREGA জল সংগ্রহের পুকুর, যার খরচ প্রায় ২০.৭ লক্ষ টাকা।"
+    ],
+    "static_gk": "মেঘালয় বাংলাদেশের সাথে তার আন্তর্জাতিক সীমানা ভাগ করে এবং এর রাজধানী শিলং।",
+    "mcqs": [
+     {
+      "question": "মাওলিন মাওখান গ্রামটি কোন জেলায় অবস্থিত যেখানে ডঃ পেম্মাসানি চন্দ্র শেখর তার পর্যালোচনা পরিচালনা করেছেন?",
+      "options": [
+       "পূর্ব খাসি পাহাড়",
+       "রি-ভোই",
+       "পশ্চিম গারো পাহাড়",
+       "জয়ন্তিয়া পাহাড়"
+      ],
+      "explanation": "কেন্দ্রীয় প্রতিমন্ত্রী রি-ভোই জেলার উমসনিং সি অ্যান্ড আরডি ব্লকের অধীনে মাওলিন মাওখান গ্রামে গ্রামীণ প্রকল্পগুলি পরিদর্শন করেছেন।"
+     },
+     {
+      "question": "প্রধানমন্ত্রী আবাস যোজনা - গ্রামীণ (PMAY-G)-এর অধীনে প্রতি সুবিধাভোগীকে কী পরিমাণ আর্থিক সহায়তা প্রদান করা হয়?",
+      "options": [
+       "১.০০ লক্ষ টাকা",
+       "১.৫০ লক্ষ টাকা",
+       "১.৩০ লক্ষ টাকা",
+       "২.০০ লক্ষ টাকা"
+      ],
+      "explanation": "PMAY-G-এর অধীনে নির্মিত সম্পূর্ণ ঘরগুলি প্রতি সুবিধাভোগী ১.৩০ লক্ষ টাকা আর্থিক সহায়তা পেয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय राज्य मंत्री डॉ. Pemmasani Chandra Sekhar ने मेघालय की ग्रामीण योजनाओं की समीक्षा की",
+    "one_liner": "केंद्रीय राज्य मंत्री डॉ. Pemmasani Chandra Sekhar ने मेघालय में ग्रामीण विकास परियोजनाओं और प्रमुख योजनाओं की दो दिवसीय समीक्षा पूरी की।",
+    "summary": "संचार और ग्रामीण विकास राज्य मंत्री डॉ. Pemmasani Chandra Sekhar ने 13 दिसंबर 2026 को मेघालय की दो दिवसीय आधिकारिक यात्रा पूरी की। उन्होंने री-भोई और ईस्ट खासी हिल्स जिलों में ग्रामीण बुनियादी ढांचे, प्रधान मंत्री आवास योजना - ग्रामीण (Pradhan Mantri Awaas Yojana - Gramin) घरों, MGNREGA जल-संचयन तालाबों और स्वास्थ्य सुविधाओं का निरीक्षण किया। उन्होंने केंद्र प्रायोजित योजनाओं के जमीनी स्तर पर कार्यान्वयन की समीक्षा के लिए स्वयं सहायता समूह के सदस्यों, VEC पदाधिकारियों और स्थानीय लाभार्थियों से भी बातचीत की।",
+    "points": [
+     "डॉ. Pemmasani Chandra Sekhar ने 13 दिसंबर 2026 को री-भोई जिले के मौलेइन मौखान (Mawlein Mawkhan) गांव का दौरा किया।",
+     "PMAY-G वित्तीय सहायता प्रति लाभार्थी 1.30 लाख रुपये है।",
+     "इस दौरे में उत्तर पूर्वी राज्यों के लिए विशेष पहुंच पहल के तहत री-भोई और ईस्ट खासी हिल्स जैसे जिले शामिल हैं।",
+     "मावढोक (Mawkdok) गांव के निरीक्षण में वाह क्तिएह (Wah Ktieh) पर लगभग 20.7 लाख रुपये की लागत वाले MGNREGA जल-संचयन तालाब शामिल थे।"
+    ],
+    "static_gk": "मेघालय अपनी अंतरराष्ट्रीय सीमा बांग्लादेश के साथ साझा करता है और इसकी राजधानी शिलांग है।",
+    "mcqs": [
+     {
+      "question": "मौलेइन मौखान गांव किस जिले में स्थित है जहाँ डॉ. Pemmasani Chandra Sekhar ने अपनी समीक्षा की?",
+      "options": [
+       "ईस्ट खासी हिल्स",
+       "री-भोई",
+       "वेस्ट गारो हिल्स",
+       "जयंतिया हिल्स"
+      ],
+      "explanation": "केंद्रीय राज्य मंत्री ने री-भोई जिले के उम्सनिंग सीएंडआरडी ब्लॉक के तहत मौलेइन मौखान गांव में ग्रामीण परियोजनाओं का निरीक्षण किया।"
+     },
+     {
+      "question": "प्रधान मंत्री आवास योजना – ग्रामीण (PMAY-G) के तहत प्रति लाभार्थी कितनी वित्तीय सहायता प्रदान की जाती है?",
+      "options": [
+       "1.00 लाख रुपये",
+       "1.50 लाख रुपये",
+       "1.30 लाख रुपये",
+       "2.00 लाख रुपये"
+      ],
+      "explanation": "PMAY-G के तहत निर्मित पूर्ण घरों को प्रति लाभार्थी 1.30 लाख रुपये की वित्तीय सहायता मिली।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्रीय राज्यमंत्री डॉ. पेम्मासानी चंद्रशेखर यांनी मेघालयातील ग्रामीण योजनांचा आढावा घेतला",
+    "one_liner": "केंद्रीय राज्यमंत्री डॉ. पेम्मासानी चंद्रशेखर यांनी मेघालयातील ग्रामीण विकास प्रकल्प आणि प्रमुख योजनांचा दोन दिवसीय आढावा पूर्ण केला.",
+    "summary": "केंद्रीय दळणवळण आणि ग्रामीण विकास राज्यमंत्री डॉ. पेम्मासानी चंद्रशेखर यांनी 13 डिसेंबर 2026 रोजी मेघालयाचा दोन दिवसीय अधिकृत दौरा पूर्ण केला. त्यांनी री-भोई आणि पूर्व खासी हिल्स जिल्ह्यांमधील ग्रामीण पायाभूत सुविधा, प्रधानमंत्री आवास योजना - ग्रामीण (Pradhan Mantri Awaas Yojana - Gramin - PMAY-G) घरे, मनरेगा (MGNREGA) जलसंधारण तलाव आणि आरोग्य सुविधांची पाहणी केली. केंद्र पुरस्कृत योजनांच्या तळागाळातील अंमलबजावणीचा आढावा घेण्यासाठी त्यांनी स्वयंसाहाय्यता गटांचे सदस्य, व्हीईसी (VEC) पदाधिकारी आणि स्थानिक लाभार्थ्यांशी संवादही साधला.",
+    "points": [
+     "डॉ. पेम्मासानी चंद्रशेखर यांनी 13 डिसेंबर 2026 रोजी री-भोई जिल्ह्यातील मावलेन मावखान गावाला भेट दिली.",
+     "PMAY-G अंतर्गत प्रति लाभार्थी आर्थिक साहाय्य ₹1.30 लाख आहे.",
+     "ईशान्येकडील राज्यांसाठीच्या विशेष संपर्क उपक्रमांतर्गत या दौऱ्यात री-भोई आणि पूर्व खासी हिल्स यांसारख्या जिल्ह्यांचा समावेश आहे.",
+     "मावडोक गावातील पाहणीत वाह क्तीह येथील सुमारे ₹20.7 लाख खर्चाच्या MGNREGA जलसंधारण तलावांचा समावेश होता."
+    ],
+    "static_gk": "मेघालयची आंतरराष्ट्रीय सीमा बांगलादेशशी जोडलेली असून शिलाँग ही त्याची राजधानी आहे.",
+    "mcqs": [
+     {
+      "question": "डॉ. पेम्मासानी चंद्रशेखर यांनी ज्या मावलेन मावखान गावाला भेट देऊन पाहणी केली, ते गाव कोणत्या जिल्ह्यात आहे?",
+      "options": [
+       "पूर्व खासी हिल्स",
+       "री-भोई",
+       "पश्चिम गारो हिल्स",
+       "जयंतिया हिल्स"
+      ],
+      "explanation": "केंद्रीय राज्यमंत्र्यांनी री-भोई जिल्ह्यातील उमस्निंग सी अँड आरडी ब्लॉक अंतर्गत मावलेन मावखान गावातील ग्रामीण प्रकल्पांची पाहणी केली."
+     },
+     {
+      "question": "प्रधानमंत्री आवास योजना – ग्रामीण (PMAY-G) अंतर्गत प्रति लाभार्थी किती आर्थिक साहाय्य दिले जाते?",
+      "options": [
+       "₹1.00 लाख",
+       "₹1.50 लाख",
+       "₹1.30 लाख",
+       "₹2.00 लाख"
+      ],
+      "explanation": "PMAY-G अंतर्गत बांधण्यात आलेल्या पूर्ण घरांसाठी प्रति लाभार्थी ₹1.30 लाख आर्थिक साहाय्य देण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Rural Development",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Meghalaya",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Meghalaya: Shillong",
+    "bn": "মেঘালয়-এর রাজধানী: শিলং",
+    "hi": "मेघालय की राजधानी: शिलांग",
+    "mr": "मेघालय ची राजधानी: शिलाँग"
+   }
+  ]
+ },
+ {
+  "id": "ca443131f6e3",
+  "date": "2026-12-14",
+  "time": "2026-12-14T14:35+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Bank",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349212",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Current Status and Academic Outcomes of Eklavya Model Residential Schools",
+    "one_liner": "Eklavya Model Residential Schools provide quality residential education to Scheduled Tribe students in remote areas since 1997-98.",
+    "summary": "Introduced in 1997-98 and implemented by the Ministry of Tribal Affairs, Eklavya Model Residential Schools (EMRSs) provide quality education to Scheduled Tribe (ST) students in remote regions. As of December 11, 2026, a total of 728 EMRSs have been sanctioned across the country, with 539 functional and student enrolment exceeding 1.73 lakh. In 2025-26, EMRSs recorded high pass rates and notable competitive exam qualifications including JEE and NEET.",
+    "points": [
+     "EMRSs were introduced in 1997-98 by the Ministry of Tribal Affairs.",
+     "As of December 11, 2026, 728 EMRSs have been sanctioned, out of which 539 are functional.",
+     "Total student enrolment in EMRSs has crossed 1.73 lakh.",
+     "In 2025-26, Class X and XII pass rates were 96.15 percent and 91.26 percent respectively."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "When were Eklavya Model Residential Schools (EMRSs) initially introduced?",
+      "options": [
+       "1990-91",
+       "1997-98",
+       "2004-05",
+       "2014-15"
+      ],
+      "explanation": "Eklavya Model Residential Schools (EMRSs) were introduced in 1997-98 to provide quality education to Scheduled Tribe students."
+     },
+     {
+      "question": "How many total EMRSs were sanctioned across the country as of December 11, 2026?",
+      "options": [
+       "539",
+       "650",
+       "728",
+       "812"
+      ],
+      "explanation": "As on 11 December 2026, 728 EMRSs have been sanctioned across the country."
+     }
+    ]
+   },
+   "bn": {
+    "title": "একলব্য মডেল রেসিডেন্সিয়াল স্কুলের বর্তমান অবস্থা এবং একাডেমিক ফলাফল",
+    "one_liner": "একলব্য মডেল রেসিডেন্সিয়াল স্কুলগুলি ১৯৯৭-৯৮ সাল থেকে প্রত্যন্ত অঞ্চলে তফসিলি উপজাতি শিক্ষার্থীদের মানসম্পন্ন আবাসিক শিক্ষা প্রদান করছে।",
+    "summary": "১৯৯৭-৯৮ সালে চালু হওয়া এবং আদিবাসী বিষয়ক মন্ত্রক দ্বারা বাস্তবায়িত, একলব্য মডেল রেসিডেন্সিয়াল স্কুলগুলি (EMRSs) প্রত্যন্ত অঞ্চলে তফসিলি উপজাতি (ST) শিক্ষার্থীদের মানসম্পন্ন শিক্ষা প্রদান করে। ১১ ডিসেম্বর, ২০২৬ পর্যন্ত, সারা দেশে মোট ৭২৮টি EMRS অনুমোদিত হয়েছে, যার মধ্যে ৫৩৯টি কার্যকর এবং শিক্ষার্থীর সংখ্যা ১.৭৩ লক্ষ ছাড়িয়েছে। ২০২৫-২৬ সালে, EMRS-গুলি উচ্চ পাসের হার এবং JEE এবং NEET সহ উল্লেখযোগ্য প্রতিযোগিতামূলক পরীক্ষায় উত্তীর্ণ হওয়ার রেকর্ড করেছে।",
+    "points": [
+     "EMRS-গুলি ১৯৯৭-৯৮ সালে আদিবাসী বিষয়ক মন্ত্রক দ্বারা চালু করা হয়েছিল।",
+     "১১ ডিসেম্বর, ২০২৬ পর্যন্ত, ৭২৮টি EMRS অনুমোদিত হয়েছে, যার মধ্যে ৫৩৯টি কার্যকর।",
+     "EMRS-এ মোট শিক্ষার্থীর সংখ্যা ১.৭৩ লক্ষ ছাড়িয়েছে।",
+     "২০২৫-২৬ সালে, দশম এবং দ্বাদশ শ্রেণির পাসের হার ছিল যথাক্রমে ৯৬.১৫ শতাংশ এবং ৯১.২৬ শতাংশ।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "একলব্য মডেল রেসিডেন্সিয়াল স্কুলগুলি (EMRSs) প্রাথমিকভাবে কবে চালু হয়েছিল?",
+      "options": [
+       "১৯৯০-৯১",
+       "১৯৯৭-৯৮",
+       "২০০৪-০৫",
+       "২০১৪-১৫"
+      ],
+      "explanation": "তফসিলি উপজাতি শিক্ষার্থীদের মানসম্পন্ন শিক্ষা প্রদানের জন্য ১৯৯৭-৯৮ সালে একলব্য মডেল রেসিডেন্সিয়াল স্কুলগুলি (EMRSs) চালু করা হয়েছিল।"
+     },
+     {
+      "question": "১১ ডিসেম্বর, ২০২৬ পর্যন্ত সারা দেশে মোট কতগুলি EMRS অনুমোদিত হয়েছিল?",
+      "options": [
+       "৫৩৯",
+       "৬৫০",
+       "৭২৮",
+       "৮১২"
+      ],
+      "explanation": "১১ ডিসেম্বর, ২০২৬ পর্যন্ত সারা দেশে ৭২৮টি EMRS অনুমোদিত হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "एकलव्य मॉडल आवासीय विद्यालयों की वर्तमान स्थिति और शैक्षणिक परिणाम",
+    "one_liner": "एकलव्य मॉडल आवासीय विद्यालयों (Eklavya Model Residential Schools) ने 1997-98 से दूरदराज के क्षेत्रों में अनुसूचित जनजाति के छात्रों को गुणवत्तापूर्ण आवासीय शिक्षा प्रदान की है।",
+    "summary": "1997-98 में शुरू किए गए और जनजातीय कार्य मंत्रालय (Ministry of Tribal Affairs) द्वारा कार्यान्वित एकलव्य मॉडल आवासीय विद्यालय (EMRSs) दूरदराज के क्षेत्रों में अनुसूचित जनजाति (ST) के छात्रों को गुणवत्तापूर्ण शिक्षा प्रदान करते हैं। 11 दिसंबर 2026 तक, देश भर में कुल 728 EMRS स्वीकृत किए गए हैं, जिनमें से 539 कार्यात्मक हैं और छात्र नामांकन 1.73 लाख से अधिक है। 2025-26 में, EMRS ने उच्च उत्तीर्ण दर और JEE तथा NEET सहित उल्लेखनीय प्रतियोगी परीक्षा योग्यताएं दर्ज कीं।",
+    "points": [
+     "EMRS की शुरुआत 1997-98 में जनजातीय कार्य मंत्रालय द्वारा की गई थी।",
+     "11 दिसंबर 2026 तक, 728 EMRS स्वीकृत किए गए हैं, जिनमें से 539 कार्यात्मक हैं।",
+     "EMRS में कुल छात्र नामांकन 1.73 लाख को पार कर गया है।",
+     "2025-26 में, कक्षा X और XII की उत्तीर्ण दर क्रमशः 96.15 प्रतिशत और 91.26 प्रतिशत थी।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "एकलव्य मॉडल आवासीय विद्यालय (EMRSs) की शुरुआत सबसे पहले कब की गई थी?",
+      "options": [
+       "1990-91",
+       "1997-98",
+       "2004-05",
+       "2014-15"
+      ],
+      "explanation": "अनुसूचित जनजाति के छात्रों को गुणवत्तापूर्ण शिक्षा प्रदान करने के लिए 1997-98 में एकलव्य मॉडल आवासीय विद्यालयों (EMRSs) की शुरुआत की गई थी।"
+     },
+     {
+      "question": "11 दिसंबर 2026 तक देश भर में कुल कितने EMRS स्वीकृत किए गए थे?",
+      "options": [
+       "539",
+       "650",
+       "728",
+       "812"
+      ],
+      "explanation": "11 दिसंबर 2026 तक, देश भर में 728 EMRS स्वीकृत किए गए हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एकलव्य मॉडेल निवासी शाळांची सद्यस्थिती आणि शैक्षणिक प्रगती",
+    "one_liner": "एकलव्य मॉडेल निवासी शाळा 1997-98 पासून दुर्गम भागातील अनुसूचित जमातीच्या विद्यार्थ्यांना दर्जेदार निवासी शिक्षण देत आहेत.",
+    "summary": "1997-98 मध्ये सुरू करण्यात आलेल्या आणि आदिवासी कामकाज मंत्रालयाद्वारे (Ministry of Tribal Affairs) राबविल्या जाणाऱ्या एकलव्य मॉडेल निवासी शाळा (Eklavya Model Residential Schools - EMRS) दुर्गम भागातील अनुसूचित जमातींच्या (ST) विद्यार्थ्यांना दर्जेदार शिक्षण देतात. 11 डिसेंबर 2026 पर्यंत देशभरात एकूण 728 EMRS मंजूर करण्यात आल्या असून, त्यापैकी 539 कार्यरत आहेत आणि विद्यार्थ्यांची पटसंख्या 1.73 लाखांच्या पुढे गेली आहे. 2025-26 मध्ये EMRS ने उच्च उत्तीर्ण टक्केवारी आणि JEE तसेच NEET सह स्पर्धा परीक्षांमध्ये उल्लेखनीय यश नोंदवले आहे.",
+    "points": [
+     "EMRS ची सुरुवात 1997-98 मध्ये आदिवासी कामकाज मंत्रालयाने केली होती.",
+     "11 डिसेंबर 2026 पर्यंत 728 EMRS मंजूर करण्यात आल्या असून त्यापैकी 539 कार्यरत आहेत.",
+     "EMRS मधील एकूण विद्यार्थ्यांची पटसंख्या 1.73 लाखांच्या पुढे गेली आहे.",
+     "2025-26 मध्ये इयत्ता 10 वी आणि 12 वीचा निकाल अनुक्रमे 96.15 टक्के आणि 91.26 टक्के लागला."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "एकलव्य मॉडेल निवासी शाळांची (EMRS) सुरुवात कधी झाली होती?",
+      "options": [
+       "1990-91",
+       "1997-98",
+       "2004-05",
+       "2014-15"
+      ],
+      "explanation": "अनुसूचित जमातीच्या विद्यार्थ्यांना दर्जेदार शिक्षण देण्यासाठी 1997-98 मध्ये एकलव्य मॉडेल निवासी शाळा (EMRS) सुरू करण्यात आल्या होत्या."
+     },
+     {
+      "question": "11 डिसेंबर 2026 पर्यंत देशभरात एकूण किती EMRS मंजूर करण्यात आल्या होत्या?",
+      "options": [
+       "539",
+       "650",
+       "728",
+       "812"
+      ],
+      "explanation": "11 डिसेंबर 2026 पर्यंत देशभरात 728 EMRS मंजूर करण्यात आल्या आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Tribal Affairs",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "80213b8a964e",
+  "date": "2026-12-14",
+  "time": "2026-12-14T14:35+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349238",
+  "answers": [
+   3,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "All India Wholesale Price Index Inflation Moderates in November 2026",
+    "one_liner": "All India Wholesale Price Index inflation moderated to 11.92 per cent on a year-on-year basis in November 2026.",
+    "summary": "According to the Ministry of Commerce & Industry, All India Wholesale Price Index (WPI) inflation moderated from 12.29 per cent in October 2026 to 11.92 per cent on a year-on-year basis in November 2026. The index for All Commodities for November 2026 stands at 113.6, compared to 113.3 in October 2026. Year-on-year inflation rates for Primary Articles, Fuel and Power, and Manufactured Products stood at 9.35 per cent, 31.22 per cent, and 9.05 per cent respectively.",
+    "points": [
+     "WPI inflation moderated to 11.92 per cent YoY in November 2026.",
+     "The All Commodities index for November 2026 stands at 113.6.",
+     "Base year for the current WPI series is 2022-23.",
+     "Fuel and Power YoY inflation rate was recorded at 31.22 per cent in November 2026."
+    ],
+    "static_gk": "The Wholesale Price Index (WPI) in India is published by the Office of Economic Adviser, Ministry of Commerce and Industry.",
+    "mcqs": [
+     {
+      "question": "What is the base year for the current Wholesale Price Index (WPI) series mentioned in the release?",
+      "options": [
+       "2011-12",
+       "2017-18",
+       "2020-21",
+       "2022-23"
+      ],
+      "explanation": "The Provisional Estimates of Wholesale Price Index are based on the base year 2022-23."
+     },
+     {
+      "question": "What was the All India Wholesale Price Index inflation rate in November 2026?",
+      "options": [
+       "9.05 per cent",
+       "11.39 per cent",
+       "11.92 per cent",
+       "12.29 per cent"
+      ],
+      "explanation": "All India Wholesale Price Index (WPI) inflation moderated to 11.92 per cent on a year-on-year basis in November 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নভেম্বর ২০২৬-এ সর্বভারতীয় পাইকারি মূল্য সূচক মুদ্রাস্ফীতি হ্রাস পেয়েছে",
+    "one_liner": "নভেম্বর ২০২৬-এ সর্বভারতীয় পাইকারি মূল্য সূচক মুদ্রাস্ফীতি বার্ষিক ভিত্তিতে ১১.৯২ শতাংশে নেমে এসেছে।",
+    "summary": "বাণিজ্য ও শিল্প মন্ত্রকের মতে, সর্বভারতীয় পাইকারি মূল্য সূচক (WPI) মুদ্রাস্ফীতি অক্টোবর ২০২৬-এর ১২.২৯ শতাংশ থেকে নভেম্বর ২০২৬-এ বার্ষিক ভিত্তিতে ১১.৯২ শতাংশে নেমে এসেছে। নভেম্বর ২০২৬-এর জন্য সমস্ত পণ্যের সূচক ১১৩.৬-এ দাঁড়িয়েছে, যা অক্টোবর ২০২৬-এ ছিল ১১৩.৩। প্রাথমিক পণ্য, জ্বালানি ও বিদ্যুৎ এবং উৎপাদিত পণ্যের জন্য বার্ষিক মুদ্রাস্ফীতির হার ছিল যথাক্রমে ৯.৩৫ শতাংশ, ৩১.২২ শতাংশ এবং ৯.০৫ শতাংশ।",
+    "points": [
+     "নভেম্বর ২০২৬-এ WPI মুদ্রাস্ফীতি বার্ষিক ভিত্তিতে ১১.৯২ শতাংশে নেমে এসেছে।",
+     "নভেম্বর ২০২৬-এর জন্য সমস্ত পণ্যের সূচক ১১৩.৬-এ দাঁড়িয়েছে।",
+     "বর্তমান WPI সিরিজের ভিত্তি বছর হলো ২০২২-২৩।",
+     "নভেম্বর ২০২৬-এ জ্বালানি ও বিদ্যুতের বার্ষিক মুদ্রাস্ফীতির হার ৩১.২২ শতাংশ রেকর্ড করা হয়েছে।"
+    ],
+    "static_gk": "ভারতে পাইকারি মূল্য সূচক (WPI) বাণিজ্য ও শিল্প মন্ত্রকের অর্থনৈতিক উপদেষ্টার কার্যালয় দ্বারা প্রকাশিত হয়।",
+    "mcqs": [
+     {
+      "question": "এই রিলিজে উল্লিখিত বর্তমান পাইকারি মূল্য সূচক (WPI) সিরিজের ভিত্তি বছর কোনটি?",
+      "options": [
+       "২০১১-১২",
+       "২০১৭-১৮",
+       "২০২০-২১",
+       "২০২২-২৩"
+      ],
+      "explanation": "পাইকারি মূল্য সূচকের অস্থায়ী অনুমান ২০২২-২৩ ভিত্তি বছরের উপর ভিত্তি করে তৈরি।"
+     },
+     {
+      "question": "নভেম্বর ২০২৬-এ সর্বভারতীয় পাইকারি মূল্য সূচক মুদ্রাস্ফীতির হার কত ছিল?",
+      "options": [
+       "৯.০৫ শতাংশ",
+       "১১.৩৯ শতাংশ",
+       "১১.৯২ শতাংশ",
+       "১২.২৯ শতাংশ"
+      ],
+      "explanation": "নভেম্বর ২০২৬-এ সর্বভারতীয় পাইকারি মূল্য সূচক (WPI) মুদ্রাস্ফীতি বার্ষিক ভিত্তিতে ১১.৯২ শতাংশে নেমে এসেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "नवंबर 2026 में अखिल भारतीय थोक मूल्य सूचकांक मुद्रास्फीति नरम हुई",
+    "one_liner": "नवंबर 2026 में साल-दर-साल आधार पर अखिल भारतीय थोक मूल्य सूचकांक मुद्रास्फीति नरम होकर 11.92 प्रतिशत हो गई।",
+    "summary": "वाणिज्य और उद्योग मंत्रालय के अनुसार, अखिल भारतीय थोक मूल्य सूचकांक (WPI) मुद्रास्फीति अक्टूबर 2026 के 12.29 प्रतिशत से नरम होकर नवंबर 2026 में साल-दर-साल आधार पर 11.92 प्रतिशत हो गई। नवंबर 2026 के लिए सभी वस्तुओं का सूचकांक 113.6 है, जबकि अक्टूबर 2026 में यह 113.3 था। प्राथमिक वस्तुओं, ईंधन और बिजली, तथा विनिर्मित उत्पादों के लिए साल-दर-साल मुद्रास्फीति दर क्रमशः 9.35 प्रतिशत, 31.22 प्रतिशत और 9.05 प्रतिशत दर्ज की गई।",
+    "points": [
+     "नवंबर 2026 में WPI मुद्रास्फीति साल-दर-साल नरम होकर 11.92 प्रतिशत हो गई।",
+     "नवंबर 2026 के लिए सभी वस्तु सूचकांक 113.6 पर है।",
+     "वर्तमान WPI श्रृंखला का आधार वर्ष 2022-23 है।",
+     "नवंबर 2026 में ईंधन और बिजली की साल-दर-साल मुद्रास्फीति दर 31.22 प्रतिशत दर्ज की गई।"
+    ],
+    "static_gk": "भारत में थोक मूल्य सूचकांक (WPI) आर्थिक सलाहकार कार्यालय, वाणिज्य और उद्योग मंत्रालय द्वारा प्रकाशित किया जाता है।",
+    "mcqs": [
+     {
+      "question": "विज्ञप्ति में उल्लिखित वर्तमान थोक मूल्य सूचकांक (WPI) श्रृंखला के लिए आधार वर्ष क्या है?",
+      "options": [
+       "2011-12",
+       "2017-18",
+       "2020-21",
+       "2022-23"
+      ],
+      "explanation": "थोक मूल्य सूचकांक के अनंतिम अनुमान आधार वर्ष 2022-23 पर आधारित हैं।"
+     },
+     {
+      "question": "नवंबर 2026 में अखिल भारतीय थोक मूल्य सूचकांक मुद्रास्फीति दर क्या थी?",
+      "options": [
+       "9.05 प्रतिशत",
+       "11.39 प्रतिशत",
+       "11.92 प्रतिशत",
+       "12.29 प्रतिशत"
+      ],
+      "explanation": "नवंबर 2026 में साल-दर-साल आधार पर अखिल भारतीय थोक मूल्य सूचकांक (WPI) मुद्रास्फीति नरम होकर 11.92 प्रतिशत हो गई।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नोव्हेंबर 2026 मध्ये अखिल भारतीय घाऊक किंमत निर्देशांकातील महागाईत घट",
+    "one_liner": "नोव्हेंबर 2026 मध्ये वार्षिक आधारावर अखिल भारतीय घाऊक किंमत निर्देशांकातील महागाई 11.92 टक्क्यांवर घसरली.",
+    "summary": "वाणिज्य आणि उद्योग मंत्रालयाच्या (Ministry of Commerce & Industry) माहितीनुसार, अखिल भारतीय घाऊक किंमत निर्देशांक (Wholesale Price Index - WPI) आधारित महागाई ऑक्टोबर 2026 मधील 12.29 टक्क्यांवरून वार्षिक आधारावर नोव्हेंबर 2026 मध्ये 11.92 टक्क्यांपर्यंत घसरली. नोव्हेंबर 2026 साठी सर्व वस्तूंचा निर्देशांक 113.6 वर पोहोचला, जो ऑक्टोबर 2026 मध्ये 113.3 होता. प्राथमिक वस्तू, इंधन आणि वीज तसेच उत्पादित वस्तूंचा वार्षिक महागाई दर अनुक्रमे 9.35 टक्के, 31.22 टक्के आणि 9.05 टक्के राहिला.",
+    "points": [
+     "नोव्हेंबर 2026 मध्ये WPI महागाई वार्षिक आधारावर घसरून 11.92 टक्क्यांवर आली.",
+     "नोव्हेंबर 2026 साठी सर्व वस्तूंचा निर्देशांक 113.6 आहे.",
+     "सध्याच्या WPI मालिकेसाठी आधारभूत वर्ष 2022-23 आहे.",
+     "नोव्हेंबर 2026 मध्ये इंधन आणि विजेचा वार्षिक महागाई दर 31.22 टक्के नोंदवला गेला."
+    ],
+    "static_gk": "भारतातील घाऊक किंमत निर्देशांक (WPI) वाणिज्य आणि उद्योग मंत्रालयाच्या आर्थिक सल्लागार कार्यालयाद्वारे प्रसिद्ध केला जातो.",
+    "mcqs": [
+     {
+      "question": "निवेदनात नमूद केलेल्या सध्याच्या घाऊक किंमत निर्देशांक (WPI) मालिकेचे आधारभूत वर्ष कोणते आहे?",
+      "options": [
+       "2011-12",
+       "2017-18",
+       "2020-21",
+       "2022-23"
+      ],
+      "explanation": "घाऊक किंमत निर्देशांकाचे तात्पुरते अंदाज आधारभूत वर्ष 2022-23 वर आधारित आहेत."
+     },
+     {
+      "question": "नोव्हेंबर 2026 मध्ये अखिल भारतीय घाऊक किंमत निर्देशांक महागाई दर किती होता?",
+      "options": [
+       "9.05 टक्के",
+       "11.39 टक्के",
+       "11.92 टक्के",
+       "12.29 टक्के"
+      ],
+      "explanation": "अखिल भारतीय घाऊक किंमत निर्देशांक (WPI) आधारित महागाई नोव्हेंबर 2026 मध्ये वार्षिक आधारावर 11.92 टक्क्यांवर घसरली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Commerce and Industry",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "01ff0492514f",
+  "date": "2026-12-14",
+  "time": "2026-12-14T14:35+05:30",
+  "region": "gujarat",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349241",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Workshop-cum-Registration Drive under Jiyo Parsi Scheme Held in Ahmedabad",
+    "one_liner": "The Ministry of Minority Affairs organized a workshop and registration drive under the Jiyo Parsi Scheme in Ahmedabad.",
+    "summary": "The Ministry of Minority Affairs, in collaboration with the Gujarat state government, organized a workshop-cum-registration drive under the Jiyo Parsi Scheme in Ahmedabad on December 12, 2026. The event aimed to create awareness, facilitate portal registration, and help eligible Parsi couples access scheme benefits under revised guidelines introduced in October. The scheme provides assistance including timely marriage and childbirth incentives, infertility treatment, child care, and elderly care.",
+    "points": [
+     "The workshop-cum-registration drive was held in Ahmedabad on December 12, 2026.",
+     "The event was organized by the Ministry of Minority Affairs in collaboration with the Government of Gujarat.",
+     "Revised guidelines for the Jiyo Parsi Scheme were introduced in October.",
+     "Shri M. Ramachandrudu is the Joint Secretary in the Ministry of Minority Affairs."
+    ],
+    "static_gk": "Ahmedabad is the largest city in the Indian state of Gujarat and is situated on the banks of the Sabarmati River.",
+    "mcqs": [
+     {
+      "question": "In which city was the workshop-cum-registration drive under the Jiyo Parsi Scheme held on December 12, 2026?",
+      "options": [
+       "Surat",
+       "Ahmedabad",
+       "Vadodara",
+       "Gandhinagar"
+      ],
+      "explanation": "The Ministry of Minority Affairs organized the workshop-cum-registration drive under the Jiyo Parsi Scheme in Ahmedabad."
+     },
+     {
+      "question": "When were the revised guidelines for the Jiyo Parsi Scheme introduced prior to this workshop?",
+      "options": [
+       "August",
+       "September",
+       "October",
+       "November"
+      ],
+      "explanation": "The Ministry introduced the revised guidelines for the Jiyo Parsi Scheme in October."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আহমেদাবাদে জিও পার্সি প্রকল্পের অধীনে কর্মশালা-সহ-নিবন্ধন ড্রাইভ অনুষ্ঠিত হয়েছে",
+    "one_liner": "সংখ্যালঘু বিষয়ক মন্ত্রক আহমেদাবাদে জিও পার্সি প্রকল্পের অধীনে একটি কর্মশালা এবং নিবন্ধন ড্রাইভের আয়োজন করেছে।",
+    "summary": "সংখ্যালঘু বিষয়ক মন্ত্রক, গুজরাট রাজ্য সরকারের সহযোগিতায়, ১২ ডিসেম্বর, ২০২৬ তারিখে আহমেদাবাদে জিও পার্সি প্রকল্পের অধীনে একটি কর্মশালা-সহ-নিবন্ধন ড্রাইভের আয়োজন করেছে। এই ইভেন্টের লক্ষ্য ছিল সচেতনতা তৈরি করা, পোর্টাল নিবন্ধনের সুবিধা দেওয়া এবং যোগ্য পার্সি দম্পতিদের অক্টোবরে প্রবর্তিত সংশোধিত নির্দেশিকাগুলির অধীনে প্রকল্পের সুবিধা পেতে সহায়তা করা। এই প্রকল্পটি সময়মতো বিবাহ এবং সন্তান জন্মের প্রণোদনা, বন্ধ্যাত্বের চিকিৎসা, শিশু যত্ন এবং বয়স্কদের যত্ন সহ সহায়তা প্রদান করে।",
+    "points": [
+     "কর্মশালা-সহ-নিবন্ধন ড্রাইভটি ১২ ডিসেম্বর, ২০২৬ তারিখে আহমেদাবাদে অনুষ্ঠিত হয়েছিল।",
+     "এই ইভেন্টটি গুজরাট সরকারের সহযোগিতায় সংখ্যালঘু বিষয়ক মন্ত্রক দ্বারা আয়োজিত হয়েছিল।",
+     "জিও পার্সি প্রকল্পের জন্য সংশোধিত নির্দেশিকা অক্টোবরে প্রবর্তিত হয়েছিল।",
+     "শ্রী এম. রামচন্দ্রুদু সংখ্যালঘু বিষয়ক মন্ত্রকের যুগ্ম সচিব।"
+    ],
+    "static_gk": "আহমেদাবাদ ভারতের গুজরাট রাজ্যের বৃহত্তম শহর এবং সবরমতী নদীর তীরে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "১২ ডিসেম্বর, ২০২৬ তারিখে জিও পার্সি প্রকল্পের অধীনে কর্মশালা-সহ-নিবন্ধন ড্রাইভটি কোন শহরে অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "সুরাট",
+       "আহমেদাবাদ",
+       "ভাদোদরা",
+       "গান্ধীনগর"
+      ],
+      "explanation": "সংখ্যালঘু বিষয়ক মন্ত্রক আহমেদাবাদে জিও পার্সি প্রকল্পের অধীনে কর্মশালা-সহ-নিবন্ধন ড্রাইভের আয়োজন করেছিল।"
+     },
+     {
+      "question": "এই কর্মশালার আগে জিও পার্সি প্রকল্পের জন্য সংশোধিত নির্দেশিকা কবে প্রবর্তিত হয়েছিল?",
+      "options": [
+       "আগস্ট",
+       "সেপ্টেম্বর",
+       "অক্টোবর",
+       "নভেম্বর"
+      ],
+      "explanation": "মন্ত্রক অক্টোবরে জিও পার্সি প্রকল্পের জন্য সংশোধিত নির্দেশিকা প্রবর্তন করেছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अहमदाबाद में जियो पारसी योजना के तहत कार्यशाला सह पंजीकरण अभियान आयोजित किया गया",
+    "one_liner": "अल्पसंख्यक कार्य मंत्रालय ने अहमदाबाद में जियो पारसी योजना के तहत एक कार्यशाला और पंजीकरण अभियान आयोजित किया।",
+    "summary": "अल्पसंख्यक कार्य मंत्रालय ने गुजरात राज्य सरकार के सहयोग से 12 दिसंबर 2026 को अहमदाबाद में जियो पारसी योजना के तहत एक कार्यशाला सह पंजीकरण अभियान आयोजित किया। इस कार्यक्रम का उद्देश्य जागरूकता पैदा करना, पोर्टल पंजीकरण की सुविधा देना और पात्र पारसी जोड़ों को अक्टूबर में शुरू किए गए संशोधित दिशानिर्देशों के तहत योजना का लाभ प्राप्त करने में मदद करना था। यह योजना समय पर विवाह और प्रसव प्रोत्साहन, बांझपन उपचार, बाल देखभाल और बुजुर्ग देखभाल सहित सहायता प्रदान करती है।",
+    "points": [
+     "कार्यशाला सह पंजीकरण अभियान 12 दिसंबर 2026 को अहमदाबाद में आयोजित किया गया था।",
+     "यह कार्यक्रम गुजरात सरकार के सहयोग से अल्पसंख्यक कार्य मंत्रालय द्वारा आयोजित किया गया था।",
+     "जियो पारसी योजना के लिए संशोधित दिशानिर्देश अक्टूबर में शुरू किए गए थे।",
+     "श्री एम. रामचंद्रुडु अल्पसंख्यक कार्य मंत्रालय में संयुक्त सचिव हैं।"
+    ],
+    "static_gk": "अहमदाबाद भारतीय राज्य गुजरात का सबसे बड़ा शहर है और साबरमती नदी के तट पर स्थित है।",
+    "mcqs": [
+     {
+      "question": "12 दिसंबर 2026 को जियो पारसी योजना के तहत कार्यशाला सह पंजीकरण अभियान किस शहर में आयोजित किया गया था?",
+      "options": [
+       "सूरत",
+       "अहमदाबाद",
+       "वडोदरा",
+       "गांधीनगर"
+      ],
+      "explanation": "अल्पसंख्यक कार्य मंत्रालय ने अहमदाबाद में जियो पारसी योजना के तहत कार्यशाला सह पंजीकरण अभियान आयोजित किया।"
+     },
+     {
+      "question": "इस कार्यशाला से पहले जियो पारसी योजना के संशोधित दिशानिर्देश कब शुरू किए गए थे?",
+      "options": [
+       "अगस्त",
+       "सितंबर",
+       "अक्टूबर",
+       "नवंबर"
+      ],
+      "explanation": "मंत्रालय ने अक्टूबर में जियो पारसी योजना के लिए संशोधित दिशानिर्देश पेश किए।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "अहमदाबादमध्ये 'जिओ पारसी' योजनेअंतर्गत कार्यशाळा व नोंदणी मोहीम संपन्न",
+    "one_liner": "अल्पसंख्याक कामकाज मंत्रालयाने अहमदाबादमध्ये जिओ पारसी योजनेअंतर्गत कार्यशाळा आणि नोंदणी मोहिमेचे आयोजन केले.",
+    "summary": "अल्पसंख्याक कामकाज मंत्रालयाने (Ministry of Minority Affairs) गुजरात राज्य सरकारच्या सहकार्याने 12 डिसेंबर 2026 रोजी अहमदाबाद येथे 'जिओ पारसी योजने'अंतर्गत (Jiyo Parsi Scheme) कार्यशाळा व नोंदणी मोहिमेचे आयोजन केले. ऑक्टोबरमध्ये जारी केलेल्या सुधारित मार्गदर्शक तत्त्वांतर्गत जनजागृती निर्माण करणे, पोर्टल नोंदणी सुलभ करणे आणि पात्र पारसी जोडप्यांना योजनेचे लाभ मिळवून देणे हा या कार्यक्रमाचा मुख्य उद्देश होता. या योजनेअंतर्गत वेळेवर विवाह आणि मूल होण्यासाठी प्रोत्साहन, वंध्यत्व उपचार, बालसंगोपन आणि वृद्धांची काळजी यासाठी साहाय्य दिले जाते.",
+    "points": [
+     "कार्यशाळा व नोंदणी मोहीम 12 डिसेंबर 2026 रोजी अहमदाबादमध्ये पार पडली.",
+     "या कार्यक्रमाचे आयोजन अल्पसंख्याक कामकाज मंत्रालयाने गुजरात सरकारच्या सहकार्याने केले होते.",
+     "जिओ पारसी योजनेची सुधारित मार्गदर्शक तत्त्वे ऑक्टोबरमध्ये लागू करण्यात आली होती.",
+     "श्री एम. रामचंद्रुडू हे अल्पसंख्याक कामकाज मंत्रालयातील सहसचिव आहेत."
+    ],
+    "static_gk": "अहमदाबाद हे भारतातील गुजरात राज्यातील सर्वात मोठे शहर असून ते साबरमती नदीच्या काठावर वसलेले आहे.",
+    "mcqs": [
+     {
+      "question": "12 डिसेंबर 2026 रोजी जिओ पारसी योजनेअंतर्गत कार्यशाळा व नोंदणी मोहीम कोणत्या शहरात आयोजित करण्यात आली होती?",
+      "options": [
+       "सुरत",
+       "अहमदाबाद",
+       "वडोदरा",
+       "गांधीनगर"
+      ],
+      "explanation": "अल्पसंख्याक कामकाज मंत्रालयाने अहमदाबाद येथे जिओ पारसी योजनेअंतर्गत कार्यशाळा व नोंदणी मोहिमेचे आयोजन केले होते."
+     },
+     {
+      "question": "या कार्यशाळेपूर्वी जिओ पारसी योजनेसाठी सुधारित मार्गदर्शक तत्त्वे कधी लागू करण्यात आली होती?",
+      "options": [
+       "ऑगस्ट",
+       "सप्टेंबर",
+       "ऑक्टोबर",
+       "नोव्हेंबर"
+      ],
+      "explanation": "मंत्रालयाने ऑक्टोबरमध्ये जिओ पारसी योजनेसाठी सुधारित मार्गदर्शक तत्त्वे लागू केली होती."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Minority Affairs",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Gujarat",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Minority Affairs: New Delhi",
+    "bn": "সংখ্যালঘু বিষয়ক মন্ত্রক-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "सहकारी एवं अल्पसंख्यक मामलों से संबंधित मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+    "mr": "अल्पसंख्याक व्यवहार मंत्रालय (भारत) चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Ministry of Minority Affairs was established in 2006",
+    "bn": "সংখ্যালঘু বিষয়ক মন্ত্রক প্রতিষ্ঠিত হয় 2006 সালে",
+    "hi": "सहकारी एवं अल्पसंख्यक मामलों से संबंधित मंत्रालय, भारत सरकार की स्थापना: 2006",
+    "mr": "अल्पसंख्याक व्यवहार मंत्रालय (भारत) ची स्थापना: 2006"
+   },
+   {
+    "en": "Capital of Gujarat: Gandhinagar",
+    "bn": "গুজরাত-এর রাজধানী: গান্ধীনগর",
+    "hi": "गुजरात की राजधानी: गाँधीनगर",
+    "mr": "गुजरात ची राजधानी: गांधीनगर"
+   }
+  ]
+ },
+ {
+  "id": "49d0bdd94bde",
+  "date": "2026-12-14",
+  "time": "2026-12-14T14:35+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349309",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "NSIC Reports 54% Growth in Raw Material Supplies",
+    "one_liner": "NSIC raw material supply to MSMEs grew by 54% over five years under IMSS.",
+    "summary": "The National Small Industries Corporation Limited (NSIC), a CPSE under the Ministry of MSME, recorded a 54% rise in raw material supplies under its Input Material Support Scheme over five years. The supply value increased from ₹2,149 crore in FY 2021-22 to ₹3,309 crore in FY 2025-26. By bulk procurement from major producers like SAIL and NALCO, NSIC secures volume discounts to pass on cost benefits to MSMEs.",
+    "points": [
+     "Raw material supply value rose from ₹2,149 crore (FY 2021-22) to ₹3,309 crore (FY 2025-26).",
+     "Achieved a 54% increase in input supplies over the five-year period.",
+     "Procures materials in bulk from producers including NALCO, SAIL, RINL, and CCI.",
+     "MSME Global Mart portal hosts over 2 lakh registered members and 1 lakh products."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What was the total value of raw materials supplied to MSMEs by NSIC in FY 2025-26 under the Input Material Support Scheme?",
+      "options": [
+       "₹2,149 crore",
+       "₹2,850 crore",
+       "₹3,309 crore",
+       "₹4,120 crore"
+      ],
+      "explanation": "The value of supplies under the Input Material Support Scheme reached ₹3,309 crore in FY 2025-26, up from ₹2,149 crore in FY 2021-22."
+     },
+     {
+      "question": "Which scheme of NSIC facilitates the procurement of essential raw materials for MSMEs at competitive bulk rates?",
+      "options": [
+       "Input Material Support Scheme",
+       "Raw Material Assistance Programme",
+       "Bulk Procurement Facility",
+       "MSME Material Aggregation Mission"
+      ],
+      "explanation": "The Input Material Support Scheme (IMSS) run by NSIC aggregates demand and coordinates bulk procurement of essential raw materials for MSMEs."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কাঁচামাল সরবরাহে ৫৪% বৃদ্ধির কথা জানাল NSIC",
+    "one_liner": "IMSS-এর অধীনে পাঁচ বছরে MSME-গুলিকে NSIC-র কাঁচামাল সরবরাহ ৫৪% বৃদ্ধি পেয়েছে।",
+    "summary": "MSME মন্ত্রকের অধীনস্থ একটি CPSE, ন্যাশনাল স্মল ইন্ডাস্ট্রিজ কর্পোরেশন লিমিটেড (NSIC), তাদের ইনপুট মেটেরিয়াল সাপোর্ট স্কিম (Input Material Support Scheme - IMSS)-এর অধীনে পাঁচ বছরে কাঁচামাল সরবরাহে ৫৪% বৃদ্ধি নথিভুক্ত করেছে। সরবরাহের মূল্য ২০২১-২২ অর্থবর্ষের ₹২,১৪৯ কোটি থেকে বৃদ্ধি পেয়ে ২০২৫-২৬ অর্থবর্ষে ₹৩,৩০৯ কোটি হয়েছে। SAIL এবং NALCO-র মতো প্রধান উৎপাদকদের কাছ থেকে পাইকারি সংগ্রহের মাধ্যমে NSIC ভলিউম ডিসকাউন্ট নিশ্চিত করে এবং MSME-গুলিকে সাশ্রয়ী মূল্যের সুবিধা পৌঁছে দেয়।",
+    "points": [
+     "কাঁচামাল সরবরাহের মূল্য ₹২,১৪৯ কোটি (২০২১-২২ অর্থবর্ষ) থেকে বেড়ে ₹৩,৩০৯ কোটি (২০২৫-২৬ অর্থবর্ষ) হয়েছে।",
+     "পাঁচ বছরের সময়কালে ইনপুট সরবরাহে ৫৪% বৃদ্ধি অর্জিত হয়েছে।",
+     "NALCO, SAIL, RINL এবং CCI সহ বিভিন্ন উৎপাদকদের কাছ থেকে পাইকারি সামগ্রী সংগ্রহ করা হয়।",
+     "MSME গ্লোবাল মার্ট পোর্টালে ২ লক্ষেরও বেশি নিবন্ধিত সদস্য এবং ১ লক্ষ পণ্য রয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ইনপুট মেটেরিয়াল সাপোর্ট স্কিমের অধীনে ২০২৫-২৬ অর্থবর্ষে NSIC দ্বারা MSME-গুলিকে সরবরাহ করা কাঁচামালের মোট মূল্য কত ছিল?",
+      "options": [
+       "₹২,১৪৯ কোটি",
+       "₹২,৮৫০ কোটি",
+       "₹৩,৩০৯ কোটি",
+       "₹৪,১২০ কোটি"
+      ],
+      "explanation": "ইনপুট মেটেরিয়াল সাপোর্ট স্কিমের অধীনে সরবরাহের মূল্য ২০২১-২২ অর্থবর্ষের ₹২,১৪৯ কোটি থেকে বেড়ে ২০২৫-২৬ অর্থবর্ষে ₹৩,৩০৯ কোটি হয়েছে।"
+     },
+     {
+      "question": "NSIC-র কোন স্কিমটি প্রতিযোগিতামূলক পাইকারি মূল্যে MSME-গুলির জন্য প্রয়োজনীয় কাঁচামাল সংগ্রহের সুবিধা প্রদান করে?",
+      "options": [
+       "ইনপুট মেটেরিয়াল সাপোর্ট স্কিম",
+       "র মেটেরিয়াল অ্যাসিস্ট্যান্স প্রোগ্রাম",
+       "বাল্ক প্রকিউরমেন্ট ফ্যাসিলিটি",
+       "MSME মেটেরিয়াল অ্যাগ্রিগেশন মিশন"
+      ],
+      "explanation": "NSIC পরিচালিত ইনপুট মেটেরিয়াল সাপোর্ট স্কিম (IMSS) চাহিদাকে সমন্বিত করে এবং MSME-গুলির জন্য প্রয়োজনীয় কাঁচামালের পাইকারি সংগ্রহের সুবিধা প্রদান করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NSIC ने कच्चे माल की आपूर्ति में 54% की वृद्धि दर्ज की",
+    "one_liner": "IMSS के तहत पाँच वर्षों में NSIC द्वारा MSMEs को कच्चे माल की आपूर्ति में 54% की वृद्धि हुई।",
+    "summary": "सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय (Ministry of MSME) के अंतर्गत एक CPSE, राष्ट्रीय लघु उद्योग निगम लिमिटेड (National Small Industries Corporation Limited - NSIC) ने अपनी इनपुट सामग्री सहायता योजना (Input Material Support Scheme) के तहत पाँच वर्षों में कच्चे माल की आपूर्ति में 54% की वृद्धि दर्ज की। आपूर्ति का मूल्य वित्त वर्ष 2021-22 के ₹2,149 करोड़ से बढ़कर वित्त वर्ष 2025-26 में ₹3,309 करोड़ हो गया। सेल (SAIL) और नाल्को (NALCO) जैसे प्रमुख उत्पादकों से थोक खरीद करके, NSIC लागत लाभ MSMEs तक पहुँचाने के लिए वॉल्यूम छूट प्राप्त करता है।",
+    "points": [
+     "कच्चे माल की आपूर्ति का मूल्य ₹2,149 करोड़ (वित्त वर्ष 2021-22) से बढ़कर ₹3,309 करोड़ (वित्त वर्ष 2025-26) हो गया।",
+     "पाँच वर्ष की अवधि में इनपुट आपूर्ति में 54% की वृद्धि दर्ज की गई।",
+     "NALCO, SAIL, RINL और CCI सहित प्रमुख उत्पादकों से थोक में सामग्री की खरीद की जाती है।",
+     "MSME ग्लोबल मार्ट (MSME Global Mart) पोर्टल पर 2 लाख से अधिक पंजीकृत सदस्य और 1 लाख उत्पाद सूचीबद्ध हैं।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "इनपुट सामग्री सहायता योजना के तहत वित्त वर्ष 2025-26 में NSIC द्वारा MSMEs को आपूर्ति किए गए कच्चे माल का कुल मूल्य कितना था?",
+      "options": [
+       "₹2,149 करोड़",
+       "₹2,850 करोड़",
+       "₹3,309 करोड़",
+       "₹4,120 करोड़"
+      ],
+      "explanation": "इनपुट सामग्री सहायता योजना के तहत आपूर्ति का मूल्य वित्त वर्ष 2021-22 के ₹2,149 करोड़ से बढ़कर वित्त वर्ष 2025-26 में ₹3,309 करोड़ तक पहुँच गया।"
+     },
+     {
+      "question": "NSIC की कौन-सी योजना प्रतिस्पर्धी थोक दरों पर MSMEs के लिए आवश्यक कच्चे माल की खरीद की सुविधा प्रदान करती है?",
+      "options": [
+       "इनपुट सामग्री सहायता योजना (Input Material Support Scheme)",
+       "कच्चा माल सहायता कार्यक्रम (Raw Material Assistance Programme)",
+       "थोक खरीद सुविधा (Bulk Procurement Facility)",
+       "MSME सामग्री एकत्रीकरण मिशन (MSME Material Aggregation Mission)"
+      ],
+      "explanation": "NSIC द्वारा संचालित इनपुट सामग्री सहायता योजना (IMSS) माँग को एकत्रित करती है और MSMEs के लिए आवश्यक कच्चे माल की थोक खरीद का समन्वय करती है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "NSIC चा कच्च्या मालाच्या पुरवठ्यात ५४% वाढीचा अहवाल",
+    "one_liner": "IMSS अंतर्गत MSMEs साठी NSIC चा कच्च्या मालाचा पुरवठा पाच वर्षांत ५४% ने वाढला आहे.",
+    "summary": "नॅशनल स्मॉल इंडस्ट्रीज कॉर्पोरेशन लिमिटेड (NSIC), जे सूक्ष्म, लघु आणि मध्यम उद्योग मंत्रालयांतर्गत (Ministry of MSME) एक CPSE आहे, त्यांनी त्यांच्या इनपुट मटेरियल सपोर्ट स्कीम (Input Material Support Scheme) अंतर्गत कच्च्या मालाच्या पुरवठ्यात पाच वर्षांत ५४% वाढ नोंदवली आहे. पुरवठ्याचे मूल्य आर्थिक वर्ष २०२१-२२ मधील २,१४९ कोटी रुपयांवरून आर्थिक वर्ष २०२५-२६ मध्ये ३,३०९ कोटी रुपयांपर्यंत वाढले आहे. SAIL आणि NALCO सारख्या मोठ्या उत्पादकांकडून मोठ्या प्रमाणात खरेदी करून, NSIC व्हॉल्यूम डिस्काउंट मिळवते आणि त्याचा फायदा MSMEs ला देते.",
+    "points": [
+     "कच्च्या मालाच्या पुरवठ्याचे मूल्य २,१४९ कोटी रुपये (आर्थिक वर्ष २०२१-२२) वरून ३,३०९ कोटी रुपये (आर्थिक वर्ष २०२५-२६) पर्यंत वाढले.",
+     "पाच वर्षांच्या कालावधीत इनपुट पुरवठ्यात ५४% वाढ साध्य केली.",
+     "NALCO, SAIL, RINL आणि CCI यांसारख्या उत्पादकांकडून मोठ्या प्रमाणात साहित्याची खरेदी करते.",
+     "MSME ग्लोबल मार्ट पोर्टलवर २ लाखांहून अधिक नोंदणीकृत सदस्य आणि १ लाख उत्पादने उपलब्ध आहेत."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "इनपुट मटेरियल सपोर्ट स्कीम अंतर्गत आर्थिक वर्ष २०२५-२६ मध्ये NSIC द्वारे MSMEs ला पुरवलेल्या कच्च्या मालाचे एकूण मूल्य किती होते?",
+      "options": [
+       "२,१४९ कोटी रुपये",
+       "२,८५० कोटी रुपये",
+       "३,३०९ कोटी रुपये",
+       "४,१२० कोटी रुपये"
+      ],
+      "explanation": "इनपुट मटेरियल सपोर्ट स्कीम अंतर्गत पुरवठ्याचे मूल्य आर्थिक वर्ष २०२५-२६ मध्ये ३,३०९ कोटी रुपयांपर्यंत पोहोचले, जे आर्थिक वर्ष २०२१-२२ मध्ये २,१४९ कोटी रुपये होते."
+     },
+     {
+      "question": "NSIC ची कोणती योजना MSMEs साठी स्पर्धात्मक घाऊक दरात आवश्यक कच्च्या मालाची खरेदी सुलभ करते?",
+      "options": [
+       "इनपुट मटेरियल सपोर्ट स्कीम",
+       "रॉ मटेरियल असिस्टन्स प्रोग्राम",
+       "बल्क प्रोक्योरमेंट फॅसिलिटी",
+       "MSME मटेरियल ॲग्रिगेशन मिशन"
+      ],
+      "explanation": "NSIC द्वारे चालवली जाणारी इनपुट मटेरियल सपोर्ट स्कीम (IMSS) मागणी एकत्रित करते आणि MSMEs साठी आवश्यक कच्च्या मालाच्या घाऊक खरेदीचे समन्वय साधते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Small Industries Corporation",
+    "short": "NSIC",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Micro, Small and Medium Enterprises",
+    "short": "MoMSME",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": []
+ },
+ {
+  "id": "2692a2698653",
+  "date": "2026-12-14",
+  "time": "2026-12-14T14:35+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349288",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "NITI Aayog Hosts First National Services Sector Conclave",
+    "one_liner": "NITI Aayog and Gujarat government organised India's first National Services Sector Conclave in Ahmedabad.",
+    "summary": "NITI Aayog, in partnership with the Government of Gujarat, hosted the first National Services Sector Conclave on 4 December 2026 at the Entrepreneurship Development Institute of India, Ahmedabad. Themed 'Services Surplus to Services Leadership: Talent, Technology and Trade', the platform discussed Centre-State priorities for services-led growth. NITI Aayog CEO Anurag Jain outlined five strategic priorities, including services export diversification, technology adoption, and workforce skilling.",
+    "points": [
+     "Event held on 4 December 2026 at EDII, Ahmedabad.",
+     "Theme: 'Services Surplus to Services Leadership: Talent, Technology and Trade'.",
+     "Inaugural plenary session titled 'AARAMBH' was addressed by NITI Aayog Vice Chairman Ashok Kumar Lahiri.",
+     "CEO Anurag Jain outlined five strategic pillars for the National Services Growth Agenda."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Where was the first National Services Sector Conclave organised by NITI Aayog held?",
+      "options": [
+       "New Delhi",
+       "Mumbai",
+       "Ahmedabad",
+       "Bengaluru"
+      ],
+      "explanation": "The conclave was organised at the Entrepreneurship Development Institute of India (EDII) in Ahmedabad, Gujarat."
+     },
+     {
+      "question": "What was the theme of the first National Services Sector Conclave organised in December 2026?",
+      "options": [
+       "Services Surplus to Services Leadership: Talent, Technology and Trade",
+       "Driving Service Exports for Viksit Bharat 2047",
+       "Tech-enabled Growth: Innovating the Service Ecosystem",
+       "Care Economy and Employment: The Service Way Forward"
+      ],
+      "explanation": "The theme of the first National Services Sector Conclave was 'Services Surplus to Services Leadership: Talent, Technology and Trade'."
+     }
+    ]
+   },
+   "bn": {
+    "title": "প্রথম ন্যাশনাল সার্ভিসেস সেক্টর কনক্লেভ আয়োজন করল NITI Aayog",
+    "one_liner": "NITI Aayog এবং গুজরাট সরকার যৌথভাবে আমেদাবাদে ভারতের প্রথম ন্যাশনাল সার্ভিসেস সেক্টর কনক্লেভের আয়োজন করেছে।",
+    "summary": "গুজরাট সরকারের সহযোগিতায় NITI Aayog ৪ ডিসেম্বর ২০২৬ তারিখে এন্টারপ্রেনরশিপ ডেভেলপমেন্ট ইনস্টিটিউট অফ ইন্ডিয়া (EDII), আমেদাবাদে প্রথম ন্যাশনাল সার্ভিসেস সেক্টর কনক্লেভ (National Services Sector Conclave)-এর আয়োজন করেছিল। 'সার্ভিসেস সারপ্লাস টু সার্ভিসেস লিডারশিপ: ট্যালেন্ট, টেকনোলজি অ্যান্ড ট্রেড' থিমের অধীনে এই মঞ্চে পরিষেবা-নেতৃত্বাধীন বৃদ্ধির জন্য কেন্দ্র ও রাজ্যের অগ্রাধিকারের ক্ষেত্রগুলি নিয়ে আলোচনা করা হয়। NITI Aayog-এর CEO অনুরাগ জৈন পরিষেবা রপ্তানির বৈচিত্র্যকরণ, প্রযুক্তির গ্রহণ এবং কর্মশক্তির দক্ষতা বৃদ্ধি সহ পাঁচটি কৌশলগত অগ্রাধিকারের রূপরেখা তুলে ধরেন।",
+    "points": [
+     "অনুষ্ঠানটি ৪ ডিসেম্বর ২০২৬ তারিখে আমেদাবাদের EDII-তে অনুষ্ঠিত হয়েছিল।",
+     "থিম: 'সার্ভিসেস সারপ্লাস টু সার্ভিসেস লিডারশিপ: ট্যালেন্ট, টেকনোলজি অ্যান্ড ট্রেড' ('Services Surplus to Services Leadership: Talent, Technology and Trade')।",
+     "'আরম্ভ' (AARAMBH) শীর্ষক উদ্বোধনী প্লেনারি অধিবেশনে বক্তব্য রাখেন NITI Aayog-এর ভাইস চেয়ারম্যান অশোক কুমার লাহিড়ী।",
+     "CEO অনুরাগ জৈন ন্যাশনাল সার্ভিসেস গ্রোথ এজেন্ডার জন্য পাঁচটি কৌশলগত স্তম্ভের রূপরেখা পেশ করেন।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "NITI Aayog কর্তৃক আয়োজিত প্রথম ন্যাশনাল সার্ভিসেস সেক্টর কনক্লেভ কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "নতুন দিল্লি",
+       "মুম্বই",
+       "আমেদাবাদ",
+       "বেঙ্গালুরু"
+      ],
+      "explanation": "কনক্লেভটি গুজরাটের আমেদাবাদে এন্টারপ্রেনরশিপ ডেভেলপমেন্ট ইনস্টিটিউট অফ ইন্ডিয়া (EDII)-তে অনুষ্ঠিত হয়েছিল।"
+     },
+     {
+      "question": "ডিসেম্বর ২০২৬-এ আয়োজিত প্রথম ন্যাশনাল সার্ভিসেস সেক্টর কনক্লেভের থিম কী ছিল?",
+      "options": [
+       "সার্ভিসেস সারপ্লাস টু সার্ভিসেস লিডারশিপ: ট্যালেন্ট, টেকনোলজি অ্যান্ড ট্রেড",
+       "ড্রাইভিং সার্ভিস এক্সপোর্টস ফর বিকশিত ভারত ২০৪৭",
+       "টেক-এনেবল্ড গ্রোথ: ইনোভেটিং দ্য সার্ভিস ইকোসিস্টেম",
+       "কেয়ার ইকোনমি অ্যান্ড এমপ্লয়মেন্ট: দ্য সার্ভিস ওয়ে ফরোয়ার্ড"
+      ],
+      "explanation": "প্রথম ন্যাশনাল সার্ভিসেস সেক্টর কনক্লেভের মূল থিম ছিল 'সার্ভিসেস সারপ্লাস টু সার্ভিসেস লিডারশিপ: ট্যালেন্ট, টেকনোলজি অ্যান্ড ট্রেড'।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "नीति आयोग ने पहले राष्ट्रीय सेवा क्षेत्र सम्मेलन की मेजबानी की",
+    "one_liner": "नीति आयोग और गुजरात सरकार ने अहमदाबाद में भारत के पहले राष्ट्रीय सेवा क्षेत्र सम्मेलन का आयोजन किया।",
+    "summary": "नीति आयोग (NITI Aayog) ने गुजरात सरकार के साथ साझेदारी में 4 दिसंबर 2026 को भारतीय उद्यमिता विकास संस्थान (EDII), अहमदाबाद में पहले राष्ट्रीय सेवा क्षेत्र सम्मेलन (National Services Sector Conclave) की मेजबानी की। 'सर्विसेज सरप्लस टू सर्विसेज लीडरशिप: टैलेंट, टेक्नोलॉजी एंड ट्रेड' विषय पर आधारित इस मंच ने सेवा-आधारित विकास के लिए केंद्र-राज्य प्राथमिकताओं पर चर्चा की। नीति आयोग के सीईओ (CEO) अनुराग जैन ने सेवा निर्यात विविधीकरण, प्रौद्योगिकी अपनाने और कार्यबल कौशल सहित पाँच रणनीतिक प्राथमिकताओं को रेखांकित किया।",
+    "points": [
+     "यह कार्यक्रम 4 दिसंबर 2026 को EDII, अहमदाबाद में आयोजित किया गया।",
+     "विषय (थीम): 'सर्विसेज सरप्लस टू सर्विसेज लीडरशिप: टैलेंट, टेक्नोलॉजी एंड ट्रेड' ('Services Surplus to Services Leadership: Talent, Technology and Trade')।",
+     "'आरंभ' ('AARAMBH') शीर्षक वाले उद्घाटन पूर्ण सत्र को नीति आयोग के उपाध्यक्ष अशोक कुमार लाहिड़ी ने संबोधित किया।",
+     "सीईओ अनुराग जैन ने राष्ट्रीय सेवा विकास एजेंडे के लिए पाँच रणनीतिक स्तंभों को रेखांकित किया।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नीति आयोग द्वारा आयोजित पहला राष्ट्रीय सेवा क्षेत्र सम्मेलन कहाँ आयोजित किया गया था?",
+      "options": [
+       "नई दिल्ली",
+       "मुंबई",
+       "अहमदाबाद",
+       "बेंगलुरु"
+      ],
+      "explanation": "यह सम्मेलन अहमदाबाद, गुजरात में भारतीय उद्यमिता विकास संस्थान (EDII) में आयोजित किया गया था।"
+     },
+     {
+      "question": "दिसंबर 2026 में आयोजित पहले राष्ट्रीय सेवा क्षेत्र सम्मेलन का विषय (थीम) क्या था?",
+      "options": [
+       "सर्विसेज सरप्लस टू सर्विसेज लीडरशिप: टैलेंट, टेक्नोलॉजी एंड ट्रेड (Services Surplus to Services Leadership: Talent, Technology and Trade)",
+       "ड्राइविंग सर्विस एक्सपोर्ट्स फॉर विकसित भारत 2047 (Driving Service Exports for Viksit Bharat 2047)",
+       "टेक-इनेबल्ड ग्रोथ: इनोवेटिंग द सर्विस इकोसिस्टम (Tech-enabled Growth: Innovating the Service Ecosystem)",
+       "केयर इकोनॉमी एंड एम्प्लॉयमेंट: द सर्विस वे फॉरवर्ड (Care Economy and Employment: The Service Way Forward)"
+      ],
+      "explanation": "पहले राष्ट्रीय सेवा क्षेत्र सम्मेलन का विषय 'सर्विसेज सरप्लस टू सर्विसेज लीडरशिप: टैलेंट, टेक्नोलॉजी एंड ट्रेड' था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नीती आयोगाद्वारे पहिल्या राष्ट्रीय सेवा क्षेत्र परिषदेचे आयोजन",
+    "one_liner": "नीती आयोग आणि गुजरात सरकारने अहमदाबादमध्ये भारताच्या पहिल्या राष्ट्रीय सेवा क्षेत्र परिषदेचे आयोजन केले.",
+    "summary": "नीती आयोगाने (NITI Aayog), गुजरात सरकारच्या भागीदारीत, ४ डिसेंबर २०२६ रोजी अहमदाबादमधील आंत्रप्रेन्योरशिप डेव्हलपमेंट इन्स्टिट्यूट ऑफ इंडिया (EDII) येथे पहिल्या राष्ट्रीय सेवा क्षेत्र परिषदेचे आयोजन केले. 'सर्व्हिसेस सरप्लस टू सर्व्हिसेस लीडरशिप: टॅलेंट, टेक्नॉलॉजी अँड ट्रेड' या विषयावर आधारित या व्यासपीठावर सेवा-आधारित वाढीसाठी केंद्र-राज्य प्राधान्यांवर चर्चा करण्यात आली. नीती आयोगाचे सीईओ अनुराग जैन यांनी सेवा निर्यात विविधीकरण, तंत्रज्ञान अवलंब आणि कार्यबल कौशल्य यासह पाच धोरणात्मक प्राधान्यक्रम मांडले.",
+    "points": [
+     "कार्यक्रम ४ डिसेंबर २०२६ रोजी EDII, अहमदाबाद येथे आयोजित करण्यात आला.",
+     "विषय: 'सर्व्हिसेस सरप्लस टू सर्व्हिसेस लीडरशिप: टॅलेंट, टेक्नॉलॉजी अँड ट्रेड'.",
+     "उद्घाटन सत्रात 'आरंभ' (AARAMBH) या विषयावर नीती आयोगाचे उपाध्यक्ष अशोक कुमार लाहिरी यांनी मार्गदर्शन केले.",
+     "सीईओ अनुराग जैन यांनी राष्ट्रीय सेवा विकास अजेंडासाठी पाच धोरणात्मक स्तंभ मांडले."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नीती आयोगाद्वारे आयोजित पहिली राष्ट्रीय सेवा क्षेत्र परिषद कोठे पार पडली?",
+      "options": [
+       "नवी दिल्ली",
+       "मुंबई",
+       "अहमदाबाद",
+       "बेंगळुरू"
+      ],
+      "explanation": "ही परिषद अहमदाबाद, गुजरात येथील आंत्रप्रेन्योरशिप डेव्हलपमेंट इन्स्टिट्यूट ऑफ इंडिया (EDII) येथे आयोजित करण्यात आली होती."
+     },
+     {
+      "question": "डिसेंबर २०२६ मध्ये आयोजित पहिल्या राष्ट्रीय सेवा क्षेत्र परिषदेचा विषय काय होता?",
+      "options": [
+       "सर्व्हिसेस सरप्लस टू सर्व्हिसेस लीडरशिप: टॅलेंट, टेक्नॉलॉजी अँड ट्रेड",
+       "ड्रायव्हिंग सर्व्हिस एक्सपोर्ट्स फॉर विकसित भारत २०४७",
+       "टेक-इनेबल्ड ग्रोथ: इनोव्हेटिंग द सर्व्हिस इकोसिस्टम",
+       "केअर इकॉनॉमी अँड एम्प्लॉयमेंट: द सर्व्हिस वे फॉरवर्ड"
+      ],
+      "explanation": "पहिल्या राष्ट्रीय सेवा क्षेत्र परिषदेचा विषय 'सर्व्हिसेस सरप्लस टू सर्व्हिसेस लीडरशिप: टॅलेंट, टेक्नॉलॉजी अँड ट्रेड' हा होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "NITI Aayog",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Gujarat",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Niti Aayog: New Delhi",
+    "bn": "নীতি আয়োগ-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "नीति आयोग का मुख्यालय: नई दिल्ली",
+    "mr": "नीती आयोग चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Niti Aayog was established in 2015",
+    "bn": "নীতি আয়োগ প্রতিষ্ঠিত হয় 2015 সালে",
+    "hi": "नीति आयोग की स्थापना: 2015",
+    "mr": "नीती आयोग ची स्थापना: 2015"
+   },
+   {
+    "en": "Capital of Gujarat: Gandhinagar",
+    "bn": "গুজরাত-এর রাজধানী: গান্ধীনগর",
+    "hi": "गुजरात की राजधानी: गाँधीनगर",
+    "mr": "गुजरात ची राजधानी: गांधीनगर"
+   }
+  ]
+ },
+ {
   "id": "e184c718f9fe",
   "date": "2026-12-14",
   "time": "2026-12-14T10:39+05:30",
