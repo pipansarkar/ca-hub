@@ -1,5 +1,1467 @@
 [
  {
+  "id": "4e4518f5c5c8",
+  "date": "2026-12-14",
+  "time": "2026-12-14T22:28+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349518",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "DFS Launches e-DRT 2.0 for Efficient Debt Recovery Tribunal Operations",
+    "one_liner": "The Department of Financial Services launched e-DRT 2.0 to enhance transparency and efficiency in Debts Recovery Tribunals through digital transformation.",
+    "summary": "The Department of Financial Services (DFS) has launched e-DRT 2.0 to modernize the functioning of Debts Recovery Tribunals (DRTs) and Debts Recovery Appellate Tribunals (DRATs). This upgraded platform aims to minimize manual intervention, streamline case workflows, and improve data management. It offers stakeholders features like easier e-filing, online record inspection, and improved access to Management Information System (MIS) reports, ultimately strengthening accountability and the overall efficiency of the debt recovery ecosystem in India.",
+    "points": [
+     "Platform launched by the Secretary, Department of Financial Services.",
+     "Aims to reduce case processing time and manual intervention.",
+     "Provides enhanced digital facilities for litigants, banks, and advocates.",
+     "Strengthens transparency and accountability in DRTs and DRATs."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the primary objective of the newly launched e-DRT 2.0 platform?",
+      "options": [
+       "To provide direct loans to MSMEs",
+       "To digitize and improve the efficiency of Debt Recovery Tribunals",
+       "To regulate the stock market operations",
+       "To manage national pension schemes"
+      ],
+      "explanation": "e-DRT 2.0 is designed to enhance the digital transformation, transparency, and efficiency of Debts Recovery Tribunals."
+     },
+     {
+      "question": "Which department launched the e-DRT 2.0 platform?",
+      "options": [
+       "Department of Economic Affairs",
+       "Department of Revenue",
+       "Department of Financial Services",
+       "Department of Investment and Public Asset Management"
+      ],
+      "explanation": "The platform was launched by the Secretary of the Department of Financial Services (DFS) under the Ministry of Finance."
+     }
+    ]
+   },
+   "bn": {
+    "title": "দক্ষ ঋণ পুনরুদ্ধার ট্রাইব্যুনাল পরিচালনার জন্য DFS চালু করল ই-DRT ২.০",
+    "one_liner": "ডিজিটাল রূপান্তরের মাধ্যমে ঋণ পুনরুদ্ধার ট্রাইব্যুনালে স্বচ্ছতা ও দক্ষতা বৃদ্ধি করতে আর্থিক পরিষেবা বিভাগ (DFS) চালু করল ই-DRT ২.০ (e-DRT 2.0)।",
+    "summary": "ঋণ পুনরুদ্ধার ট্রাইব্যুনাল (DRT) এবং ঋণ পুনরুদ্ধার আপিল ট্রাইব্যুনাল (DRAT)-এর কার্যকারিতাকে আধুনিক করতে আর্থিক পরিষেবা বিভাগ (DFS) ই-DRT ২.০ চালু করেছে। এই উন্নত প্ল্যাটফর্মটির লক্ষ্য হল ম্যানুয়াল হস্তক্ষেপ কমানো, কেস ওয়ার্কফ্লো সহজ করা এবং ডেটা পরিচালনা উন্নত করা। এটি অংশীজনদের সহজ ই-ফাইলিং, অনলাইন রেকর্ড পরিদর্শন এবং ম্যানেজমেন্ট ইনফরমেশন সিস্টেম (MIS) রিপোর্টের উন্নত অ্যাক্সেসের মতো বৈশিষ্ট্যগুলি প্রদান করে, যা শেষ পর্যন্ত ভারতের ঋণ পুনরুদ্ধার ইকোসিস্টেমের জবাবদিহিতা এবং সামগ্রিক দক্ষতাকে শক্তিশালী করে।",
+    "points": [
+     "আর্থিক পরিষেবা বিভাগের সচিব কর্তৃক প্ল্যাটফর্মটি চালু করা হয়েছে।",
+     "কেস প্রক্রিয়াকরণের সময় এবং ম্যানুয়াল হস্তক্ষেপ কমানোর লক্ষ্য।",
+     "আদালতের পক্ষ, ব্যাঙ্ক এবং আইনজীবীদের জন্য উন্নত ডিজিটাল সুবিধা প্রদান করে।",
+     "DRT এবং DRAT-এ স্বচ্ছতা ও জবাবদিহিতা জোরদার করে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "নবনির্মित ই-DRT ২.০ প্ল্যাটফর্মের মূল উদ্দেশ্য কী?",
+      "options": [
+       "MSME-কে সরাসরি ঋণ প্রদান করা",
+       "ঋণ পুনরুদ্ধার ট্রাইব্যুনালগুলিকে ডিজিটালাইজ করা এবং তাদের দক্ষতা উন্নত করা",
+       "স্টক মার্কেটের কার্যক্রম নিয়ন্ত্রণ করা",
+       "জাতীয় পেনশন স্কিম পরিচালনা করা"
+      ],
+      "explanation": "ই-DRT ২.০ ঋণ পুনরুদ্ধার ট্রাইব্যুনালের ডিজিটাল রূপান্তর, স্বচ্ছতা এবং দক্ষতা বৃদ্ধি করার জন্য ডিজাইন করা হয়েছে।"
+     },
+     {
+      "question": "কোন বিভাগ ই-DRT ২.০ প্ল্যাটফর্ম চালু করেছে?",
+      "options": [
+       "অর্থনৈতিক বিষয়ক বিভাগ",
+       "রাজস্ব বিভাগ",
+       "আর্থিক পরিষেবা বিভাগ",
+       "বিনিয়োগ এবং পাবলিক সম্পদ ব্যবস্থাপনা বিভাগ"
+      ],
+      "explanation": "অর্থ মন্ত্রকের অধীনে আর্থিক পরিষেবা বিভাগের (DFS) সচিব এই প্ল্যাটফর্মটি চালু করেছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "डीएफएस (DFS) ने कुशल ऋण वसूली न्यायाधिकरण संचालन के लिए ई-डीआरटी 2.0 (e-DRT 2.0) लॉन्च किया",
+    "one_liner": "वित्तीय सेवा विभाग ने डिजिटल परिवर्तन के माध्यम से ऋण वसूली न्यायाधिकरणों में पारदर्शिता और दक्षता बढ़ाने के लिए ई-डीआरटी 2.0 (e-DRT 2.0) लॉन्च किया।",
+    "summary": "वित्तीय सेवा विभाग (DFS) ने ऋण वसूली न्यायाधिकरणों (DRTs) और ऋण वसूली अपीलीय न्यायाधिकरणों (DRATs) के कामकाज को आधुनिक बनाने के लिए ई-डीआरटी 2.0 (e-DRT 2.0) लॉन्च किया है। इस उन्नत मंच का उद्देश्य मैनुअल हस्तक्षेप को कम करना, केस वर्कफ़्लो को सुव्यवस्थित करना और डेटा प्रबंधन में सुधार करना है। यह हितधारकों को आसान ई-फाइलिंग, ऑनलाइन रिकॉर्ड निरीक्षण और प्रबंधन सूचना प्रणाली (MIS) रिपोर्ट तक बेहतर पहुंच जैसी सुविधाएं प्रदान करता है, जो अंततः भारत में ऋण वसूली पारिस्थितिकी तंत्र की जवाबदेही और समग्र दक्षता को मजबूत करती है।",
+    "points": [
+     "वित्तीय सेवा विभाग के सचिव द्वारा मंच लॉन्च किया गया।",
+     "मामले के प्रसंस्करण समय और मैनुअल हस्तक्षेप को कम करने का उद्देश्य है।",
+     "मुकदमेबाज़ों, बैंकों और वकीलों के लिए उन्नत डिजिटल सुविधाएं प्रदान करता है।",
+     "DRTs और DRATs में पारदर्शिता और जवाबदेही को मजबूत करता है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नه‌लॉन्च किए गए ई-डीआरटी 2.0 (e-DRT 2.0) मंच का प्राथमिक उद्देश्य क्या है?",
+      "options": [
+       "एमएसएमई (MSMEs) को सीधे ऋण प्रदान करना",
+       "ऋण वसूली न्यायाधिकरणों का डिजिटलीकरण करना और उनकी दक्षता में सुधार करना",
+       "स्टॉक मार्केट के संचालन को विनियमित करना",
+       "राष्ट्रीय पेंशन योजनाओं का प्रबंधन करना"
+      ],
+      "explanation": "ई-डीआरटी 2.0 (e-DRT 2.0) को ऋण वसूली न्यायाधिकरणों के डिजिटल परिवर्तन, पारदर्शिता और दक्षता को बढ़ाने के लिए डिज़ाइन किया गया है।"
+     },
+     {
+      "question": "किस विभाग ने ई-डीआरटी 2.0 (e-DRT 2.0) मंच लॉन्च किया?",
+      "options": [
+       "आर्थिक मामलों का विभाग",
+       "राजस्व विभाग",
+       "वित्तीय सेवा विभाग",
+       "निवेश और सार्वजनिक संपत्ति प्रबंधन विभाग"
+      ],
+      "explanation": "यह मंच वित्त मंत्रालय के तहत वित्तीय सेवा विभाग (DFS) के सचिव द्वारा लॉन्च किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "DFS ने कर्ज वसुली न्यायाधिकरणाच्या कार्यक्षम कामकाजासाठी e-DRT 2.0 लाँच केले",
+    "one_liner": "डिपार्टमेंट ऑफ फायनान्शिअल सर्व्हिसेसने (DFS) डिजिटल परिवर्तनाद्वारे कर्ज वसुली न्यायाधिकरणांमध्ये (Debts Recovery Tribunals) पारदर्शकता आणि कार्यक्षमता वाढवण्यासाठी e-DRT 2.0 लाँच केले.",
+    "summary": "डिपार्टमेंट ऑफ फायनान्शिअल सर्व्हिसेसने (DFS) कर्ज वसुली न्यायाधिकरण (DRT) आणि कर्ज वसुली अपिलीय न्यायाधिकरणांच्या (DRAT) कामकाजाचे आधुनिकीकरण करण्यासाठी e-DRT 2.0 लाँच केले आहे. या सुधारित प्लॅटफॉर्मचा उद्देश मानवी हस्तक्षेप कमी करणे, प्रकरणांची प्रक्रिया सुलभ करणे आणि डेटा व्यवस्थापन सुधारणे हा आहे. हे प्लॅटफॉर्म भागधारकांना सुलभ ई-फायलिंग, ऑनलाइन रेकॉर्ड तपासणी आणि मॅनेजमेंट इन्फॉर्मेशन सिस्टम (MIS) अहवालांपर्यंत सुधारित प्रवेश यांसारख्या सुविधा प्रदान करते, ज्यामुळे भारतातील कर्ज वसुली परिसंस्थेची जबाबदारी आणि एकूण कार्यक्षमता वाढते.",
+    "points": [
+     "डिपार्टमेंट ऑफ फायनान्शिअल सर्व्हिसेसच्या सचिवांनी प्लॅटफॉर्म लाँच केले.",
+     "प्रकरणांच्या प्रक्रियेचा वेळ आणि मानवी हस्तक्षेप कमी करण्याचे उद्दिष्ट.",
+     "दावेदार, बँका आणि वकिलांसाठी प्रगत डिजिटल सुविधा प्रदान करते.",
+     "DRT आणि DRAT मधील पारदर्शकता आणि उत्तरदायित्व मजबूत करते."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नव्याने लाँच केलेल्या e-DRT 2.0 प्लॅटफॉर्मचा मुख्य उद्देश काय आहे?",
+      "options": [
+       "MSMEs ना थेट कर्ज देणे",
+       "कर्ज वसुली न्यायाधिकरणांचे डिजिटलायझेशन करणे आणि त्यांची कार्यक्षमता सुधारणे",
+       "शेअर बाजाराच्या कामकाजाचे नियमन करणे",
+       "राष्ट्रीय पेन्शन योजनांचे व्यवस्थापन करणे"
+      ],
+      "explanation": "e-DRT 2.0 हे कर्ज वसुली न्यायाधिकरणांचे डिजिटल परिवर्तन, पारदर्शकता आणि कार्यक्षमता वाढवण्यासाठी डिझाइन केलेले आहे."
+     },
+     {
+      "question": "कोणत्या विभागाने e-DRT 2.0 प्लॅटफॉर्म लाँच केले?",
+      "options": [
+       "डिपार्टमेंट ऑफ इकॉनॉमिक अफेअर्स",
+       "डिपार्टमेंट ऑफ रेव्हेन्यू",
+       "डिपार्टमेंट ऑफ फायनान्शिअल सर्व्हिसेस",
+       "डिपार्टमेंट ऑफ इन्व्हेस्टमेंट अँड पब्लिक ॲसेट मॅनेजमेंट"
+      ],
+      "explanation": "हे प्लॅटफॉर्म वित्त मंत्रालयांतर्गत डिपार्टमेंट ऑफ फायनान्शिअल सर्व्हिसेसच्या (DFS) सचिवांनी लाँच केले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Department of Financial Services",
+    "short": "DFS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Finance",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "a4406e439cfb",
+  "date": "2026-12-14",
+  "time": "2026-12-14T22:28+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349525",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Vice President Felicitates Winners of National Energy Conservation Awards 2026",
+    "one_liner": "The Vice President of India presented the National Energy Conservation Awards 2026, highlighting energy efficiency as a crucial pillar for Viksit Bharat.",
+    "summary": "National Energy Conservation Day 2026 was celebrated in New Delhi, where the Vice President of India felicitated winners of the National Energy Conservation Awards (NECA) and the National Painting Competition. Organized by the Bureau of Energy Efficiency (BEE), the event emphasized sustainable development and energy security. Officials highlighted the ADEETIE scheme, which supports MSMEs in energy-intensive sectors, noting that energy efficiency measures saved 65 million tonnes of oil equivalent in 2024-25.",
+    "points": [
+     "Event organized by the Bureau of Energy Efficiency (BEE).",
+     "ADEETIE scheme launched on 15 July 2025 with ₹1,000 crore outlay.",
+     "Energy efficiency schemes saved 65 million tonnes of oil equivalent in 2024-25.",
+     "Over 69 lakh students participated in the National Painting Competition."
+    ],
+    "static_gk": "National Energy Conservation Day is celebrated annually on December 14 in India.",
+    "mcqs": [
+     {
+      "question": "What is the primary purpose of the ADEETIE scheme mentioned in the release?",
+      "options": [
+       "To provide free electricity to rural households",
+       "To support MSMEs in adopting energy-efficient technologies",
+       "To promote solar energy in urban areas",
+       "To fund large-scale hydroelectric projects"
+      ],
+      "explanation": "The ADEETIE scheme is dedicated to supporting MSMEs in 14 energy-intensive sectors through interest subvention and energy audits."
+     },
+     {
+      "question": "Which organization organized the National Energy Conservation Awards 2026?",
+      "options": [
+       "Ministry of New and Renewable Energy",
+       "Bureau of Energy Efficiency",
+       "Power Finance Corporation",
+       "Central Electricity Authority"
+      ],
+      "explanation": "The event was organized by the Bureau of Energy Efficiency (BEE) under the Ministry of Power."
+     }
+    ]
+   },
+   "bn": {
+    "title": "উপরাষ্ট্রপতি জাতীয় শক্তি সংরক্ষণ পুরস্কার ২০২৬-এর বিজয়ীদের সংবর্ধনা জানালেন",
+    "one_liner": "ভারতের উপরাষ্ট্রপতি বিকশিত ভারতের জন্য শক্তি দক্ষতাকে একটি গুরুত্বপূর্ণ স্তম্ভ হিসেবে তুলে ধরে জাতীয় শক্তি সংরক্ষণ পুরস্কার ২০২৬ প্রদান করেছেন।",
+    "summary": "নতুন দিল্লিতে জাতীয় শক্তি সংরক্ষণ দিবস ২০২৬ উদযাপিত হয়েছে, যেখানে ভারতের উপরাষ্ট্রপতি জাতীয় শক্তি সংরক্ষণ পুরস্কার (NECA) এবং জাতীয় চিত্রাঙ্কন প্রতিযোগিতার বিজয়ীদের সংবর্ধনা জানিয়েছেন। ব্যুরো অফ এনার্জি এফিশিয়েন্সি (BEE) কর্তৃক আয়োজিত এই ইভেন্টটি টেকসই উন্নয়ন এবং শক্তি সুরক্ষার ওপর জোর দিয়েছে। আধিকারিকরা ADEETIE স্কিমটির কথা তুলে ধরেন, যা শক্তি-নিবিড় সেক্টরগুলিতে MSME-গুলিকে সমর্থন করে, এবং উল্লেখ করেন যে শক্তি দক্ষতা ব্যবস্থা ২০২৪-২৫ সালে ৬৫ মিলিয়ন টন তেল সমতুল্য সঞ্চয় করেছে।",
+    "points": [
+     "ব্যুরো অফ এনার্জি এফিশিয়েন্সি (BEE) দ্বারা আয়োজিত অনুষ্ঠান।",
+     "১,০০০ কোটি টাকা ব্যয়ে ১৫ জুলাই ২০২৫-এ ADEETIE স্কিম চালু করা হয়েছে।",
+     "শক্তি দক্ষতা স্কিমগুলি ২০২৪-২৫ সালে ৬৫ মিলিয়ন টন তেল সমতুল্য শক্তি সাশ্রয় করেছে।",
+     "জাতীয় চিত্রাঙ্কন প্রতিযোগিতায় ৬৯ লক্ষেরও বেশি শিক্ষার্থী অংশগ্রহণ করেছে।"
+    ],
+    "static_gk": "ভারতেও প্রতি বছর ১৪ ডিসেম্বর জাতীয় শক্তি সংরক্ষণ দিবস উদযাপিত হয়।",
+    "mcqs": [
+     {
+      "question": "বিজ্ঞপ্তিতে উল্লেখিত ADEETIE স্কিমের প্রাথমিক উদ্দেশ্য কী?",
+      "options": [
+       "গ্রামীণ পরিবারকে বিনামূল্যে বিদ্যুৎ সরবরাহ করা",
+       "শক্তি-দক্ষ প্রযুক্তি গ্রহণে MSME-গুলিকে সমর্থন করা",
+       "শহরাঞ্চলে সৌরশক্তিকে উন্নীত করা",
+       "বৃহৎ আকারের জলবিদ্যুৎ প্রকল্পগুলিতে অর্থায়ন করা"
+      ],
+      "explanation": "ADEETIE স্কিমটি সুদ ভর্তুকি এবং শক্তি নিরীক্ষার মাধ্যমে ১৪টি শক্তি-নিবিড় সেক্টরে MSME-গুলিকে সহায়তা করার জন্য উৎসর্গীকৃত।"
+     },
+     {
+      "question": "কোন সংস্থা জাতীয় শক্তি সংরক্ষণ পুরস্কার ২০২৬-এর আয়োজন করেছিল?",
+      "options": [
+       "নবায়নযোগ্য শক্তি মন্ত্রক",
+       "ব্যুরো অফ এনার্জি এফিশিয়েন্সি",
+       "পাওয়ার ফাইন্যান্স কর্পোরেশন",
+       "কেন্দ্রীয় বিদ্যুৎ কর্তৃপক্ষ"
+      ],
+      "explanation": "বিদ্যুৎ মন্ত্রকের অধীনে ব্যুরো অফ এনার্জি এফিশিয়েন্সি (BEE) এই অনুষ্ঠানের আয়োজন করেছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "उपराष्ट्रपति ने राष्ट्रीय ऊर्जा संरक्षण पुरस्कार 2026 के विजेताओं को सम्मानित किया",
+    "one_liner": "भारत के उपराष्ट्रपति ने विकसित भारत के लिए ऊर्जा दक्षता को एक महत्वपूर्ण स्तंभ बताते हुए राष्ट्रीय ऊर्जा संरक्षण पुरस्कार 2026 प्रदान किए।",
+    "summary": "नई दिल्ली में राष्ट्रीय ऊर्जा संरक्षण दिवस 2026 मनाया गया, जहां भारत के उपराष्ट्रपति ने राष्ट्रीय ऊर्जा संरक्षण पुरस्कार (NECA) और राष्ट्रीय चित्रकला प्रतियोगिता के विजेताओं को सम्मानित किया। ऊर्जा दक्षता ब्यूरो (BEE) द्वारा आयोजित, इस कार्यक्रम ने सतत विकास और ऊर्जा सुरक्षा पर जोर दिया। अधिकारियों ने एडीईईटीआईई (ADEETIE) योजना पर प्रकाश डाला, जो ऊर्जा-गहन क्षेत्रों में एमएसएमई (MSMEs) का समर्थन करती है, और यह नोट किया कि ऊर्जा दक्षता उपायों ने 2024-25 में 65 मिलियन टन तेल के बराबर ऊर्जा बचाई।",
+    "points": [
+     "ऊर्जा दक्षता ब्यूरो (BEE) द्वारा आयोजित कार्यक्रम।",
+     "15 जुलाई 2025 को 1,000 करोड़ रुपये के परिव्यय के साथ ADEETIE योजना शुरू की गई।",
+     "ऊर्जा दक्षता योजनाओं ने 2024-25 में 65 मिलियन टन तेल के बराबर ऊर्जा बचाई।",
+     "राष्ट्रीय चित्रकला प्रतियोगिता में 69 लाख से अधिक छात्रों ने भाग लिया।"
+    ],
+    "static_gk": "भारत में राष्ट्रीय ऊर्जा संरक्षण दिवस प्रतिवर्ष 14 दिसंबर को मनाया जाता है।",
+    "mcqs": [
+     {
+      "question": "विज्ञप्ति में उल्लिखित ADEETIE योजना का प्राथमिक उद्देश्य क्या है?",
+      "options": [
+       "ग्रामीण परिवारों को मुफ्त बिजली प्रदान करना",
+       "ऊर्जा-कुशल प्रौद्योगिकियों को अपनाने में एमएसएमई (MSMEs) का समर्थन करना",
+       "शहरी क्षेत्रों में सौर ऊर्जा को बढ़ावा देना",
+       "बड़े पैमाने पर जलविद्युत परियोजनाओं को निधि देना"
+      ],
+      "explanation": "ADEETIE योजना ब्याज सबसिडी और ऊर्जा ऑडिट के माध्यम से 14 ऊर्जा-सघन क्षेत्रों में एमएसएमई (MSMEs) का समर्थन करने के लिए समर्पित है।"
+     },
+     {
+      "question": "किस संगठन ने राष्ट्रीय ऊर्जा संरक्षण पुरस्कार 2026 का आयोजन किया?",
+      "options": [
+       "नवीन और नवीकरणीय ऊर्जा मंत्रालय",
+       "ऊर्जा दक्षता ब्यूरो",
+       "पावर फाइनेंस कॉरपोरेशन",
+       "केंद्रीय विद्युत प्राधिकरण"
+      ],
+      "explanation": "यह कार्यक्रम विद्युत मंत्रालय के तहत ऊर्जा दक्षता ब्यूरो (BEE) द्वारा आयोजित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "उपराष्ट्रपतींनी नॅशनल एनर्जी कन्झर्व्हेशन अवॉर्ड्स 2026 च्या विजेत्यांचा सत्कार केला",
+    "one_liner": "भारताच्या उपराष्ट्रपतींनी नॅशनल एनर्जी कन्झर्व्हेशन अवॉर्ड्स 2026 प्रदान केले, ज्यामध्ये ऊर्जा कार्यक्षमतेला 'विकसित भारत' साठी एक महत्त्वाचा आधारस्तंभ म्हणून अधोरेखित केले.",
+    "summary": "नवी दिल्ली येथे नॅशनल एनर्जी कन्झर्व्हेशन डे 2026 साजरा करण्यात आला, जिथे भारताच्या उपराष्ट्रपतींनी नॅशनल एनर्जी कन्झर्व्हेशन अवॉर्ड्स (NECA) आणि नॅशनल पेंटिंग स्पर्धेच्या विजेत्यांचा सत्कार केला. ब्युरो ऑफ एनर्जी एफिशियन्सी (BEE) द्वारे आयोजित या कार्यक्रमात शाश्वत विकास आणि ऊर्जा सुरक्षेवर भर देण्यात आला. अधिकाऱ्यांनी ADEETIE योजनेवर प्रकाश टाकला, जी ऊर्जा-केंद्रित क्षेत्रांतील MSMEs ना मदत करते आणि 2024-25 मध्ये ऊर्जा कार्यक्षमता उपायांमुळे 65 दशलक्ष टन तेल समतुल्य ऊर्जा वाचल्याचे नमूद केले.",
+    "points": [
+     "ब्युरो ऑफ एनर्जी एफिशियन्सी (BEE) द्वारे आयोजित कार्यक्रम.",
+     "ADEETIE योजना 15 जुलै 2025 रोजी 1,000 कोटी रुपयांच्या तरतुदीसह लाँच करण्यात आली.",
+     "ऊर्जा कार्यक्षमता योजनांमुळे 2024-25 मध्ये 65 दशलक्ष टन तेल समतुल्य ऊर्जा वाचली.",
+     "नॅशनल पेंटिंग स्पर्धेत 69 लाखांहून अधिक विद्यार्थ्यांनी सहभाग घेतला."
+    ],
+    "static_gk": "भारतात दरवर्षी 14 डिसेंबर रोजी नॅशनल एनर्जी कन्झर्व्हेशन डे साजरा केला जातो.",
+    "mcqs": [
+     {
+      "question": "प्रसिद्धीपत्रकात नमूद केलेल्या ADEETIE योजनेचा मुख्य उद्देश काय आहे?",
+      "options": [
+       "ग्रामीण कुटुंबांना मोफत वीज पुरवणे",
+       "MSMEs ना ऊर्जा-कार्यक्षम तंत्रज्ञान स्वीकारण्यासाठी मदत करणे",
+       "शहरी भागात सौर ऊर्जेला प्रोत्साहन देणे",
+       "मोठ्या प्रमाणावरील जलविद्युत प्रकल्पांना निधी देणे"
+      ],
+      "explanation": "ADEETIE योजना व्याज सवलत आणि ऊर्जा ऑडिटद्वारे 14 ऊर्जा-केंद्रित क्षेत्रांतील MSMEs ना मदत करण्यासाठी समर्पित आहे."
+     },
+     {
+      "question": "नॅशनल एनर्जी कन्झर्व्हेशन अवॉर्ड्स 2026 चे आयोजन कोणत्या संस्थेने केले?",
+      "options": [
+       "नवीन आणि नवीकरणीय ऊर्जा मंत्रालय",
+       "ब्युरो ऑफ एनर्जी एफिशियन्सी",
+       "पॉवर फायनान्स कॉर्पोरेशन",
+       "सेंट्रल इलेक्ट्रिसिटी अथॉरिटी"
+      ],
+      "explanation": "हा कार्यक्रम ऊर्जा मंत्रालयांतर्गत ब्युरो ऑफ एनर्जी एफिशियन्सी (BEE) द्वारे आयोजित करण्यात आला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Bureau of Energy Efficiency",
+    "short": "BEE",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Power",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "194b0d03dd27",
+  "date": "2026-12-14",
+  "time": "2026-12-14T22:28+05:30",
+  "region": "assam",
+  "category": "science",
+  "tags": [
+   "State PSC",
+   "TPSC"
+  ],
+  "source_name": "PIB Guwahati",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349515",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "NIELIT Bio-AI Conclave 2026 Concludes in Guwahati",
+    "one_liner": "The first International NIELIT Bio-AI Conclave 2026 concluded in Guwahati, focusing on AI applications in life sciences and digital innovation.",
+    "summary": "The two-day International NIELIT Bio-AI Conclave 2026, held in Guwahati, concluded on December 12. Organized by NIELIT under MeitY, the event explored the integration of Artificial Intelligence with bioinformatics, genomics, and healthcare. It featured five pre-conference workshops training 137 participants and the presentation of 33 research papers. The conclave was supported by the Smart Bioinformatics Ecosystem Project and involved collaboration with institutions like IISc Bengaluru and Gauhati University.",
+    "points": [
+     "Held at BKB Auditorium, Gauhati University.",
+     "Theme: Envisioning the Future of Life Sciences through Artificial Intelligence, Bioinformatics and Digital Innovation.",
+     "137 participants trained in five pre-conference workshops.",
+     "33 research papers presented during the conclave."
+    ],
+    "static_gk": "NIELIT is an autonomous scientific society under the Ministry of Electronics and Information Technology.",
+    "mcqs": [
+     {
+      "question": "Where was the first International NIELIT Bio-AI Conclave 2026 held?",
+      "options": [
+       "Bengaluru",
+       "New Delhi",
+       "Guwahati",
+       "Hyderabad"
+      ],
+      "explanation": "The conclave was organized by NIELIT Guwahati and held at the BKB Auditorium, Gauhati University."
+     },
+     {
+      "question": "How many research papers were presented at the NIELIT Bio-AI Conclave 2026?",
+      "options": [
+       "100",
+       "33",
+       "137",
+       "5"
+      ],
+      "explanation": "The release states that 33 research papers were selected and presented at the conclave."
+     }
+    ]
+   },
+   "bn": {
+    "title": "গুয়াহাটিতে NIELIT বায়ো-AI কনক্লেভ ২০২৬ সমাপ্ত হলো",
+    "one_liner": "লাইফ সায়েন্সেস এবং ডিজিটাল ইনোভেশনে AI-এর প্রয়োগের ওপর ফোকাস করে গুয়াহাটিতে প্রথম আন্তর্জাতিক NIELIT Bio-AI কনক্লেভ ২০২৬ সমাপ্ত হয়েছে।",
+    "summary": "গুয়াহাটিতে অনুষ্ঠিত দুই দিনের আন্তর্জাতিক NIELIT Bio-AI কনক্লেভ ২০২৬ ১২ ডিসেম্বর সমাপ্ত হয়েছে। MeitY-এর অধীনে NIELIT দ্বারা আয়োজিত এই ইভেন্টটি বায়োইনফরমেটিক্স, জিনোমিক্স এবং স্বাস্থ্যসেবার সাথে কৃত্রিম বুদ্ধিমত্তার সংহতকরণ অন্বেষণ করেছে। এতে ১৩৭ জন অংশগ্রহণকারীকে প্রশিক্ষণ প্রদানকারী পাঁচটি প্রাক-কনক্লেভ কর্মশালা এবং ৩৩টি গবেষণা পত্র উপস্থাপিত হয়েছিল। কনক্লেভটি স্মার্ট বায়োইনফরমেটিক্স ইকোসিস্টেম প্রজেক্ট দ্বারা সমর্থিত ছিল এবং IISc বেঙ্গালুরু এবং গৌহাটি বিশ্ববিদ্যালয়ের মতো প্রতিষ্ঠানের সাথে সহযোগিতা জড়িত ছিল।",
+    "points": [
+     "গৌহাটি বিশ্ববিদ্যালয়ের বিকেবি (BKB) অডিটোরিয়ামে অনুষ্ঠিত।",
+     "থিম: এনভিশনিং দ্য ফিউচার অফ লাইফ সায়েন্সেস থ্রু আর্টিফিশিয়াল ইন্টেলিজেন্স, বায়োইনফরমেটিক্স অ্যান্ড ডিজিটাল ইনোভেশন।",
+     "পাঁচটি প্রাক-কনক্লেভ কর্মশালায় ১৩৭ জন অংশগ্রহণকারীকে প্রশিক্ষণ দেওয়া হয়েছে।",
+     "কনক্লেভ চলাকালীন ৩৩টি গবেষণা পত্র উপস্থাপিত হয়।"
+    ],
+    "static_gk": "NIELIT হল ইলেকট্রনিক্স এবং ইনফরমেশন টেকনোলজি মন্ত্রকের অধীনে একটি স্বায়ত্তশাসিত বৈজ্ঞানিক সমাজ।",
+    "mcqs": [
+     {
+      "question": "প্রথম আন্তর্জাতিক NIELIT Bio-AI কনক্লেভ ২০২৬ কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "বেঙ্গালুরু",
+       "নয়াদিল্লি",
+       "গুয়াহাটি",
+       "হায়দ্রাবাদ"
+      ],
+      "explanation": "কনক্লেভটি NIELIT গুয়াহাটি কর্তৃক আয়োজিত হয়েছিল এবং গৌহাটি বিশ্ববিদ্যালয়ের BKB অডিটোরিয়ামে অনুষ্ঠিত হয়েছিল।"
+     },
+     {
+      "question": "NIELIT Bio-AI কনক্লেভ ২০২৬-এ কতগুলি গবেষণা পত্র উপস্থাপিত হয়েছিল?",
+      "options": [
+       "১০০",
+       "৩৩",
+       "১৩৭",
+       "৫"
+      ],
+      "explanation": "বিজ্ঞপ্তিতে বলা হয়েছে যে কনক্লেভে ৩৩টি গবেষণা পত্র নির্বাচন করে উপস্থাপন করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NIELIT बायो-एआई (Bio-AI) कॉन्क्लेव 2026 गुवाहाटी में संपन्न हुआ",
+    "one_liner": "लाइफ साइंसेज और डिजिटल नवाचार में एआई (AI) अनुप्रयोगों पर केंद्रित पहला अंतर्राष्ट्रीय NIELIT बायो-एआई (Bio-AI) कॉन्क्लेव 2026 गुवाहाटी में संपन्न हुआ।",
+    "summary": "गुवाहाटी में आयोजित दो दिवसीय अंतर्राष्ट्रीय NIELIT बायो-एआई (Bio-AI) कॉन्क्लेव 2026, 12 दिसंबर को संपन्न हुआ। MeitY के तहत NIELIT द्वारा आयोजित, इस कार्यक्रम ने कृत्रिम बुद्धिमत्ता (Artificial Intelligence) को जैव सूचना विज्ञान, जीनोमिक्स और स्वास्थ्य सेवा के साथ एकीकृत करने का पता लगाया। इसमें पांच पूर्व-सम्मेलन कार्यशालाएं शामिल थीं, जिनमें 137 प्रतिभागियों को प्रशिक्षित किया गया और 33 शोध पत्र प्रस्तुत किए गए। कॉन्क्लेव को स्मार्ट बायोइनफॉरमैटिक्स इकोसिस्टम प्रोजेक्ट द्वारा समर्थित किया गया था और इसमें IISc बेंगलुरु और गुवाहाटी विश्वविद्यालय जैसे संस्थानों के साथ सहयोग शामिल था।",
+    "points": [
+     "गुवाहाटी विश्वविद्यालय के बीकेबी (BKB) सभागार में आयोजित।",
+     "थीम: आर्टिफिशियल इंटेलिजेंस, बायोइनफॉरमैटिक्स और डिजिटल इनोवेशन के माध्यम से लाइफ साइंसेज के भविष्य की कल्पना करना।",
+     "पांच पूर्व-सम्मेलन कार्यशालाओं में 137 प्रतिभागियों को प्रशिक्षित किया गया।",
+     "कॉन्क्लेव के दौरान 33 शोध पत्र प्रस्तुत किए गए।"
+    ],
+    "static_gk": "NIELIT इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय के तहत एक स्वायत्त वैज्ञानिक समाज है।",
+    "mcqs": [
+     {
+      "question": "पहला अंतर्राष्ट्रीय NIELIT बायो-एआई (Bio-AI) कॉन्क्लेव 2026 कहाँ आयोजित किया गया था?",
+      "options": [
+       "बेंगलुरु",
+       "नई दिल्ली",
+       "गुवाहाटी",
+       "हैदराबाद"
+      ],
+      "explanation": "यह कॉन्क्लेव NIELIT गुवाहाटी द्वारा आयोजित किया गया था और गुवाहाटी विश्वविद्यालय के बीकेबी (BKB) सभागार में आयोजित हुआ था।"
+     },
+     {
+      "question": "NIELIT बायो-एआई (Bio-AI) कॉन्क्लेव 2026 में कितने शोध पत्र प्रस्तुत किए गए?",
+      "options": [
+       "100",
+       "33",
+       "137",
+       "5"
+      ],
+      "explanation": "विज्ञप्ति बताती है कि कॉन्क्लेव में 33 शोध पत्र चुने गए और प्रस्तुत किए गए।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "गुवाहाटी येथे NIELIT बायो-AI कॉन्क्लेव्ह 2026 संपन्न",
+    "one_liner": "पहिली आंतरराष्ट्रीय NIELIT बायो-AI कॉन्क्लेव्ह 2026 गुवाहाटी येथे संपन्न झाली, ज्यामध्ये जीवन विज्ञान आणि डिजिटल नवोपक्रमातील AI अनुप्रयोगांवर लक्ष केंद्रित करण्यात आले.",
+    "summary": "गुवाहाटी येथे दोन दिवसीय आंतरराष्ट्रीय NIELIT बायो-AI कॉन्क्लेव्ह 2026, 12 डिसेंबर रोजी संपन्न झाली. MeitY अंतर्गत NIELIT द्वारे आयोजित या कार्यक्रमात कृत्रिम बुद्धिमत्तेचे (AI) बायोइन्फॉरमॅटिक्स, जीनोमिक्स आणि आरोग्यसेवेसह एकत्रीकरण शोधले गेले. यामध्ये पाच प्री-कॉन्फरन्स कार्यशाळा होत्या ज्यांनी 137 सहभागींना प्रशिक्षित केले आणि 33 शोधनिबंध सादर केले गेले. या कॉन्क्लेव्हला स्मार्ट बायोइन्फॉरमॅटिक्स इकोसिस्टम प्रोजेक्टचे समर्थन होते आणि त्यात IISc बेंगळुरू आणि गौहाटी विद्यापीठ यांसारख्या संस्थांचा सहभाग होता.",
+    "points": [
+     "गौहाटी विद्यापीठाच्या BKB ऑडिटोरियममध्ये आयोजित.",
+     "थीम: कृत्रिम बुद्धिमत्ता, बायोइन्फॉरमॅटिक्स आणि डिजिटल नवोपक्रमाद्वारे जीवन विज्ञानाच्या भविष्याची कल्पना करणे.",
+     "पाच प्री-कॉन्फरन्स कार्यशाळांमध्ये 137 सहभागींना प्रशिक्षित केले.",
+     "कॉन्क्लेव्ह दरम्यान 33 शोधनिबंध सादर केले गेले."
+    ],
+    "static_gk": "NIELIT ही इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालयांतर्गत एक स्वायत्त वैज्ञानिक संस्था आहे.",
+    "mcqs": [
+     {
+      "question": "पहिली आंतरराष्ट्रीय NIELIT बायो-AI कॉन्क्लेव्ह 2026 कुठे आयोजित करण्यात आली होती?",
+      "options": [
+       "बेंगळुरू",
+       "नवी दिल्ली",
+       "गुवाहाटी",
+       "हैदराबाद"
+      ],
+      "explanation": "ही कॉन्क्लेव्ह NIELIT गुवाहाटीद्वारे आयोजित केली गेली होती आणि ती गौहाटी विद्यापीठाच्या BKB ऑडिटोरियममध्ये पार पडली."
+     },
+     {
+      "question": "NIELIT बायो-AI कॉन्क्लेव्ह 2026 मध्ये किती शोधनिबंध सादर केले गेले?",
+      "options": [
+       "100",
+       "33",
+       "137",
+       "5"
+      ],
+      "explanation": "प्रसिद्धीपत्रकानुसार, कॉन्क्लेव्हमध्ये 33 शोधनिबंध निवडले आणि सादर केले गेले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Institute of Electronics and Information Technology",
+    "short": "NIELIT",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Assam",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": [
+   {
+    "en": "Headquarters of National Institute of Electronics & Information Technology: New Delhi",
+    "hi": "राष्ट्रीय इलेक्ट्रॉनिकी एवं सूचना प्रौद्योगिकी संस्थान का मुख्यालय: नई दिल्ली"
+   },
+   {
+    "en": "National Institute of Electronics & Information Technology was established in 1994",
+    "hi": "राष्ट्रीय इलेक्ट्रॉनिकी एवं सूचना प्रौद्योगिकी संस्थान की स्थापना: 1994"
+   },
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   },
+   {
+    "en": "Capital of Assam: Dispur",
+    "bn": "আসাম-এর রাজধানী: দিসপুর",
+    "hi": "असम की राजधानी: दिसपुर",
+    "mr": "आसाम ची राजधानी: दिसपूर"
+   }
+  ]
+ },
+ {
+  "id": "dc31c9afdb80",
+  "date": "2026-12-14",
+  "time": "2026-12-14T22:28+05:30",
+  "region": "kerala",
+  "category": "economy",
+  "tags": [
+   "SSC",
+   "Bank"
+  ],
+  "source_name": "PIB Thiruvananthapuram",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349513",
+  "answers": [
+   2,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Cochin Shipyard Limited Launches Three Advanced Vessels for International Clients",
+    "one_liner": "Cochin Shipyard Limited launched three technologically advanced, environment-friendly vessels for international clients in a single day.",
+    "summary": "Cochin Shipyard Limited (CSL) achieved a milestone by launching three specialized vessels on December 14, 2026. These include a zero-emission hydrogen-powered container vessel for Samskip (Netherlands), a hybrid Commissioning Service Operation Vessel for Pelagic Wind Services (Cyprus), and a hybrid-electric Service Operation Vessel for North Star Shipping (UK). These launches highlight CSL's expertise in green shipping and offshore renewable energy support, reinforcing its position as a key player in the global shipbuilding market.",
+    "points": [
+     "Vessels launched for clients in Netherlands, Cyprus, and the UK.",
+     "Includes the world’s first short-sea container vessel designed for green hydrogen.",
+     "Vessels support offshore wind farm maintenance and zero-emission shipping.",
+     "Launches took place at CSL's Building Dock in Cochin."
+    ],
+    "static_gk": "Cochin Shipyard Limited is headquartered in Kochi, Kerala.",
+    "mcqs": [
+     {
+      "question": "Which company ordered the world’s first short-sea container vessel designed to run on green hydrogen from CSL?",
+      "options": [
+       "North Star Shipping",
+       "Pelagic Wind Services",
+       "Samskip",
+       "ScottishPower Renewables"
+      ],
+      "explanation": "The zero-emission container vessel was built for M/s. Samskip, Netherlands."
+     },
+     {
+      "question": "How many vessels did Cochin Shipyard Limited launch on December 14, 2026?",
+      "options": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "explanation": "Cochin Shipyard Limited launched three technologically advanced vessels on a single day."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কোচিন শিপইয়ার্ড লিমিটেড আন্তর্জাতিক ক্লায়েন্টদের জন্য তিনটি উন্নত জাহাজ লঞ্চ করল",
+    "one_liner": "কোচিন শিপইয়ার্ড লিমিটেড একদিনে আন্তর্জাতিক ক্লায়েন্টদের জন্য তিনটি প্রযুক্তিগতভাবে উন্নত, পরিবেশ বান্ধব জাহাজ লঞ্চ করেছে।",
+    "summary": "কোচিন শিপইয়ার্ড লিমিটেড (CSL) ২০২৬ সালের ১৪ ডিসেম্বর তিনটি বিশেষায়িত জাহাজ লঞ্চ করে একটি মাইলফলক অর্জন করেছে। এর মধ্যে রয়েছে স্যামস্কিপ (নেদারল্যান্ডস)-এর জন্য একটি শূন্য-নির্গমন হাইড্রোজেন-চালিত কন্টেইনার জাহাজ, পেলাজিক উইন্ড সার্ভিসেস (সাইপ্রাস)-এর জন্য একটি হাইব্রিড কমিশন সার্ভিস অপারেশন ভেসেল এবং নর্থ স্টার শিপিং (ইউকে)-এর জন্য একটি হাইব্রিড-ইলেকট্রিক সার্ভিস অপারেশন ভেসেল। এই লঞ্চগুলি সবুজ শিপিং এবং অফশোর নবায়নযোগ্য শক্তি সহায়তায় CSL-এর দক্ষতাকে তুলে ধরে, যা বৈশ্বিক জাহাজ নির্মাণ বাজারে একটি প্রধান খেলোয়াড় হিসেবে এর অবস্থানকে সুসংহত করে।",
+    "points": [
+     "নেদারল্যান্ডস, সাইপ্রাস এবং যুক্তরাজ্যের ক্লায়েন্টদের জন্য জাহাজ লঞ্চ করা হয়েছে।",
+     "সবুজ হাইড্রোজেনের জন্য ডিজাইন করা বিশ্বের প্রথম স্বল্প-সমুদ্রের কন্টেইনার জাহাজ অন্তর্ভুক্ত।",
+     "জাহাজগুলি অফশোর উইন্ড ফার্ম রক্ষণাবেক্ষণ এবং শূন্য-নির্গমন শিপিং সমর্থন করে।",
+     "কোচিনে CSL-এর বিল্ডিং ডকে লঞ্চগুলি সংঘটিত হয়।"
+    ],
+    "static_gk": "কোচিন শিপইয়ার্ড লিমিটেডের সদর দফতর কেরালার কোচিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন কোম্পানি সবুজ হাইড্রোজেনে চালানোর জন্য ডিজাইন করা বিশ্বের প্রথম স্বল্প-সমুদ্রের কন্টেইনার জাহাজটি CSL থেকে অর্ডার করেছিল?",
+      "options": [
+       "নর্থ স্টার শিপিং",
+       "পেলাজিক উইন্ড সার্ভিসেস",
+       "স্যামস্কিপ",
+       "স্কটিশপাওয়ার রিনিউয়েবলস"
+      ],
+      "explanation": "শূন্য-নির্গমন কন্টেইনার জাহাজটি নেদারল্যান্ডসের M/s. স্যামস্কিপ-এর জন্য তৈরি করা হয়েছিল।"
+     },
+     {
+      "question": "কোচিন শিপইয়ার্ড লিমিটেড ২০২৬ সালের ১৪ ডিসেম্বর কতগুলি জাহাজ লঞ্চ করেছিল?",
+      "options": [
+       "১",
+       "২",
+       "৩",
+       "৪"
+      ],
+      "explanation": "কোচিন শিপইয়ার্ড লিমিটেড একদিনে তিনটি প্রযুক্তিগতভাবে উন্নত জাহাজ লঞ্চ করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "कोचीन शिपयार्ड लिमिटेड ने अंतरराष्ट्रीय ग्राहकों के लिए तीन उन्नत जहाजों को लॉन्च किया",
+    "one_liner": "कोचीन शिपयार्ड लिमिटेड ने एक ही दिन में अंतरराष्ट्रीय ग्राहकों के लिए तीन तकनीकी रूप से उन्नत, पर्यावरण-अनुकूल जहाज लॉन्च किए।",
+    "summary": "कोचीन शिपयार्ड लिमिटेड (CSL) ने 14 दिसंबर, 2026 को तीन विशेष जहाजों को लॉन्च करके एक मील का पत्थर हासिल किया। इनमें सैमस्किप (नीदरलैंड) के लिए शून्य-उत्सर्जन हाइड्रोजन-संचालित कंटेनर पोत, पैलागिक विंड सर्विसेज (साइप्रस) के लिए एक हाइब्रिड कमीशनिंग सर्विस ऑपरेशन वेसल, और नॉर्थ स्टार शिपिंग (यूके) के लिए एक हाइब्रिड-इलेक्ट्रिक सर्विस ऑपरेशन वेसल शामिल हैं। ये लॉन्च ग्रीन शिपिंग और अपतटीय नवीकरणीय ऊर्जा सहायता में CSL की विशेषज्ञता को उजागर करते हैं, जिससे वैश्विक जहाज निर्माण बाजार में एक प्रमुख खिलाड़ी के रूप में इसकी स्थिति मजबूत होती है।",
+    "points": [
+     "नीदरलैंड, साइप्रस और यूके के ग्राहकों के लिए जहाज लॉन्च किए गए।",
+     "इसमें हरित हाइड्रोजन के लिए डिज़ाइन किया गया दुनिया का पहला लघु-समुद्र कंटेनर पोत शामिल है।",
+     "जहाज अपतटीय पवन फार्म रखरखाव और शून्य-उत्सर्जन शिपिंग का समर्थन करते हैं।",
+     "लॉन्चिंग कोचीन में CSL के बिल्डिंग डॉक पर हुई।"
+    ],
+    "static_gk": "कोचीन शिपयार्ड लिमिटेड का मुख्यालय कोच्चि, केरल में है।",
+    "mcqs": [
+     {
+      "question": "किस कंपनी ने CSL से हरित हाइड्रोजन पर चलने के लिए डिज़ाइन किए गए दुनिया के पहले लघु-समुद्र कंटेनर पोत का आदेश दिया?",
+      "options": [
+       "नॉर्थ स्टार शिपिंग",
+       "पैलागिक विंड सर्विसेज",
+       "सैमस्किप",
+       "स्कॉटिशपावर रिन्यूएबल्स"
+      ],
+      "explanation": "शून्य-उत्सर्जन कंटेनर पोत एम/एस सैमस्किप, नीदरलैंड के लिए बनाया गया था।"
+     },
+     {
+      "question": "कोचीन शिपयार्ड लिमिटेड ने 14 दिसंबर, 2026 को कितने जहाज लॉन्च किए?",
+      "options": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "explanation": "कोचीन शिपयार्ड लिमिटेड ने एक ही दिन में तीन तकनीकी रूप से उन्नत जहाज लॉन्च किए।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "कोचीन शिपयार्ड लिमिटेडने आंतरराष्ट्रीय ग्राहकांसाठी तीन प्रगत जहाजे लाँच केली",
+    "one_liner": "कोचीन शिपयार्ड लिमिटेडने एकाच दिवशी आंतरराष्ट्रीय ग्राहकांसाठी तीन तांत्रिकदृष्ट्या प्रगत आणि पर्यावरणपूरक जहाजे लाँच केली.",
+    "summary": "कोचीन शिपयार्ड लिमिटेडने (CSL) 14 डिसेंबर 2026 रोजी तीन विशेष जहाजे लाँच करून एक टप्पा गाठला. यामध्ये सॅमशिप (नेदरलँड्स) साठी शून्य-उत्सर्जन हायड्रोजन-चालित कंटेनर जहाज, पेलाजिक विंड सर्व्हिसेस (सायप्रस) साठी हायब्रिड कमिशनिंग सर्व्हिस ऑपरेशन वेसल आणि नॉर्थ स्टार शिपिंग (यूके) साठी हायब्रिड-इलेक्ट्रिक सर्व्हिस ऑपरेशन वेसल यांचा समावेश आहे. हे लाँच ग्रीन शिपिंग आणि ऑफशोअर अक्षय ऊर्जा समर्थनातील CSL चे कौशल्य अधोरेखित करतात, ज्यामुळे जागतिक जहाजबांधणी बाजारपेठेत त्यांचे स्थान अधिक मजबूत झाले आहे.",
+    "points": [
+     "नेदरलँड्स, सायप्रस आणि यूकेमधील ग्राहकांसाठी जहाजे लाँच केली.",
+     "ग्रीन हायड्रोजनवर चालण्यासाठी डिझाइन केलेल्या जगातील पहिल्या शॉर्ट-सी कंटेनर जहाजाचा समावेश.",
+     "जहाजे ऑफशोअर विंड फार्म देखभाल आणि शून्य-उत्सर्जन शिपिंगला समर्थन देतात.",
+     "लाँच कोचीनमधील CSL च्या बिल्डिंग डॉकमध्ये झाले."
+    ],
+    "static_gk": "कोचीन शिपयार्ड लिमिटेडचे मुख्यालय कोची, केरळ येथे आहे.",
+    "mcqs": [
+     {
+      "question": "कोणत्या कंपनीने CSL कडून ग्रीन हायड्रोजनवर चालण्यासाठी डिझाइन केलेले जगातील पहिले शॉर्ट-सी कंटेनर जहाज ऑर्डर केले?",
+      "options": [
+       "नॉर्थ स्टार शिपिंग",
+       "पेलाजिक विंड सर्व्हिसेस",
+       "सॅमशिप",
+       "स्कॉटिशपॉवर रिन्यूएबल्स"
+      ],
+      "explanation": "शून्य-उत्सर्जन कंटेनर जहाज M/s. सॅमशिप, नेदरलँड्ससाठी बांधले गेले होते."
+     },
+     {
+      "question": "कोचीन शिपयार्ड लिमिटेडने 14 डिसेंबर 2026 रोजी किती जहाजे लाँच केली?",
+      "options": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "explanation": "कोचीन शिपयार्ड लिमिटेडने एकाच दिवशी तीन तांत्रिकदृष्ट्या प्रगत जहाजे लाँच केली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Cochin Shipyard Limited",
+    "short": "CSL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Kerala",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Cochin Shipyard: Thevara"
+   },
+   {
+    "en": "Cochin Shipyard was established in 1972",
+    "bn": "কোচিন শিপইয়ার্ড প্রতিষ্ঠিত হয় 1972 সালে",
+    "hi": "कोचीन शिपयार्ड की स्थापना: 1972"
+   },
+   {
+    "en": "Capital of Kerala: Thiruvananthapuram",
+    "bn": "কেরল-এর রাজধানী: তিরুবনন্তপুরম",
+    "hi": "केरल की राजधानी: तिरुवनन्तपुरम",
+    "mr": "केरळ ची राजधानी: तिरुवनंतपुरम"
+   }
+  ]
+ },
+ {
+  "id": "2215544591fe",
+  "date": "2026-12-14",
+  "time": "2026-12-14T22:28+05:30",
+  "region": "telangana",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "IRDAI",
+  "source_url": "https://irdai.gov.in/documents/37343/366347/Press+Release+-+IRDAI+to+host+the+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29+in+Hyderabad.pdf/ac0343d2-8508-8ab9-357f-146d37ae950e?version=1.0&t=1797256908124&download=true",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "IRDAI hosts 21st Annual Meeting of Asian Forum of Insurance Regulators",
+    "one_liner": "IRDAI is hosting the 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR) in Hyderabad on 15–16 December 2026.",
+    "summary": "The Insurance Regulatory and Development Authority of India (IRDAI) is hosting the 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR) in Hyderabad. The event brings together regulators from 15 Asian jurisdictions to discuss the theme 'The Value Imperative: Redefining Insurance for a Changing World'. Key topics include policyholder value, consumer trust, and the role of Digital Public Infrastructure in the insurance sector, with IRDAI Chairman Shri Ajay Seth chairing the forum.",
+    "points": [
+     "Event held on 15–16 December 2026 in Hyderabad.",
+     "Theme: The Value Imperative: Redefining Insurance for a Changing World.",
+     "Shri Ajay Seth, Chairman of IRDAI, serves as the current Chair of AFIR.",
+     "Delegates from 15 Asian jurisdictions are participating in the conference."
+    ],
+    "static_gk": "The headquarters of the Insurance Regulatory and Development Authority of India (IRDAI) is located in Hyderabad.",
+    "mcqs": [
+     {
+      "question": "Where is the 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR) being held?",
+      "options": [
+       "New Delhi",
+       "Mumbai",
+       "Hyderabad",
+       "Bengaluru"
+      ],
+      "explanation": "The conference is being hosted by IRDAI at Manthan Hall, Hyderabad."
+     },
+     {
+      "question": "Who is the current Chair of the Asian Forum of Insurance Regulators (AFIR)?",
+      "options": [
+       "Shri Ajay Seth",
+       "Shri Abhishek Dev",
+       "Shri Rajesh Agrawal",
+       "Shri Jitan Ram Manjhi"
+      ],
+      "explanation": "Shri Ajay Seth, Chairman of IRDAI, has been the Chair of AFIR since December 2025."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইআরডিএআই (IRDAI) এশিয়ান ফোরাম অফ ইন্স্যুরেন্স রেগুলেটরস-এর ২১তম বার্ষিক সভা আয়োজন করছে",
+    "one_liner": "আইআরডিএআই (IRDAI) ২০২৬ সালের ১৫-১৬ ডিসেম্বর হায়দ্রাবাদে এশিয়ান ফোরাম অফ ইন্স্যুরেন্স রেগুলেটরস (AFIR)-এর ২১তম বার্ষিক সভা এবং সম্মেলন আয়োজন করছে।",
+    "summary": "ইনস্যুরেন্স রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি অফ ইন্ডিয়া (IRDAI)-র উদ্যোগে হায়দ্রাবাদে এশিয়ান ফোরাম অফ ইন্স্যুরেন্স রেগুলেটরস (AFIR)-এর ২১তম বার্ষিক সভা এবং সম্মেলন অনুষ্ঠিত হচ্ছে। এই ইভেন্টে ১৫টি এশিয়ান এখতিয়ারের নিয়ন্ত্রকরা একত্রিত হয়ে 'দ্য ভ্যালু ইম্পারেটিভ: রিডিফাইনিং ইন্স্যুরেন্স ফর এ চেঞ্জিং ওয়ার্ল্ড' থিমের ওপর আলোচনা করছেন। আইআরডিএআই (IRDAI)-র চেয়ারম্যান শ্রী অজয় শেঠের সভাপতিত্বে পলিসিহোল্ডারের মূল্য, ভোক্তার বিশ্বাস এবং বীমা খাতে ডিজিটাল পাবলিক অবকাঠামোর ভূমিকা প্রভৃতি মূল বিষয় নিয়ে আলোচনা করা হচ্ছে।",
+    "points": [
+     "২০২৬ সালের ১৫-১৬ ডিসেম্বর হায়দ্রাবাদে ইভেন্টটি অনুষ্ঠিত হয়।",
+     "থিম: দ্য ভ্যালু ইম্পারেটিভ: রিডিফাইনিং ইন্স্যুরেন্স ফর এ চেঞ্জিং ওয়ার্ল্ড।",
+     "আইআরডিএআই (IRDAI)-র চেয়ারম্যান শ্রী অজয় শেঠ AFIR-এর বর্তমান চেয়ার হিসেবে দায়িত্ব পালন করছেন।",
+     "১৫টি এশিয়ান এখতিয়ারের প্রতিনিধিরা সম্মেলনে অংশগ্রহণ করছেন।"
+    ],
+    "static_gk": "ইনস্যুরেন্স রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি অফ ইন্ডিয়া (IRDAI)-র সদর দপ্তর হায়দ্রাবাদে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "এশিয়ান ফোরাম অফ ইন্স্যুরেন্স রেগুলেটরস (AFIR)-এর ২১তম বার্ষিক সভা এবং সম্মেলন কোথায় অনুষ্ঠিত হচ্ছে?",
+      "options": [
+       "নয়াদিল্লি",
+       "মুম্বাই",
+       "হায়দ্রাবাদ",
+       "বেঙ্গালুরু"
+      ],
+      "explanation": "হায়দ্রাবাদের মন্থন হলে আইআরডিএআই (IRDAI) এই সম্মেলনের আয়োজন করছে।"
+     },
+     {
+      "question": "এশিয়ান ফোরাম অফ ইন্স্যুরেন্স রেগুলেটরস (AFIR)-এর বর্তমান চেয়ার কে?",
+      "options": [
+       "শ্রী অজয় শেঠ",
+       "শ্রী অভিষেক দেব",
+       "শ্রী রাজেশ আগরওয়াল",
+       "শ্রী জিতন রাম মাঝি"
+      ],
+      "explanation": "আইআরডিএআই (IRDAI)-র চেয়ারম্যান শ্রী অজয় শেঠ ২০২৫ সালের ডিসেম্বর থেকে AFIR-এর চেয়ার হিসেবে আছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आईआरडीएआई (IRDAI) ने एशियाई बीमा विनियामक मंच की 21वीं वार्षिक बैठक की मेजबानी की",
+    "one_liner": "आईआरडीएआई (IRDAI) 15-16 दिसंबर 2026 को हैदराबाद में एशियाई बीमा विनियामक मंच (AFIR) की 21वीं वार्षिक बैठक और सम्मेलन की मेजबानी कर रहा है।",
+    "summary": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) हैदराबाद में एशियाई बीमा विनियामक मंच (AFIR) की 21वीं वार्षिक बैठक और सम्मेलन की मेजबानी कर रहा है। यह आयोजन 'द वैल्यू इम्पेरेटिव: रीडिफाइंग इंश्योरेंस फॉर ए चेंजिंग वर्ल्ड' विषय पर चर्चा करने के लिए 15 एशियाई अधिकार क्षेत्रों के नियामकों को एक साथ लाता है। मुख्य विषयों में पॉलिसीधारक मूल्य, उपभोक्ता विश्वास और बीमा क्षेत्र में डिजिटल सार्वजनिक बुनियादी ढांचे की भूमिका शामिल है, जिसमें आईआरडीएआई (IRDAI) के अध्यक्ष श्री अजय सेठ मंच की अध्यक्षता कर रहे हैं।",
+    "points": [
+     "कार्यक्रम 15-16 दिसंबर 2026 को हैदराबाद में आयोजित किया गया।",
+     "विषय: द वैल्यू इम्पेरेटिव: रीडिफाइंग इंश्योरेंस फॉर ए चेंजिंग वर्ल्ड।",
+     "आईआरडीएआई (IRDAI) के अध्यक्ष श्री अजय सेठ, AFIR के वर्तमान अध्यक्ष के रूप में कार्य करते हैं।",
+     "15 एशियाई अधिकार क्षेत्रों के प्रतिनिधि सम्मेलन में भाग ले रहे हैं।"
+    ],
+    "static_gk": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) का मुख्यालय हैदराबाद में स्थित है।",
+    "mcqs": [
+     {
+      "question": "एशियाई बीमा विनियामक मंच (AFIR) की 21वीं वार्षिक बैठक और सम्मेलन कहाँ आयोजित किया जा रहा है?",
+      "options": [
+       "नई दिल्ली",
+       "मुंबई",
+       "हैदराबाद",
+       "बेंगलुरु"
+      ],
+      "explanation": "यह सम्मेलन IRDAI द्वारा मंथन हॉल, हैदराबाद में आयोजित किया जा रहा है।"
+     },
+     {
+      "question": "एशियाई बीमा विनियामक मंच (AFIR) के वर्तमान अध्यक्ष कौन हैं?",
+      "options": [
+       "श्री अजय सेठ",
+       "श्री अभिषेक देव",
+       "श्री राजेश अग्रवाल",
+       "श्री जीतन राम मांझी"
+      ],
+      "explanation": "आईआरडीएआई (IRDAI) के अध्यक्ष श्री अजय सेठ दिसंबर 2025 से AFIR के अध्यक्ष हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "IRDAI ने आशियाई विमा नियामक मंचाच्या (AFIR) २१ व्या वार्षिक बैठकीचे आयोजन केले",
+    "one_liner": "IRDAI १५-१६ डिसेंबर २०२६ रोजी हैदराबादमध्ये आशियाई विमा नियामक मंचाच्या (AFIR) २१ व्या वार्षिक बैठक आणि परिषदेचे आयोजन करत आहे.",
+    "summary": "भारतीय विमा नियामक आणि विकास प्राधिकरण (IRDAI) हैदराबादमध्ये आशियाई विमा नियामक मंचाच्या (AFIR) २१ व्या वार्षिक बैठक आणि परिषदेचे आयोजन करत आहे. या कार्यक्रमात १५ आशियाई अधिकारक्षेत्रांतील नियामक एकत्र येऊन 'द व्हॅल्यू इम्परेटिव्ह: रिडिफायनिंग इन्शुरन्स फॉर अ चेंजिंग वर्ल्ड' या विषयावर चर्चा करत आहेत. यामध्ये पॉलिसीधारकांचे मूल्य, ग्राहकांचा विश्वास आणि विमा क्षेत्रातील डिजिटल सार्वजनिक पायाभूत सुविधांची भूमिका यांसारख्या महत्त्वाच्या विषयांवर चर्चा केली जात असून, IRDAI चे अध्यक्ष श्री अजय सेठ या मंचाचे अध्यक्षपद भूषवत आहेत.",
+    "points": [
+     "हा कार्यक्रम १५-१६ डिसेंबर २०२६ रोजी हैदराबादमध्ये आयोजित करण्यात आला आहे.",
+     "विषय: द व्हॅल्यू इम्परेटिव्ह: रिडिफायनिंग इन्शुरन्स फॉर अ चेंजिंग वर्ल्ड.",
+     "IRDAI चे अध्यक्ष श्री अजय सेठ हे AFIR चे सध्याचे अध्यक्ष आहेत.",
+     "परिषदेत १५ आशियाई अधिकारक्षेत्रांतील प्रतिनिधी सहभागी होत आहेत."
+    ],
+    "static_gk": "भारतीय विमा नियामक आणि विकास प्राधिकरणाचे (IRDAI) मुख्यालय हैदराबाद येथे आहे.",
+    "mcqs": [
+     {
+      "question": "आशियाई विमा नियामक मंचाची (AFIR) २१ वी वार्षिक बैठक आणि परिषद कोठे आयोजित केली जात आहे?",
+      "options": [
+       "नवी दिल्ली",
+       "मुंबई",
+       "हैदराबाद",
+       "बेंगळुरू"
+      ],
+      "explanation": "ही परिषद IRDAI द्वारे हैदराबादमधील मंथन हॉल येथे आयोजित केली जात आहे."
+     },
+     {
+      "question": "आशियाई विमा नियामक मंचाचे (AFIR) सध्याचे अध्यक्ष कोण आहेत?",
+      "options": [
+       "श्री अजय सेठ",
+       "श्री अभिषेक देव",
+       "श्री राजेश अग्रवाल",
+       "श्री जितन राम मांझी"
+      ],
+      "explanation": "IRDAI चे अध्यक्ष श्री अजय सेठ हे डिसेंबर २०२५ पासून AFIR चे अध्यक्ष आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Insurance Regulatory and Development Authority of India",
+    "short": "IRDAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Asian Forum of Insurance Regulators",
+    "short": "AFIR",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "International Association of Insurance Supervisors",
+    "short": "IAIS",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Insurance Regulatory and Development Authority: Hyderabad",
+    "hi": "बीमा विनियामक और विकास प्राधिकरण का मुख्यालय: हैदराबाद",
+    "mr": "विमा नियामक आणि विकास प्राधिकरण चे मुख्यालय: हैदराबाद"
+   },
+   {
+    "en": "Headquarters of International Association of Insurance Supervisors: Basel"
+   },
+   {
+    "en": "International Association of Insurance Supervisors was established in 1994"
+   }
+  ]
+ },
+ {
+  "id": "9d23f77b4c00",
+  "date": "2026-12-14",
+  "time": "2026-12-14T22:28+05:30",
+  "region": "rajasthan",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Jaipur",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349540",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Nitin Gadkari inaugurates Rishabh Centre for Research and Innovation in Clean Energy",
+    "one_liner": "Union Minister Nitin Gadkari inaugurated the Rishabh Centre for Research and Innovation in Clean Energy at IIT Jodhpur on 14 December 2026.",
+    "summary": "Union Minister for Road Transport and Highways, Shri Nitin Gadkari, inaugurated the Rishabh Centre for Research and Innovation in Clean Energy (RCRICE) at IIT Jodhpur. The centre was established with a ₹70 crore contribution from Shri Narendra Goliya. Additionally, the Ministry of Road Transport and Highways announced a ₹25 crore project to establish a Centre of Excellence on Alternate Fuels and Biofuels at the institute to promote indigenous clean-energy technologies and sustainable transportation.",
+    "points": [
+     "Inaugurated on 14 December 2026 at IIT Jodhpur.",
+     "RCRICE established with a ₹70 crore contribution from Shri Narendra Goliya.",
+     "MoRTH announced ₹25 crore for a Centre of Excellence on Alternate Fuels and Biofuels.",
+     "RCRICE includes six research laboratories focusing on clean energy value chains."
+    ],
+    "static_gk": "IIT Jodhpur is located in the state of Rajasthan.",
+    "mcqs": [
+     {
+      "question": "Which institute hosts the newly inaugurated Rishabh Centre for Research and Innovation in Clean Energy?",
+      "options": [
+       "IIT Delhi",
+       "IIT Jodhpur",
+       "IIT Bombay",
+       "IIT Madras"
+      ],
+      "explanation": "The Rishabh Centre for Research and Innovation in Clean Energy was inaugurated at IIT Jodhpur."
+     },
+     {
+      "question": "What is the amount announced by the Ministry of Road Transport and Highways for the Centre of Excellence on Alternate Fuels and Biofuels?",
+      "options": [
+       "₹70 crore",
+       "₹13 crore",
+       "₹25 crore",
+       "₹50 crore"
+      ],
+      "explanation": "The Ministry announced a ₹25 crore project for the Centre of Excellence on Alternate Fuels and Biofuels."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নীতিন গড়কড়ী ক্লিন এনার্জিতে গবেষণা ও উদ্ভাবনের জন্য ঋষভ কেন্দ্র উদ্বোধন করলেন",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী নীতিন গড়কড়ী ২০২৬ সালের ১৪ ডিসেম্বর আইআইটি (IIT) যোধপুরে ক্লিন এনার্জিতে গবেষণা ও উদ্ভাবনের জন্য ঋষভ কেন্দ্র উদ্বোধন করেছেন।",
+    "summary": "কেন্দ্রীয় সড়ক পরিবহন ও মহাসড়ক মন্ত্রী শ্রী নীতিন গড়কড়ী আইআইটি (IIT) যোধপুরে ঋষভ সেন্টার ফর রিসার্চ অ্যান্ড ইনোভেশন ইন ক্লিন এনার্জি (RCRICE) উদ্বোধন করেছেন। শ্রী নরেন্দ্র গোলিয়ার ৭০ কোটি টাকা অনুদানে এই কেন্দ্রটি প্রতিষ্ঠিত হয়েছে। এছাড়া, দেশীয় ক্লিন-এনার্জি প্রযুক্তি এবং টেকসই পরিবহন প্রচারের জন্য ইনস্টিটিউটে অল্টারনেট ফিউয়েলস অ্যান্ড বায়োফিউয়েলস বিষয়ে একটি সেন্টার অফ এক্সিলেন্স স্থাপনের জন্য সড়ক পরিবহন ও মহাসড়ক মন্ত্রক ২৫ কোটি টাকার প্রকল্পের ঘোষণা করেছে।",
+    "points": [
+     "২০২৬ সালের ১৪ ডিসেম্বর আইআইটি (IIT) যোধপুরে এটি উদ্বোধন করা হয়।",
+     "শ্রী নরেন্দ্র গোলিয়ার ৭০ কোটি টাকা অনুদানে RCRICE প্রতিষ্ঠিত হয়েছে।",
+     "MoRTH অল্টারনেট ফিউয়েলস অ্যান্ড বায়োফিউয়েলস সেন্টার অফ এক্সিলেন্সের জন্য ২৫ কোটি টাকা ঘোষণা করেছে।",
+     "RCRICE-এ ক্লিন এনার্জি ভ্যালু চেইন কেন্দ্র করে ছয়টি গবেষণা পরীক্ষাগার রয়েছে।"
+    ],
+    "static_gk": "আইআইটি (IIT) যোধপুর রাজস্থান রাজ্যে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন ইনস্টিটিউট সদ্য inaugurated ঋষভ সেন্টার ফর রিসার্চ অ্যান্ড ইনোভেশন ইন ক্লিন এনার্জি হোস্ট করে?",
+      "options": [
+       "আইআইটি (IIT) দিল্লি",
+       "আইআইটি (IIT) যোধপুর",
+       "আইআইটি (IIT) বোম্বে",
+       "আইআইটি (IIT) মাদ্রাজ"
+      ],
+      "explanation": "আইআইটি (IIT) যোধপুরে ঋষভ সেন্টার ফর রিসার্চ অ্যান্ড ইনোভেশন ইন ক্লিন এনার্জি উদ্বোধন করা হয়েছে।"
+     },
+     {
+      "question": "অল্টারনেট ফিউয়েলস অ্যান্ড বায়োফিউয়েলস সেন্টার অফ এক্সিলেন্সের জন্য সড়ক পরিবহন ও মহাসড়ক মন্ত্রক দ্বারা ঘোষিত পরিমাণ কত?",
+      "options": [
+       "৭০ কোটি টাকা",
+       "১৩ কোটি টাকা",
+       "২৫ কোটি টাকা",
+       "৫০ কোটি টাকা"
+      ],
+      "explanation": "মন্ত্রক অল্টারনেট ফিউয়েলস অ্যান্ড বায়োফিউয়েলস সেন্টার অফ এক্সিলেন্সের জন্য ২৫ কোটি টাকার প্রকল্পের ঘোষণা করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "नितिन गडकरी ने स्वच्छ ऊर्जा में अनुसंधान और नवाचार के लिए ऋषभ केंद्र का उद्घाटन किया",
+    "one_liner": "केंद्रीय मंत्री नितिन गडकरी ने 14 दिसंबर 2026 को आईआईटी (IIT) जोधपुर में स्वच्छ ऊर्जा में अनुसंधान और नवाचार के लिए ऋषभ केंद्र का उद्घाटन किया।",
+    "summary": "सड़क परिवहन और राजमार्ग केंद्रीय मंत्री श्री नितिन गडकरी ने आईआईटी (IIT) जोधपुर में स्वच्छ ऊर्जा में अनुसंधान और नवाचार के लिए ऋषभ केंद्र (RCRICE) का उद्घाटन किया। इस केंद्र की स्थापना श्री नरेंद्र गोलिया के 70 करोड़ रुपये के योगदान से की गई थी। इसके अलावा, सड़क परिवहन और राजमार्ग मंत्रालय ने स्वदेशी स्वच्छ-ऊर्जा प्रौद्योगिकियों और टिकाऊ परिवहन को बढ़ावा देने के लिए संस्थान में वैकल्पिक ईंधन और जैव ईंधन पर उत्कृष्टता केंद्र स्थापित करने के लिए 25 करोड़ रुपये की परियोजना की घोषणा की।",
+    "points": [
+     "14 दिसंबर 2026 को आईआईटी (IIT) जोधपुर में उद्घाटन किया गया।",
+     "श्री नरेंद्र गोलिया के 70 करोड़ रुपये के योगदान से RCRICE स्थापित किया गया।",
+     "MoRTH ने वैकल्पिक ईंधन और जैव ईंधन पर उत्कृष्टता केंद्र के लिए 25 करोड़ रुपये की घोषणा की।",
+     "RCRICE में स्वच्छ ऊर्जा मूल्य श्रृंखलाओं पर ध्यान केंद्रित करने वाली छह शोध प्रयोगशालाएं शामिल हैं।"
+    ],
+    "static_gk": "आईआईटी (IIT) जोधपुर राजस्थान राज्य में स्थित है।",
+    "mcqs": [
+     {
+      "question": "नवनिर्मित ऋषभ सेंटर फॉर रिसर्च एंड इनोवेशन इन क्लीन एनर्जी की मेजबानी कौन सा संस्थान करता है?",
+      "options": [
+       "आईआईटी (IIT) दिल्ली",
+       "आईआईटी (IIT) जोधपुर",
+       "आईआईटी (IIT) बॉम्बे",
+       "आईआईटी (IIT) मद्रास"
+      ],
+      "explanation": "स्वच्छ ऊर्जा में अनुसंधान और नवाचार के लिए ऋषभ केंद्र का उद्घाटन आईआईटी (IIT) जोधपुर में किया गया था।"
+     },
+     {
+      "question": "वैकल्पिक ईंधन और जैव ईंधन पर उत्कृष्टता केंद्र के लिए सड़क परिवहन और राजमार्ग मंत्रालय द्वारा घोषित राशि क्या है?",
+      "options": [
+       "70 करोड़ रुपये",
+       "13 करोड़ रुपये",
+       "25 करोड़ रुपये",
+       "50 करोड़ रुपये"
+      ],
+      "explanation": "मंत्रालय ने वैकल्पिक ईंधन और जैव ईंधन पर उत्कृष्टता केंद्र के लिए 25 करोड़ रुपये की परियोजना की घोषणा की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नितीन गडकरी यांच्या हस्ते 'ऋषभ सेंटर फॉर रिसर्च अँड इनोव्हेशन इन क्लीन एनर्जी'चे उद्घाटन",
+    "one_liner": "केंद्रीय मंत्री नितीन गडकरी यांनी १४ डिसेंबर २०२६ रोजी IIT जोधपूर येथे ऋषभ सेंटर फॉर रिसर्च अँड इनोव्हेशन इन क्लीन एनर्जीचे उद्घाटन केले.",
+    "summary": "केंद्रीय रस्ते वाहतूक आणि महामार्ग मंत्री श्री नितीन गडकरी यांनी IIT जोधपूर येथे ऋषभ सेंटर फॉर रिसर्च अँड इनोव्हेशन इन क्लीन एनर्जी (RCRICE) चे उद्घाटन केले. हे केंद्र श्री नरेंद्र गोलिया यांच्या ७० कोटी रुपयांच्या योगदानातून स्थापन करण्यात आले आहे. याव्यतिरिक्त, रस्ते वाहतूक आणि महामार्ग मंत्रालयाने स्वदेशी स्वच्छ-ऊर्जा तंत्रज्ञान आणि शाश्वत वाहतुकीला प्रोत्साहन देण्यासाठी संस्थेत 'सेंटर ऑफ एक्सलन्स ऑन अल्टरनेट फ्युएल्स अँड बायोफ्युएल्स' स्थापन करण्यासाठी २५ कोटी रुपयांच्या प्रकल्पाची घोषणा केली आहे.",
+    "points": [
+     "१४ डिसेंबर २०२६ रोजी IIT जोधपूर येथे उद्घाटन झाले.",
+     "RCRICE ची स्थापना श्री नरेंद्र गोलिया यांच्या ७० कोटी रुपयांच्या योगदानातून झाली.",
+     "MoRTH ने सेंटर ऑफ एक्सलन्स ऑन अल्टरनेट फ्युएल्स अँड बायोफ्युएल्ससाठी २५ कोटी रुपयांची घोषणा केली.",
+     "RCRICE मध्ये स्वच्छ ऊर्जा मूल्य साखळीवर लक्ष केंद्रित करणाऱ्या सहा संशोधन प्रयोगशाळांचा समावेश आहे."
+    ],
+    "static_gk": "IIT जोधपूर हे राजस्थान राज्यात स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "नुकतेच उद्घाटन झालेले ऋषभ सेंटर फॉर रिसर्च अँड इनोव्हेशन इन क्लीन एनर्जी कोणत्या संस्थेत आहे?",
+      "options": [
+       "IIT दिल्ली",
+       "IIT जोधपूर",
+       "IIT बॉम्बे",
+       "IIT मद्रास"
+      ],
+      "explanation": "ऋषभ सेंटर फॉर रिसर्च अँड इनोव्हेशन इन क्लीन एनर्जीचे उद्घाटन IIT जोधपूर येथे करण्यात आले."
+     },
+     {
+      "question": "सेंटर ऑफ एक्सलन्स ऑन अल्टरनेट फ्युएल्स अँड बायोफ्युएल्ससाठी रस्ते वाहतूक आणि महामार्ग मंत्रालयाने किती रकमेची घोषणा केली आहे?",
+      "options": [
+       "७० कोटी रुपये",
+       "१३ कोटी रुपये",
+       "२५ कोटी रुपये",
+       "५० कोटी रुपये"
+      ],
+      "explanation": "मंत्रालयाने सेंटर ऑफ एक्सलन्स ऑन अल्टरनेट फ्युएल्स अँड बायोफ्युएल्ससाठी २५ कोटी रुपयांच्या प्रकल्पाची घोषणा केली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Institute of Technology Jodhpur",
+    "short": "IIT Jodhpur",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Road Transport and Highways",
+    "short": "MoRTH",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Rajasthan",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Rajasthan: Jaipur",
+    "bn": "রাজস্থান-এর রাজধানী: জয়পুর",
+    "hi": "राजस्थान की राजधानी: जयपुर",
+    "mr": "राजस्थान ची राजधानी: जयपूर"
+   }
+  ]
+ },
+ {
+  "id": "b0e41a424ef9",
+  "date": "2026-12-14",
+  "time": "2026-12-14T22:28+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "Bank",
+   "UPSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349607",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "APEDA launches BHARATI Phase II for export readiness of FPOs and FPCs",
+    "one_liner": "APEDA launched BHARATI Phase II to support 100–120 Farmer Producer Organisations and Companies in enhancing their export capabilities.",
+    "summary": "The Agricultural and Processed Food Products Export Development Authority (APEDA) launched BHARATI Phase II in New Delhi. This initiative aims to assist 100–120 Farmer Producer Organisations (FPOs) and Farmer Producer Companies (FPCs) in transitioning from raw commodity sales to value-added, export-oriented products. The programme, implemented in partnership with NABARD, provides mentorship, industry immersion, and training on quality standards and global market access, with a target of 33% representation for women-led enterprises.",
+    "points": [
+     "Launched by APEDA at Vanijya Bhawan, New Delhi.",
+     "Targets 100–120 FPOs and FPCs for export readiness.",
+     "Includes 100 hours of curated learning and 20 hours of industry immersion.",
+     "Strategic partnership with NABARD and NABKISAN Finance."
+    ],
+    "static_gk": "APEDA functions under the Ministry of Commerce and Industry, Government of India.",
+    "mcqs": [
+     {
+      "question": "What is the primary objective of the BHARATI Phase II initiative?",
+      "options": [
+       "To provide direct cash subsidies to farmers",
+       "To strengthen export readiness of FPOs and FPCs",
+       "To build new cold storage facilities in rural areas",
+       "To promote organic farming in urban regions"
+      ],
+      "explanation": "BHARATI Phase II aims to nurture innovation and accelerate the participation of farmer-led enterprises in international markets."
+     },
+     {
+      "question": "What is the target representation for women-led FPOs and FPCs under BHARATI Phase II?",
+      "options": [
+       "At least 25 per cent",
+       "At least 33 per cent",
+       "At least 50 per cent",
+       "At least 10 per cent"
+      ],
+      "explanation": "The initiative targets ensuring at least 33 per cent representation of women-led FPOs and FPCs."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এপেডা (APEDA) এফপিও (FPO) এবং এফপিসি (FPC)-গুলির রপ্তানি প্রস্তুতি বাড়াতে ভারতী দ্বিতীয় পর্যায় চালু করল",
+    "one_liner": "এপেডা (APEDA) ১০০-১২০টি কৃষক উৎপাদক সংস্থা এবং কোম্পানিকে তাদের রপ্তানি ক্ষমতা বৃদ্ধিতে সহায়তা করার জন্য ভারতী দ্বিতীয় পর্যায় চালু করেছে।",
+    "summary": "কৃষি ও প্রক্রিয়াজাত খাদ্য পণ্য রপ্তানি উন্নয়ন কর্তৃপক্ষ (APEDA) নয়াদিল্লিতে ভারতী দ্বিতীয় পর্যায় চালু করেছে। এই উদ্যোগের লক্ষ্য হল ১০০-১২০টি কৃষক উৎপাদক সংস্থা (FPO) এবং কৃষক উৎপাদক কোম্পানি (FPC)-কে কাঁচা পণ্য বিক্রি থেকে মূল্য সংযোজিত, রপ্তানিমুখী পণ্যে রূপান্তর করতে সহায়তা করা। নাবার্ড (NABARD)-এর সাথে অংশীদারিত্বে বাস্তবায়িত এই প্রোগ্রামটি গুণমান মান এবং বিশ্ব বাজারে প্রবেশাধিকারের উপর মেন্টরশিপ, ইন্ডাস্ট্রি ইমার্শন এবং প্রশিক্ষণ প্রদান করে, যেখানে নারী-নেতৃত্বাধীন উদ্যোগগুলির জন্য ৩৩ শতাংশ প্রতিনিধিত্বের লক্ষ্যমাত্রা রয়েছে।",
+    "points": [
+     "নয়াদিল্লির বাণিজ্য ভবনে এপেডা (APEDA) এটি চালু করেছে।",
+     "রপ্তানি প্রস্তুতির জন্য ১০০-১২০টি FPO এবং FPC-কে লক্ষ্য করা হয়েছে।",
+     "১০০ ঘন্টা কিউরেটেড লার্নিং এবং ২০ ঘন্টা ইন্ডাস্ট্রি ইমার্শন অন্তর্ভুক্ত রয়েছে।",
+     "নাবার্ড (NABARD) এবং নাবকিসান ফাইন্যান্সের সাথে কৌশলগত অংশীদারিত্ব।"
+    ],
+    "static_gk": "এপেডা (APEDA) ভারত সরকারের বাণিজ্য ও শিল্প মন্ত্রকের অধীনে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "ভারতী দ্বিতীয় পর্যায় উদ্যোগের প্রাথমিক উদ্দেশ্য কী?",
+      "options": [
+       "কৃষকদের সরাসরি নগদ ভর্তুকি প্রদান করা",
+       "FPO এবং FPC-গুলির রপ্তানি প্রস্তুতি শক্তিশালী করা",
+       "গ্রামীণ এলাকায় নতুন কোল্ড স্টোরেজ সুবিধা তৈরি করা",
+       "শহরাঞ্চলে জৈব কৃষির প্রচার করা"
+      ],
+      "explanation": "ভারতী দ্বিতীয় পর্যায়-এর লক্ষ্য হল আন্তর্জাতিক বাজারে কৃষক-নেতৃত্বাধীন উদ্যোগগুলির অংশগ্রহণকে ত্বরান্বিত করা এবং উদ্ভাবনকে উৎসাহিত করা।"
+     },
+     {
+      "question": "ভারতী দ্বিতীয় পর্যায়-এর অধীনে নারী-নেতৃত্বাধীন FPO এবং FPC-গুলির জন্য লক্ষ্যমাত্রা প্রতিনিধিত্ব কত?",
+      "options": [
+       "কমপক্ষে ২৫ শতাংশ",
+       "কমপক্ষে ৩৩ শতাংশ",
+       "কমপক্ষে ৫০ শতাংশ",
+       "কমপক্ষে ১০ শতাংশ"
+      ],
+      "explanation": "এই উদ্যোগটি নারী-নেতৃত্বাধীন FPO এবং FPC-গুলির কমপক্ষে ৩৩ শতাংশ প্রতিনিধিত্ব নিশ্চিত করার লক্ষ্য রাখে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अपीडा (APEDA) ने एफपीओ (FPO) और एफपीसी (FPC) की निर्यात तैयारी के लिए भारती चरण II लॉन्च किया",
+    "one_liner": "अपीडा (APEDA) ने 100-120 किसान उत्पादक संगठनों और कंपनियों को उनकी निर्यात क्षमताओं को बढ़ाने में सहायता के लिए भारती चरण II लॉन्च किया।",
+    "summary": "कृषि और प्रसंस्कृत खाद्य उत्पाद निर्यात विकास प्राधिकरण (APEDA) ने नई दिल्ली में भारती चरण II लॉन्च किया। इस पहल का उद्देश्य 100-120 किसान उत्पादक संगठनों (FPO) और किसान उत्पादक कंपनियों (FPC) को कच्चे जिंस की बिक्री से मूल्य-वर्धन, निर्यात-उन्मुख उत्पादों में बदलने में सहायता करना है। नाबार्ड (NABARD) के साथ साझेदारी में कार्यान्वित कार्यक्रम, महिलाओं के नेतृत्व वाले उद्यमों के लिए 33 प्रतिशत प्रतिनिधित्व के लक्ष्य के साथ, गुणवत्ता मानकों और वैश्विक बाजार तक पहुंच पर सलाह, उद्योग विसर्जन और प्रशिक्षण प्रदान करता है।",
+    "points": [
+     "वाणिज्य भवन, नई दिल्ली में अपीडा (APEDA) द्वारा लॉन्च किया गया।",
+     "निर्यात की तैयारी के लिए 100-120 FPO और FPC को लक्षित करता है।",
+     "100 घंटे की क्यूरेटेड लर्निंग और 20 घंटे का उद्योग विसर्जन शामिल है।",
+     "नाबार्ड (NABARD) और नाबकिसन फाइनेंस (NABKISAN Finance) के साथ रणनीतिक साझेदारी।"
+    ],
+    "static_gk": "अपीडा (APEDA) भारत सरकार के वाणिज्य और उद्योग मंत्रालय के अधीन कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "भारती चरण II पहल का प्राथमिक उद्देश्य क्या है?",
+      "options": [
+       "किसानों को प्रत्यक्ष नकद सब्सिडी प्रदान करना",
+       "FPO और FPC की निर्यात तैयारी को मजबूत करना",
+       "ग्रामीण क्षेत्रों में नए कोल्ड स्टोरेज का निर्माण करना",
+       "शहरी क्षेत्रों में जैविक खेती को बढ़ावा देना"
+      ],
+      "explanation": "भारती चरण II का उद्देश्य अंतरराष्ट्रीय बाजारों में नवाचार का पोषण करना और किसान के नेतृत्व वाले उद्यमों की भागीदारी में तेजी लाना है।"
+     },
+     {
+      "question": "भारती चरण II के तहत महिलाओं के नेतृत्व वाले FPO और FPC के लिए लक्षित प्रतिनिधित्व क्या है?",
+      "options": [
+       "कम से कम 25 प्रतिशत",
+       "कम से कम 33 प्रतिशत",
+       "कम से कम 50 प्रतिशत",
+       "कम से कम 10 प्रतिशत"
+      ],
+      "explanation": "यह पहल महिलाओं के नेतृत्व वाले FPO और FPC के कम से कम 33 प्रतिशत प्रतिनिधित्व को सुनिश्चित करने का लक्ष्य रखती है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "APEDA ने FPO आणि FPC च्या निर्यात सज्जतेसाठी 'भारती' (BHARATI) फेज II लाँच केले",
+    "one_liner": "APEDA ने १००-१२० शेतकरी उत्पादक संस्था (FPO) आणि कंपन्यांना (FPC) त्यांच्या निर्यात क्षमता वाढवण्यासाठी मदत करण्यासाठी 'भारती' फेज II लाँच केले.",
+    "summary": "कृषी आणि प्रक्रियायुक्त खाद्य उत्पादन निर्यात विकास प्राधिकरणाने (APEDA) नवी दिल्लीत 'भारती' (BHARATI) फेज II लाँच केले. या उपक्रमाचा उद्देश १००-१२० शेतकरी उत्पादक संस्था (FPO) आणि शेतकरी उत्पादक कंपन्यांना (FPC) कच्च्या मालाच्या विक्रीकडून मूल्यवर्धित, निर्यात-केंद्रित उत्पादनांकडे वळण्यास मदत करणे हा आहे. NABARD च्या भागीदारीत राबवलेला हा कार्यक्रम मार्गदर्शन, उद्योग अनुभव आणि गुणवत्ता मानके व जागतिक बाजारपेठेत प्रवेशासाठी प्रशिक्षण प्रदान करतो, ज्यामध्ये महिला नेतृत्वाखालील उद्योगांसाठी ३३ टक्के प्रतिनिधित्वाचे उद्दिष्ट ठेवण्यात आले आहे.",
+    "points": [
+     "APEDA द्वारे वाणिज्य भवन, नवी दिल्ली येथे लाँच करण्यात आले.",
+     "निर्यात सज्जतेसाठी १००-१२० FPO आणि FPC चे लक्ष्य.",
+     "१०० तासांचे क्युरेटेड शिक्षण आणि २० तासांचे उद्योग अनुभव समाविष्ट.",
+     "NABARD आणि NABKISAN फायनान्ससोबत धोरणात्मक भागीदारी."
+    ],
+    "static_gk": "APEDA हे भारत सरकारच्या वाणिज्य आणि उद्योग मंत्रालयांतर्गत कार्य करते.",
+    "mcqs": [
+     {
+      "question": "भारती (BHARATI) फेज II उपक्रमाचा मुख्य उद्देश काय आहे?",
+      "options": [
+       "शेतकऱ्यांना थेट रोख अनुदान देणे",
+       "FPO आणि FPC ची निर्यात सज्जता मजबूत करणे",
+       "ग्रामीण भागात नवीन शीतगृहे बांधणे",
+       "शहरी भागात सेंद्रिय शेतीला प्रोत्साहन देणे"
+      ],
+      "explanation": "भारती फेज II चा उद्देश नाविन्यपूर्णतेला चालना देणे आणि आंतरराष्ट्रीय बाजारपेठेत शेतकरी-नेतृत्वाखालील उद्योगांचा सहभाग वाढवणे हा आहे."
+     },
+     {
+      "question": "भारती फेज II अंतर्गत महिला नेतृत्वाखालील FPO आणि FPC साठी किती प्रतिनिधित्वाचे उद्दिष्ट आहे?",
+      "options": [
+       "किमान २५ टक्के",
+       "किमान ३३ टक्के",
+       "किमान ५० टक्के",
+       "किमान १० टक्के"
+      ],
+      "explanation": "या उपक्रमात महिला नेतृत्वाखालील FPO आणि FPC चे किमान ३३ टक्के प्रतिनिधित्व सुनिश्चित करण्याचे उद्दिष्ट आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Agricultural and Processed Food Products Export Development Authority",
+    "short": "APEDA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Bank for Agriculture and Rural Development",
+    "short": "NABARD",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of National Bank for Agriculture and Rural Development: Mumbai",
+    "bn": "ন্যাশনাল ব্যাংক ফর এগ্রিকালচার অ্যান্ড রুরাল ডেভেলপমেন্ট-এর সদর দপ্তর: মুম্বই",
+    "hi": "राष्ट्रीय कृषि और ग्रामीण विकास बैंक का मुख्यालय: मुम्बई",
+    "mr": "राष्ट्रीय शेती व ग्रामीण विकास बँक चे मुख्यालय: मुंबई"
+   }
+  ]
+ },
+ {
+  "id": "c273efc0d636",
+  "date": "2026-12-14",
+  "time": "2026-12-14T22:28+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349614",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "National RAMP Conclave held to showcase MSME sector innovations",
+    "one_liner": "The Ministry of MSME organised the National RAMP Conclave to strengthen MSME resilience and competitiveness through state-led innovations.",
+    "summary": "The Ministry of MSME hosted the National RAMP Conclave-cum-6th Meeting of the National MSME Council in New Delhi. The Raising and Accelerating MSME Performance (RAMP) programme, supported by the World Bank, aims to enhance MSME competitiveness through Centre-State collaboration. During the event, the Minister launched an Online Dispute Resolution (ODR) awareness campaign and the MSME-TEAM film to promote digital dispute resolution and e-commerce adoption among small enterprises across all 36 States and UTs.",
+    "points": [
+     "RAMP is a World Bank-supported Central Sector Scheme.",
+     "All 36 States and UTs are participating in the RAMP programme.",
+     "Launched ODR awareness campaign and MSME-TEAM film.",
+     "Focuses on six pillars: Formalisation, Digitalisation, Innovation, Market Access, Jobs/Skills, and Finance."
+    ],
+    "static_gk": "The RAMP programme was launched in June 2022.",
+    "mcqs": [
+     {
+      "question": "Which international organisation supports the RAMP programme?",
+      "options": [
+       "International Monetary Fund",
+       "World Bank",
+       "Asian Development Bank",
+       "World Trade Organization"
+      ],
+      "explanation": "The Raising and Accelerating MSME Performance (RAMP) programme is a World Bank supported Central Sector Scheme."
+     },
+     {
+      "question": "How many States and UTs are participating in the RAMP programme?",
+      "options": [
+       "28",
+       "36",
+       "30",
+       "32"
+      ],
+      "explanation": "All 36 States and UTs are participating in the RAMP programme."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এমএসএমই (MSME) খাতের উদ্ভাবন প্রদর্শনের জন্য জাতীয় র‍্যাম্প (RAMP) কনক্লেভ অনুষ্ঠিত হয়েছে",
+    "one_liner": "এমএসএমই (MSME) মন্ত্রক রাজ্য-নেতৃত্বাধীন উদ্ভাবনের মাধ্যমে এমএসএমই স্থিতিস্থাপকতা এবং প্রতিযোগিতা শক্তিশালী করার জন্য জাতীয় র‍্যাম্প (RAMP) কনক্লেভ আয়োজন করেছে।",
+    "summary": "এমএসএমই (MSME) মন্ত্রক নয়াদিল্লিতে জাতীয় র‍্যাম্প (RAMP) কনক্লেভ-কাম-ষষ্ঠ জাতীয় এমএসএমই কাউন্সিল বৈঠক আয়োজন করেছে। বিশ্বব্যাংকের সমর্থনে রেইজিং অ্যান্ড অ্যাকসেলেরেটিং এমএসএমই পারফরম্যান্স (RAMP) প্রোগ্রামটির লক্ষ্য হল কেন্দ্র-রাজ্য সহযোগিতার মাধ্যমে এমএসএমই প্রতিযোগিতা বৃদ্ধি করা। ইভেন্ট চলাকালীন, মন্ত্রী সমস্ত ৩৬টি রাজ্য এবং কেন্দ্রশাসিত অঞ্চলের ক্ষুদ্র উদ্যোগগুলির মধ্যে ডিজিটাল বিরোধ নিষ্পত্তি এবং ই-কমার্স গ্রহণ প্রচারের জন্য একটি অনলাইন বিরোধ নিষ্পত্তি (ODR) সচেতনতা অভিযান এবং এমএসএমই-টিম চলচ্চিত্র চালু করেছেন।",
+    "points": [
+     "RAMP হল বিশ্বব্যাংক সমর্থিত একটি কেন্দ্রীয় ক্ষেত্রগত স্কিম।",
+     "সমস্ত ৩৬টি রাজ্য এবং কেন্দ্রশাসিত অঞ্চল RAMP প্রোগ্রামে অংশগ্রহণ করছে।",
+     "ODR সচেতনতা অভিযান এবং এমএসএমই-টিম চলচ্চিত্র চালু করা হয়েছে।",
+     "ছয়টি স্তম্ভের উপর ফোকাস করা হয়েছে: আনুষ্ঠানিকীকরণ, ডিজিটাইজেশন, উদ্ভাবন, বাজার প্রবেশাধিকার, চাকরি/দক্ষতা এবং অর্থ।"
+    ],
+    "static_gk": "২০২২ সালের জুনে RAMP প্রোগ্রামটি চালু করা হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "কোন আন্তর্জাতিক সংস্থা RAMP প্রোগ্রামটিকে সমর্থন করে?",
+      "options": [
+       "আন্তর্জাতিক মুদ্রা তহবিল",
+       "বিশ্বব্যাংক",
+       "এশিয়ান ডেভেলপমেন্ট ব্যাংক",
+       "বিশ্ব বাণিজ্য সংস্থা"
+      ],
+      "explanation": "রেইজিং অ্যান্ড অ্যাকসেলেরেটিং এমএসএমই পারফরম্যান্স (RAMP) প্রোগ্রামটি একটি বিশ্বব্যাংক সমর্থিত কেন্দ্রীয় ক্ষেত্রগত স্কিম।"
+     },
+     {
+      "question": "কতগুলি রাজ্য এবং কেন্দ্রশাসিত অঞ্চল RAMP প্রোগ্রামে অংশগ্রহণ করছে?",
+      "options": [
+       "২৮",
+       "৩৬",
+       "৩০",
+       "৩২"
+      ],
+      "explanation": "সমস্ত ৩৬টি রাজ্য এবং কেন্দ্রশাসিত অঞ্চল RAMP প্রোগ্রামে অংশগ্রহণ করছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सूक्ष्म, लघु और मध्यम उद्यम (MSME) क्षेत्र के नवाचारों को प्रदर्शित करने के लिए राष्ट्रीय रैंप (RAMP) सम्मेलन आयोजित किया गया",
+    "one_liner": "सूक्ष्म, लघु और मध्यम उद्यम (MSME) मंत्रालय ने राज्य के नेतृत्व वाले नवाचारों के माध्यम से सूक्ष्म, लघु और मध्यम उद्यम (MSME) लचीलेपन और प्रतिस्पर्धात्मकता को मजबूत करने के लिए राष्ट्रीय रैंप (RAMP) सम्मेलन का आयोजन किया।",
+    "summary": "सूक्ष्म, लघु और मध्यम उद्यम (MSME) मंत्रालय ने नई दिल्ली में राष्ट्रीय रैंप (RAMP) सम्मेलन-सह-राष्ट्रीय एमएसएमई (MSME) परिषद की 6वीं बैठक की मेजबानी की। विश्व बैंक द्वारा समर्थित राइजिंग एंड एक्सीलरेटिंग एमएसएमई परफॉर्मेंस (RAMP) कार्यक्रम का उद्देश्य केंद्र-राज्य सहयोग के माध्यम से सूक्ष्म, लघु और मध्यम उद्यम (MSME) प्रतिस्पर्धात्मकता को बढ़ाना है। इस कार्यक्रम के दौरान, मंत्री ने सभी 36 राज्यों और केंद्र शासित प्रदेशों में छोटे उद्यमों के बीच डिजिटल विवाद समाधान और ई-कॉमर्स अपनाने को बढ़ावा देने के लिए एक ऑनलाइन विवाद समाधान (ODR) जागरूकता अभियान और एमएसएमई-टीम (MSME-TEAM) फिल्म का शुभारंभ किया।",
+    "points": [
+     "रैंप (RAMP) विश्व बैंक समर्थित केंद्रीय क्षेत्र की योजना है।",
+     "सभी 36 राज्य और केंद्र शासित प्रदेश रैंप (RAMP) कार्यक्रम में भाग ले रहे हैं।",
+     "ओडीआर (ODR) जागरूकता अभियान और एमएसएमई-टीम (MSME-TEAM) फिल्म का शुभारंभ किया गया।",
+     "छह स्तंभों पर केंद्रित: औपचारिकरण, डिजिटलीकरण, नवाचार, बाजार तक पहुंच, नौकरियां/कौशल और वित्त।"
+    ],
+    "static_gk": "रैंप (RAMP) कार्यक्रम जून 2022 में शुरू किया गया था।",
+    "mcqs": [
+     {
+      "question": "कौन सा अंतरराष्ट्रीय संगठन रैंप (RAMP) कार्यक्रम का समर्थन करता है?",
+      "options": [
+       "अंतर्राष्ट्रीय मुद्रा कोष",
+       "विश्व बैंक",
+       "एशियाई विकास बैंक",
+       "विश्व व्यापार संगठन"
+      ],
+      "explanation": "राइजिंग एंड एक्सीलरेटिंग एमएसएमई परफॉर्मेंस (RAMP) कार्यक्रम विश्व बैंक समर्थित केंद्रीय क्षेत्र की योजना है।"
+     },
+     {
+      "question": "कितने राज्य और केंद्र शासित प्रदेश रैंप (RAMP) कार्यक्रम में भाग ले रहे हैं?",
+      "options": [
+       "28",
+       "36",
+       "30",
+       "32"
+      ],
+      "explanation": "सभी 36 राज्य और केंद्र शासित प्रदेश रैंप (RAMP) कार्यक्रम में भाग ले रहे हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "MSME क्षेत्रातील नवकल्पना प्रदर्शित करण्यासाठी राष्ट्रीय RAMP कॉन्क्लेव्ह आयोजित",
+    "one_liner": "MSME मंत्रालयाने राज्य-नेतृत्वाखालील नवकल्पनांद्वारे MSME ची लवचिकता आणि स्पर्धात्मकता मजबूत करण्यासाठी राष्ट्रीय RAMP कॉन्क्लेव्हचे आयोजन केले.",
+    "summary": "MSME मंत्रालयाने नवी दिल्लीत राष्ट्रीय RAMP कॉन्क्लेव्ह आणि राष्ट्रीय MSME परिषदेच्या ६ व्या बैठकीचे आयोजन केले. जागतिक बँकेच्या (World Bank) पाठिंब्याने राबवला जाणारा 'रेझिंग अँड ॲक्सिलरेटिंग MSME परफॉर्मन्स' (RAMP) कार्यक्रम केंद्र-राज्य सहकार्यातून MSME ची स्पर्धात्मकता वाढवण्याचे उद्दिष्ट ठेवतो. कार्यक्रमादरम्यान, मंत्र्यांनी ऑनलाइन विवाद निवारण (ODR) जागरूकता मोहीम आणि सर्व ३६ राज्ये व केंद्रशासित प्रदेशांमधील लघु उद्योगांमध्ये डिजिटल विवाद निवारण आणि ई-कॉमर्सचा अवलंब वाढवण्यासाठी 'MSME-TEAM' चित्रपट लाँच केला.",
+    "points": [
+     "RAMP ही जागतिक बँकेच्या पाठिंब्याने राबवली जाणारी केंद्रीय क्षेत्रातील योजना आहे.",
+     "सर्व ३६ राज्ये आणि केंद्रशासित प्रदेश RAMP कार्यक्रमात सहभागी होत आहेत.",
+     "ODR जागरूकता मोहीम आणि MSME-TEAM चित्रपट लाँच केला.",
+     "सहा स्तंभांवर लक्ष केंद्रित: औपचारिकीकरण, डिजिटलायझेशन, नवकल्पना, बाजारपेठ प्रवेश, नोकऱ्या/कौशल्ये आणि वित्त."
+    ],
+    "static_gk": "RAMP कार्यक्रम जून २०२२ मध्ये लाँच करण्यात आला होता.",
+    "mcqs": [
+     {
+      "question": "कोणती आंतरराष्ट्रीय संस्था RAMP कार्यक्रमाला पाठिंबा देते?",
+      "options": [
+       "आंतरराष्ट्रीय नाणेनिधी (IMF)",
+       "जागतिक बँक (World Bank)",
+       "आशियाई विकास बँक (ADB)",
+       "जागतिक व्यापार संघटना (WTO)"
+      ],
+      "explanation": "रेझिंग अँड ॲक्सिलरेटिंग MSME परफॉर्मन्स (RAMP) कार्यक्रम ही जागतिक बँकेच्या पाठिंब्याने राबवली जाणारी केंद्रीय क्षेत्रातील योजना आहे."
+     },
+     {
+      "question": "RAMP कार्यक्रमात किती राज्ये आणि केंद्रशासित प्रदेश सहभागी आहेत?",
+      "options": [
+       "२८",
+       "३६",
+       "३०",
+       "३२"
+      ],
+      "explanation": "सर्व ३६ राज्ये आणि केंद्रशासित प्रदेश RAMP कार्यक्रमात सहभागी आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Micro, Small and Medium Enterprises",
+    "short": "MSME",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "World Bank",
+    "short": "",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "World Bank was established in 1945",
+    "bn": "বিশ্ব ব্যাংক প্রতিষ্ঠিত হয় 1945 সালে",
+    "hi": "विश्व बैंक की स्थापना: 1945",
+    "mr": "जागतिक बँक ची स्थापना: 1945"
+   }
+  ]
+ },
+ {
   "id": "e7c716daae75",
   "date": "2026-12-14",
   "time": "2026-12-14T18:32+05:30",

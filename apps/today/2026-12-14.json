@@ -2,6 +2,614 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "4e4518f5c5c8",
+   "date": "2026-12-14",
+   "time": "2026-12-14T22:28+05:30",
+   "category": "banking",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "Bank",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349518",
+   "text": {
+    "title": "DFS Launches e-DRT 2.0 for Efficient Debt Recovery Tribunal Operations",
+    "one_liner": "The Department of Financial Services launched e-DRT 2.0 to enhance transparency and efficiency in Debts Recovery Tribunals through digital transformation.",
+    "summary": "The Department of Financial Services (DFS) has launched e-DRT 2.0 to modernize the functioning of Debts Recovery Tribunals (DRTs) and Debts Recovery Appellate Tribunals (DRATs). This upgraded platform aims to minimize manual intervention, streamline case workflows, and improve data management. It offers stakeholders features like easier e-filing, online record inspection, and improved access to Management Information System (MIS) reports, ultimately strengthening accountability and the overall efficiency of the debt recovery ecosystem in India.",
+    "key_points": [
+     "Platform launched by the Secretary, Department of Financial Services.",
+     "Aims to reduce case processing time and manual intervention.",
+     "Provides enhanced digital facilities for litigants, banks, and advocates.",
+     "Strengthens transparency and accountability in DRTs and DRATs."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the primary objective of the newly launched e-DRT 2.0 platform?",
+     "options": [
+      "To provide direct loans to MSMEs",
+      "To digitize and improve the efficiency of Debt Recovery Tribunals",
+      "To regulate the stock market operations",
+      "To manage national pension schemes"
+     ],
+     "answer": 1,
+     "explanation": "e-DRT 2.0 is designed to enhance the digital transformation, transparency, and efficiency of Debts Recovery Tribunals."
+    },
+    {
+     "question": "Which department launched the e-DRT 2.0 platform?",
+     "options": [
+      "Department of Economic Affairs",
+      "Department of Revenue",
+      "Department of Financial Services",
+      "Department of Investment and Public Asset Management"
+     ],
+     "answer": 2,
+     "explanation": "The platform was launched by the Secretary of the Department of Financial Services (DFS) under the Ministry of Finance."
+    }
+   ],
+   "mcq": {
+    "question": "What is the primary objective of the newly launched e-DRT 2.0 platform?",
+    "options": [
+     "To provide direct loans to MSMEs",
+     "To digitize and improve the efficiency of Debt Recovery Tribunals",
+     "To regulate the stock market operations",
+     "To manage national pension schemes"
+    ],
+    "answer": 1,
+    "explanation": "e-DRT 2.0 is designed to enhance the digital transformation, transparency, and efficiency of Debts Recovery Tribunals."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "DFS Launches e-DRT 2.0 for Efficient Debt Recovery Tribunal Operations",
+    "one_liner": "The Department of Financial Services launched e-DRT 2.0 to enhance transparency and efficiency in Debts Recovery Tribunals through digital transformation.",
+    "summary": "The Department of Financial Services (DFS) has launched e-DRT 2.0 to modernize the functioning of Debts Recovery Tribunals (DRTs) and Debts Recovery Appellate Tribunals (DRATs). This upgraded platform aims to minimize manual intervention, streamline case workflows, and improve data management. It offers stakeholders features like easier e-filing, online record inspection, and improved access to Management Information System (MIS) reports, ultimately strengthening accountability and the overall efficiency of the debt recovery ecosystem in India.",
+    "key_points": [
+     "Platform launched by the Secretary, Department of Financial Services.",
+     "Aims to reduce case processing time and manual intervention.",
+     "Provides enhanced digital facilities for litigants, banks, and advocates.",
+     "Strengthens transparency and accountability in DRTs and DRATs."
+    ]
+   }
+  },
+  {
+   "id": "a4406e439cfb",
+   "date": "2026-12-14",
+   "time": "2026-12-14T22:28+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349525",
+   "text": {
+    "title": "Vice President Felicitates Winners of National Energy Conservation Awards 2026",
+    "one_liner": "The Vice President of India presented the National Energy Conservation Awards 2026, highlighting energy efficiency as a crucial pillar for Viksit Bharat.",
+    "summary": "National Energy Conservation Day 2026 was celebrated in New Delhi, where the Vice President of India felicitated winners of the National Energy Conservation Awards (NECA) and the National Painting Competition. Organized by the Bureau of Energy Efficiency (BEE), the event emphasized sustainable development and energy security. Officials highlighted the ADEETIE scheme, which supports MSMEs in energy-intensive sectors, noting that energy efficiency measures saved 65 million tonnes of oil equivalent in 2024-25.",
+    "key_points": [
+     "Event organized by the Bureau of Energy Efficiency (BEE).",
+     "ADEETIE scheme launched on 15 July 2025 with ₹1,000 crore outlay.",
+     "Energy efficiency schemes saved 65 million tonnes of oil equivalent in 2024-25.",
+     "Over 69 lakh students participated in the National Painting Competition."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the primary purpose of the ADEETIE scheme mentioned in the release?",
+     "options": [
+      "To provide free electricity to rural households",
+      "To support MSMEs in adopting energy-efficient technologies",
+      "To promote solar energy in urban areas",
+      "To fund large-scale hydroelectric projects"
+     ],
+     "answer": 1,
+     "explanation": "The ADEETIE scheme is dedicated to supporting MSMEs in 14 energy-intensive sectors through interest subvention and energy audits."
+    },
+    {
+     "question": "Which organization organized the National Energy Conservation Awards 2026?",
+     "options": [
+      "Ministry of New and Renewable Energy",
+      "Bureau of Energy Efficiency",
+      "Power Finance Corporation",
+      "Central Electricity Authority"
+     ],
+     "answer": 1,
+     "explanation": "The event was organized by the Bureau of Energy Efficiency (BEE) under the Ministry of Power."
+    }
+   ],
+   "mcq": {
+    "question": "What is the primary purpose of the ADEETIE scheme mentioned in the release?",
+    "options": [
+     "To provide free electricity to rural households",
+     "To support MSMEs in adopting energy-efficient technologies",
+     "To promote solar energy in urban areas",
+     "To fund large-scale hydroelectric projects"
+    ],
+    "answer": 1,
+    "explanation": "The ADEETIE scheme is dedicated to supporting MSMEs in 14 energy-intensive sectors through interest subvention and energy audits."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "Vice President Felicitates Winners of National Energy Conservation Awards 2026",
+    "one_liner": "The Vice President of India presented the National Energy Conservation Awards 2026, highlighting energy efficiency as a crucial pillar for Viksit Bharat.",
+    "summary": "National Energy Conservation Day 2026 was celebrated in New Delhi, where the Vice President of India felicitated winners of the National Energy Conservation Awards (NECA) and the National Painting Competition. Organized by the Bureau of Energy Efficiency (BEE), the event emphasized sustainable development and energy security. Officials highlighted the ADEETIE scheme, which supports MSMEs in energy-intensive sectors, noting that energy efficiency measures saved 65 million tonnes of oil equivalent in 2024-25.",
+    "key_points": [
+     "Event organized by the Bureau of Energy Efficiency (BEE).",
+     "ADEETIE scheme launched on 15 July 2025 with ₹1,000 crore outlay.",
+     "Energy efficiency schemes saved 65 million tonnes of oil equivalent in 2024-25.",
+     "Over 69 lakh students participated in the National Painting Competition."
+    ]
+   }
+  },
+  {
+   "id": "194b0d03dd27",
+   "date": "2026-12-14",
+   "time": "2026-12-14T22:28+05:30",
+   "category": "science",
+   "region": "assam",
+   "state": "Assam",
+   "tags": [
+    "State PSC",
+    "TPSC"
+   ],
+   "source_name": "PIB Guwahati",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349515",
+   "text": {
+    "title": "NIELIT Bio-AI Conclave 2026 Concludes in Guwahati",
+    "one_liner": "The first International NIELIT Bio-AI Conclave 2026 concluded in Guwahati, focusing on AI applications in life sciences and digital innovation.",
+    "summary": "The two-day International NIELIT Bio-AI Conclave 2026, held in Guwahati, concluded on December 12. Organized by NIELIT under MeitY, the event explored the integration of Artificial Intelligence with bioinformatics, genomics, and healthcare. It featured five pre-conference workshops training 137 participants and the presentation of 33 research papers. The conclave was supported by the Smart Bioinformatics Ecosystem Project and involved collaboration with institutions like IISc Bengaluru and Gauhati University.",
+    "key_points": [
+     "Held at BKB Auditorium, Gauhati University.",
+     "Theme: Envisioning the Future of Life Sciences through Artificial Intelligence, Bioinformatics and Digital Innovation.",
+     "137 participants trained in five pre-conference workshops.",
+     "33 research papers presented during the conclave."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where was the first International NIELIT Bio-AI Conclave 2026 held?",
+     "options": [
+      "Bengaluru",
+      "New Delhi",
+      "Guwahati",
+      "Hyderabad"
+     ],
+     "answer": 2,
+     "explanation": "The conclave was organized by NIELIT Guwahati and held at the BKB Auditorium, Gauhati University."
+    },
+    {
+     "question": "How many research papers were presented at the NIELIT Bio-AI Conclave 2026?",
+     "options": [
+      "100",
+      "33",
+      "137",
+      "5"
+     ],
+     "answer": 1,
+     "explanation": "The release states that 33 research papers were selected and presented at the conclave."
+    }
+   ],
+   "mcq": {
+    "question": "Where was the first International NIELIT Bio-AI Conclave 2026 held?",
+    "options": [
+     "Bengaluru",
+     "New Delhi",
+     "Guwahati",
+     "Hyderabad"
+    ],
+    "answer": 2,
+    "explanation": "The conclave was organized by NIELIT Guwahati and held at the BKB Auditorium, Gauhati University."
+   },
+   "gk": [
+    "Headquarters of National Institute of Electronics & Information Technology: New Delhi",
+    "National Institute of Electronics & Information Technology was established in 1994",
+    "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "Ministry of Electronics and Information Technology was established in 2016",
+    "Capital of Assam: Dispur"
+   ],
+   "importance": 5,
+   "en": {
+    "title": "NIELIT Bio-AI Conclave 2026 Concludes in Guwahati",
+    "one_liner": "The first International NIELIT Bio-AI Conclave 2026 concluded in Guwahati, focusing on AI applications in life sciences and digital innovation.",
+    "summary": "The two-day International NIELIT Bio-AI Conclave 2026, held in Guwahati, concluded on December 12. Organized by NIELIT under MeitY, the event explored the integration of Artificial Intelligence with bioinformatics, genomics, and healthcare. It featured five pre-conference workshops training 137 participants and the presentation of 33 research papers. The conclave was supported by the Smart Bioinformatics Ecosystem Project and involved collaboration with institutions like IISc Bengaluru and Gauhati University.",
+    "key_points": [
+     "Held at BKB Auditorium, Gauhati University.",
+     "Theme: Envisioning the Future of Life Sciences through Artificial Intelligence, Bioinformatics and Digital Innovation.",
+     "137 participants trained in five pre-conference workshops.",
+     "33 research papers presented during the conclave."
+    ]
+   }
+  },
+  {
+   "id": "dc31c9afdb80",
+   "date": "2026-12-14",
+   "time": "2026-12-14T22:28+05:30",
+   "category": "economy",
+   "region": "kerala",
+   "state": "Kerala",
+   "tags": [
+    "SSC",
+    "Bank"
+   ],
+   "source_name": "PIB Thiruvananthapuram",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349513",
+   "text": {
+    "title": "Cochin Shipyard Limited Launches Three Advanced Vessels for International Clients",
+    "one_liner": "Cochin Shipyard Limited launched three technologically advanced, environment-friendly vessels for international clients in a single day.",
+    "summary": "Cochin Shipyard Limited (CSL) achieved a milestone by launching three specialized vessels on December 14, 2026. These include a zero-emission hydrogen-powered container vessel for Samskip (Netherlands), a hybrid Commissioning Service Operation Vessel for Pelagic Wind Services (Cyprus), and a hybrid-electric Service Operation Vessel for North Star Shipping (UK). These launches highlight CSL's expertise in green shipping and offshore renewable energy support, reinforcing its position as a key player in the global shipbuilding market.",
+    "key_points": [
+     "Vessels launched for clients in Netherlands, Cyprus, and the UK.",
+     "Includes the world’s first short-sea container vessel designed for green hydrogen.",
+     "Vessels support offshore wind farm maintenance and zero-emission shipping.",
+     "Launches took place at CSL's Building Dock in Cochin."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which company ordered the world’s first short-sea container vessel designed to run on green hydrogen from CSL?",
+     "options": [
+      "North Star Shipping",
+      "Pelagic Wind Services",
+      "Samskip",
+      "ScottishPower Renewables"
+     ],
+     "answer": 2,
+     "explanation": "The zero-emission container vessel was built for M/s. Samskip, Netherlands."
+    },
+    {
+     "question": "How many vessels did Cochin Shipyard Limited launch on December 14, 2026?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 2,
+     "explanation": "Cochin Shipyard Limited launched three technologically advanced vessels on a single day."
+    }
+   ],
+   "mcq": {
+    "question": "Which company ordered the world’s first short-sea container vessel designed to run on green hydrogen from CSL?",
+    "options": [
+     "North Star Shipping",
+     "Pelagic Wind Services",
+     "Samskip",
+     "ScottishPower Renewables"
+    ],
+    "answer": 2,
+    "explanation": "The zero-emission container vessel was built for M/s. Samskip, Netherlands."
+   },
+   "gk": [
+    "Headquarters of Cochin Shipyard: Thevara",
+    "Cochin Shipyard was established in 1972",
+    "Capital of Kerala: Thiruvananthapuram"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Cochin Shipyard Limited Launches Three Advanced Vessels for International Clients",
+    "one_liner": "Cochin Shipyard Limited launched three technologically advanced, environment-friendly vessels for international clients in a single day.",
+    "summary": "Cochin Shipyard Limited (CSL) achieved a milestone by launching three specialized vessels on December 14, 2026. These include a zero-emission hydrogen-powered container vessel for Samskip (Netherlands), a hybrid Commissioning Service Operation Vessel for Pelagic Wind Services (Cyprus), and a hybrid-electric Service Operation Vessel for North Star Shipping (UK). These launches highlight CSL's expertise in green shipping and offshore renewable energy support, reinforcing its position as a key player in the global shipbuilding market.",
+    "key_points": [
+     "Vessels launched for clients in Netherlands, Cyprus, and the UK.",
+     "Includes the world’s first short-sea container vessel designed for green hydrogen.",
+     "Vessels support offshore wind farm maintenance and zero-emission shipping.",
+     "Launches took place at CSL's Building Dock in Cochin."
+    ]
+   }
+  },
+  {
+   "id": "2215544591fe",
+   "date": "2026-12-14",
+   "time": "2026-12-14T22:28+05:30",
+   "category": "banking",
+   "region": "telangana",
+   "state": "Telangana",
+   "tags": [
+    "Bank",
+    "SSC"
+   ],
+   "source_name": "IRDAI",
+   "source_url": "https://irdai.gov.in/documents/37343/366347/Press+Release+-+IRDAI+to+host+the+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29+in+Hyderabad.pdf/ac0343d2-8508-8ab9-357f-146d37ae950e?version=1.0&t=1797256908124&download=true",
+   "text": {
+    "title": "IRDAI hosts 21st Annual Meeting of Asian Forum of Insurance Regulators",
+    "one_liner": "IRDAI is hosting the 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR) in Hyderabad on 15–16 December 2026.",
+    "summary": "The Insurance Regulatory and Development Authority of India (IRDAI) is hosting the 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR) in Hyderabad. The event brings together regulators from 15 Asian jurisdictions to discuss the theme 'The Value Imperative: Redefining Insurance for a Changing World'. Key topics include policyholder value, consumer trust, and the role of Digital Public Infrastructure in the insurance sector, with IRDAI Chairman Shri Ajay Seth chairing the forum.",
+    "key_points": [
+     "Event held on 15–16 December 2026 in Hyderabad.",
+     "Theme: The Value Imperative: Redefining Insurance for a Changing World.",
+     "Shri Ajay Seth, Chairman of IRDAI, serves as the current Chair of AFIR.",
+     "Delegates from 15 Asian jurisdictions are participating in the conference."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where is the 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR) being held?",
+     "options": [
+      "New Delhi",
+      "Mumbai",
+      "Hyderabad",
+      "Bengaluru"
+     ],
+     "answer": 2,
+     "explanation": "The conference is being hosted by IRDAI at Manthan Hall, Hyderabad."
+    },
+    {
+     "question": "Who is the current Chair of the Asian Forum of Insurance Regulators (AFIR)?",
+     "options": [
+      "Shri Ajay Seth",
+      "Shri Abhishek Dev",
+      "Shri Rajesh Agrawal",
+      "Shri Jitan Ram Manjhi"
+     ],
+     "answer": 0,
+     "explanation": "Shri Ajay Seth, Chairman of IRDAI, has been the Chair of AFIR since December 2025."
+    }
+   ],
+   "mcq": {
+    "question": "Where is the 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR) being held?",
+    "options": [
+     "New Delhi",
+     "Mumbai",
+     "Hyderabad",
+     "Bengaluru"
+    ],
+    "answer": 2,
+    "explanation": "The conference is being hosted by IRDAI at Manthan Hall, Hyderabad."
+   },
+   "gk": [
+    "Headquarters of Insurance Regulatory and Development Authority: Hyderabad",
+    "Headquarters of International Association of Insurance Supervisors: Basel",
+    "International Association of Insurance Supervisors was established in 1994"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "IRDAI hosts 21st Annual Meeting of Asian Forum of Insurance Regulators",
+    "one_liner": "IRDAI is hosting the 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR) in Hyderabad on 15–16 December 2026.",
+    "summary": "The Insurance Regulatory and Development Authority of India (IRDAI) is hosting the 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR) in Hyderabad. The event brings together regulators from 15 Asian jurisdictions to discuss the theme 'The Value Imperative: Redefining Insurance for a Changing World'. Key topics include policyholder value, consumer trust, and the role of Digital Public Infrastructure in the insurance sector, with IRDAI Chairman Shri Ajay Seth chairing the forum.",
+    "key_points": [
+     "Event held on 15–16 December 2026 in Hyderabad.",
+     "Theme: The Value Imperative: Redefining Insurance for a Changing World.",
+     "Shri Ajay Seth, Chairman of IRDAI, serves as the current Chair of AFIR.",
+     "Delegates from 15 Asian jurisdictions are participating in the conference."
+    ]
+   }
+  },
+  {
+   "id": "9d23f77b4c00",
+   "date": "2026-12-14",
+   "time": "2026-12-14T22:28+05:30",
+   "category": "science",
+   "region": "rajasthan",
+   "state": "Rajasthan",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Jaipur",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349540",
+   "text": {
+    "title": "Nitin Gadkari inaugurates Rishabh Centre for Research and Innovation in Clean Energy",
+    "one_liner": "Union Minister Nitin Gadkari inaugurated the Rishabh Centre for Research and Innovation in Clean Energy at IIT Jodhpur on 14 December 2026.",
+    "summary": "Union Minister for Road Transport and Highways, Shri Nitin Gadkari, inaugurated the Rishabh Centre for Research and Innovation in Clean Energy (RCRICE) at IIT Jodhpur. The centre was established with a ₹70 crore contribution from Shri Narendra Goliya. Additionally, the Ministry of Road Transport and Highways announced a ₹25 crore project to establish a Centre of Excellence on Alternate Fuels and Biofuels at the institute to promote indigenous clean-energy technologies and sustainable transportation.",
+    "key_points": [
+     "Inaugurated on 14 December 2026 at IIT Jodhpur.",
+     "RCRICE established with a ₹70 crore contribution from Shri Narendra Goliya.",
+     "MoRTH announced ₹25 crore for a Centre of Excellence on Alternate Fuels and Biofuels.",
+     "RCRICE includes six research laboratories focusing on clean energy value chains."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which institute hosts the newly inaugurated Rishabh Centre for Research and Innovation in Clean Energy?",
+     "options": [
+      "IIT Delhi",
+      "IIT Jodhpur",
+      "IIT Bombay",
+      "IIT Madras"
+     ],
+     "answer": 1,
+     "explanation": "The Rishabh Centre for Research and Innovation in Clean Energy was inaugurated at IIT Jodhpur."
+    },
+    {
+     "question": "What is the amount announced by the Ministry of Road Transport and Highways for the Centre of Excellence on Alternate Fuels and Biofuels?",
+     "options": [
+      "₹70 crore",
+      "₹13 crore",
+      "₹25 crore",
+      "₹50 crore"
+     ],
+     "answer": 2,
+     "explanation": "The Ministry announced a ₹25 crore project for the Centre of Excellence on Alternate Fuels and Biofuels."
+    }
+   ],
+   "mcq": {
+    "question": "Which institute hosts the newly inaugurated Rishabh Centre for Research and Innovation in Clean Energy?",
+    "options": [
+     "IIT Delhi",
+     "IIT Jodhpur",
+     "IIT Bombay",
+     "IIT Madras"
+    ],
+    "answer": 1,
+    "explanation": "The Rishabh Centre for Research and Innovation in Clean Energy was inaugurated at IIT Jodhpur."
+   },
+   "gk": [
+    "Capital of Rajasthan: Jaipur"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Nitin Gadkari inaugurates Rishabh Centre for Research and Innovation in Clean Energy",
+    "one_liner": "Union Minister Nitin Gadkari inaugurated the Rishabh Centre for Research and Innovation in Clean Energy at IIT Jodhpur on 14 December 2026.",
+    "summary": "Union Minister for Road Transport and Highways, Shri Nitin Gadkari, inaugurated the Rishabh Centre for Research and Innovation in Clean Energy (RCRICE) at IIT Jodhpur. The centre was established with a ₹70 crore contribution from Shri Narendra Goliya. Additionally, the Ministry of Road Transport and Highways announced a ₹25 crore project to establish a Centre of Excellence on Alternate Fuels and Biofuels at the institute to promote indigenous clean-energy technologies and sustainable transportation.",
+    "key_points": [
+     "Inaugurated on 14 December 2026 at IIT Jodhpur.",
+     "RCRICE established with a ₹70 crore contribution from Shri Narendra Goliya.",
+     "MoRTH announced ₹25 crore for a Centre of Excellence on Alternate Fuels and Biofuels.",
+     "RCRICE includes six research laboratories focusing on clean energy value chains."
+    ]
+   }
+  },
+  {
+   "id": "b0e41a424ef9",
+   "date": "2026-12-14",
+   "time": "2026-12-14T22:28+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "Bank",
+    "UPSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349607",
+   "text": {
+    "title": "APEDA launches BHARATI Phase II for export readiness of FPOs and FPCs",
+    "one_liner": "APEDA launched BHARATI Phase II to support 100–120 Farmer Producer Organisations and Companies in enhancing their export capabilities.",
+    "summary": "The Agricultural and Processed Food Products Export Development Authority (APEDA) launched BHARATI Phase II in New Delhi. This initiative aims to assist 100–120 Farmer Producer Organisations (FPOs) and Farmer Producer Companies (FPCs) in transitioning from raw commodity sales to value-added, export-oriented products. The programme, implemented in partnership with NABARD, provides mentorship, industry immersion, and training on quality standards and global market access, with a target of 33% representation for women-led enterprises.",
+    "key_points": [
+     "Launched by APEDA at Vanijya Bhawan, New Delhi.",
+     "Targets 100–120 FPOs and FPCs for export readiness.",
+     "Includes 100 hours of curated learning and 20 hours of industry immersion.",
+     "Strategic partnership with NABARD and NABKISAN Finance."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the primary objective of the BHARATI Phase II initiative?",
+     "options": [
+      "To provide direct cash subsidies to farmers",
+      "To strengthen export readiness of FPOs and FPCs",
+      "To build new cold storage facilities in rural areas",
+      "To promote organic farming in urban regions"
+     ],
+     "answer": 1,
+     "explanation": "BHARATI Phase II aims to nurture innovation and accelerate the participation of farmer-led enterprises in international markets."
+    },
+    {
+     "question": "What is the target representation for women-led FPOs and FPCs under BHARATI Phase II?",
+     "options": [
+      "At least 25 per cent",
+      "At least 33 per cent",
+      "At least 50 per cent",
+      "At least 10 per cent"
+     ],
+     "answer": 1,
+     "explanation": "The initiative targets ensuring at least 33 per cent representation of women-led FPOs and FPCs."
+    }
+   ],
+   "mcq": {
+    "question": "What is the primary objective of the BHARATI Phase II initiative?",
+    "options": [
+     "To provide direct cash subsidies to farmers",
+     "To strengthen export readiness of FPOs and FPCs",
+     "To build new cold storage facilities in rural areas",
+     "To promote organic farming in urban regions"
+    ],
+    "answer": 1,
+    "explanation": "BHARATI Phase II aims to nurture innovation and accelerate the participation of farmer-led enterprises in international markets."
+   },
+   "gk": [
+    "Headquarters of National Bank for Agriculture and Rural Development: Mumbai"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "APEDA launches BHARATI Phase II for export readiness of FPOs and FPCs",
+    "one_liner": "APEDA launched BHARATI Phase II to support 100–120 Farmer Producer Organisations and Companies in enhancing their export capabilities.",
+    "summary": "The Agricultural and Processed Food Products Export Development Authority (APEDA) launched BHARATI Phase II in New Delhi. This initiative aims to assist 100–120 Farmer Producer Organisations (FPOs) and Farmer Producer Companies (FPCs) in transitioning from raw commodity sales to value-added, export-oriented products. The programme, implemented in partnership with NABARD, provides mentorship, industry immersion, and training on quality standards and global market access, with a target of 33% representation for women-led enterprises.",
+    "key_points": [
+     "Launched by APEDA at Vanijya Bhawan, New Delhi.",
+     "Targets 100–120 FPOs and FPCs for export readiness.",
+     "Includes 100 hours of curated learning and 20 hours of industry immersion.",
+     "Strategic partnership with NABARD and NABKISAN Finance."
+    ]
+   }
+  },
+  {
+   "id": "c273efc0d636",
+   "date": "2026-12-14",
+   "time": "2026-12-14T22:28+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349614",
+   "text": {
+    "title": "National RAMP Conclave held to showcase MSME sector innovations",
+    "one_liner": "The Ministry of MSME organised the National RAMP Conclave to strengthen MSME resilience and competitiveness through state-led innovations.",
+    "summary": "The Ministry of MSME hosted the National RAMP Conclave-cum-6th Meeting of the National MSME Council in New Delhi. The Raising and Accelerating MSME Performance (RAMP) programme, supported by the World Bank, aims to enhance MSME competitiveness through Centre-State collaboration. During the event, the Minister launched an Online Dispute Resolution (ODR) awareness campaign and the MSME-TEAM film to promote digital dispute resolution and e-commerce adoption among small enterprises across all 36 States and UTs.",
+    "key_points": [
+     "RAMP is a World Bank-supported Central Sector Scheme.",
+     "All 36 States and UTs are participating in the RAMP programme.",
+     "Launched ODR awareness campaign and MSME-TEAM film.",
+     "Focuses on six pillars: Formalisation, Digitalisation, Innovation, Market Access, Jobs/Skills, and Finance."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which international organisation supports the RAMP programme?",
+     "options": [
+      "International Monetary Fund",
+      "World Bank",
+      "Asian Development Bank",
+      "World Trade Organization"
+     ],
+     "answer": 1,
+     "explanation": "The Raising and Accelerating MSME Performance (RAMP) programme is a World Bank supported Central Sector Scheme."
+    },
+    {
+     "question": "How many States and UTs are participating in the RAMP programme?",
+     "options": [
+      "28",
+      "36",
+      "30",
+      "32"
+     ],
+     "answer": 1,
+     "explanation": "All 36 States and UTs are participating in the RAMP programme."
+    }
+   ],
+   "mcq": {
+    "question": "Which international organisation supports the RAMP programme?",
+    "options": [
+     "International Monetary Fund",
+     "World Bank",
+     "Asian Development Bank",
+     "World Trade Organization"
+    ],
+    "answer": 1,
+    "explanation": "The Raising and Accelerating MSME Performance (RAMP) programme is a World Bank supported Central Sector Scheme."
+   },
+   "gk": [
+    "World Bank was established in 1945"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "National RAMP Conclave held to showcase MSME sector innovations",
+    "one_liner": "The Ministry of MSME organised the National RAMP Conclave to strengthen MSME resilience and competitiveness through state-led innovations.",
+    "summary": "The Ministry of MSME hosted the National RAMP Conclave-cum-6th Meeting of the National MSME Council in New Delhi. The Raising and Accelerating MSME Performance (RAMP) programme, supported by the World Bank, aims to enhance MSME competitiveness through Centre-State collaboration. During the event, the Minister launched an Online Dispute Resolution (ODR) awareness campaign and the MSME-TEAM film to promote digital dispute resolution and e-commerce adoption among small enterprises across all 36 States and UTs.",
+    "key_points": [
+     "RAMP is a World Bank-supported Central Sector Scheme.",
+     "All 36 States and UTs are participating in the RAMP programme.",
+     "Launched ODR awareness campaign and MSME-TEAM film.",
+     "Focuses on six pillars: Formalisation, Digitalisation, Innovation, Market Access, Jobs/Skills, and Finance."
+    ]
+   }
+  },
+  {
    "id": "e7c716daae75",
    "date": "2026-12-14",
    "time": "2026-12-14T18:32+05:30",

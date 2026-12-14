@@ -3968,5 +3968,33 @@
 "organisation:True:central ground water board": {
 "at": "2026-12-14",
 "facts": []
+},
+"organisation:True:cochin shipyard limited": {
+"at": "2026-12-14",
+"facts": [
+{
+"en": "Headquarters of Cochin Shipyard: Thevara"
+},
+{
+"en": "Cochin Shipyard was established in 1972",
+"bn": "কোচিন শিপইয়ার্ড প্রতিষ্ঠিত হয় 1972 সালে",
+"hi": "कोचीन शिपयार्ड की स्थापना: 1972"
+}
+]
+},
+"organisation:False:asian forum of insurance regulators": {
+"at": "2026-12-14",
+"facts": []
+},
+"organisation:False:international association of insurance supervisors": {
+"at": "2026-12-14",
+"facts": [
+{
+"en": "Headquarters of International Association of Insurance Supervisors: Basel"
+},
+{
+"en": "International Association of Insurance Supervisors was established in 1994"
+}
+]
 }
 }
