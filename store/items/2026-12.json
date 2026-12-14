@@ -1,5 +1,2363 @@
 [
  {
+  "id": "e7c716daae75",
+  "date": "2026-12-14",
+  "time": "2026-12-14T18:32+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349319",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Yamuna Cruise Captures Delhi's Imagination with 12,000+ Visitors",
+    "one_liner": "Delhi's first recreational Yamuna River Cruise Service drew over 12,000 visitors in its first month since launching on November 10, 2026.",
+    "summary": "Delhi's first recreational Yamuna River Cruise Service attracted 12,066 visitors since its launch on November 10, 2026. Inaugurated along the Sonia Vihar-Jagatpur stretch, the service uses a 30-seater electric cruise vessel for a 6-kilometre round trip. Developed by IWAI under MoPSW alongside Delhi authorities, the project features a musical fountain, food court, and adventure sports facilities, marking progress under National Waterway-110.",
+    "points": [
+     "Attracted 12,066 visitors in its first month following the November 10, 2026 launch.",
+     "Features a 30-seater electric cruise vessel operating along a 6-kilometre round-trip route at Sonia Vihar-Jagatpur.",
+     "Developed by the Inland Waterways Authority of India in collaboration with Delhi departments.",
+     "Includes a musical fountain, food courts, and adventure sports facilities."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "How many visitors did the Yamuna River Cruise Service attract in its first month?",
+      "options": [
+       "10,050",
+       "12,066",
+       "15,400",
+       "8,500"
+      ],
+      "explanation": "The release states that the Yamuna River Cruise Service attracted 12,066 people since its launch on November 10."
+     },
+     {
+      "question": "Along which stretch was the Yamuna recreational cruise service developed?",
+      "options": [
+       "Sonia Vihar - Jagatpur stretch",
+       "Wazirabad - Okhla stretch",
+       "Majnu Ka Tila - Rajghat stretch",
+       "Mayur Vihar - Kalindi Kunj stretch"
+      ],
+      "explanation": "The service was developed along the Sonia Vihar - Jagatpur stretch."
+     }
+    ]
+   },
+   "bn": {
+    "title": "যমুনা ক্রুজ ১২,০০০-এর বেশি দর্শনার্থীর মাধ্যমে দিল্লির কল্পনাকে জয় করেছে",
+    "one_liner": "দিল্লির প্রথম বিনোদনমূলক যমুনা রিভার ক্রুজ পরিষেবা ১০ নভেম্বর, ২০২৬-এ চালু হওয়ার পর প্রথম মাসে ১২,০০০-এর বেশি দর্শনার্থীকে আকৃষ্ট করেছে।",
+    "summary": "দিল্লির প্রথম বিনোদনমূলক যমুনা রিভার ক্রুজ পরিষেবা ১০ নভেম্বর, ২০২৬-এ চালু হওয়ার পর থেকে ১২,০৬৬ জন দর্শনার্থীকে আকৃষ্ট করেছে। সোনিয়া বিহার-জগতপুর অংশে উদ্বোধন করা এই পরিষেবাটিতে ৬ কিলোমিটার রাউন্ড ট্রিপের জন্য ৩০ আসন বিশিষ্ট একটি বৈদ্যুতিক ক্রুজ জাহাজ ব্যবহার করা হয়। ইনল্যান্ড ওয়াটারওয়েজ অথরিটি অফ ইন্ডিয়া (IWAI) এবং দিল্লি কর্তৃপক্ষের দ্বারা মিনিস্ট্রি অফ পোর্টস, শিপিং অ্যান্ড ওয়াটারওয়েজ (MoPSW)-এর অধীনে তৈরি এই প্রকল্পে একটি মিউজিক্যাল ফাউন্টেন, ফুড কোর্ট এবং অ্যাডভেঞ্চার স্পোর্টস সুবিধা রয়েছে, যা ন্যাশনাল ওয়াটারওয়ে-১১০-এর অধীনে অগ্রগতি চিহ্নিত করে।",
+    "points": [
+     "১০ নভেম্বর, ২০২৬-এ চালু হওয়ার পর প্রথম মাসে ১২,০৬৬ জন দর্শনার্থীকে আকৃষ্ট করেছে।",
+     "সোনিয়া বিহার-জগতপুর অংশে ৬ কিলোমিটার রাউন্ড-ট্রিপ রুটে চলাচলকারী ৩০ আসন বিশিষ্ট একটি বৈদ্যুতিক ক্রুজ জাহাজ রয়েছে।",
+     "ইনল্যান্ড ওয়াটারওয়েজ অথরিটি অফ ইন্ডিয়া (IWAI) এবং দিল্লি বিভাগের সহযোগিতায় তৈরি।",
+     "একটি মিউজিক্যাল ফাউন্টেন, ফুড কোর্ট এবং অ্যাডভেঞ্চার স্পোর্টস সুবিধা অন্তর্ভুক্ত রয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "যমুনা রিভার ক্রুজ পরিষেবা প্রথম মাসে কতজন দর্শনার্থীকে আকৃষ্ট করেছে?",
+      "options": [
+       "১০,০৫০",
+       "১২,০৬৬",
+       "১৫,৪০০",
+       "৮,৫০০"
+      ],
+      "explanation": "প্রকাশিত তথ্য অনুযায়ী, ১০ নভেম্বর চালু হওয়ার পর থেকে যমুনা রিভার ক্রুজ পরিষেবা ১২,০৬৬ জনকে আকৃষ্ট করেছে।"
+     },
+     {
+      "question": "যমুনা বিনোদনমূলক ক্রুজ পরিষেবাটি কোন অংশে তৈরি করা হয়েছে?",
+      "options": [
+       "সোনিয়া বিহার - জগতপুর অংশ",
+       "ওয়াজিরাবাদ - ওখলা অংশ",
+       "মজনু কা টিলা - রাজঘাট অংশ",
+       "ময়ূর বিহার - কালিন্দি কুঞ্জ অংশ"
+      ],
+      "explanation": "এই পরিষেবাটি সোনিয়া বিহার - জগতপুর অংশে তৈরি করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "यमुना क्रूज ने 12,000 से अधिक आगंतुकों के साथ दिल्ली की कल्पना को आकर्षित किया",
+    "one_liner": "दिल्ली की पहली मनोरंजक यमुना नदी क्रूज सेवा ने 10 नवंबर, 2026 को शुरू होने के बाद से अपने पहले महीने में 12,000 से अधिक आगंतुकों को आकर्षित किया।",
+    "summary": "दिल्ली की पहली मनोरंजक यमुना नदी क्रूज सेवा ने 10 नवंबर, 2026 को अपनी शुरुआत के बाद से 12,066 आगंतुकों को आकर्षित किया है। सोनिया विहार-जगतपुर खंड के साथ शुरू की गई इस सेवा में 6 किलोमीटर की राउंड ट्रिप के लिए 30-सीटर इलेक्ट्रिक क्रूज जहाज का उपयोग किया जाता है। भारतीय अंतर्देशीय जलमार्ग प्राधिकरण (IWAI) द्वारा MoPSW के साथ मिलकर दिल्ली के विभागों के सहयोग से विकसित इस परियोजना में म्यूजिकल फाउंटेन, फूड कोर्ट और एडवेंचर स्पोर्ट्स की सुविधाएं शामिल हैं, जो राष्ट्रीय जलमार्ग-110 के तहत प्रगति को चिह्नित करती है।",
+    "points": [
+     "10 नवंबर, 2026 को लॉन्च होने के बाद पहले महीने में 12,066 आगंतुकों को आकर्षित किया।",
+     "इसमें सोनिया विहार-जगतपुर में 6 किलोमीटर के राउंड-ट्रिप मार्ग पर चलने वाला 30-सीटर इलेक्ट्रिक क्रूज जहाज शामिल है।",
+     "इसे भारतीय अंतर्देशीय जलमार्ग प्राधिकरण (Inland Waterways Authority of India - IWAI) द्वारा दिल्ली के विभागों के सहयोग से विकसित किया गया है।",
+     "इसमें म्यूजिकल फाउंटेन, फूड कोर्ट और एडवेंचर स्पोर्ट्स की सुविधाएं शामिल हैं।"
+    ],
+    "static_gk": "राष्ट्रीय जलमार्ग-110 (NW-110) यमुना नदी पर स्थित है।",
+    "mcqs": [
+     {
+      "question": "यमुना नदी क्रूज सेवा ने अपने पहले महीने में कितने आगंतुकों को आकर्षित किया?",
+      "options": [
+       "10,050",
+       "12,066",
+       "15,400",
+       "8,500"
+      ],
+      "explanation": "रिलीज में कहा गया है कि यमुना नदी क्रूज सेवा ने 10 नवंबर को अपनी शुरुआत के बाद से 12,066 लोगों को आकर्षित किया है।"
+     },
+     {
+      "question": "यमुना मनोरंजक क्रूज सेवा किस खंड के साथ विकसित की गई थी?",
+      "options": [
+       "सोनिया विहार - जगतपुर खंड",
+       "वजीराबाद - ओखला खंड",
+       "मजनू का टीला - राजघाट खंड",
+       "मयूर विहार - कालिंदी कुंज खंड"
+      ],
+      "explanation": "यह सेवा सोनिया विहार - जगतपुर खंड के साथ विकसित की गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "यमुना क्रूझने १२,००० पेक्षा जास्त पर्यटकांना आकर्षित करून दिल्लीचे लक्ष वेधून घेतले",
+    "one_liner": "दिल्लीची पहिली मनोरंजनात्मक यमुना नदी क्रूझ सेवा १० नोव्हेंबर २०२६ रोजी सुरू झाल्यापासून पहिल्या महिन्यात १२,००० पेक्षा जास्त पर्यटकांनी अनुभवली.",
+    "summary": "दिल्लीची पहिली मनोरंजनात्मक यमुना नदी क्रूझ सेवा १० नोव्हेंबर २०२६ रोजी सुरू झाल्यापासून १२,०६६ पर्यटकांनी अनुभवली. सोनिया विहार-जगतपूर पट्ट्यात उद्घाटन झालेली ही सेवा ६ किलोमीटरच्या राऊंड ट्रिपसाठी ३० आसनी इलेक्ट्रिक क्रूझ जहाजाचा वापर करते. भारतीय अंतर्देशीय जलमार्ग प्राधिकरण (IWAI) ने MoPSW आणि दिल्ली प्रशासनाच्या सहकार्याने विकसित केलेल्या या प्रकल्पात म्युझिकल फाउंटन, फूड कोर्ट आणि साहसी खेळांच्या सुविधा आहेत, जे नॅशनल वॉटरवे-११० अंतर्गत प्रगती दर्शवते.",
+    "points": [
+     "१० नोव्हेंबर २०२६ रोजी सुरू झाल्यानंतर पहिल्या महिन्यात १२,०६६ पर्यटकांना आकर्षित केले.",
+     "सोनिया विहार-जगतपूर दरम्यान ६ किलोमीटरच्या राऊंड ट्रिप मार्गावर ३० आसनी इलेक्ट्रिक क्रूझ जहाजाची सुविधा आहे.",
+     "भारतीय अंतर्देशीय जलमार्ग प्राधिकरण (IWAI) द्वारे दिल्ली विभागांच्या सहकार्याने विकसित.",
+     "यात म्युझिकल फाउंटन, फूड कोर्ट आणि साहसी खेळांच्या सुविधांचा समावेश आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "यमुना नदी क्रूझ सेवेने पहिल्या महिन्यात किती पर्यटकांना आकर्षित केले?",
+      "options": [
+       "१०,०५०",
+       "१२,०६६",
+       "१५,४००",
+       "८,५००"
+      ],
+      "explanation": "यमुना नदी क्रूझ सेवेने १० नोव्हेंबर रोजी सुरू झाल्यापासून १२,०६६ पर्यटकांना आकर्षित केले आहे."
+     },
+     {
+      "question": "यमुना मनोरंजनात्मक क्रूझ सेवा कोणत्या पट्ट्यात विकसित करण्यात आली आहे?",
+      "options": [
+       "सोनिया विहार - जगतपूर पट्टा",
+       "वझीराबाद - ओखला पट्टा",
+       "मजनू का टीला - राजघाट पट्टा",
+       "मयूर विहार - कालिंदी कुंज पट्टा"
+      ],
+      "explanation": "ही सेवा सोनिया विहार - जगतपूर पट्ट्यात विकसित करण्यात आली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Ports, Shipping and Waterways",
+    "short": "MoPSW",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Inland Waterways Authority of India",
+    "short": "IWAI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "61e60d840701",
+  "date": "2026-12-14",
+  "time": "2026-12-14T18:32+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349375",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Prime Minister Shares Article on India Canada CEPA",
+    "one_liner": "Prime Minister Narendra Modi highlighted an article by Union Minister Piyush Goyal on how the India-Canada CEPA expands trade and opportunities.",
+    "summary": "Prime Minister Narendra Modi shared an article written by Union Minister Piyush Goyal concerning the India-Canada Comprehensive Economic Partnership Agreement (CEPA). The agreement is designed to expand market access for Indian goods and services, attract investments, create employment opportunities, and benefit labour-intensive sectors, agricultural products, students, and professionals.",
+    "points": [
+     "Shared by Prime Minister Narendra Modi, written by Union Minister Piyush Goyal.",
+     "Focuses on the India-Canada Comprehensive Economic Partnership Agreement (CEPA).",
+     "Aims to expand market access for Indian goods and services.",
+     "Safeguards farmers' interests while enhancing mobility for professionals and students."
+    ],
+    "static_gk": "The capital of Canada is Ottawa, and its official currency is the Canadian Dollar.",
+    "mcqs": [
+     {
+      "question": "Who authored the article shared by the Prime Minister regarding market access and trade?",
+      "options": [
+       "Shri Nirmala Sitharaman",
+       "Shri Piyush Goyal",
+       "Shri S. Jaishankar",
+       "Shri Narendra Modi"
+      ],
+      "explanation": "The article regarding the India-Canada CEPA was written by Union Minister Shri Piyush Goyal."
+     },
+     {
+      "question": "What is the primary objective of the India-Canada CEPA highlighted in the release?",
+      "options": [
+       "Expand market access for goods and services and attract investments",
+       "Impose restrictions on agricultural exports",
+       "Reduce educational exchange programs",
+       "Limit mobility for IT professionals"
+      ],
+      "explanation": "The agreement aims to expand market access for Indian goods and services, attract investments, and create employment opportunities."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারত-কানাডা CEPA নিয়ে প্রধানমন্ত্রী নিবন্ধ শেয়ার করেছেন",
+    "one_liner": "প্রধানমন্ত্রী নরেন্দ্র মোদী ভারত-কানাডা কম্প্রিহেনসিভ ইকোনমিক পার্টনারশিপ এগ্রিমেন্ট (CEPA) কীভাবে বাণিজ্য ও সুযোগ বৃদ্ধি করে, তা নিয়ে কেন্দ্রীয় মন্ত্রী পীযূষ গোয়েলের একটি নিবন্ধ তুলে ধরেছেন।",
+    "summary": "প্রধানমন্ত্রী নরেন্দ্র মোদী ভারত-কানাডা কম্প্রিহেনসিভ ইকোনমিক পার্টনারশিপ এগ্রিমেন্ট (CEPA) সংক্রান্ত কেন্দ্রীয় মন্ত্রী পীযূষ গোয়েলের লেখা একটি নিবন্ধ শেয়ার করেছেন। এই চুক্তিটি ভারতীয় পণ্য ও পরিষেবার জন্য বাজারের সুযোগ বৃদ্ধি, বিনিয়োগ আকর্ষণ, কর্মসংস্থানের সুযোগ সৃষ্টি এবং শ্রম-নিবিড় খাত, কৃষি পণ্য, শিক্ষার্থী ও পেশাজীবীদের উপকৃত করার জন্য ডিজাইন করা হয়েছে।",
+    "points": [
+     "প্রধানমন্ত্রী নরেন্দ্র মোদী শেয়ার করেছেন, কেন্দ্রীয় মন্ত্রী পীযূষ গোয়েল লিখেছেন।",
+     "ভারত-কানাডা কম্প্রিহেনসিভ ইকোনমিক পার্টনারশিপ এগ্রিমেন্ট (CEPA)-এর ওপর আলোকপাত করে।",
+     "ভারতীয় পণ্য ও পরিষেবার জন্য বাজারের সুযোগ সম্প্রসারণের লক্ষ্য রাখে।",
+     "পেশাজীবী ও শিক্ষার্থীদের গতিশীলতা বৃদ্ধির পাশাপাশি কৃষকদের স্বার্থ রক্ষা করে।"
+    ],
+    "static_gk": "কানাডার রাজধানী অটোয়া এবং এর সরকারি মুদ্রা হলো কানাডিয়ান ডলার।",
+    "mcqs": [
+     {
+      "question": "বাজারের সুযোগ ও বাণিজ্য সংক্রান্ত প্রধানমন্ত্রীর শেয়ার করা নিবন্ধটি কে লিখেছেন?",
+      "options": [
+       "শ্রীমতী নির্মলা সীতারমণ",
+       "শ্রী পীযূষ গোয়েল",
+       "শ্রী এস. জয়শঙ্কর",
+       "শ্রী নরেন্দ্র মোদী"
+      ],
+      "explanation": "ভারত-কানাডা CEPA সংক্রান্ত নিবন্ধটি কেন্দ্রীয় মন্ত্রী শ্রী পীযূষ গোয়েল লিখেছেন।"
+     },
+     {
+      "question": "প্রকাশিত তথ্য অনুযায়ী ভারত-কানাডা CEPA-এর মূল উদ্দেশ্য কী?",
+      "options": [
+       "পণ্য ও পরিষেবার জন্য বাজারের সুযোগ সম্প্রসারণ এবং বিনিয়োগ আকর্ষণ",
+       "কৃষি রপ্তানির ওপর বিধিনিষেধ আরোপ",
+       "শিক্ষামূলক বিনিময় কর্মসূচি হ্রাস",
+       "আইটি পেশাজীবীদের গতিশীলতা সীমিত করা"
+      ],
+      "explanation": "এই চুক্তির লক্ষ্য হলো ভারতীয় পণ্য ও পরিষেবার জন্য বাজারের সুযোগ সম্প্রসারণ, বিনিয়োগ আকর্ষণ এবং কর্মসংস্থানের সুযোগ সৃষ্টি করা।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "प्रधानमंत्री ने भारत-कनाडा CEPA पर लेख साझा किया",
+    "one_liner": "प्रधानमंत्री नरेंद्र मोदी ने केंद्रीय मंत्री पीयूष गोयल के एक लेख को रेखांकित किया कि कैसे भारत-कनाडा CEPA व्यापार और अवसरों का विस्तार करता है।",
+    "summary": "प्रधानमंत्री नरेंद्र मोदी ने भारत-कनाडा व्यापक आर्थिक भागीदारी समझौते (Comprehensive Economic Partnership Agreement - CEPA) के संबंध में केंद्रीय मंत्री पीयूष गोयल द्वारा लिखित एक लेख साझा किया। यह समझौता भारतीय वस्तुओं और सेवाओं के लिए बाजार पहुंच का विस्तार करने, निवेश आकर्षित करने, रोजगार के अवसर पैदा करने और श्रम-प्रधान क्षेत्रों, कृषि उत्पादों, छात्रों और पेशेवरों को लाभान्वित करने के लिए डिज़ाइन किया गया है।",
+    "points": [
+     "प्रधानमंत्री नरेंद्र मोदी द्वारा साझा किया गया, जिसे केंद्रीय मंत्री पीयूष गोयल ने लिखा है।",
+     "भारत-कनाडा व्यापक आर्थिक भागीदारी समझौते (CEPA) पर केंद्रित है।",
+     "भारतीय वस्तुओं और सेवाओं के लिए बाजार पहुंच का विस्तार करना है।",
+     "किसानों के हितों की रक्षा करते हुए पेशेवरों और छात्रों के लिए गतिशीलता बढ़ाना है।"
+    ],
+    "static_gk": "कनाडा की राजधानी ओटावा है और इसकी आधिकारिक मुद्रा कनाडाई डॉलर है।",
+    "mcqs": [
+     {
+      "question": "बाजार पहुंच और व्यापार के संबंध में प्रधानमंत्री द्वारा साझा किए गए लेख के लेखक कौन हैं?",
+      "options": [
+       "श्रीमती निर्मला सीतारमण",
+       "श्री पीयूष गोयल",
+       "श्री एस. जयशंकर",
+       "श्री नरेंद्र मोदी"
+      ],
+      "explanation": "भारत-कनाडा CEPA के संबंध में लेख केंद्रीय मंत्री श्री पीयूष गोयल द्वारा लिखा गया था।"
+     },
+     {
+      "question": "रिलीज में हाइलाइट किए गए भारत-कनाडा CEPA का प्राथमिक उद्देश्य क्या है?",
+      "options": [
+       "वस्तुओं और सेवाओं के लिए बाजार पहुंच का विस्तार करना और निवेश आकर्षित करना",
+       "कृषि निर्यात पर प्रतिबंध लगाना",
+       "शैक्षिक विनिमय कार्यक्रमों को कम करना",
+       "आईटी पेशेवरों के लिए गतिशीलता को सीमित करना"
+      ],
+      "explanation": "समझौते का उद्देश्य भारतीय वस्तुओं और सेवाओं के लिए बाजार पहुंच का विस्तार करना, निवेश आकर्षित करना और रोजगार के अवसर पैदा करना है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पंतप्रधानांनी भारत-कॅनडा CEPA वरील लेख शेअर केला",
+    "one_liner": "पंतप्रधान नरेंद्र मोदी यांनी केंद्रीय मंत्री पियुष गोयल यांचा भारत-कॅनडा CEPA मुळे व्यापार आणि संधी कशा वाढतात यावरील लेख हायलाइट केला.",
+    "summary": "पंतप्रधान नरेंद्र मोदी यांनी केंद्रीय मंत्री पियुष गोयल यांनी भारत-कॅनडा सर्वसमावेशक आर्थिक भागीदारी करारावर (CEPA) लिहिलेला लेख शेअर केला. हा करार भारतीय वस्तू आणि सेवांसाठी बाजारपेठेत प्रवेश वाढवण्यासाठी, गुंतवणूक आकर्षित करण्यासाठी, रोजगाराच्या संधी निर्माण करण्यासाठी आणि श्रम-केंद्रित क्षेत्रे, कृषी उत्पादने, विद्यार्थी आणि व्यावसायिकांना लाभ देण्यासाठी तयार करण्यात आला आहे.",
+    "points": [
+     "पंतप्रधान नरेंद्र मोदी यांनी शेअर केला, केंद्रीय मंत्री पियुष गोयल यांनी लिहिला.",
+     "भारत-कॅनडा सर्वसमावेशक आर्थिक भागीदारी करारावर (CEPA) लक्ष केंद्रित.",
+     "भारतीय वस्तू आणि सेवांसाठी बाजारपेठेत प्रवेश वाढवण्याचे उद्दिष्ट.",
+     "व्यावसायिक आणि विद्यार्थ्यांसाठी गतिशीलता वाढवताना शेतकऱ्यांच्या हिताचे रक्षण करणे."
+    ],
+    "static_gk": "कॅनडाची राजधानी ओटावा आहे आणि अधिकृत चलन कॅनेडियन डॉलर आहे.",
+    "mcqs": [
+     {
+      "question": "बाजारपेठेत प्रवेश आणि व्यापाराबाबत पंतप्रधानांनी शेअर केलेला लेख कोणी लिहिला आहे?",
+      "options": [
+       "श्रीमती निर्मला सीतारामन",
+       "श्री पियुष गोयल",
+       "श्री एस. जयशंकर",
+       "श्री नरेंद्र मोदी"
+      ],
+      "explanation": "भारत-कॅनडा CEPA बाबतचा लेख केंद्रीय मंत्री श्री पियुष गोयल यांनी लिहिला आहे."
+     },
+     {
+      "question": "भारत-कॅनडा CEPA चे मुख्य उद्दिष्ट काय आहे?",
+      "options": [
+       "वस्तू आणि सेवांसाठी बाजारपेठेत प्रवेश वाढवणे आणि गुंतवणूक आकर्षित करणे",
+       "कृषी निर्यातीवर निर्बंध लादणे",
+       "शैक्षणिक देवाणघेवाण कार्यक्रम कमी करणे",
+       "आयटी व्यावसायिकांसाठी गतिशीलता मर्यादित करणे"
+      ],
+      "explanation": "या कराराचे उद्दिष्ट भारतीय वस्तू आणि सेवांसाठी बाजारपेठेत प्रवेश वाढवणे, गुंतवणूक आकर्षित करणे आणि रोजगाराच्या संधी निर्माण करणे हे आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Prime Minister's Office",
+    "short": "PMO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Canada",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Canada: Ottawa",
+    "bn": "কানাডা-এর রাজধানী: অটোয়া",
+    "hi": "कनाडा की राजधानी: ओटावा",
+    "mr": "कॅनडा ची राजधानी: ओटावा"
+   },
+   {
+    "en": "Currency of Canada: Canadian dollar",
+    "bn": "কানাডা-এর মুদ্রা: কানাডীয় ডলার",
+    "hi": "कनाडा की मुद्रा: कनाडाई डॉलर",
+    "mr": "कॅनडा चे चलन: कॅनेडियन डॉलर"
+   }
+  ]
+ },
+ {
+  "id": "7a23f8b7d6cb",
+  "date": "2026-12-14",
+  "time": "2026-12-14T18:32+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349348",
+  "answers": [
+   1,
+   3
+  ],
+  "langs": {
+   "en": {
+    "title": "Consumer Price Index Inflation for November 2026 Released",
+    "one_liner": "Retail inflation based on the Consumer Price Index stood at 6.17% for November 2026 on a base year of 2024.",
+    "summary": "The Ministry of Statistics and Programme Implementation released the Consumer Price Index (CPI) for November 2026 with the base year 2024=100. All India retail inflation for November 2026 was recorded at 6.17% (provisional), with rural and urban inflation at 6.74% and 5.46% respectively. Year-on-year food inflation based on the Consumer Food Price Index was 9.04%.",
+    "points": [
+     "Retail inflation based on CPI in November 2026 is 6.17% (provisional) on base 2024=100.",
+     "Rural and urban CPI inflation rates are 6.74% and 5.46% respectively.",
+     "Year-on-year food inflation based on CFPI for November 2026 is 9.04%.",
+     "Onion and Garlic recorded the highest inflation among key items."
+    ],
+    "static_gk": "The Consumer Price Index (CPI) in India is compiled and published by the National Statistical Office (NSO) under the Ministry of Statistics and Programme Implementation.",
+    "mcqs": [
+     {
+      "question": "What is the retail inflation rate based on CPI for November 2026?",
+      "options": [
+       "5.46%",
+       "6.17%",
+       "9.04%",
+       "6.74%"
+      ],
+      "explanation": "Retail inflation based on Consumer Price Index in November 2026 is 6.17%."
+     },
+     {
+      "question": "What is the base year used for the Consumer Price Index released for November 2026?",
+      "options": [
+       "2011=100",
+       "2012=100",
+       "2020=100",
+       "2024=100"
+      ],
+      "explanation": "The CPI release is based on the base year 2024=100."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নভেম্বর ২০২৬-এর কনজিউমার প্রাইস ইনডেক্স মুদ্রাস্ফীতি প্রকাশিত",
+    "one_liner": "২০২৪-কে ভিত্তি বছর ধরে নভেম্বর ২০২৬-এর জন্য কনজিউমার প্রাইস ইনডেক্স (CPI) ভিত্তিক খুচরা মুদ্রাস্ফীতি ৬.১৭% দাঁড়িয়েছে।",
+    "summary": "পরিসংখ্যান ও কর্মসূচি রূপায়ণ মন্ত্রক ২০২৪=১০০ ভিত্তি বছর ধরে নভেম্বর ২০২৬-এর কনজিউমার প্রাইস ইনডেক্স (CPI) প্রকাশ করেছে। নভেম্বর ২০২৬-এর জন্য সর্বভারতীয় খুচরা মুদ্রাস্ফীতি ৬.১৭% (সাময়িক) রেকর্ড করা হয়েছে, যেখানে গ্রামীণ ও শহুরে মুদ্রাস্ফীতি যথাক্রমে ৬.৭৪% এবং ৫.৪৬%। কনজিউমার ফুড প্রাইস ইনডেক্স (CFPI) ভিত্তিক বার্ষিক খাদ্য মুদ্রাস্ফীতি ছিল ৯.০৪%।",
+    "points": [
+     "২০২৪=১০০ ভিত্তি বছরে নভেম্বর ২০২৬-এ CPI ভিত্তিক খুচরা মুদ্রাস্ফীতি ৬.১৭% (সাময়িক)।",
+     "গ্রামীণ ও শহুরে CPI মুদ্রাস্ফীতির হার যথাক্রমে ৬.৭৪% এবং ৫.৪৬%।",
+     "নভেম্বর ২০২৬-এর জন্য CFPI ভিত্তিক বার্ষিক খাদ্য মুদ্রাস্ফীতি ৯.০৪%।",
+     "প্রধান পণ্যগুলোর মধ্যে পেঁয়াজ ও রসুনের মুদ্রাস্ফীতি সবচেয়ে বেশি রেকর্ড করা হয়েছে।"
+    ],
+    "static_gk": "ভারতে কনজিউমার প্রাইস ইনডেক্স (CPI) পরিসংখ্যান ও কর্মসূচি রূপায়ণ মন্ত্রকের অধীনে ন্যাশনাল স্ট্যাটিস্টিক্যাল অফিস (NSO) দ্বারা সংকলিত ও প্রকাশিত হয়।",
+    "mcqs": [
+     {
+      "question": "নভেম্বর ২০২৬-এর জন্য CPI ভিত্তিক খুচরা মুদ্রাস্ফীতির হার কত?",
+      "options": [
+       "৫.৪৬%",
+       "৬.১৭%",
+       "৯.০৪%",
+       "৬.৭৪%"
+      ],
+      "explanation": "নভেম্বর ২০২৬-এ কনজিউমার প্রাইস ইনডেক্স ভিত্তিক খুচরা মুদ্রাস্ফীতি ৬.১৭%।"
+     },
+     {
+      "question": "নভেম্বর ২০২৬-এর জন্য প্রকাশিত কনজিউমার প্রাইস ইনডেক্সে কোন ভিত্তি বছর ব্যবহার করা হয়েছে?",
+      "options": [
+       "২০১১=১০০",
+       "২০১২=১০০",
+       "২০২০=১০০",
+       "২০২৪=১০০"
+      ],
+      "explanation": "CPI প্রকাশটি ২০২৪=১০০ ভিত্তি বছরের ওপর ভিত্তি করে তৈরি।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "नवंबर 2026 के लिए उपभोक्ता मूल्य सूचकांक मुद्रास्फीति जारी",
+    "one_liner": "2024 के आधार वर्ष पर नवंबर 2026 के लिए उपभोक्ता मूल्य सूचकांक पर आधारित खुदरा मुद्रास्फीति 6.17% रही।",
+    "summary": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय ने 2024=100 के आधार वर्ष के साथ नवंबर 2026 के लिए उपभोक्ता मूल्य सूचकांक (Consumer Price Index - CPI) जारी किया। नवंबर 2026 के लिए अखिल भारतीय खुदरा मुद्रास्फीति 6.17% (अनंतिम) दर्ज की गई, जिसमें ग्रामीण और शहरी मुद्रास्फीति क्रमशः 6.74% और 5.46% थी। उपभोक्ता खाद्य मूल्य सूचकांक (CFPI) पर आधारित साल-दर-साल खाद्य मुद्रास्फीति 9.04% थी।",
+    "points": [
+     "नवंबर 2026 में CPI पर आधारित खुदरा मुद्रास्फीति 2024=100 के आधार पर 6.17% (अनंतिम) है।",
+     "ग्रामीण और शहरी CPI मुद्रास्फीति दरें क्रमशः 6.74% और 5.46% हैं।",
+     "नवंबर 2026 के लिए CFPI पर आधारित साल-दर-साल खाद्य मुद्रास्फीति 9.04% है।",
+     "प्रमुख वस्तुओं में प्याज और लहसुन में सबसे अधिक मुद्रास्फीति दर्ज की गई।"
+    ],
+    "static_gk": "भारत में उपभोक्ता मूल्य सूचकांक (CPI) सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय के तहत राष्ट्रीय सांख्यिकी कार्यालय (NSO) द्वारा संकलित और प्रकाशित किया जाता है।",
+    "mcqs": [
+     {
+      "question": "नवंबर 2026 के लिए CPI पर आधारित खुदरा मुद्रास्फीति दर क्या है?",
+      "options": [
+       "5.46%",
+       "6.17%",
+       "9.04%",
+       "6.74%"
+      ],
+      "explanation": "नवंबर 2026 में उपभोक्ता मूल्य सूचकांक पर आधारित खुदरा मुद्रास्फीति 6.17% है।"
+     },
+     {
+      "question": "नवंबर 2026 के लिए जारी उपभोक्ता मूल्य सूचकांक के लिए किस आधार वर्ष का उपयोग किया गया है?",
+      "options": [
+       "2011=100",
+       "2012=100",
+       "2020=100",
+       "2024=100"
+      ],
+      "explanation": "CPI रिलीज 2024=100 के आधार वर्ष पर आधारित है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नोव्हेंबर २०२६ साठी ग्राहक किंमत निर्देशांक महागाई जाहीर",
+    "one_liner": "२०२४ हे आधार वर्ष मानून नोव्हेंबर २०२६ साठी ग्राहक किंमत निर्देशांकावर आधारित किरकोळ महागाई ६.१७% होती.",
+    "summary": "सांख्यिकी आणि कार्यक्रम अंमलबजावणी मंत्रालयाने २०२४=१०० हे आधार वर्ष मानून नोव्हेंबर २०२६ साठी ग्राहक किंमत निर्देशांक (CPI) जाहीर केला. नोव्हेंबर २०२६ साठी अखिल भारतीय किरकोळ महागाई ६.१७% (तात्पुरती) नोंदवण्यात आली, ज्यामध्ये ग्रामीण आणि शहरी महागाई अनुक्रमे ६.७४% आणि ५.४६% होती. ग्राहक अन्न किंमत निर्देशांकावर आधारित वर्ष-दर-वर्ष अन्न महागाई ९.०४% होती.",
+    "points": [
+     "नोव्हेंबर २०२६ मध्ये CPI वर आधारित किरकोळ महागाई ६.१७% (तात्पुरती) असून आधार वर्ष २०२४=१०० आहे.",
+     "ग्रामीण आणि शहरी CPI महागाई दर अनुक्रमे ६.७४% आणि ५.४६% आहेत.",
+     "नोव्हेंबर २०२६ साठी CFPI वर आधारित वर्ष-दर-वर्ष अन्न महागाई ९.०४% आहे.",
+     "प्रमुख वस्तूंमध्ये कांदा आणि लसूणमध्ये सर्वाधिक महागाई नोंदवण्यात आली."
+    ],
+    "static_gk": "भारतातील ग्राहक किंमत निर्देशांक (CPI) सांख्यिकी आणि कार्यक्रम अंमलबजावणी मंत्रालयांतर्गत राष्ट्रीय सांख्यिकी कार्यालयाद्वारे (NSO) संकलित आणि प्रकाशित केला जातो.",
+    "mcqs": [
+     {
+      "question": "नोव्हेंबर २०२६ साठी CPI वर आधारित किरकोळ महागाई दर किती आहे?",
+      "options": [
+       "५.४६%",
+       "६.१७%",
+       "९.०४%",
+       "६.७४%"
+      ],
+      "explanation": "नोव्हेंबर २०२६ मध्ये ग्राहक किंमत निर्देशांकावर आधारित किरकोळ महागाई ६.१७% आहे."
+     },
+     {
+      "question": "नोव्हेंबर २०२६ साठी जाहीर केलेल्या ग्राहक किंमत निर्देशांकासाठी कोणते आधार वर्ष वापरले आहे?",
+      "options": [
+       "२०११=१००",
+       "२०१२=१००",
+       "२०२०=१००",
+       "२०२४=१००"
+      ],
+      "explanation": "CPI अहवाल २०२४=१०० या आधार वर्षावर आधारित आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Statistics and Programme Implementation",
+    "short": "MoSPI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Statistical Office",
+    "short": "NSO",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "130567f0f8be",
+  "date": "2026-12-14",
+  "time": "2026-12-14T18:32+05:30",
+  "region": "west_bengal",
+  "category": "environment",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Kolkata",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349364",
+  "answers": [
+   0,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "IndianOil and Akasa Air Sign MoU for Sustainable Aviation Fuel",
+    "one_liner": "IndianOil and Akasa Air signed an MoU on December 11, 2026, to advance Sustainable Aviation Fuel adoption in India.",
+    "summary": "Indian Oil Corporation Limited and Akasa Air signed a Memorandum of Understanding on December 11, 2026, to accelerate the adoption of Sustainable Aviation Fuel (SAF) in India. The agreement explores commercial arrangements for SAF supply at select airports and evaluates opportunities across the SAF value chain. Produced from renewable feedstocks, SAF reduces lifecycle greenhouse gas emissions and promotes green economic growth.",
+    "points": [
+     "MoU signed between IndianOil and Akasa Air on December 11, 2026.",
+     "Aims to advance the adoption and commercial supply of Sustainable Aviation Fuel (SAF) in India.",
+     "Builds upon a Letter of Intent signed in January 2026 at Wings India.",
+     "SAF is produced from renewable feedstocks like used cooking oil and agricultural residues."
+    ],
+    "static_gk": "Indian Oil Corporation Limited (IndianOil) is a Maharatna Central Public Sector Undertaking under the Ministry of Petroleum and Natural Gas, headquartered in New Delhi.",
+    "mcqs": [
+     {
+      "question": "When was the MoU between IndianOil and Akasa Air signed to advance SAF adoption?",
+      "options": [
+       "December 11, 2026",
+       "January 15, 2026",
+       "November 10, 2026",
+       "December 14, 2026"
+      ],
+      "explanation": "The MoU was signed on December 11, 2026."
+     },
+     {
+      "question": "What kind of fuel is Sustainable Aviation Fuel (SAF) primarily produced from?",
+      "options": [
+       "Petroleum crude oil",
+       "Coal gasification products",
+       "Renewable feedstocks like used cooking oil and agricultural residues",
+       "Natural gas condensates"
+      ],
+      "explanation": "SAF is produced from renewable feedstocks such as used cooking oil, agricultural residues, and other bio-based resources."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ইন্ডিয়ান অয়েল এবং আকাশা এয়ার টেকসই এভিয়েশন ফুয়েলের জন্য সমঝোতা স্মারক স্বাক্ষর করেছে",
+    "one_liner": "ইন্ডিয়ান অয়েল এবং আকাশা এয়ার ভারতে টেকসই এভিয়েশন ফুয়েল (SAF) গ্রহণকে এগিয়ে নিতে ১১ ডিসেম্বর, ২০২৬-এ একটি সমঝোতা স্মারক (MoU) স্বাক্ষর করেছে।",
+    "summary": "ইন্ডিয়ান অয়েল কর্পোরেশন লিমিটেড এবং আকাশা এয়ার ভারতে টেকসই এভিয়েশন ফুয়েল (SAF)-এর গ্রহণকে ত্বরান্বিত করতে ১১ ডিসেম্বর, ২০২৬-এ একটি সমঝোতা স্মারক স্বাক্ষর করেছে। এই চুক্তিটি নির্দিষ্ট বিমানবন্দরে SAF সরবরাহের জন্য বাণিজ্যিক ব্যবস্থা অন্বেষণ করে এবং SAF ভ্যালু চেইনের সুযোগগুলো মূল্যায়ন করে। নবায়নযোগ্য ফিডস্টক থেকে উৎপাদিত, SAF জীবনচক্রের গ্রিনহাউস গ্যাস নির্গমন হ্রাস করে এবং সবুজ অর্থনৈতিক প্রবৃদ্ধি প্রচার করে।",
+    "points": [
+     "১১ ডিসেম্বর, ২০২৬-এ ইন্ডিয়ান অয়েল এবং আকাশা এয়ারের মধ্যে সমঝোতা স্মারক স্বাক্ষরিত হয়েছে।",
+     "ভারতে টেকসই এভিয়েশন ফুয়েল (SAF)-এর গ্রহণ এবং বাণিজ্যিক সরবরাহ এগিয়ে নেওয়ার লক্ষ্য।",
+     "জানুয়ারি ২০২৬-এ উইংস ইন্ডিয়াতে স্বাক্ষরিত লেটার অফ ইনটেন্টের ওপর ভিত্তি করে তৈরি।",
+     "SAF ব্যবহৃত রান্নার তেল এবং কৃষি অবশিষ্টাংশের মতো নবায়নযোগ্য ফিডস্টক থেকে উৎপাদিত হয়।"
+    ],
+    "static_gk": "ইন্ডিয়ান অয়েল কর্পোরেশন লিমিটেড (ইন্ডিয়ান অয়েল) হলো পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস মন্ত্রকের অধীনে একটি মহারত্ন সেন্ট্রাল পাবলিক সেক্টর আন্ডারটেকিং, যার সদর দপ্তর নয়াদিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "SAF গ্রহণকে এগিয়ে নিতে ইন্ডিয়ান অয়েল এবং আকাশা এয়ারের মধ্যে সমঝোতা স্মারক কবে স্বাক্ষরিত হয়েছিল?",
+      "options": [
+       "১১ ডিসেম্বর, ২০২৬",
+       "১৫ জানুয়ারি, ২০২৬",
+       "১০ নভেম্বর, ২০২৬",
+       "১৪ ডিসেম্বর, ২০২৬"
+      ],
+      "explanation": "সমঝোতা স্মারকটি ১১ ডিসেম্বর, ২০২৬-এ স্বাক্ষরিত হয়েছিল।"
+     },
+     {
+      "question": "টেকসই এভিয়েশন ফুয়েল (SAF) মূলত কী থেকে উৎপাদিত হয়?",
+      "options": [
+       "পেট্রোলিয়াম ক্রুড অয়েল",
+       "কয়লা গ্যাসিফিকেশন পণ্য",
+       "ব্যবহৃত রান্নার তেল এবং কৃষি অবশিষ্টাংশের মতো নবায়নযোগ্য ফিডস্টক",
+       "প্রাকৃতিক গ্যাস কনডেনসেট"
+      ],
+      "explanation": "SAF ব্যবহৃত রান্নার তেল, কৃষি অবশিষ্টাংশ এবং অন্যান্য জৈব-ভিত্তিক সম্পদের মতো নবায়নযোগ্য ফিডস্টক থেকে উৎপাদিত হয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "इंडियनऑयल और अकासा एयर ने सस्टेनेबल एविएशन फ्यूल के लिए समझौता ज्ञापन पर हस्ताक्षर किए",
+    "one_liner": "इंडियनऑयल और अकासा एयर ने भारत में सस्टेनेबल एविएशन फ्यूल को अपनाने को बढ़ावा देने के लिए 11 दिसंबर, 2026 को एक समझौता ज्ञापन पर हस्ताक्षर किए।",
+    "summary": "इंडियन ऑयल कॉर्पोरेशन लिमिटेड और अकासा एयर ने भारत में सस्टेनेबल एविएशन फ्यूल (SAF) को अपनाने में तेजी लाने के लिए 11 दिसंबर, 2026 को एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए। यह समझौता चुनिंदा हवाई अड्डों पर SAF आपूर्ति के लिए व्यावसायिक व्यवस्थाओं की पड़ताल करता है और SAF मूल्य श्रृंखला में अवसरों का मूल्यांकन करता है। नवीकरणीय फीडस्टॉक से उत्पादित, SAF जीवनचक्र ग्रीनहाउस गैस उत्सर्जन को कम करता है और हरित आर्थिक विकास को बढ़ावा देता है।",
+    "points": [
+     "इंडियनऑयल और अकासा एयर के बीच 11 दिसंबर, 2026 को समझौता ज्ञापन पर हस्ताक्षर किए गए।",
+     "भारत में सस्टेनेबल एविएशन फ्यूल (SAF) को अपनाने और व्यावसायिक आपूर्ति को आगे बढ़ाने का लक्ष्य है।",
+     "यह जनवरी 2026 में विंग्स इंडिया में हस्ताक्षरित आशय पत्र (Letter of Intent) पर आधारित है।",
+     "SAF का उत्पादन उपयोग किए गए खाना पकाने के तेल और कृषि अवशेषों जैसे नवीकरणीय फीडस्टॉक से किया जाता है।"
+    ],
+    "static_gk": "इंडियन ऑयल कॉर्पोरेशन लिमिटेड (IndianOil) पेट्रोलियम और प्राकृतिक गैस मंत्रालय के तहत एक महारत्न केंद्रीय सार्वजनिक क्षेत्र का उपक्रम है, जिसका मुख्यालय नई दिल्ली में है।",
+    "mcqs": [
+     {
+      "question": "SAF को अपनाने को बढ़ावा देने के लिए इंडियनऑयल और अकासा एयर के बीच समझौता ज्ञापन पर हस्ताक्षर कब किए गए?",
+      "options": [
+       "11 दिसंबर, 2026",
+       "15 जनवरी, 2026",
+       "10 नवंबर, 2026",
+       "14 दिसंबर, 2026"
+      ],
+      "explanation": "समझौता ज्ञापन पर 11 दिसंबर, 2026 को हस्ताक्षर किए गए थे।"
+     },
+     {
+      "question": "सस्टेनेबल एविएशन फ्यूल (SAF) मुख्य रूप से किस प्रकार के ईंधन से उत्पादित होता है?",
+      "options": [
+       "पेट्रोलियम कच्चा तेल",
+       "कोयला गैसीकरण उत्पाद",
+       "उपयोग किए गए खाना पकाने के तेल और कृषि अवशेषों जैसे नवीकरणीय फीडस्टॉक",
+       "प्राकृतिक गैस कंडेनसेट"
+      ],
+      "explanation": "SAF का उत्पादन नवीकरणीय फीडस्टॉक जैसे उपयोग किए गए खाना पकाने के तेल, कृषि अवशेषों और अन्य जैव-आधारित संसाधनों से किया जाता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "इंडियनऑइल आणि आकासा एअरने शाश्वत विमान इंधनासाठी सामंजस्य करार केला",
+    "one_liner": "इंडियनऑइल आणि आकासा एअरने ११ डिसेंबर २०२६ रोजी भारतात शाश्वत विमान इंधनाचा वापर वाढवण्यासाठी सामंजस्य करारावर स्वाक्षरी केली.",
+    "summary": "इंडियन ऑईल कॉर्पोरेशन लिमिटेड आणि आकासा एअरने भारतात शाश्वत विमान इंधनाचा (SAF) वापर वाढवण्यासाठी ११ डिसेंबर २०२६ रोजी सामंजस्य करारावर स्वाक्षरी केली. हा करार निवडक विमानतळांवर SAF पुरवठ्यासाठी व्यावसायिक व्यवस्था शोधतो आणि SAF मूल्य साखळीतील संधींचे मूल्यांकन करतो. नूतनीकरणक्षम फीडस्टॉकपासून उत्पादित, SAF जीवनचक्र हरितगृह वायू उत्सर्जन कमी करते आणि हरित आर्थिक विकासाला प्रोत्साहन देते.",
+    "points": [
+     "इंडियनऑइल आणि आकासा एअर यांच्यात ११ डिसेंबर २०२६ रोजी सामंजस्य करार झाला.",
+     "भारतात शाश्वत विमान इंधनाचा (SAF) वापर आणि व्यावसायिक पुरवठा वाढवण्याचे उद्दिष्ट.",
+     "जानेवारी २०२६ मध्ये विंग्स इंडिया येथे स्वाक्षरी केलेल्या आशय पत्रावर (Letter of Intent) आधारित.",
+     "SAF हे वापरलेले खाद्यतेल आणि कृषी अवशेषांसारख्या नूतनीकरणक्षम फीडस्टॉकपासून तयार केले जाते."
+    ],
+    "static_gk": "इंडियन ऑईल कॉर्पोरेशन लिमिटेड (इंडियनऑइल) ही पेट्रोलियम आणि नैसर्गिक वायू मंत्रालयांतर्गत एक महारत्न केंद्रीय सार्वजनिक क्षेत्रातील उपक्रम असून तिचे मुख्यालय नवी दिल्ली येथे आहे.",
+    "mcqs": [
+     {
+      "question": "इंडियनऑइल आणि आकासा एअर यांच्यात SAF चा वापर वाढवण्यासाठी सामंजस्य करार कधी झाला?",
+      "options": [
+       "११ डिसेंबर २०२६",
+       "१५ जानेवारी २०२६",
+       "१० नोव्हेंबर २०२६",
+       "१४ डिसेंबर २०२६"
+      ],
+      "explanation": "सामंजस्य करारावर ११ डिसेंबर २०२६ रोजी स्वाक्षरी करण्यात आली."
+     },
+     {
+      "question": "शाश्वत विमान इंधन (SAF) प्रामुख्याने कशापासून तयार केले जाते?",
+      "options": [
+       "पेट्रोलियम क्रूड ऑईल",
+       "कोळसा गॅसिफिकेशन उत्पादने",
+       "वापरलेले खाद्यतेल आणि कृषी अवशेषांसारखे नूतनीकरणक्षम फीडस्टॉक",
+       "नैसर्गिक वायू कंडेन्सेट्स"
+      ],
+      "explanation": "SAF हे वापरलेले खाद्यतेल, कृषी अवशेष आणि इतर जैव-आधारित संसाधनांसारख्या नूतनीकरणक्षम फीडस्टॉकपासून तयार केले जाते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Oil Corporation Limited",
+    "short": "IndianOil",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Akasa Air",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Oil Corporation: New Delhi",
+    "bn": "ইন্ডিয়ান অয়েল কর্পোরেশন-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड का मुख्यालय: नई दिल्ली",
+    "mr": "इंडियन ऑइल कॉर्पोरेशन चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Oil Corporation was established in 1959",
+    "bn": "ইন্ডিয়ান অয়েল কর্পোরেশন প্রতিষ্ঠিত হয় 1959 সালে",
+    "hi": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड की स्थापना: 1959",
+    "mr": "इंडियन ऑइल कॉर्पोरेशन ची स्थापना: 1959"
+   }
+  ]
+ },
+ {
+  "id": "ff9189b5c052",
+  "date": "2026-12-14",
+  "time": "2026-12-14T18:32+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349420",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "TRAI presents country's first Digital Connectivity Rating certificates",
+    "one_liner": "TRAI awarded India's first Digital Connectivity Rating certificates to Rajasthan International Centre, Jaipur, and My Home Raka, Hyderabad.",
+    "summary": "The Telecom Regulatory Authority of India presented the country's first Digital Connectivity Rating certificates to Rajasthan International Centre, Jaipur (5-star rating) and My Home Raka, Hyderabad (4.5-star rating). Evaluated under the Rating of Properties for Digital Connectivity Regulations, 2024, the framework assesses properties on fibre readiness, mobile network availability, and indoor coverage. This transparent mechanism helps homebuyers, tenants, and businesses evaluate digital infrastructure before purchasing, renting, or using a property.",
+    "points": [
+     "Rajasthan International Centre, Jaipur received a 5-star rating under the DCR framework.",
+     "My Home Raka, Hyderabad was awarded a 4.5-star rating.",
+     "Evaluations are conducted by TRAI-registered Digital Connectivity Rating Agencies (DCRAs).",
+     "The rating scale comprises nine levels ranging from 1 to 5 stars in half-star increments."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which property received the country's first 5-star Digital Connectivity Rating from TRAI?",
+      "options": [
+       "My Home Raka, Hyderabad",
+       "Rajasthan International Centre, Jaipur",
+       "TRAI Headquarters, New Delhi",
+       "MTNL Telephone Exchange, Thane"
+      ],
+      "explanation": "Rajasthan International Centre, Jaipur received a 5-star rating under the Digital Connectivity Rating framework."
+     },
+     {
+      "question": "Under which regulations were the Digital Connectivity Rating certificates introduced by TRAI?",
+      "options": [
+       "Rating of Properties for Digital Connectivity Regulations, 2024",
+       "Digital Infrastructure Assessment Act, 2025",
+       "National Broadband and Fibre Regulations, 2023",
+       "Telecom Consumer Protection Guidelines, 2026"
+      ],
+      "explanation": "The ratings were introduced under the Rating of Properties for Digital Connectivity Regulations, 2024, as amended in 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ট্রাই (TRAI) দেশের প্রথম ডিজিটাল কানেক্টিভিটি রেটিং সার্টিফিকেট প্রদান করল",
+    "one_liner": "ট্রাই (TRAI) জয়পুরের রাজস্থান ইন্টারন্যাশনাল সেন্টার এবং হায়দ্রাবাদের মাই হোম রাকাকে ভারতের প্রথম ডিজিটাল কানেক্টিভিটি রেটিং সার্টিফিকেট প্রদান করেছে।",
+    "summary": "টেলিকম রেগুলেটরি অথরিটি অফ ইন্ডিয়া বা ট্রাই (TRAI) জয়পুরের রাজস্থান ইন্টারন্যাশনাল সেন্টারকে (৫-স্টার রেটিং) এবং হায়দ্রাবাদের মাই হোম রাকাকে (৪.৫-স্টার রেটিং) দেশের প্রথম ডিজিটাল কানেক্টিভিটি রেটিং সার্টিফিকেট প্রদান করেছে। রেটিং অফ প্রপার্টিজ ফর ডিজিটাল কানেক্টিভিটি রেগুলেশনস, ২০২৪-এর অধীনে মূল্যায়িত এই পরিকাঠামোটি ফাইবারের প্রস্তুতি, মোবাইল নেটওয়ার্কের উপলব্ধতা এবং ঘরের ভিতরের কভারেজের ওপর ভিত্তি করে সম্পত্তিগুলির মূল্যায়ন করে। এই স্বচ্ছ পদ্ধতিটি বাড়ি ক্রেতা, ভাড়াটে এবং ব্যবসায়ীদের কোনো সম্পত্তি ক্রয়, ভাড়া বা ব্যবহারের আগে ডিজিটাল পরিকাঠামো মূল্যায়ন করতে সাহায্য করে।",
+    "points": [
+     "জয়পুরের রাজস্থান ইন্টারন্যাশনাল সেন্টার ডিসিআর (DCR) কাঠামোর অধীনে ৫-স্টার রেটিং পেয়েছে।",
+     "হায়দ্রাবাদের মাই হোম রাকাকে ৪.৫-স্টার রেটিং দেওয়া হয়েছে।",
+     "মূল্যায়নগুলি ট্রাই (TRAI)-নিবন্ধিত ডিজিটাল কানেক্টিভিটি রেটিং এজেন্সিগুলি (DCRAs) দ্বারা পরিচালিত হয়।",
+     "রেটিং স্কেলটিতে অর্ধ-তারার বৃদ্ধিতে ১ থেকে ৫ তারা পর্যন্ত নয়টি স্তর রয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "কোন সম্পত্তিটি ট্রাই (TRAI) থেকে দেশের প্রথম ৫-স্টার ডিজিটাল কানেক্টিভিটি রেটিং পেয়েছে?",
+      "options": [
+       "মাই হোম রাকা, হায়দ্রাবাদ",
+       "রাজস্থান ইন্টারন্যাশনাল সেন্টার, জয়পুর",
+       "ট্রাই হেডকোয়ার্টার্স, নতুন দিল্লি",
+       "এমটিএনএল টেলিফোন এক্সচেঞ্জ, থানে"
+      ],
+      "explanation": "ডিজিটাল কানেক্টিভিটি রেটিং কাঠামোর অধীনে রাজস্থান ইন্টারন্যাশনাল সেন্টার, জয়পুর ৫-স্টার রেটিং পেয়েছে।"
+     },
+     {
+      "question": "ট্রাই (TRAI) কোন প্রবিধানের অধীনে ডিজিটাল কানেক্টিভিটি রেটিং সার্টিফিকেটগুলি প্রবর্তন করেছিল?",
+      "options": [
+       "রেটিং অফ প্রপার্টিজ ফর ডিজিটাল কানেক্টিভিটি রেগুলেশনস, ২০২৪",
+       "ডিজিটাল ইনফ্রাস্ট্রাকচার অ্যাসেসমেন্ট অ্যাক্ট, ২০২৫",
+       "ন্যাশনাল ব্রডব্যান্ড অ্যান্ড ফাইবার রেগুলেশনস, ২০২৩",
+       "টেলিকম কনজুমার প্রোটেকশন গাইডলাইনস, ২০২৬"
+      ],
+      "explanation": "২০২৬ সালে সংশোধিত রেটিং অফ প্রপার্টিজ ফর ডিজিটাল কানেক্টিভিটি রেগুলেশনস, ২০২৪-এর অধীনে রেটিংগুলি প্রবর্তন করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "TRAI ने देश का पहला डिजिटल कनेक्टिविटी रेटिंग प्रमाणपत्र प्रस्तुत किया",
+    "one_liner": "TRAI ने राजस्थान इंटरनेशनल सेंटर, जयपुर और माई होम राका, हैदराबाद को भारत का पहला डिजिटल कनेक्टिविटी रेटिंग प्रमाणपत्र प्रदान किया।",
+    "summary": "भारतीय दूरसंचार नियामक प्राधिकरण (TRAI) ने राजस्थान इंटरनेशनल सेंटर, जयपुर (5-स्टार रेटिंग) और माई होम राका, हैदराबाद (4.5-स्टार रेटिंग) को देश का पहला डिजिटल कनेक्टिविटी रेटिंग प्रमाणपत्र प्रदान किया। 'रेटिंग ऑफ प्रॉपर्टीज फॉर डिजिटल कनेक्टिविटी रेगुलेशंस, 2024' के तहत मूल्यांकित, यह ढांचा संपत्तियों को फाइबर तत्परता, मोबाइल नेटवर्क उपलब्धता और इनडोर कवरेज पर परखता है। यह पारदर्शी तंत्र घर खरीदारों, किरायेदारों और व्यवसायों को संपत्ति खरीदने, किराए पर लेने या उपयोग करने से पहले डिजिटल बुनियादी ढांचे का मूल्यांकन करने में मदद करता है।",
+    "points": [
+     "राजस्थान इंटरनेशनल सेंटर, जयपुर को DCR ढांचे के तहत 5-स्टार रेटिंग मिली।",
+     "माई होम राका, हैदराबाद को 4.5-स्टार रेटिंग से सम्मानित किया गया।",
+     "मूल्यांकन TRAI-पंजीकृत डिजिटल कनेक्टिविटी रेटिंग एजेंसियों (DCRA) द्वारा किए जाते हैं।",
+     "रेटिंग स्केल में 1 से 5 स्टार तक के नौ स्तर शामिल हैं, जो आधे-स्टार की वृद्धि में होते हैं।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "TRAI से देश की पहली 5-स्टार डिजिटल कनेक्टिविटी रेटिंग किस संपत्ति को प्राप्त हुई?",
+      "options": [
+       "माई होम राका, हैदराबाद",
+       "राजस्थान इंटरनेशनल सेंटर, जयपुर",
+       "TRAI मुख्यालय, नई दिल्ली",
+       "MTNL टेलीफोन एक्सचेंज, ठाणे"
+      ],
+      "explanation": "राजस्थान इंटरनेशनल सेंटर, जयपुर को डिजिटल कनेक्टिविटी रेटिंग ढांचे के तहत 5-स्टार रेटिंग प्राप्त हुई।"
+     },
+     {
+      "question": "TRAI द्वारा डिजिटल कनेक्टिविटी रेटिंग प्रमाणपत्र किस विनियमन के तहत पेश किए गए थे?",
+      "options": [
+       "रेटिंग ऑफ प्रॉपर्टीज फॉर डिजिटल कनेक्टिविटी रेगुलेशंस, 2024",
+       "डिजिटल इंफ्रास्ट्रक्चर असेसमेंट एक्ट, 2025",
+       "नेशनल ब्रॉडबैंड एंड फाइबर रेगुलेशंस, 2023",
+       "टेलीकॉम कंज्यूमर प्रोटेक्शन गाइडलाइंस, 2026"
+      ],
+      "explanation": "रेटिंग को 'रेटिंग ऑफ प्रॉपर्टीज फॉर डिजिटल कनेक्टिविटी रेगुलेशंस, 2024' के तहत पेश किया गया था, जिसे 2026 में संशोधित किया गया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "TRAI ने देशातील पहिले डिजिटल कनेक्टिव्हिटी रेटिंग प्रमाणपत्र सादर केले",
+    "one_liner": "TRAI ने राजस्थान इंटरनॅशनल सेंटर, जयपूर आणि माय होम राका, हैदराबाद यांना भारताचे पहिले डिजिटल कनेक्टिव्हिटी रेटिंग प्रमाणपत्र प्रदान केले.",
+    "summary": "टेलिकॉम रेग्युलेटरी अथॉरिटी ऑफ इंडिया (TRAI) ने देशातील पहिले डिजिटल कनेक्टिव्हिटी रेटिंग प्रमाणपत्र राजस्थान इंटरनॅशनल सेंटर, जयपूर (५-स्टार रेटिंग) आणि माय होम राका, हैदराबाद (४.५-स्टार रेटिंग) यांना प्रदान केले. 'रेटिंग ऑफ प्रॉपर्टीज फॉर डिजिटल कनेक्टिव्हिटी रेग्युलेशन्स, २०२४' अंतर्गत, हे फ्रेमवर्क फायबर सज्जता, मोबाईल नेटवर्क उपलब्धता आणि इनडोअर कव्हरेजच्या आधारावर मालमत्तेचे मूल्यांकन करते. ही पारदर्शक यंत्रणा घर खरेदीदार, भाडेकरू आणि व्यवसायांना मालमत्ता खरेदी करण्यापूर्वी, भाड्याने घेण्यापूर्वी किंवा वापरण्यापूर्वी डिजिटल पायाभूत सुविधांचे मूल्यांकन करण्यास मदत करते.",
+    "points": [
+     "राजस्थान इंटरनॅशनल सेंटर, जयपूरला DCR फ्रेमवर्क अंतर्गत ५-स्टार रेटिंग मिळाले.",
+     "माय होम राका, हैदराबादला ४.५-स्टार रेटिंग देण्यात आले.",
+     "मूल्यांकन TRAI-नोंदणीकृत डिजिटल कनेक्टिव्हिटी रेटिंग एजन्सीज (DCRAs) द्वारे केले जाते.",
+     "रेटिंग स्केलमध्ये १ ते ५ स्टार पर्यंत नऊ स्तर आहेत, जे अर्ध्या स्टारच्या वाढीसह दिले जातात."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "TRAI कडून देशातील पहिले ५-स्टार डिजिटल कनेक्टिव्हिटी रेटिंग कोणत्या मालमत्तेला मिळाले?",
+      "options": [
+       "माय होम राका, हैदराबाद",
+       "राजस्थान इंटरनॅशनल सेंटर, जयपूर",
+       "TRAI मुख्यालय, नवी दिल्ली",
+       "MTNL टेलिफोन एक्सचेंज, ठाणे"
+      ],
+      "explanation": "डिजिटल कनेक्टिव्हिटी रेटिंग फ्रेमवर्क अंतर्गत राजस्थान इंटरनॅशनल सेंटर, जयपूरला ५-स्टार रेटिंग मिळाले."
+     },
+     {
+      "question": "TRAI ने कोणत्या नियमावली अंतर्गत डिजिटल कनेक्टिव्हिटी रेटिंग प्रमाणपत्रे सादर केली?",
+      "options": [
+       "रेटिंग ऑफ प्रॉपर्टीज फॉर डिजिटल कनेक्टिव्हिटी रेग्युलेशन्स, २०२४",
+       "डिजिटल इन्फ्रास्ट्रक्चर असेसमेंट ॲक्ट, २०२५",
+       "नॅशनल ब्रॉडबँड अँड फायबर रेग्युलेशन्स, २०२३",
+       "टेलिकॉम कन्झ्युमर प्रोटेक्शन गाईडलाईन्स, २०२६"
+      ],
+      "explanation": "ही रेटिंग्स 'रेटिंग ऑफ प्रॉपर्टीज फॉर डिजिटल कनेक्टिव्हिटी रेग्युलेशन्स, २०२४' अंतर्गत सादर करण्यात आली आहेत, ज्यामध्ये २०२६ मध्ये सुधारणा करण्यात आली होती."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Telecom Regulatory Authority of India",
+    "short": "TRAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Rajasthan International Centre",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   },
+   {
+    "name": "My Home Raka",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "750bcf5d9782",
+  "date": "2026-12-14",
+  "time": "2026-12-14T18:32+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Railways",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349433",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "NCC and Gyalsung launch maiden joint international cycling expedition",
+    "one_liner": "NCC and Bhutan's Gyalsung launched a maiden joint international cycling expedition covering 2,044 km to strengthen bilateral friendship.",
+    "summary": "National Cadet Corps and Gyalsung (Bhutan's National Service) launched their maiden Joint International Cycling Expedition from Centenary Park, Thimphu, flagged off by the Prime Minister of Bhutan Mr Tshering Tobgay. The 24-rider joint team will cover 2,044 km in 36 days across India before arriving in New Delhi on January 16, 2027, where they will attend the PM NCC Rally 2027 as part of Republic Day celebrations.",
+    "points": [
+     "The expedition was flagged off from Centenary Park, Thimphu on December 12, 2026.",
+     "The team of 24 riders includes 12 NCC Cadets and 8 Gyalsups from Bhutan, along with officers and instructors.",
+     "Riders will cover 2,044 km over 36 days before reaching New Delhi on January 16, 2027.",
+     "The team will attend the PM NCC Rally 2027 during Republic Day celebrations."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Who flagged off the maiden joint international cycling expedition of NCC and Gyalsung from Thimphu?",
+      "options": [
+       "Prime Minister of India",
+       "Prime Minister of Bhutan Mr Tshering Tobgay",
+       "Indian Ambassador to Bhutan Shri Sandeep Arya",
+       "Defence Minister of India"
+      ],
+      "explanation": "The joint contingent was flagged off by the Prime Minister of Bhutan Mr Tshering Tobgay from historic Centenary Park, Thimphu."
+     },
+     {
+      "question": "What is the total distance to be covered during the NCC and Gyalsung joint cycling expedition?",
+      "options": [
+       "1,500 km",
+       "2,044 km",
+       "3,050 km",
+       "1,850 km"
+      ],
+      "explanation": "The team will cover a total distance of 2,044 km in 36 days."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এনসিসি (NCC) এবং গ্যালসাং প্রথম যৌথ আন্তর্জাতিক সাইকেল অভিযাত্রা শুরু করল",
+    "one_liner": "দ্বিপক্ষীয় বন্ধুত্ব জোরদার করতে এনসিসি (NCC) এবং ভুটানের গ্যালসাং (Gyalsung) ২,০৪৪ কিমি জুড়ে প্রথম যৌথ আন্তর্জাতিক সাইকেল অভিযাত্রা শুরু করেছে।",
+    "summary": "ন্যাশনাল ক্যাডেট কর্পস বা এনসিসি (NCC) এবং ভুটানের জাতীয় সেবা গ্যালসাং (Gyalsung) থিম্পুর সেন্টেনারি পার্ক থেকে তাদের প্রথম যৌথ আন্তর্জাতিক সাইকেল অভিযাত্রা শুরু করেছে, যা ভুটানের প্রধানমন্ত্রী শ্রী শেরিং তোবগে পতাকা নেড়ে শুভ সূচনা করেন। ২৪ জন রাইডারের যৌথ দলটি ২০২৬ সালের ১৬ জানুয়ারি নতুন দিল্লিতে পৌঁছানোর আগে ভারতের বিভিন্ন অঞ্চলের ওপর দিয়ে ৩৬ দিনে ২,০৪৪ কিমি পথ অতিক্রম করবে, যেখানে তারা প্রজাতন্ত্র দিবস উদযাপনের অংশ হিসেবে প্রধানমন্ত্রী এনসিসি র‍্যালি ২০২৭-এ অংশ নেবে।",
+    "points": [
+     "২০২৬ সালের ১২ ডিসেম্বর থিম্পুর সেন্টেনারি পার্ক থেকে এই অভিযাত্রার সূচনা করা হয়েছিল।",
+     "২৪ জন রাইডারের দলে অফিসার এবং প্রশিক্ষকদের পাশাপাশি ভুটানের ১২ জন এনসিসি ক্যাডেট এবং ৮ জন গ্যালসুপ অন্তর্ভুক্ত রয়েছে।",
+     "রাইডাররা ২০২৭ সালের ১৬ জানুয়ারি নতুন দিল্লিতে পৌঁছানোর আগে ৩৬ দিনে ২,০৪৪ কিমি পথ অতিক্রম করবেন।",
+     "দলটি প্রজাতন্ত্র দিবস উদযাপনের সময় প্রধানমন্ত্রী এনসিসি র‍্যালি ২০২৭-এ অংশগ্রহণ করবে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "থিম্পু থেকে এনসিসি (NCC) এবং গ্যালসাং-এর প্রথম যৌথ আন্তর্জাতিক সাইকেল অভিযাত্রার পতাকা কে নেড়েছিলেন?",
+      "options": [
+       "ভারতের প্রধানমন্ত্রী",
+       "ভুটানের প্রধানমন্ত্রী শ্রী শেরিং তোবগে",
+       "ভুটানে ভারতের রাষ্ট্রদূত শ্রী সন্দীপ আর্য",
+       "ভারতের প্রতিরক্ষামন্ত্রী"
+      ],
+      "explanation": "ভুটানের থিম্পুর ঐতিহাসিক সেন্টেনারি পার্ক থেকে ভুটানের প্রধানমন্ত্রী শ্রী শেরিং তোবগে যৌথ দলটির পতাকা নেড়ে শুভ সূচনা করেছিলেন।"
+     },
+     {
+      "question": "এনসিসি (NCC) এবং গ্যালসাং যৌথ সাইকেল অভিযাত্রার সময় মোট কত দূরত্ব অতিক্রম করতে হবে?",
+      "options": [
+       "১,৫০০ কিমি",
+       "২,০৪৪ কিমি",
+       "৩,০৫০ কিমি",
+       "১,৮৫০ কিমি"
+      ],
+      "explanation": "দলটি ৩৬ দিনে মোট ২,০৪৪ কিমি দূরত্ব অতিক্রম করবে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NCC और ग्यालसुंग ने पहले संयुक्त अंतरराष्ट्रीय साइकिलिंग अभियान की शुरुआत की",
+    "one_liner": "NCC और भूटान के ग्यालसुंग ने द्विपक्षीय मित्रता को मजबूत करने के लिए 2,044 किमी की दूरी तय करने वाले पहले संयुक्त अंतरराष्ट्रीय साइकिलिंग अभियान की शुरुआत की।",
+    "summary": "नेशनल कैडेट कोर (NCC) और ग्यालसुंग (भूटान की राष्ट्रीय सेवा) ने थिम्पू के सेंटेनरी पार्क से अपने पहले संयुक्त अंतरराष्ट्रीय साइकिलिंग अभियान की शुरुआत की, जिसे भूटान के प्रधानमंत्री श्री शेरिंग तोबगे ने हरी झंडी दिखाई। 24 सवारों की संयुक्त टीम भारत भर में 36 दिनों में 2,044 किमी की दूरी तय करेगी और 16 जनवरी 2027 को नई दिल्ली पहुंचेगी, जहां वे गणतंत्र दिवस समारोह के हिस्से के रूप में PM NCC रैली 2027 में भाग लेंगे।",
+    "points": [
+     "अभियान को 12 दिसंबर 2026 को सेंटेनरी पार्क, थिम्पू से हरी झंडी दिखाई गई।",
+     "24 सवारों की टीम में 12 NCC कैडेट और भूटान के 8 ग्यालसुप, साथ ही अधिकारी और प्रशिक्षक शामिल हैं।",
+     "सवार 16 जनवरी 2027 को नई दिल्ली पहुंचने से पहले 36 दिनों में 2,044 किमी की दूरी तय करेंगे।",
+     "टीम गणतंत्र दिवस समारोह के दौरान PM NCC रैली 2027 में भाग लेगी।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "थिम्पू से NCC और ग्यालसुंग के पहले संयुक्त अंतरराष्ट्रीय साइकिलिंग अभियान को किसने हरी झंडी दिखाई?",
+      "options": [
+       "भारत के प्रधानमंत्री",
+       "भूटान के प्रधानमंत्री श्री शेरिंग तोबगे",
+       "भूटान में भारतीय राजदूत श्री संदीप आर्य",
+       "भारत के रक्षा मंत्री"
+      ],
+      "explanation": "संयुक्त दल को भूटान के प्रधानमंत्री श्री शेरिंग तोबगे ने ऐतिहासिक सेंटेनरी पार्क, थिम्पू से हरी झंडी दिखाई।"
+     },
+     {
+      "question": "NCC और ग्यालसुंग संयुक्त साइकिलिंग अभियान के दौरान कुल कितनी दूरी तय की जाएगी?",
+      "options": [
+       "1,500 किमी",
+       "2,044 किमी",
+       "3,050 किमी",
+       "1,850 किमी"
+      ],
+      "explanation": "टीम 36 दिनों में कुल 2,044 किमी की दूरी तय करेगी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "NCC आणि ग्यालसुंग यांनी पहिल्या संयुक्त आंतरराष्ट्रीय सायकलिंग मोहिमेची सुरुवात केली",
+    "one_liner": "NCC आणि भूतानच्या ग्यालसुंगने द्विपक्षीय मैत्री दृढ करण्यासाठी २,०४४ किमी अंतराची पहिली संयुक्त आंतरराष्ट्रीय सायकलिंग मोहीम सुरू केली.",
+    "summary": "नॅशनल कॅडेट कोअर (NCC) आणि ग्यालसुंग (भूतानची राष्ट्रीय सेवा) यांनी थिम्पू येथील सेंटेनरी पार्क येथून त्यांच्या पहिल्या संयुक्त आंतरराष्ट्रीय सायकलिंग मोहिमेची सुरुवात केली, ज्याला भूतानचे पंतप्रधान श्री शेरिंग तोबगे यांनी हिरवा झेंडा दाखवला. २४ रायडर्सची ही संयुक्त टीम भारतात ३६ दिवसांत २,०४४ किमी अंतर कापून १६ जानेवारी २०२७ रोजी नवी दिल्लीत पोहोचेल, जिथे ते प्रजासत्ताक दिनाच्या सोहळ्याचा भाग म्हणून PM NCC रॅली २०२७ मध्ये सहभागी होतील.",
+    "points": [
+     "ही मोहीम १२ डिसेंबर २०२६ रोजी थिम्पू येथील सेंटेनरी पार्क येथून सुरू करण्यात आली.",
+     "२४ रायडर्सच्या टीममध्ये १२ NCC कॅडेट्स आणि भूतानचे ८ ग्यालसुप्स, तसेच अधिकारी आणि प्रशिक्षकांचा समावेश आहे.",
+     "रायडर्स १६ जानेवारी २०२७ रोजी नवी दिल्लीत पोहोचण्यापूर्वी ३६ दिवसांत २,०४४ किमी अंतर कापतील.",
+     "ही टीम प्रजासत्ताक दिनाच्या सोहळ्यादरम्यान PM NCC रॅली २०२७ मध्ये सहभागी होईल."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "थिम्पू येथून NCC आणि ग्यालसुंगच्या पहिल्या संयुक्त आंतरराष्ट्रीय सायकलिंग मोहिमेला कोणी हिरवा झेंडा दाखवला?",
+      "options": [
+       "भारताचे पंतप्रधान",
+       "भूतानचे पंतप्रधान श्री शेरिंग तोबगे",
+       "भूतानमधील भारतीय राजदूत श्री संदीप आर्या",
+       "भारताचे संरक्षण मंत्री"
+      ],
+      "explanation": "संयुक्त तुकडीला भूतानचे पंतप्रधान श्री शेरिंग तोबगे यांनी ऐतिहासिक सेंटेनरी पार्क, थिम्पू येथून हिरवा झेंडा दाखवला."
+     },
+     {
+      "question": "NCC आणि ग्यालसुंग संयुक्त सायकलिंग मोहिमेदरम्यान एकूण किती अंतर कापले जाणार आहे?",
+      "options": [
+       "१,५०० किमी",
+       "२,०४४ किमी",
+       "३,०५० किमी",
+       "१,८५० किमी"
+      ],
+      "explanation": "ही टीम ३६ दिवसांत एकूण २,०४४ किमी अंतर कापणार आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Cadet Corps",
+    "short": "NCC",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Bhutan",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Bhutan: Thimphu",
+    "bn": "ভুটান-এর রাজধানী: থিম্ফু",
+    "hi": "भूटान की राजधानी: थिम्फू",
+    "mr": "भूतान ची राजधानी: थिंफू"
+   },
+   {
+    "en": "Currency of Bhutan: ngultrum",
+    "bn": "ভুটান-এর মুদ্রা: ভুটানি ঙুলট্রুম",
+    "hi": "भूटान की मुद्रा: भूटानी नोंग्त्रुम",
+    "mr": "भूतान चे चलन: भूतानी न्गुल्त्रुम"
+   }
+  ]
+ },
+ {
+  "id": "da821e565453",
+  "date": "2026-12-14",
+  "time": "2026-12-14T18:32+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349406",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Vice Admiral CR Praveen Nair takes over as NDC Commandant",
+    "one_liner": "Vice Admiral CR Praveen Nair assumed charge as the 38th Commandant of the National Defence College in New Delhi.",
+    "summary": "Vice Admiral CR Praveen Nair assumed charge as the 38th Commandant of the National Defence College (NDC), New Delhi, succeeding Air Marshal Manish Kumar Gupta. Commissioned into the Indian Navy on July 01, 1991, he is a Surface Warfare Officer specialising in communications and electronic warfare. He has served in various command, operational, and staff roles, including Assistant Chief of the Naval Staff (Policy and Plans) and Western Fleet Commander, and is a recipient of the Ati Vishisht Seva Medal and Nao Sena Medal.",
+    "points": [
+     "Vice Admiral CR Praveen Nair took charge as the 38th Commandant of NDC on December 14, 2026.",
+     "He succeeded Air Marshal Manish Kumar Gupta.",
+     "He was commissioned into the Indian Navy on July 01, 1991.",
+     "He is decorated with the Ati Vishisht Seva Medal and Nao Sena Medal."
+    ],
+    "static_gk": "The National Defence College (NDC) is located in New Delhi, India.",
+    "mcqs": [
+     {
+      "question": "Who did Vice Admiral CR Praveen Nair succeed as the Commandant of the National Defence College?",
+      "options": [
+       "Air Marshal Manish Kumar Gupta",
+       "Admiral R. Hari Kumar",
+       "General Manoj C. Pande",
+       "Vice Admiral Sanjay Jasjit Singh"
+      ],
+      "explanation": "Vice Admiral CR Praveen Nair succeeded Air Marshal Manish Kumar Gupta as the 38th Commandant of the National Defence College."
+     },
+     {
+      "question": "When was Vice Admiral CR Praveen Nair commissioned into the Indian Navy?",
+      "options": [
+       "August 29, 2024",
+       "July 01, 1991",
+       "December 14, 2026",
+       "July 15, 1988"
+      ],
+      "explanation": "Vice Admiral Nair was commissioned into the Indian Navy on July 01, 1991."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভাইস অ্যাডমিরাল সি আর প্রবীণ নায়ার এনডিসি (NDC)-এর কমান্ড্যান্ট হিসেবে দায়িত্ব গ্রহণ করলেন",
+    "one_liner": "ভাইস অ্যাডমিরাল সি আর প্রবীণ নায়ার নতুন দিল্লিতে ন্যাশনাল ডিফেন্স কলেজের ৩৮তম কমান্ড্যান্ট হিসেবে দায়িত্ব গ্রহণ করেছেন।",
+    "summary": "ভাইস অ্যাডমিরাল সি আর প্রবীণ নায়ার এয়ার মার্শাল মনীশ কুমার গুপ্তার স্থলাভিষিক্ত হয়ে নতুন দিল্লির ন্যাশনাল ডিফেন্স কলেজ বা এনডিসি (NDC)-এর ৩৮তম কমান্ড্যান্ট হিসেবে দায়িত্ব গ্রহণ করেছেন। ১৯৯১ সালের ১ জুলাই ভারতীয় নৌবাহিনীতে কমিশনপ্রাপ্ত, তিনি একজন সারফেস ওয়ারফেয়ার অফিসার যিনি যোগাযোগ এবং ইলেকট্রনিক ওয়ারফেয়ারে বিশেষজ্ঞ। তিনি অ্যাসিস্ট্যান্ট চিফ অফ দ্য নেভাল স্টাফ (পলিসি অ্যান্ড প্ল্যানস) এবং ওয়েস্টার্ন ফ্লিট কমান্ডার সহ বিভিন্ন কমান্ড, অপারেশনাল এবং স্টাফ পদে দায়িত্ব পালন করেছেন এবং অতি বিশিষ্ট সেবা পদক ও নাও সেনা পদকে ভূষিত হয়েছেন।",
+    "points": [
+     "ভাইস অ্যাডমিরাল সি আর প্রবীণ নায়ার ২০২৬ সালের ১৪ ডিসেম্বর এনডিসি (NDC)-এর ৩৮তম কমান্ড্যান্ট হিসেবে দায়িত্ব গ্রহণ করেন।",
+     "তিনি এয়ার মার্শাল মনীশ কুমার গুপ্তার স্থলাভিষিক্ত হন।",
+     "তিনি ১৯৯১ সালের ১ জুলাই ভারতীয় নৌবাহিনীতে কমিশনপ্রাপ্ত হন।",
+     "তিনি অতি বিশিষ্ট সেবা পদক এবং নাও সেনা পদকে ভূষিত হয়েছেন।"
+    ],
+    "static_gk": "ন্যাশনাল ডিফেন্স কলেজ (NDC) ভারতের নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "ন্যাশনাল ডিফেন্স কলেজের কমান্ড্যান্ট হিসেবে ভাইস অ্যাডমিরাল সি আর প্রবীণ নায়ার কার স্থলাভিষিক্ত হয়েছেন?",
+      "options": [
+       "এয়ার মার্শাল মনীশ কুমার গুপ্তা",
+       "অ্যাডমিরাল আর. হরি কুমার",
+       "জেনারেল মনোজ সি. পান্ডে",
+       "ভাইস অ্যাডমিরাল সঞ্জয় জসজিৎ সিং"
+      ],
+      "explanation": "ভাইস অ্যাডমিরাল সি আর প্রবীণ নায়ার ন্যাশনাল ডিফেন্স কলেজের ৩৮তম কমান্ড্যান্ট হিসেবে এয়ার মার্শাল মনীশ কুমার গুপ্তার স্থলাভিষিক্ত হয়েছেন।"
+     },
+     {
+      "question": "ভাইস অ্যাডমিরাল সি আর প্রবীণ নায়ার কখন ভারতীয় নৌবাহিনীতে কমিশনপ্রাপ্ত হন?",
+      "options": [
+       "২৯ আগস্ট, ২০২৪",
+       "১ জুলাই, ১৯৯১",
+       "১৪ ডিসেম্বর, ২০২৬",
+       "১৫ জুলাই, ১৯৮৮"
+      ],
+      "explanation": "ভাইস অ্যাডমিরাল নায়ার ১৯৯১ সালের ১ জুলাই ভারতীয় নৌবাহিনীতে কমিশনপ্রাপ্ত হন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "वाइस एडमिरल सीआर प्रवीण नायर ने NDC कमांडेंट के रूप में कार्यभार संभाला",
+    "one_liner": "वाइस एडमिरल सीआर प्रवीण नायर ने नई दिल्ली में नेशनल डिफेंस कॉलेज के 38वें कमांडेंट के रूप में कार्यभार संभाला।",
+    "summary": "वाइस एडमिरल सीआर प्रवीण नायर ने एयर मार्शल मनीष कुमार गुप्ता के उत्तराधिकारी के रूप में नेशनल डिफेंस कॉलेज (NDC), नई दिल्ली के 38वें कमांडेंट के रूप में कार्यभार संभाला। 01 जुलाई 1991 को भारतीय नौसेना में कमीशन प्राप्त, वह संचार और इलेक्ट्रॉनिक युद्ध में विशेषज्ञता रखने वाले सरफेस वारफेयर ऑफिसर हैं। उन्होंने सहायक नौसेनाध्यक्ष (नीति और योजना) और पश्चिमी बेड़े के कमांडर सहित विभिन्न कमांड, परिचालन और स्टाफ भूमिकाओं में कार्य किया है, और वह अति विशिष्ट सेवा पदक और नौ सेना पदक के प्राप्तकर्ता हैं।",
+    "points": [
+     "वाइस एडमिरल सीआर प्रवीण नायर ने 14 दिसंबर 2026 को NDC के 38वें कमांडेंट के रूप में कार्यभार संभाला।",
+     "उन्होंने एयर मार्शल मनीष कुमार गुप्ता का स्थान लिया।",
+     "उन्हें 01 जुलाई 1991 को भारतीय नौसेना में कमीशन दिया गया था।",
+     "वह अति विशिष्ट सेवा पदक और नौ सेना पदक से अलंकृत हैं।"
+    ],
+    "static_gk": "नेशनल डिफेंस कॉलेज (NDC) भारत के नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "वाइस एडमिरल सीआर प्रवीण नायर ने नेशनल डिफेंस कॉलेज के कमांडेंट के रूप में किसका स्थान लिया?",
+      "options": [
+       "एयर मार्शल मनीष कुमार गुप्ता",
+       "एडमिरल आर. हरि कुमार",
+       "जनरल मनोज सी. पांडे",
+       "वाइस एडमिरल संजय जसजीत सिंह"
+      ],
+      "explanation": "वाइस एडमिरल सीआर प्रवीण नायर ने नेशनल डिफेंस कॉलेज के 38वें कमांडेंट के रूप में एयर मार्शल मनीष कुमार गुप्ता का स्थान लिया।"
+     },
+     {
+      "question": "वाइस एडमिरल सीआर प्रवीण नायर को भारतीय नौसेना में कब कमीशन दिया गया था?",
+      "options": [
+       "29 अगस्त 2024",
+       "01 जुलाई 1991",
+       "14 दिसंबर 2026",
+       "15 जुलाई 1988"
+      ],
+      "explanation": "वाइस एडमिरल नायर को 01 जुलाई 1991 को भारतीय नौसेना में कमीशन दिया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "व्हाइस ॲडमिरल सीआर प्रवीण नायर यांनी NDC कमांडंट म्हणून पदभार स्वीकारला",
+    "one_liner": "व्हाइस ॲडमिरल सीआर प्रवीण नायर यांनी नवी दिल्लीतील नॅशनल डिफेन्स कॉलेजचे ३८ वे कमांडंट म्हणून पदभार स्वीकारला.",
+    "summary": "व्हाइस ॲडमिरल सीआर प्रवीण नायर यांनी एअर मार्शल मनीष कुमार गुप्ता यांच्याकडून नॅशनल डिफेन्स कॉलेज (NDC), नवी दिल्लीचे ३८ वे कमांडंट म्हणून पदभार स्वीकारला. १ जुलै १९९१ रोजी भारतीय नौदलात कमिशन मिळालेले, ते दळणवळण आणि इलेक्ट्रॉनिक युद्धात विशेष प्राविण्य असलेले सरफेस वॉरफेअर ऑफिसर आहेत. त्यांनी असिस्टंट चीफ ऑफ द नेव्हल स्टाफ (पॉलिसी अँड प्लॅन्स) आणि वेस्टर्न फ्लीट कमांडर यांसारख्या विविध कमांड, ऑपरेशनल आणि स्टाफ भूमिका बजावल्या आहेत आणि ते अति विशिष्ट सेवा पदक आणि नाव सेना पदकाचे मानकरी आहेत.",
+    "points": [
+     "व्हाइस ॲडमिरल सीआर प्रवीण नायर यांनी १४ डिसेंबर २०२६ रोजी NDC चे ३८ वे कमांडंट म्हणून पदभार स्वीकारला.",
+     "त्यांनी एअर मार्शल मनीष कुमार गुप्ता यांचे उत्तराधिकारी म्हणून पदभार स्वीकारला.",
+     "त्यांना १ जुलै १९९१ रोजी भारतीय नौदलात कमिशन मिळाले होते.",
+     "त्यांना अति विशिष्ट सेवा पदक आणि नाव सेना पदकाने सन्मानित करण्यात आले आहे."
+    ],
+    "static_gk": "नॅशनल डिफेन्स कॉलेज (NDC) हे भारतातील नवी दिल्ली येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "व्हाइस ॲडमिरल सीआर प्रवीण नायर यांनी नॅशनल डिफेन्स कॉलेजचे कमांडंट म्हणून कोणाचे उत्तराधिकारी म्हणून पदभार स्वीकारला?",
+      "options": [
+       "एअर मार्शल मनीष कुमार गुप्ता",
+       "ॲडमिरल आर. हरी कुमार",
+       "जनरल मनोज सी. पांडे",
+       "व्हाइस ॲडमिरल संजय जसजित सिंग"
+      ],
+      "explanation": "व्हाइस ॲडमिरल सीआर प्रवीण नायर यांनी नॅशनल डिफेन्स कॉलेजचे ३८ वे कमांडंट म्हणून एअर मार्शल मनीष कुमार गुप्ता यांचे उत्तराधिकारी म्हणून पदभार स्वीकारला."
+     },
+     {
+      "question": "व्हाइस ॲडमिरल सीआर प्रवीण नायर यांना भारतीय नौदलात कधी कमिशन मिळाले?",
+      "options": [
+       "२९ ऑगस्ट २०२४",
+       "१ जुलै १९९१",
+       "१४ डिसेंबर २०२६",
+       "१५ जुलै १९८८"
+      ],
+      "explanation": "व्हाइस ॲडमिरल नायर यांना १ जुलै १९९१ रोजी भारतीय नौदलात कमिशन मिळाले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Defence College",
+    "short": "NDC",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Navy",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Navy: New Delhi",
+    "bn": "ভারতীয় নৌবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय नौसेना का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय नौदल चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Navy was established in 1612",
+    "bn": "ভারতীয় নৌবাহিনী প্রতিষ্ঠিত হয় 1612 সালে",
+    "hi": "भारतीय नौसेना की स्थापना: 1612",
+    "mr": "भारतीय नौदल ची स्थापना: 1612"
+   }
+  ]
+ },
+ {
+  "id": "21047b69ad14",
+  "date": "2026-12-14",
+  "time": "2026-12-14T18:32+05:30",
+  "region": "maharashtra",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Mumbai",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349415",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Maharashtra: New CGHS Wellness Centre inaugurated in Thane",
+    "one_liner": "Union Minister Prataprao Jadhav inaugurated a new CGHS Wellness Centre in Thane, Maharashtra, benefiting over 9,000 beneficiaries.",
+    "summary": "Union Minister of State for Health and Family Welfare Prataprao Jadhav inaugurated a new Central Government Health Scheme (CGHS) Wellness Centre in Thane, Maharashtra. Built across roughly 3,000 sq. ft. on the ground floor of the MTNL Telephone Exchange, the facility is designed to benefit approximately 9,000 Central Government employees, pensioners, and their dependents from Thane and Navi Mumbai. The centre aims to ease the healthcare access difficulties faced by senior citizens in the region.",
+    "points": [
+     "The new CGHS Wellness Centre is located in Thane, Maharashtra.",
+     "It is expected to benefit over 9,000 Central Government employees and pensioners.",
+     "The facility spans roughly 3,000 sq. ft. on the ground floor of the MTNL Telephone Exchange.",
+     "CGHS was originally launched in the year 1954."
+    ],
+    "static_gk": "The Central Government Health Scheme (CGHS) was launched in the year 1954 in New Delhi.",
+    "mcqs": [
+     {
+      "question": "In which city was the new CGHS Wellness Centre inaugurated by Union Minister Prataprao Jadhav?",
+      "options": [
+       "Mumbai",
+       "Pune",
+       "Thane",
+       "Nagpur"
+      ],
+      "explanation": "Union Minister Prataprao Jadhav inaugurated a new CGHS Wellness Centre in Thane, Maharashtra."
+     },
+     {
+      "question": "Approximately how many beneficiaries are expected to be served by the newly inaugurated Thane CGHS Wellness Centre?",
+      "options": [
+       "2,500 beneficiaries",
+       "9,000 beneficiaries",
+       "13,462 beneficiaries",
+       "45,000 beneficiaries"
+      ],
+      "explanation": "The centre aims to provide healthcare services to approximately 9,000 CGHS beneficiaries from Thane and Navi Mumbai."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মহারাষ্ট্র: থানায় নতুন সিজিএইচএস (CGHS) ওয়েলনেস সেন্টার উদ্বোধন করা হলো",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী প্রতাপরাও যাদব মহারাষ্ট্রের থানায় একটি নতুন সিজিএইচএস (CGHS) ওয়েলনেস সেন্টার উদ্বোধন করেছেন, যার ফলে ৯,০০০-এর বেশি উপভোক্তা উপকৃত হবেন।",
+    "summary": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রকের কেন্দ্রীয় প্রতিমন্ত্রী প্রতাপরাও যাদব মহারাষ্ট্রের থানায় একটি নতুন সেন্ট্রাল গভর্মেন্ট হেলথ স্কিম বা সিজিএইচএস (CGHS) ওয়েলনেস সেন্টার উদ্বোধন করেছেন। এমটিএনএল টেলিফোন এক্সচেঞ্জের নিচতলায় প্রায় ৩,০০০ বর্গফুট জুড়ে নির্মিত এই সুবিধাটি থানে এবং নভি মুম্বাইয়ের প্রায় ৯,০০০ কেন্দ্রীয় সরকারি কর্মচারী, পেনশনভোগী এবং তাদের উপর নির্ভরশীলদের উপকারের জন্য ডিজাইন করা হয়েছে। এই কেন্দ্রটির লক্ষ্য অঞ্চলের প্রবীণ নাগরিকদের মুখোমুখি হওয়া স্বাস্থ্যসেবা অ্যাক্সেসের অসুবিধাগুলি সহজ করা।",
+    "points": [
+     "নতুন সিজিএইচএস (CGHS) ওয়েলনেস সেন্টারটি মহারাষ্ট্রের থানায় অবস্থিত।",
+     "এটি ৯,০০০-এর বেশি কেন্দ্রীয় সরকারি কর্মচারী এবং পেনশনভোগীকে উপকৃত করবে বলে আশা করা হচ্ছে।",
+     "সুবিধাটি এমটিএনএল টেলিফোন এক্সচেঞ্জের নিচতলায় প্রায় ৩,০০০ বর্গফুট জুড়ে বিস্তৃত।",
+     "সিজিএইচএস (CGHS) মূলত ১৯৫৪ সালে চালু করা হয়েছিল।"
+    ],
+    "static_gk": "সেন্ট্রাল গভর্মেন্ট হেলথ স্কিম বা সিজিএইচএস (CGHS) ১৯৫৪ সালে নতুন দিল্লিতে চালু করা হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "কেন্দ্রীয় মন্ত্রী প্রতাপরাও যাদব কোন শহরে নতুন সিজিএইচএস (CGHS) ওয়েলনেস সেন্টার উদ্বোধন করেছেন?",
+      "options": [
+       "মুম্বাই",
+       "পুনে",
+       "থানে",
+       "নাগপুর"
+      ],
+      "explanation": "কেন্দ্রীয় মন্ত্রী প্রতাপরাও যাদব মহারাষ্ট্রের থানায় একটি নতুন সিজিএইচএস (CGHS) ওয়েলনেস সেন্টার উদ্বোধন করেছেন।"
+     },
+     {
+      "question": "সম্প্রতি উদ্বোধিত থানে সিজিএইচএস (CGHS) ওয়েলনেস সেন্টার দ্বারা আনুমানিক কতজন উপভোক্তা পরিষেবা পাবেন বলে আশা করা হচ্ছে?",
+      "options": [
+       "২,৫০০ জন উপভোক্তা",
+       "৯,০০০ জন উপভোক্তা",
+       "১৩,৪৬২ জন উপভোক্তা",
+       "৪৫,০০০ জন উপভোক্তা"
+      ],
+      "explanation": "এই কেন্দ্রটির লক্ষ্য থানে এবং নভি মুম্বাইয়ের প্রায় ৯,০০০ সিজিএইচএস (CGHS) উপভোক্তাকে স্বাস্থ্যসেবা প্রদান করা।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "महाराष्ट्र: ठाणे में नए CGHS वेलनेस सेंटर का उद्घाटन",
+    "one_liner": "केंद्रीय मंत्री प्रतापराव जाधव ने महाराष्ट्र के ठाणे में एक नए CGHS वेलनेस सेंटर का उद्घाटन किया, जिससे 9,000 से अधिक लाभार्थियों को लाभ होगा।",
+    "summary": "स्वास्थ्य और परिवार कल्याण राज्य मंत्री प्रतापराव जाधव ने महाराष्ट्र के ठाणे में एक नए केंद्रीय सरकार स्वास्थ्य योजना (CGHS) वेलनेस सेंटर का उद्घाटन किया। MTNL टेलीफोन एक्सचेंज के भूतल पर लगभग 3,000 वर्ग फुट में निर्मित, यह सुविधा ठाणे और नवी मुंबई के लगभग 9,000 केंद्र सरकार के कर्मचारियों, पेंशनभोगियों और उनके आश्रितों को लाभान्वित करने के लिए डिज़ाइन की गई है। इस केंद्र का उद्देश्य क्षेत्र के वरिष्ठ नागरिकों द्वारा सामना की जाने वाली स्वास्थ्य देखभाल पहुंच की कठिनाइयों को कम करना है।",
+    "points": [
+     "नया CGHS वेलनेस सेंटर महाराष्ट्र के ठाणे में स्थित है।",
+     "इससे 9,000 से अधिक केंद्र सरकार के कर्मचारियों और पेंशनभोगियों को लाभ होने की उम्मीद है।",
+     "यह सुविधा MTNL टेलीफोन एक्सचेंज के भूतल पर लगभग 3,000 वर्ग फुट में फैली हुई है।",
+     "CGHS मूल रूप से वर्ष 1954 में शुरू किया गया था।"
+    ],
+    "static_gk": "केंद्रीय सरकार स्वास्थ्य योजना (CGHS) की शुरुआत वर्ष 1954 में नई दिल्ली में हुई थी।",
+    "mcqs": [
+     {
+      "question": "केंद्रीय मंत्री प्रतापराव जाधव ने किस शहर में नए CGHS वेलनेस सेंटर का उद्घाटन किया?",
+      "options": [
+       "मुंबई",
+       "पुणे",
+       "ठाणे",
+       "नागपुर"
+      ],
+      "explanation": "केंद्रीय मंत्री प्रतापराव जाधव ने महाराष्ट्र के ठाणे में एक नए CGHS वेलनेस सेंटर का उद्घाटन किया।"
+     },
+     {
+      "question": "हाल ही में उद्घाटन किए गए ठाणे CGHS वेलनेस सेंटर से लगभग कितने लाभार्थियों को सेवा मिलने की उम्मीद है?",
+      "options": [
+       "2,500 लाभार्थी",
+       "9,000 लाभार्थी",
+       "13,462 लाभार्थी",
+       "45,000 लाभार्थी"
+      ],
+      "explanation": "इस केंद्र का उद्देश्य ठाणे और नवी मुंबई के लगभग 9,000 CGHS लाभार्थियों को स्वास्थ्य सेवाएं प्रदान करना है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "महाराष्ट्र: ठाण्यात नवीन CGHS वेलनेस सेंटरचे उद्घाटन",
+    "one_liner": "केंद्रीय मंत्री प्रतापराव जाधव यांनी महाराष्ट्रातील ठाण्यात नवीन CGHS वेलनेस सेंटरचे उद्घाटन केले, ज्याचा फायदा ९,००० हून अधिक लाभार्थ्यांना होणार आहे.",
+    "summary": "केंद्रीय आरोग्य आणि कुटुंब कल्याण राज्यमंत्री प्रतापराव जाधव यांनी महाराष्ट्रातील ठाणे येथे नवीन सेंट्रल गव्हर्नमेंट हेल्थ स्कीम (CGHS) वेलनेस सेंटरचे उद्घाटन केले. MTNL टेलिफोन एक्सचेंजच्या तळमजल्यावर सुमारे ३,००० चौ. फूट जागेत बांधलेले हे केंद्र ठाणे आणि नवी मुंबईतील सुमारे ९,००० केंद्र सरकारी कर्मचारी, पेन्शनधारक आणि त्यांच्या अवलंबितांना लाभ देण्यासाठी डिझाइन केलेले आहे. या केंद्राचा उद्देश या भागातील ज्येष्ठ नागरिकांना आरोग्य सेवेसाठी येणाऱ्या अडचणी कमी करणे हा आहे.",
+    "points": [
+     "नवीन CGHS वेलनेस सेंटर महाराष्ट्रातील ठाणे येथे स्थित आहे.",
+     "याचा फायदा ९,००० हून अधिक केंद्र सरकारी कर्मचारी आणि पेन्शनधारकांना होईल अशी अपेक्षा आहे.",
+     "ही सुविधा MTNL टेलिफोन एक्सचेंजच्या तळमजल्यावर सुमारे ३,००० चौ. फूट जागेत पसरलेली आहे.",
+     "CGHS ची सुरुवात मूळतः १९५४ मध्ये झाली होती."
+    ],
+    "static_gk": "सेंट्रल गव्हर्नमेंट हेल्थ स्कीम (CGHS) ची सुरुवात १९५४ मध्ये नवी दिल्ली येथे झाली.",
+    "mcqs": [
+     {
+      "question": "केंद्रीय मंत्री प्रतापराव जाधव यांनी नवीन CGHS वेलनेस सेंटरचे उद्घाटन कोणत्या शहरात केले?",
+      "options": [
+       "मुंबई",
+       "पुणे",
+       "ठाणे",
+       "नागपूर"
+      ],
+      "explanation": "केंद्रीय मंत्री प्रतापराव जाधव यांनी महाराष्ट्रातील ठाणे येथे नवीन CGHS वेलनेस सेंटरचे उद्घाटन केले."
+     },
+     {
+      "question": "ठाणे येथील नवीन CGHS वेलनेस सेंटरद्वारे अंदाजे किती लाभार्थ्यांना सेवा मिळण्याची अपेक्षा आहे?",
+      "options": [
+       "२,५०० लाभार्थी",
+       "९,००० लाभार्थी",
+       "१३,४६२ लाभार्थी",
+       "४५,००० लाभार्थी"
+      ],
+      "explanation": "हे केंद्र ठाणे आणि नवी मुंबईतील सुमारे ९,००० CGHS लाभार्थ्यांना आरोग्य सेवा प्रदान करण्याचे उद्दिष्ट ठेवते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Central Government Health Scheme",
+    "short": "CGHS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Mahanagar Telephone Nigam Limited",
+    "short": "MTNL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Maharashtra",
+    "short": "maharashtra",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Mahanagar Telephone Nigam: New Delhi",
+    "hi": "महानगर टेलीफोन निगम लिमिटेड का मुख्यालय: नई दिल्ली",
+    "mr": "महानगर टेलीफोन निगम लिमिटेड चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Mahanagar Telephone Nigam was established in 1986",
+    "hi": "महानगर टेलीफोन निगम लिमिटेड की स्थापना: 1986",
+    "mr": "महानगर टेलीफोन निगम लिमिटेड ची स्थापना: 1986"
+   },
+   {
+    "en": "Capital of Maharashtra: Mumbai",
+    "bn": "মহারাষ্ট্র-এর রাজধানী: মুম্বই",
+    "hi": "महाराष्ट्र की राजधानी: मुम्बई",
+    "mr": "महाराष्ट्र ची राजधानी: मुंबई"
+   }
+  ]
+ },
+ {
+  "id": "51c75f5d4458",
+  "date": "2026-12-14",
+  "time": "2026-12-14T18:32+05:30",
+  "region": "maharashtra",
+  "category": "national",
+  "tags": [
+   "SSC",
+   "Railways",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Mumbai",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349442",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "70th All India Police Duty Meet to be held in Mumbai",
+    "one_liner": "The 70th All India Police Duty Meet, hosted by the Railway Protection Force, is scheduled to take place in Mumbai from December 15-20, 2026.",
+    "summary": "The 70th All India Police Duty Meet is set to be held in Mumbai from December 15 to 20, 2026. Hosted by the Railway Protection Force (RPF), Western Railway, the event will bring together personnel from 29 forces across the country. The inauguration will be conducted by RPF Director General Shri Jitendra Kumar at the Mahalaxmi Railway Sports Ground, featuring a march past and an oath-taking ceremony to promote professional excellence among police personnel.",
+    "points": [
+     "Event: 70th All India Police Duty Meet.",
+     "Dates: December 15-20, 2026.",
+     "Location: Mumbai, Maharashtra.",
+     "Host: Railway Protection Force (RPF), Western Railway."
+    ],
+    "static_gk": "The Railway Protection Force (RPF) is a security force under the Ministry of Railways, Government of India.",
+    "mcqs": [
+     {
+      "question": "Which organization is hosting the 70th All India Police Duty Meet in 2026?",
+      "options": [
+       "Central Reserve Police Force",
+       "Railway Protection Force",
+       "Border Security Force",
+       "Central Industrial Security Force"
+      ],
+      "explanation": "The release states that the event is hosted by the Railway Protection Force (RPF), Western Railway."
+     },
+     {
+      "question": "Where is the 70th All India Police Duty Meet being held?",
+      "options": [
+       "New Delhi",
+       "Bhubaneswar",
+       "Mumbai",
+       "Kolkata"
+      ],
+      "explanation": "The event is scheduled to be held in Mumbai from December 15 to 20, 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মুম্বইয়ে অনুষ্ঠিত হতে চলেছে ৭০তম সর্বভারতীয় পুলিশ ডিউটি মিট",
+    "one_liner": "রেলওয়ে প্রোটেকশন ফোর্স (RPF)-এর আয়োজনে ৭০তম সর্বভারতীয় পুলিশ ডিউটি মিট ২০২৬ সালের ১৫ থেকে ২০ ডিসেম্বর মুম্বইয়ে অনুষ্ঠিত হওয়ার কথা রয়েছে।",
+    "summary": "৭০তম সর্বভারতীয় পুলিশ ডিউটি মিট ২০২৬ সালের ১৫ থেকে ২০ ডিসেম্বর মুম্বইয়ে অনুষ্ঠিত হতে চলেছে। রেলওয়ে প্রোটেকশন ফোর্স (RPF), পশ্চিম রেলওয়ের আয়োজনে এই অনুষ্ঠানে দেশের ২৯টি বাহিনীর কর্মীরা একত্রিত হবেন। পুলিশ কর্মীদের মধ্যে পেশাগত উৎকর্ষ প্রচারের জন্য মহাশলক্ষ্মী রেলওয়ে স্পোর্টস গ্রাউন্ডে মার্চ পাস্ট এবং শপথগ্রহণ অনুষ্ঠানের মাধ্যমে রেলওয়ে প্রোটেকশন ফোর্সের মহানির্দেশক শ্রী জিতেন্দ্র কুমার এর উদ্বোধন করবেন।",
+    "points": [
+     "ইভেন্ট: ৭০তম সর্বভারতীয় পুলিশ ডিউটি মিট।",
+     "তারিখ: ১৫-২০ ডিসেম্বর, ২০২৬।",
+     "স্থান: মুম্বই, মহারাষ্ট্র।",
+     "আয়োজক: রেলওয়ে প্রোটেকশন ফোর্স (RPF), পশ্চিম রেলওয়ে।"
+    ],
+    "static_gk": "রেলওয়ে প্রোটেকশন ফোর্স (RPF) হলো ভারত সরকারের রেল মন্ত্রকের অধীনে একটি নিরাপত্তা বাহিনী।",
+    "mcqs": [
+     {
+      "question": "কোন সংস্থা ২০২৬ সালে ৭০তম সর্বভারতীয় পুলিশ ডিউটি মিটের আয়োজন করছে?",
+      "options": [
+       "সেন্ট্রাল রিজার্ভ পুলিশ ফোর্স",
+       "রেলওয়ে প্রোটেকশন ফোর্স",
+       "বর্ডার সিকিউরিটি ফোর্স",
+       "সেন্ট্রাল ইন্ডাস্ট্রিয়াল সিকিউরিটি ফোর্স"
+      ],
+      "explanation": "বিজ্ঞপ্তিতে বলা হয়েছে যে অনুষ্ঠানটির আয়োজন করেছে রেলওয়ে প্রোটেকশন ফোর্স (RPF), পশ্চিম রেলওয়ে।"
+     },
+     {
+      "question": "৭০তম সর্বভারতীয় পুলিশ ডিউটি মিট কোথায় অনুষ্ঠিত হচ্ছে?",
+      "options": [
+       "নয়া দিল্লি",
+       "ভুবনেশ্বর",
+       "মুম্বই",
+       "কলকাতা"
+      ],
+      "explanation": "অনুষ্ঠানটি ২০২৬ সালের ১৫ থেকে ২০ ডিসেম্বর মুম্বইয়ে অনুষ্ঠিত হওয়ার কথা রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मुंबई में आयोजित होने वाला 70वां अखिल भारतीय पुलिस ड्यूटी मीट",
+    "one_liner": "रेलवे सुरक्षा बल (Railway Protection Force - RPF) द्वारा आयोजित 70वां अखिल भारतीय पुलिस ड्यूटी मीट 15 से 20 दिसंबर 2026 तक मुंबई में आयोजित होने वाला है।",
+    "summary": "70वां अखिल भारतीय पुलिस ड्यूटी मीट 15 से 20 दिसंबर 2026 तक मुंबई में आयोजित होने के लिए तय किया गया है। रेलवे सुरक्षा बल (RPF), पश्चिमी रेलवे द्वारा आयोजित, यह कार्यक्रम देश भर के 29 बलों के कर्मियों को एक साथ लाएगा। उद्घाटन आरपीएफ महानिदेशक श्री जितेंद्र कुमार द्वारा महालक्ष्मी रेलवे स्पोर्ट्स ग्राउंड में किया जाएगा, जिसमें पुलिस कर्मियों के बीच पेशेवर उत्कृष्टता को बढ़ावा देने के लिए मार्च पास्ट और शपथ ग्रहण समारोह शामिल होगा।",
+    "points": [
+     "कार्यक्रम: 70वां अखिल भारतीय पुलिस ड्यूटी मीट।",
+     "तारीखें: 15-20 दिसंबर 2026।",
+     "स्थान: मुंबई, महाराष्ट्र।",
+     "आयोजक: रेलवे सुरक्षा बल (RPF), पश्चिमी रेलवे।"
+    ],
+    "static_gk": "रेलवे सुरक्षा बल (RPF) भारत सरकार के रेल मंत्रालय के अधीन एक सुरक्षा बल है।",
+    "mcqs": [
+     {
+      "question": "2026 में 70वें अखिल भारतीय पुलिस ड्यूटी मीट की मेजबानी कौन सा संगठन कर रहा है?",
+      "options": [
+       "केंद्रीय रिजर्व पुलिस बल",
+       "रेलवे सुरक्षा बल",
+       "सीमा सुरक्षा बल",
+       "केंद्रीय औद्योगिक सुरक्षा बल"
+      ],
+      "explanation": "विज्ञप्ति में कहा गया है कि इस कार्यक्रम की मेजबानी रेलवे सुरक्षा बल (RPF), पश्चिमी रेलवे द्वारा की जा रही है।"
+     },
+     {
+      "question": "70वां अखिल भारतीय पुलिस ड्यूटी मीट कहाँ आयोजित किया जा रहा है?",
+      "options": [
+       "नई दिल्ली",
+       "भुवनेश्वर",
+       "मुंबई",
+       "कोलकाता"
+      ],
+      "explanation": "यह कार्यक्रम 15 से 20 दिसंबर 2026 तक मुंबई में आयोजित होने के लिए निर्धारित है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "७० वी अखिल भारतीय पोलीस कर्तव्य बैठक (All India Police Duty Meet) मुंबईत आयोजित",
+    "one_liner": "रेल्वे सुरक्षा दलाद्वारे (Railway Protection Force - RPF) आयोजित ७० वी अखिल भारतीय पोलीस कर्तव्य बैठक १५-२० डिसेंबर २०२६ दरम्यान मुंबईत होणार आहे.",
+    "summary": "७० वी अखिल भारतीय पोलीस कर्तव्य बैठक १५ ते २० डिसेंबर २०२६ या कालावधीत मुंबईत आयोजित केली जाणार आहे. पश्चिम रेल्वेच्या रेल्वे सुरक्षा दलाद्वारे (RPF) आयोजित या कार्यक्रमात देशातील २९ दलांचे कर्मचारी एकत्र येणार आहेत. आरपीएफचे महासंचालक श्री. जितेंद्र कुमार यांच्या हस्ते महालक्ष्मी रेल्वे स्पोर्ट्स ग्राउंडवर या कार्यक्रमाचे उद्घाटन होईल. यामध्ये पोलीस कर्मचाऱ्यांमध्ये व्यावसायिक उत्कृष्टता वाढवण्यासाठी संचलन (march past) आणि शपथविधी सोहळा आयोजित केला जाईल.",
+    "points": [
+     "कार्यक्रम: ७० वी अखिल भारतीय पोलीस कर्तव्य बैठक.",
+     "दिनांक: १५-२० डिसेंबर २०२६.",
+     "ठिकाण: मुंबई, महाराष्ट्र.",
+     "आयोजक: रेल्वे सुरक्षा दल (RPF), पश्चिम रेल्वे."
+    ],
+    "static_gk": "रेल्वे सुरक्षा दल (RPF) हे भारत सरकारच्या रेल्वे मंत्रालयांतर्गत कार्यरत असलेले सुरक्षा दल आहे.",
+    "mcqs": [
+     {
+      "question": "२०२६ मध्ये ७० व्या अखिल भारतीय पोलीस कर्तव्य बैठकीचे आयोजन कोणती संस्था करत आहे?",
+      "options": [
+       "केंद्रीय राखीव पोलीस दल",
+       "रेल्वे सुरक्षा दल",
+       "सीमा सुरक्षा दल",
+       "केंद्रीय औद्योगिक सुरक्षा दल"
+      ],
+      "explanation": "ही बैठक रेल्वे सुरक्षा दलाद्वारे (RPF), पश्चिम रेल्वे आयोजित केली जात असल्याचे नमूद केले आहे."
+     },
+     {
+      "question": "७० वी अखिल भारतीय पोलीस कर्तव्य बैठक कुठे आयोजित केली जात आहे?",
+      "options": [
+       "नवी दिल्ली",
+       "भुवनेश्वर",
+       "मुंबई",
+       "कोलकाता"
+      ],
+      "explanation": "हा कार्यक्रम १५ ते २० डिसेंबर २०२६ दरम्यान मुंबईत आयोजित केला जाणार आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Railway Protection Force",
+    "short": "RPF",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Western Railway",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": [
+   {
+    "en": "Headquarters of Railway Protection Force: New Delhi",
+    "hi": "रेलवे सुरक्षा बल का मुख्यालय: नई दिल्ली",
+    "mr": "Railway Protection Force चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Railway Protection Force was established in 1984",
+    "hi": "रेलवे सुरक्षा बल की स्थापना: 1984",
+    "mr": "Railway Protection Force ची स्थापना: 1984"
+   }
+  ]
+ },
+ {
+  "id": "c4a3f348b42d",
+  "date": "2026-12-14",
+  "time": "2026-12-14T18:32+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349460",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Vice-President presents National Energy Conservation Awards 2026",
+    "one_liner": "Vice-President C. P. Radhakrishnan presented the National Energy Conservation Awards, emphasizing energy efficiency as a key component of India's development journey.",
+    "summary": "Vice-President Shri C. P. Radhakrishnan presented the National Energy Conservation Awards during the National Energy Conservation Day celebrations in New Delhi. He highlighted that India's electricity generation grew from 1,000 billion units in 2013-14 to over 1,800 billion units in 2025-26. The Vice-President urged citizens to treat energy conservation as a social responsibility and a people's movement, aligning with the vision of Viksit Bharat 2047 and initiatives like the National Green Hydrogen Mission.",
+    "points": [
+     "Event: National Energy Conservation Day 2026.",
+     "Award Presenter: Vice-President Shri C. P. Radhakrishnan.",
+     "Electricity Generation: Increased from 1,000 billion units (2013-14) to over 1,800 billion units (2025-26).",
+     "Key Initiatives: PM Surya Ghar Muft Bijli Yojana and National Green Hydrogen Mission."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the vision mentioned by the Vice-President for India's development by 2047?",
+      "options": [
+       "Atmanirbhar Bharat",
+       "Viksit Bharat",
+       "Digital India",
+       "Green Bharat"
+      ],
+      "explanation": "The Vice-President called for making energy conservation an integral part of India's journey towards Viksit Bharat 2047."
+     },
+     {
+      "question": "Which ministry is responsible for the Bureau of Energy Efficiency?",
+      "options": [
+       "Ministry of New and Renewable Energy",
+       "Ministry of Environment, Forest and Climate Change",
+       "Ministry of Power",
+       "Ministry of Commerce and Industry"
+      ],
+      "explanation": "The Bureau of Energy Efficiency functions under the Ministry of Power."
+     }
+    ]
+   },
+   "bn": {
+    "title": "উপরাষ্ট্রপতি জাতীয় শক্তি সংরক্ষণ পুরস্কার ২০২৬ প্রদান করলেন",
+    "one_liner": "উপরাষ্ট্রপতি সি. পি. রাধাকৃষ্ণন জাতীয় শক্তি সংরক্ষণ পুরস্কার প্রদান করেছেন এবং ভারতের উন্নয়ন যাত্রার একটি মূল উপাদান হিসেবে শক্তি দক্ষতাকে গুরুত্ব দিয়েছেন।",
+    "summary": "নয়া দিল্লিতে জাতীয় শক্তি সংরক্ষণ দিবস উদযাপন উপলক্ষে উপরাষ্ট্রপতি শ্রী সি. পি. রাধাকৃষ্ণন জাতীয় শক্তি সংরক্ষণ পুরস্কার প্রদান করেন। তিনি তুলে ধরেন যে ২০১৩-১৪ সালে ভারতের বিদ্যুৎ উৎপাদন ১০০০ বিলিয়ন ইউনিট থেকে বেড়ে ২০২৫-২৬ সালে ১৮০০ বিলিয়ন ইউনিটের বেশি হয়েছে। উপরাষ্ট্রপতি নাগরিকদের শক্তি সংরক্ষণকে সামাজিক দায়িত্ব এবং জন আন্দোলন হিসেবে গ্রহণ করার আহ্বান জানান, যা বিকশিত ভারত ২০৪৭-এর দৃষ্টিভঙ্গি এবং জাতীয় গ্রিন হাইড্রোজেন মিশনের মতো উদ্যোগগুলির সাথে সামঞ্জস্যপূর্ণ।",
+    "points": [
+     "ইভেন্ট: জাতীয় শক্তি সংরক্ষণ দিবস ২০২৬।",
+     "পুরস্কার প্রদানকারী: উপরাষ্ট্রপতি শ্রী সি. পি. রাধাকৃষ্ণন।",
+     "বিদ্যুৎ উৎপাদন: ১০০০ বিলিয়ন ইউনিট (২০১৩-১৪) থেকে বেড়ে ১৮০০ বিলিয়ন ইউনিটের বেশি (২০২৫-২৬) হয়েছে।",
+     "প্রধান উদ্যোগসমূহ: প্রধানমন্ত্রী সূর্য ঘর মুফত বিজলি যোজনা এবং জাতীয় গ্রিন হাইড্রোজেন মিশন।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "২০৪৭ সালের মধ্যে ভারতের উন্নয়নের জন্য উপরাষ্ট্রপতি যে দৃষ্টিভঙ্গির কথা উল্লেখ করেছেন তা কী?",
+      "options": [
+       "আত্মনির্ভর ভারত",
+       "বিকশিত ভারত",
+       "ডিজিটাল ভারত",
+       "গ্রিন ভারত"
+      ],
+      "explanation": "উপরাষ্ট্রপতি বিকশিত ভারত ২০৪৭-এর দিকে ভারতের যাত্রার একটি অবিচ্ছেদ্য অঙ্গ হিসেবে শক্তি সংরক্ষণকে গড়ে তোলার আহ্বান জানিয়েছেন।"
+     },
+     {
+      "question": "কোন মন্ত্রক শক্তি দক্ষতা ব্যুরো (Bureau of Energy Efficiency)-এর জন্য দায়ী?",
+      "options": [
+       "নতুন এবং পুনর্নবীকরণযোগ্য শক্তি মন্ত্রক",
+       "পরিবেশ, বন এবং জলবায়ু পরিবর্তন মন্ত্রক",
+       "বিদ্যুৎ মন্ত্রক",
+       "বাণিজ্য ও শিল্প মন্ত্রক"
+      ],
+      "explanation": "শক্তি দক্ষতা ব্যুরো বিদ্যুৎ মন্ত্রকের অধীনে কাজ করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "उप-राष्ट्रपति ने राष्ट्रीय ऊर्जा संरक्षण पुरस्कार 2026 प्रदान किए",
+    "one_liner": "उप-राष्ट्रपति सी. पी. राधाकृष्णन ने राष्ट्रीय ऊर्जा संरक्षण पुरस्कार प्रदान किए, जिसमें भारत की विकास यात्रा के एक प्रमुख घटक के रूप में ऊर्जा दक्षता पर जोर दिया गया।",
+    "summary": "उप-राष्ट्रपति श्री सी. पी. राधाकृष्णन ने नई दिल्ली में राष्ट्रीय ऊर्जा संरक्षण दिवस समारोह के दौरान राष्ट्रीय ऊर्जा संरक्षण पुरस्कार प्रदान किए। उन्होंने इस बात पर प्रकाश डाला कि भारत का बिजली उत्पादन 2013-14 में 1,000 बिलियन यूनिट से बढ़कर 2025-26 में 1,800 बिलियन यूनिट से अधिक हो गया है। उप-राष्ट्रपति ने नागरिकों से ऊर्जा संरक्षण को एक सामाजिक जिम्मेदारी और जन आंदोलन के रूप में मानने का आग्रह किया, जो विकसित भारत 2047 के दृष्टिकोण और राष्ट्रीय हरित हाइड्रोजन मिशन जैसी पहलों के अनुरूप है।",
+    "points": [
+     "कार्यक्रम: राष्ट्रीय ऊर्जा संरक्षण दिवस 2026।",
+     "पुरस्कार प्रदान करने वाले: उप-राष्ट्रपति श्री सी. पी. राधाकृष्णन।",
+     "बिजली उत्पादन: 1,000 बिलियन यूनिट (2013-14) से बढ़कर 1,800 बिलियन यूनिट (2025-26) से अधिक हो गया।",
+     "प्रमुख पहलें: पीएम सूर्य घर मुफ्त बिजली योजना और राष्ट्रीय हरित हाइड्रोजन मिशन।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "2047 तक भारत के विकास के लिए उप-राष्ट्रपति द्वारा उल्लिखित दृष्टिकोण क्या है?",
+      "options": [
+       "आत्मनिर्भर भारत",
+       "विकसित भारत",
+       "डिजिटल इंडिया",
+       "हरित भारत"
+      ],
+      "explanation": "उप-राष्ट्रपति ने ऊर्जा संरक्षण को विकसित भारत 2047 की दिशा में भारत की यात्रा का एक अभिन्न अंग बनाने का आह्वान किया।"
+     },
+     {
+      "question": "ऊर्जा दक्षता ब्यूरो (Bureau of Energy Efficiency) के लिए कौन सा मंत्रालय जिम्मेदार है?",
+      "options": [
+       "नवीन और नवीकरणीय ऊर्जा मंत्रालय",
+       "पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय",
+       "विद्युत मंत्रालय",
+       "वाणिज्य और उद्योग मंत्रालय"
+      ],
+      "explanation": "ऊर्जा दक्षता ब्यूरो विद्युत मंत्रालय के अधीन कार्य करता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "उपराष्ट्रपतींच्या हस्ते राष्ट्रीय ऊर्जा संवर्धन पुरस्कार २०२६ प्रदान",
+    "one_liner": "उपराष्ट्रपती सी. पी. राधाकृष्णन यांनी राष्ट्रीय ऊर्जा संवर्धन पुरस्कार प्रदान केले आणि भारताच्या विकास प्रवासात ऊर्जा कार्यक्षमता हा एक महत्त्वाचा घटक असल्याचे अधोरेखित केले.",
+    "summary": "उपराष्ट्रपती श्री. सी. पी. राधाकृष्णन यांनी नवी दिल्ली येथे राष्ट्रीय ऊर्जा संवर्धन दिनानिमित्त आयोजित कार्यक्रमात राष्ट्रीय ऊर्जा संवर्धन पुरस्कार प्रदान केले. त्यांनी नमूद केले की, भारताची वीज निर्मिती २०१३-१४ मधील १,००० अब्ज युनिट्सवरून २०२५-२६ मध्ये १,८०० अब्ज युनिट्सच्या पुढे गेली आहे. उपराष्ट्रपतींनी नागरिकांना ऊर्जा संवर्धनाला सामाजिक जबाबदारी आणि लोकचळवळ मानण्याचे आवाहन केले, जे 'विकसित भारत २०४७' चे ध्येय आणि 'राष्ट्रीय हरित हायड्रोजन मिशन' (National Green Hydrogen Mission) सारख्या उपक्रमांशी सुसंगत आहे.",
+    "points": [
+     "कार्यक्रम: राष्ट्रीय ऊर्जा संवर्धन दिन २०२६.",
+     "पुरस्कार प्रदान करणारे: उपराष्ट्रपती श्री. सी. पी. राधाकृष्णन.",
+     "वीज निर्मिती: १,००० अब्ज युनिट्स (२०१३-१४) वरून १,८०० अब्ज युनिट्सच्या पुढे (२०२५-२६).",
+     "प्रमुख उपक्रम: पीएम सूर्य घर मोफत वीज योजना आणि राष्ट्रीय हरित हायड्रोजन मिशन."
+    ],
+    "static_gk": "ऊर्जा कार्यक्षमता ब्युरो (Bureau of Energy Efficiency) हे ऊर्जा मंत्रालयांतर्गत कार्य करते.",
+    "mcqs": [
+     {
+      "question": "२०४७ पर्यंत भारताच्या विकासासाठी उपराष्ट्रपतींनी कोणत्या ध्येयाचा उल्लेख केला आहे?",
+      "options": [
+       "आत्मनिर्भर भारत",
+       "विकसित भारत",
+       "डिजिटल इंडिया",
+       "ग्रीन भारत"
+      ],
+      "explanation": "उपराष्ट्रपतींनी ऊर्जा संवर्धनाला 'विकसित भारत २०४७' च्या प्रवासाचा अविभाज्य भाग बनवण्याचे आवाहन केले."
+     },
+     {
+      "question": "ऊर्जा कार्यक्षमता ब्युरो (Bureau of Energy Efficiency) कोणत्या मंत्रालयांतर्गत येते?",
+      "options": [
+       "नवीन आणि नवीकरणीय ऊर्जा मंत्रालय",
+       "पर्यावरण, वन आणि हवामान बदल मंत्रालय",
+       "ऊर्जा मंत्रालय",
+       "वाणिज्य आणि उद्योग मंत्रालय"
+      ],
+      "explanation": "ऊर्जा कार्यक्षमता ब्युरो हे ऊर्जा मंत्रालयांतर्गत कार्य करते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Bureau of Energy Efficiency",
+    "short": "BEE",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Power",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "54a6387b06f8",
+  "date": "2026-12-14",
+  "time": "2026-12-14T18:32+05:30",
+  "region": "odisha",
+  "category": "awards",
+  "tags": [
+   "UPSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349483",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "CCRAS announces winners of Ayurshodh 2026 recognitions",
+    "one_liner": "The Central Council for Research in Ayurvedic Sciences announced winners for Ayurshodh 2026 recognitions at the 11th World Ayurveda Congress in Bhubaneswar.",
+    "summary": "The Central Council for Research in Ayurvedic Sciences (CCRAS) announced the winners of the Ayurshodh 2026 awards during the 11th World Ayurveda Congress in Bhubaneswar. The initiative includes three categories: CCRAS Prakash (publications), CCRAS Navonmesha (innovation), and CCRAS Prabodh (a national-level 3-minute thesis competition). This initiative aims to foster a research-oriented culture in Ayurveda and improve scientific communication among young scholars and doctoral students across India.",
+    "points": [
+     "Event: 11th World Ayurveda Congress and National Arogya Expo.",
+     "Location: Bhubaneswar, Odisha.",
+     "Award Categories: CCRAS Prakash, CCRAS Navonmesha, and CCRAS Prabodh 3MT.",
+     "Organizer: Central Council for Research in Ayurvedic Sciences (CCRAS)."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which category under Ayurshodh 2026 recognizes innovative research outputs like prototypes and instruments?",
+      "options": [
+       "CCRAS Prakash",
+       "CCRAS Navonmesha",
+       "CCRAS Prabodh",
+       "CCRAS Ayur-Innovation"
+      ],
+      "explanation": "CCRAS Navonmesha acknowledges innovative research outputs including novel products, prototypes, and instruments."
+     },
+     {
+      "question": "Where was the 11th World Ayurveda Congress held?",
+      "options": [
+       "New Delhi",
+       "Jamnagar",
+       "Bhubaneswar",
+       "Mumbai"
+      ],
+      "explanation": "The event was organized during the 11th World Ayurveda Congress in Bhubaneswar, Odisha."
+     }
+    ]
+   },
+   "bn": {
+    "title": "CCRAS আয়ুরশোধ ২০২৬ স্বীকৃতি প্রাপ্তদের নাম ঘোষণা করল",
+    "one_liner": "ভুবনেশ্বরে ১১তম বিশ্ব আয়ুর্বেদ কংগ্রেসে সেন্ট্রাল কাউন্সিল ফর রিসার্চ ইন আয়ুর্বেদিক সায়েন্সেস আয়ুরশোধ ২০২৬ স্বীকৃতির জন্য বিজয়ীদের নাম ঘোষণা করেছে।",
+    "summary": "সেন্ট্রাল কাউন্সিল ফর রিসার্চ ইন আয়ুর্বেদিক সায়েন্সেস (CCRAS) ভুবনেশ্বরে ১১তম বিশ্ব আয়ুর্বেদ কংগ্রেসে আয়ুরশোধ ২০২৬ পুরস্কারের বিজয়ীদের নাম ঘোষণা করেছে। এই উদ্যোগে তিনটি বিভাগ রয়েছে: CCRAS প্রকাশ (প্রকাশনা), CCRAS নবমেষা (উদ্ভাবন), এবং CCRAS প্রবোধ (একটি জাতীয় স্তরের ৩ মিনিটের থিসিস প্রতিযোগিতা)। এই উদ্যোগের উদ্দেশ্য হলো আয়ুর্বেদে গবেষণাভিত্তিক সংস্কৃতি গড়ে তোলা এবং ভারতজুড়ে তরুণ গবেষক ও ডক্টরেট শিক্ষার্থীদের মধ্যে বৈজ্ঞানিক যোগাযোগ উন্নত করা।",
+    "points": [
+     "ইভেন্ট: ১১তম বিশ্ব আয়ুর্বেদ কংগ্রেস এবং জাতীয় আরোগ্য এক্সপো।",
+     "স্থান: ভুবনেশ্বর, ওড়িশা।",
+     "পুরস্কারের বিভাগসমূহ: CCRAS প্রকাশ, CCRAS নবমেষা, এবং CCRAS প্রবোধ 3MT।",
+     "আয়োজক: সেন্ট্রাল কাউন্সিল ফর রিসার্চ ইন আয়ুর্বেদিক সায়েন্সেস (CCRAS)।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "আয়ুরশোধ ২০২৬-এর অধীনে কোন বিভাগটি প্রোটোটাইপ এবং যন্ত্রের মতো উদ্ভাবনী গবেষণা ফলাফলকে স্বীকৃতি দেয়?",
+      "options": [
+       "CCRAS প্রকাশ",
+       "CCRAS নবমেষা",
+       "CCRAS প্রবোধ",
+       "CCRAS আয়ুর-ইনোভেশন"
+      ],
+      "explanation": "CCRAS নবমেষা অভিনব পণ্য, প্রোটোটাইপ এবং যন্ত্র সহ উদ্ভাবনী গবেষণা ফলাফলকে স্বীকৃতি দেয়।"
+     },
+     {
+      "question": "১১তম বিশ্ব আয়ুর্বেদ কংগ্রেস কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "নয়া দিল্লি",
+       "জামনগর",
+       "ভুবনেশ্বর",
+       "মুম্বই"
+      ],
+      "explanation": "ওড়িশার ভুবনেশ্বরে ১১তম বিশ্ব আয়ুর্বেদ কংগ্রেসের সময় এই অনুষ্ঠানটির আয়োজন করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "CCRAS ने आयुर्शोध 2026 मान्यता के विजेताओं की घोषणा की",
+    "one_liner": "केंद्रीय आयुर्वेdिक विज्ञान अनुसंधान परिषद ने भुवनेश्वर में 11वें विश्व आयुर्वेद कांग्रेस में आयुर्शोध 2026 मान्यता के लिए विजेताओं की घोषणा की।",
+    "summary": "केंद्रीय आयुर्वेdिक विज्ञान अनुसंधान परिषद (CCRAS) ने भुवनेश्वर में 11वें विश्व आयुर्वेद कांग्रेस के दौरान आयुर्शोध 2026 पुरस्कारों के विजेताओं की घोषणा की। इस पहल में तीन श्रेणियां शामिल हैं: CCRAS प्रकाश (प्रकाशन), CCRAS नवोन्मेष (नवाचार), और CCRAS प्रबोध (राष्ट्रीय स्तर की 3 मिनट की थीसिस प्रतियोगिता)। इस पहल का उद्देश्य आयुर्वेद में अनुसंधान-उन्मुख संस्कृति को बढ़ावा देना और पूरे भारत में युवा विद्वानों और डॉक्टरेट के छात्रों के बीच वैज्ञानिक संचार में सुधार करना है।",
+    "points": [
+     "कार्यक्रम: 11वां विश्व आयुर्वेद कांग्रेस और राष्ट्रीय आरोग्य एक्सपो।",
+     "स्थान: भुवनेश्वर, ओडिशा।",
+     "पुरस्कार श्रेणियां: CCRAS प्रकाश, CCRAS नवोन्मेष, और CCRAS प्रबोध 3MT।",
+     "आयोजक: केंद्रीय आयुर्वेdिक विज्ञान अनुसंधान परिषद (CCRAS)।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "आयुर्शोध 2026 के तहत कौन सी श्रेणी प्रोटोटाइप और उपकरणों जैसे नवीन अनुसंधान परिणामों को मान्यता देती है?",
+      "options": [
+       "CCRAS प्रकाश",
+       "CCRAS नवोन्मेष",
+       "CCRAS प्रबोध",
+       "CCRAS आयुर्-इनोवेशन"
+      ],
+      "explanation": "CCRAS नवोन्मेष नए उत्पादों, प्रोटोटाइप और उपकरणों सहित नवीन अनुसंधान परिणामों को स्वीकार करता है।"
+     },
+     {
+      "question": "11वां विश्व आयुर्वेद कांग्रेस कहाँ आयोजित किया गया था?",
+      "options": [
+       "नई दिल्ली",
+       "जामनगर",
+       "भुवनेश्वर",
+       "मुंबई"
+      ],
+      "explanation": "यह कार्यक्रम भुवनेश्वर, ओडिशा में 11वें विश्व आयुर्वेद कांग्रेस के दौरान आयोजित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "CCRAS ने 'आयुषोध २०२६' (Ayurshodh 2026) विजेत्यांची घोषणा केली",
+    "one_liner": "केंद्रीय आयुर्वेद विज्ञान संशोधन परिषदेने (CCRAS) भुवनेश्वर येथे ११ व्या जागतिक आयुर्वेद काँग्रेसमध्ये 'आयुषोध २०२६' पुरस्कारांच्या विजेत्यांची घोषणा केली.",
+    "summary": "केंद्रीय आयुर्वेद विज्ञान संशोधन परिषदेने (CCRAS) भुवनेश्वर येथे ११ व्या जागतिक आयुर्वेद काँग्रेस दरम्यान 'आयुषोध २०२६' पुरस्कारांच्या विजेत्यांची घोषणा केली. या उपक्रमात तीन श्रेणींचा समावेश आहे: CCRAS प्रकाश (प्रकाशने), CCRAS नवनमेष (नाविन्यपूर्ण संशोधन), आणि CCRAS प्रबोध (राष्ट्रीय स्तरावरील ३ मिनिटांची प्रबंध स्पर्धा). या उपक्रमाचा उद्देश आयुर्वेदात संशोधनाभिमुख संस्कृतीला चालना देणे आणि भारतातील तरुण संशोधक व डॉक्टरेट विद्यार्थ्यांमध्ये वैज्ञानिक संवाद सुधारणे हा आहे.",
+    "points": [
+     "कार्यक्रम: ११ वी जागतिक आयुर्वेद काँग्रेस आणि राष्ट्रीय आरोग्य प्रदर्शन.",
+     "ठिकाण: भुवनेश्वर, ओडिशा.",
+     "पुरस्कार श्रेणी: CCRAS प्रकाश, CCRAS नवनमेष, आणि CCRAS प्रबोध ३MT.",
+     "आयोजक: केंद्रीय आयुर्वेद विज्ञान संशोधन परिषद (CCRAS)."
+    ],
+    "static_gk": "केंद्रीय आयुर्वेद विज्ञान संशोधन परिषद (CCRAS) ही आयुष मंत्रालयांतर्गत एक स्वायत्त संस्था आहे.",
+    "mcqs": [
+     {
+      "question": "आयुषोध २०२६ अंतर्गत कोणती श्रेणी प्रोटोटाइप आणि उपकरणांसारख्या नाविन्यपूर्ण संशोधनाला ओळख देते?",
+      "options": [
+       "CCRAS प्रकाश",
+       "CCRAS नवनमेष",
+       "CCRAS प्रबोध",
+       "CCRAS आयु-इनोव्हेशन"
+      ],
+      "explanation": "CCRAS नवनमेष हे नवीन उत्पादने, प्रोटोटाइप आणि उपकरणांसह नाविन्यपूर्ण संशोधनाला मान्यता देते."
+     },
+     {
+      "question": "११ वी जागतिक आयुर्वेद काँग्रेस कुठे आयोजित करण्यात आली होती?",
+      "options": [
+       "नवी दिल्ली",
+       "जामनगर",
+       "भुवनेश्वर",
+       "मुंबई"
+      ],
+      "explanation": "हा कार्यक्रम ओडिशातील भुवनेश्वर येथे ११ व्या जागतिक आयुर्वेद काँग्रेस दरम्यान आयोजित करण्यात आला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Central Council for Research in Ayurvedic Sciences",
+    "short": "CCRAS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Ayush",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": []
+ },
+ {
+  "id": "fea4b87ab3c8",
+  "date": "2026-12-14",
+  "time": "2026-12-14T18:32+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349456",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "India's cumulative exports grow by 15.26% during April-November 2026-27",
+    "one_liner": "India's cumulative exports (merchandise and services) reached US$ 645.07 billion during April-November 2026-27, marking a 15.26% growth.",
+    "summary": "India's total exports (merchandise and services) for the period April-November 2026-27 are estimated at US$ 645.07 billion, compared to US$ 559.69 billion in the same period last year, reflecting a 15.26% growth. Merchandise exports alone grew by 20.47% to US$ 350.85 billion. Key drivers for merchandise export growth in November 2026 included petroleum products, electronic goods, and rice. Total imports for the same period were estimated at US$ 774.62 billion, showing a growth of 19.05%.",
+    "points": [
+     "Cumulative Exports (April-Nov 2026-27): US$ 645.07 billion.",
+     "Growth Rate: 15.26% compared to April-Nov 2025-26.",
+     "Merchandise Exports: US$ 350.85 billion (20.47% growth).",
+     "Total Imports (April-Nov 2026-27): US$ 774.62 billion."
+    ],
+    "static_gk": "The Ministry of Commerce and Industry is the nodal agency for India's foreign trade policy.",
+    "mcqs": [
+     {
+      "question": "What was the estimated growth percentage of India's cumulative exports during April-November 2026-27?",
+      "options": [
+       "10.22%",
+       "15.26%",
+       "19.05%",
+       "20.47%"
+      ],
+      "explanation": "The cumulative exports (merchandise & services) during April-November 2026-27 registered an estimated growth of 15.26%."
+     },
+     {
+      "question": "Which of the following was a major driver of merchandise export growth in November 2026?",
+      "options": [
+       "Gold",
+       "Electronic Goods",
+       "Silver",
+       "Pearls"
+      ],
+      "explanation": "Electronic Goods were listed as a major driver of merchandise export growth in November 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এপ্রিল-নভেম্বর ২০২৬-২৭-এ ভারতের ক্রমবর্ধিষ্ণু রফতানি ১৫.২৬% বৃদ্ধি পেয়েছে",
+    "one_liner": "এপ্রিল-নভেম্বর ২০২৬-২৭-এ ভারতের ক্রমবর্ধিষ্ণু রফতানি (পণ্য এবং পরিষেবা) ৬৪৫.০৭ বিলিয়ন মার্কিন ডলারে পৌঁছেছে, যা ১৫.২৬% বৃদ্ধি নির্দেশ করে।",
+    "summary": "এপ্রিল-নভেম্বর ২০২৬-২৭ মেয়াদে ভারতের মোট রফতানি (পণ্য এবং পরিষেবা) আনুমানিক ৬৪৫.০৭ বিলিয়ন মার্কিন ডলার ধরা হয়েছে, যা গত বছরের একই সময়ে ছিল ৫৫৯.৬৯ বিলিয়ন মার্কিন ডলার, যা ১৫.২৬% বৃদ্ধি প্রতিফলিত করে। শুধুমাত্র পণ্য রফতানি ২০.৪৭% বৃদ্ধি পেয়ে ৩৫০.৮৫ বিলিয়ন মার্কিন ডলারে পৌঁছেছে। ২০২৬ সালের নভেম্বরে পণ্য রফতানি বৃদ্ধির মূল চালিকাশক্তিগুলির মধ্যে ছিল পেট্রোলিয়াম পণ্য, ইলেকট্রনিক পণ্য এবং চাল। একই মেয়াদের জন্য মোট আমদানি আনুমানিক ৭৭৪.৬২ বিলিয়ন মার্কিন ডলার ধরা হয়েছে, যা ১৯.০৫% বৃদ্ধি দেখায়।",
+    "points": [
+     "ক্রমবর্ধিষ্ণু রফতানি (এপ্রিল-নভেম্বর ২০২৬-২৭): ৬৪৫.০৭ বিলিয়ন মার্কিন ডলার।",
+     "বৃদ্ধির হার: এপ্রিল-নভেম্বর ২০২৫-২৬-এর তুলনায় ১৫.২৬%।",
+     "পণ্য রফতানি: ৩৫০.৮৫ বিলিয়ন মার্কিন ডলার (২০.৪৭% বৃদ্ধি)।",
+     "মোট আমদানি (এপ্রিল-নভেম্বর ২০২৬-২৭): ৭৭৪.৬২ বিলিয়ন মার্কিন ডলার।"
+    ],
+    "static_gk": "বাণিজ্য ও শিল্প মন্ত্রক হলো ভারতের বৈদেশিক বাণিজ্য নীতির প্রধান সংস্থা।",
+    "mcqs": [
+     {
+      "question": "এপ্রিল-নভেম্বর ২০২৬-২৭-এ ভারতের ক্রমবর্ধিষ্ণু রফতানির আনুমানিক বৃদ্ধির শতকরা হার কত ছিল?",
+      "options": [
+       "১০.২২%",
+       "১৫.২৬%",
+       "১৯.০৫%",
+       "২০.৪৭%"
+      ],
+      "explanation": "এপ্রিল-নভেম্বর ২০২৬-২৭-এ ক্রমবর্ধিষ্ণু রফতানি (পণ্য ও পরিষেবা) আনুমানিক ১৫.২৬% বৃদ্ধি নথিভুক্ত করেছে।"
+     },
+     {
+      "question": "২০২৬ সালের নভেম্বরে পণ্য রফতানি বৃদ্ধির একটি প্রধান চালিকাশক্তি নিচের কোনটি ছিল?",
+      "options": [
+       "সোনা",
+       "ইলেকট্রনিক পণ্য",
+       "রুপো",
+       "মুক্তা"
+      ],
+      "explanation": "২০২৬ সালের নভেম্বরে ইলেকট্রনিক পণ্যগুলিকে পণ্য রফতানি বৃদ্ধির একটি প্রধান চালিকাশক্তি হিসেবে তালিকাভুক্ত করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अप्रैल-नवंबर 2026-27 के दौरान भारत का संचयी निर्यात 15.26% बढ़ा",
+    "one_liner": "अप्रैल-नवंबर 2026-27 के दौरान भारत का संचयी निर्यात (वस्तु और सेवाएं) US$ 645.07 बिलियन तक पहुंच गया, जो 15.26% की वृद्धि को दर्शाता है।",
+    "summary": "अप्रैल-नवंबर 2026-27 की अवधि के लिए भारत का कुल निर्यात (वस्तु और सेवाएं) US$ 645.07 बिलियन होने का अनुमान है, जबकि पिछले वर्ष इसी अवधि में यह US$ 559.69 बिलियन था, जो 15.26% की वृद्धि को दर्शाता है। अकेले वस्तु निर्यात 20.47% बढ़कर US$ 350.85 बिलियन हो गया। नवंबर 2026 में वस्तु निर्यात वृद्धि के लिए प्रमुख चालक पेट्रोलियम उत्पाद, इलेक्ट्रॉनिक सामान और चावल थे। इसी अवधि के लिए कुल आयात US$ 774.62 बिलियन होने का अनुमान लगाया गया था, जो 19.05% की वृद्धि को दर्शाता है।",
+    "points": [
+     "संचयी निर्यात (अप्रैल-नवंबर 2026-27): US$ 645.07 बिलियन।",
+     "विकास दर: अप्रैल-नवंबर 2025-26 की तुलना में 15.26%।",
+     "वस्तु निर्यात: US$ 350.85 बिलियन (20.47% वृद्धि)।",
+     "कुल आयात (अप्रैल-नवंबर 2026-27): US$ 774.62 बिलियन।"
+    ],
+    "static_gk": "वाणिज्य और उद्योग मंत्रालय भारत की विदेश व्यापार नीति के लिए नोडल एजेंसी है।",
+    "mcqs": [
+     {
+      "question": "अप्रैल-नवंबर 2026-27 के दौरान भारत के संचयी निर्यात की अनुमानित वृद्धि प्रतिशत क्या थी?",
+      "options": [
+       "10.22%",
+       "15.26%",
+       "19.05%",
+       "20.47%"
+      ],
+      "explanation": "अप्रैल-नवंबर 2026-27 के दौरान संचयी निर्यात (वस्तु और सेवाएं) ने 15.26% की अनुमानित वृद्धि दर्ज की।"
+     },
+     {
+      "question": "नवंबर 2026 में वस्तु निर्यात वृद्धि का एक प्रमुख चालक निम्नलिखित में से कौन सा था?",
+      "options": [
+       "सोना",
+       "इलेक्ट्रॉनिक सामान",
+       "चांदी",
+       "मोती"
+      ],
+      "explanation": "नवंबर 2026 में वस्तु निर्यात वृद्धि के प्रमुख चालक के रूप में इलेक्ट्रॉनिक सामानों को सूचीबद्ध किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एप्रिल-नोव्हेंबर २०२६-२७ दरम्यान भारताची एकत्रित निर्यात १५.२६% ने वाढली",
+    "one_liner": "एप्रिल-नोव्हेंबर २०२६-२७ दरम्यान भारताची एकत्रित निर्यात (माल आणि सेवा) ६४५.०७ अब्ज अमेरिकन डॉलर्सवर पोहोचली असून त्यात १५.२६% वाढ झाली आहे.",
+    "summary": "एप्रिल-नोव्हेंबर २०२६-२७ या कालावधीसाठी भारताची एकूण निर्यात (माल आणि सेवा) ६४५.०७ अब्ज अमेरिकन डॉलर्स इतकी अंदाजित आहे, जी गेल्या वर्षी याच कालावधीत ५५९.६९ अब्ज अमेरिकन डॉलर्स होती, म्हणजेच यात १५.२६% वाढ झाली आहे. केवळ वस्तूंची निर्यात २०.४७% ने वाढून ३५०.८५ अब्ज अमेरिकन डॉलर्स झाली आहे. नोव्हेंबर २०२६ मध्ये वस्तूंच्या निर्यातीत वाढ होण्यास पेट्रोलियम उत्पादने, इलेक्ट्रॉनिक वस्तू आणि तांदूळ हे प्रमुख घटक ठरले. याच कालावधीसाठी एकूण आयात ७७४.६२ अब्ज अमेरिकन डॉलर्स इतकी अंदाजित असून त्यात १९.०५% वाढ झाली आहे.",
+    "points": [
+     "एकत्रित निर्यात (एप्रिल-नोव्हेंबर २०२६-२७): ६४५.०७ अब्ज अमेरिकन डॉलर्स.",
+     "वाढीचा दर: एप्रिल-नोव्हेंबर २०२५-२६ च्या तुलनेत १५.२६%.",
+     "वस्तूंची निर्यात: ३५०.८५ अब्ज अमेरिकन डॉलर्स (२०.४७% वाढ).",
+     "एकूण आयात (एप्रिल-नोव्हेंबर २०२६-२७): ७७४.६२ अब्ज अमेरिकन डॉलर्स."
+    ],
+    "static_gk": "वाणिज्य आणि उद्योग मंत्रालय ही भारताच्या परकीय व्यापार धोरणाची नोडल एजन्सी आहे.",
+    "mcqs": [
+     {
+      "question": "एप्रिल-नोव्हेंबर २०२६-२७ दरम्यान भारताच्या एकत्रित निर्यातीची अंदाजित वाढ किती टक्के होती?",
+      "options": [
+       "१०.२२%",
+       "१५.२६%",
+       "१९.०५%",
+       "२०.४७%"
+      ],
+      "explanation": "एप्रिल-नोव्हेंबर २०२६-२७ दरम्यान एकत्रित निर्यातीत (माल आणि सेवा) १५.२६% वाढ नोंदवण्यात आली आहे."
+     },
+     {
+      "question": "नोव्हेंबर २०२६ मध्ये वस्तूंच्या निर्यातीत वाढ होण्यास खालीलपैकी कोणता घटक प्रमुख ठरला?",
+      "options": [
+       "सोने",
+       "इलेक्ट्रॉनिक वस्तू",
+       "चांदी",
+       "मोती"
+      ],
+      "explanation": "नोव्हेंबर २०२६ मध्ये वस्तूंच्या निर्यातीत वाढ होण्यास इलेक्ट्रॉनिक वस्तू हे एक प्रमुख कारण होते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Commerce and Industry",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Reserve Bank of India",
+    "short": "RBI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Reserve Bank of India: Mumbai",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক-এর সদর দপ্তর: মুম্বই",
+    "hi": "भारतीय रिज़र्व बैंक का मुख्यालय: मुम्बई",
+    "mr": "भारतीय रिझर्व्ह बँक चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Reserve Bank of India was established in 1935",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক প্রতিষ্ঠিত হয় 1935 সালে",
+    "hi": "भारतीय रिज़र्व बैंक की स्थापना: 1935",
+    "mr": "भारतीय रिझर्व्ह बँक ची स्थापना: 1935"
+   }
+  ]
+ },
+ {
+  "id": "657ffafeb610",
+  "date": "2026-12-14",
+  "time": "2026-12-14T18:32+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349455",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Winners for 7th National Water Awards 2025 Declared",
+    "one_liner": "Union Minister of Jal Shakti Shri C R Patil announced 69 winners across various categories for the 7th National Water Awards, 2025.",
+    "summary": "The Ministry of Jal Shakti announced 69 winners for the 7th National Water Awards, 2025, spanning categories like Best State, Best District, Best Urban Local Body, and Best Implemented Project in Dam Safety. The awards will be conferred by the President of India on 28 December 2026 at Vigyan Bhawan, New Delhi. The selection process involved screening, ground-truthing by CWC and CGWB, and public participation portals.",
+    "points": [
+     "Union Minister of Jal Shakti Shri C R Patil announced 69 winners for the 7th National Water Awards, 2025 in New Delhi.",
+     "The awards ceremony will be held on 28 December 2026 at Vigyan Bhawan, New Delhi, and conferred by the President of India.",
+     "The awards comprise four main categories: Best State, Best District, Best Urban Local Body, and Best Implemented Project in Dam Safety.",
+     "Ground-truthing of shortlisted applications was undertaken by the Central Water Commission and the Central Ground Water Board."
+    ],
+    "static_gk": "The first National Water Awards were presented in the year 2018.",
+    "mcqs": [
+     {
+      "question": "Who announced the list of winners for the 7th National Water Awards, 2025?",
+      "options": [
+       "Prime Minister",
+       "Union Minister of Jal Shakti",
+       "President of India",
+       "Minister of Home Affairs"
+      ],
+      "explanation": "The Union Minister of Jal Shakti, Shri C R Patil, announced the winners of the 7th National Water Awards, 2025 at Shram Shakti Bhawan, New Delhi."
+     },
+     {
+      "question": "How many total winners were announced across various categories for the 7th National Water Awards, 2025?",
+      "options": [
+       "92",
+       "50",
+       "69",
+       "100"
+      ],
+      "explanation": "The announcement included 69 winners across various categories for the 7th National Water Awards, 2025."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সপ্তম জাতীয় জল পুরস্কার (National Water Awards) ২০২৫-এর বিজয়ীদের নাম ঘোষণা",
+    "one_liner": "কেন্দ্রীয় জল শক্তি মন্ত্রী শ্রী সি আর পাতিল সপ্তম জাতীয় জল পুরস্কার, ২০২৫-এর জন্য বিভিন্ন বিভাগে ৬৯ জন বিজয়ীর নাম ঘোষণা করেছেন।",
+    "summary": "জল শক্তি মন্ত্রক সপ্তম জাতীয় জল পুরস্কার, ২০২৫-এর জন্য ৬৯ জন বিজয়ীর নাম ঘোষণা করেছে, যা সেরা রাজ্য, সেরা জেলা, সেরা নগর স্থানীয় সংস্থা এবং বাঁধ সুরক্ষায় সেরা বাস্তবায়িত প্রকল্পের মতো বিভিন্ন বিভাগে বিভক্ত। এই পুরস্কারগুলি ২০২৬ সালের ২৮ ডিসেম্বর নয়াদিল্লির বিজ্ঞান ভবনে ভারতের রাষ্ট্রপতি কর্তৃক প্রদান করা হবে। নির্বাচন প্রক্রিয়ার মধ্যে ছিল স্ক্রিনিং, সেন্ট্রাল ওয়াটার কমিশন (CWC) এবং সেন্ট্রাল গ্রাউন্ড ওয়াটার বোর্ড (CGWB) দ্বারা মাঠ পর্যায়ের যাচাইকরণ এবং জনঅংশগ্রহণ পোর্টাল।",
+    "points": [
+     "কেন্দ্রীয় জল শক্তি মন্ত্রী শ্রী সি আর পাতিল নয়াদিল্লিতে সপ্তম জাতীয় জল পুরস্কার, ২০২৫-এর ৬৯ জন বিজয়ীর নাম ঘোষণা করেছেন।",
+     "পুরস্কার বিতরণী অনুষ্ঠানটি ২০২৬ সালের ২৮ ডিসেম্বর নয়াদিল্লির বিজ্ঞান ভবনে অনুষ্ঠিত হবে এবং ভারতের রাষ্ট্রপতি তা প্রদান করবেন।",
+     "পুরস্কারগুলি চারটি প্রধান বিভাগে বিভক্ত: সেরা রাজ্য, সেরা জেলা, সেরা নগর স্থানীয় সংস্থা এবং বাঁধ সুরক্ষায় সেরা বাস্তবায়িত প্রকল্প।",
+     "সংক্ষিপ্ত তালিকাভুক্ত আবেদনগুলির মাঠ পর্যায়ের যাচাইকরণ সেন্ট্রাল ওয়াটার কমিশন এবং সেন্ট্রাল গ্রাউন্ড ওয়াটার বোর্ড দ্বারা সম্পন্ন হয়েছে।"
+    ],
+    "static_gk": "প্রথম জাতীয় জল পুরস্কার ২০১৮ সালে প্রদান করা হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "সপ্তম জাতীয় জল পুরস্কার, ২০২৫-এর বিজয়ীদের তালিকা কে ঘোষণা করেছেন?",
+      "options": [
+       "প্রধানমন্ত্রী",
+       "কেন্দ্রীয় জল শক্তি মন্ত্রী",
+       "ভারতের রাষ্ট্রপতি",
+       "স্বরাষ্ট্রমন্ত্রী"
+      ],
+      "explanation": "কেন্দ্রীয় জল শক্তি মন্ত্রী, শ্রী সি আর পাতিল, নয়াদিল্লির শ্রম শক্তি ভবনে সপ্তম জাতীয় জল পুরস্কার, ২০২৫-এর বিজয়ীদের নাম ঘোষণা করেছেন।"
+     },
+     {
+      "question": "সপ্তম জাতীয় জল পুরস্কার, ২০২৫-এর জন্য বিভিন্ন বিভাগে মোট কতজন বিজয়ীর নাম ঘোষণা করা হয়েছে?",
+      "options": [
+       "৯২",
+       "৫০",
+       "৬৯",
+       "১০০"
+      ],
+      "explanation": "সপ্তম জাতীয় জল পুরস্কার, ২০২৫-এর জন্য বিভিন্ন বিভাগে ৬৯ জন বিজয়ীর নাম ঘোষণা করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "7वें राष्ट्रीय जल पुरस्कार (National Water Awards) 2025 के विजेताओं की घोषणा",
+    "one_liner": "केंद्रीय जल शक्ति मंत्री श्री सी आर पाटिल ने 7वें राष्ट्रीय जल पुरस्कार, 2025 के लिए विभिन्न श्रेणियों में 69 विजेताओं की घोषणा की।",
+    "summary": "जल शक्ति मंत्रालय ने 7वें राष्ट्रीय जल पुरस्कार, 2025 के लिए 69 विजेताओं की घोषणा की है, जिसमें सर्वश्रेष्ठ राज्य, सर्वश्रेष्ठ जिला, सर्वश्रेष्ठ शहरी स्थानीय निकाय और बांध सुरक्षा में सर्वश्रेष्ठ कार्यान्वित परियोजना जैसी श्रेणियां शामिल हैं। ये पुरस्कार 28 दिसंबर 2026 को विज्ञान भवन, नई दिल्ली में भारत के राष्ट्रपति द्वारा प्रदान किए जाएंगे। चयन प्रक्रिया में स्क्रीनिंग, केंद्रीय जल आयोग (CWC) और केंद्रीय भूजल बोर्ड (CGWB) द्वारा जमीनी सत्यापन और सार्वजनिक भागीदारी पोर्टल शामिल थे।",
+    "points": [
+     "केंद्रीय जल शक्ति मंत्री श्री सी आर पाटिल ने नई दिल्ली में 7वें राष्ट्रीय जल पुरस्कार, 2025 के लिए 69 विजेताओं की घोषणा की।",
+     "पुरस्कार समारोह 28 दिसंबर 2026 को विज्ञान भवन, नई दिल्ली में आयोजित किया जाएगा और यह भारत के राष्ट्रपति द्वारा प्रदान किए जाएंगे।",
+     "पुरस्कारों में चार मुख्य श्रेणियां शामिल हैं: सर्वश्रेष्ठ राज्य, सर्वश्रेष्ठ जिला, सर्वश्रेष्ठ शहरी स्थानीय निकाय और बांध सुरक्षा में सर्वश्रेष्ठ कार्यान्वित परियोजना।",
+     "शॉर्टलिस्ट किए गए आवेदनों का जमीनी सत्यापन केंद्रीय जल आयोग (CWC) और केंद्रीय भूजल बोर्ड (CGWB) द्वारा किया गया था।"
+    ],
+    "static_gk": "पहले राष्ट्रीय जल पुरस्कार वर्ष 2018 में प्रदान किए गए थे।",
+    "mcqs": [
+     {
+      "question": "7वें राष्ट्रीय जल पुरस्कार, 2025 के विजेताओं की सूची की घोषणा किसने की?",
+      "options": [
+       "प्रधानमंत्री",
+       "केंद्रीय जल शक्ति मंत्री",
+       "भारत के राष्ट्रपति",
+       "गृह मंत्री"
+      ],
+      "explanation": "केंद्रीय जल शक्ति मंत्री, श्री सी आर पाटिल ने श्रम शक्ति भवन, नई दिल्ली में 7वें राष्ट्रीय जल पुरस्कार, 2025 के विजेताओं की घोषणा की।"
+     },
+     {
+      "question": "7वें राष्ट्रीय जल पुरस्कार, 2025 के लिए विभिन्न श्रेणियों में कुल कितने विजेताओं की घोषणा की गई?",
+      "options": [
+       "92",
+       "50",
+       "69",
+       "100"
+      ],
+      "explanation": "इस घोषणा में 7वें राष्ट्रीय जल पुरस्कार, 2025 के लिए विभिन्न श्रेणियों में 69 विजेता शामिल थे।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "७ व्या राष्ट्रीय जल पुरस्कार २०२५ चे विजेते जाहीर",
+    "one_liner": "केंद्रीय जलशक्ती मंत्री श्री सी. आर. पाटील यांनी ७ व्या राष्ट्रीय जल पुरस्कार, २०२५ साठी विविध श्रेणींमध्ये ६९ विजेत्यांची घोषणा केली.",
+    "summary": "जलशक्ती मंत्रालयाने ७ व्या राष्ट्रीय जल पुरस्कार, २०२५ साठी सर्वोत्कृष्ट राज्य, सर्वोत्कृष्ट जिल्हा, सर्वोत्कृष्ट शहरी स्थानिक स्वराज्य संस्था आणि धरण सुरक्षिततेमधील सर्वोत्कृष्ट प्रकल्प यांसारख्या श्रेणींमध्ये ६९ विजेत्यांची घोषणा केली. हे पुरस्कार भारताच्या राष्ट्रपतींच्या हस्ते २८ डिसेंबर २०२६ रोजी विज्ञान भवन, नवी दिल्ली येथे प्रदान केले जातील. या निवड प्रक्रियेमध्ये छाननी, केंद्रीय जल आयोग (CWC) आणि केंद्रीय भूजल मंडळ (CGWB) द्वारे प्रत्यक्ष पडताळणी आणि जनसहभाग पोर्टलचा समावेश होता.",
+    "points": [
+     "केंद्रीय जलशक्ती मंत्री श्री सी. आर. पाटील यांनी नवी दिल्ली येथे ७ व्या राष्ट्रीय जल पुरस्कार, २०२५ चे ६९ विजेते जाहीर केले.",
+     "पुरस्कार वितरण सोहळा २८ डिसेंबर २०२६ रोजी विज्ञान भवन, नवी दिल्ली येथे होईल आणि भारताच्या राष्ट्रपतींच्या हस्ते पुरस्कार प्रदान केले जातील.",
+     "पुरस्कारांमध्ये चार मुख्य श्रेणींचा समावेश आहे: सर्वोत्कृष्ट राज्य, सर्वोत्कृष्ट जिल्हा, सर्वोत्कृष्ट शहरी स्थानिक स्वराज्य संस्था आणि धरण सुरक्षिततेमधील सर्वोत्कृष्ट प्रकल्प.",
+     "शॉर्टलिस्ट केलेल्या अर्जांची प्रत्यक्ष पडताळणी केंद्रीय जल आयोग आणि केंद्रीय भूजल मंडळ द्वारे केली गेली."
+    ],
+    "static_gk": "पहिले राष्ट्रीय जल पुरस्कार २०१८ या वर्षी प्रदान करण्यात आले होते.",
+    "mcqs": [
+     {
+      "question": "७ व्या राष्ट्रीय जल पुरस्कार, २०२५ च्या विजेत्यांची यादी कोणी जाहीर केली?",
+      "options": [
+       "पंतप्रधान",
+       "केंद्रीय जलशक्ती मंत्री",
+       "भारताचे राष्ट्रपती",
+       "गृहमंत्री"
+      ],
+      "explanation": "केंद्रीय जलशक्ती मंत्री श्री सी. आर. पाटील यांनी श्रम शक्ती भवन, नवी दिल्ली येथे ७ व्या राष्ट्रीय जल पुरस्कार, २०२५ च्या विजेत्यांची घोषणा केली."
+     },
+     {
+      "question": "७ व्या राष्ट्रीय जल पुरस्कार, २०२५ साठी विविध श्रेणींमध्ये एकूण किती विजेते जाहीर करण्यात आले?",
+      "options": [
+       "९२",
+       "५०",
+       "६९",
+       "१००"
+      ],
+      "explanation": "या घोषणेमध्ये ७ व्या राष्ट्रीय जल पुरस्कार, २०२५ साठी विविध श्रेणींमधील ६९ विजेत्यांचा समावेश होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Jal Shakti",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Central Water Commission",
+    "short": "CWC",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Central Ground Water Board",
+    "short": "CGWB",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Central Water Commission: New Delhi"
+   }
+  ]
+ },
+ {
   "id": "4a5c027089fc",
   "date": "2026-12-14",
   "time": "2026-12-14T14:35+05:30",

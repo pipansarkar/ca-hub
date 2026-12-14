@@ -3868,5 +3868,105 @@
 "organisation:True:national small industries corporation": {
 "at": "2026-12-14",
 "facts": []
+},
+"organisation:True:national statistical office": {
+"at": "2026-12-14",
+"facts": []
+},
+"organisation:True:indian oil corporation limited": {
+"at": "2026-12-14",
+"facts": [
+{
+"en": "Headquarters of Indian Oil Corporation: New Delhi",
+"bn": "ইন্ডিয়ান অয়েল কর্পোরেশন-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड का मुख्यालय: नई दिल्ली",
+"mr": "इंडियन ऑइल कॉर्पोरेशन चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Indian Oil Corporation was established in 1959",
+"bn": "ইন্ডিয়ান অয়েল কর্পোরেশন প্রতিষ্ঠিত হয় 1959 সালে",
+"hi": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड की स्थापना: 1959",
+"mr": "इंडियन ऑइल कॉर्पोरेशन ची स्थापना: 1959"
+}
+]
+},
+"organisation:True:akasa air": {
+"at": "2026-12-14",
+"facts": []
+},
+"place:True:rajasthan international centre": {
+"at": "2026-12-14",
+"facts": []
+},
+"place:True:my home raka": {
+"at": "2026-12-14",
+"facts": []
+},
+"organisation:True:national cadet corps": {
+"at": "2026-12-14",
+"facts": []
+},
+"country:False:bhutan": {
+"at": "2026-12-14",
+"facts": [
+{
+"en": "Capital of Bhutan: Thimphu",
+"bn": "ভুটান-এর রাজধানী: থিম্ফু",
+"hi": "भूटान की राजधानी: थिम्फू",
+"mr": "भूतान ची राजधानी: थिंफू"
+},
+{
+"en": "Currency of Bhutan: ngultrum",
+"bn": "ভুটান-এর মুদ্রা: ভুটানি ঙুলট্রুম",
+"hi": "भूटान की मुद्रा: भूटानी नोंग्त्रुम",
+"mr": "भूतान चे चलन: भूतानी न्गुल्त्रुम"
+}
+]
+},
+"organisation:True:national defence college": {
+"at": "2026-12-14",
+"facts": []
+},
+"organisation:True:central government health scheme": {
+"at": "2026-12-14",
+"facts": []
+},
+"organisation:True:mahanagar telephone nigam limited": {
+"at": "2026-12-14",
+"facts": [
+{
+"en": "Headquarters of Mahanagar Telephone Nigam: New Delhi",
+"hi": "महानगर टेलीफोन निगम लिमिटेड का मुख्यालय: नई दिल्ली",
+"mr": "महानगर टेलीफोन निगम लिमिटेड चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Mahanagar Telephone Nigam was established in 1986",
+"hi": "महानगर टेलीफोन निगम लिमिटेड की स्थापना: 1986",
+"mr": "महानगर टेलीफोन निगम लिमिटेड ची स्थापना: 1986"
+}
+]
+},
+"organisation:True:railway protection force": {
+"at": "2026-12-14",
+"facts": [
+{
+"en": "Headquarters of Railway Protection Force: New Delhi",
+"hi": "रेलवे सुरक्षा बल का मुख्यालय: नई दिल्ली",
+"mr": "Railway Protection Force चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Railway Protection Force was established in 1984",
+"hi": "रेलवे सुरक्षा बल की स्थापना: 1984",
+"mr": "Railway Protection Force ची स्थापना: 1984"
+}
+]
+},
+"organisation:True:western railway": {
+"at": "2026-12-14",
+"facts": []
+},
+"organisation:True:central ground water board": {
+"at": "2026-12-14",
+"facts": []
 }
 }
