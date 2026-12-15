@@ -4044,5 +4044,120 @@
 "mr": "अरुणाचल प्रदेश ची राजधानी: इटानगर"
 }
 ]
+},
+"organisation:True:midwest energy limited": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:True:non-ferrous materials technology development centre": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:True:irel (india) limited": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:True:automotive research association of india": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Headquarters of Automotive Research Association of India: Pune",
+"hi": "ऑटोमोटिव रिसर्च एसोसिएशन ऑफ इंडिया का मुख्यालय: पुणे"
+},
+{
+"en": "Automotive Research Association of India was established in 1966",
+"hi": "ऑटोमोटिव रिसर्च एसोसिएशन ऑफ इंडिया की स्थापना: 1966"
+}
+]
+},
+"organisation:True:autoliv india private limited": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:False:rystad energy": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Headquarters of Rystad Energy: Oslo Municipality"
+},
+{
+"en": "Rystad Energy was established in 2004"
+}
+]
+},
+"organisation:False:research council of norway": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Headquarters of Research Council of Norway: Oslo"
+},
+{
+"en": "Research Council of Norway was established in 1993"
+}
+]
+},
+"organisation:True:all india institute of medical sciences new delhi": {
+"at": "2026-12-15",
+"facts": []
+},
+"place:True:india habitat centre": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:True:government of west bengal": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Headquarters of Government of West Bengal: Kolkata",
+"bn": "পশ্চিমবঙ্গ সরকার-এর সদর দপ্তর: কলকাতা",
+"hi": "पश्चिम बंगाल सरकार का मुख्यालय: कोलकाता",
+"mr": "पश्चिम बंगाल राज्य सरकार चे मुख्यालय: कोलकाता"
+}
+]
+},
+"organisation:True:bima sugam india federation": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:True:southern railway": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Headquarters of Southern Railway: Chennai",
+"bn": "দক্ষিণ রেল-এর সদর দপ্তর: চেন্নাই",
+"hi": "दक्षिण रेलवे (भारत) का मुख्यालय: चेन्नई",
+"mr": "दक्षिण रेल्वे चे मुख्यालय: चेन्नई"
+}
+]
+},
+"organisation:False:bank of nova scotia": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Headquarters of Scotiabank: Scotia Plaza"
+},
+{
+"en": "Scotiabank was established in 1832"
+}
+]
+},
+"country:False:state of qatar": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Capital of Qatar: Doha",
+"bn": "কাতার-এর রাজধানী: দোহা",
+"hi": "क़तर की राजधानी: दोहा",
+"mr": "कतार ची राजधानी: दोहा"
+},
+{
+"en": "Currency of Qatar: Qatari riyal",
+"mr": "कतार चे चलन: कतारी रियाल"
+}
+]
+},
+"organisation:True:south central zone cultural centre": {
+"at": "2026-12-15",
+"facts": []
 }
 }
