@@ -5,6 +5,1174 @@
    "date": "2026-12-15",
    "items": [
     {
+     "id": "b05d72163fe3",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349931",
+     "text": {
+      "title": "India and ADB Sign Loans Worth 516.83 Million Dollars",
+      "one_liner": "The Government of India and ADB signed loan agreements totalling 516.83 million dollars for projects in Karnataka and Tripura.",
+      "summary": "The Government of India and the Asian Development Bank (ADB) signed two loan agreements totalling $516.83 million. Under this, $341.33 million will fund the Karnataka Rural Roads Improvement Project to upgrade over 5,000 kilometres of rural roads in all 31 districts of Karnataka. Additionally, $175.5 million will support the Transforming Renewable Energy Acceleration in Tripura Programme to provide clean electricity to low-income households and install rooftop solar systems.",
+      "key_points": [
+       "Total loan value signed between GoI and ADB is $516.83 million.",
+       "$341.33 million allocated to upgrade over 5,000 km of rural roads in all 31 districts of Karnataka.",
+       "$175.5 million allocated to expand clean electricity access and modernise the grid in Tripura.",
+       "Signed by Saurabh Singh (Department of Economic Affairs) and Mio Oka (ADB India Resident Mission)."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the total value of loan agreements signed between the Government of India and ADB for projects in Karnataka and Tripura?",
+       "options": [
+        "$516.83 million",
+        "$341.33 million",
+        "$175.50 million",
+        "$600.00 million"
+       ],
+       "answer": 0,
+       "explanation": "The Government of India and ADB signed two loan agreements totalling $516.83 million."
+      },
+      {
+       "question": "How many kilometres of rural roads will be upgraded under the ADB-funded project in Karnataka?",
+       "options": [
+        "3,000 km",
+        "4,500 km",
+        "Over 5,000 km",
+        "6,200 km"
+       ],
+       "answer": 2,
+       "explanation": "The $341.33 million loan will upgrade over 5,000 kilometres of rural roads across all 31 districts of Karnataka."
+      }
+     ],
+     "mcq": {
+      "question": "What is the total value of loan agreements signed between the Government of India and ADB for projects in Karnataka and Tripura?",
+      "options": [
+       "$516.83 million",
+       "$341.33 million",
+       "$175.50 million",
+       "$600.00 million"
+      ],
+      "answer": 0,
+      "explanation": "The Government of India and ADB signed two loan agreements totalling $516.83 million."
+     },
+     "gk": [
+      "Headquarters of Asian Development Bank: Mandaluyong",
+      "Asian Development Bank was established in 1966",
+      "Capital of Karnataka: Bengaluru",
+      "Capital of Tripura: Agartala"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "India and ADB Sign Loans Worth 516.83 Million Dollars",
+      "one_liner": "The Government of India and ADB signed loan agreements totalling 516.83 million dollars for projects in Karnataka and Tripura.",
+      "summary": "The Government of India and the Asian Development Bank (ADB) signed two loan agreements totalling $516.83 million. Under this, $341.33 million will fund the Karnataka Rural Roads Improvement Project to upgrade over 5,000 kilometres of rural roads in all 31 districts of Karnataka. Additionally, $175.5 million will support the Transforming Renewable Energy Acceleration in Tripura Programme to provide clean electricity to low-income households and install rooftop solar systems.",
+      "key_points": [
+       "Total loan value signed between GoI and ADB is $516.83 million.",
+       "$341.33 million allocated to upgrade over 5,000 km of rural roads in all 31 districts of Karnataka.",
+       "$175.5 million allocated to expand clean electricity access and modernise the grid in Tripura.",
+       "Signed by Saurabh Singh (Department of Economic Affairs) and Mio Oka (ADB India Resident Mission)."
+      ]
+     }
+    },
+    {
+     "id": "146a4ce286e4",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "SSC",
+      "UPSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349971",
+     "text": {
+      "title": "CCI Approves Acquisition of Stake in Agro Firms by Novo Holdings",
+      "one_liner": "The Competition Commission of India approved Novo Holdings A/S and Agastya Capital India Growth Fund acquiring shareholding in Tropical Agro and JU Agri.",
+      "summary": "The Competition Commission of India (CCI) approved the acquisition of shareholding in Tropical Agro System India (Private) Ltd. and JU Agri Sciences Pvt. Ltd. by Novo Holdings A/S and Agastya Capital India Growth Fund. Novo Holdings A/S manages the assets of the Novo Nordisk Foundation, while Agastya Capital operates under Affirma Capital Investment Adviser India. The target companies operate in agrochemicals, fertilizers, plant nutrition products, and biostimulants.",
+      "key_points": [
+       "CCI approved shareholding acquisition in Tropical Agro System India and JU Agri Sciences.",
+       "Acquirers are Novo Holdings A/S and Agastya Capital India Growth Fund.",
+       "Novo Holdings A/S manages the assets and wealth of the Novo Nordisk Foundation.",
+       "Target companies produce agrochemicals, chemical fertilizers, biofertilisers, and plant growth regulators."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which regulatory authority approved the shareholding acquisition of Tropical Agro System India and JU Agri Sciences?",
+       "options": [
+        "Securities and Exchange Board of India",
+        "Reserve Bank of India",
+        "Competition Commission of India",
+        "Insolvency and Bankruptcy Board of India"
+       ],
+       "answer": 2,
+       "explanation": "The Competition Commission of India (CCI) approved the acquisition of shareholding in both target agro companies."
+      },
+      {
+       "question": "Novo Holdings A/S, which received approval from CCI for acquiring shareholding in Indian agro firms, manages assets for which organization?",
+       "options": [
+        "Bill & Melinda Gates Foundation",
+        "Novo Nordisk Foundation",
+        "Ford Foundation",
+        "Rockefeller Foundation"
+       ],
+       "answer": 1,
+       "explanation": "Novo Holdings A/S is responsible for managing the assets and wealth of the Novo Nordisk Foundation."
+      }
+     ],
+     "mcq": {
+      "question": "Which regulatory authority approved the shareholding acquisition of Tropical Agro System India and JU Agri Sciences?",
+      "options": [
+       "Securities and Exchange Board of India",
+       "Reserve Bank of India",
+       "Competition Commission of India",
+       "Insolvency and Bankruptcy Board of India"
+      ],
+      "answer": 2,
+      "explanation": "The Competition Commission of India (CCI) approved the acquisition of shareholding in both target agro companies."
+     },
+     "gk": [
+      "Headquarters of Competition Commission of India: New Delhi",
+      "Competition Commission of India was established in 2003",
+      "Headquarters of Novo Holdings: Gentofte Municipality",
+      "Novo Holdings was established in 1999"
+     ],
+     "importance": 5,
+     "en": {
+      "title": "CCI Approves Acquisition of Stake in Agro Firms by Novo Holdings",
+      "one_liner": "The Competition Commission of India approved Novo Holdings A/S and Agastya Capital India Growth Fund acquiring shareholding in Tropical Agro and JU Agri.",
+      "summary": "The Competition Commission of India (CCI) approved the acquisition of shareholding in Tropical Agro System India (Private) Ltd. and JU Agri Sciences Pvt. Ltd. by Novo Holdings A/S and Agastya Capital India Growth Fund. Novo Holdings A/S manages the assets of the Novo Nordisk Foundation, while Agastya Capital operates under Affirma Capital Investment Adviser India. The target companies operate in agrochemicals, fertilizers, plant nutrition products, and biostimulants.",
+      "key_points": [
+       "CCI approved shareholding acquisition in Tropical Agro System India and JU Agri Sciences.",
+       "Acquirers are Novo Holdings A/S and Agastya Capital India Growth Fund.",
+       "Novo Holdings A/S manages the assets and wealth of the Novo Nordisk Foundation.",
+       "Target companies produce agrochemicals, chemical fertilizers, biofertilisers, and plant growth regulators."
+      ]
+     }
+    },
+    {
+     "id": "829d2cb49880",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "SSC",
+      "UPSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349972",
+     "text": {
+      "title": "CCI Approves NB Holdings Stake Acquisition in Jio Credit Limited",
+      "one_liner": "CCI approved NB Holdings Corporation's acquisition of up to 49.90 percent shareholding in Jio Credit Limited.",
+      "summary": "The Competition Commission of India (CCI) approved the acquisition of up to 49.90 percent shareholding in Jio Credit Limited by NB Holdings Corporation through subscription to securities. NB Holdings Corporation is a holding entity within the Bank of America group. Jio Credit Limited is a non-banking financial company (NBFC) operating under the Jio Financial Services Group that provides retail credit solutions across India.",
+      "key_points": [
+       "CCI approved NB Holdings Corporation acquiring up to 49.90% shareholding in Jio Credit Limited.",
+       "Transaction is being carried out by way of subscription to securities.",
+       "NB Holdings Corporation is a holding entity within the Bank of America group.",
+       "Jio Credit Limited is an NBFC housed under the Jio Financial Services Group."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Up to what percentage of shareholding in Jio Credit Limited did CCI approve for acquisition by NB Holdings Corporation?",
+       "options": [
+        "26.00%",
+        "49.90%",
+        "51.00%",
+        "74.00%"
+       ],
+       "answer": 1,
+       "explanation": "CCI approved the acquisition of up to 49.90% shareholding in Jio Credit Limited by NB Holdings Corporation."
+      },
+      {
+       "question": "NB Holdings Corporation, which was approved to acquire a stake in Jio Credit Limited, is a holding company within which group?",
+       "options": [
+        "JPMorgan Chase",
+        "Citigroup",
+        "Bank of America group",
+        "Morgan Stanley"
+       ],
+       "answer": 2,
+       "explanation": "NB Holdings Corporation is a holding company within the Bank of America group."
+      }
+     ],
+     "mcq": {
+      "question": "Up to what percentage of shareholding in Jio Credit Limited did CCI approve for acquisition by NB Holdings Corporation?",
+      "options": [
+       "26.00%",
+       "49.90%",
+       "51.00%",
+       "74.00%"
+      ],
+      "answer": 1,
+      "explanation": "CCI approved the acquisition of up to 49.90% shareholding in Jio Credit Limited by NB Holdings Corporation."
+     },
+     "gk": [
+      "Headquarters of Competition Commission of India: New Delhi",
+      "Competition Commission of India was established in 2003",
+      "Headquarters of NB Holdings: Riga",
+      "NB Holdings was established in 2010",
+      "Headquarters of Bank of America: Charlotte",
+      "Bank of America was established in 1998"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "CCI Approves NB Holdings Stake Acquisition in Jio Credit Limited",
+      "one_liner": "CCI approved NB Holdings Corporation's acquisition of up to 49.90 percent shareholding in Jio Credit Limited.",
+      "summary": "The Competition Commission of India (CCI) approved the acquisition of up to 49.90 percent shareholding in Jio Credit Limited by NB Holdings Corporation through subscription to securities. NB Holdings Corporation is a holding entity within the Bank of America group. Jio Credit Limited is a non-banking financial company (NBFC) operating under the Jio Financial Services Group that provides retail credit solutions across India.",
+      "key_points": [
+       "CCI approved NB Holdings Corporation acquiring up to 49.90% shareholding in Jio Credit Limited.",
+       "Transaction is being carried out by way of subscription to securities.",
+       "NB Holdings Corporation is a holding entity within the Bank of America group.",
+       "Jio Credit Limited is an NBFC housed under the Jio Financial Services Group."
+      ]
+     }
+    },
+    {
+     "id": "31996241e444",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "national",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349973",
+     "text": {
+      "title": "Assam Rifles wins 31st NHRC Annual Debate Competition for CAPFs",
+      "one_liner": "Assam Rifles secured the overall trophy at the 31st NHRC Annual Debate Competition for Central Armed Police Forces held in New Delhi.",
+      "summary": "The National Human Rights Commission (NHRC) organized its 31st annual debate competition for Central Armed Police Forces (CAPFs) in collaboration with Assam Rifles. The event focused on the intersection of terrorism, human rights, and the rule of law. Assam Rifles emerged as the best team, with individual prizes awarded to personnel from CISF and Assam Rifles. The NHRC Chairperson emphasized that the rule of law provides necessary clarity for security forces in complex operational environments.",
+      "key_points": [
+       "Event: 31st NHRC Annual Debate Competition for CAPFs.",
+       "Winner: Assam Rifles (Overall Trophy).",
+       "Topic: Can terrorism be countered within the rule of law without sacrificing human rights?",
+       "Location: New Delhi."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which organization won the overall trophy at the 31st NHRC Annual Debate Competition for CAPFs?",
+       "options": [
+        "CISF",
+        "Assam Rifles",
+        "CRPF",
+        "BSF"
+       ],
+       "answer": 1,
+       "explanation": "Assam Rifles was declared the best team and lifted the running trophy at the competition."
+      },
+      {
+       "question": "What was the central theme of the 31st NHRC Annual Debate Competition?",
+       "options": [
+        "Human rights in the digital age",
+        "Countering terrorism within the rule of law",
+        "Role of CAPFs in disaster management",
+        "Gender equality in armed forces"
+       ],
+       "answer": 1,
+       "explanation": "The debate topic was 'Can terrorism not be countered within the parameters of rule of law without sacrificing human rights?'"
+      }
+     ],
+     "mcq": {
+      "question": "Which organization won the overall trophy at the 31st NHRC Annual Debate Competition for CAPFs?",
+      "options": [
+       "CISF",
+       "Assam Rifles",
+       "CRPF",
+       "BSF"
+      ],
+      "answer": 1,
+      "explanation": "Assam Rifles was declared the best team and lifted the running trophy at the competition."
+     },
+     "gk": [
+      "Headquarters of National Human Rights Commission: New Delhi",
+      "National Human Rights Commission was established in 1993"
+     ],
+     "importance": 5,
+     "en": {
+      "title": "Assam Rifles wins 31st NHRC Annual Debate Competition for CAPFs",
+      "one_liner": "Assam Rifles secured the overall trophy at the 31st NHRC Annual Debate Competition for Central Armed Police Forces held in New Delhi.",
+      "summary": "The National Human Rights Commission (NHRC) organized its 31st annual debate competition for Central Armed Police Forces (CAPFs) in collaboration with Assam Rifles. The event focused on the intersection of terrorism, human rights, and the rule of law. Assam Rifles emerged as the best team, with individual prizes awarded to personnel from CISF and Assam Rifles. The NHRC Chairperson emphasized that the rule of law provides necessary clarity for security forces in complex operational environments.",
+      "key_points": [
+       "Event: 31st NHRC Annual Debate Competition for CAPFs.",
+       "Winner: Assam Rifles (Overall Trophy).",
+       "Topic: Can terrorism be countered within the rule of law without sacrificing human rights?",
+       "Location: New Delhi."
+      ]
+     }
+    },
+    {
+     "id": "7d73a510d7ea",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "economy",
+     "region": "maharashtra",
+     "state": "Maharashtra",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "MPSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349940",
+     "text": {
+      "title": "Department of Pharmaceuticals to host Mumbai Forum on PLI-MD 2.0",
+      "one_liner": "The Department of Pharmaceuticals is organizing a forum in Mumbai to discuss the revised PLI-MD 2.0 scheme for medical device manufacturing.",
+      "summary": "The Department of Pharmaceuticals, in collaboration with FICCI and SAMEER, is hosting a forum in Mumbai on December 16, 2026. The event aims to engage industry leaders on the revised Production Linked Incentive (PLI) scheme for Medical Devices (PLI-MD 2.0). Discussions will cover eligibility criteria, incentive structures, and investment opportunities to strengthen India's domestic medical device manufacturing ecosystem and promote self-reliance in the sector.",
+      "key_points": [
+       "Event: Mumbai Forum on Leveraging PLI-MD 2.0.",
+       "Date: December 16, 2026.",
+       "Venue: SAMEER, IIT Bombay Campus, Mumbai.",
+       "Objective: Strengthening domestic medical device manufacturing."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where is the forum on 'Leveraging PLI-MD 2.0' being organized?",
+       "options": [
+        "New Delhi",
+        "Bengaluru",
+        "Mumbai",
+        "Hyderabad"
+       ],
+       "answer": 2,
+       "explanation": "The forum is being organized at SAMEER, IIT Bombay Campus, Mumbai."
+      },
+      {
+       "question": "Which scheme is the focus of the Mumbai Forum organized by the Department of Pharmaceuticals?",
+       "options": [
+        "PLI-MD 2.0",
+        "Make in India 2.0",
+        "Startup India Scheme",
+        "Digital India Initiative"
+       ],
+       "answer": 0,
+       "explanation": "The forum focuses on leveraging the revised PLI-MD 2.0 framework for medical device manufacturing."
+      }
+     ],
+     "mcq": {
+      "question": "Where is the forum on 'Leveraging PLI-MD 2.0' being organized?",
+      "options": [
+       "New Delhi",
+       "Bengaluru",
+       "Mumbai",
+       "Hyderabad"
+      ],
+      "answer": 2,
+      "explanation": "The forum is being organized at SAMEER, IIT Bombay Campus, Mumbai."
+     },
+     "gk": [
+      "Headquarters of Department of Pharmaceuticals: New Delhi",
+      "Department of Pharmaceuticals was established in 2008",
+      "Headquarters of Federation of Indian Chambers of Commerce & Industry: New Delhi",
+      "Federation of Indian Chambers of Commerce & Industry was established in 1927"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Department of Pharmaceuticals to host Mumbai Forum on PLI-MD 2.0",
+      "one_liner": "The Department of Pharmaceuticals is organizing a forum in Mumbai to discuss the revised PLI-MD 2.0 scheme for medical device manufacturing.",
+      "summary": "The Department of Pharmaceuticals, in collaboration with FICCI and SAMEER, is hosting a forum in Mumbai on December 16, 2026. The event aims to engage industry leaders on the revised Production Linked Incentive (PLI) scheme for Medical Devices (PLI-MD 2.0). Discussions will cover eligibility criteria, incentive structures, and investment opportunities to strengthen India's domestic medical device manufacturing ecosystem and promote self-reliance in the sector.",
+      "key_points": [
+       "Event: Mumbai Forum on Leveraging PLI-MD 2.0.",
+       "Date: December 16, 2026.",
+       "Venue: SAMEER, IIT Bombay Campus, Mumbai.",
+       "Objective: Strengthening domestic medical device manufacturing."
+      ]
+     }
+    },
+    {
+     "id": "cf733c3ccc74",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "schemes",
+     "region": "kerala",
+     "state": "Kerala",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "WBCS",
+      "SSC"
+     ],
+     "source_name": "PIB Thiruvananthapuram",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349962",
+     "text": {
+      "title": "One Day Farming Tourism Initiative Launched in Kerala",
+      "one_liner": "Kerala launched the 'One Day Farming' community farm tourism initiative in Idukki's Devikulam taluk to connect agriculture with tourism.",
+      "summary": "Kerala Tourism Minister P. C. Vishnunath inaugurated the 'One Day Farming' community farm tourism initiative in Devikulam taluk of Idukki district. Implemented by the M.S. Swaminathan Research Foundation with HDFC Bank's 'Parivartan' programme, it aims to integrate agriculture with tourism. Clusters were set up in Mankulam, Vattavada, and Kanthalloor based on a feasibility study. The launch included releasing an action plan report, launching an official website, introducing 'Marayoor Candy', and signing technical MoUs.",
+      "key_points": [
+       "Launched in Devikulam taluk, Idukki district, Kerala by MSSRF and HDFC Bank's Parivartan.",
+       "Formally inaugurated by Kerala Tourism Minister P. C. Vishnunath at ICAR-CTCRI, Thiruvananthapuram.",
+       "Farm tourism clusters established in Mankulam, Vattavada, and Kanthalloor.",
+       "Introduced value-added product 'Marayoor Candy' and exchanged MoUs with ICAR-CTCRI, KAU, and Saintgits College."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which organization implemented the 'One Day Farming' community farm tourism initiative launched in Kerala's Idukki district?",
+       "options": [
+        "M.S. Swaminathan Research Foundation",
+        "NITI Aayog",
+        "NABARD",
+        "Indian Council of Agricultural Research"
+       ],
+       "answer": 0,
+       "explanation": "The initiative is implemented by the M.S. Swaminathan Research Foundation (MSSRF) with support from HDFC Bank's Parivartan programme."
+      },
+      {
+       "question": "Under the 'One Day Farming' initiative in Devikulam taluk, farm tourism clusters were established in which three locations?",
+       "options": [
+        "Vattavada, Kottakamboor and Marayoor",
+        "Mankulam, Vattavada and Kanthalloor",
+        "Sreekariyam, Vellayani and Mankulam",
+        "Marayoor, Kanthalloor and Kottakamboor"
+       ],
+       "answer": 1,
+       "explanation": "As part of the initiative, farm tourism clusters have been established in Mankulam, Vattavada, and Kanthalloor."
+      }
+     ],
+     "mcq": {
+      "question": "Which organization implemented the 'One Day Farming' community farm tourism initiative launched in Kerala's Idukki district?",
+      "options": [
+       "M.S. Swaminathan Research Foundation",
+       "NITI Aayog",
+       "NABARD",
+       "Indian Council of Agricultural Research"
+      ],
+      "answer": 0,
+      "explanation": "The initiative is implemented by the M.S. Swaminathan Research Foundation (MSSRF) with support from HDFC Bank's Parivartan programme."
+     },
+     "gk": [
+      "Headquarters of HDFC Bank‬: Mumbai",
+      "HDFC Bank‬ was established in 1994",
+      "Capital of Kerala: Thiruvananthapuram"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "One Day Farming Tourism Initiative Launched in Kerala",
+      "one_liner": "Kerala launched the 'One Day Farming' community farm tourism initiative in Idukki's Devikulam taluk to connect agriculture with tourism.",
+      "summary": "Kerala Tourism Minister P. C. Vishnunath inaugurated the 'One Day Farming' community farm tourism initiative in Devikulam taluk of Idukki district. Implemented by the M.S. Swaminathan Research Foundation with HDFC Bank's 'Parivartan' programme, it aims to integrate agriculture with tourism. Clusters were set up in Mankulam, Vattavada, and Kanthalloor based on a feasibility study. The launch included releasing an action plan report, launching an official website, introducing 'Marayoor Candy', and signing technical MoUs.",
+      "key_points": [
+       "Launched in Devikulam taluk, Idukki district, Kerala by MSSRF and HDFC Bank's Parivartan.",
+       "Formally inaugurated by Kerala Tourism Minister P. C. Vishnunath at ICAR-CTCRI, Thiruvananthapuram.",
+       "Farm tourism clusters established in Mankulam, Vattavada, and Kanthalloor.",
+       "Introduced value-added product 'Marayoor Candy' and exchanged MoUs with ICAR-CTCRI, KAU, and Saintgits College."
+      ]
+     }
+    },
+    {
+     "id": "0e4fb7b68cfb",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Bank"
+     ],
+     "source_name": "MEA",
+     "source_url": "https://www.mea.gov.in/press-releases?dtl/42065/12th_round_of_IndiaHungary_Foreign_Office_Consultations",
+     "text": {
+      "title": "12th India-Hungary Foreign Office Consultations Held in Budapest",
+      "one_liner": "India and Hungary held their 12th Foreign Office Consultations in Budapest, initiating discussions on an Action Plan for 2027–2028.",
+      "summary": "The 12th round of India-Hungary Foreign Office Consultations took place in Budapest on 14 December 2026. Secretary (West) Sibi George led the Indian delegation while State Secretary Klára Breuer led Hungary's team. Both sides reviewed bilateral ties in trade, defence, water management, space, and science while initiating discussions on an Action Plan for 2027–2028. Talks also covered the India-EU FTA, Visegrád Group cooperation, and the India-Middle East-Europe Economic Corridor.",
+      "key_points": [
+       "12th FOC held in Budapest on 14 December 2026.",
+       "Indian delegation led by Secretary (West) Sibi George; Hungarian side by State Secretary Klára Breuer.",
+       "Initiated discussions on an India-Hungary Action Plan for 2027-2028.",
+       "Covered key sectors including trade, defence, space, science, AI, and Visegrád Group (V4) cooperation."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the 12th round of India-Hungary Foreign Office Consultations held in December 2026?",
+       "options": [
+        "New Delhi",
+        "Budapest",
+        "Vienna",
+        "Warsaw"
+       ],
+       "answer": 1,
+       "explanation": "The 12th round of India-Hungary Foreign Office Consultations was held in Budapest on 14 December 2026."
+      },
+      {
+       "question": "Who led the Indian delegation at the 12th India-Hungary Foreign Office Consultations?",
+       "options": [
+        "Vikram Misri",
+        "Sibi George",
+        "Vinay Mohan Kwatra",
+        "Dr. S. Jaishankar"
+       ],
+       "answer": 1,
+       "explanation": "The Indian delegation was led by Shri Sibi George, Secretary (West) in the Ministry of External Affairs."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the 12th round of India-Hungary Foreign Office Consultations held in December 2026?",
+      "options": [
+       "New Delhi",
+       "Budapest",
+       "Vienna",
+       "Warsaw"
+      ],
+      "answer": 1,
+      "explanation": "The 12th round of India-Hungary Foreign Office Consultations was held in Budapest on 14 December 2026."
+     },
+     "gk": [
+      "Ministry of External Affairs was established in 1946",
+      "Capital of Hungary: Budapest",
+      "Currency of Hungary: forint",
+      "Headquarters of European Union: Brussels",
+      "European Union was established in 1993"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "12th India-Hungary Foreign Office Consultations Held in Budapest",
+      "one_liner": "India and Hungary held their 12th Foreign Office Consultations in Budapest, initiating discussions on an Action Plan for 2027–2028.",
+      "summary": "The 12th round of India-Hungary Foreign Office Consultations took place in Budapest on 14 December 2026. Secretary (West) Sibi George led the Indian delegation while State Secretary Klára Breuer led Hungary's team. Both sides reviewed bilateral ties in trade, defence, water management, space, and science while initiating discussions on an Action Plan for 2027–2028. Talks also covered the India-EU FTA, Visegrád Group cooperation, and the India-Middle East-Europe Economic Corridor.",
+      "key_points": [
+       "12th FOC held in Budapest on 14 December 2026.",
+       "Indian delegation led by Secretary (West) Sibi George; Hungarian side by State Secretary Klára Breuer.",
+       "Initiated discussions on an India-Hungary Action Plan for 2027-2028.",
+       "Covered key sectors including trade, defence, space, science, AI, and Visegrád Group (V4) cooperation."
+      ]
+     }
+    },
+    {
+     "id": "33d2de7e4b84",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Police Bharti"
+     ],
+     "source_name": "MEA",
+     "source_url": "https://www.mea.gov.in/press-releases?dtl/42064/IndiaVietnam_CounterTerrorism_Dialogue",
+     "text": {
+      "title": "India and Vietnam Hold Counter-Terrorism Dialogue in New Delhi",
+      "one_liner": "India and Vietnam conducted their bilateral Counter-Terrorism Dialogue in New Delhi to strengthen cooperation against cross-border terrorism.",
+      "summary": "The India-Vietnam Counter-Terrorism Dialogue was held in New Delhi on 15 December 2026. The Indian side was led by MEA Additional Secretary Dr. Suhel Ajaz Khan, and the Vietnamese side by Deputy Director General Lieutenant Colonel Le Ngoc Giap. Both nations condemned terrorism in all forms and discussed threat assessments, terror financing, and misuse of emerging technologies. The Vietnamese delegation also scheduled a visit to the National Security Guard headquarters.",
+      "key_points": [
+       "Dialogue conducted in New Delhi on 15 December 2026.",
+       "Indian delegation led by Dr. Suhel Ajaz Khan; Vietnamese side led by Lt. Col. Le Ngoc Giap.",
+       "Reviewed threats of cross-border terrorism, terror financing, and misuse of emerging technologies.",
+       "Vietnamese delegation scheduled to visit National Security Guard (NSG) headquarters on 16 December 2026."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the India-Vietnam Counter-Terrorism Dialogue held on 15 December 2026?",
+       "options": [
+        "Hanoi",
+        "New Delhi",
+        "Da Nang",
+        "Mumbai"
+       ],
+       "answer": 1,
+       "explanation": "The India-Vietnam Counter-Terrorism Dialogue was held in New Delhi on 15 December 2026."
+      },
+      {
+       "question": "Which Indian security organisation's headquarters is the Vietnamese delegation visiting for capacity-building discussions?",
+       "options": [
+        "Central Reserve Police Force",
+        "Border Security Force",
+        "National Security Guard",
+        "Central Industrial Security Force"
+       ],
+       "answer": 2,
+       "explanation": "The Vietnamese delegation is visiting the headquarters of the National Security Guard (NSG) on 16 December 2026."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the India-Vietnam Counter-Terrorism Dialogue held on 15 December 2026?",
+      "options": [
+       "Hanoi",
+       "New Delhi",
+       "Da Nang",
+       "Mumbai"
+      ],
+      "answer": 1,
+      "explanation": "The India-Vietnam Counter-Terrorism Dialogue was held in New Delhi on 15 December 2026."
+     },
+     "gk": [
+      "Ministry of External Affairs was established in 1946",
+      "Capital of Vietnam: Hanoi",
+      "Currency of Vietnam: Vietnamese đồng",
+      "Headquarters of National Security Guard: New Delhi",
+      "National Security Guard was established in 1986"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "India and Vietnam Hold Counter-Terrorism Dialogue in New Delhi",
+      "one_liner": "India and Vietnam conducted their bilateral Counter-Terrorism Dialogue in New Delhi to strengthen cooperation against cross-border terrorism.",
+      "summary": "The India-Vietnam Counter-Terrorism Dialogue was held in New Delhi on 15 December 2026. The Indian side was led by MEA Additional Secretary Dr. Suhel Ajaz Khan, and the Vietnamese side by Deputy Director General Lieutenant Colonel Le Ngoc Giap. Both nations condemned terrorism in all forms and discussed threat assessments, terror financing, and misuse of emerging technologies. The Vietnamese delegation also scheduled a visit to the National Security Guard headquarters.",
+      "key_points": [
+       "Dialogue conducted in New Delhi on 15 December 2026.",
+       "Indian delegation led by Dr. Suhel Ajaz Khan; Vietnamese side led by Lt. Col. Le Ngoc Giap.",
+       "Reviewed threats of cross-border terrorism, terror financing, and misuse of emerging technologies.",
+       "Vietnamese delegation scheduled to visit National Security Guard (NSG) headquarters on 16 December 2026."
+      ]
+     }
+    },
+    {
+     "id": "6e6bfa03880d",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "national",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Bank",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350013",
+     "text": {
+      "title": "Union Health Minister Reviews AIIMS New Delhi and AI Initiatives",
+      "one_liner": "Union Health Minister J.P. Nadda reviewed AIIMS New Delhi, inaugurating advanced endoscopy facilities and witnessing demonstrations of indigenous healthcare AI tools.",
+      "summary": "Union Health Minister Shri Jagat Prakash Nadda reviewed the progress of AIIMS New Delhi and inaugurated key healthcare infrastructure, including an Advanced GI Endoscopy Operation Theatre and an Ultrasound Facility. He reviewed IVF services and paediatric surgical neonatal care infrastructure and proposed a Research Consortium across AIIMS institutions. He also witnessed demonstrations by AIIMS's Centre for Artificial Intelligence, including an AI mammography application and Madhunetra AI.",
+      "key_points": [
+       "Inaugurated Advanced GI Endoscopy Operation Theatre and Ultrasound Facility at AIIMS New Delhi.",
+       "Reviewed IVF services and Paediatric Surgical Neonatal Care Infrastructure.",
+       "Demonstrated indigenous AI tools: AI-based mammography app and 'Madhunetra AI' for diabetic retinopathy.",
+       "Proposed establishing a nationwide AIIMS Research Consortium for collaborative multicentric studies."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which indigenous AI-based application for diabetic retinopathy was demonstrated during the Health Minister's review of AIIMS New Delhi?",
+       "options": [
+        "RetinaCare AI",
+        "Madhunetra AI",
+        "NetraDrishti AI",
+        "DiabetesVision AI"
+       ],
+       "answer": 1,
+       "explanation": "Madhunetra AI, an indigenous AI-based solution for diabetic retinopathy developed by AIIMS New Delhi, was demonstrated during the visit."
+      },
+      {
+       "question": "What collaborative institutional initiative did Union Health Minister J.P. Nadda call for taking forward among all AIIMS institutions?",
+       "options": [
+        "AIIMS Research Consortium",
+        "National Health AI Grid",
+        "AIIMS Innovation Council",
+        "Central Medical Research Cell"
+       ],
+       "answer": 0,
+       "explanation": "Union Health Minister J.P. Nadda called for taking forward the proposal for a Research Consortium among AIIMS institutions."
+      }
+     ],
+     "mcq": {
+      "question": "Which indigenous AI-based application for diabetic retinopathy was demonstrated during the Health Minister's review of AIIMS New Delhi?",
+      "options": [
+       "RetinaCare AI",
+       "Madhunetra AI",
+       "NetraDrishti AI",
+       "DiabetesVision AI"
+      ],
+      "answer": 1,
+      "explanation": "Madhunetra AI, an indigenous AI-based solution for diabetic retinopathy developed by AIIMS New Delhi, was demonstrated during the visit."
+     },
+     "gk": [
+      "Ministry of Health and Family Welfare was established in 1976",
+      "Headquarters of Indian Council of Medical Research: New Delhi",
+      "Indian Council of Medical Research was established in 1948"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Union Health Minister Reviews AIIMS New Delhi and AI Initiatives",
+      "one_liner": "Union Health Minister J.P. Nadda reviewed AIIMS New Delhi, inaugurating advanced endoscopy facilities and witnessing demonstrations of indigenous healthcare AI tools.",
+      "summary": "Union Health Minister Shri Jagat Prakash Nadda reviewed the progress of AIIMS New Delhi and inaugurated key healthcare infrastructure, including an Advanced GI Endoscopy Operation Theatre and an Ultrasound Facility. He reviewed IVF services and paediatric surgical neonatal care infrastructure and proposed a Research Consortium across AIIMS institutions. He also witnessed demonstrations by AIIMS's Centre for Artificial Intelligence, including an AI mammography application and Madhunetra AI.",
+      "key_points": [
+       "Inaugurated Advanced GI Endoscopy Operation Theatre and Ultrasound Facility at AIIMS New Delhi.",
+       "Reviewed IVF services and Paediatric Surgical Neonatal Care Infrastructure.",
+       "Demonstrated indigenous AI tools: AI-based mammography app and 'Madhunetra AI' for diabetic retinopathy.",
+       "Proposed establishing a nationwide AIIMS Research Consortium for collaborative multicentric studies."
+      ]
+     }
+    },
+    {
+     "id": "f94f9839a4ca",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350012",
+     "text": {
+      "title": "Ministry of Tourism participates in China International Travel Mart 2026",
+      "one_liner": "The Ministry of Tourism won the Best Booth and Best Organization awards at the China International Travel Mart 2026 in Haikou, China.",
+      "summary": "The Ministry of Tourism, Government of India, participated in the China International Travel Mart (CITM) 2026 held from 12 to 14 December 2026 in Haikou, China. The Incredible India Pavilion showcased India's diverse tourism offerings and received the Best Booth Award and Best Organization Award. The event facilitated B2B meetings with Chinese travel trade representatives to boost inbound tourism from China, one of the world's largest outbound tourism markets.",
+      "key_points": [
+       "Event held from 12 to 14 December 2026 in Haikou, China.",
+       "Incredible India Pavilion won Best Booth and Best Organization awards.",
+       "Participation included IRCTC and various tourism stakeholders.",
+       "Focused on strengthening bilateral tourism cooperation through B2B meetings."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the China International Travel Mart (CITM) 2026 held?",
+       "options": [
+        "Beijing",
+        "Shanghai",
+        "Haikou",
+        "Guangzhou"
+       ],
+       "answer": 2,
+       "explanation": "The event was held at the Hainan International Convention and Exhibition Center in Haikou, China."
+      },
+      {
+       "question": "Which awards did the Incredible India Pavilion receive at CITM 2026?",
+       "options": [
+        "Best Booth and Best Organization",
+        "Best Innovation and Best Pavilion",
+        "Best Cultural Display and Best Booth",
+        "Best Tourism Promotion and Best Organization"
+       ],
+       "answer": 0,
+       "explanation": "The Incredible India Pavilion was recognized with the Best Booth Award and the Best Organization Award."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the China International Travel Mart (CITM) 2026 held?",
+      "options": [
+       "Beijing",
+       "Shanghai",
+       "Haikou",
+       "Guangzhou"
+      ],
+      "answer": 2,
+      "explanation": "The event was held at the Hainan International Convention and Exhibition Center in Haikou, China."
+     },
+     "gk": [
+      "Headquarters of Indian Railway Catering and Tourism Corporation: New Delhi"
+     ],
+     "importance": 5,
+     "en": {
+      "title": "Ministry of Tourism participates in China International Travel Mart 2026",
+      "one_liner": "The Ministry of Tourism won the Best Booth and Best Organization awards at the China International Travel Mart 2026 in Haikou, China.",
+      "summary": "The Ministry of Tourism, Government of India, participated in the China International Travel Mart (CITM) 2026 held from 12 to 14 December 2026 in Haikou, China. The Incredible India Pavilion showcased India's diverse tourism offerings and received the Best Booth Award and Best Organization Award. The event facilitated B2B meetings with Chinese travel trade representatives to boost inbound tourism from China, one of the world's largest outbound tourism markets.",
+      "key_points": [
+       "Event held from 12 to 14 December 2026 in Haikou, China.",
+       "Incredible India Pavilion won Best Booth and Best Organization awards.",
+       "Participation included IRCTC and various tourism stakeholders.",
+       "Focused on strengthening bilateral tourism cooperation through B2B meetings."
+      ]
+     }
+    },
+    {
+     "id": "9848df29499b",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350011",
+     "text": {
+      "title": "India-United States Interim Bilateral Trade Agreement Announced",
+      "one_liner": "India and the US concluded negotiations on an Interim Bilateral Trade Agreement to boost trade to USD 500 billion by 2030.",
+      "summary": "India and the US announced the substantial conclusion of the Interim Bilateral Trade Agreement on 15 December 2026. The deal aims to enhance market access for Indian exports in sectors like textiles, gems and jewellery, and toys, while supporting MSMEs and farmers. It includes provisions for preferential tariffs and a Textile Mechanism. The agreement supports the goal of reaching USD 500 billion in bilateral trade by 2030 and aligns with the Viksit Bharat @2047 vision.",
+      "key_points": [
+       "Agreement announced on 15 December 2026.",
+       "Target is to reach USD 500 billion bilateral trade by 2030.",
+       "Covers labour-intensive sectors worth approximately USD 30 billion in exports.",
+       "Includes a Textile Mechanism for duty-free exports using US raw materials."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the target for India-US bilateral trade by 2030 under the new agreement?",
+       "options": [
+        "USD 200 billion",
+        "USD 500 billion",
+        "USD 300 billion",
+        "USD 1 trillion"
+       ],
+       "answer": 1,
+       "explanation": "The agreement aims to advance the shared vision of USD 500 billion bilateral trade by 2030."
+      },
+      {
+       "question": "Which sector is mentioned as benefiting from a Textile Mechanism in the agreement?",
+       "options": [
+        "Automotive",
+        "Pharmaceuticals",
+        "Textiles and Apparel",
+        "Aerospace"
+       ],
+       "answer": 2,
+       "explanation": "A Textile Mechanism will enable certain duty-free textile exports to the US based on the use of US raw materials."
+      }
+     ],
+     "mcq": {
+      "question": "What is the target for India-US bilateral trade by 2030 under the new agreement?",
+      "options": [
+       "USD 200 billion",
+       "USD 500 billion",
+       "USD 300 billion",
+       "USD 1 trillion"
+      ],
+      "answer": 1,
+      "explanation": "The agreement aims to advance the shared vision of USD 500 billion bilateral trade by 2030."
+     },
+     "gk": [
+      "Capital of United States: Washington, D.C.",
+      "Currency of United States: United States dollar"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "India-United States Interim Bilateral Trade Agreement Announced",
+      "one_liner": "India and the US concluded negotiations on an Interim Bilateral Trade Agreement to boost trade to USD 500 billion by 2030.",
+      "summary": "India and the US announced the substantial conclusion of the Interim Bilateral Trade Agreement on 15 December 2026. The deal aims to enhance market access for Indian exports in sectors like textiles, gems and jewellery, and toys, while supporting MSMEs and farmers. It includes provisions for preferential tariffs and a Textile Mechanism. The agreement supports the goal of reaching USD 500 billion in bilateral trade by 2030 and aligns with the Viksit Bharat @2047 vision.",
+      "key_points": [
+       "Agreement announced on 15 December 2026.",
+       "Target is to reach USD 500 billion bilateral trade by 2030.",
+       "Covers labour-intensive sectors worth approximately USD 30 billion in exports.",
+       "Includes a Textile Mechanism for duty-free exports using US raw materials."
+      ]
+     }
+    },
+    {
+     "id": "471d865ddafb",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "UPSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+     "text": {
+      "title": "RBI Issues Amendment Directions on Branch Authorisation",
+      "one_liner": "The RBI has issued final Amendment Directions on Branch Authorisation for various banks, effective from April 1, 2027.",
+      "summary": "The Reserve Bank of India (RBI) has issued final Amendment Directions regarding 'Branch Authorisation' for commercial banks, small finance banks, payments banks, local area banks, regional rural banks, and co-operative banks. These directions follow a review of the Business Correspondent framework and public feedback on draft directions issued on April 06, 2026. The new regulations are scheduled to come into effect from April 1, 2027.",
+      "key_points": [
+       "Directions issued for multiple categories of banks including commercial and rural banks.",
+       "Draft directions were released on April 06, 2026.",
+       "Effective date for the new directions is April 1, 2027.",
+       "Modifications were incorporated based on stakeholder feedback."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When will the RBI's Amendment Directions on Branch Authorisation come into effect?",
+       "options": [
+        "April 06, 2026",
+        "December 15, 2026",
+        "April 1, 2027",
+        "January 1, 2027"
+       ],
+       "answer": 2,
+       "explanation": "The RBI stated that the Amendment Directions shall come into effect from April 1, 2027."
+      },
+      {
+       "question": "Which of the following bank types is NOT covered by the new Branch Authorisation Amendment Directions?",
+       "options": [
+        "Commercial Banks",
+        "Payments Banks",
+        "Regional Rural Banks",
+        "Foreign Central Banks"
+       ],
+       "answer": 3,
+       "explanation": "The directions cover commercial, small finance, payments, local area, regional rural, and co-operative banks, not foreign central banks."
+      }
+     ],
+     "mcq": {
+      "question": "When will the RBI's Amendment Directions on Branch Authorisation come into effect?",
+      "options": [
+       "April 06, 2026",
+       "December 15, 2026",
+       "April 1, 2027",
+       "January 1, 2027"
+      ],
+      "answer": 2,
+      "explanation": "The RBI stated that the Amendment Directions shall come into effect from April 1, 2027."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "RBI Issues Amendment Directions on Branch Authorisation",
+      "one_liner": "The RBI has issued final Amendment Directions on Branch Authorisation for various banks, effective from April 1, 2027.",
+      "summary": "The Reserve Bank of India (RBI) has issued final Amendment Directions regarding 'Branch Authorisation' for commercial banks, small finance banks, payments banks, local area banks, regional rural banks, and co-operative banks. These directions follow a review of the Business Correspondent framework and public feedback on draft directions issued on April 06, 2026. The new regulations are scheduled to come into effect from April 1, 2027.",
+      "key_points": [
+       "Directions issued for multiple categories of banks including commercial and rural banks.",
+       "Draft directions were released on April 06, 2026.",
+       "Effective date for the new directions is April 1, 2027.",
+       "Modifications were incorporated based on stakeholder feedback."
+      ]
+     }
+    },
+    {
+     "id": "a4a3c9ea5941",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350043",
+     "text": {
+      "title": "National Symposium on NAKSHA 2026 to be held in New Delhi",
+      "one_liner": "The National Symposium on NAKSHA 2026 will discuss expanding the urban land records initiative to 1,000 Urban Local Bodies.",
+      "summary": "The Department of Land Resources, Ministry of Rural Development, is organizing the National Symposium on NAKSHA 2026 on December 17–18, 2026, at Bharat Mandapam, New Delhi. The symposium will review the progress of the NAKSHA pilot, currently active in 150 Urban Local Bodies (ULBs), and deliberate on a roadmap to scale the initiative to 1,000 ULBs. The initiative uses geospatial technology to modernize urban land records under the Digital India Land Records Modernisation Programme.",
+      "key_points": [
+       "Symposium dates: December 17–18, 2026.",
+       "Venue: Bharat Mandapam, New Delhi.",
+       "Current pilot covers 150 Urban Local Bodies.",
+       "Goal is to expand NAKSHA to 1,000 Urban Local Bodies."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the primary objective of the NAKSHA initiative?",
+       "options": [
+        "Rural road connectivity",
+        "Urban land administration through digital records",
+        "Agricultural crop insurance",
+        "Urban water supply management"
+       ],
+       "answer": 1,
+       "explanation": "NAKSHA aims to strengthen urban land administration through accurate digital land records using geospatial technologies."
+      },
+      {
+       "question": "How many Urban Local Bodies are currently covered under the NAKSHA pilot?",
+       "options": [
+        "1,000",
+        "500",
+        "150",
+        "250"
+       ],
+       "answer": 2,
+       "explanation": "The pilot is currently being implemented in 150 ULBs across participating States and Union Territories."
+      }
+     ],
+     "mcq": {
+      "question": "What is the primary objective of the NAKSHA initiative?",
+      "options": [
+       "Rural road connectivity",
+       "Urban land administration through digital records",
+       "Agricultural crop insurance",
+       "Urban water supply management"
+      ],
+      "answer": 1,
+      "explanation": "NAKSHA aims to strengthen urban land administration through accurate digital land records using geospatial technologies."
+     },
+     "gk": [],
+     "importance": 6,
+     "en": {
+      "title": "National Symposium on NAKSHA 2026 to be held in New Delhi",
+      "one_liner": "The National Symposium on NAKSHA 2026 will discuss expanding the urban land records initiative to 1,000 Urban Local Bodies.",
+      "summary": "The Department of Land Resources, Ministry of Rural Development, is organizing the National Symposium on NAKSHA 2026 on December 17–18, 2026, at Bharat Mandapam, New Delhi. The symposium will review the progress of the NAKSHA pilot, currently active in 150 Urban Local Bodies (ULBs), and deliberate on a roadmap to scale the initiative to 1,000 ULBs. The initiative uses geospatial technology to modernize urban land records under the Digital India Land Records Modernisation Programme.",
+      "key_points": [
+       "Symposium dates: December 17–18, 2026.",
+       "Venue: Bharat Mandapam, New Delhi.",
+       "Current pilot covers 150 Urban Local Bodies.",
+       "Goal is to expand NAKSHA to 1,000 Urban Local Bodies."
+      ]
+     }
+    },
+    {
+     "id": "c4511f389157",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "national",
+     "region": "andaman_nicobar",
+     "state": "Andaman and Nicobar Islands",
+     "tags": [
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350040",
+     "text": {
+      "title": "Union Minister Inaugurates Modern Sea Port Terminal at Swaraj Dweep",
+      "one_liner": "Union Minister Sarbananda Sonowal inaugurated a modern sea port terminal at Swaraj Dweep, Andaman & Nicobar, built under the Sagarmala Programme.",
+      "summary": "Union Minister Sarbananda Sonowal inaugurated the modern Swaraj Dweep Sea Port Terminal in the Andaman & Nicobar Islands, constructed at a cost of ₹48.99 crore under the Sagarmala Programme. The facility, spanning over 3,700 square metres, aims to enhance maritime connectivity, passenger comfort, and tourism. Additionally, the foundation stone was laid for a ₹80-crore passenger terminal at Shaheed Dweep. These projects align with the Maritime India Vision 2030 and Viksit Bharat 2047 goals.",
+      "key_points": [
+       "Swaraj Dweep Sea Port Terminal built for ₹48.99 crore.",
+       "Foundation stone laid for ₹80-crore passenger terminal at Shaheed Dweep.",
+       "Terminal features a 3,700 square metre facility with modern passenger amenities.",
+       "Projects implemented under the Sagarmala Programme."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the total cost of the newly inaugurated Swaraj Dweep Sea Port Terminal?",
+       "options": [
+        "₹48.99 crore",
+        "₹80 crore",
+        "₹3,700 crore",
+        "₹15 crore"
+       ],
+       "answer": 0,
+       "explanation": "The Swaraj Dweep Sea Port Terminal was built at a cost of ₹48.99 crore under the Sagarmala Programme."
+      },
+      {
+       "question": "Under which programme was the Swaraj Dweep Sea Port Terminal developed?",
+       "options": [
+        "Viksit Bharat 2047",
+        "Maritime India Vision 2030",
+        "Sagarmala Programme",
+        "Smart City Mission"
+       ],
+       "answer": 2,
+       "explanation": "The terminal was constructed under the Sagarmala Programme of the Ministry of Ports, Shipping and Waterways."
+      }
+     ],
+     "mcq": {
+      "question": "What is the total cost of the newly inaugurated Swaraj Dweep Sea Port Terminal?",
+      "options": [
+       "₹48.99 crore",
+       "₹80 crore",
+       "₹3,700 crore",
+       "₹15 crore"
+      ],
+      "answer": 0,
+      "explanation": "The Swaraj Dweep Sea Port Terminal was built at a cost of ₹48.99 crore under the Sagarmala Programme."
+     },
+     "gk": [
+      "Capital of Andaman and Nicobar Islands: Srivijayapuram"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Union Minister Inaugurates Modern Sea Port Terminal at Swaraj Dweep",
+      "one_liner": "Union Minister Sarbananda Sonowal inaugurated a modern sea port terminal at Swaraj Dweep, Andaman & Nicobar, built under the Sagarmala Programme.",
+      "summary": "Union Minister Sarbananda Sonowal inaugurated the modern Swaraj Dweep Sea Port Terminal in the Andaman & Nicobar Islands, constructed at a cost of ₹48.99 crore under the Sagarmala Programme. The facility, spanning over 3,700 square metres, aims to enhance maritime connectivity, passenger comfort, and tourism. Additionally, the foundation stone was laid for a ₹80-crore passenger terminal at Shaheed Dweep. These projects align with the Maritime India Vision 2030 and Viksit Bharat 2047 goals.",
+      "key_points": [
+       "Swaraj Dweep Sea Port Terminal built for ₹48.99 crore.",
+       "Foundation stone laid for ₹80-crore passenger terminal at Shaheed Dweep.",
+       "Terminal features a 3,700 square metre facility with modern passenger amenities.",
+       "Projects implemented under the Sagarmala Programme."
+      ]
+     }
+    },
+    {
+     "id": "0805e0c156d0",
+     "date": "2026-12-15",
+     "time": "2026-12-15T22:06+05:30",
+     "category": "awards",
+     "region": "kerala",
+     "state": "Kerala",
+     "tags": [
+      "Railways",
+      "SSC"
+     ],
+     "source_name": "PIB Thiruvananthapuram",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350081",
+     "text": {
+      "title": "Thiruvananthapuram Railway Division Wins National Award for Innovation",
+      "one_liner": "Thiruvananthapuram Division of Southern Railway won the national award for Best Innovation at the 71st Ati Vishisht Rail Seva Puraskar 2026.",
+      "summary": "The Thiruvananthapuram Division of Southern Railway secured the first prize in the Best Innovation category at the 71st Ati Vishisht Rail Seva Puraskar (AVRSP) 2026. The division was recognized for developing a 'Smart Real-Time Automatic Gate Position Sensing and Safety Ensuring System' to prevent accidents at non-interlocked level crossings. Additionally, two officials, Jaison Chacko and Varun V H, received individual awards for their contributions to track maintenance and automated signaling inspection systems.",
+      "key_points": [
+       "Awarded at the 71st Ati Vishisht Rail Seva Puraskar 2026.",
+       "Innovation: Smart Real-Time Automatic Gate Position Sensing and Safety Ensuring System.",
+       "Awards presented by Union Railway Minister Ashwini Vaishnaw.",
+       "Individual awards given to Jaison Chacko and Varun V H."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which railway division won the first prize in the Best Innovation category at the 71st AVRSP 2026?",
+       "options": [
+        "Mumbai Division",
+        "Thiruvananthapuram Division",
+        "Delhi Division",
+        "Chennai Division"
+       ],
+       "answer": 1,
+       "explanation": "Thiruvananthapuram Division of Southern Railway secured the first place in the Best Innovation category."
+      },
+      {
+       "question": "What is the primary purpose of the innovation developed by the Thiruvananthapuram Division?",
+       "options": [
+        "Increasing train speed",
+        "Reducing ticket prices",
+        "Preventing accidents at level crossing gates",
+        "Improving passenger catering services"
+       ],
+       "answer": 2,
+       "explanation": "The system is designed to prevent level crossing gates from being opened before trains have safely passed, reducing accident risks."
+      }
+     ],
+     "mcq": {
+      "question": "Which railway division won the first prize in the Best Innovation category at the 71st AVRSP 2026?",
+      "options": [
+       "Mumbai Division",
+       "Thiruvananthapuram Division",
+       "Delhi Division",
+       "Chennai Division"
+      ],
+      "answer": 1,
+      "explanation": "Thiruvananthapuram Division of Southern Railway secured the first place in the Best Innovation category."
+     },
+     "gk": [
+      "Headquarters of Indian Railways: New Delhi",
+      "Indian Railways was established in 1845",
+      "Headquarters of Southern Railway: Chennai"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Thiruvananthapuram Railway Division Wins National Award for Innovation",
+      "one_liner": "Thiruvananthapuram Division of Southern Railway won the national award for Best Innovation at the 71st Ati Vishisht Rail Seva Puraskar 2026.",
+      "summary": "The Thiruvananthapuram Division of Southern Railway secured the first prize in the Best Innovation category at the 71st Ati Vishisht Rail Seva Puraskar (AVRSP) 2026. The division was recognized for developing a 'Smart Real-Time Automatic Gate Position Sensing and Safety Ensuring System' to prevent accidents at non-interlocked level crossings. Additionally, two officials, Jaison Chacko and Varun V H, received individual awards for their contributions to track maintenance and automated signaling inspection systems.",
+      "key_points": [
+       "Awarded at the 71st Ati Vishisht Rail Seva Puraskar 2026.",
+       "Innovation: Smart Real-Time Automatic Gate Position Sensing and Safety Ensuring System.",
+       "Awards presented by Union Railway Minister Ashwini Vaishnaw.",
+       "Individual awards given to Jaison Chacko and Varun V H."
+      ]
+     }
+    },
+    {
      "id": "747242826662",
      "date": "2026-12-15",
      "time": "2026-12-15T18:10+05:30",

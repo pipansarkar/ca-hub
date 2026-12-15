@@ -4159,5 +4159,149 @@
 "organisation:True:south central zone cultural centre": {
 "at": "2026-12-15",
 "facts": []
+},
+"organisation:False:novo holdings a/s": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Headquarters of Novo Holdings: Gentofte Municipality"
+},
+{
+"en": "Novo Holdings was established in 1999"
+}
+]
+},
+"organisation:True:tropical agro system india private limited": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:True:ju agri sciences private limited": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:False:nb holdings corporation": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Headquarters of NB Holdings: Riga"
+},
+{
+"en": "NB Holdings was established in 2010"
+}
+]
+},
+"organisation:True:jio credit limited": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:False:bank of america": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Headquarters of Bank of America: Charlotte",
+"hi": "बैंक ऑफ अमेरिका का मुख्यालय: शार्लोट",
+"mr": "बँक ऑफ अमेरिका चे मुख्यालय: शार्लट"
+},
+{
+"en": "Bank of America was established in 1998",
+"hi": "बैंक ऑफ अमेरिका की स्थापना: 1998",
+"mr": "बँक ऑफ अमेरिका ची स्थापना: 1998"
+}
+]
+},
+"organisation:True:assam rifles": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:True:federation of indian chambers of commerce and industry": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Headquarters of Federation of Indian Chambers of Commerce & Industry: New Delhi",
+"hi": "भारतीय वाणिज्य एवं उद्योग महासंघ का मुख्यालय: नई दिल्ली",
+"mr": "फेडरेशन ऑफ इंडियन चेंबर ऑफ कॉमर्स अँड इंडस्ट्रीज चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Federation of Indian Chambers of Commerce & Industry was established in 1927",
+"hi": "भारतीय वाणिज्य एवं उद्योग महासंघ की स्थापना: 1927",
+"mr": "फेडरेशन ऑफ इंडियन चेंबर ऑफ कॉमर्स अँड इंडस्ट्रीज ची स्थापना: 1927"
+}
+]
+},
+"organisation:True:society for applied microwave electronics engineering & research": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:True:m.s. swaminathan research foundation": {
+"at": "2026-12-15",
+"facts": []
+},
+"country:False:hungary": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Capital of Hungary: Budapest",
+"bn": "হাঙ্গেরি-এর রাজধানী: বুদাপেস্ট",
+"hi": "हंगरी की राजधानी: बुडापेस्ट",
+"mr": "हंगेरी ची राजधानी: बुडापेस्ट"
+},
+{
+"en": "Currency of Hungary: forint",
+"hi": "हंगरी की मुद्रा: फ़ोरिंट",
+"mr": "हंगेरी चे चलन: हंगेरियन फोरिंट"
+}
+]
+},
+"organisation:False:visegrád group": {
+"at": "2026-12-15",
+"facts": []
+},
+"country:False:vietnam": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Capital of Vietnam: Hanoi",
+"bn": "ভিয়েতনাম-এর রাজধানী: হ্যানয়",
+"hi": "वियतनाम की राजधानी: हनोई",
+"mr": "व्हियेतनाम ची राजधानी: हनोई"
+},
+{
+"en": "Currency of Vietnam: Vietnamese đồng",
+"hi": "वियतनाम की मुद्रा: वियतनामी दोंग",
+"mr": "व्हियेतनाम चे चलन: व्हियेतनामी डाँग"
+}
+]
+},
+"organisation:True:national security guard": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Headquarters of National Security Guard: New Delhi",
+"bn": "ন্যাশনাল সিকিউরিটি গার্ড-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "राष्ट्रीय सुरक्षा प्रहरी का मुख्यालय: नई दिल्ली",
+"mr": "राष्ट्रीय सुरक्षा रक्षक चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "National Security Guard was established in 1986",
+"bn": "ন্যাশনাল সিকিউরিটি গার্ড প্রতিষ্ঠিত হয় 1986 সালে",
+"hi": "राष्ट्रीय सुरक्षा प्रहरी की स्थापना: 1986",
+"mr": "राष्ट्रीय सुरक्षा रक्षक ची स्थापना: 1986"
+}
+]
+},
+"organisation:True:all india institute of medical sciences, new delhi": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:True:indian railway catering and tourism corporation": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Headquarters of Indian Railway Catering and Tourism Corporation: New Delhi",
+"bn": "ইন্ডিয়ান রেলওয়ে ক্যাটারিং এন্ড ট্যুরিজম কর্পোরেশন-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "आईआरसीटीसी का मुख्यालय: नई दिल्ली",
+"mr": "इंडियन रेल्वेझ केटरिंग अँड टुरिझम कॉर्पोरेशन चे मुख्यालय: नवी दिल्ली"
+}
+]
 }
 }
