@@ -3996,5 +3996,53 @@
 "en": "International Association of Insurance Supervisors was established in 1994"
 }
 ]
+},
+"organisation:True:central drugs standard control organisation": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:True:indian pharmacopoeia commission": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Headquarters of Indian Pharmacopoeia Commission: Ghaziabad",
+"hi": "भारतीय भेषज संहिता आयोग का मुख्यालय: गाज़ियाबाद"
+},
+{
+"en": "Indian Pharmacopoeia Commission was established in 1945",
+"hi": "भारतीय भेषज संहिता आयोग की स्थापना: 1945"
+}
+]
+},
+"organisation:True:ministry of micro small and medium enterprises": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:True:indian institute of management mumbai": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:True:yantra india limited": {
+"at": "2026-12-15",
+"facts": []
+},
+"organisation:True:armoured vehicles nigam limited": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Headquarters of Armoured Vehicles Nigam Limited: Chennai"
+}
+]
+},
+"state:True:arunachal pradesh": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Capital of Arunachal Pradesh: Itanagar",
+"bn": "অরুণাচল প্রদেশ-এর রাজধানী: ইটানগর",
+"hi": "अरुणाचल प्रदेश की राजधानी: ईटानगर",
+"mr": "अरुणाचल प्रदेश ची राजधानी: इटानगर"
+}
+]
 }
 }

@@ -1,5 +1,1331 @@
 [
  {
+  "id": "dd57dfd6bc21",
+  "date": "2026-12-15",
+  "time": "2026-12-15T14:13+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349673",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Maintaining Drug Standards and Quality Regulation in India",
+    "one_liner": "India regulates medicine quality through the Drugs and Cosmetics Act 1940, backed by CDSCO testing and the newly released IP 2026.",
+    "summary": "India maintains drug quality standards under the Drugs and Cosmetics Act, 1940 and Drugs Rules, 1945. State and UT authorities tested 1,41,322 drug samples in 2025-26. CDSCO and State regulators have conducted risk-based inspections of over 1,400 premises since December 2022. The Indian Pharmacopoeia Commission published the tenth edition, IP 2026, which contains 3,340 monographs, including 20 new blood component monographs, and is recognized in 19 countries of the global South.",
+    "points": [
+     "States and Union Territories tested 1,41,322 drug samples in 2025-26.",
+     "The tenth edition, IP 2026, adds 121 new monographs, bringing the total to 3,340.",
+     "Risk-based inspections covered over 1,400 premises since December 2022 resulting in more than 1,050 actions.",
+     "IP 2026 is recognized in 19 countries of the global South."
+    ],
+    "static_gk": "The Central Drugs Standard Control Organisation functions under the Directorate General of Health Services, Ministry of Health and Family Welfare.",
+    "mcqs": [
+     {
+      "question": "How many drug samples were tested by States and UTs in 2025-26?",
+      "options": [
+       "84,874",
+       "1,41,322",
+       "3,340",
+       "1,400"
+      ],
+      "explanation": "States and Union Territories tested 1,41,322 drug samples in 2025-26."
+     },
+     {
+      "question": "Which edition of the Indian Pharmacopoeia was released adding 121 new monographs?",
+      "options": [
+       "IP 2024",
+       "IP 2025",
+       "IP 2026",
+       "IP 2022"
+      ],
+      "explanation": "The tenth edition, IP 2026, added 121 new monographs, taking the total to 3,340."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারতে ওষুধের মান এবং গুণমান নিয়ন্ত্রণ বজায় রাখা",
+    "one_liner": "ভারত ড্রাগস অ্যান্ড কসমেটিকস অ্যাক্ট ১৯৪০-এর মাধ্যমে ওষুধের গুণমান নিয়ন্ত্রণ করে, যা CDSCO-এর পরীক্ষা এবং সদ্য প্রকাশিত IP ২০২৬ দ্বারা সমর্থিত।",
+    "summary": "ভারত ড্রাগস অ্যান্ড কসমেটিকস অ্যাক্ট, ১৯৪০ এবং ড্রাগস রুলস, ১৯৪৫-এর অধীনে ওষুধের গুণমানের মান বজায় রাখে। রাজ্য এবং কেন্দ্রশাসিত অঞ্চলগুলি ২০২৫-২৬ সালে ১,৪১,৩২২টি ওষুধের নমুনা পরীক্ষা করেছে। ডিসেম্বর ২০২২ থেকে CDSCO এবং রাজ্য নিয়ন্ত্রকরা ১,৪০০টিরও বেশি প্রাঙ্গণে ঝুঁকি-ভিত্তিক পরিদর্শন পরিচালনা করেছে। ইন্ডিয়ান ফার্মাকোপিয়া কমিশন দশম সংস্করণ, IP ২০২৬ প্রকাশ করেছে, যাতে ৩,৩৪০টি মনোগ্রাফ রয়েছে, যার মধ্যে ২০টি নতুন রক্ত উপাদানের মনোগ্রাফ অন্তর্ভুক্ত এবং এটি গ্লোবাল সাউথের ১৯টি দেশে স্বীকৃত।",
+    "points": [
+     "রাজ্য এবং কেন্দ্রশাসিত অঞ্চলগুলি ২০২৫-২৬ সালে ১,৪১,৩২২টি ওষুধের নমুনা পরীক্ষা করেছে।",
+     "দশম সংস্করণ, IP ২০২৬, ১২১টি নতুন মনোগ্রাফ যুক্ত করেছে, যার ফলে মোট সংখ্যা ৩,৩৪০ হয়েছে।",
+     "ডিসেম্বর ২০২২ থেকে ঝুঁকি-ভিত্তিক পরিদর্শনে ১,৪০০টিরও বেশি প্রাঙ্গণ অন্তর্ভুক্ত ছিল, যার ফলে ১,০৫০টিরও বেশি পদক্ষেপ নেওয়া হয়েছে।",
+     "IP ২০২৬ গ্লোবাল সাউথের ১৯টি দেশে স্বীকৃত।"
+    ],
+    "static_gk": "সেন্ট্রাল ড্রাগস স্ট্যান্ডার্ড কন্ট্রোল অর্গানাইজেশন (CDSCO) স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রকের স্বাস্থ্য পরিষেবা মহানির্দেশকের অধীনে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "২০২৫-২৬ সালে রাজ্য এবং কেন্দ্রশাসিত অঞ্চলগুলি কতগুলি ওষুধের নমুনা পরীক্ষা করেছে?",
+      "options": [
+       "৮৪,৮৭৪",
+       "১,৪১,৩২২",
+       "৩,৩৪০",
+       "১,৪০০"
+      ],
+      "explanation": "রাজ্য এবং কেন্দ্রশাসিত অঞ্চলগুলি ২০২৫-২৬ সালে ১,৪১,৩২২টি ওষুধের নমুনা পরীক্ষা করেছে।"
+     },
+     {
+      "question": "ইন্ডিয়ান ফার্মাকোপিয়ার কোন সংস্করণটি ১২১টি নতুন মনোগ্রাফ যুক্ত করে প্রকাশ করা হয়েছে?",
+      "options": [
+       "IP ২০২৪",
+       "IP ২০২৫",
+       "IP ২০২৬",
+       "IP ২০২২"
+      ],
+      "explanation": "দশম সংস্করণ, IP ২০২৬, ১২১টি নতুন মনোগ্রাফ যুক্ত করেছে, যার ফলে মোট সংখ্যা ৩,৩৪০ হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत में दवा के मानकों और गुणवत्ता विनियमन का रखरखाव",
+    "one_liner": "भारत ड्रग्स एंड कॉस्मेटिक्स एक्ट 1940 के माध्यम से दवाओं की गुणवत्ता को विनियमित करता है, जिसे CDSCO परीक्षण और हाल ही में जारी IP 2026 का समर्थन प्राप्त है।",
+    "summary": "भारत ड्रग्स एंड कॉस्मेटिक्स एक्ट, 1940 और ड्रग्स रूल्स, 1945 के तहत दवा की गुणवत्ता के मानकों को बनाए रखता है। राज्य और केंद्र शासित प्रदेश के अधिकारियों ने 2025-26 में 1,41,322 दवा नमूनों का परीक्षण किया। CDSCO और राज्य नियामकों ने दिसंबर 2022 से 1,400 से अधिक परिसरों का जोखिम-आधारित निरीक्षण किया है। भारतीय फार्माकोपिया आयोग ने दसवां संस्करण IP 2026 प्रकाशित किया है, जिसमें 3,340 मोनोग्राफ शामिल हैं, जिनमें 20 नए रक्त घटक मोनोग्राफ भी हैं, और इसे वैश्विक दक्षिण के 19 देशों में मान्यता प्राप्त है।",
+    "points": [
+     "राज्यों और केंद्र शासित प्रदेशों ने 2025-26 में 1,41,322 दवा नमूनों का परीक्षण किया।",
+     "दसवें संस्करण IP 2026 में 121 नए मोनोग्राफ जोड़े गए हैं, जिससे कुल संख्या 3,340 हो गई है।",
+     "दिसंबर 2022 से जोखिम-आधारित निरीक्षणों में 1,400 से अधिक परिसर शामिल थे जिसके परिणामस्वरूप 1,050 से अधिक कार्रवाइयां हुईं।",
+     "IP 2026 को वैश्विक दक्षिण के 19 देशों में मान्यता प्राप्त है।"
+    ],
+    "static_gk": "केंद्रीय औषधि मानक नियंत्रण संगठन (Central Drugs Standard Control Organisation - CDSCO) स्वास्थ्य और परिवार कल्याण मंत्रालय के स्वास्थ्य सेवा महानिदेशालय के तहत कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "2025-26 में राज्यों और केंद्र शासित प्रदेशों द्वारा कितने दवा नमूनों का परीक्षण किया गया था?",
+      "options": [
+       "84,874",
+       "1,41,322",
+       "3,340",
+       "1,400"
+      ],
+      "explanation": "राज्यों और केंद्र शासित प्रदेशों ने 2025-26 में 1,41,322 दवा नमूनों का परीक्षण किया।"
+     },
+     {
+      "question": "भारतीय फार्माकोपिया का कौन सा संस्करण 121 नए मोनोग्राफ जोड़ते हुए जारी किया गया था?",
+      "options": [
+       "IP 2024",
+       "IP 2025",
+       "IP 2026",
+       "IP 2022"
+      ],
+      "explanation": "दसवें संस्करण, IP 2026 ने 121 नए मोनोग्राफ जोड़े, जिससे कुल संख्या 3,340 हो गई।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारतात औषधी मानके आणि गुणवत्ता नियमन राखणे",
+    "one_liner": "भारत औषधे आणि सौंदर्यप्रसाधने कायदा १९४० (Drugs and Cosmetics Act 1940) द्वारे औषधांच्या गुणवत्तेचे नियमन करतो, ज्याला CDSCO चाचणी आणि नुकत्याच प्रसिद्ध झालेल्या IP 2026 चा पाठिंबा आहे.",
+    "summary": "भारत औषधे आणि सौंदर्यप्रसाधने कायदा, १९४० आणि औषध नियम, १९४५ अंतर्गत औषधाच्या गुणवत्तेची मानके राखतो. २०२५-२६ मध्ये राज्य आणि केंद्रशासित प्रदेश प्राधिकाऱ्यांनी १,४१,३२२ औषध नमुन्यांची चाचणी केली. डिसेंबर २०२२ पासून CDSCO आणि राज्य नियामकांनी १,४०० हून अधिक परिसरांचे जोखीम-आधारित निरीक्षण केले आहे. भारतीय फार्मकोपिया आयोगाने (Indian Pharmacopoeia Commission) दहावी आवृत्ती, IP 2026 प्रसिद्ध केली आहे, ज्यामध्ये ३,३४० मोनोग्राफ आहेत, ज्यात २० नवीन रक्त घटक मोनोग्राफ समाविष्ट आहेत आणि ही ग्लोबल साऊथच्या १९ देशांमध्ये मान्यताप्राप्त आहे.",
+    "points": [
+     "राज्ये आणि केंद्रशासित प्रदेशांनी २०२५-२६ मध्ये १,४१,३२२ औषध नमुन्यांची चाचणी केली.",
+     "दहावी आवृत्ती, IP 2026, १२१ नवीन मोनोग्राफ जोडते, ज्यामुळे एकूण संख्या ३,३४० होते.",
+     "डिसेंबर २०२२ पासून जोखीम-आधारित निरीक्षणांमुळे १,४०० हून अधिक परिसर झाकले गेले आणि १,०५० हून अधिक कारवाया झाल्या.",
+     "IP 2026 ग्लोबल साऊथच्या १९ देशांमध्ये मान्यताप्राप्त आहे."
+    ],
+    "static_gk": "केंद्रीय औषध मानक नियंत्रण संघटना (Central Drugs Standard Control Organisation - CDSCO) आरोग्य आणि कुटुंब कल्याण मंत्रालयाच्या आरोग्य सेवा महासंचालनालयांतर्गत कार्य करते.",
+    "mcqs": [
+     {
+      "question": "२०२५-२६ मध्ये राज्ये आणि केंद्रशासित प्रदेशांनी किती औषध नमुन्यांची चाचणी केली?",
+      "options": [
+       "८४,८७४",
+       "१,४१,३२२",
+       "३,३४०",
+       "१,४००"
+      ],
+      "explanation": "राज्ये आणि केंद्रशासित प्रदेशांनी २०२५-२६ मध्ये १,४१,३२२ औषध नमुन्यांची चाचणी केली."
+     },
+     {
+      "question": "भारतीय फार्मकोपियाची कोणती आवृत्ती १२१ नवीन मोनोग्राफ समाविष्ट करून रिलीज करण्यात आली?",
+      "options": [
+       "IP 2024",
+       "IP 2025",
+       "IP 2026",
+       "IP 2022"
+      ],
+      "explanation": "दहावी आवृत्ती, IP 2026 ने १२१ नवीन मोनोग्राफ जोडले, ज्यामुळे एकूण संख्या ३,३४० झाली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Central Drugs Standard Control Organisation",
+    "short": "CDSCO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Pharmacopoeia Commission",
+    "short": "IPC",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Health and Family Welfare",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Pharmacopoeia Commission: Ghaziabad",
+    "hi": "भारतीय भेषज संहिता आयोग का मुख्यालय: गाज़ियाबाद"
+   },
+   {
+    "en": "Indian Pharmacopoeia Commission was established in 1945",
+    "hi": "भारतीय भेषज संहिता आयोग की स्थापना: 1945"
+   },
+   {
+    "en": "Ministry of Health and Family Welfare was established in 1976",
+    "bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রক (ভারত) প্রতিষ্ঠিত হয় 1976 সালে",
+    "hi": "स्वास्थ्य एवं परिवार कल्याण मन्त्रालय, भारत सरकार की स्थापना: 1976",
+    "mr": "आरोग्य व कुटुंब कल्याण मंत्रालय ची स्थापना: 1976"
+   }
+  ]
+ },
+ {
+  "id": "2e79d546dd8b",
+  "date": "2026-12-15",
+  "time": "2026-12-15T14:13+05:30",
+  "region": "national",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Railways",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349695",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Raksha Mantri Releases Album of 20 Military Martial Tunes",
+    "one_liner": "Raksha Mantri Rajnath Singh released an album featuring 20 Indian raga-based Military Martial Tunes at Manekshaw Centre.",
+    "summary": "Raksha Mantri Shri Rajnath Singh released a music album featuring 20 Military Martial Tunes based on Indian ragas at the Manekshaw Centre in Delhi Cantonment. Composed for 'Quick March', 'Slow March', and 'Fanfare', these new pieces integrate traditional Indian music into the Armed Forces' musical repertoire to foster cultural pride and self-reliance in national identity.",
+    "points": [
+     "Raksha Mantri Shri Rajnath Singh released the album on December 15, 2026.",
+     "The event took place at Manekshaw Centre, Delhi Cantonment.",
+     "The album features 20 Military Martial Tunes based on Indian ragas for Quick March, Slow March, and Fanfare."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "How many Military Martial Tunes based on Indian ragas were featured in the released album?",
+      "options": [
+       "10",
+       "15",
+       "20",
+       "25"
+      ],
+      "explanation": "The album features 20 Military Martial Tunes based on Indian ragas."
+     },
+     {
+      "question": "Where was the music album release event organized?",
+      "options": [
+       "Manekshaw Centre, Delhi Cantonment",
+       "Red Fort, New Delhi",
+       "South Block, New Delhi",
+       "National War Memorial"
+      ],
+      "explanation": "The event was organized by the Indian Army at Manekshaw Centre, Delhi Cantonment."
+     }
+    ]
+   },
+   "bn": {
+    "title": "প্রতিরক্ষামন্ত্রী ২০টি সামরিক সামরিক সুরের অ্যালবাম প্রকাশ করেছেন",
+    "one_liner": "প্রতিরক্ষামন্ত্রী রাজনাথ সিং মানেকশ সেন্টারে ভারতীয় রাগ-ভিত্তিক ২০টি সামরিক সামরিক সুরের একটি অ্যালবাম প্রকাশ করেছেন।",
+    "summary": "প্রতিরক্ষামন্ত্রী শ্রী রাজনাথ সিং দিল্লির ক্যান্টনমেন্টের মানেকশ সেন্টারে ভারতীয় রাগের উপর ভিত্তি করে ২০টি সামরিক সামরিক সুরের একটি মিউজিক অ্যালবাম প্রকাশ করেছেন। 'কুইক মার্চ', 'স্লো মার্চ' এবং 'ফ্যানফেয়ার'-এর জন্য সুর করা এই নতুন সুরগুলি সশস্ত্র বাহিনীর বাদ্যযন্ত্রের ভাণ্ডারে ঐতিহ্যবাহী ভারতীয় সঙ্গীতকে অন্তর্ভুক্ত করে, যাতে সাংস্কৃতিক গর্ব এবং জাতীয় পরিচয়ে আত্মনির্ভরতা বৃদ্ধি পায়।",
+    "points": [
+     "প্রতিরক্ষামন্ত্রী শ্রী রাজনাথ সিং ১৫ ডিসেম্বর, ২০২৬ তারিখে অ্যালবামটি প্রকাশ করেন।",
+     "অনুষ্ঠানটি দিল্লির ক্যান্টনমেন্টের মানেকশ সেন্টারে অনুষ্ঠিত হয়েছিল।",
+     "অ্যালবামটিতে কুইক মার্চ, স্লো মার্চ এবং ফ্যানফেয়ারের জন্য ভারতীয় রাগের উপর ভিত্তি করে ২০টি সামরিক সামরিক সুর রয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "প্রকাশিত অ্যালবামে ভারতীয় রাগের উপর ভিত্তি করে কতগুলি সামরিক সামরিক সুর ছিল?",
+      "options": [
+       "১০",
+       "১৫",
+       "২০",
+       "২৫"
+      ],
+      "explanation": "অ্যালবামটিতে ভারতীয় রাগের উপর ভিত্তি করে ২০টি সামরিক সামরিক সুর রয়েছে।"
+     },
+     {
+      "question": "মিউজিক অ্যালবাম প্রকাশের অনুষ্ঠানটি কোথায় আয়োজন করা হয়েছিল?",
+      "options": [
+       "মানেকশ সেন্টার, দিল্লি ক্যান্টনমেন্ট",
+       "লাল কেল্লা, নতুন দিল্লি",
+       "সাউথ ব্লক, নতুন দিল্লি",
+       "জাতীয় যুদ্ধ স্মৃতিসৌধ"
+      ],
+      "explanation": "অনুষ্ঠানটি ভারতীয় সেনাবাহিনী কর্তৃক দিল্লির ক্যান্টনমেন্টের মানেকশ সেন্টারে আয়োজন করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "रक्षा मंत्री ने 20 सैन्य युद्ध धुनों का एल्बम जारी किया",
+    "one_liner": "रक्षा मंत्री राजनाथ सिंह ने मानेकशॉ सेंटर में 20 भारतीय राग-आधारित सैन्य युद्ध धुनों वाला एक एल्बम जारी किया।",
+    "summary": "रक्षा मंत्री श्री राजनाथ सिंह ने दिल्ली छावनी के मानेकशॉ सेंटर में भारतीय रागों पर आधारित 20 सैन्य युद्ध धुनों वाला एक संगीत एल्बम जारी किया। 'क्विक मार्च', 'सलो मार्च' और 'फैंटेयर' के लिए रचित, ये नई धुनें राष्ट्रीय पहचान में सांस्कृतिक गौरव और आत्मनिर्भरता को बढ़ावा देने के लिए पारंपरिक भारतीय संगीत को सशस्त्र बलों के संगीत भांडार में एकीकृत करती हैं।",
+    "points": [
+     "रक्षा मंत्री श्री राजनाथ सिंह ने 15 दिसंबर 2026 को एल्बम जारी किया।",
+     "यह कार्यक्रम मानेकशॉ सेंटर, दिल्ली छावनी में आयोजित किया गया था।",
+     "एल्बम में क्विक मार्च, स्लो मार्च और फैनफेयर के लिए भारतीय रागों पर आधारित 20 सैन्य युद्ध धुनें शामिल हैं।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "जारी किए गए एल्बम में भारतीय रागों पर आधारित कितनी सैन्य युद्ध धुनें शामिल थीं?",
+      "options": [
+       "10",
+       "15",
+       "20",
+       "25"
+      ],
+      "explanation": "एल्बम में भारतीय रागों पर आधारित 20 सैन्य युद्ध धुनें शामिल हैं।"
+     },
+     {
+      "question": "संगीत एल्बम विमोचन कार्यक्रम कहाँ आयोजित किया गया था?",
+      "options": [
+       "मानेकशॉ सेंटर, दिल्ली छावनी",
+       "लाल किला, नई दिल्ली",
+       "साउथ ब्लॉक, नई दिल्ली",
+       "राष्ट्रीय युद्ध स्मारक"
+      ],
+      "explanation": "यह कार्यक्रम भारतीय सेना द्वारा मानेकशॉ सेंटर, दिल्ली छावनी में आयोजित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "रक्षा मंत्र्यांनी २० लष्करी युद्ध धुनांचा अल्बम रिलीज केला",
+    "one_liner": "रक्षा मंत्री राजनाथ सिंह यांनी मानेकशॉ सेंटर येथे २० भारतीय राग-आधारित लष्करी युद्ध धुनांचा समावेश असलेला अल्बम रिलीज केला.",
+    "summary": "रक्षा मंत्री श्री राजनाथ सिंह यांनी दिल्ली छावणीतील मानेकशॉ सेंटर येथे भारतीय रागांवर आधारित २० लष्करी युद्ध धुनांचा समावेश असलेले संगीत अल्बम रिलीज केले. 'क्विक मार्च', 'स्लो मार्च' आणि 'फॅनफेअर' साठी संगीतबद्ध केलेली ही नवीन गाणी राष्ट्रीय ओळखीमध्ये सांस्कृतिक अभिमान आणि स्वावलंबन वाढवण्यासाठी सशस्त्र दलांच्या संगीत संग्रहात पारंपारिक भारतीय संगीताचा समावेश करतात.",
+    "points": [
+     "रक्षा मंत्री श्री राजनाथ सिंह यांनी १५ डिसेंबर २०२६ रोजी अल्बम रिलीज केला.",
+     "हा कार्यक्रम दिल्ली छावणीतील मानेकशॉ सेंटर येथे पार पडला.",
+     "अल्बममध्ये क्विक मार्च, स्लो मार्च आणि फॅनफेअरसाठी भारतीय रागांवर आधारित २० लष्करी युद्ध धुन समाविष्ट आहेत."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "रिलीज केलेल्या अल्बममध्ये भारतीय रागांवर आधारित किती लष्करी युद्ध धुनांचा समावेश होता?",
+      "options": [
+       "१०",
+       "१५",
+       "२०",
+       "२५"
+      ],
+      "explanation": "अल्बममध्ये भारतीय रागांवर आधारित २० लष्करी युद्ध धुन समाविष्ट आहेत."
+     },
+     {
+      "question": "संगीत अल्बम रिलीजचा कार्यक्रम कुठे आयोजित करण्यात आला होता?",
+      "options": [
+       "मानेकशॉ सेंटर, दिल्ली छावणी",
+       "लाल किल्ला, नवी दिल्ली",
+       "साऊथ ब्लॉक, नवी दिल्ली",
+       "राष्ट्रीय युद्ध स्मारक"
+      ],
+      "explanation": "हा कार्यक्रम भारतीय सैन tर्फे दिल्ली छावणीतील मानेकशॉ सेंटर येथे आयोजित करण्यात आला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Defence",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Army",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   },
+   {
+    "en": "Headquarters of Indian Army: New Delhi",
+    "bn": "ভারতীয় সেনাবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय थलसेना का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय लष्कर चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Army was established in 1950",
+    "bn": "ভারতীয় সেনাবাহিনী প্রতিষ্ঠিত হয় 1950 সালে",
+    "hi": "भारतीय थलसेना की स्थापना: 1950",
+    "mr": "भारतीय लष्कर ची स्थापना: 1950"
+   }
+  ]
+ },
+ {
+  "id": "64ddd2402164",
+  "date": "2026-12-15",
+  "time": "2026-12-15T14:13+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349688",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Concurrent Evaluation Study of PM Vishwakarma Scheme",
+    "one_liner": "IIM Mumbai's study on PM Vishwakarma shows notable improvements in skills, productivity, and income levels among traditional artisans.",
+    "summary": "A concurrent evaluation study of PM Vishwakarma by IIM Mumbai, conducted from November 2025 to March 2026, shows enhanced skills, productivity, and income for traditional artisans across 18 trades. Launched on September 17, 2023, with an outlay of Rs. 13,000 crores for FY 2023-24 to FY 2027-28, the scheme aims to support 30 lakh artisans through skill training, toolkits, and collateral-free concessional credit.",
+    "points": [
+     "The study was conducted by IIM Mumbai between November 2025 and March 2026.",
+     "PM Vishwakarma has an approved outlay of Rs. 13,000 crores for FY 2023-24 to FY 2027-28.",
+     "The scheme was launched on September 17, 2023, and covers 18 traditional trades.",
+     "Nearly 99% of beneficiaries rated training as useful and 95% reported increased productivity."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "When was the PM Vishwakarma Scheme launched?",
+      "options": [
+       "17 September 2021",
+       "17 September 2022",
+       "17 September 2023",
+       "17 September 2024"
+      ],
+      "explanation": "PM Vishwakarma was launched on 17th September, 2023."
+     },
+     {
+      "question": "Which institution conducted the concurrent evaluation study of PM Vishwakarma?",
+      "options": [
+       "IIM Ahmedabad",
+       "IIM Mumbai",
+       "IIM Bangalore",
+       "IIM Calcutta"
+      ],
+      "explanation": "The concurrent evaluation study of PM Vishwakarma was conducted by IIM Mumbai."
+     }
+    ]
+   },
+   "bn": {
+    "title": "পিএম বিশ্বকর্মা (PM Vishwakarma) প্রকল্পের সমসাময়িক মূল্যায়ন অধ্যয়ন",
+    "one_liner": "IIM মুম্বাইয়ের পিএম বিশ্বকর্মা (PM Vishwakarma) প্রকল্পের সমীক্ষায় ঐতিহ্যবাহী কারিগরদের দক্ষতা, উৎপাদনশীলতা এবং আয়ের স্তরে উল্লেখযোগ্য উন্নতির কথা উঠে এসেছে।",
+    "summary": "IIM মুম্বাই কর্তৃক নভেম্বর ২০২৫ থেকে মার্চ ২০২৬ পর্যন্ত পরিচালিত পিএম বিশ্বকর্মা (PM Vishwakarma) প্রকল্পের একটি সমসাময়িক মূল্যায়ন সমীক্ষায় দেখা গেছে যে ১৮টি ট্রেড জুড়ে ঐতিহ্যবাহী কারিগরদের দক্ষতা, উৎপাদনশীলতা এবং আয় বৃদ্ধি পেয়েছে। ১৭ সেপ্টেম্বর, ২০২৩-এ চালু হওয়া এই প্রকল্পের অধীনে ২০২৩-২৪ থেকে ২০২৭-২৮ অর্থবছর পর্যন্ত ১৩,০০০ কোটি টাকার বরাদ্দ রয়েছে, যার লক্ষ্য দক্ষতা প্রশিক্ষণ, টুলকিট এবং জামানত-মুক্ত ঋণ প্রদানের মাধ্যমে ৩০ লক্ষ কারিগরকে সহায়তা করা।",
+    "points": [
+     "সমীক্ষাটি IIM মুম্বাই নভেম্বর ২০২৫ থেকে মার্চ ২০২৬-এর মধ্যে পরিচালনা করেছে।",
+     "পিএম বিশ্বকর্মা (PM Vishwakarma) প্রকল্পের জন্য ২০২৩-২৪ থেকে ২০২৭-২৮ অর্থবছর পর্যন্ত ১৩,০০০ কোটি টাকার অনুমোদিত বরাদ্দ রয়েছে।",
+     "প্রকল্পটি ১৭ সেপ্টেম্বর, ২০২৩-এ চালু হয়েছিল এবং এটি ১৮টি ঐতিহ্যবাহী ট্রেডকে কভার করে।",
+     "প্রায় ৯৯% সুবিধাভোগী প্রশিক্ষণকে দরকারী বলে মনে করেছেন এবং ৯৫% উৎপাদনশীলতা বৃদ্ধির কথা জানিয়েছেন।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "পিএম বিশ্বকর্মা (PM Vishwakarma) প্রকল্পটি কবে চালু হয়েছিল?",
+      "options": [
+       "১৭ সেপ্টেম্বর ২০২১",
+       "১৭ সেপ্টেম্বর ২০২২",
+       "১৭ সেপ্টেম্বর ২০২৩",
+       "১৭ সেপ্টেম্বর ২০২৪"
+      ],
+      "explanation": "পিএম বিশ্বকর্মা (PM Vishwakarma) ১৭ সেপ্টেম্বর, ২০২৩-এ চালু হয়েছিল।"
+     },
+     {
+      "question": "কোন প্রতিষ্ঠান পিএম বিশ্বকর্মা (PM Vishwakarma) প্রকল্পের সমসাময়িক মূল্যায়ন সমীক্ষা পরিচালনা করেছে?",
+      "options": [
+       "IIM আহমেদাবাদ",
+       "IIM মুম্বাই",
+       "IIM ব্যাঙ্গালোর",
+       "IIM ক্যালকাটা"
+      ],
+      "explanation": "পিএম বিশ্বকর্মা (PM Vishwakarma) প্রকল্পের সমসাময়িক মূল্যায়ন সমীক্ষা IIM মুম্বাই পরিচালনা করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "PM विश्वकर्मा योजना का समवर्ती मूल्यांकन अध्ययन",
+    "one_liner": "पारंपरिक कारीगरों के बीच कौशल, उत्पादकता और आय के स्तर में उल्लेखनीय सुधार PM विश्वकर्मा पर IIM मुंबई के अध्ययन से पता चलता है।",
+    "summary": "IIM मुंबई द्वारा नवंबर 2025 से मार्च 2026 तक आयोजित PM विश्वकर्मा का एक समवर्ती मूल्यांकन अध्ययन 18 ट्रेडों के पारंपरिक कारीगरों के लिए उन्नत कौशल, उत्पादकता और आय को दर्शाता है। वित्त वर्ष 2023-24 से वित्त वर्ष 2027-28 के लिए 13,000 करोड़ रुपये के परिव्यय के साथ 17 सितंबर 2023 को शुरू की गई इस योजना का उद्देश्य कौशल प्रशिक्षण, टूलकिट और संपार्श्विक-मुक्त रियायती ऋण के माध्यम से 30 लाख कारीगरों का समर्थन करना है।",
+    "points": [
+     "यह अध्ययन IIM मुंबई द्वारा नवंबर 2025 और मार्च 2026 के बीच किया गया था।",
+     "PM विश्वकर्मा के पास वित्त वर्ष 2023-24 से वित्त वर्ष 2027-28 के लिए 13,000 करोड़ रुपये का स्वीकृत परिव्यय है।",
+     "यह योजना 17 सितंबर 2023 को शुरू की गई थी और इसमें 18 पारंपरिक ट्रेड शामिल हैं।",
+     "लगभग 99% लाभार्थियों ने प्रशिक्षण को उपयोगी बताया और 95% ने बढ़ी हुई उत्पादकता की सूचना दी।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "PM विश्वकर्मा योजना कब शुरू की गई थी?",
+      "options": [
+       "17 सितंबर 2021",
+       "17 सितंबर 2022",
+       "17 सितंबर 2023",
+       "17 सितंबर 2024"
+      ],
+      "explanation": "PM विश्वकर्मा 17 सितंबर 2023 को शुरू किया गया था।"
+     },
+     {
+      "question": "किस संस्थान ने PM विश्वकर्मा का समवर्ती मूल्यांकन अध्ययन किया?",
+      "options": [
+       "IIM अहमदाबाद",
+       "IIM मुंबई",
+       "IIM बैंगलोर",
+       "IIM कलकत्ता"
+      ],
+      "explanation": "PM विश्वकर्मा का समवर्ती मूल्यांकन अध्ययन IIM मुंबई द्वारा किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पीएम विश्वकर्मा योजनेचा समकालीन मूल्यांकन अभ्यास",
+    "one_liner": "पारंपारिक कारागिरांमध्ये कौशल्ये, उत्पादकता आणि उत्पन्न पातळीमध्ये उल्लेखनीय सुधारणा झाल्याचे IIM मुंबईचा पीएम विश्वकर्मावरील अभ्यास दर्शवतो.",
+    "summary": "नोव्हेंबर २०२५ ते मार्च २०२६ दरम्यान चालवलेला IIM मुंबईचा पीएम विश्वकर्माचा समकालीन मूल्यांकन अभ्यास, १८ व्यवसायातील पारंपारिक कारागिरांसाठी वाढलेली कौशल्ये, उत्पादकता आणि उत्पन्न दर्शवतो. आर्थिक वर्ष २०२३-२४ ते आर्थिक वर्ष २०२७-२८ साठी १३,००० कोटी रुपयांच्या खर्चासह १७ सप्टेंबर २०२३ रोजी सुरू झालेली ही योजना कौशल्य प्रशिक्षण, टूलकिट्स आणि संपार्श्विक-मुक्त सवलतीचे कर्ज याद्वारे ३० लाख कारागिरांना मदत करण्याचे उद्दिष्ट ठेवते.",
+    "points": [
+     "हा अभ्यास IIM मुंबईने नोव्हेंबर २०२५ ते मार्च २०२६ दरम्यान केला.",
+     "पीएम विश्वकर्माकडे आर्थिक वर्ष २०२३-२४ ते आर्थिक वर्ष २०२७-२८ साठी १३,००० कोटी रुपयांचा मंजूर खर्च आहे.",
+     "ही योजना १७ सप्टेंबर २०२३ रोजी सुरू झाली आणि १८ पारंपारिक ट्रेडचा समावेश करते.",
+     "जवळपास ९९% लाभार्थ्यांनी प्रशिक्षण उपयुक्त असल्याचे रेट केले आणि ९५% नी वाढलेली उत्पादकता नोंदवली."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "पीएम विश्वकर्मा योजना कधी सुरू करण्यात आली?",
+      "options": [
+       "१७ सप्टेंबर २०२१",
+       "१७ सप्टेंबर २०२२",
+       "१७ सप्टेंबर २०२३",
+       "१७ सप्टेंबर २०२४"
+      ],
+      "explanation": "पीएम विश्वकर्मा १७ सप्टेंबर २०२३ रोजी सुरू करण्यात आली."
+     },
+     {
+      "question": "कोणत्या संस्थेने पीएम विश्वकर्माचा समकालीन मूल्यांकन अभ्यास केला?",
+      "options": [
+       "IIM अहमदाबाद",
+       "IIM मुंबई",
+       "IIM बंगळुरू",
+       "IIM कलकत्ता"
+      ],
+      "explanation": "पीएम विश्वकर्माचा समकालीन मूल्यांकन अभ्यास IIM मुंबईने केला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Micro Small and Medium Enterprises",
+    "short": "MSME",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Institute of Management Mumbai",
+    "short": "IIM Mumbai",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "50d3a72d681f",
+  "date": "2026-12-15",
+  "time": "2026-12-15T14:13+05:30",
+  "region": "lakshadweep",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Railways",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349721",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Crest of INS Amini Unveiled Ahead of Commissioning",
+    "one_liner": "The crest of INS Amini, drawing inspiration from Lakshadweep's conch shell, was unveiled ahead of its December 18, 2026 commissioning.",
+    "summary": "The crest of INS Amini, scheduled for commissioning into the Indian Navy on December 18, 2026, draws inspiration from the distinctive conch shell found around Amini Island in Lakshadweep. The emblem embodies maritime heritage, naval communication traditions, operational preparedness, strength, resilience, and unity in purpose.",
+    "points": [
+     "INS Amini is scheduled to be commissioned into the Indian Navy on December 18, 2026.",
+     "The crest design is inspired by the conch shell found around Amini Island in Lakshadweep.",
+     "The emblem signifies maritime heritage, communication, strength, resilience, and operational readiness."
+    ],
+    "static_gk": "Amini Island is part of the Union Territory of Lakshadweep in the Arabian Sea.",
+    "mcqs": [
+     {
+      "question": "When is INS Amini scheduled to be commissioned into the Indian Navy?",
+      "options": [
+       "15 December 2026",
+       "18 December 2026",
+       "26 January 2027",
+       "15 August 2027"
+      ],
+      "explanation": "INS Amini is scheduled to be commissioned into the Indian Navy on 18 December 2026."
+     },
+     {
+      "question": "What object inspires the crest design of INS Amini?",
+      "options": [
+       "Conch shell",
+       "Anchor",
+       "Starfish",
+       "Dolphin"
+      ],
+      "explanation": "The crest of INS Amini draws inspiration from the distinctive conch shell found around Amini Island."
+     }
+    ]
+   },
+   "bn": {
+    "title": "INS আমিনির ক্রেস্ট কমিশন করার আগে উন্মোচন করা হয়েছে",
+    "one_liner": "লক্ষদ্বীপের শঙ্খ থেকে অনুপ্রাণিত INS আমিনির ক্রেস্টটি ১৮ ডিসেম্বর, ২০২৬-এ কমিশন করার আগে উন্মোচন করা হয়েছে।",
+    "summary": "১৮ ডিসেম্বর, ২০২৬-এ ভারতীয় নৌবাহিনীতে কমিশন করার জন্য নির্ধারিত INS আমিনির ক্রেস্টটি লক্ষদ্বীপের আমিনি দ্বীপের চারপাশে পাওয়া স্বতন্ত্র শঙ্খ থেকে অনুপ্রাণিত। এই প্রতীকটি সামুদ্রিক ঐতিহ্য, নৌ যোগাযোগের ঐতিহ্য, অপারেশনাল প্রস্তুতি, শক্তি, স্থিতিস্থাপকতা এবং উদ্দেশ্যের ঐক্যকে মূর্ত করে।",
+    "points": [
+     "INS আমিনি ১৮ ডিসেম্বর, ২০২৬-এ ভারতীয় নৌবাহিনীতে কমিশন করার কথা রয়েছে।",
+     "ক্রেস্টের নকশাটি লক্ষদ্বীপের আমিনি দ্বীপের চারপাশে পাওয়া শঙ্খ থেকে অনুপ্রাণিত।",
+     "প্রতীকটি সামুদ্রিক ঐতিহ্য, যোগাযোগ, শক্তি, স্থিতিস্থাপকতা এবং অপারেশনাল প্রস্তুতির ইঙ্গিত দেয়।"
+    ],
+    "static_gk": "আমিনি দ্বীপ আরব সাগরে অবস্থিত লক্ষদ্বীপ কেন্দ্রশাসিত অঞ্চলের অংশ।",
+    "mcqs": [
+     {
+      "question": "INS আমিনি কবে ভারতীয় নৌবাহিনীতে কমিশন করার কথা রয়েছে?",
+      "options": [
+       "১৫ ডিসেম্বর ২০২৬",
+       "১৮ ডিসেম্বর ২০২৬",
+       "২৬ জানুয়ারি ২০২৭",
+       "১৫ আগস্ট ২০২৭"
+      ],
+      "explanation": "INS আমিনি ১৮ ডিসেম্বর, ২০২৬-এ ভারতীয় নৌবাহিনীতে কমিশন করার কথা রয়েছে।"
+     },
+     {
+      "question": "কোন বস্তুটি INS আমিনির ক্রেস্টের নকশাকে অনুপ্রাণিত করে?",
+      "options": [
+       "শঙ্খ",
+       "নোঙর",
+       "তারামাছ",
+       "ডলফিন"
+      ],
+      "explanation": "INS আমিনির ক্রেস্টটি আমিনি দ্বীপের চারপাশে পাওয়া স্বতন্ত্র শঙ্খ থেকে অনুপ্রাণিত।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "कमीशनिंग से पहले INS अमिनी का क्रेस्ट अनावरण किया गया",
+    "one_liner": "लक्षद्वीप के शंख से प्रेरणा लेते हुए, INS अमिनी का क्रेस्ट इसके 18 दिसंबर 2026 के कमीशनिंग से पहले अनावरण किया गया।",
+    "summary": "18 दिसंबर 2026 को भारतीय नौसेना में कमीशनिंग के लिए निर्धारित INS अमिनी का क्रेस्ट, लक्षद्वीप में अमिनी द्वीप के पास पाए जाने वाले विशिष्ट शंख से प्रेरणा लेता है। यह प्रतीक समुद्री विरासत, नौसेना संचार परंपराओं, परिचालन preparedness, ताकत, लचीलेपन और उद्देश्य में एकता का प्रतीक है।",
+    "points": [
+     "INS अमिनी को 18 दिसंबर 2026 को भारतीय नौसेना में कमीशन किया जाना है।",
+     "क्रेस्ट डिज़ाइन लक्षद्वीप में अमिनी द्वीप के पास पाए जाने वाले शंख से प्रेरित है।",
+     "यह प्रतीक समुद्री विरासत, संचार, ताकत, लचीलापन और परिचालन readiness को दर्शाता है।"
+    ],
+    "static_gk": "अमिनी द्वीप अरब सागर में लक्षद्वीप केंद्र शासित प्रदेश का हिस्सा है।",
+    "mcqs": [
+     {
+      "question": "INS अमिनी को भारतीय नौसेना में कब कमीशन किया जाना है?",
+      "options": [
+       "15 दिसंबर 2026",
+       "18 दिसंबर 2026",
+       "26 जनवरी 2027",
+       "15 अगस्त 2027"
+      ],
+      "explanation": "INS अमिनी को 18 दिसंबर 2026 को भारतीय नौसेना में कमीशन किया जाना है।"
+     },
+     {
+      "question": "कौन सी वस्तु INS अमिनी के क्रेस्ट डिज़ाइन को प्रेरित करती है?",
+      "options": [
+       "शंख",
+       "लंगर (एंकर)",
+       "स्टारफ़िश",
+       "डॉल्फ़िन"
+      ],
+      "explanation": "INS अमिनी का क्रेस्ट अमिनी द्वीप के पास पाए जाने वाले विशिष्ट शंख से प्रेरणा लेता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "कमिशनिंगपूर्वी INS अमिनीचा क्रेस्ट अनावरण करण्यात आला",
+    "one_liner": "लक्षद्वीपच्या शंख शिंपल्यापासून प्रेरणा घेऊन, INS अमिनीचा क्रेस्ट त्याच्या १८ डिसेंबर २०२६ च्या कमिशनिंगपूर्वी अनावरण करण्यात आला.",
+    "summary": "१८ डिसेंबर २०२६ रोजी भारतीय नौदलात कमिशनिंगसाठी नियोजित INS अमिनीचा क्रेस्ट, लक्षद्वीपमधील अमिनी बेटाभोवती आढळणाऱ्या विशिष्ट शंख शिंपल्यापासून प्रेरणा घेतो. हे प्रतीक सागरी वारसा, नौदल संप्रेषण परंपरा, परिचालन तयारी, शक्ती, लवचिकता आणि उद्देशातील एकता यांचे মূর্ত রূপ आहे.",
+    "points": [
+     "INS अमिनी १८ डिसेंबर २०२६ रोजी भारतीय नौदलात कमिशनिंग होण्यासाठी नियोजित आहे.",
+     "क्रेस्टची रचना लक्षद्वीपमधील अमिनी बेटाभोवती आढळणाऱ्या शंख शिंपल्यापासून प्रेरित आहे.",
+     "हे प्रतीक सागरी वारसा, संप्रेषण, शक्ती, लवचिकता आणि परिचालन तयारी दर्शवते."
+    ],
+    "static_gk": "अमिनी बेट हे अरबी समुद्रातील लक्षद्वीप केंद्रशासित प्रदेशाचा एक भाग आहे.",
+    "mcqs": [
+     {
+      "question": "INS अमिनी भारतीय नौदलात कधी कमिशन होणार आहे?",
+      "options": [
+       "१५ डिसेंबर २०२६",
+       "१८ डिसेंबर २०२६",
+       "२६ जानेवारी २०२७",
+       "१५ ऑगस्ट २०२७"
+      ],
+      "explanation": "INS अमिनी १८ डिसेंबर २०२६ रोजी भारतीय नौदलात कमिशन होण्यासाठी नियोजित आहे."
+     },
+     {
+      "question": "कोणती वस्तू INS अमिनीच्या क्रेस्ट डिझाइनला प्रेरणा देते?",
+      "options": [
+       "शंख शिंपला",
+       "नांगर",
+       "स्टारफिश",
+       "डॉल्फिन"
+      ],
+      "explanation": "INS अमिनीचा क्रेस्ट अमिनी बेटाभोवती आढळणाऱ्या विशिष्ट शंख शिंपल्यापासून प्रेरणा घेतो."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Navy",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Lakshadweep",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Navy: New Delhi",
+    "bn": "ভারতীয় নৌবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय नौसेना का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय नौदल चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Navy was established in 1612",
+    "bn": "ভারতীয় নৌবাহিনী প্রতিষ্ঠিত হয় 1612 সালে",
+    "hi": "भारतीय नौसेना की स्थापना: 1612",
+    "mr": "भारतीय नौदल ची स्थापना: 1612"
+   },
+   {
+    "en": "Capital of Lakshadweep: Kavaratti",
+    "bn": "লাক্ষাদ্বীপ-এর রাজধানী: কাবারাত্তি",
+    "hi": "लक्षद्वीप की राजधानी: कवरत्ती",
+    "mr": "लक्षद्वीप ची राजधानी: कवरत्ती"
+   }
+  ]
+ },
+ {
+  "id": "82c6ddc4bc1f",
+  "date": "2026-12-15",
+  "time": "2026-12-15T14:13+05:30",
+  "region": "telangana",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349715",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Senior DoLR Officials Review DILRMP and Re-Survey in Telangana",
+    "one_liner": "Senior DoLR officials reviewed the progress of DILRMP and the Re-Survey Programme in Telangana during a visit on December 14, 2026.",
+    "summary": "Joint Secretary Shri P. Narahari of the Department of Land Resources visited Telangana to review the implementation of the Digital India Land Records Modernization Programme and the Re-Survey Programme. He met with the Chief Secretary and Revenue Secretary of Telangana to discuss land records modernization, institutional coordination, and fund utilization. The central team also inspected ongoing survey operations in Yadadri Bhuvanagiri district.",
+    "points": [
+     "Shri P. Narahari, Joint Secretary DoLR, visited Telangana on 14 December 2026.",
+     "Reviewed DILRMP and Re-Survey Programme progress with state officials.",
+     "Inspected ground-level survey activities in Yadadri Bhuvanagiri district.",
+     "Emphasized timely utilization of unspent funds released by the Government of India."
+    ],
+    "static_gk": "The Digital India Land Records Modernization Programme is implemented by the Department of Land Resources under the Ministry of Rural Development.",
+    "mcqs": [
+     {
+      "question": "Which district was visited by the central DoLR team to inspect survey operations in Telangana?",
+      "options": [
+       "Yadadri Bhuvanagiri",
+       "Hyderabad",
+       "Warangal",
+       "Rangareddy"
+      ],
+      "explanation": "The DoLR team undertook a field visit to Yadadri Bhuvanagiri district to inspect ongoing survey activities."
+     },
+     {
+      "question": "Who visited Telangana on 14 December 2026 to review the DILRMP progress?",
+      "options": [
+       "Shri Sanjay Jaju",
+       "Shri P. Narahari",
+       "Shri Lokesh Kumar",
+       "Shri Narendra Modi"
+      ],
+      "explanation": "Shri P. Narahari, IAS and Joint Secretary, DoLR, visited Telangana to review DILRMP."
+     }
+    ]
+   },
+   "bn": {
+    "title": "তেলঙ্গানায় ডিআইএলআরএমপি এবং পুনর্বেক্ষণ পর্যালোচনা করলেন ভূমি সম্পদ বিভাগের ঊর্ধ্বতন কর্মকর্তারা",
+    "one_liner": "ভূমি সম্পদ বিভাগের (DoLR) ঊর্ধ্বতন কর্মকর্তারা ১৪ ডিসেম্বর, ২০২৬ তারিখে তেলঙ্গানায় তাঁদের সফরের সময় ডিআইএলআরএমপি এবং পুনর্বেক্ষণ কর্মসূচির অগ্রগতি পর্যালোচনা করেছেন।",
+    "summary": "ভূমি সম্পদ বিভাগের যুগ্ম সচিব শ্রী পি. নাহারী ডিজিটাল ইন্ডিয়া ল্যান্ড রেকর্ডস মডার্নাইজেশন প্রোগ্রাম এবং পুনর্বেক্ষণ কর্মসূচির বাস্তবায়ন পর্যালোচনা করতে তেলঙ্গানা সফর করেন। ভূমি নথিপত্র আধুনিকীকরণ, প্রাতিষ্ঠানিক সমন্বয় এবং তিল ব্যবহার নিয়ে আলোচনার জন্য তিনি তেলঙ্গানার মুখ্যসচিব এবং রাজস্ব সচিবের সাথে বৈঠক করেন। কেন্দ্রীয় দলটি যদাদ্রি ভুবনগিরি জেলায় চলমান জরিপ কার্যক্রমও পরিদর্শন করে।",
+    "points": [
+     "ডিআইএলআরএমপি-র যুগ্ম সচিব শ্রী পি. নাহারী ১৪ ডিসেম্বর, ২০২৬ তারিখে তেলঙ্গানা সফর করেন।",
+     "রাজ্য কর্মকর্তাদের সাথে ডিআইএলআরএমপি এবং পুনর্বেক্ষণ কর্মসূচির অগ্রগতি পর্যালোচনা করা হয়।",
+     "যদাদ্রি ভুবনগিরি জেলায় মাঠপর্যায়ের জরিপ কার্যক্রম পরিদর্শন করা হয়।",
+     "ভারত সরকার কর্তৃক প্রদত্ত অব্যবহৃত তহবিল সময়মতো ব্যবহার করার ওপর জোর দেওয়া হয়।"
+    ],
+    "static_gk": "ডিজিটাল ইন্ডিয়া ল্যান্ড রেকর্ডস মডার্নাইজেশন প্রোগ্রামটি গ্রামীণ উন্নয়ন মন্ত্রকের অধীনস্থ ভূমি সম্পদ বিভাগ দ্বারা বাস্তবায়িত হয়।",
+    "mcqs": [
+     {
+      "question": "তেলঙ্গানায় জরিপ কার্যক্রম পরিদর্শনের জন্য কেন্দ্রীয় DoLR দল কোন জেলা পরিদর্শন করেছিল?",
+      "options": [
+       "যদাদ্রি ভুবনগিরি",
+       "হায়দ্রাবাদ",
+       "ওয়ারঙ্গাল",
+       "রঙ্গারেড্ডি"
+      ],
+      "explanation": "চলমান জরিপ কার্যক্রম পরিদর্শনের জন্য DoLR দল যদাদ্রি ভুবনগিরি জেলায় একটি মাঠপর্যায়ের সফর করে।"
+     },
+     {
+      "question": "ডিআইএলআরএমপি-র অগ্রগতি পর্যালোচনার জন্য কে ১৪ ডিসেম্বর, ২০২৬ তারিখে তেলঙ্গানা সফর করেছিলেন?",
+      "options": [
+       "শ্রী সঞ্জয় জাজু",
+       "শ্রী পি. নাহারী",
+       "শ্রী লোকেশ কুমার",
+       "শ্রী নরেন্দ্র মোদী"
+      ],
+      "explanation": "আইএএস এবং DoLR-এর যুগ্ম সচিব শ্রী পি. নাহারী ডিআইএলআরএমপি পর্যালোচনা করতে তেলঙ্গানা সফর করেছিলেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भूमि संसाधन विभाग (DoLR) के वरिष्ठ अधिकारियों ने तेलंगाना में DILRMP और पुनः सर्वेक्षण की समीक्षा की",
+    "one_liner": "भूमि संसाधन विभाग (DoLR) के वरिष्ठ अधिकारियों ने 14 दिसंबर 2026 को अपनी यात्रा के दौरान तेलंगाना में DILRMP और पुनः सर्वेक्षण कार्यक्रम की प्रगति की समीक्षा की।",
+    "summary": "भूमि संसाधन विभाग के संयुक्त सचिव श्री पी. नाहरती ने डिजिटल इंडिया भूमि अभिलेख आधुनिकीकरण कार्यक्रम और पुनः सर्वेक्षण कार्यक्रम के कार्यान्वयन की समीक्षा के लिए तेलंगाना का दौरा किया। उन्होंने भूमि अभिलेख आधुनिकीकरण, संस्थागत समन्वय और निधि उपयोग पर चर्चा करने के लिए तेलंगाना के मुख्य सचिव और राजस्व सचिव से मुलाकात की। केंद्रीय टीम ने यादद्री भुवनगिरी जिले में चल रहे सर्वेक्षण कार्यों का भी निरीक्षण किया।",
+    "points": [
+     "भूमि संसाधन विभाग के संयुक्त सचिव श्री पी. नाहरती ने 14 दिसंबर 2026 को तेलंगाना का दौरा किया।",
+     "राज्य के अधिकारियों के साथ DILRMP और पुनः सर्वेक्षण कार्यक्रम की प्रगति की समीक्षा की।",
+     "यादद्री भुवनगिरी जिले में जमीनी स्तर की सर्वेक्षण गतिविधियों का निरीक्षण किया।",
+     "भारत सरकार द्वारा जारी की गई अप्रयुक्त निधि के समय पर उपयोग पर जोर दिया।"
+    ],
+    "static_gk": "डिजिटल इंडिया भूमि अभिलेख आधुनिकीकरण कार्यक्रम ग्रामीण विकास मंत्रालय के तहत भूमि संसाधन विभाग द्वारा कार्यान्वित किया जाता है।",
+    "mcqs": [
+     {
+      "question": "तेलंगाना में सर्वेक्षण कार्यों का निरीक्षण करने के लिए केंद्रीय भूमि संसाधन विभाग (DoLR) की टीम ने किस जिले का दौरा किया?",
+      "options": [
+       "यादद्री भुवनगिरी",
+       "हैदराबाद",
+       "वारंगल",
+       "रंगारेड्डी"
+      ],
+      "explanation": "चल रही सर्वेक्षण गतिविधियों का निरीक्षण करने के लिए DoLR टीम ने यादद्री भुवनगिरी जिले का दौरा किया।"
+     },
+     {
+      "question": "DILRMP की प्रगति की समीक्षा करने के लिए 14 दिसंबर 2026 को तेलंगाना का दौरा किसने किया?",
+      "options": [
+       "श्री संजय जाजू",
+       "श्री पी. नाहरती",
+       "श्री लोकेश कुमार",
+       "श्री नरेंद्र मोदी"
+      ],
+      "explanation": "IAS और DoLR के संयुक्त सचिव श्री पी. नाहरती ने DILRMP की समीक्षा के लिए तेलंगाना का दौरा किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "DoLR चे वरिष्ठ अधिकारी तेलंगणामध्ये DILRMP आणि पुनarsurvey (पुनarsurvey) चे पुनरावलोकन करतात",
+    "one_liner": "DoLR चे वरिष्ठ अधिकारी यांनी 14 डिसेंबर 2026 रोजी तेलंगणाला भेट देऊन DILRMP आणि पुनarsurvey कार्यक्रमाच्या प्रगतीचे पुनरावलोकन केले.",
+    "summary": "जमीन संसाधन विभागाचे (Department of Land Resources - DoLR) सहसचिव श्री पी. नरahari यांनी डिजिटल इंडिया लँड रेकॉर्ड्स मॉडर्नायझेशन प्रोग्राम (DILRMP) आणि पुनarsurvey कार्यक्रमाच्या अंमलबजावणीचे पुनरावलोकन करण्यासाठी तेलंगणाला भेट दिली. त्यांनी जमिनीच्या नोंदींचे आधुनिकीकरण, संस्थात्मक समन्वय आणि निधीचा वापर यावर चर्चा करण्यासाठी तेलंगणाचे मुख्य सचिव आणि महसूल सचिव यांची भेट घेतली. केंद्रीय पथकाने यादद्री भुवनगिरी जिल्ह्यातील सुरू असलेल्या सर्वेक्षणाच्या कामांची पाहणीही केली.",
+    "points": [
+     "DoLR चे सहसचिव श्री पी. नरahari यांनी 14 डिसेंबर 2026 रोजी तेलंगणाला भेट दिली.",
+     "राज्य अधिकाऱ्यांसोबत DILRMP आणि पुनarsurvey कार्यक्रमाच्या प्रगतीचे पुनरावलोकन केले.",
+     "याद्री भुवनगिरी जिल्ह्यातील ग्राउंड-लेव्हल सर्वेक्षणाच्या उपक्रमांची पाहणी केली.",
+     "भारत सरकारने वितरित केलेल्या न वापरलेल्या निधीचा वेळेवर वापर करण्यावर भर दिला."
+    ],
+    "static_gk": "डिजिटल इंडिया लँड रेकॉर्ड्स मॉडर्नायझेशन प्रोग्राम (DILRMP) हा ग्रामीण विकास मंत्रालयांतर्गत जमीन संसाधन विभागाद्वारे राबविला जातो.",
+    "mcqs": [
+     {
+      "question": "तेलंगणातील सर्वेक्षणाच्या कामांची पाहणी करण्यासाठी केंद्रीय DoLR पथकाने कोणत्या जिल्ह्याला भेट दिली?",
+      "options": [
+       "याद्री भुवनगिरी",
+       "हैदराबाद",
+       "वारंगल",
+       "रंगारेड्डी"
+      ],
+      "explanation": "सुरू असलेल्या सर्वेक्षणाच्या कामांची पाहणी करण्यासाठी DoLR पथकाने यादद्री भुवनगिरी जिल्ह्याला क्षेत्रभेट दिली."
+     },
+     {
+      "question": "DILRMP च्या प्रगतीचे पुनरावलोकन करण्यासाठी 14 डिसेंबर 2026 रोजी तेलंगणाला कोणी भेट दिली?",
+      "options": [
+       "श्री संजय जाजू",
+       "श्री पी. नरahari",
+       "श्री लोकेश कुमार",
+       "श्री नरेंद्र मोदी"
+      ],
+      "explanation": "DILRMP चे पुनरावलोकन करण्यासाठी DoLR चे सहसचिव आणि IAS श्री पी. नरahari यांनी तेलंगणाला भेट दिली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Rural Development",
+    "short": "MoRD",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Telangana",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Telangana: Hyderabad",
+    "bn": "তেলেঙ্গানা-এর রাজধানী: হায়দরাবাদ",
+    "hi": "तेलंगाना की राजधानी: हैदराबाद",
+    "mr": "तेलंगणा ची राजधानी: हैदराबाद"
+   }
+  ]
+ },
+ {
+  "id": "2a515b506b47",
+  "date": "2026-12-15",
+  "time": "2026-12-15T14:13+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Railways",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349760",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Raksha Mantri Celebrates Five Years of Seven New DPSUs",
+    "one_liner": "Raksha Mantri Shri Rajnath Singh addressed the five-year celebrations of seven new DPSUs carved out of the Ordnance Factory Board in New Delhi.",
+    "summary": "Raksha Mantri Shri Rajnath Singh urged Defence Public Sector Undertakings to transition from production-oriented organizations into innovation-driven enterprises focusing on indigenous R&D and global competitiveness. Celebrating five years of the seven DPSUs carved from the erstwhile Ordnance Factory Board, he noted that their combined R&D expenditure grew from Rs 81 crore in FY 2019-20 to Rs 213 crore in FY 2025-26, and highlighted their cumulative exports crossing Rs 10,000 crore.",
+    "points": [
+     "Event marked 5 years of corporatising 41 Ordnance Factories into 7 DPSUs.",
+     "Combined R&D expenditure increased from Rs 81 crore to Rs 213 crore in FY 2025-26.",
+     "New DPSUs crossed Rs 10,000 crore in cumulative exports since corporatisation.",
+     "Four key priority areas identified: quality, modernization, financial sustainability, and global exports."
+    ],
+    "static_gk": "Hindustan Aeronautics Limited (HAL) has its headquarters in Bengaluru, Karnataka.",
+    "mcqs": [
+     {
+      "question": "What is the combined R&D expenditure of the seven DPSUs in FY 2025-26?",
+      "options": [
+       "Rs 81 crore",
+       "Rs 213 crore",
+       "Rs 435 crore",
+       "Rs 10,000 crore"
+      ],
+      "explanation": "The combined R&D expenditure increased from Rs 81 crore in FY 2019-20 to Rs 213 crore in FY 2025-26."
+     },
+     {
+      "question": "How many new DPSUs were carved out of the Ordnance Factory Board?",
+      "options": [
+       "5",
+       "7",
+       "10",
+       "41"
+      ],
+      "explanation": "The 41 Ordnance Factories were corporatised into seven DPSUs five years ago."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সাতটি নতুন DPSU-এর পাঁচ বছর পূর্তি উদযাপন করলেন রক্ষা মন্ত্রী",
+    "one_liner": "রক্ষা মন্ত্রী শ্রী রাজনাথ সিং নতুন দিল্লিতে অর্ডন্যান্স ফ্যাক্টরি বোর্ড থেকে পৃথক হওয়া সাতটি নতুন প্রতিরক্ষা জনস্বার্থ সংস্থা (DPSU)-এর পাঁচ বছর পূর্তি অনুষ্ঠানে ভাষণ দিয়েছেন।",
+    "summary": "রক্ষা মন্ত্রী শ্রী রাজনাথ সিং প্রতিরক্ষা জনস্বার্থ সংস্থাগুলিকে উৎপাদনমুখী প্রতিষ্ঠান থেকে উদ্ভাবন চালিত উদ্যোগে রূপান্তরিত করার আহ্বান জানান, যা দেশীয় গবেষণা ও উন্নয়ন এবং বিশ্বব্যাপী প্রতিযোগিতার ওপর ফোকাস করবে। পূর্ববর্তী অর্ডন্যান্স ফ্যাক্টরি বোর্ড থেকে গঠিত সাতটি DPSU-এর পাঁচ বছর উদযাপনকালে তিনি উল্লেখ করেন যে, তাদের সম্মিলিত গবেষণা ও উন্নয়ন (R&D) ব্যয় ২০১৯-২০ অর্থবর্ষের ৮১ কোটি টাকা থেকে বেড়ে ২০২৫-২৬ অর্থবর্ষে ২১৩ কোটি টাকা হয়েছে এবং তাদের মোট রপ্তানি ১০,০০০ কোটি টাকা অতিক্রম করেছে।",
+    "points": [
+     "এই অনুষ্ঠানটি ৪১টি অর্ডন্যান্স ফ্যাক্টরিকে কর্পোরেটাইজ করে ৭টি DPSU-তে রূপান্তরের ৫ বছর পূর্তি চিহ্নিত করে।",
+     "২০২৫-২৬ অর্থবর্ষে সম্মিলিত R&D ব্যয় ৮১ কোটি টাকা থেকে বেড়ে ২১৩ কোটি টাকা হয়েছে।",
+     "কর্পোরেটাইজেশনের পর থেকে নতুন DPSU-গুলি মোট রপ্তানিতে ১০,০০০ কোটি টাকা অতিক্রম করেছে।",
+     "চারটি প্রধান অগ্রণী ক্ষেত্র চিহ্নিত করা হয়েছে: গুণমান, আধুনিকীকরণ, আর্থিক স্থায়িত্ব এবং বৈশ্বিক রপ্তানি।"
+    ],
+    "static_gk": "হিন্দুকুশ অ্যারোনটিক্স লিমিটেড (HAL)-এর সদর দপ্তর কর্ণাটকের বেঙ্গালুরুতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "২০২৫-২৬ অর্থবর্ষে সাতটি DPSU-এর সম্মিলিত R&D ব্যয় কত?",
+      "options": [
+       "৮১ কোটি টাকা",
+       "২১৩ কোটি টাকা",
+       "৪৩৫ কোটি টাকা",
+       "১০,০০০ কোটি টাকা"
+      ],
+      "explanation": "২০১৯-২০ অর্থবর্ষের ৮১ কোটি টাকা থেকে বেড়ে সম্মিলিত R&D ব্যয় ২০২৫-২৬ অর্থবর্ষে ২১৩ কোটি টাকা হয়েছে।"
+     },
+     {
+      "question": "অর্ডন্যান্স ফ্যাক্টরি বোর্ড থেকে কতগুলি নতুন DPSU গঠিত হয়েছিল?",
+      "options": [
+       "৫",
+       "৭",
+       "১০",
+       "৪১"
+      ],
+      "explanation": "পাঁচ বছর আগে ৪১টি অর্ডন্যান্স ফ্যাক্টরিকে কর্পোরেটাইজ করে সাতটি DPSU-তে রূপান্তর করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "रक्षा मंत्री ने सात नए रक्षा सार्वजनिक क्षेत्र के उपक्रमों (DPSU) के पांच वर्ष पूरे होने का जश्न मनाया",
+    "one_liner": "रक्षा मंत्री श्री राजनाथ सिंह ने नई दिल्ली में आयुध निर्माणी बोर्ड (Ordnance Factory Board) से अलग किए गए सात नए रक्षा सार्वजनिक क्षेत्र के उपक्रमों (DPSUs) के पांचवें स्थापना दिवस समारोह को संबोधित किया।",
+    "summary": "रक्षा मंत्री श्री राजनाथ सिंह ने रक्षा सार्वजनिक क्षेत्र के उपक्रमों (DPSU) से स्वदेशी अनुसंधान एवं विकास और वैश्विक प्रतिस्पर्धा पर ध्यान केंद्रित करते हुए उत्पादन-उन्मुख संगठनों से नवाचार-संचालित उद्यमों में बदलने का आग्रह किया। पूर्व आयुध निर्माणी बोर्ड से अलग किए गए सात DPSU के पांच वर्ष पूरे होने पर उन्होंने बताया कि उनका संयुक्त अनुसंधान एवं विकास (R&D) व्यय वित्त वर्ष 2019-20 में 81 करोड़ रुपये से बढ़कर वित्त वर्ष 2025-26 में 213 करोड़ रुपये हो गया है, और उनके संचयी निर्यात के 10,000 करोड़ रुपये को पार करने पर प्रकाश डाला।",
+    "points": [
+     "इस कार्यक्रम में 41 आयुध फैक्टरियों को 7 DPSU में corporatising (निगमीकृत) करने के 5 वर्ष पूरे होने का जश्न मनाया गया।",
+     "संयुक्त अनुसंधान एवं विकास (R&D) व्यय वित्त वर्ष 2025-26 में 81 करोड़ रुपये से बढ़कर 213 करोड़ रुपये हो गया।",
+     "निगमीकरण के बाद से नए DPSU ने संचयी निर्यात में 10,000 करोड़ रुपये का आंकड़ा पार कर लिया है।",
+     "चार प्रमुख प्राथमिकता वाले क्षेत्र पहचाने गए: गुणवत्ता, आधुनिकीकरण, वित्तीय स्थिरता और वैश्विक निर्यात।"
+    ],
+    "static_gk": "हिन्दुस्तान एयरोनॉटिक्स लिमिटेड (HAL) का मुख्यालय बेंगलुरु, कर्नाटक में है।",
+    "mcqs": [
+     {
+      "question": "वित्त वर्ष 2025-26 में सात DPSU का संयुक्त अनुसंधान एवं विकास (R&D) व्यय कितना है?",
+      "options": [
+       "81 करोड़ रुपये",
+       "213 करोड़ रुपये",
+       "435 करोड़ रुपये",
+       "10,000 करोड़ रुपये"
+      ],
+      "explanation": "संयुक्त अनुसंधान एवं विकास व्यय वित्त वर्ष 2019-20 में 81 करोड़ रुपये से बढ़कर वित्त वर्ष 2025-26 में 213 करोड़ रुपये हो गया।"
+     },
+     {
+      "question": "आयुध निर्माणी बोर्ड (Ordnance Factory Board) से कितने नए DPSU अलग किए गए थे?",
+      "options": [
+       "5",
+       "7",
+       "10",
+       "41"
+      ],
+      "explanation": "पांच साल पहले 41 आयुध फैक्टरियों को सात DPSU में निगमीकृत किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "रक्षामंत्री यांच्या हस्ते नवीन 7 DPSU च्या पाच वर्षांचे सेलिब्रेशन",
+    "one_liner": "रक्षामंत्री श्री राजनाथ सिंह यांनी नवीन दिल्लीत ऑर्डनन्स फॅक्टरी बोर्डामधून बाहेर काढण्यात आलेल्या सात नवीन DPSU च्या पाच वर्षांच्या वर्धापनदिनानिमित्त भाषण केले.",
+    "summary": "रक्षामंत्री श्री राजनाथ सिंह यांनी संरक्षण सार्वजनिक क्षेत्रातील उपक्रमांना (Defence Public Sector Undertakings - DPSU) उत्पादन-केंद्रित संस्थांपासून स्वदेशी R&D आणि जागतिक स्पर्धात्मकतेवर लक्ष केंद्रित करणाऱ्या नाविन्यता-प्रेरित उद्योगांमध्ये रूपांतरित करण्याचे आवाहन केले. पूर्वीच्या ऑर्डनन्स फॅक्टरी बोर्डातून बाहेर काढलेल्या सात DPSU च्या पाच वर्षांचे सेलिब्रेशन करताना त्यांनी नमूद केले की, त्यांचा संयुक्त R&D खर्च 2019-20 च्या आर्थिक वर्षातील 81 कोटी रुपयांवरून 2025-26 च्या आर्थिक वर्षात 213 कोटी रुपयांपर्यंत वाढला आहे, आणि त्यांची एकत्रित निर्यात 10,000 कोटी रुपये ओलांडल्याचे त्यांनी अधोरेखित केले.",
+    "points": [
+     "कार्यक्रमाने 41 ऑर्डनन्स फॅक्टरीजचे 7 DPSU मध्ये कॉर्पोरेटायझेशन झाल्याची 5 वर्षे पूर्ण केली.",
+     "2025-26 च्या आर्थिक वर्षात संयुक्त R&D खर्च 81 कोटी रुपयांवरून 213 कोटी रुपयांपर्यंत वाढला.",
+     "कॉर्पोरेटायझेशनपासून नवीन DPSU ची एकत्रित निर्यात 10,000 कोटी रुपये ओलांडली.",
+     "चार महत्त्वाची प्राधान्य क्षेत्रे ओळखली गेली: गुणवत्ता, आधुनिकीकरण, आर्थिक स्थिरता आणि जागतिक निर्यात."
+    ],
+    "static_gk": "हिंदुस्थान एरोनॉटिक्स लिमिटेड (Hindustan Aeronautics Limited - HAL) चे मुख्यालय कर्नाटकातील बेंगळुरू येथे आहे.",
+    "mcqs": [
+     {
+      "question": "2025-26 च्या आर्थिक वर्षात सात DPSU चा संयुक्त R&D खर्च किती आहे?",
+      "options": [
+       "81 कोटी रुपये",
+       "213 कोटी रुपये",
+       "435 कोटी रुपये",
+       "10,000 कोटी रुपये"
+      ],
+      "explanation": "संयुक्त R&D खर्च 2019-20 च्या आर्थिक वर्षातील 81 कोटी रुपयांवरून 2025-26 च्या आर्थिक वर्षात 213 कोटी रुपयांपर्यंत वाढला."
+     },
+     {
+      "question": "ऑर्डनन्स फॅक्टरी बोर्डामधून किती नवीन DPSU बाहेर काढण्यात आले?",
+      "options": [
+       "5",
+       "7",
+       "10",
+       "41"
+      ],
+      "explanation": "पाच वर्षांपूर्वी 41 ऑर्डनन्स फॅक्टरीजचे सात DPSU मध्ये कॉर्पोरेटायझेशन करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Defence",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Yantra India Limited",
+    "short": "YIL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Armoured Vehicles Nigam Limited",
+    "short": "AVNL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Hindustan Aeronautics Limited",
+    "short": "HAL",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   },
+   {
+    "en": "Headquarters of Armoured Vehicles Nigam Limited: Chennai"
+   },
+   {
+    "en": "Headquarters of Hindustan Aeronautics Limited: Bengaluru",
+    "bn": "হিন্দুস্তান অ্যারোনটিক্স লিমিটেড-এর সদর দপ্তর: বেঙ্গালুরু",
+    "hi": "हिन्दुस्तान ऐरोनॉटिक्स लिमिटेड का मुख्यालय: बेंगलुरु",
+    "mr": "हिंदुस्तान एरोनॉटिक्स लिमिटेड चे मुख्यालय: बंगळूर"
+   },
+   {
+    "en": "Hindustan Aeronautics Limited was established in 1940",
+    "bn": "হিন্দুস্তান অ্যারোনটিক্স লিমিটেড প্রতিষ্ঠিত হয় 1940 সালে",
+    "hi": "हिन्दुस्तान ऐरोनॉटिक्स लिमिटेड की स्थापना: 1940",
+    "mr": "हिंदुस्तान एरोनॉटिक्स लिमिटेड ची स्थापना: 1940"
+   }
+  ]
+ },
+ {
+  "id": "eeda98c2fee0",
+  "date": "2026-12-15",
+  "time": "2026-12-15T14:13+05:30",
+  "region": "arunachal_pradesh",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "WBCS"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349742",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Central Team to Visit Siang and Upper Siang Districts",
+    "one_liner": "Central Inter-Ministerial teams will visit Siang and Upper Siang districts in Arunachal Pradesh starting December 17, 2026.",
+    "summary": "The Government of India is dispatching two Inter-Ministerial teams comprising senior officers from the Ministry of Home Affairs, Ministry of Power, Jal Shakti Ministry, Central Electricity Authority, Geological Survey of India, and experts from IIT Delhi and IIT Roorkee. The teams will conduct ground-level stakeholder consultations starting 17 December 2026 for the proposed Multipurpose Project at Siang and Upper Siang in Arunachal Pradesh.",
+    "points": [
+     "Project proposed to counter strategic security concerns and harness electricity generation.",
+     "Visits of the Inter-Ministerial teams scheduled to commence on 17 December 2026.",
+     "Includes experts from IIT Delhi and IIT Roorkee alongside central ministries.",
+     "Aims for direct interaction with residents and stakeholders of Siang and Upper Siang."
+    ],
+    "static_gk": "Siang River is the continuation of the Yarlung Tsangpo river after it enters India in Arunachal Pradesh.",
+    "mcqs": [
+     {
+      "question": "When are the team visits to Siang and Upper Siang likely to commence?",
+      "options": [
+       "15 December 2026",
+       "17 December 2026",
+       "20 December 2026",
+       "25 December 2026"
+      ],
+      "explanation": "The team visits are likely to commence on the 17 December 2026."
+     },
+     {
+      "question": "Which state is the proposed Multipurpose Project at Siang and Upper Siang located in?",
+      "options": [
+       "Assam",
+       "Arunachal Pradesh",
+       "Sikkim",
+       "Uttarakhand"
+      ],
+      "explanation": "The project is proposed in the Siang and Upper Siang districts of Arunachal Pradesh."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সিয়াং এবং উচ্চ সিয়াং জেলা পরিদর্শনে কেন্দ্রীয় দল",
+    "one_liner": "কেন্দ্রীয় আন্তঃমন্ত্রণালয় দলগুলি ১৭ ডিসেম্বর, ২০২৬ থেকে অরুণাচল প্রদেশের সিয়াং এবং উচ্চ সিয়াং জেলা পরিদর্শন করবে।",
+    "summary": "ভারত সরকার স্বরাষ্ট্র মন্ত্রক, বিদ্যুৎ মন্ত্রক, জল শক্তি মন্ত্রক, কেন্দ্রীয় বিদ্যুৎ কর্তৃপক্ষ, ভূতাত্ত্বিক জরিপ বিভাগ এবং আইআইটি দিল্লি ও আইআইটি রুরকির বিশেষজ্ঞদের নিয়ে গঠিত দুটি আন্তঃমন্ত্রণালয় দলকে পাঠাচ্ছে। অরুণাচল প্রদেশের সিয়াং এবং উচ্চ সিয়াং-এ প্রস্তাবিত বহুমুখী প্রকল্পের জন্য ১৭ ডিসেম্বর, ২০২৬ থেকে এই দলগুলি মাঠপর্যায়ে অংশীদারদের সাথে আলোচনা করবে।",
+    "points": [
+     "কৌশলগত নিরাপত্তা উদ্বেগ মোকাবিলা এবং বিদ্যুৎ উৎপাদন নিশ্চিত করার জন্য প্রকল্পটি প্রস্তাব করা হয়েছে।",
+     "আন্তঃমন্ত্রণালয় দলগুলির সফর ১৭ ডিসেম্বর, ২০২৬ থেকে শুরু হওয়ার কথা রয়েছে।",
+     "কেন্দ্রীয় মন্ত্রকগুলির পাশাপাশি এর মধ্যে আইআইটি দিল্লি এবং আইআইটি রুরকির বিশেষজ্ঞরা অন্তর্ভুক্ত রয়েছেন।",
+     "সিয়াং এবং উচ্চ সিয়াং-এর বাসিন্দা ও অংশীদারদের সাথে সরাসরি যোগাযোগ স্থাপন করা এর লক্ষ্য।"
+    ],
+    "static_gk": "সিয়াং নদী হলো ইয়ার্লুং সাংপো নদীর ধারাবাহিকতা, যা ভারতে অরুণাচল প্রদেশে প্রবেশ করার পর এই নাম ধারণ করে।",
+    "mcqs": [
+     {
+      "question": "সিয়াং এবং উচ্চ সিয়াংয়ে দলের সফর কবে শুরু হওয়ার সম্ভাবনা রয়েছে?",
+      "options": [
+       "১৫ ডিসেম্বর, ২০২৬",
+       "১৭ ডিসেম্বর, ২০২৬",
+       "২০ ডিসেম্বর, ২০২৬",
+       "২৫ ডিসেম্বর, ২০২৬"
+      ],
+      "explanation": "দলের সফর ১৭ ডিসেম্বর, ২০২৬ তারিখে শুরু হওয়ার সম্ভাবনা রয়েছে।"
+     },
+     {
+      "question": "সিয়াং এবং উচ্চ সিয়াং-এ প্রস্তাবিত বহুমুখী প্রকল্পটি কোন রাজ্যে অবস্থিত?",
+      "options": [
+       "আসাম",
+       "অরুণাচল প্রদেশ",
+       "সিকিম",
+       "উত্তরাখণ্ড"
+      ],
+      "explanation": "প্রকল্পটি অরুণাচল প্রদেশের সিয়াং এবং উচ্চ সিয়াং জেলায় প্রস্তাব করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय टीम सियांग और ऊपरी सियांग जिलों का दौरा करेगी",
+    "one_liner": "केंद्रीय अंतर-मंत्रालयी टीमें 17 दिसंबर 2026 से अरुणाचल प्रदेश के सियांग और ऊपरी सियांग जिलों का दौरा करेंगी।",
+    "summary": "भारत सरकार गृह मंत्रालय, विद्युत मंत्रालय, जल शक्ति मंत्रालय, केंद्रीय विद्युत प्राधिकरण, भारतीय भूवैज्ञानिक सर्वेक्षण के वरिष्ठ अधिकारियों और IIT दिल्ली तथा IIT रुड़की के विशेषज्ञों को मिलाकर दो अंतर-मंत्रालयी टीमें भेज रही है। ये टीमें अरुणाचल प्रदेश में सियांग और ऊपरी सियांग में प्रस्तावित बहुउद्देशीय परियोजना के लिए 17 दिसंबर 2026 से जमीनी स्तर पर हितधारकों के साथ परामर्श करेंगी।",
+    "points": [
+     "रणनीतिक सुरक्षा चिंताओं का मुकाबला करने और बिजली उत्पादन का दोहन करने के लिए परियोजना प्रस्तावित है।",
+     "अंतर-मंत्रालयी टीमों के दौरे 17 दिसंबर 2026 को शुरू होने तय हैं।",
+     "केंद्रीय मंत्रालयों के साथ-साथ इसमें IIT दिल्ली और IIT रुड़की के विशेषज्ञ शामिल हैं।",
+     "इसका उद्देश्य सियांग और ऊपरी सियांग के निवासियों और हितधारकों के साथ सीधी बातचीत करना है।"
+    ],
+    "static_gk": "सियांग नदी, यारलोंग त्सांगपो नदी का विस्तार है जब वह अरुणाचल प्रदेश में भारत में प्रवेश करती है।",
+    "mcqs": [
+     {
+      "question": "सियांग और ऊपरी सियांग में टीम के दौरे कब शुरू होने की संभावना है?",
+      "options": [
+       "15 दिसंबर 2026",
+       "17 दिसंबर 2026",
+       "20 दिसंबर 2026",
+       "25 दिसंबर 2026"
+      ],
+      "explanation": "टीम के दौरे 17 दिसंबर 2026 को शुरू होने की संभावना हैं।"
+     },
+     {
+      "question": "सियांग और ऊपरी सियांग में प्रस्तावित बहुउद्देशीय परियोजना किस राज्य में स्थित है?",
+      "options": [
+       "असम",
+       "अरुणाचल प्रदेश",
+       "सिक्किम",
+       "उत्तराखंड"
+      ],
+      "explanation": "यह परियोजना अरुणाचल प्रदेश के सियांग और ऊपरी सियांग जिलों में प्रस्तावित है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "सियांग आणि अप्पर सियांग जिल्ह्यांच्या भेटीसाठी केंद्रीय पथक",
+    "one_liner": "केंद्रीय आंतर-मंत्रालयीन पथके 17 डिसेंबर 2026 पासून अरुणाचल प्रदेशातील सियांग आणि अप्पर सियांग जिल्ह्यांना भेट देतील.",
+    "summary": "भारत सरकार गृह मंत्रालय, वीज मंत्रालय, जलशक्ती मंत्रालय, केंद्रीय वीज प्राधिकरणाच्या (Central Electricity Authority) वरिष्ठ अधिकाऱ्यांचा समावेश असलेली दोन आंतर-मंत्रालयीन पथके तसेच भारतीय तंत्रज्ञान संस्था (IIT) दिल्ली आणि IIT रुड़की येथील तज्ञांना पाठवत आहे. हे पथक अरुणाचल प्रदेशातील सियांग आणि अप्पर सियांग येथील प्रस्तावित बहुउद्देशीय प्रकल्पासाठी 17 डिसेंबर 2026 पासून जमिनीवरील भागधारकांशी चर्चा करणार आहे.",
+    "points": [
+     "सामरिक सुरक्षा चिंतांचा सामना करण्यासाठी आणि वीज निर्मितीसाठी प्रकल्प प्रस्तावित केला आहे.",
+     "आंतर-मंत्रालयीन पथकांच्या भेटी 17 डिसेंबर 2026 रोजी सुरू होण्याचे नियोजित आहे.",
+     "केंद्रीय मंत्रालयांव्यतिरिक्त IIT दिल्ली आणि IIT रुड़की मधील तज्ञांचा समावेश आहे.",
+     "सियांग आणि अप्पर सियांग मधील रहिवासी आणि भागधारकांशी थेट संवाद साधण्याचे उद्दिष्ट आहे."
+    ],
+    "static_gk": "सियांग नदी ही अरुणाचल प्रदेशमध्ये भारतात प्रवेश केल्यानंतर यारलूंग त्संगपो नदीचा पुढचा भाग आहे.",
+    "mcqs": [
+     {
+      "question": "सियांग आणि अप्पर सियांगच्या पथकाच्या भेटी केव्हा सुरू होण्याची शक्यता आहे?",
+      "options": [
+       "15 डिसेंबर 2026",
+       "17 डिसेंबर 2026",
+       "20 डिसेंबर 2026",
+       "25 डिसेंबर 2026"
+      ],
+      "explanation": "पथकाच्या भेटी 17 डिसेंबर 2026 रोजी सुरू होण्याची शक्यता आहे."
+     },
+     {
+      "question": "सियांग आणि अप्पर सियांग येथील प्रस्तावित बहुउद्देशीय प्रकल्प कोणत्या राज्यात आहे?",
+      "options": [
+       "आसाम",
+       "अरुणाचल प्रदेश",
+       "सिक्कीम",
+       "उत्तराखंड"
+      ],
+      "explanation": "हा प्रकल्प अरुणाचल प्रदेशातील सियांग आणि अप्पर सियांग जिल्ह्यात प्रस्तावित आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Home Affairs",
+    "short": "MHA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Arunachal Pradesh",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Indian Institute of Technology Delhi",
+    "short": "IIT Delhi",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Arunachal Pradesh: Itanagar",
+    "bn": "অরুণাচল প্রদেশ-এর রাজধানী: ইটানগর",
+    "hi": "अरुणाचल प्रदेश की राजधानी: ईटानगर",
+    "mr": "अरुणाचल प्रदेश ची राजधानी: इटानगर"
+   },
+   {
+    "en": "Headquarters of Indian Institute of Technology Delhi: New Delhi",
+    "bn": "ভারতীয় প্রযুক্তিবিদ্যা প্রতিষ্ঠান দিল্লি-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय प्रौद्योगिकी संस्थान दिल्ली का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय तंत्रज्ञान संस्था दिल्ली चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Institute of Technology Delhi was established in 1961",
+    "bn": "ভারতীয় প্রযুক্তিবিদ্যা প্রতিষ্ঠান দিল্লি প্রতিষ্ঠিত হয় 1961 সালে",
+    "hi": "भारतीय प्रौद्योगिकी संस्थान दिल्ली की स्थापना: 1961",
+    "mr": "भारतीय तंत्रज्ञान संस्था दिल्ली ची स्थापना: 1961"
+   }
+  ]
+ },
+ {
   "id": "fa64cfc9bbe6",
   "date": "2026-12-15",
   "time": "2026-12-15T06:20+05:30",
@@ -117,6 +1443,40 @@
        "कॉफ़ी और तिलहन"
       ],
       "explanation": "भारत ने आयात पक्ष पर डेयरी, मांस, पोल्ट्री और आनुवंशिक रूप से संशोधित खाद्य पदार्थों सहित संवेदनशील क्षेत्रों की रक्षा की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारत आणि युनायटेड स्टेट्स द्वारे अंतरिम द्विपक्षीय व्यापार कराराची घोषणा",
+    "one_liner": "भारत आणि युनायटेड स्टेट्सने 2030 पर्यंत 500 अब्ज USD व्यापारापर्यंत पोहोचण्याचे ध्येय ठेवून अंतरिम द्विपक्षीय व्यापार कराराच्या महत्त्वपूर्ण निष्कर्षाची घोषणा केली.",
+    "summary": "भारत आणि युनायटेड स्टेट्सने 2030 पर्यंत द्विपक्षीय व्यापार 500 अब्ज USD पर्यंत वाढवण्यासाठी अंतरिम द्विपक्षीय व्यापार करार पूर्ण केला आहे. हा करार संवेदनशील देशांतर्गत कृषी क्षेत्रांचे संरक्षण करतो आणि भारतीय MSME, वस्त्रोद्योग, रत्न आणि दागिने आणि सागरी उत्पादनांसाठी निर्यातीची संधी वाढवतो. तसेच, युनायटेड स्टेट्सच्या बाजारपेठेत भारतीय औषधे, ऑटोमोटिव्ह भाग आणि अभियांत्रिकी वस्तूंसाठी अधिमान्य शुल्क सुनिश्चित करतो, तर भारताचा आगामी पाच वर्षांत युनायटेड स्टेट्सकडून 500 अब्ज USD किमतीच्या वस्तू खरेदी करण्याचा मानस आहे.",
+    "points": [
+     "भारत आणि युनायटेड स्टेट्सने 15 डिसेंबर 2026 रोजी अंतरिम द्विपक्षीय व्यापार कराराच्या महत्त्वपूर्ण निष्कर्षाची घोषणा केली.",
+     "या कराराचे उद्दिष्ट 2030 पर्यंत द्विपक्षीय व्यापार 500 अब्ज USD पर्यंत नेणे हे आहे.",
+     "भारताने दुग्धव्यवसाय, कुक्कुटपालन आणि तृणधान्ये यांसारख्या संवेदनशील कृषी क्षेत्रांचे संरक्षण केले आणि त्याच वेळी सागरी उत्पादने, बासमती तांदूळ आणि मसाले यांच्या निर्यातीसाठी प्रवेश मिळवला.",
+     "भारताचा आगामी पाच वर्षांत ऊर्जेसह, विमाने आणि डेटा सेंटर वस्तूंसह युनायटेड स्टेट्सकडून 500 अब्ज USD किमतीची उत्पादने खरेदी करण्याचा मानस आहे."
+    ],
+    "static_gk": "युनायटेड स्टेट्स हा भारताचा सर्वात मोठा व्यापारी भागीदार आहे, ज्याचा द्विपक्षीय माल व्यापार 2025 मध्ये 149 अब्ज USD पेक्षा जास्त झाला आहे.",
+    "mcqs": [
+     {
+      "question": "अंतरिम द्विपक्षीय व्यापार करारांतर्गत भारत आणि युनायटेड स्टेट्सने 2030 पर्यंत कोणता द्विपक्षीय व्यापार टप्पा ठरवला आहे?",
+      "options": [
+       "250 अब्ज USD",
+       "500 अब्ज USD",
+       "1 ट्रिलियन USD",
+       "3 ट्रिलियन USD"
+      ],
+      "explanation": "अंतरिम द्विपक्षीय व्यापार कराराचे उद्दिष्ट 2030 पर्यंत द्विपक्षीय व्यापार 500 अब्ज USD पर्यंत नेणे हे आहे."
+     },
+     {
+      "question": "करारांतर्गत भारताने आयातीपासून खालीलपैकी कोणत्या संवेदनशील कृषी क्षेत्रांचे संरक्षण केले?",
+      "options": [
+       "सागरी उत्पादने आणि मसाले",
+       "बासमती तांदूळ आणि चहा",
+       "दुग्धव्यवसाय, कुक्कुटपालन आणि अनुवंशिक बदल (GMO) केलेले अन्न",
+       "कॉफी आणि तेलबिया"
+      ],
+      "explanation": "भारताने दुग्धव्यवसाय, मांस, कुक्कुटपालन आणि अनुवंशिक बदल केलेले अन्न यांसारख्या आयात बाजूच्या संवेदनशील क्षेत्रांचे संरक्षण केले."
      }
     ]
    }
