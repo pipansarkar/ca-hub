@@ -4303,5 +4303,24 @@
 "mr": "इंडियन रेल्वेझ केटरिंग अँड टुरिझम कॉर्पोरेशन चे मुख्यालय: नवी दिल्ली"
 }
 ]
+},
+"organisation:False:australia-canada-india technology and innovation partnership": {
+"at": "2026-12-15",
+"facts": []
+},
+"country:False:rwanda": {
+"at": "2026-12-15",
+"facts": [
+{
+"en": "Capital of Rwanda: Kigali",
+"bn": "রুয়ান্ডা-এর রাজধানী: কিগালি",
+"hi": "रवाण्डा की राजधानी: किगाली",
+"mr": "रवांडा ची राजधानी: किगाली"
+},
+{
+"en": "Currency of Rwanda: Rwandan franc",
+"mr": "रवांडा चे चलन: ऱ्वान्डन फ्रँक"
+}
+]
 }
 }

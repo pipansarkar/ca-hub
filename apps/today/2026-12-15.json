@@ -2,6 +2,87 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "60290012501f",
+   "date": "2026-12-15",
+   "time": "2026-12-16T02:02+05:30",
+   "category": "international",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350125",
+   "text": {
+    "title": "India Hosts First ACITI Leaders’ Summit in Miami",
+    "one_liner": "India hosted the inaugural Australia-Canada-India Technology and Innovation Partnership Leaders' Summit in Miami on G20 margins.",
+    "summary": "India hosted the first Leaders' Summit of the Australia-Canada-India Technology and Innovation Partnership (ACITI) in Miami alongside the G20 Leaders' Summit. Originally launched in Johannesburg in November 2025, ACITI aims to enhance trilateral cooperation in critical technologies. Discussions focused on three key areas: Artificial Intelligence, semiconductor supply chains, and innovation and talent development. Prime Minister Narendra Modi proposed launching 'ACITI Innovates' to support young innovators, with India hosting its first edition in early 2027.",
+    "key_points": [
+     "First ACITI Leaders' Summit hosted by India in Miami on margins of G20.",
+     "Partnership was initially launched in Johannesburg in November 2025 by India, Australia, and Canada.",
+     "Focus areas include Artificial Intelligence, semiconductor supply chains, and innovation.",
+     "India proposed 'ACITI Innovates' platform and offered to host the inaugural edition in early 2027."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which three nations comprise the ACITI trilateral partnership?",
+     "options": [
+      "India, Australia, and the United States",
+      "India, Australia, and Canada",
+      "India, Canada, and the United Kingdom",
+      "India, Japan, and Australia"
+     ],
+     "answer": 1,
+     "explanation": "ACITI stands for the Australia-Canada-India Technology and Innovation Partnership."
+    },
+    {
+     "question": "Where was the inaugural ACITI Leaders' Summit hosted by India in December 2026?",
+     "options": [
+      "Johannesburg",
+      "New Delhi",
+      "Miami",
+      "Canberra"
+     ],
+     "answer": 2,
+     "explanation": "India hosted the first Leaders' Summit of the ACITI partnership in Miami on the margins of the G20 Leaders' Summit."
+    }
+   ],
+   "mcq": {
+    "question": "Which three nations comprise the ACITI trilateral partnership?",
+    "options": [
+     "India, Australia, and the United States",
+     "India, Australia, and Canada",
+     "India, Canada, and the United Kingdom",
+     "India, Japan, and Australia"
+    ],
+    "answer": 1,
+    "explanation": "ACITI stands for the Australia-Canada-India Technology and Innovation Partnership."
+   },
+   "gk": [
+    "Headquarters of G20: Chilly-Mazarin",
+    "G20 was established in 1975",
+    "Capital of Australia: Canberra",
+    "Currency of Australia: Australian dollar",
+    "Capital of Canada: Ottawa",
+    "Currency of Canada: Canadian dollar"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "India Hosts First ACITI Leaders’ Summit in Miami",
+    "one_liner": "India hosted the inaugural Australia-Canada-India Technology and Innovation Partnership Leaders' Summit in Miami on G20 margins.",
+    "summary": "India hosted the first Leaders' Summit of the Australia-Canada-India Technology and Innovation Partnership (ACITI) in Miami alongside the G20 Leaders' Summit. Originally launched in Johannesburg in November 2025, ACITI aims to enhance trilateral cooperation in critical technologies. Discussions focused on three key areas: Artificial Intelligence, semiconductor supply chains, and innovation and talent development. Prime Minister Narendra Modi proposed launching 'ACITI Innovates' to support young innovators, with India hosting its first edition in early 2027.",
+    "key_points": [
+     "First ACITI Leaders' Summit hosted by India in Miami on margins of G20.",
+     "Partnership was initially launched in Johannesburg in November 2025 by India, Australia, and Canada.",
+     "Focus areas include Artificial Intelligence, semiconductor supply chains, and innovation.",
+     "India proposed 'ACITI Innovates' platform and offered to host the inaugural edition in early 2027."
+    ]
+   }
+  },
+  {
    "id": "b05d72163fe3",
    "date": "2026-12-15",
    "time": "2026-12-15T22:06+05:30",
