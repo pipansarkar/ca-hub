@@ -1,5 +1,3322 @@
 [
  {
+  "id": "922d656ec585",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "national",
+  "category": "environment",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350279",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "NMCG Supports Scientific Study on Upper Ganga Basin Glaciers",
+    "one_liner": "NMCG partnered with NIH Roorkee and IIT Roorkee for a four-year study monitoring glacier melt and hydrology in the Upper Ganga Basin.",
+    "summary": "The National Mission for Clean Ganga (NMCG) is funding a four-year research initiative to scientifically monitor glacier melt and water runoff in the Upper Ganga Basin. Executed by NIH Roorkee and IIT Roorkee since January 8, 2026, the study focuses on eight benchmark glaciers including Gangotri and Kedarnath's Chorabari. New automatic monitoring stations were set up across Western Himalayan locations, with data feeding into NMCG's PRAYAG portal via a Web-GIS dashboard.",
+    "points": [
+     "Four-year study started on 8 January 2026 by NIH Roorkee and IIT Roorkee.",
+     "High-altitude field campaign conducted from 19 to 31 October 2026 across key Himalayan sites.",
+     "Eight benchmark glaciers selected, including Gangotri, Satopanth, Chorabari, and Pindari.",
+     "Integration of updated monitoring data into a Web-GIS dashboard on NMCG's PRAYAG portal."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which institutions are executing the four-year study on glacier melt runoff in the Upper Ganga Basin?",
+      "options": [
+       "IIT Delhi and IISc Bengaluru",
+       "National Institute of Hydrology Roorkee and IIT Roorkee",
+       "WIHG Dehradun and IIT Kanpur",
+       "NIH Roorkee and Banaras Hindu University"
+      ],
+      "explanation": "The study is being undertaken by the National Institute of Hydrology (NIH), Roorkee, in collaboration with IIT Roorkee."
+     },
+     {
+      "question": "On which date was the first version of the Glacier Booklet for the Upper Ganga Basin released to mark World Glacier Day?",
+      "options": [
+       "8 January 2026",
+       "23 March 2026",
+       "19 October 2026",
+       "31 October 2026"
+      ],
+      "explanation": "The first version of the Glacier Booklet was released on 23 March 2026 on World Glacier Day."
+     }
+    ]
+   },
+   "bn": {
+    "title": "উচ্চ গঙ্গা অববাহিকার হিমবাহ নিয়ে বৈজ্ঞানিক গবেষণায় সহায়তা করছে এনএমসিজি (NMCG)",
+    "one_liner": "এনএমসিজি (NMCG) উচ্চ গঙ্গা অববাহিকায় হিমবাহের গলন ও জলবিজ্ঞান পর্যবেক্ষণের জন্য এনআইএইচ (NIH) রুরকি এবং আইআইটি (IIT) রুরকির সাথে চার বছরের একটি গবেষণার অংশীদার হয়েছে।",
+    "summary": "ন্যাশনাল মিশন ফর ক্লিন গঙ্গা (NMCG) উচ্চ গঙ্গা অববাহিকায় হিমবাহের গলন এবং জলের প্রবাহ বৈজ্ঞানিকভাবে পর্যবেক্ষণ করার জন্য চার বছরের একটি গবেষণা উদ্যোগে অর্থায়ন করছে। ৮ জানুয়ারি ২০২৬ থেকে এনআইএইচ (NIH) রুরকি এবং আইআইটি (IIT) রুরকি দ্বারা পরিচালিত এই গবেষণায় গঙ্গোত্রী এবং কেদারনাথের চোরাবাড়ি সহ আটটি বেঞ্চমার্ক হিমবাহের উপর আলোকপাত করা হয়েছে। পশ্চিম হিমালয়ের বিভিন্ন স্থানে নতুন স্বয়ংক্রিয় পর্যবেক্ষণ কেন্দ্র স্থাপন করা হয়েছে, যেখান থেকে তথ্য ওয়েব-জিআইএস (Web-GIS) ড্যাশবোর্ডের মাধ্যমে এনএমসিজি (NMCG)-এর প্রয়াগ (PRAYAG) পোর্টালে যুক্ত করা হচ্ছে।",
+    "points": [
+     "এনআইএইচ (NIH) রুরকি এবং আইআইটি (IIT) রুরকি দ্বারা ৮ জানুয়ারি ২০২৬ তারিখে চার বছরের এই গবেষণা শুরু হয়েছে।",
+     "১৯ থেকে ৩১ অক্টোবর ২০২৬ পর্যন্ত হিমালয়ের গুরুত্বপূর্ণ স্থানগুলোতে উচ্চ-উচ্চতার ফিল্ড ক্যাম্পেইন পরিচালিত হয়েছে।",
+     "গঙ্গোত্রী, সাতোপন্থ, চোরাবাড়ি এবং পিন্ডারি সহ আটটি বেঞ্চমার্ক হিমবাহ নির্বাচন করা হয়েছে।",
+     "এনএমসিজি (NMCG)-এর প্রয়াগ (PRAYAG) পোর্টালে ওয়েব-জিআইএস (Web-GIS) ড্যাশবোর্ডে হালনাগাদ করা পর্যবেক্ষণমূলক তথ্য যুক্ত করা হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "উচ্চ গঙ্গা অববাহিকায় হিমবাহের গলন ও জলপ্রবাহ নিয়ে চার বছরের গবেষণাটি কোন প্রতিষ্ঠানগুলো পরিচালনা করছে?",
+      "options": [
+       "আইআইটি (IIT) দিল্লি এবং আইআইএসসি (IISc) বেঙ্গালুরু",
+       "ন্যাশনাল ইনস্টিটিউট অফ হাইড্রোলজি (NIH) রুরকি এবং আইআইটি (IIT) রুরকি",
+       "ডব্লিউআইএইচজি (WIHG) দেরাদুন এবং আইআইটি (IIT) কানপুর",
+       "এনআইএইচ (NIH) রুরকি এবং বেনারস হিন্দু ইউনিভার্সিটি"
+      ],
+      "explanation": "এই গবেষণাটি ন্যাশনাল ইনস্টিটিউট অফ হাইড্রোলজি (NIH), রুরকি এবং আইআইটি (IIT) রুরকির যৌথ উদ্যোগে পরিচালিত হচ্ছে।"
+     },
+     {
+      "question": "বিশ্ব হিমবাহ দিবস উপলক্ষে উচ্চ গঙ্গা অববাহিকার জন্য হিমবাহ পুস্তিকার প্রথম সংস্করণটি কোন তারিখে প্রকাশিত হয়েছিল?",
+      "options": [
+       "৮ জানুয়ারি ২০২৬",
+       "২৩ মার্চ ২০২৬",
+       "১৯ অক্টোবর ২০২৬",
+       "৩১ অক্টোবর ২০২৬"
+      ],
+      "explanation": "হিমবাহ পুস্তিকার প্রথম সংস্করণটি ২৩ মার্চ ২০২৬ তারিখে বিশ্ব হিমবাহ দিবস উপলক্ষে প্রকাশিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NMCG ऊपरी गंगा बेसिन के ग्लेशियरों पर वैज्ञानिक अध्ययन का समर्थन कर रहा है",
+    "one_liner": "NMCG ने ऊपरी गंगा बेसिन में ग्लेशियर पिघलने और जल विज्ञान की निगरानी के लिए NIH रुड़की और IIT रुड़की के साथ चार साल के अध्ययन के लिए साझेदारी की है।",
+    "summary": "राष्ट्रीय स्वच्छ गंगा मिशन (NMCG) ऊपरी गंगा बेसिन में ग्लेशियर के पिघलने और जल प्रवाह की वैज्ञानिक रूप से निगरानी करने के लिए चार साल की शोध पहल को वित्तपोषित कर रहा है। 8 जनवरी 2026 से NIH रुड़की और IIT रुड़की द्वारा निष्पादित, यह अध्ययन गंगोत्री और केदारनाथ के चोराबाड़ी सहित आठ बेंचमार्क ग्लेशियरों पर केंद्रित है। पश्चिमी हिमालयी स्थानों पर नए स्वचालित निगरानी स्टेशन स्थापित किए गए हैं, जिनका डेटा वेब-GIS डैशबोर्ड के माध्यम से NMCG के PRAYAG पोर्टल में फीड किया जा रहा है।",
+    "points": [
+     "NIH रुड़की और IIT रुड़की द्वारा 8 जनवरी 2026 को चार साल का अध्ययन शुरू किया गया।",
+     "19 से 31 अक्टूबर 2026 तक प्रमुख हिमालयी स्थलों पर उच्च-ऊंचाई वाला फील्ड अभियान चलाया गया।",
+     "गंगोत्री, सतोपंथ, चोराबाड़ी और पिंडारी सहित आठ बेंचमार्क ग्लेशियरों का चयन किया गया।",
+     "NMCG के PRAYAG पोर्टल पर वेब-GIS डैशबोर्ड में अद्यतन निगरानी डेटा का एकीकरण।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ऊपरी गंगा बेसिन में ग्लेशियर पिघलने के अपवाह पर चार साल का अध्ययन कौन से संस्थान कर रहे हैं?",
+      "options": [
+       "IIT दिल्ली और IISc बेंगलुरु",
+       "राष्ट्रीय जल विज्ञान संस्थान (NIH) रुड़की और IIT रुड़की",
+       "WIHG देहरादून और IIT कानपुर",
+       "NIH रुड़की और बनारस हिंदू विश्वविद्यालय"
+      ],
+      "explanation": "यह अध्ययन राष्ट्रीय जल विज्ञान संस्थान (NIH), रुड़की द्वारा IIT रुड़की के सहयोग से किया जा रहा है।"
+     },
+     {
+      "question": "विश्व ग्लेशियर दिवस के अवसर पर ऊपरी गंगा बेसिन के लिए ग्लेशियर बुकलेट का पहला संस्करण किस तारीख को जारी किया गया था?",
+      "options": [
+       "8 जनवरी 2026",
+       "23 मार्च 2026",
+       "19 अक्टूबर 2026",
+       "31 अक्टूबर 2026"
+      ],
+      "explanation": "ग्लेशियर बुकलेट का पहला संस्करण 23 मार्च 2026 को विश्व ग्लेशियर दिवस पर जारी किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "NMCG ने अप्पर गंगा बेसिनमधील हिमनद्यांच्या वैज्ञानिक अभ्यासाला पाठिंबा दिला",
+    "one_liner": "NMCG ने अप्पर गंगा बेसिनमधील हिमनद्यांचे वितळणे आणि जलविज्ञान यांचे निरीक्षण करण्यासाठी NIH रुरकी आणि IIT रुरकी यांच्यासोबत चार वर्षांच्या अभ्यासासाठी भागीदारी केली आहे.",
+    "summary": "नॅशनल मिशन फॉर क्लीन गंगा (NMCG) अप्पर गंगा बेसिनमधील हिमनद्यांचे वितळणे आणि पाण्याचा प्रवाह यांचे वैज्ञानिक निरीक्षण करण्यासाठी चार वर्षांच्या संशोधन उपक्रमाला निधी देत आहे. ८ जानेवारी २०२६ पासून NIH रुरकी आणि IIT रुरकी द्वारे राबवल्या जाणाऱ्या या अभ्यासात गंगोत्री आणि केदारनाथमधील चोराबाडीसह आठ बेंचमार्क हिमनद्यांवर लक्ष केंद्रित केले आहे. पश्चिम हिमालयातील विविध ठिकाणी नवीन स्वयंचलित मॉनिटरिंग स्टेशन्स उभारण्यात आली असून, त्यांचा डेटा वेब-GIS डॅशबोर्डद्वारे NMCG च्या PRAYAG पोर्टलवर उपलब्ध करून दिला जात आहे.",
+    "points": [
+     "NIH रुरकी आणि IIT रुरकी द्वारे ८ जानेवारी २०२६ रोजी चार वर्षांचा अभ्यास सुरू झाला.",
+     "१९ ते ३१ ऑक्टोबर २०२६ दरम्यान हिमालयातील महत्त्वाच्या ठिकाणी उच्च-उंचीवरील फील्ड मोहीम राबवण्यात आली.",
+     "गंगोत्री, सतोपंथ, चोराबाडी आणि पिंडारीसह आठ बेंचमार्क हिमनद्यांची निवड करण्यात आली.",
+     "अद्ययावत मॉनिटरिंग डेटाचे NMCG च्या PRAYAG पोर्टलवरील वेब-GIS डॅशबोर्डमध्ये एकत्रीकरण."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "अप्पर गंगा बेसिनमधील हिमनद्यांच्या वितळण्याच्या प्रवाहावरील चार वर्षांचा अभ्यास कोणत्या संस्था करत आहेत?",
+      "options": [
+       "IIT दिल्ली आणि IISc बेंगळुरू",
+       "नॅशनल इन्स्टिट्यूट ऑफ हायड्रोलॉजी रुरकी आणि IIT रुरकी",
+       "WIHG डेहराडून आणि IIT कानपूर",
+       "NIH रुरकी आणि बनारस हिंदू युनिव्हर्सिटी"
+      ],
+      "explanation": "हा अभ्यास नॅशनल इन्स्टिट्यूट ऑफ हायड्रोलॉजी (NIH), रुरकी द्वारे IIT रुरकीच्या सहकार्याने केला जात आहे."
+     },
+     {
+      "question": "जागतिक हिमनदी दिनानिमित्त अप्पर गंगा बेसिनसाठी 'ग्लेशियर बुकलेट'ची पहिली आवृत्ती कोणत्या तारखेला प्रसिद्ध करण्यात आली?",
+      "options": [
+       "८ जानेवारी २०२६",
+       "२३ मार्च २०२६",
+       "१९ ऑक्टोबर २०२६",
+       "३१ ऑक्टोबर २०२६"
+      ],
+      "explanation": "ग्लेशियर बुकलेटची पहिली आवृत्ती २३ मार्च २०२६ रोजी जागतिक हिमनदी दिनानिमित्त प्रसिद्ध करण्यात आली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Mission for Clean Ganga",
+    "short": "NMCG",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Institute of Hydrology",
+    "short": "NIH",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Institute of Technology Roorkee",
+    "short": "IIT Roorkee",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ganga River",
+    "short": "Ganga",
+    "kind": "place",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "4b76d817fac2",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350270",
+  "answers": [
+   2,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "GOBARdhan Scheme Attracts Over 5000 Crore Investment for CBG Projects",
+    "one_liner": "Ministry of Petroleum and Natural Gas approved ₹993.25 crore capital assistance for 59 Compressed Biogas projects under the GOBARdhan scheme.",
+    "summary": "The Ministry of Petroleum and Natural Gas approved ₹993.25 crore in capital assistance for 59 Compressed Biogas (CBG) projects under Component III of the GOBARdhan scheme. Launched on October 1, 2026, the scheme has mobilized over ₹5,000 crore in investments across 13 states. Featuring 57 greenfield and 2 brownfield projects with 805.6 tonnes/day total capacity, the initiative will generate around 32,000 jobs and reduce CO2 emissions by 80 lakh tonnes annually.",
+    "points": [
+     "Approved capital assistance of ₹993.25 crore for 59 CBG projects under GOBARdhan Component III.",
+     "Scheme launched on 1 October 2026, attracting over ₹5,000 crore total investment across 13 states.",
+     "Total CBG production capacity stands at 805.6 tonnes per day across 57 greenfield and 2 brownfield projects.",
+     "Expected to create around 32,000 jobs and cut CO2 emissions by 80 lakh tonnes annually."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "How much capital assistance has been approved in-principle for 59 CBG projects under Component III of GOBARdhan?",
+      "options": [
+       "₹500.00 crore",
+       "₹750.50 crore",
+       "₹993.25 crore",
+       "₹1,200.00 crore"
+      ],
+      "explanation": "The Government of India approved in-principle Capital Assistance of ₹993.25 crore for 59 CBG projects under Component III of GOBARdhan."
+     },
+     {
+      "question": "What is the total estimated annual CO2 emission reduction potential of the approved 59 CBG projects?",
+      "options": [
+       "50 lakh tonnes",
+       "65 lakh tonnes",
+       "80 lakh tonnes",
+       "100 lakh tonnes"
+      ],
+      "explanation": "The approved CBG projects have the potential to reduce carbon dioxide emissions by around 80 lakh tonnes annually."
+     }
+    ]
+   },
+   "bn": {
+    "title": "গোবর্ধন প্রকল্পের অধীনে সিবিজি (CBG) প্রকল্পের জন্য ৫০০০ কোটির বেশি বিনিয়োগ আকর্ষণ",
+    "one_liner": "পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস মন্ত্রক গোবর্ধন প্রকল্পের অধীনে ৫৯টি কমপ্রেসড বায়োগ্যাস প্রকল্পের জন্য ৯৯৩.২৫ কোটি টাকার মূলধন সহায়তা অনুমোদন করেছে।",
+    "summary": "পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস মন্ত্রক গোবর্ধন প্রকল্পের তৃতীয় অংশের (Component III) অধীনে ৫৯টি কমপ্রেসড বায়োগ্যাস (CBG) প্রকল্পের জন্য ৯৯৩.২৫ কোটি টাকার মূলধন সহায়তা অনুমোদন করেছে। ২০২৬ সালের ১ অক্টোবর চালু হওয়া এই স্কিমটি ১৩টি রাজ্য জুড়ে ৫,০০০ কোটি টাকারও বেশি বিনিয়োগ সংগ্রহ করেছে। এতে রয়েছে ৫৭টি গ্রিনফিল্ড এবং ২টি ব্রাউনফিল্ড প্রকল্প যার মোট ক্ষমতা দিনে ৮০৫.৬ টন। এই উদ্যোগটি প্রায় ৩২,০০০ কর্মসংস্থান সৃষ্টি করবে এবং বার্ষিক ৮০ লক্ষ টন CO2 নির্গমন কমাবে।",
+    "points": [
+     "গোবর্ধন তৃতীয় অংশের (Component III) অধীনে ৫৯টি সিবিজি (CBG) প্রকল্পের জন্য ৯৯৩.২৫ কোটি টাকার মূলধন সহায়তা অনুমোদিত হয়েছে।",
+     "স্কিমটি ২০২৬ সালের ১ অক্টোবর চালু হয়, যা ১৩টি রাজ্য জুড়ে ৫,০০০ কোটি টাকার বেশি মোট বিনিয়োগ আকর্ষণ করেছে।",
+     "৫৭টি গ্রিনফিল্ড এবং ২টি ব্রাউনফিল্ড প্রকল্প মিলিয়ে মোট সিবিজি (CBG) উৎপাদন ক্ষমতা প্রতিদিন ৮০৫.৬ টন।",
+     "এটি প্রায় ৩২,০০০ কর্মসংস্থান সৃষ্টি করবে এবং বার্ষিক ৮০ লক্ষ টন CO2 নির্গমন হ্রাস করবে বলে আশা করা হচ্ছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "গোবর্ধনের তৃতীয় অংশের (Component III) অধীনে ৫৯টি সিবিজি (CBG) প্রকল্পের জন্য কত মূলধন সহায়তা নীতিগতভাবে অনুমোদিত হয়েছে?",
+      "options": [
+       "৫০০.০০ কোটি টাকা",
+       "৭৫০.৫০ কোটি টাকা",
+       "৯৯৩.২৫ কোটি টাকা",
+       "১,২০০.০০ কোটি টাকা"
+      ],
+      "explanation": "ভারত সরকার গোবর্ধনের তৃতীয় অংশের (Component III) অধীনে ৫৯টি সিবিজি (CBG) প্রকল্পের জন্য ৯৯৩.২৫ কোটি টাকার মূলধন সহায়তা নীতিগতভাবে অনুমোদন করেছে।"
+     },
+     {
+      "question": "অনুমোদিত ৫৯টি সিবিজি (CBG) প্রকল্পের বার্ষিক মোট CO2 নির্গমন হ্রাসের আনুমানিক সম্ভাবনা কত?",
+      "options": [
+       "৫০ লক্ষ টন",
+       "৬৫ লক্ষ টন",
+       "৮০ লক্ষ টন",
+       "১০০ লক্ষ টন"
+      ],
+      "explanation": "অনুমোদিত সিবিজি (CBG) প্রকল্পগুলির বার্ষিক প্রায় ৮০ লক্ষ টন কার্বন ডাই অক্সাইড নির্গমন কমানোর সম্ভাবনা রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "GOBARdhan योजना ने CBG परियोजनाओं के लिए 5000 करोड़ रुपये से अधिक का निवेश आकर्षित किया",
+    "one_liner": "पेट्रोलियम और प्राकृतिक गैस मंत्रालय ने GOBARdhan योजना के तहत 59 कंप्रेस्ड बायोगैस (CBG) परियोजनाओं के लिए 993.25 करोड़ रुपये की पूंजी सहायता को मंजूरी दी।",
+    "summary": "पेट्रोलियम और प्राकृतिक गैस मंत्रालय ने GOBARdhan योजना के घटक III के तहत 59 कंप्रेस्ड बायोगैस (CBG) परियोजनाओं के लिए 993.25 करोड़ रुपये की पूंजी सहायता को मंजूरी दी है। 1 अक्टूबर 2026 को शुरू की गई इस योजना ने 13 राज्यों में 5,000 करोड़ रुपये से अधिक का निवेश जुटाया है। 805.6 टन/दिन की कुल क्षमता वाली 57 ग्रीनफील्ड और 2 ब्राउनफील्ड परियोजनाओं के साथ, यह पहल लगभग 32,000 नौकरियां पैदा करेगी और सालाना 80 लाख टन CO2 उत्सर्जन को कम करेगी।",
+    "points": [
+     "GOBARdhan घटक III के तहत 59 CBG परियोजनाओं के लिए 993.25 करोड़ रुपये की पूंजी सहायता स्वीकृत।",
+     "योजना 1 अक्टूबर 2026 को शुरू की गई, जिसने 13 राज्यों में 5,000 करोड़ रुपये से अधिक का कुल निवेश आकर्षित किया।",
+     "57 ग्रीनफील्ड और 2 ब्राउनफील्ड परियोजनाओं में कुल CBG उत्पादन क्षमता 805.6 टन प्रति दिन है।",
+     "लगभग 32,000 नौकरियां पैदा करने और सालाना 80 लाख टन CO2 उत्सर्जन कम करने की उम्मीद है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "GOBARdhan के घटक III के तहत 59 CBG परियोजनाओं के लिए कितनी पूंजी सहायता को सैद्धांतिक मंजूरी दी गई है?",
+      "options": [
+       "500.00 करोड़ रुपये",
+       "750.50 करोड़ रुपये",
+       "993.25 करोड़ रुपये",
+       "1,200.00 करोड़ रुपये"
+      ],
+      "explanation": "भारत सरकार ने GOBARdhan के घटक III के तहत 59 CBG परियोजनाओं के लिए 993.25 करोड़ रुपये की पूंजी सहायता को सैद्धांतिक मंजूरी दी है।"
+     },
+     {
+      "question": "स्वीकृत 59 CBG परियोजनाओं की कुल अनुमानित वार्षिक CO2 उत्सर्जन कटौती क्षमता क्या है?",
+      "options": [
+       "50 लाख टन",
+       "65 लाख टन",
+       "80 लाख टन",
+       "100 लाख टन"
+      ],
+      "explanation": "स्वीकृत CBG परियोजनाओं में सालाना लगभग 80 लाख टन कार्बन डाइऑक्साइड उत्सर्जन को कम करने की क्षमता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "GOBARdhan योजनेने CBG प्रकल्पांसाठी ५००० कोटींहून अधिक गुंतवणूक आकर्षित केली",
+    "one_liner": "पेट्रोलियम आणि नैसर्गिक वायू मंत्रालयाने GOBARdhan योजनेअंतर्गत ५९ कॉम्प्रेस्ड बायोगॅस (CBG) प्रकल्पांसाठी ९९३.२५ कोटी रुपयांच्या भांडवली सहाय्याला मंजुरी दिली.",
+    "summary": "पेट्रोलियम आणि नैसर्गिक वायू मंत्रालयाने GOBARdhan योजनेच्या घटक III अंतर्गत ५९ कॉम्प्रेस्ड बायोगॅस (CBG) प्रकल्पांसाठी ९९३.२५ कोटी रुपयांच्या भांडवली सहाय्याला मंजुरी दिली आहे. १ ऑक्टोबर २०२६ रोजी सुरू झालेल्या या योजनेने १३ राज्यांमध्ये ५,००० कोटी रुपयांहून अधिक गुंतवणूक आकर्षित केली आहे. ८०५.६ टन/दिवस एकूण क्षमतेच्या ५७ ग्रीनफिल्ड आणि २ ब्राउनफिल्ड प्रकल्पांसह, हा उपक्रम सुमारे ३२,००० रोजगार निर्माण करेल आणि दरवर्षी ८० लाख टन CO2 उत्सर्जन कमी करेल.",
+    "points": [
+     "GOBARdhan घटक III अंतर्गत ५९ CBG प्रकल्पांसाठी ९९३.२५ कोटी रुपयांच्या भांडवली सहाय्याला मंजुरी.",
+     "१ ऑक्टोबर २०२६ रोजी योजना सुरू झाली, ज्याने १३ राज्यांमध्ये ५,००० कोटी रुपयांहून अधिक गुंतवणूक आकर्षित केली.",
+     "५७ ग्रीनफिल्ड आणि २ ब्राउनफिल्ड प्रकल्पांसह एकूण CBG उत्पादन क्षमता ८०५.६ टन प्रति दिवस आहे.",
+     "सुमारे ३२,००० रोजगार निर्माण होण्याची आणि दरवर्षी ८० लाख टन CO2 उत्सर्जन कमी होण्याची अपेक्षा आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "GOBARdhan च्या घटक III अंतर्गत ५९ CBG प्रकल्पांसाठी किती भांडवली सहाय्याला तत्त्वतः मंजुरी देण्यात आली आहे?",
+      "options": [
+       "५००.०० कोटी रुपये",
+       "७५०.५० कोटी रुपये",
+       "९९३.२५ कोटी रुपये",
+       "१,२००.०० कोटी रुपये"
+      ],
+      "explanation": "भारत सरकारने GOBARdhan च्या घटक III अंतर्गत ५९ CBG प्रकल्पांसाठी ९९३.२५ कोटी रुपयांच्या भांडवली सहाय्याला तत्त्वतः मंजुरी दिली आहे."
+     },
+     {
+      "question": "मंजूर केलेल्या ५९ CBG प्रकल्पांची वार्षिक CO2 उत्सर्जन कमी करण्याची अंदाजित क्षमता किती आहे?",
+      "options": [
+       "५० लाख टन",
+       "६५ लाख टन",
+       "८० लाख टन",
+       "१०० लाख टन"
+      ],
+      "explanation": "मंजूर केलेले CBG प्रकल्प दरवर्षी सुमारे ८० लाख टन कार्बन डायऑक्साइड उत्सर्जन कमी करण्यास सक्षम आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Petroleum and Natural Gas",
+    "short": "MoPNG",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Uttar Pradesh",
+    "short": "UP",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Uttar Pradesh: Lucknow",
+    "bn": "উত্তরপ্রদেশ-এর রাজধানী: লক্ষ্ণৌ",
+    "hi": "उत्तर प्रदेश की राजधानी: लखनऊ",
+    "mr": "उत्तर प्रदेश ची राजधानी: लखनौ"
+   }
+  ]
+ },
+ {
+  "id": "4b23d08e9f79",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Railways",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350306",
+  "answers": [
+   2,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Indian Navy Receives Indigenous Diving Support Craft DSC A22",
+    "one_liner": "The Indian Navy accepted delivery of indigenously constructed Diving Support Craft DSC A22 built by Titagarh Rail Systems Limited.",
+    "summary": "The Indian Navy took delivery of 'DSC A22' (Yard 327), the second vessel under the Diving Support Craft project, at the Naval Dockyard in Visakhapatnam on December 15, 2026. Designed and constructed by Kolkata-based Titagarh Rail Systems Limited (TRSL), the catamaran-hull vessel features around 70% indigenous content. Assigned to the Eastern Naval Command, DSC A22 will support complex underwater maintenance, inspection, repair, and coastal salvage operations.",
+    "points": [
+     "DSC A22 (Yard 327) delivered to the Indian Navy on 15 December 2026 in Visakhapatnam.",
+     "Built by Titagarh Rail Systems Limited (TRSL), Kolkata with a catamaran-hull design.",
+     "Achieved approximately 70% indigenous content in main and auxiliary equipment.",
+     "Inducted into the Eastern Naval Command to support underwater maintenance and salvage operations."
+    ],
+    "static_gk": "Headquarters of the Eastern Naval Command of the Indian Navy is located in Visakhapatnam, Andhra Pradesh.",
+    "mcqs": [
+     {
+      "question": "Which company indigenously designed and constructed the Diving Support Craft 'DSC A22'?",
+      "options": [
+       "Mazagon Dock Shipbuilders Limited",
+       "Garden Reach Shipbuilders & Engineers",
+       "Titagarh Rail Systems Limited",
+       "Cochin Shipyard Limited"
+      ],
+      "explanation": "DSC A22 was indigenously designed and constructed by Titagarh Rail Systems Limited (TRSL), Kolkata."
+     },
+     {
+      "question": "What percentage of main and auxiliary equipment onboard DSC-class vessels has been sourced domestically?",
+      "options": [
+       "50%",
+       "60%",
+       "70%",
+       "85%"
+      ],
+      "explanation": "Approximately 70% of main and auxiliary equipment on DSC-class vessels has been sourced from domestic manufacturers."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারতীয় নৌসেনা দেশীয় ডাইভিং সাপোর্ট ক্রাফট ডিএসসি এ২২ (DSC A22) পেল",
+    "one_liner": "ভারতীয় নৌসেনা টাইগড় রেল সিস্টেমস লিমিটেড দ্বারা নির্মিত দেশীয়ভাবে তৈরি ডাইভিং সাপোর্ট ক্রাফট ডিএসসি এ২২ (DSC A22)-এর ডেলিভারি গ্রহণ করেছে।",
+    "summary": "ভারতীয় নৌসেনা ২০২৬ সালের ১৫ ডিসেম্বর বিশাখাপত্তনমের নেভাল ডকইয়ার্ডে ডাইভিং সাপোর্ট ক্রাফট প্রকল্পের দ্বিতীয় জাহাজ 'ডিএসসি এ২২' (DSC A22) (ইয়ার্ড ৩২৭)-এর ডেলিভারি গ্রহণ করে। কলকাতাভিত্তিক টাইগড় রেল সিস্টেমস লিমিটেড (TRSL) দ্বারা নকশা ও নির্মিত ক্যাটামারান-হুল বিশিষ্ট এই জাহাজে প্রায় ৭০% দেশীয় উপাদান রয়েছে। পূর্বাঞ্চলীয় নৌ কমান্ডের অধীনে নিযুক্ত হয়ে, ডিএসসি এ২২ (DSC A22) জটিল জলজ রক্ষণাবেক্ষণ, পরিদর্শন, মেরামত এবং উপকূলীয় উদ্ধার কার্যক্রমে সহায়তা করবে।",
+    "points": [
+     "ডিএসসি এ২২ (DSC A22) (ইয়ার্ড ৩২৭) ২০২৬ সালের ১৫ ডিসেম্বর বিশাখাপত্তনমে ভারতীয় নৌসেনার কাছে হস্তান্তর করা হয়।",
+     "এটি কলকাতাভিত্তিক টাইগড় রেল সিস্টেমস লিমিটেড (TRSL) দ্বারা ক্যাটামারান-হুল নকশায় নির্মিত।",
+     "প্রধান এবং সহায়ক সরঞ্জামে প্রায় ৭০% দেশীয় উপাদান অর্জিত হয়েছে।",
+     "জলজ রক্ষণাবেক্ষণ এবং উদ্ধার অভিযানে সহায়তা করার জন্য এটি পূর্বাঞ্চলীয় নৌ কমান্ডে অন্তর্ভুক্ত করা হয়েছে।"
+    ],
+    "static_gk": "ভারতীয় নৌসেনার পূর্বাঞ্চলীয় নৌ কমান্ডের সদর দপ্তর অন্ধ্রপ্রদেশের বিশাখাপত্তনমে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন কোম্পানি দেশীয়ভাবে ডাইভিং সাপোর্ট ক্রাফট 'ডিএসসি এ২২' (DSC A22)-এর নকশা ও নির্মাণ করেছে?",
+      "options": [
+       "মাজগাঁও ডক শিপবিল্ডার্স লিমিটেড",
+       "গার্ডেন রিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স",
+       "টাইগড় রেল সিস্টেমস লিমিটেড",
+       "কোচিন শিপইয়ার্ড লিমিটেড"
+      ],
+      "explanation": "ডিএসসি এ২২ (DSC A22) কলকাতার টাইগড় রেল সিস্টেমস লিমিটেড (TRSL) দ্বারা দেশীয়ভাবে নকশা ও নির্মিত হয়েছে।"
+     },
+     {
+      "question": "ডিএসসি (DSC)-শ্রেণির জাহাজে থাকা প্রধান এবং সহায়ক সরঞ্জামের কত শতাংশ দেশীয় উৎস থেকে সংগ্রহ করা হয়েছে?",
+      "options": [
+       "৫০%",
+       "৬০%",
+       "৭০%",
+       "৮৫%"
+      ],
+      "explanation": "ডিএসসি (DSC)-শ্রেণির জাহাজের প্রধান এবং সহায়ক সরঞ্জামের প্রায় ৭০ শতাংশ দেশীয় নির্মাতাদের কাছ থেকে সংগ্রহ করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारतीय नौसेना को स्वदेशी डाइविंग सपोर्ट क्राफ्ट DSC A22 प्राप्त हुआ",
+    "one_liner": "भारतीय नौसेना ने Titagarh Rail Systems Limited द्वारा निर्मित स्वदेशी रूप से निर्मित डाइविंग सपोर्ट क्राफ्ट DSC A22 की डिलीवरी स्वीकार की।",
+    "summary": "भारतीय नौसेना ने 15 दिसंबर 2026 को विशाखापत्तनम में नौसेना डॉकयार्ड में डाइविंग सपोर्ट क्राफ्ट परियोजना के तहत दूसरे जहाज 'DSC A22' (यार्ड 327) की डिलीवरी ली। कोलकाता स्थित Titagarh Rail Systems Limited (TRSL) द्वारा डिजाइन और निर्मित, इस कैटामरन-हल जहाज में लगभग 70% स्वदेशी सामग्री है। पूर्वी नौसेना कमान को सौंपा गया, DSC A22 जटिल पानी के नीचे रखरखाव, निरीक्षण, मरम्मत और तटीय बचाव कार्यों में सहायता करेगा।",
+    "points": [
+     "DSC A22 (यार्ड 327) 15 दिसंबर 2026 को विशाखापत्तनम में भारतीय नौसेना को सौंपा गया।",
+     "कैटामरन-हल डिजाइन के साथ Titagarh Rail Systems Limited (TRSL), कोलकाता द्वारा निर्मित।",
+     "मुख्य और सहायक उपकरणों में लगभग 70% स्वदेशी सामग्री हासिल की।",
+     "पानी के नीचे रखरखाव और बचाव कार्यों में सहायता के लिए पूर्वी नौसेना कमान में शामिल किया गया।"
+    ],
+    "static_gk": "भारतीय नौसेना की पूर्वी नौसेना कमान का मुख्यालय विशाखापत्तनम, आंध्र प्रदेश में स्थित है।",
+    "mcqs": [
+     {
+      "question": "किस कंपनी ने डाइविंग सपोर्ट क्राफ्ट 'DSC A22' को स्वदेशी रूप से डिजाइन और निर्मित किया है?",
+      "options": [
+       "मझगांव डॉक शिपबिल्डर्स लिमिटेड",
+       "गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स",
+       "Titagarh Rail Systems Limited",
+       "कोचीन शिपयार्ड लिमिटेड"
+      ],
+      "explanation": "DSC A22 को Titagarh Rail Systems Limited (TRSL), कोलकाता द्वारा स्वदेशी रूप से डिजाइन और निर्मित किया गया था।"
+     },
+     {
+      "question": "DSC-क्लास जहाजों पर मुख्य और सहायक उपकरणों का कितना प्रतिशत घरेलू स्तर पर प्राप्त किया गया है?",
+      "options": [
+       "50%",
+       "60%",
+       "70%",
+       "85%"
+      ],
+      "explanation": "DSC-क्लास जहाजों पर लगभग 70% मुख्य और सहायक उपकरण घरेलू निर्माताओं से प्राप्त किए गए हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारतीय नौदलाला स्वदेशी डायव्हिंग सपोर्ट क्राफ्ट DSC A22 प्राप्त",
+    "one_liner": "भारतीय नौदलाने टिटागड रेल सिस्टम्स लिमिटेडने बांधलेल्या स्वदेशी डायव्हिंग सपोर्ट क्राफ्ट DSC A22 चा ताबा घेतला.",
+    "summary": "भारतीय नौदलाने १५ डिसेंबर २०२६ रोजी विशाखापट्टणम येथील नौदल गोदीमध्ये डायव्हिंग सपोर्ट क्राफ्ट प्रकल्पांतर्गत दुसरे जहाज 'DSC A22' (यार्ड ३२७) स्वीकारले. कोलकातास्थित टिटागड रेल सिस्टम्स लिमिटेड (TRSL) द्वारे डिझाइन आणि निर्मित, या कॅटामरन-हल जहाजात सुमारे ७०% स्वदेशी घटक आहेत. ईस्टर्न नेव्हल कमांडला नियुक्त केलेले, DSC A22 जटिल पाण्याखालील देखभाल, तपासणी, दुरुस्ती आणि किनारपट्टीवरील बचाव कार्यांना मदत करेल.",
+    "points": [
+     "DSC A22 (यार्ड ३२७) १५ डिसेंबर २०२६ रोजी विशाखापट्टणम येथे भारतीय नौदलाकडे सुपूर्द करण्यात आले.",
+     "कोलकाता येथील टिटागड रेल सिस्टम्स लिमिटेड (TRSL) द्वारे कॅटामरन-हल डिझाइनसह बांधले गेले.",
+     "मुख्य आणि सहाय्यक उपकरणांमध्ये सुमारे ७०% स्वदेशी सामग्री साध्य केली.",
+     "पाण्याखालील देखभाल आणि बचाव कार्यांना मदत करण्यासाठी ईस्टर्न नेव्हल कमांडमध्ये समाविष्ट."
+    ],
+    "static_gk": "भारतीय नौदलाच्या ईस्टर्न नेव्हल कमांडचे मुख्यालय आंध्र प्रदेशातील विशाखापट्टणम येथे आहे.",
+    "mcqs": [
+     {
+      "question": "कोणत्या कंपनीने 'DSC A22' या डायव्हिंग सपोर्ट क्राफ्टचे स्वदेशी डिझाइन आणि निर्मिती केली आहे?",
+      "options": [
+       "माझगाव डॉक शिपबिल्डर्स लिमिटेड",
+       "गार्डन रीच शिपबिल्डर्स अँड इंजिनिअर्स",
+       "टिटागड रेल सिस्टम्स लिमिटेड",
+       "कोचीन शिपयार्ड लिमिटेड"
+      ],
+      "explanation": "DSC A22 चे स्वदेशी डिझाइन आणि निर्मिती कोलकाता येथील टिटागड रेल सिस्टम्स लिमिटेड (TRSL) द्वारे करण्यात आली आहे."
+     },
+     {
+      "question": "DSC-क्लास जहाजांवरील मुख्य आणि सहाय्यक उपकरणांपैकी किती टक्के उपकरणे देशांतर्गत स्त्रोतांकडून मिळवली आहेत?",
+      "options": [
+       "५०%",
+       "६०%",
+       "७०%",
+       "८५%"
+      ],
+      "explanation": "DSC-क्लास जहाजांवरील सुमारे ७०% मुख्य आणि सहाय्यक उपकरणे देशांतर्गत उत्पादकांकडून मिळवली आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Navy",
+    "short": "IN",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Titagarh Rail Systems Limited",
+    "short": "TRSL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Eastern Naval Command",
+    "short": "ENC",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Visakhapatnam",
+    "short": "Visakhapatnam",
+    "kind": "place",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Navy: New Delhi",
+    "bn": "ভারতীয় নৌবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय नौसेना का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय नौदल चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Navy was established in 1612",
+    "bn": "ভারতীয় নৌবাহিনী প্রতিষ্ঠিত হয় 1612 সালে",
+    "hi": "भारतीय नौसेना की स्थापना: 1612",
+    "mr": "भारतीय नौदल ची स्थापना: 1612"
+   },
+   {
+    "en": "Headquarters of Eastern Naval Command: Visakhapatnam",
+    "bn": "পূর্ব নৌসেনা কমান্ড-এর সদর দপ্তর: বিশাখাপত্তনম",
+    "mr": "पूर्व नौदल कमान चे मुख्यालय: विशाखापट्टणम"
+   }
+  ]
+ },
+ {
+  "id": "c0e19dd71abd",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "west_bengal",
+  "category": "national",
+  "tags": [
+   "State PSC"
+  ],
+  "source_name": "PIB Kolkata",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350299",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "AIIMS Kalyani achieves milestone with 960 operational hospital beds",
+    "one_liner": "AIIMS Kalyani has fully operationalised its 960 sanctioned hospital beds, enhancing tertiary-care capacity in Eastern India.",
+    "summary": "AIIMS Kalyani has reached a significant milestone by operationalising all 960 sanctioned hospital beds. This achievement follows the inauguration of a 30-bed medical oncology and haematology ward. Since starting OPD services in 2021, the institute has expanded to 42 departments. It now provides comprehensive super-specialty care, including cardiology, neurology, and trauma services, while also implementing the Ayushman Bharat PM-JAY scheme to provide accessible healthcare to the people of West Bengal and neighbouring regions.",
+    "points": [
+     "AIIMS Kalyani operationalised all 960 sanctioned hospital beds.",
+     "A new 30-bed medical oncology and haematology ward was opened.",
+     "The institute has 42 departments offering specialty and super-specialty services.",
+     "Ayushman Bharat PM-JAY services commenced in August 2026."
+    ],
+    "static_gk": "AIIMS Kalyani is located in the Nadia district of West Bengal.",
+    "mcqs": [
+     {
+      "question": "How many total hospital beds are now operational at AIIMS Kalyani?",
+      "options": [
+       "480",
+       "720",
+       "960",
+       "1000"
+      ],
+      "explanation": "The release confirms the operationalisation of all 960 sanctioned hospital beds."
+     },
+     {
+      "question": "Which new specialized ward was recently opened at AIIMS Kalyani?",
+      "options": [
+       "Cardiology and Neurology",
+       "Medical Oncology and Haematology",
+       "Trauma and Emergency",
+       "Paediatric Surgery"
+      ],
+      "explanation": "The opening of the 30-bed medical oncology and haematology ward marked the milestone."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এইমস (AIIMS) কল্যাণী ৯৬০টি কার্যকরী হাসপাতালের শয্যা নিয়ে মাইলফলক অর্জন করেছে",
+    "one_liner": "এইমস (AIIMS) কল্যাণী তাদের ৯৬০টি অনুমোদিত হাসপাতালের শয্যা পুরোপুরি কার্যকর করেছে, যা পূর্ব ভারতে টারশিয়ারি-কেয়ার বা উন্নত চিকিৎসা পরিষেবার সক্ষমতা বৃদ্ধি করেছে।",
+    "summary": "এইমস (AIIMS) কল্যাণী তাদের ৯৬০টি অনুমোদিত হাসপাতালের শয্যা কার্যকর করার মাধ্যমে একটি গুরুত্বপূর্ণ মাইলফলক অর্জন করেছে। ৩০ শয্যাবিশিষ্ট মেডিকেল অনকোলজি এবং হেমাটোলজি ওয়ার্ড উদ্বোধনের পর এই সাফল্য এসেছে। ২০২১ সালে ওপিডি (OPD) পরিষেবা শুরু করার পর থেকে, প্রতিষ্ঠানটি ৪২টি বিভাগে সম্প্রসারিত হয়েছে। এটি এখন কার্ডিওলজি, নিউরোলজি এবং ট্রমা পরিষেবা সহ ব্যাপক সুপার-স্পেশালিটি চিকিৎসা প্রদান করে এবং পশ্চিমবঙ্গ ও পার্শ্ববর্তী অঞ্চলের মানুষের কাছে স্বাস্থ্যসেবা পৌঁছে দেওয়ার জন্য আয়ুষ্মান ভারত প্রধানমন্ত্রী জন আরোগ্য যোজনা (Ayushman Bharat PM-JAY) বাস্তবায়ন করছে।",
+    "points": [
+     "এইমস (AIIMS) কল্যাণী তাদের ৯৬০টি অনুমোদিত হাসপাতালের শয্যা কার্যকর করেছে।",
+     "একটি নতুন ৩০ শয্যাবিশিষ্ট মেডিকেল অনকোলজি এবং হেমাটোলজি ওয়ার্ড খোলা হয়েছে।",
+     "প্রতিষ্ঠানটিতে ৪২টি বিভাগ রয়েছে যা স্পেশালিটি এবং সুপার-স্পেশালিটি পরিষেবা প্রদান করে।",
+     "আগস্ট ২০২৬ সালে আয়ুষ্মান ভারত পিএম-জেএওয়াই (PM-JAY) পরিষেবা শুরু হয়েছে।"
+    ],
+    "static_gk": "এইমস (AIIMS) কল্যাণী পশ্চিমবঙ্গের নদীয়া জেলায় অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "এইমস (AIIMS) কল্যাণীতে বর্তমানে মোট কতগুলি হাসপাতালের শয্যা কার্যকর আছে?",
+      "options": [
+       "৪৮০",
+       "৭২০",
+       "৯৬০",
+       "১০০০"
+      ],
+      "explanation": "প্রতিবেদনটি ৯৬০টি অনুমোদিত হাসপাতালের শয্যা কার্যকর করার বিষয়টি নিশ্চিত করেছে।"
+     },
+     {
+      "question": "এইমস (AIIMS) কল্যাণীতে সম্প্রতি কোন নতুন বিশেষায়িত ওয়ার্ড খোলা হয়েছে?",
+      "options": [
+       "কার্ডিওলজি এবং নিউরোলজি",
+       "মেডিকেল অনকোলজি এবং হেমাটোলজি",
+       "ট্রমা এবং ইমার্জেন্সি",
+       "পেডিয়াট্রিক সার্জারি"
+      ],
+      "explanation": "৩০ শয্যাবিশিষ্ট মেডিকেল অনকোলজি এবং হেমাটোলজি ওয়ার্ড খোলার মাধ্যমেই এই মাইলফলক অর্জিত হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "AIIMS कल्याणी ने 960 क्रियाशील अस्पताल बिस्तरों के साथ मील का पत्थर हासिल किया",
+    "one_liner": "AIIMS कल्याणी ने अपने 960 स्वीकृत अस्पताल बिस्तरों को पूरी तरह से क्रियाशील कर दिया है, जिससे पूर्वी भारत में तृतीयक-देखभाल क्षमता में वृद्धि हुई है।",
+    "summary": "AIIMS कल्याणी ने अपने सभी 960 स्वीकृत अस्पताल बिस्तरों को क्रियाशील करके एक महत्वपूर्ण मील का पत्थर हासिल किया है। यह उपलब्धि 30-बिस्तरों वाले मेडिकल ऑन्कोलॉजी और हेमेटोलॉजी वार्ड के उद्घाटन के बाद मिली है। 2021 में OPD सेवाओं की शुरुआत के बाद से, संस्थान 42 विभागों तक विस्तारित हो गया है। अब यह कार्डियोलॉजी, न्यूरोलॉजी और ट्रॉमा सेवाओं सहित व्यापक सुपर-स्पेशियलिटी देखभाल प्रदान करता है, साथ ही पश्चिम बंगाल और पड़ोसी क्षेत्रों के लोगों को सुलभ स्वास्थ्य सेवा प्रदान करने के लिए आयुष्मान भारत PM-JAY योजना को भी लागू कर रहा है।",
+    "points": [
+     "AIIMS कल्याणी ने सभी 960 स्वीकृत अस्पताल बिस्तरों को क्रियाशील किया।",
+     "एक नया 30-बिस्तरों वाला मेडिकल ऑन्कोलॉजी और हेमेटोलॉजी वार्ड खोला गया।",
+     "संस्थान में 42 विभाग हैं जो स्पेशियलिटी और सुपर-स्पेशियलिटी सेवाएं प्रदान करते हैं।",
+     "आयुष्मान भारत PM-JAY सेवाएं अगस्त 2026 में शुरू हुईं।"
+    ],
+    "static_gk": "AIIMS कल्याणी पश्चिम बंगाल के नदिया जिले में स्थित है।",
+    "mcqs": [
+     {
+      "question": "AIIMS कल्याणी में अब कुल कितने अस्पताल बिस्तर क्रियाशील हैं?",
+      "options": [
+       "480",
+       "720",
+       "960",
+       "1000"
+      ],
+      "explanation": "विज्ञप्ति सभी 960 स्वीकृत अस्पताल बिस्तरों के क्रियाशील होने की पुष्टि करती है।"
+     },
+     {
+      "question": "AIIMS कल्याणी में हाल ही में कौन सा नया विशेष वार्ड खोला गया है?",
+      "options": [
+       "कार्डियोलॉजी और न्यूरोलॉजी",
+       "मेडिकल ऑन्कोलॉजी और हेमेटोलॉजी",
+       "ट्रॉमा और इमरजेंसी",
+       "बाल चिकित्सा सर्जरी"
+      ],
+      "explanation": "30-बिस्तरों वाले मेडिकल ऑन्कोलॉजी और हेमेटोलॉजी वार्ड के उद्घाटन ने इस मील के पत्थर को चिह्नित किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एम्स कल्याणी (AIIMS Kalyani) ने ९६० कार्यरत रुग्णालय खाटांसह गाठला महत्त्वाचा टप्पा",
+    "one_liner": "एम्स कल्याणीने (AIIMS Kalyani) पूर्व भारतातील तृतीयक-केंद्राची (tertiary-care) क्षमता वाढवत आपल्या सर्व ९६० मंजूर रुग्णालय खाटा पूर्णपणे कार्यरत केल्या आहेत.",
+    "summary": "एम्स कल्याणीने (AIIMS Kalyani) सर्व ९६० मंजूर रुग्णालय खाटा कार्यरत करून एका महत्त्वाच्या टप्प्याला गाठले आहे. ३० खाटांच्या वैद्यकीय ऑन्कोलॉजी आणि हेमॅटोलॉजी वॉर्डच्या उद्घाटनानंतर ही उपलब्धी मिळाली आहे. २०२१ मध्ये ओपीडी (OPD) सेवा सुरू झाल्यापासून, संस्थेचा विस्तार ४२ विभागांपर्यंत झाला आहे. आता ती कार्डिओलॉजी, न्यूरोलॉजी आणि ट्रमा सेवांसह सर्वसमावेशक सुपर-स्पेशालिटी काळजी प्रदान करते, तसेच पश्चिम बंगाल आणि शेजारील प्रदेशातील लोकांना सुलभ आरोग्यसेवा देण्यासाठी आयुष्मान भारत पीएम-जेवाय (Ayushman Bharat PM-JAY) योजना लागू करत आहे.",
+    "points": [
+     "एम्स कल्याणीने (AIIMS Kalyani) सर्व ९६० मंजूर रुग्णालय खाटा कार्यरत केल्या.",
+     "एक नवीन ३० खाटांचा वैद्यकीय ऑन्कोलॉजी आणि हेमॅटोलॉजी वॉर्ड सुरू करण्यात आला.",
+     "संस्थेत स्पेशालिटी आणि सुपर-स्पेशालिटी सेवा देणारे ४२ विभाग आहेत.",
+     "ऑगस्ट २०२६ मध्ये आयुष्मान भारत पीएम-जेवाय (Ayushman Bharat PM-JAY) सेवा सुरू झाल्या."
+    ],
+    "static_gk": "एम्स कल्याणी (AIIMS Kalyani) पश्चिम बंगालच्या नादिया जिल्ह्यात स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "एम्स कल्याणी (AIIMS Kalyani) येथे आता एकूण किती रुग्णालय खाटा कार्यरत आहेत?",
+      "options": [
+       "४८०",
+       "७२०",
+       "९६०",
+       "१०००"
+      ],
+      "explanation": "या प्रसिद्धीपत्रकाद्वारे सर्व ९६० मंजूर रुग्णालय खाटा कार्यरत झाल्याची पुष्टी मिळते."
+     },
+     {
+      "question": "एम्स कल्याणी (AIIMS Kalyani) येथे अलीकडेच कोणता नवीन विशेष वॉर्ड सुरू करण्यात आला?",
+      "options": [
+       "कार्डिओलॉजी आणि न्यूरोलॉजी",
+       "मेडिकल ऑन्कोलॉजी आणि हेमॅटोलॉजी",
+       "ट्रमा आणि आपत्कालीन",
+       "बालरोग शल्यचिकित्सा"
+      ],
+      "explanation": "३० खाटांच्या मेडिकल ऑन्कोलॉजी आणि हेमॅटोलॉजी वॉर्डच्या उद्घाटनाने हा टप्पा गाठला गेला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "All India Institute of Medical Sciences Kalyani",
+    "short": "AIIMS Kalyani",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "West Bengal",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of All India Institute of Medical Sciences, Kalyani: Kalyani",
+    "bn": "অখিল ভারতীয় আয়ুর্বিজ্ঞান সংস্থান, কল্যাণী-এর সদর দপ্তর: কল্যাণী",
+    "hi": "अखिल भारतीय आयुर्विज्ञान संस्थान, कल्याणी का मुख्यालय: कल्याणी, पश्चिम बंगाल",
+    "mr": "अखिल भारतीय आयुर्विज्ञान संस्थान चे मुख्यालय: कल्याणी"
+   },
+   {
+    "en": "All India Institute of Medical Sciences, Kalyani was established in 2019",
+    "bn": "অখিল ভারতীয় আয়ুর্বিজ্ঞান সংস্থান, কল্যাণী প্রতিষ্ঠিত হয় 2019 সালে",
+    "hi": "अखिल भारतीय आयुर्विज्ञान संस्थान, कल्याणी की स्थापना: 2019",
+    "mr": "अखिल भारतीय आयुर्विज्ञान संस्थान ची स्थापना: 2019"
+   },
+   {
+    "en": "Capital of West Bengal: Kolkata",
+    "bn": "পশ্চিমবঙ্গ-এর রাজধানী: কলকাতা",
+    "hi": "पश्चिम बंगाल की राजधानी: कोलकाता",
+    "mr": "पश्चिम बंगाल ची राजधानी: कोलकाता"
+   }
+  ]
+ },
+ {
+  "id": "b452f94153ff",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "bihar",
+  "category": "economy",
+  "tags": [
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Patna",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350293",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "OMCs launch affordable 10 kg composite LPG cylinders for domestic use",
+    "one_liner": "Public Sector OMCs have introduced 10 kg composite LPG cylinders with a security deposit model, offering 35% savings compared to FTL.",
+    "summary": "Public Sector Oil Marketing Companies (IOCL, HPCL, and BPCL) have introduced a security deposit-based model for 10 kg lightweight composite LPG cylinders. Consumers can enrol by paying a one-time security deposit of Rs 3,000. This initiative offers significant cost savings of approximately 35% per refill compared to the Free Trade LPG (FTL) variant. The cylinders feature advanced composite technology, including rust resistance and a translucent body for monitoring gas levels.",
+    "points": [
+     "One-time security deposit for the new connection is Rs 3,000.",
+     "The 10 kg composite cylinder refill is priced at Rs 1,096.50 in Delhi.",
+     "The initiative offers around 35% savings compared to FTL refills.",
+     "Mandatory requirements include Aadhaar seeding and biometric e-KYC."
+    ],
+    "static_gk": "LPG is primarily a mixture of propane and butane.",
+    "mcqs": [
+     {
+      "question": "What is the one-time security deposit for the new 10 kg composite LPG cylinder connection?",
+      "options": [
+       "Rs 1,000",
+       "Rs 2,000",
+       "Rs 3,000",
+       "Rs 5,000"
+      ],
+      "explanation": "The release states a one-time security deposit of Rs 3,000 per cylinder."
+     },
+     {
+      "question": "Which of the following is a feature of the new composite LPG cylinders?",
+      "options": [
+       "Heavy iron construction",
+       "Translucent body for visibility",
+       "Requires no security deposit",
+       "Only available for commercial use"
+      ],
+      "explanation": "The composite cylinders are described as having a translucent body for LPG level visibility."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ওএমসি (OMC) গার্হস্থ্য ব্যবহারের জন্য সাশ্রয়ী ১০ কেজি কম্পোজিট এলপিজি (LPG) সিলিন্ডার চালু করেছে",
+    "one_liner": "পাবলিক সেক্টর ওএমসি (OMC) ১০ কেজি কম্পোজিট এলপিজি (LPG) সিলিন্ডার চালু করেছে, যা সিকিউরিটি ডিপোজিট মডেলের মাধ্যমে এফটিএল (FTL)-এর তুলনায় ৩৫% সাশ্রয় প্রদান করে।",
+    "summary": "পাবলিক সেক্টর অয়েল মার্কেটিং কোম্পানিগুলি (IOCL, HPCL এবং BPCL) ১০ কেজি ওজনের হালকা কম্পোজিট এলপিজি (LPG) সিলিন্ডারের জন্য একটি সিকিউরিটি ডিপোজিট-ভিত্তিক মডেল চালু করেছে। গ্রাহকরা ৩,০০০ টাকা এককালীন সিকিউরিটি ডিপোজিট জমা দিয়ে এর সদস্য হতে পারবেন। এই উদ্যোগটি ফ্রি ট্রেড এলপিজি (FTL) ভেরিয়েন্টের তুলনায় প্রতি রিফিলে প্রায় ৩৫% খরচ সাশ্রয় করে। সিলিন্ডারগুলিতে উন্নত কম্পোজিট প্রযুক্তি ব্যবহার করা হয়েছে, যার মধ্যে মরিচা প্রতিরোধ ক্ষমতা এবং গ্যাসের মাত্রা দেখার জন্য স্বচ্ছ বডি রয়েছে।",
+    "points": [
+     "নতুন সংযোগের জন্য এককালীন সিকিউরিটি ডিপোজিট হলো ৩,০০০ টাকা।",
+     "দিল্লিতে ১০ কেজি কম্পোজিট সিলিন্ডারের রিফিল মূল্য ১,০৯৬.৫০ টাকা।",
+     "এই উদ্যোগটি এফটিএল (FTL) রিফিলের তুলনায় প্রায় ৩৫% সাশ্রয় প্রদান করে।",
+     "আবশ্যিক প্রয়োজনীয়তার মধ্যে রয়েছে আধার লিঙ্কিং এবং বায়োমেট্রিক ই-কেওয়াইসি (e-KYC)।"
+    ],
+    "static_gk": "এলপিজি (LPG) মূলত প্রোপেন এবং বিউটেনের মিশ্রণ।",
+    "mcqs": [
+     {
+      "question": "নতুন ১০ কেজি কম্পোজিট এলপিজি (LPG) সিলিন্ডার সংযোগের জন্য এককালীন সিকিউরিটি ডিপোজিট কত?",
+      "options": [
+       "১,০০০ টাকা",
+       "২,০০০ টাকা",
+       "৩,০০০ টাকা",
+       "৫,০০০ টাকা"
+      ],
+      "explanation": "প্রতিবেদনটিতে প্রতি সিলিন্ডার ৩,০০০ টাকা এককালীন সিকিউরিটি ডিপোজিটের কথা বলা হয়েছে।"
+     },
+     {
+      "question": "নিচের কোনটি নতুন কম্পোজিট এলপিজি (LPG) সিলিন্ডারের একটি বৈশিষ্ট্য?",
+      "options": [
+       "ভারী লোহার কাঠামো",
+       "গ্যাসের মাত্রা দেখার জন্য স্বচ্ছ বডি",
+       "কোনো সিকিউরিটি ডিপোজিটের প্রয়োজন নেই",
+       "শুধুমাত্র বাণিজ্যিক ব্যবহারের জন্য উপলব্ধ"
+      ],
+      "explanation": "কম্পোজিট সিলিন্ডারগুলিতে এলপিজি (LPG)-এর মাত্রা দেখার জন্য স্বচ্ছ বডি রয়েছে বলে বর্ণনা করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "OMCs ने घरेलू उपयोग के लिए किफायती 10 किग्रा कंपोजिट LPG सिलेंडर लॉन्च किए",
+    "one_liner": "सार्वजनिक क्षेत्र की OMCs ने 10 किग्रा कंपोजिट LPG सिलेंडर के लिए सुरक्षा जमा मॉडल पेश किया है, जो FTL की तुलना में 35% बचत प्रदान करता है।",
+    "summary": "सार्वजनिक क्षेत्र की तेल विपणन कंपनियों (IOCL, HPCL, और BPCL) ने 10 किग्रा हल्के कंपोजिट LPG सिलेंडरों के लिए सुरक्षा जमा-आधारित मॉडल पेश किया है। उपभोक्ता 3,000 रुपये की एकमुश्त सुरक्षा जमा राशि का भुगतान करके नामांकन कर सकते हैं। यह पहल फ्री ट्रेड LPG (FTL) संस्करण की तुलना में प्रति रिफिल लगभग 35% की महत्वपूर्ण लागत बचत प्रदान करती है। सिलेंडरों में उन्नत कंपोजिट तकनीक है, जिसमें जंग प्रतिरोध और गैस स्तर की निगरानी के लिए पारभासी बॉडी शामिल है।",
+    "points": [
+     "नए कनेक्शन के लिए एकमुश्त सुरक्षा जमा राशि 3,000 रुपये है।",
+     "10 किग्रा कंपोजिट सिलेंडर रिफिल की कीमत दिल्ली में 1,096.50 रुपये है।",
+     "यह पहल FTL रिफिल की तुलना में लगभग 35% बचत प्रदान करती है।",
+     "अनिवार्य आवश्यकताओं में आधार सीडिंग और बायोमेट्रिक e-KYC शामिल हैं।"
+    ],
+    "static_gk": "LPG मुख्य रूप से प्रोपेन और ब्यूटेन का मिश्रण है।",
+    "mcqs": [
+     {
+      "question": "नए 10 किग्रा कंपोजिट LPG सिलेंडर कनेक्शन के लिए एकमुश्त सुरक्षा जमा राशि क्या है?",
+      "options": [
+       "1,000 रुपये",
+       "2,000 रुपये",
+       "3,000 रुपये",
+       "5,000 रुपये"
+      ],
+      "explanation": "विज्ञप्ति में प्रति सिलेंडर 3,000 रुपये की एकमुश्त सुरक्षा जमा राशि का उल्लेख है।"
+     },
+     {
+      "question": "निम्नलिखित में से कौन सी नई कंपोजिट LPG सिलेंडरों की विशेषता है?",
+      "options": [
+       "भारी लोहे का निर्माण",
+       "दृश्यता के लिए पारभासी बॉडी",
+       "कोई सुरक्षा जमा की आवश्यकता नहीं",
+       "केवल व्यावसायिक उपयोग के लिए उपलब्ध"
+      ],
+      "explanation": "कंपोजिट सिलेंडरों को LPG स्तर की दृश्यता के लिए पारभासी बॉडी वाला बताया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "तेल विपणन कंपन्यांमार्फत (OMCs) घरगुती वापरासाठी परवडणाऱ्या १० किलोच्या कंपोझिट एलपीजी (LPG) सिलिंडरचे लाँचिंग",
+    "one_liner": "सार्वजनिक क्षेत्रातील तेल विपणन कंपन्यांनी (OMCs) एफटीएलच्या (FTL) तुलनेत ३५% बचत देणाऱ्या, सुरक्षा ठेव मॉडेलसह १० किलोचे कंपोझिट एलपीजी (LPG) सिलिंडर सादर केले आहेत.",
+    "summary": "सार्वजनिक क्षेत्रातील तेल विपणन कंपन्यांनी (IOCL, HPCL, आणि BPCL) १० किलोच्या हलक्या वजनाच्या कंपोझिट एलपीजी (LPG) सिलिंडरसाठी सुरक्षा ठेव-आधारित मॉडेल सादर केले आहे. ग्राहक ३,००० रुपयांची एकरकमी सुरक्षा ठेव भरून नोंदणी करू शकतात. फ्री ट्रेड एलपीजी (FTL) प्रकाराच्या तुलनेत हा उपक्रम प्रति रिफिल साधारणपणे ३५% ची महत्त्वपूर्ण खर्च बचत देतो. सिलिंडर्समध्ये गंजरोधकता आणि गॅस लेव्हल मॉनिटरिंगसाठी पारदर्शक शरीरासह प्रगत कंपोझिट तंत्रज्ञान समाविष्ट आहे.",
+    "points": [
+     "नवीन जोडणीसाठी एकरकमी सुरक्षा ठेव ३,००० रुपये आहे.",
+     "दिल्लीत १० किलोच्या कंपोझिट सिलिंडर रिफिलची किंमत १,०९६.५० रुपये आहे.",
+     "हा उपक्रम एफटीएल (FTL) रिफिल्सच्या तुलनेत सुमारे ३५% बचत देतो.",
+     "अनिवार्य आवश्यकतांमध्ये आधार सीडिंग आणि बायोमेट्रिक ई-केवायसी (e-KYC) यांचा समावेश होतो."
+    ],
+    "static_gk": "एलपीजी (LPG) प्रामुख्याने प्रोपेन आणि ब्युटेनचे मिश्रण आहे.",
+    "mcqs": [
+     {
+      "question": "नवीन १० किलोच्या कंपोझिट एलपीजी (LPG) सिलिंडर जोडणीसाठी एकरकमी सुरक्षा ठेव किती आहे?",
+      "options": [
+       "१,००० रुपये",
+       "२,००० रुपये",
+       "३,००० रुपये",
+       "५,००० रुपये"
+      ],
+      "explanation": "या प्रकाशनात प्रति सिलिंडर ३,००० रुपयांची एकरकमी सुरक्षा ठेव असल्याचे नमूद केले आहे."
+     },
+     {
+      "question": "खालीलपैकी कोणते नवीन कंपोझिट एलपीजी (LPG) सिलिंडरचे वैशिष्ट्य आहे?",
+      "options": [
+       "जड लोखंडी बांधकाम",
+       "दृश्यमानतेसाठी पारदर्शक शरीर",
+       "सुरक्षा ठेवीची आवश्यकता नाही",
+       "फक्त व्यावसायिक वापरासाठी उपलब्ध"
+      ],
+      "explanation": "कंपोझिट सिलिंडर्समध्ये एलपीजी (LPG) पातळीच्या दृश्यमानतेसाठी पारदर्शक शरीर असल्याचे वर्णन केले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Oil Corporation Limited",
+    "short": "IOCL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Hindustan Petroleum Corporation Limited",
+    "short": "HPCL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Bharat Petroleum Corporation Limited",
+    "short": "BPCL",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Oil Corporation: New Delhi",
+    "bn": "ইন্ডিয়ান অয়েল কর্পোরেশন-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड का मुख्यालय: नई दिल्ली",
+    "mr": "इंडियन ऑइल कॉर्पोरेशन चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Oil Corporation was established in 1959",
+    "bn": "ইন্ডিয়ান অয়েল কর্পোরেশন প্রতিষ্ঠিত হয় 1959 সালে",
+    "hi": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड की स्थापना: 1959",
+    "mr": "इंडियन ऑइल कॉर्पोरेशन ची स्थापना: 1959"
+   },
+   {
+    "en": "Headquarters of Hindustan Petroleum: Mumbai",
+    "bn": "হিন্দুস্তান পেট্রোলিয়াম-এর সদর দপ্তর: মুম্বই",
+    "hi": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड का मुख्यालय: मुम्बई",
+    "mr": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Hindustan Petroleum was established in 1974",
+    "bn": "হিন্দুস্তান পেট্রোলিয়াম প্রতিষ্ঠিত হয় 1974 সালে",
+    "hi": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड की स्थापना: 1974",
+    "mr": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड ची स्थापना: 1974"
+   },
+   {
+    "en": "Headquarters of Bharat Petroleum: Mumbai",
+    "hi": "भारत पेट्रोलियम कॉर्पोरेशन लिमिटेड का मुख्यालय: मुम्बई",
+    "mr": "भारत पेट्रोलियम चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Bharat Petroleum was established in 1903",
+    "hi": "भारत पेट्रोलियम कॉर्पोरेशन लिमिटेड की स्थापना: 1903",
+    "mr": "भारत पेट्रोलियम ची स्थापना: 1903"
+   }
+  ]
+ },
+ {
+  "id": "e051a1f88611",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350327",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "India presents 'Farm to Pharma' vision at WHO-IRCH workshop in Jaipur",
+    "one_liner": "India proposed an eight-point roadmap for herbal medicine quality at the 17th WHO-IRCH meeting in Jaipur.",
+    "summary": "At the 17th WHO-IRCH meeting in Jaipur, India presented a 'Farm to Pharma, Farmer to Globe' vision to enhance herbal medicine quality. The Union Ayush Minister proposed an eight-point roadmap, including Ayush Herb Corridors, Digital Mandi, and quality-linked farmer incentives. The plan focuses on integrating the value chain from cultivation to international markets, ensuring traceability through QR codes and blockchain, and strengthening Farmer Producer Organisations (FPOs) via five-year buy-back agreements to boost the global acceptance of traditional medicine.",
+    "points": [
+     "The 17th WHO-IRCH meeting was held in Jaipur, Rajasthan.",
+     "India proposed Ayush Herb Corridors and Digital Ayush Mandi.",
+     "The Ministry of Ayush has signed MoUs with 28 countries.",
+     "The roadmap includes QR code-based traceability and blockchain platforms."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Where was the 17th WHO-IRCH annual meeting and international workshop held?",
+      "options": [
+       "New Delhi",
+       "Jaipur",
+       "Mumbai",
+       "Bengaluru"
+      ],
+      "explanation": "The event took place in Jaipur, Rajasthan."
+     },
+     {
+      "question": "What is the core vision presented by India for herbal medicine quality?",
+      "options": [
+       "Lab to Land",
+       "Farm to Pharma, Farmer to Globe",
+       "Digital India, Healthy India",
+       "Global Standards for Traditional Medicine"
+      ],
+      "explanation": "India presented the 'Farm to Pharma, Farmer to Globe' vision."
+     }
+    ]
+   },
+   "bn": {
+    "title": "জয়পুরে ডব্লিউএইচও-আইআরসিএইচ (WHO-IRCH) কর্মশালায় ভারত 'ফার্ম টু ফার্মা' ভিশন উপস্থাপন করেছে",
+    "one_liner": "জয়পুরে ১৭তম ডব্লিউএইচও-আইআরসিএইচ (WHO-IRCH) বৈঠকে ভারত ভেষজ ওষুধের গুণমান নিশ্চিত করার জন্য আট দফা রোডম্যাপ প্রস্তাব করেছে।",
+    "summary": "জয়পুরে ১৭তম ডব্লিউএইচও-আইআরসিএইচ (WHO-IRCH) বৈঠকে, ভারত ভেষজ ওষুধের গুণমান বাড়ানোর জন্য 'ফার্ম টু ফার্মা, ফার্মার টু গ্লোব' (Farm to Pharma, Farmer to Globe) ভিশন উপস্থাপন করেছে। কেন্দ্রীয় আয়ুষ মন্ত্রী আট দফা রোডম্যাপ প্রস্তাব করেছেন, যার মধ্যে রয়েছে আয়ুষ হার্ব করিডোর, ডিজিটাল মান্ডি এবং গুণমান-ভিত্তিক কৃষক প্রণোদনা। এই পরিকল্পনাটি চাষাবাদ থেকে আন্তর্জাতিক বাজার পর্যন্ত ভ্যালু চেইনকে একীভূত করার উপর আলোকপাত করে, কিউআর (QR) কোড এবং ব্লকচেইনের মাধ্যমে স্বচ্ছতা নিশ্চিত করে এবং ঐতিহ্যবাহী ওষুধের বিশ্বব্যাপী গ্রহণযোগ্যতা বাড়ানোর জন্য পাঁচ বছরের বাই-ব্যাক চুক্তির মাধ্যমে ফার্মার প্রডিউসার অর্গানাইজেশন (FPO)-কে শক্তিশালী করার উপর জোর দেয়।",
+    "points": [
+     "১৭তম ডব্লিউএইচও-আইআরসিএইচ (WHO-IRCH) বৈঠক রাজস্থানের জয়পুরে অনুষ্ঠিত হয়েছিল।",
+     "ভারত আয়ুষ হার্ব করিডোর এবং ডিজিটাল আয়ুষ মান্ডির প্রস্তাব দিয়েছে।",
+     "আয়ুষ মন্ত্রক ২৮টি দেশের সাথে সমঝোতা স্মারক (MoU) স্বাক্ষর করেছে।",
+     "রোডম্যাপে কিউআর (QR) কোড-ভিত্তিক স্বচ্ছতা এবং ব্লকচেইন প্ল্যাটফর্ম অন্তর্ভুক্ত রয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "১৭তম ডব্লিউএইচও-আইআরসিএইচ (WHO-IRCH) বার্ষিক বৈঠক এবং আন্তর্জাতিক কর্মশালা কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "নয়াদিল্লি",
+       "জয়পুর",
+       "মুম্বাই",
+       "বেঙ্গালুরু"
+      ],
+      "explanation": "অনুষ্ঠানটি রাজস্থানের জয়পুরে অনুষ্ঠিত হয়েছিল।"
+     },
+     {
+      "question": "ভেষজ ওষুধের গুণমানের জন্য ভারতের উপস্থাপিত মূল ভিশন কোনটি?",
+      "options": [
+       "ল্যাব টু ল্যান্ড",
+       "ফার্ম টু ফার্মা, ফার্মার টু গ্লোব",
+       "ডিজিটাল ইন্ডিয়া, হেলদি ইন্ডিয়া",
+       "গ্লোবাল স্ট্যান্ডার্ডস ফর ট্র্যাডিশনাল মেডিসিন"
+      ],
+      "explanation": "ভারত 'ফার্ম টু ফার্মা, ফার্মার টু গ্লোব' ভিশন উপস্থাপন করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत ने जयपुर में WHO-IRCH कार्यशाला में 'फार्म टू फार्मा' विजन प्रस्तुत किया",
+    "one_liner": "भारत ने जयपुर में 17वीं WHO-IRCH बैठक में हर्बल दवा की गुणवत्ता के लिए आठ-सूत्रीय रोडमैप प्रस्तावित किया।",
+    "summary": "जयपुर में 17वीं WHO-IRCH बैठक में, भारत ने हर्बल दवा की गुणवत्ता बढ़ाने के लिए 'फार्म टू फार्मा, फार्मर टू ग्लोब' विजन प्रस्तुत किया। केंद्रीय आयुष मंत्री ने आयुष हर्ब कॉरिडोर, डिजिटल मंडी और गुणवत्ता-लिंक्ड किसान प्रोत्साहन सहित आठ-सूत्रीय रोडमैप प्रस्तावित किया। यह योजना खेती से लेकर अंतरराष्ट्रीय बाजारों तक की मूल्य श्रृंखला को एकीकृत करने, QR कोड और ब्लॉकचेन के माध्यम से ट्रैसेबिलिटी सुनिश्चित करने और पारंपरिक चिकित्सा की वैश्विक स्वीकृति को बढ़ावा देने के लिए पांच साल के बाय-बैक समझौतों के माध्यम से किसान उत्पादक संगठनों (FPOs) को मजबूत करने पर केंद्रित है।",
+    "points": [
+     "17वीं WHO-IRCH बैठक जयपुर, राजस्थान में आयोजित की गई थी।",
+     "भारत ने आयुष हर्ब कॉरिडोर और डिजिटल आयुष मंडी का प्रस्ताव रखा।",
+     "आयुष मंत्रालय ने 28 देशों के साथ MoUs पर हस्ताक्षर किए हैं।",
+     "रोडमैप में QR कोड-आधारित ट्रैसेबिलिटी और ब्लॉकचेन प्लेटफॉर्म शामिल हैं।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "17वीं WHO-IRCH वार्षिक बैठक और अंतरराष्ट्रीय कार्यशाला कहाँ आयोजित की गई थी?",
+      "options": [
+       "नई दिल्ली",
+       "जयपुर",
+       "मुंबई",
+       "बेंगलुरु"
+      ],
+      "explanation": "यह कार्यक्रम जयपुर, राजस्थान में हुआ था।"
+     },
+     {
+      "question": "हर्बल दवा की गुणवत्ता के लिए भारत द्वारा प्रस्तुत मुख्य विजन क्या है?",
+      "options": [
+       "लैब टू लैंड",
+       "फार्म टू फार्मा, फार्मर टू ग्लोब",
+       "डिजिटल इंडिया, हेल्दी इंडिया",
+       "पारंपरिक चिकित्सा के लिए वैश्विक मानक"
+      ],
+      "explanation": "भारत ने 'फार्म टू फार्मा, फार्मर टू ग्लोब' विजन प्रस्तुत किया।"
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Ayush",
+    "short": "Ayush",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "World Health Organization",
+    "short": "WHO",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "Rajasthan",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of World Health Organization: Geneva",
+    "bn": "বিশ্ব স্বাস্থ্য সংস্থা-এর সদর দপ্তর: জেনেভা",
+    "hi": "विश्व स्वास्थ्य संगठन का मुख्यालय: जिनेवा",
+    "mr": "विश्व स्वास्थ्य संस्था चे मुख्यालय: जिनिव्हा"
+   },
+   {
+    "en": "World Health Organization was established in 1948",
+    "bn": "বিশ্ব স্বাস্থ্য সংস্থা প্রতিষ্ঠিত হয় 1948 সালে",
+    "hi": "विश्व स्वास्थ्य संगठन की स्थापना: 1948",
+    "mr": "विश्व स्वास्थ्य संस्था ची स्थापना: 1948"
+   },
+   {
+    "en": "Capital of Rajasthan: Jaipur",
+    "bn": "রাজস্থান-এর রাজধানী: জয়পুর",
+    "hi": "राजस्थान की राजधानी: जयपुर",
+    "mr": "राजस्थान ची राजधानी: जयपूर"
+   }
+  ]
+ },
+ {
+  "id": "9ab3d59e6db7",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "Railways",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350324",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "BRO organises Conclave on Himalayan Engineering in New Delhi",
+    "one_liner": "The Border Roads Organisation held a 'Taming the Himalayas' conclave to discuss advanced engineering for resilient infrastructure in mountainous terrain.",
+    "summary": "The Border Roads Organisation (BRO) hosted a conclave titled 'Taming the Himalayas' in New Delhi to address engineering challenges in the Himalayan region. The event focused on resilient infrastructure, including roads, bridges, and tunnels. The Raksha Rajya Mantri launched the 'GANAK' application for managing labour payments and released a book on BRO's history. The conclave facilitated knowledge sharing between field engineers, academia, and industry to improve construction techniques and safety in challenging terrains.",
+    "points": [
+     "The conclave was themed 'Taming the Himalayas'.",
+     "The GANAK application was launched for Casual Paid Labourer (CPL) management.",
+     "The event included sessions on LiDAR, GLOF risk, and tunnel construction.",
+     "The book 'सीमा सड़क संगठन का स्वर्णिम इतिहास' was released."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the primary purpose of the newly launched 'GANAK' application by BRO?",
+      "options": [
+       "Monitoring glacial lake levels",
+       "Managing attendance and payments for Casual Paid Labourers",
+       "Mapping Himalayan road alignments",
+       "Tracking construction material supply"
+      ],
+      "explanation": "GANAK is designed to strengthen the accuracy of attendance records and facilitate timely payments to Casual Paid Labourers."
+     },
+     {
+      "question": "What was the theme of the BRO conclave held in New Delhi?",
+      "options": [
+       "Viksit Bharat Infrastructure",
+       "Taming the Himalayas",
+       "Border Connectivity Excellence",
+       "Modern Engineering for Defence"
+      ],
+      "explanation": "The conclave was themed 'Taming the Himalayas'."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বিআরও (BRO) নয়াদিল্লিতে হিমালয়ান ইঞ্জিনিয়ারিং বিষয়ক কনক্লেভ আয়োজন করেছে",
+    "one_liner": "বর্ডার রোডস অর্গানাইজেশন (BRO) পার্বত্য অঞ্চলে স্থিতিস্থাপক পরিকাঠামোর জন্য উন্নত প্রকৌশল নিয়ে আলোচনার উদ্দেশ্যে 'টেমিং দ্য হিমালয়াস' (Taming the Himalayas) কনক্লেভ আয়োজন করেছে।",
+    "summary": "বর্ডার রোডস অর্গানাইজেশন (BRO) হিমালয় অঞ্চলে প্রকৌশলগত চ্যালেঞ্জ মোকাবেলার জন্য নয়াদিল্লিতে 'টেমিং দ্য হিমালয়াস' (Taming the Himalayas) শিরোনামে একটি কনক্লেভ আয়োজন করেছে। এই ইভেন্টটি রাস্তা, সেতু এবং টানেল সহ স্থিতিস্থাপক পরিকাঠামোর উপর দৃষ্টি নিবদ্ধ করেছে। রক্ষা রাজ্য মন্ত্রী শ্রমিকের বেতন পরিচালনার জন্য 'গণক' (GANAK) অ্যাপ্লিকেশন চালু করেছেন এবং বিআরও (BRO)-এর ইতিহাস নিয়ে একটি বই প্রকাশ করেছেন। কনক্লেভটি কঠিন ভূখণ্ডে নির্মাণ কৌশল এবং নিরাপত্তা উন্নত করার জন্য ফিল্ড ইঞ্জিনিয়ার, শিক্ষাবিদ এবং শিল্পের মধ্যে জ্ঞান বিনিময়ের সুবিধা প্রদান করেছে।",
+    "points": [
+     "কনক্লেভটির বিষয়বস্তু ছিল 'টেমিং দ্য হিমালয়াস' (Taming the Himalayas)।",
+     "ক্যাজুয়াল পেইড লেবারার (CPL) ব্যবস্থাপনার জন্য 'গণক' (GANAK) অ্যাপ্লিকেশন চালু করা হয়েছে।",
+     "ইভেন্টটিতে লিডার (LiDAR), জিএলওএফ (GLOF) ঝুঁকি এবং টানেল নির্মাণের উপর সেশন অন্তর্ভুক্ত ছিল।",
+     "'সীমা সড়ক সংগঠন কা স্বর্ণিম ইতিহাস' বইটি প্রকাশিত হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "বিআরও (BRO) দ্বারা সদ্য চালু হওয়া 'গণক' (GANAK) অ্যাপ্লিকেশনের প্রাথমিক উদ্দেশ্য কী?",
+      "options": [
+       "হিমবাহ হ্রদের মাত্রা পর্যবেক্ষণ করা",
+       "ক্যাজুয়াল পেইড লেবারারদের উপস্থিতি এবং বেতন পরিচালনা করা",
+       "হিমালয়ের রাস্তার বিন্যাস ম্যাপ করা",
+       "নির্মাণ সামগ্রীর সরবরাহ ট্র্যাক করা"
+      ],
+      "explanation": "গণক (GANAK) উপস্থিতি রেকর্ডের নির্ভুলতা শক্তিশালী করতে এবং ক্যাজুয়াল পেইড লেবারারদের সময়মতো বেতন প্রদানের সুবিধার্থে ডিজাইন করা হয়েছে।"
+     },
+     {
+      "question": "নয়াদিল্লিতে অনুষ্ঠিত বিআরও (BRO) কনক্লেভের বিষয়বস্তু কী ছিল?",
+      "options": [
+       "বিকশিত ভারত পরিকাঠামো",
+       "টেমিং দ্য হিমালয়াস",
+       "বর্ডার কানেক্টিভিটি এক্সিলেন্স",
+       "মডার্ন ইঞ্জিনিয়ারিং ফর ডিফেন্স"
+      ],
+      "explanation": "কনক্লেভটির বিষয়বস্তু ছিল 'টেমিং দ্য হিমালয়াস'।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "BRO ने नई दिल्ली में हिमालयन इंजीनियरिंग पर सम्मेलन आयोजित किया",
+    "one_liner": "सीमा सड़क संगठन (BRO) ने पहाड़ी इलाकों में लचीले बुनियादी ढांचे के लिए उन्नत इंजीनियरिंग पर चर्चा करने के लिए 'टेमिंग द हिमालय' सम्मेलन आयोजित किया।",
+    "summary": "सीमा सड़क संगठन (BRO) ने हिमालयी क्षेत्र में इंजीनियरिंग चुनौतियों का समाधान करने के लिए नई दिल्ली में 'टेमिंग द हिमालय' (हिमालय को वश में करना) शीर्षक से एक सम्मेलन की मेजबानी की। यह कार्यक्रम सड़कों, पुलों और सुरंगों सहित लचीले बुनियादी ढांचे पर केंद्रित था। रक्षा राज्य मंत्री ने श्रम भुगतान के प्रबंधन के लिए 'GANAK' एप्लिकेशन लॉन्च किया और BRO के इतिहास पर एक पुस्तक जारी की। सम्मेलन ने चुनौतीपूर्ण इलाकों में निर्माण तकनीकों और सुरक्षा में सुधार के लिए फील्ड इंजीनियरों, शिक्षाविदों और उद्योग के बीच ज्ञान साझा करने की सुविधा प्रदान की।",
+    "points": [
+     "सम्मेलन का विषय 'टेमिंग द हिमालय' था।",
+     "कैजुअल पेड लेबरर (CPL) प्रबंधन के लिए GANAK एप्लिकेशन लॉन्च किया गया।",
+     "कार्यक्रम में LiDAR, GLOF जोखिम और सुरंग निर्माण पर सत्र शामिल थे।",
+     "'सीमा सड़क संगठन का स्वर्णिम इतिहास' पुस्तक जारी की गई।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "BRO द्वारा हाल ही में लॉन्च किए गए 'GANAK' एप्लिकेशन का प्राथमिक उद्देश्य क्या है?",
+      "options": [
+       "हिमनद झील के स्तर की निगरानी करना",
+       "कैजुअल पेड लेबरर्स के लिए उपस्थिति और भुगतान का प्रबंधन करना",
+       "हिमालयी सड़क संरेखण को मैप करना",
+       "निर्माण सामग्री की आपूर्ति को ट्रैक करना"
+      ],
+      "explanation": "GANAK को उपस्थिति रिकॉर्ड की सटीकता को मजबूत करने और कैजुअल पेड लेबरर्स को समय पर भुगतान की सुविधा के लिए डिज़ाइन किया गया है।"
+     },
+     {
+      "question": "नई दिल्ली में आयोजित BRO सम्मेलन का विषय क्या था?",
+      "options": [
+       "विकसित भारत इंफ्रास्ट्रक्चर",
+       "टेमिंग द हिमालय",
+       "बॉर्डर कनेक्टिविटी एक्सीलेंस",
+       "आधुनिक इंजीनियरिंग फॉर डिफेंस"
+      ],
+      "explanation": "सम्मेलन का विषय 'टेमिंग द हिमालय' था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "सीमा रस्ते संघटनेने (BRO) नवी दिल्ली येथे हिमालयीन अभियांत्रिकीवर परिषदेचे आयोजन केले",
+    "one_liner": "डोंगराळ प्रदेशात लवचिक पायाभूत सुविधांसाठी प्रगत अभियांत्रिकीवर चर्चा करण्यासाठी सीमा रस्ते संघटनेने 'टेमिंग द हिमालय' परिषद आयोजित केली.",
+    "summary": "सीमा रस्ते संघटनेने (BRO) हिमालयीन प्रदेशातील अभियांत्रिकी आव्हानांना तोंड देण्यासाठी नवी दिल्ली येथे 'टेमिंग द हिमालय' या शिर्षकाखाली परिषदेचे आयोजन केले. हा कार्यक्रम रस्ते, पूल आणि बोगद्यांसह लवचिक पायाभूत सुविधांवर केंद्रित होता. रक्षा राज्य मंत्र्यांनी मजुरांच्या देयक व्यवस्थापनासाठी 'गणक' (GANAK) ॲप्लिकेशन लॉन्च केले आणि सीमा रस्ते संघटनेच्या (BRO) इतिहासावर एक पुस्तक प्रसिद्ध केले. या परिषदेने आव्हानात्मक भूप्रदेशातील बांधकाम तंत्र आणि सुरक्षा सुधारण्यासाठी क्षेत्र अभियंता, शिक्षणतज्ज्ञ आणि उद्योग यांच्यात ज्ञान सामायिकरण सुलभ केले.",
+    "points": [
+     "या परिषदेची थीम 'टेमिंग द हिमालय' ही होती.",
+     "कॅज्युअल पेड लेबरर्स (CPL) व्यवस्थापनासाठी 'गणक' (GANAK) ॲप्लिकेशन लॉन्च करण्यात आले.",
+     "या कार्यक्रमात लिम्टार (LiDAR), जीएलओएफ (GLOF) जोखीम आणि बोगदा बांधकामावर सत्रे समाविष्ट होती.",
+     "'सीमा सड़क संगठन का स्वर्णिम इतिहास' हे पुस्तक प्रकाशित झाले."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "सीमा रस्ते संघटनेने (BRO) नुकत्याच लॉन्च केलेल्या 'गणक' (GANAK) ॲप्लिकेशनचा प्राथमिक उद्देश काय आहे?",
+      "options": [
+       "ग्लेशियल तलावांच्या पातळीचे निरीक्षण करणे",
+       "कॅज्युअल पेड लेबरर्ससाठी (Casual Paid Labourers) हजेरी आणि देयके व्यवस्थापित करणे",
+       "हिमालयीन रस्ते संरेखन मॅपिंग करणे",
+       "बांधकाम साहित्य पुरवठा ट्रॅक करणे"
+      ],
+      "explanation": "हजेरी नोंदींची अचूकता मजबूत करण्यासाठी आणि कॅज्युअल पेड लेबरर्सना वेळेवर देयके सुलभ करण्यासाठी 'गणक' (GANAK) डिझाइन केले आहे."
+     },
+     {
+      "question": "नवी दिल्लीत आयोजित सीमा रस्ते संघटनेच्या (BRO) परिषदेची थीम काय होती?",
+      "options": [
+       "विकसित भारत इन्फ्रास्ट्रक्चर",
+       "टेमिंग द हिमालय",
+       "बॉर्डर कनेक्टिव्हिटी एक्सलन्स",
+       "मॉडर्न इंजिनिअरिंग फॉर डिफेन्स"
+      ],
+      "explanation": "या परिषदेची थीम 'टेमिंग द हिमालय' ही होती."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Border Roads Organisation",
+    "short": "BRO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Defence",
+    "short": "MoD",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Border Roads Organisation: New Delhi",
+    "bn": "সীমান্ত সড়ক সংস্থা-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "सीमा सड़क संगठन का मुख्यालय: नई दिल्ली",
+    "mr": "सीमा रस्ते संघटना चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Border Roads Organisation was established in 1960",
+    "bn": "সীমান্ত সড়ক সংস্থা প্রতিষ্ঠিত হয় 1960 সালে",
+    "hi": "सीमा सड़क संगठन की स्थापना: 1960",
+    "mr": "सीमा रस्ते संघटना ची स्थापना: 1960"
+   },
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   }
+  ]
+ },
+ {
+  "id": "bf5d7c1c1dbc",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350311",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Department of Science and Technology Year Ender 2026",
+    "one_liner": "India's R&D expenditure rose to ₹2.44 lakh crore, reaching 0.84% of GDP, according to the DST Year Ender 2026.",
+    "summary": "The Department of Science and Technology released its Year Ender 2026, highlighting major strides in research, development, and innovation. India's Gross Expenditure on R&D increased to ₹2,44,767.81 crore, representing 0.84% of GDP. Key milestones include the operationalisation of the ₹1 lakh crore RDI Fund, advancements under the National Quantum Mission, commissioning of 42 supercomputers with 98 PetaFLOPS capacity, and the launch of initiatives by ANRF to strengthen the national research ecosystem.",
+    "points": [
+     "India's R&D expenditure reached ₹2,44,767.81 crore (0.84% of GDP) in 2023-24.",
+     "India ranked 38th in the Global Innovation Index 2026.",
+     "A ₹1 lakh crore RDI Fund was operationalised to catalyse private sector investments.",
+     "National Quantum Mission supports 28 startups and establishes 46 undergraduate quantum teaching laboratories."
+    ],
+    "static_gk": "The Department of Science and Technology functions under the Ministry of Science and Technology, Government of India.",
+    "mcqs": [
+     {
+      "question": "What was India's rank in the Global Innovation Index 2026?",
+      "options": [
+       "28th",
+       "38th",
+       "45th",
+       "79th"
+      ],
+      "explanation": "India ranked 38th in the Global Innovation Index 2026 as per the DST Year Ender report."
+     },
+     {
+      "question": "What is the total outlay of the Research, Development and Innovation (RDI) Fund operationalised to boost private sector investment?",
+      "options": [
+       "₹50,000 crore",
+       "₹1 lakh crore",
+       "₹2 lakh crore",
+       "₹2.44 lakh crore"
+      ],
+      "explanation": "The ₹1 lakh crore Research, Development and Innovation (RDI) Scheme was operationalised with a six-year implementation period."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বিজ্ঞান ও প্রযুক্তি দপ্তরের (DST) বর্ষপূর্তি প্রতিবেদন ২০২৬",
+    "one_liner": "DST বর্ষপূর্তি প্রতিবেদন ২০২৬ অনুযায়ী, ভারতের গবেষণা ও উন্নয়ন (R&D) ব্যয় বেড়ে ২.৪৪ লক্ষ কোটি টাকা হয়েছে, যা জিডিপির ০.৮৪ শতাংশ।",
+    "summary": "বিজ্ঞান ও প্রযুক্তি দপ্তর (DST) তাদের বর্ষপূর্তি প্রতিবেদন ২০২৬ প্রকাশ করেছে, যেখানে গবেষণা, উন্নয়ন এবং উদ্ভাবনের ক্ষেত্রে বড় অগ্রগতির কথা তুলে ধরা হয়েছে। ভারতের গবেষণা ও উন্নয়নে মোট ব্যয় বেড়ে ২,৪৪,৭৬৭.৮১ কোটি টাকা হয়েছে, যা জিডিপির ০.৮৪ শতাংশ। উল্লেখযোগ্য মাইলফলকগুলোর মধ্যে রয়েছে ১ লক্ষ কোটি টাকার আরডিআই (RDI) তহবিল কার্যকর করা, ন্যাশনাল কোয়ান্টাম মিশনের অধীনে অগ্রগতি, ৯৮ পেটাফ্লপস (PetaFLOPS) ক্ষমতাসম্পন্ন ৪২টি সুপারকম্পিউটার চালু করা এবং জাতীয় গবেষণা ইকোসিস্টেমকে শক্তিশালী করার জন্য এএনআরএফ (ANRF)-এর উদ্যোগ।",
+    "points": [
+     "২০২৩-২৪ সালে ভারতের গবেষণা ও উন্নয়ন ব্যয় ২,৪৪,৭৬৭.৮১ কোটি টাকায় (জিডিপির ০.৮৪ শতাংশ) পৌঁছেছে।",
+     "গ্লোবাল ইনোভেশন ইনডেক্স ২০২৬-এ ভারত ৩৮তম স্থানে রয়েছে।",
+     "বেসরকারি খাতের বিনিয়োগকে উৎসাহিত করার জন্য ১ লক্ষ কোটি টাকার আরডিআই (RDI) তহবিল কার্যকর করা হয়েছে।",
+     "ন্যাশনাল কোয়ান্টাম মিশন ২৮টি স্টার্টআপকে সহায়তা করছে এবং ৪৬টি স্নাতক স্তরের কোয়ান্টাম ল্যাবরেটরি স্থাপন করেছে।"
+    ],
+    "static_gk": "বিজ্ঞান ও প্রযুক্তি দপ্তর ভারত সরকারের বিজ্ঞান ও প্রযুক্তি মন্ত্রকের অধীনে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "গ্লোবাল ইনোভেশন ইনডেক্স ২০২৬-এ ভারতের স্থান কত?",
+      "options": [
+       "২৮তম",
+       "৩৮তম",
+       "৪৫তম",
+       "৭৯তম"
+      ],
+      "explanation": "ডিএসটি (DST) বর্ষপূর্তি প্রতিবেদন অনুযায়ী, গ্লোবাল ইনোভেশন ইনডেক্স ২০২৬-এ ভারত ৩৮তম স্থানে রয়েছে।"
+     },
+     {
+      "question": "বেসরকারি খাতের বিনিয়োগ বাড়াতে কার্যকর করা গবেষণা, উন্নয়ন এবং উদ্ভাবন (RDI) তহবিলের মোট বরাদ্দ কত?",
+      "options": [
+       "৫০,০০০ কোটি টাকা",
+       "১ লক্ষ কোটি টাকা",
+       "২ লক্ষ কোটি টাকা",
+       "২.৪৪ লক্ষ কোটি টাকা"
+      ],
+      "explanation": "১ লক্ষ কোটি টাকার গবেষণা, উন্নয়ন এবং উদ্ভাবন (RDI) প্রকল্পটি ছয় বছরের বাস্তবায়ন মেয়াদে কার্যকর করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "विज्ञान और प्रौद्योगिकी विभाग (DST) वर्ष अंत समीक्षा 2026",
+    "one_liner": "DST वर्ष अंत समीक्षा 2026 के अनुसार, भारत का R&D व्यय बढ़कर ₹2.44 लाख करोड़ हो गया, जो GDP का 0.84% है।",
+    "summary": "विज्ञान और प्रौद्योगिकी विभाग (Department of Science and Technology - DST) ने अपनी वर्ष अंत समीक्षा 2026 जारी की, जिसमें अनुसंधान, विकास और नवाचार में प्रमुख प्रगति पर प्रकाश डाला गया है। भारत का R&D पर सकल व्यय बढ़कर ₹2,44,767.81 करोड़ हो गया, जो GDP का 0.84% है। प्रमुख उपलब्धियों में ₹1 लाख करोड़ के RDI फंड का संचालन, राष्ट्रीय क्वांटम मिशन (National Quantum Mission) के तहत प्रगति, 98 PetaFLOPS क्षमता वाले 42 सुपरकंप्यूटरों का चालू होना और राष्ट्रीय अनुसंधान पारिस्थितिकी तंत्र को मजबूत करने के लिए ANRF द्वारा शुरू की गई पहल शामिल हैं।",
+    "points": [
+     "2023-24 में भारत का R&D व्यय ₹2,44,767.81 करोड़ (GDP का 0.84%) तक पहुंच गया।",
+     "वैश्विक नवाचार सूचकांक (Global Innovation Index) 2026 में भारत 38वें स्थान पर रहा।",
+     "निजी क्षेत्र के निवेश को बढ़ावा देने के लिए ₹1 लाख करोड़ का RDI फंड संचालित किया गया।",
+     "राष्ट्रीय क्वांटम मिशन 28 स्टार्टअप्स का समर्थन करता है और 46 स्नातक क्वांटम शिक्षण प्रयोगशालाएं स्थापित करता है।"
+    ],
+    "static_gk": "विज्ञान और प्रौद्योगिकी विभाग, भारत सरकार के विज्ञान और प्रौद्योगिकी मंत्रालय के अंतर्गत कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "वैश्विक नवाचार सूचकांक 2026 में भारत की रैंक क्या थी?",
+      "options": [
+       "28वीं",
+       "38वीं",
+       "45वीं",
+       "79वीं"
+      ],
+      "explanation": "DST वर्ष अंत रिपोर्ट के अनुसार, वैश्विक नवाचार सूचकांक 2026 में भारत 38वें स्थान पर था।"
+     },
+     {
+      "question": "निजी क्षेत्र के निवेश को बढ़ावा देने के लिए संचालित अनुसंधान, विकास और नवाचार (RDI) फंड का कुल परिव्यय क्या है?",
+      "options": [
+       "₹50,000 करोड़",
+       "₹1 लाख करोड़",
+       "₹2 लाख करोड़",
+       "₹2.44 लाख करोड़"
+      ],
+      "explanation": "₹1 लाख करोड़ की अनुसंधान, विकास और नवाचार (RDI) योजना को छह साल की कार्यान्वयन अवधि के साथ संचालित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "विज्ञान आणि तंत्रज्ञान विभागाचा (Department of Science and Technology - DST) वर्षअखेरचा अहवाल २०२६",
+    "one_liner": "DST च्या वर्षअखेरच्या अहवालानुसार, भारताचा R&D खर्च २.४४ लाख कोटी रुपयांपर्यंत वाढला असून तो GDP च्या ०.८४% झाला आहे.",
+    "summary": "विज्ञान आणि तंत्रज्ञान विभागाने (DST) आपला वर्षअखेरचा अहवाल २०२६ प्रसिद्ध केला, ज्यामध्ये संशोधन, विकास आणि नवोपक्रमातील प्रमुख प्रगतीवर प्रकाश टाकला आहे. भारताचा R&D वरील एकूण खर्च २,४४,७६७.८१ कोटी रुपयांपर्यंत वाढला असून, तो GDP च्या ०.८४% आहे. प्रमुख टप्प्यांमध्ये १ लाख कोटी रुपयांच्या RDI फंडाचे कार्यान्वयन, नॅशनल क्वांटम मिशन अंतर्गत प्रगती, ९८ PetaFLOPS क्षमतेचे ४२ सुपरकॉम्प्युटर्स कार्यान्वित करणे आणि राष्ट्रीय संशोधन परिसंस्था मजबूत करण्यासाठी ANRF द्वारे उपक्रमांचे लाँचिंग यांचा समावेश आहे.",
+    "points": [
+     "भारताचा R&D खर्च २०२३-२४ मध्ये २,४४,७६७.८१ कोटी रुपये (GDP च्या ०.८४%) पर्यंत पोहोचला.",
+     "ग्लोबल इनोव्हेशन इंडेक्स २०२६ मध्ये भारत ३८ व्या क्रमांकावर आहे.",
+     "खाजगी क्षेत्रातील गुंतवणुकीला चालना देण्यासाठी १ लाख कोटी रुपयांचा RDI फंड कार्यान्वित करण्यात आला.",
+     "नॅशनल क्वांटम मिशन २८ स्टार्टअप्सना मदत करत आहे आणि ४६ पदवीपूर्व क्वांटम शिक्षण प्रयोगशाळा स्थापन करत आहे."
+    ],
+    "static_gk": "विज्ञान आणि तंत्रज्ञान विभाग हा भारत सरकारच्या विज्ञान आणि तंत्रज्ञान मंत्रालयांतर्गत कार्य करतो.",
+    "mcqs": [
+     {
+      "question": "ग्लोबल इनोव्हेशन इंडेक्स २०२६ मध्ये भारताचा क्रमांक काय होता?",
+      "options": [
+       "२८ वा",
+       "३८ वा",
+       "४५ वा",
+       "७९ वा"
+      ],
+      "explanation": "DST च्या वर्षअखेरच्या अहवालानुसार, ग्लोबल इनोव्हेशन इंडेक्स २०२६ मध्ये भारत ३८ व्या क्रमांकावर होता."
+     },
+     {
+      "question": "खाजगी क्षेत्रातील गुंतवणुकीला चालना देण्यासाठी कार्यान्वित केलेल्या संशोधन, विकास आणि नवोपक्रम (RDI) फंडाची एकूण तरतूद किती आहे?",
+      "options": [
+       "५०,००० कोटी रुपये",
+       "१ लाख कोटी रुपये",
+       "२ लाख कोटी रुपये",
+       "२.४४ लाख कोटी रुपये"
+      ],
+      "explanation": "१ लाख कोटी रुपयांची संशोधन, विकास आणि नवोपक्रम (RDI) योजना सहा वर्षांच्या अंमलबजावणी कालावधीसह कार्यान्वित करण्यात आली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Department of Science and Technology",
+    "short": "DST",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Anusandhan National Research Foundation",
+    "short": "ANRF",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Technology Development Board",
+    "short": "TDB",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Biotechnology Industry Research Assistance Council",
+    "short": "BIRAC",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Travancore Devaswom Board: Thiruvananthapuram",
+    "hi": "ट्रावणकोर देवस्वोम बोर्ड का मुख्यालय: तिरुवनन्तपुरम"
+   }
+  ]
+ },
+ {
+  "id": "f3aa7a015d15",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "west_bengal",
+  "category": "national",
+  "tags": [
+   "State PSC",
+   "WBCS",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Kolkata",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350331",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Syama Prasad Mookerjee Port Signs Concession Agreement for Budge Budge Jetty",
+    "one_liner": "SMPK signed a concession agreement for developing a modern all-weather concrete jetty at Budge Budge for ₹92.60 crore.",
+    "summary": "Syama Prasad Mookerjee Port, Kolkata (SMPK) signed a Concession Agreement with HIQ-Yogayatan Budge Budge Terminal Private Limited to build a modern, all-weather concrete jetty at Budge Budge. Valued at ₹92.60 crore, the project aims to replace the floating pontoon system and enhance liquid cargo handling capacity to 1.125 million metric tonnes per annum. The project is expected to be completed by April 2028 under the DBFOT model.",
+    "points": [
+     "Project cost is ₹92.60 crore, developed under the DBFOT model.",
+     "Cargo handling capacity will reach 1.125 million metric tonnes per annum.",
+     "Expected completion date of the project is April 2028.",
+     "Budge Budge is located on the eastern bank of the River Hooghly, about 25 km downstream of Kolkata."
+    ],
+    "static_gk": "Syama Prasad Mookerjee Port was formerly known as Kolkata Port Trust.",
+    "mcqs": [
+     {
+      "question": "What is the total project cost for the modern concrete jetty at Budge Budge?",
+      "options": [
+       "₹50.40 crore",
+       "₹92.60 crore",
+       "₹102.50 crore",
+       "₹1,462 crore"
+      ],
+      "explanation": "The Concession Agreement for the modern all-weather concrete jetty at Budge Budge involves a project cost of ₹92.60 crore."
+     },
+     {
+      "question": "By which year is the Budge Budge concrete jetty project expected to be completed?",
+      "options": [
+       "2027",
+       "2028",
+       "2030",
+       "2026"
+      ],
+      "explanation": "The expected completion date for the Budge Budge jetty project is April 2028."
+     }
+    ]
+   },
+   "bn": {
+    "title": "শ্যামা প্রসাদ মুখার্জি বন্দর (SMPK) বজবজ জেটির জন্য কনসেশন চুক্তি স্বাক্ষর করেছে",
+    "one_liner": "এসএমপিকে (SMPK) ৯২.৬০ কোটি টাকা ব্যয়ে বজবজে একটি আধুনিক সব আবহাওয়ার উপযোগী কংক্রিট জেটি তৈরির জন্য একটি কনসেশন চুক্তি স্বাক্ষর করেছে।",
+    "summary": "শ্যামা প্রসাদ মুখার্জি বন্দর, কলকাতা (SMPK) বজবজে একটি আধুনিক, সব আবহাওয়ার উপযোগী কংক্রিট জেটি তৈরির জন্য এইচআইকিউ-যোগায়াতন বজবজ টার্মিনাল প্রাইভেট লিমিটেডের (HIQ-Yogayatan Budge Budge Terminal Private Limited) সাথে একটি কনসেশন চুক্তি স্বাক্ষর করেছে। ৯২.৬০ কোটি টাকা মূল্যের এই প্রকল্পের লক্ষ্য হলো ভাসমান পন্টুন সিস্টেমকে প্রতিস্থাপন করা এবং তরল কার্গো হ্যান্ডলিং ক্ষমতা বছরে ১.১২৫ মিলিয়ন মেট্রিক টনে উন্নীত করা। ডিবিএফওটি (DBFOT) মডেলের অধীনে প্রকল্পটি ২০২৮ সালের এপ্রিল মাসের মধ্যে শেষ হবে বলে আশা করা হচ্ছে।",
+    "points": [
+     "প্রকল্পের খরচ ৯২.৬০ কোটি টাকা, যা ডিবিএফওটি (DBFOT) মডেলের অধীনে তৈরি করা হচ্ছে।",
+     "কার্গো হ্যান্ডলিং ক্ষমতা বছরে ১.১২৫ মিলিয়ন মেট্রিক টনে পৌঁছাবে।",
+     "প্রকল্পটি শেষ হওয়ার প্রত্যাশিত তারিখ এপ্রিল ২০২৮।",
+     "বজবজ হুগলি নদীর পূর্ব তীরে, কলকাতার প্রায় ২৫ কিমি ভাটিতে অবস্থিত।"
+    ],
+    "static_gk": "শ্যামা প্রসাদ মুখার্জি বন্দর আগে কলকাতা পোর্ট ট্রাস্ট নামে পরিচিত ছিল।",
+    "mcqs": [
+     {
+      "question": "বজবজে আধুনিক কংক্রিট জেটির জন্য মোট প্রকল্পের খরচ কত?",
+      "options": [
+       "৫০.৪০ কোটি টাকা",
+       "৯২.৬০ কোটি টাকা",
+       "১০২.৫০ কোটি টাকা",
+       "১,৪৬২ কোটি টাকা"
+      ],
+      "explanation": "বজবজে আধুনিক সব আবহাওয়ার উপযোগী কংক্রিট জেটির জন্য কনসেশন চুক্তিতে প্রকল্পের খরচ ৯২.৬০ কোটি টাকা।"
+     },
+     {
+      "question": "বজবজ কংক্রিট জেটি প্রকল্পটি কোন বছর শেষ হবে বলে আশা করা হচ্ছে?",
+      "options": [
+       "২০২৭",
+       "২০২৮",
+       "২০৩০",
+       "২০২৬"
+      ],
+      "explanation": "বজবজ জেটি প্রকল্পটি শেষ হওয়ার প্রত্যাশিত তারিখ হলো এপ্রিল ২০২৮।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "श्यामा प्रसाद मुखर्जी पोर्ट (SMPK) ने बज बज जेटी के लिए रियायत समझौते पर हस्ताक्षर किए",
+    "one_liner": "SMPK ने बज बज में ₹92.60 करोड़ की लागत से एक आधुनिक हर मौसम में काम करने वाली कंक्रीट जेटी विकसित करने के लिए रियायत समझौते पर हस्ताक्षर किए।",
+    "summary": "श्यामा प्रसाद मुखर्जी पोर्ट, कोलकाता (SMPK) ने बज बज में एक आधुनिक, हर मौसम में काम करने वाली कंक्रीट जेटी बनाने के लिए HIQ-योगयतन बज बज टर्मिनल प्राइवेट लिमिटेड के साथ एक रियायत समझौते पर हस्ताक्षर किए। ₹92.60 करोड़ की लागत वाली यह परियोजना फ्लोटिंग पोंटून प्रणाली को बदलने और तरल कार्गो हैंडलिंग क्षमता को 1.125 मिलियन मीट्रिक टन प्रति वर्ष तक बढ़ाने का लक्ष्य रखती है। इस परियोजना के DBFOT मॉडल के तहत अप्रैल 2028 तक पूरा होने की उम्मीद है।",
+    "points": [
+     "परियोजना की लागत ₹92.60 करोड़ है, जिसे DBFOT मॉडल के तहत विकसित किया गया है।",
+     "कार्गो हैंडलिंग क्षमता 1.125 मिलियन मीट्रिक टन प्रति वर्ष तक पहुंच जाएगी।",
+     "परियोजना की अपेक्षित पूर्णता तिथि अप्रैल 2028 है।",
+     "बज बज हुगली नदी के पूर्वी तट पर, कोलकाता से लगभग 25 किमी नीचे की ओर स्थित है।"
+    ],
+    "static_gk": "श्यामा प्रसाद मुखर्जी पोर्ट को पहले कोलकाता पोर्ट ट्रस्ट के नाम से जाना जाता था।",
+    "mcqs": [
+     {
+      "question": "बज बज में आधुनिक कंक्रीट जेटी के लिए कुल परियोजना लागत क्या है?",
+      "options": [
+       "₹50.40 करोड़",
+       "₹92.60 करोड़",
+       "₹102.50 करोड़",
+       "₹1,462 करोड़"
+      ],
+      "explanation": "बज बज में आधुनिक हर मौसम में काम करने वाली कंक्रीट जेटी के लिए रियायत समझौते में ₹92.60 करोड़ की परियोजना लागत शामिल है।"
+     },
+     {
+      "question": "बज बज कंक्रीट जेटी परियोजना के किस वर्ष तक पूरा होने की उम्मीद है?",
+      "options": [
+       "2027",
+       "2028",
+       "2030",
+       "2026"
+      ],
+      "explanation": "बज बज जेटी परियोजना के लिए अपेक्षित पूर्णता तिथि अप्रैल 2028 है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "श्यामा प्रसाद मुखर्जी पोर्टने (Syama Prasad Mookerjee Port - SMPK) बुज बुज जेटीसाठी सवलत करारावर स्वाक्षरी केली",
+    "one_liner": "SMPK ने बुज बुज येथे ९२.६० कोटी रुपये खर्चून आधुनिक सर्व-हवामान काँक्रीट जेटी विकसित करण्यासाठी सवलत करारावर स्वाक्षरी केली.",
+    "summary": "श्यामा प्रसाद मुखर्जी पोर्ट, कोलकाता (SMPK) ने बुज बुज येथे आधुनिक, सर्व-हवामान काँक्रीट जेटी बांधण्यासाठी HIQ-योगयतन बुज बुज टर्मिनल प्रायव्हेट लिमिटेडसोबत सवलत करारावर स्वाक्षरी केली. ९२.६० कोटी रुपये मूल्याचा हा प्रकल्प फ्लोटिंग पॉन्टन सिस्टम बदलण्यासाठी आणि द्रव माल हाताळण्याची क्षमता वार्षिक १.१२५ दशलक्ष मेट्रिक टनांपर्यंत वाढवण्यासाठी आहे. हा प्रकल्प DBFOT मॉडेल अंतर्गत एप्रिल २०२८ पर्यंत पूर्ण होण्याची अपेक्षा आहे.",
+    "points": [
+     "प्रकल्पाचा खर्च ९२.६० कोटी रुपये असून तो DBFOT मॉडेल अंतर्गत विकसित केला जात आहे.",
+     "माल हाताळण्याची क्षमता वार्षिक १.१२५ दशलक्ष मेट्रिक टनांपर्यंत पोहोचेल.",
+     "प्रकल्प पूर्ण होण्याची अपेक्षित तारीख एप्रिल २०२८ आहे.",
+     "बुज बुज हे हुगळी नदीच्या पूर्व काठावर, कोलकातापासून सुमारे २५ किमी खालील बाजूस स्थित आहे."
+    ],
+    "static_gk": "श्यामा प्रसाद मुखर्जी पोर्टला पूर्वी कोलकाता पोर्ट ट्रस्ट म्हणून ओळखले जात असे.",
+    "mcqs": [
+     {
+      "question": "बुज बुज येथील आधुनिक काँक्रीट जेटीसाठी एकूण प्रकल्प खर्च किती आहे?",
+      "options": [
+       "५०.४० कोटी रुपये",
+       "९२.६० कोटी रुपये",
+       "१०२.५० कोटी रुपये",
+       "१,४६२ कोटी रुपये"
+      ],
+      "explanation": "बुज बुज येथील आधुनिक सर्व-हवामान काँक्रीट जेटीसाठीच्या सवलत करारात ९२.६० कोटी रुपयांच्या प्रकल्प खर्चाचा समावेश आहे."
+     },
+     {
+      "question": "बुज बुज काँक्रीट जेटी प्रकल्प कोणत्या वर्षापर्यंत पूर्ण होण्याची अपेक्षा आहे?",
+      "options": [
+       "२०२७",
+       "२०२८",
+       "२०३०",
+       "२०२६"
+      ],
+      "explanation": "बुज बुज जेटी प्रकल्प पूर्ण होण्याची अपेक्षित तारीख एप्रिल २०२८ आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Syama Prasad Mookerjee Port Kolkata",
+    "short": "SMPK",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "HIQ-Yogayatan Budge Budge Terminal Private Limited",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "West Bengal",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of West Bengal: Kolkata",
+    "bn": "পশ্চিমবঙ্গ-এর রাজধানী: কলকাতা",
+    "hi": "पश्चिम बंगाल की राजधानी: कोलकाता",
+    "mr": "पश्चिम बंगाल ची राजधानी: कोलकाता"
+   }
+  ]
+ },
+ {
+  "id": "009b79e32267",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "goa",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Police Bharti",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350396",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Keel Laying of Next Generation Offshore Patrol Vessel Sarvatra",
+    "one_liner": "The keel laying ceremony for Yard 1284 (Sarvatra), a Next Generation Offshore Patrol Vessel, was held at Goa Shipyard Ltd.",
+    "summary": "The keel laying ceremony of Yard 1284, named 'Sarvatra' (meaning Everywhere or in all Directions), was held at Goa Shipyard Ltd (GSL), Goa. It is a Next Generation Offshore Patrol Vessel (NGOPV) being constructed concurrently at GSL, Goa, and GRSE, Kolkata. These indigenously designed ships will enhance the Indian Navy's capabilities in maritime surveillance, search and rescue, protection of offshore assets, and anti-piracy missions under Aatmanirbhar Bharat.",
+    "points": [
+     "Keel laying ceremony held at M/s Goa Shipyard Ltd (GSL), Goa on 16 December 2026.",
+     "Yard 1284 is named 'Sarvatra', derived from Sanskrit.",
+     "NGOPVs are being constructed concurrently at GSL, Goa and GRSE, Kolkata.",
+     "Ships are meant for multi-domain operations like maritime surveillance, search and rescue, and anti-piracy."
+    ],
+    "static_gk": "Goa Shipyard Limited is a Central Public Sector Undertaking under the Ministry of Defence, located in Vasco da Gama, Goa.",
+    "mcqs": [
+     {
+      "question": "What is the name given to the Next Generation Offshore Patrol Vessel (NGOPV) Yard 1284?",
+      "options": [
+       "Samrat",
+       "Sarvatra",
+       "Sahyog",
+       "Suraksha"
+      ],
+      "explanation": "Yard 1284 was named 'Sarvatra', meaning 'Everywhere' or 'in all Directions' in Sanskrit."
+     },
+     {
+      "question": "At which shipyard was the keel laying ceremony for Yard 1284 held?",
+      "options": [
+       "Mazagon Dock Shipbuilders",
+       "Garden Reach Shipbuilders and Engineers",
+       "Goa Shipyard Ltd",
+       "Cochin Shipyard"
+      ],
+      "explanation": "The keel laying ceremony was held at M/s Goa Shipyard Ltd (GSL), Goa."
+     }
+    ]
+   },
+   "bn": {
+    "title": "পরবর্তী প্রজন্মের অফশোর পেট্রোল ভেসেল 'সর্বত্র'-এর কিল লেয়িং",
+    "one_liner": "গোয়া শিপইয়ার্ড লিমিটেডে (GSL) পরবর্তী প্রজন্মের অফশোর পেট্রোল ভেসেল ইয়ার্ড ১২৮৪ (সর্বত্র)-এর কিল লেয়িং অনুষ্ঠান সম্পন্ন হয়েছে।",
+    "summary": "ইয়ার্ড ১২৮৪, যার নাম রাখা হয়েছে 'সর্বত্র' (যার অর্থ সব জায়গায় বা সব দিকে), তার কিল লেয়িং অনুষ্ঠান গোয়া শিপইয়ার্ড লিমিটেড (GSL), গোয়াতে অনুষ্ঠিত হয়েছে। এটি একটি নেক্সট জেনারেশন অফশোর পেট্রোল ভেসেল (NGOPV), যা জিএসএল (GSL), গোয়া এবং জিআরএসই (GRSE), কলকাতা-তে একই সাথে তৈরি করা হচ্ছে। এই দেশীয় প্রযুক্তিতে তৈরি জাহাজগুলো আত্মনির্ভর ভারতের অধীনে সামুদ্রিক নজরদারি, অনুসন্ধান ও উদ্ধার, অফশোর সম্পদের সুরক্ষা এবং জলদস্যুতা বিরোধী মিশনে ভারতীয় নৌবাহিনীর সক্ষমতা বৃদ্ধি করবে।",
+    "points": [
+     "১৬ ডিসেম্বর ২০২৬ তারিখে গোয়া শিপইয়ার্ড লিমিটেড (GSL), গোয়াতে কিল লেয়িং অনুষ্ঠান অনুষ্ঠিত হয়েছে।",
+     "ইয়ার্ড ১২৮৪-এর নাম রাখা হয়েছে 'সর্বত্র', যা সংস্কৃত শব্দ থেকে উদ্ভূত।",
+     "এনজিওপিভি (NGOPV) গুলো জিএসএল, গোয়া এবং জিআরএসই, কলকাতা-তে একই সাথে তৈরি করা হচ্ছে।",
+     "জাহাজগুলো সামুদ্রিক নজরদারি, অনুসন্ধান ও উদ্ধার এবং জলদস্যুতা বিরোধী অভিযানের মতো বহুমুখী কাজের জন্য তৈরি।"
+    ],
+    "static_gk": "গোয়া শিপইয়ার্ড লিমিটেড হলো প্রতিরক্ষা মন্ত্রকের অধীনে একটি কেন্দ্রীয় সরকারি সংস্থা, যা গোয়ার ভাস্কো দা গামাতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "নেক্সট জেনারেশন অফশোর পেট্রোল ভেসেল (NGOPV) ইয়ার্ড ১২৮৪-এর নাম কী রাখা হয়েছে?",
+      "options": [
+       "সম্রাট",
+       "সর্বত্র",
+       "সহযোগ",
+       "সুরক্ষা"
+      ],
+      "explanation": "ইয়ার্ড ১২৮৪-এর নাম রাখা হয়েছে 'সর্বত্র', যার সংস্কৃত অর্থ 'সব জায়গায়' বা 'সব দিকে'।"
+     },
+     {
+      "question": "কোন শিপইয়ার্ডে ইয়ার্ড ১২৮৪-এর কিল লেয়িং অনুষ্ঠান অনুষ্ঠিত হয়েছে?",
+      "options": [
+       "মাজাগন ডক শিপবিল্ডার্স",
+       "গার্ডেন রিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স",
+       "গোয়া শিপইয়ার্ড লিমিটেড",
+       "কোচিন শিপইয়ার্ড"
+      ],
+      "explanation": "কিল লেয়িং অনুষ্ঠানটি গোয়া শিপইয়ার্ড লিমিটেড (GSL), গোয়াতে অনুষ্ঠিত হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अगली पीढ़ी के अपतटीय गश्ती पोत सर्वत्र की कील बिछाना",
+    "one_liner": "गोवा शिपयार्ड लिमिटेड में अगली पीढ़ी के अपतटीय गश्ती पोत, यार्ड 1284 (सर्वत्र) के लिए कील बिछाने का समारोह आयोजित किया गया।",
+    "summary": "यार्ड 1284, जिसे 'सर्वत्र' (जिसका अर्थ है हर जगह या सभी दिशाओं में) नाम दिया गया है, का कील बिछाने का समारोह गोवा शिपयार्ड लिमिटेड (GSL), गोवा में आयोजित किया गया। यह एक अगली पीढ़ी का अपतटीय गश्ती पोत (NGOPV) है जिसे GSL, गोवा और GRSE, कोलकाता में एक साथ बनाया जा रहा है। ये स्वदेशी रूप से डिजाइन किए गए जहाज आत्मनिर्भर भारत के तहत समुद्री निगरानी, खोज और बचाव, अपतटीय संपत्तियों की सुरक्षा और समुद्री डकैती विरोधी मिशनों में भारतीय नौसेना की क्षमताओं को बढ़ाएंगे।",
+    "points": [
+     "कील बिछाने का समारोह 16 दिसंबर 2026 को M/s गोवा शिपयार्ड लिमिटेड (GSL), गोवा में आयोजित किया गया।",
+     "यार्ड 1284 का नाम 'सर्वत्र' रखा गया है, जो संस्कृत से लिया गया है।",
+     "NGOPVs का निर्माण GSL, गोवा और GRSE, कोलकाता में एक साथ किया जा रहा है।",
+     "जहाज समुद्री निगरानी, खोज और बचाव, और समुद्री डकैती विरोधी जैसे बहु-डोमेन संचालन के लिए हैं।"
+    ],
+    "static_gk": "गोवा शिपयार्ड लिमिटेड रक्षा मंत्रालय के तहत एक केंद्रीय सार्वजनिक क्षेत्र का उपक्रम है, जो वास्को डी गामा, गोवा में स्थित है।",
+    "mcqs": [
+     {
+      "question": "अगली पीढ़ी के अपतटीय गश्ती पोत (NGOPV) यार्ड 1284 को क्या नाम दिया गया है?",
+      "options": [
+       "सम्राट",
+       "सर्वत्र",
+       "सहयोग",
+       "सुरक्षा"
+      ],
+      "explanation": "यार्ड 1284 का नाम 'सर्वत्र' रखा गया, जिसका संस्कृत में अर्थ 'हर जगह' या 'सभी दिशाओं में' है।"
+     },
+     {
+      "question": "यार्ड 1284 के लिए कील बिछाने का समारोह किस शिपयार्ड में आयोजित किया गया था?",
+      "options": [
+       "मझगांव डॉक शिपबिल्डर्स",
+       "गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स",
+       "गोवा शिपयार्ड लिमिटेड",
+       "कोचीन शिपयार्ड"
+      ],
+      "explanation": "कील बिछाने का समारोह M/s गोवा शिपयार्ड लिमिटेड (GSL), गोवा में आयोजित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नेक्स्ट जनरेशन ऑफशोअर पेट्रोल व्हेसल 'सर्वत्र' चे कील लेइंग",
+    "one_liner": "गोवा शिपयार्ड लिमिटेड (GSL) मध्ये नेक्स्ट जनरेशन ऑफशोअर पेट्रोल व्हेसल, यार्ड १२८४ (सर्वत्र) साठी कील लेइंग समारंभ पार पडला.",
+    "summary": "यार्ड १२८४, ज्याचे नाव 'सर्वत्र' (म्हणजे सर्वत्र किंवा सर्व दिशांना) ठेवण्यात आले आहे, त्याचा कील लेइंग समारंभ गोवा शिपयार्ड लिमिटेड (GSL), गोवा येथे पार पडला. हे एक नेक्स्ट जनरेशन ऑफशोअर पेट्रोल व्हेसल (NGOPV) आहे जे GSL, गोवा आणि GRSE, कोलकाता येथे एकाच वेळी बांधले जात आहे. हे स्वदेशी बनावटीचे जहाज 'आत्मनिर्भर भारत' अंतर्गत सागरी पाळत ठेवणे, शोध आणि बचाव, ऑफशोअर मालमत्तेचे संरक्षण आणि चाचेगिरी विरोधी मोहिमांमध्ये भारतीय नौदलाची क्षमता वाढवेल.",
+    "points": [
+     "कील लेइंग समारंभ १६ डिसेंबर २०२६ रोजी M/s गोवा शिपयार्ड लिमिटेड (GSL), गोवा येथे पार पडला.",
+     "यार्ड १२८४ ला 'सर्वत्र' असे नाव देण्यात आले आहे, जे संस्कृतमधून आले आहे.",
+     "NGOPVs GSL, गोवा आणि GRSE, कोलकाता येथे एकाच वेळी बांधले जात आहेत.",
+     "ही जहाजे सागरी पाळत ठेवणे, शोध आणि बचाव आणि चाचेगिरी विरोधी अशा बहु-क्षेत्रीय ऑपरेशन्ससाठी आहेत."
+    ],
+    "static_gk": "गोवा शिपयार्ड लिमिटेड ही संरक्षण मंत्रालयांतर्गत एक केंद्रीय सार्वजनिक क्षेत्रातील उपक्रम असून ती वास्को द गामा, गोवा येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "नेक्स्ट जनरेशन ऑफशोअर पेट्रोल व्हेसल (NGOPV) यार्ड १२८४ ला काय नाव देण्यात आले आहे?",
+      "options": [
+       "सम्राट",
+       "सर्वत्र",
+       "सहयोग",
+       "सुरक्षा"
+      ],
+      "explanation": "यार्ड १२८४ ला 'सर्वत्र' असे नाव देण्यात आले, ज्याचा संस्कृतमध्ये अर्थ 'सर्वत्र' किंवा 'सर्व दिशांना' असा होतो."
+     },
+     {
+      "question": "यार्ड १२८४ साठी कील लेइंग समारंभ कोणत्या शिपयार्डमध्ये आयोजित करण्यात आला होता?",
+      "options": [
+       "मझगाव डॉक शिपबिल्डर्स",
+       "गार्डन रीच शिपबिल्डर्स अँड इंजिनिअर्स",
+       "गोवा शिपयार्ड लिमिटेड",
+       "कोचीन शिपयार्ड"
+      ],
+      "explanation": "कील लेइंग समारंभ M/s गोवा शिपयार्ड लिमिटेड (GSL), गोवा येथे आयोजित करण्यात आला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Goa Shipyard Limited",
+    "short": "GSL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Garden Reach Shipbuilders and Engineers",
+    "short": "GRSE",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Navy",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Goa",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Goa Shipyard Limited: Goa",
+    "bn": "গোয়া শিপইয়ার্ড-এর সদর দপ্তর: গোয়া",
+    "mr": "गोवा शिपयार्ड लिमिटेड चे मुख्यालय: गोवा"
+   },
+   {
+    "en": "Goa Shipyard Limited was established in 1957",
+    "bn": "গোয়া শিপইয়ার্ড প্রতিষ্ঠিত হয় 1957 সালে",
+    "mr": "गोवा शिपयार्ड लिमिटेड ची स्थापना: 1957"
+   },
+   {
+    "en": "Headquarters of Garden Reach Shipbuilders & Engineers: Kolkata",
+    "bn": "গার্ডেনরিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স লিমিটেড-এর সদর দপ্তর: কলকাতা",
+    "hi": "गार्डन रीच शिपबिल्डर्स एण्ड इंजीनियर्स लिमिटेड का मुख्यालय: कोलकाता"
+   },
+   {
+    "en": "Garden Reach Shipbuilders & Engineers was established in 1884",
+    "bn": "গার্ডেনরিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স লিমিটেড প্রতিষ্ঠিত হয় 1884 সালে",
+    "hi": "गार्डन रीच शिपबिल्डर्स एण्ड इंजीनियर्स लिमिटेड की स्थापना: 1884"
+   },
+   {
+    "en": "Headquarters of Indian Navy: New Delhi",
+    "bn": "ভারতীয় নৌবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय नौसेना का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय नौदल चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Navy was established in 1612",
+    "bn": "ভারতীয় নৌবাহিনী প্রতিষ্ঠিত হয় 1612 সালে",
+    "hi": "भारतीय नौसेना की स्थापना: 1612",
+    "mr": "भारतीय नौदल ची स्थापना: 1612"
+   }
+  ]
+ },
+ {
+  "id": "85a6c3c610fa",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350419",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "MoHUA Convenes National Roundtable on Waste-to-Electricity",
+    "one_liner": "MoHUA convened a National Roundtable on Waste-to-Electricity in New Delhi to promote higher-order waste processing across India.",
+    "summary": "The Ministry of Housing and Urban Affairs (MoHUA) hosted a National Roundtable on Waste-to-Electricity at the India Habitat Centre, New Delhi. The event focused on unlocking opportunities for higher-order waste processing, scientific waste management, and energy recovery. Discussions covered technology options, environmental compliance, regulatory enablers, and project financing. India currently has 17 operational Waste-to-Electricity plants with a processing capacity of around 18,950 TPD and a power generation capacity of about 261 MW.",
+    "points": [
+     "Event convened by MoHUA at India Habitat Centre, New Delhi on 16 December 2026.",
+     "India currently has 17 operational Waste-to-Electricity plants.",
+     "Operational plants have a processing capacity of around 18,950 TPD and power generation capacity of about 261 MW.",
+     "Projects are supported under Swachh Bharat Mission-Urban (SBM-U) 2.0."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "How many operational Waste-to-Electricity plants does India currently have?",
+      "options": [
+       "10",
+       "17",
+       "28",
+       "46"
+      ],
+      "explanation": "India currently has 17 operational Waste-to-Electricity plants across the country."
+     },
+     {
+      "question": "What is the total approximate power generation capacity of the operational Waste-to-Electricity plants in India?",
+      "options": [
+       "100 MW",
+       "261 MW",
+       "500 MW",
+       "1,000 MW"
+      ],
+      "explanation": "The power generation capacity of the operational Waste-to-Electricity plants is around 261 MW."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বর্জ্য থেকে বিদ্যুৎ উৎপাদন নিয়ে আবাসন ও নগর বিষয়ক মন্ত্রকের (MoHUA) জাতীয় গোলটেবিল বৈঠক",
+    "one_liner": "ভারত জুড়ে উচ্চতর বর্জ্য প্রক্রিয়াকরণকে উৎসাহিত করতে আবাসন ও নগর বিষয়ক মন্ত্রক (MoHUA) নতুন দিল্লিতে বর্জ্য থেকে বিদ্যুৎ উৎপাদন নিয়ে একটি জাতীয় গোলটেবিল বৈঠকের আয়োজন করেছে।",
+    "summary": "আবাসন ও নগর বিষয়ক মন্ত্রক (MoHUA) নতুন দিল্লির ইন্ডিয়া হ্যাবিট্যাট সেন্টারে বর্জ্য থেকে বিদ্যুৎ উৎপাদন নিয়ে একটি জাতীয় গোলটেবিল বৈঠকের আয়োজন করেছে। এই অনুষ্ঠানটি উচ্চতর বর্জ্য প্রক্রিয়াকরণ, বৈজ্ঞানিক বর্জ্য ব্যবস্থাপনা এবং শক্তি পুনরুদ্ধারের সুযোগ উন্মোচনের উপর আলোকপাত করেছে। আলোচনায় প্রযুক্তির বিকল্প, পরিবেশগত নিয়ম মেনে চলা, নিয়ন্ত্রক সক্ষমতা এবং প্রকল্প অর্থায়নের বিষয়গুলো উঠে এসেছে। ভারতে বর্তমানে ১৭টি বর্জ্য থেকে বিদ্যুৎ উৎপাদন কেন্দ্র চালু আছে, যার প্রক্রিয়াকরণ ক্ষমতা প্রায় ১৮,৯৫০ টিপিডি (TPD) এবং বিদ্যুৎ উৎপাদন ক্ষমতা প্রায় ২৬১ মেগাওয়াট।",
+    "points": [
+     "১৬ ডিসেম্বর ২০২৬ তারিখে নতুন দিল্লির ইন্ডিয়া হ্যাবিট্যাট সেন্টারে MoHUA এই অনুষ্ঠানের আয়োজন করেছে।",
+     "ভারতে বর্তমানে ১৭টি বর্জ্য থেকে বিদ্যুৎ উৎপাদন কেন্দ্র চালু আছে।",
+     "চালু কেন্দ্রগুলোর প্রক্রিয়াকরণ ক্ষমতা প্রায় ১৮,৯৫০ টিপিডি (TPD) এবং বিদ্যুৎ উৎপাদন ক্ষমতা প্রায় ২৬১ মেগাওয়াট।",
+     "প্রকল্পগুলো স্বচ্ছ ভারত মিশন-আরবান (SBM-U) ২.০-এর অধীনে সহায়তা পায়।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ভারতে বর্তমানে কতগুলো বর্জ্য থেকে বিদ্যুৎ উৎপাদন কেন্দ্র চালু আছে?",
+      "options": [
+       "১০",
+       "১৭",
+       "২৮",
+       "৪৬"
+      ],
+      "explanation": "ভারতে বর্তমানে সারা দেশে ১৭টি বর্জ্য থেকে বিদ্যুৎ উৎপাদন কেন্দ্র চালু আছে।"
+     },
+     {
+      "question": "ভারতে চালু বর্জ্য থেকে বিদ্যুৎ উৎপাদন কেন্দ্রগুলোর মোট আনুমানিক বিদ্যুৎ উৎপাদন ক্ষমতা কত?",
+      "options": [
+       "১০০ মেগাওয়াট",
+       "২৬১ মেগাওয়াট",
+       "৫০০ মেগাওয়াট",
+       "১,০০০ মেগাওয়াট"
+      ],
+      "explanation": "বর্জ্য থেকে বিদ্যুৎ উৎপাদন কেন্দ্রগুলোর বিদ্যুৎ উৎপাদন ক্ষমতা প্রায় ২৬১ মেগাওয়াট।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "MoHUA ने वेस्ट-टू-इलेक्ट्रिसिटी पर राष्ट्रीय गोलमेज सम्मेलन आयोजित किया",
+    "one_liner": "आवास और शहरी मामलों के मंत्रालय (MoHUA) ने पूरे भारत में उच्च-स्तरीय अपशिष्ट प्रसंस्करण को बढ़ावा देने के लिए नई दिल्ली में वेस्ट-टू-इलेक्ट्रिसिटी पर एक राष्ट्रीय गोलमेज सम्मेलन आयोजित किया।",
+    "summary": "आवास और शहरी मामलों के मंत्रालय (MoHUA) ने इंडिया हैबिटेट सेंटर, नई दिल्ली में वेस्ट-टू-इलेक्ट्रिसिटी पर एक राष्ट्रीय गोलमेज सम्मेलन की मेजबानी की। कार्यक्रम का ध्यान उच्च-स्तरीय अपशिष्ट प्रसंस्करण, वैज्ञानिक अपशिष्ट प्रबंधन और ऊर्जा पुनर्प्राप्ति के अवसरों को अनलॉक करने पर था। चर्चाओं में प्रौद्योगिकी विकल्प, पर्यावरणीय अनुपालन, नियामक समर्थकों और परियोजना वित्तपोषण को शामिल किया गया। भारत में वर्तमान में लगभग 18,950 TPD की प्रसंस्करण क्षमता और लगभग 261 MW की बिजली उत्पादन क्षमता वाले 17 परिचालन वेस्ट-टू-इलेक्ट्रिसिटी संयंत्र हैं।",
+    "points": [
+     "कार्यक्रम 16 दिसंबर 2026 को इंडिया हैबिटेट सेंटर, नई दिल्ली में MoHUA द्वारा आयोजित किया गया।",
+     "भारत में वर्तमान में 17 परिचालन वेस्ट-टू-इलेक्ट्रिसिटी संयंत्र हैं।",
+     "परिचालन संयंत्रों की प्रसंस्करण क्षमता लगभग 18,950 TPD और बिजली उत्पादन क्षमता लगभग 261 MW है।",
+     "परियोजनाओं को स्वच्छ भारत मिशन-शहरी (SBM-U) 2.0 के तहत समर्थन दिया जाता है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "भारत में वर्तमान में कितने परिचालन वेस्ट-टू-इलेक्ट्रिसिटी संयंत्र हैं?",
+      "options": [
+       "10",
+       "17",
+       "28",
+       "46"
+      ],
+      "explanation": "भारत में वर्तमान में देश भर में 17 परिचालन वेस्ट-टू-इलेक्ट्रिसिटी संयंत्र हैं।"
+     },
+     {
+      "question": "भारत में परिचालन वेस्ट-टू-इलेक्ट्रिसिटी संयंत्रों की कुल अनुमानित बिजली उत्पादन क्षमता क्या है?",
+      "options": [
+       "100 MW",
+       "261 MW",
+       "500 MW",
+       "1,000 MW"
+      ],
+      "explanation": "वेस्ट-टू-इलेक्ट्रिसिटी संयंत्रों की बिजली उत्पादन क्षमता लगभग 261 MW है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "MoHUA द्वारे कचऱ्यापासून वीज निर्मितीवर (Waste-to-Electricity) राष्ट्रीय गोलमेज परिषदेचे आयोजन",
+    "one_liner": "गृहनिर्माण आणि शहरी व्यवहार मंत्रालयाने (MoHUA) संपूर्ण भारतात उच्च-स्तरीय कचरा प्रक्रियेला प्रोत्साहन देण्यासाठी नवी दिल्लीत कचऱ्यापासून वीज निर्मितीवर राष्ट्रीय गोलमेज परिषद आयोजित केली.",
+    "summary": "गृहनिर्माण आणि शहरी व्यवहार मंत्रालयाने (MoHUA) इंडिया हॅबिटॅट सेंटर, नवी दिल्ली येथे कचऱ्यापासून वीज निर्मितीवर राष्ट्रीय गोलमेज परिषद आयोजित केली. या कार्यक्रमात उच्च-स्तरीय कचरा प्रक्रिया, वैज्ञानिक कचरा व्यवस्थापन आणि ऊर्जा पुनर्प्राप्तीसाठी संधी शोधण्यावर लक्ष केंद्रित केले. चर्चेत तंत्रज्ञान पर्याय, पर्यावरणीय अनुपालन, नियामक सक्षमीकरण आणि प्रकल्प वित्तपुरवठा यांचा समावेश होता. भारतात सध्या १७ कार्यान्वित कचऱ्यापासून वीज निर्मिती प्रकल्प आहेत, ज्यांची प्रक्रिया क्षमता सुमारे १८,९५० TPD आणि वीज निर्मिती क्षमता सुमारे २६१ MW आहे.",
+    "points": [
+     "कार्यक्रमाचे आयोजन MoHUA द्वारे १६ डिसेंबर २०२६ रोजी इंडिया हॅबिटॅट सेंटर, नवी दिल्ली येथे करण्यात आले.",
+     "भारतात सध्या १७ कार्यान्वित कचऱ्यापासून वीज निर्मिती प्रकल्प आहेत.",
+     "कार्यान्वित प्रकल्पांची प्रक्रिया क्षमता सुमारे १८,९५० TPD आणि वीज निर्मिती क्षमता सुमारे २६१ MW आहे.",
+     "प्रकल्पांना स्वच्छ भारत मिशन-शहरी (SBM-U) २.० अंतर्गत पाठिंबा दिला जातो."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "भारतात सध्या किती कार्यान्वित कचऱ्यापासून वीज निर्मिती प्रकल्प आहेत?",
+      "options": [
+       "१०",
+       "१७",
+       "२८",
+       "४६"
+      ],
+      "explanation": "भारतात सध्या देशभरात १७ कार्यान्वित कचऱ्यापासून वीज निर्मिती प्रकल्प आहेत."
+     },
+     {
+      "question": "भारतातील कार्यान्वित कचऱ्यापासून वीज निर्मिती प्रकल्पांची एकूण अंदाजित वीज निर्मिती क्षमता किती आहे?",
+      "options": [
+       "१०० MW",
+       "२६१ MW",
+       "५०० MW",
+       "१,००० MW"
+      ],
+      "explanation": "कचऱ्यापासून वीज निर्मिती प्रकल्पांची वीज निर्मिती क्षमता सुमारे २६१ MW आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Housing and Urban Affairs",
+    "short": "MoHUA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Swachh Bharat Mission Urban",
+    "short": "SBM-U",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Delhi",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "f96ee030ba27",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350384",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "New rules for transparent sale and transfer of used vehicles",
+    "one_liner": "The Central Motor Vehicles (Eighteenth Amendment) Rules, 2026, effective from January 1, 2027, mandate digital tracking for used vehicle transactions via VAHAN.",
+    "summary": "The Ministry of Road Transport and Highways has notified the Central Motor Vehicles (Eighteenth Amendment) Rules, 2026, to streamline used-vehicle sales through authorised dealers. Key features include a 10-day cooling-off period for owners, mandatory online recording of dealer-to-dealer transfers, and automatic ownership transfer after six months. The rules also prohibit the transfer of vehicles with pending legal or financial issues, ensuring greater transparency and accountability through the VAHAN portal starting January 1, 2027.",
+    "points": [
+     "Rules effective from January 1, 2027.",
+     "10-day window for owners to reclaim vehicles after submission.",
+     "Automatic ownership transfer to dealer after six months if unsold.",
+     "Mandatory electronic reporting of dealer-to-dealer transfers via Form 29CA."
+    ],
+    "static_gk": "VAHAN is a national-level vehicle registration database under the Ministry of Road Transport and Highways.",
+    "mcqs": [
+     {
+      "question": "When do the Central Motor Vehicles (Eighteenth Amendment) Rules, 2026, come into effect?",
+      "options": [
+       "January 1, 2026",
+       "January 1, 2027",
+       "December 16, 2026",
+       "April 1, 2027"
+      ],
+      "explanation": "The rules are notified to come into effect from January 1, 2027."
+     },
+     {
+      "question": "What is the maximum number of times a vehicle can be transferred between authorised dealers before formal ownership transfer?",
+      "options": [
+       "One time",
+       "Two times",
+       "Three times",
+       "Unlimited"
+      ],
+      "explanation": "The new rules limit the movement of vehicles between authorised dealers to a maximum of two times."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ব্যবহৃত যানবাহনের স্বচ্ছ কেনাবেচা ও হস্তান্তরের জন্য নতুন নিয়ম",
+    "one_liner": "সেন্ট্রাল মোটর ভেহিকেলস (অষ্টাদশ সংশোধনী) রুলস, ২০২৬, যা ১ জানুয়ারি, ২০২৭ থেকে কার্যকর হবে, VAHAN-এর মাধ্যমে ব্যবহৃত যানবাহনের লেনদেনের ডিজিটাল ট্র্যাকিং বাধ্যতামূলক করেছে।",
+    "summary": "সড়ক পরিবহন ও মহাসড়ক মন্ত্রক অনুমোদিত ডিলারদের মাধ্যমে ব্যবহৃত যানবাহনের বিক্রি সহজতর করার জন্য সেন্ট্রাল মোটর ভেহিকেলস (অষ্টাদশ সংশোধনী) রুলস, ২০২৬ বিজ্ঞপ্তি জারি করেছে। এর মূল বৈশিষ্ট্যগুলোর মধ্যে রয়েছে মালিকদের জন্য ১০ দিনের কুলিং-অফ পিরিয়ড, ডিলার থেকে ডিলার হস্তান্তরের বাধ্যতামূলক অনলাইন রেকর্ডিং এবং ছয় মাস পর স্বয়ংক্রিয় মালিকানা হস্তান্তর। এই নিয়মগুলো আইনি বা আর্থিক সমস্যাযুক্ত যানবাহনের হস্তান্তর নিষিদ্ধ করে, যা ১ জানুয়ারি, ২০২৭ থেকে VAHAN পোর্টালের মাধ্যমে অধিক স্বচ্ছতা ও দায়বদ্ধতা নিশ্চিত করবে।",
+    "points": [
+     "নিয়মগুলো ১ জানুয়ারি, ২০২৭ থেকে কার্যকর হবে।",
+     "জমা দেওয়ার পর মালিকদের যানবাহন ফেরত নেওয়ার জন্য ১০ দিনের সময়সীমা।",
+     "বিক্রি না হলে ছয় মাস পর ডিলারের কাছে স্বয়ংক্রিয় মালিকানা হস্তান্তর।",
+     "Form 29CA-এর মাধ্যমে ডিলার থেকে ডিলার হস্তান্তরের বাধ্যতামূলক ইলেকট্রনিক রিপোর্টিং।"
+    ],
+    "static_gk": "VAHAN হলো সড়ক পরিবহন ও মহাসড়ক মন্ত্রকের অধীনে একটি জাতীয় পর্যায়ের যানবাহন নিবন্ধন ডেটাবেস।",
+    "mcqs": [
+     {
+      "question": "সেন্ট্রাল মোটর ভেহিকেলস (অষ্টাদশ সংশোধনী) রুলস, ২০২৬ কবে থেকে কার্যকর হবে?",
+      "options": [
+       "১ জানুয়ারি, ২০২৬",
+       "১ জানুয়ারি, ২০২৭",
+       "১৬ ডিসেম্বর, ২০২৬",
+       "১ এপ্রিল, ২০২৭"
+      ],
+      "explanation": "এই নিয়মগুলো ১ জানুয়ারি, ২০২৭ থেকে কার্যকর হওয়ার জন্য বিজ্ঞপ্তি জারি করা হয়েছে।"
+     },
+     {
+      "question": "আনুষ্ঠানিক মালিকানা হস্তান্তরের আগে একটি যানবাহন অনুমোদিত ডিলারদের মধ্যে সর্বোচ্চ কতবার হস্তান্তর করা যেতে পারে?",
+      "options": [
+       "একবার",
+       "দুইবার",
+       "তিনবার",
+       "অসীম"
+      ],
+      "explanation": "নতুন নিয়ম অনুযায়ী অনুমোদিত ডিলারদের মধ্যে যানবাহনের চলাচল সর্বোচ্চ দুইবার সীমাবদ্ধ করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "इस्तेमाल किए गए वाहनों की पारदर्शी बिक्री और हस्तांतरण के लिए नए नियम",
+    "one_liner": "केंद्रीय मोटर वाहन (अठारहवां संशोधन) नियम, 2026, जो 1 जनवरी 2027 से प्रभावी होंगे, वाहन (VAHAN) के माध्यम से इस्तेमाल किए गए वाहनों के लेनदेन के लिए डिजिटल ट्रैकिंग अनिवार्य करते हैं।",
+    "summary": "सड़क परिवहन और राजमार्ग मंत्रालय (Ministry of Road Transport and Highways) ने अधिकृत डीलरों के माध्यम से इस्तेमाल किए गए वाहनों की बिक्री को सुव्यवस्थित करने के लिए केंद्रीय मोटर वाहन (अठारहवां संशोधन) नियम, 2026 को अधिसूचित किया है। मुख्य विशेषताओं में मालिकों के लिए 10 दिन की कूलिंग-ऑफ अवधि, डीलर से डीलर के हस्तांतरण की अनिवार्य ऑनलाइन रिकॉर्डिंग, और छह महीने के बाद स्वचालित स्वामित्व हस्तांतरण शामिल हैं। ये नियम 1 जनवरी 2027 से वाहन (VAHAN) पोर्टल के माध्यम से अधिक पारदर्शी और जवाबदेही सुनिश्चित करते हुए, लंबित कानूनी या वित्तीय मुद्दों वाले वाहनों के हस्तांतरण पर भी रोक लगाते हैं।",
+    "points": [
+     "नियम 1 जनवरी 2027 से प्रभावी होंगे।",
+     "जमा करने के बाद वाहनों को वापस पाने के लिए मालिकों के वास्ते 10 दिन की अवधि।",
+     "न बिकने की स्थिति में छह महीने के बाद डीलर को स्वचालित स्वामित्व हस्तांतरण।",
+     "फॉर्म 29CA के माध्यम से डीलर से डीलर के हस्तांतरण की अनिवार्य इलेक्ट्रॉनिक रिपोर्टिंग।"
+    ],
+    "static_gk": "वाहन (VAHAN) सड़क परिवहन और राजमार्ग मंत्रालय के तहत एक राष्ट्रीय स्तर का वाहन पंजीकरण डेटाबेस है।",
+    "mcqs": [
+     {
+      "question": "केंद्रीय मोटर वाहन (अठारहवां संशोधन) नियम, 2026 कब लागू होते हैं?",
+      "options": [
+       "1 जनवरी 2026",
+       "1 जनवरी 2027",
+       "16 दिसंबर 2026",
+       "1 अप्रैल 2027"
+      ],
+      "explanation": "नियमों को 1 जनवरी 2027 से प्रभावी होने के लिए अधिसूचित किया गया है।"
+     },
+     {
+      "question": "औपचारिक स्वामित्व हस्तांतरण से पहले किसी वाहन को अधिकृत डीलरों के बीच अधिकतम कितनी बार स्थानांतरित किया जा सकता है?",
+      "options": [
+       "एक बार",
+       "दो बार",
+       "तीन बार",
+       "असीमित"
+      ],
+      "explanation": "नए नियम अधिकृत डीलरों के बीच वाहनों की आवाजाही को अधिकतम दो बार तक सीमित करते हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "वापरलेल्या वाहनांच्या पारदर्शक विक्री आणि हस्तांतरणासाठी नवीन नियम",
+    "one_liner": "सेंट्रल मोटर व्हेईकल (अठरावी दुरुस्ती) नियम, 2026, 1 जानेवारी 2027 पासून लागू होत असून, VAHAN द्वारे वापरलेल्या वाहनांच्या व्यवहारांचे डिजिटल ट्रॅकिंग अनिवार्य आहे.",
+    "summary": "रस्ते वाहतूक आणि महामार्ग मंत्रालयाने अधिकृत डीलर्सद्वारे वापरलेल्या वाहनांच्या विक्रीची प्रक्रिया सुलभ करण्यासाठी सेंट्रल मोटर व्हेईकल (अठरावी दुरुस्ती) नियम, 2026 अधिसूचित केले आहेत. यामध्ये मालकांसाठी 10 दिवसांचा कूलिंग-ऑफ कालावधी, डीलर-टू-डीलर हस्तांतरणाची अनिवार्य ऑनलाइन नोंदणी आणि सहा महिन्यांनंतर मालकीचे स्वयंचलित हस्तांतरण यांसारख्या प्रमुख वैशिष्ट्यांचा समावेश आहे. हे नियम प्रलंबित कायदेशीर किंवा आर्थिक समस्या असलेल्या वाहनांच्या हस्तांतरणावर बंदी घालतात, ज्यामुळे 1 जानेवारी 2027 पासून VAHAN पोर्टलद्वारे अधिक पारदर्शकता आणि उत्तरदायित्व सुनिश्चित होईल.",
+    "points": [
+     "नियम 1 जानेवारी 2027 पासून प्रभावी.",
+     "वाहने सादर केल्यानंतर मालकांना ती परत मिळवण्यासाठी 10 दिवसांची मुदत.",
+     "वाहने न विकल्यास सहा महिन्यांनंतर डीलर्सकडे मालकीचे स्वयंचलित हस्तांतरण.",
+     "फॉर्म 29CA द्वारे डीलर-टू-डीलर हस्तांतरणाची अनिवार्य इलेक्ट्रॉनिक नोंदणी."
+    ],
+    "static_gk": "VAHAN हे रस्ते वाहतूक आणि महामार्ग मंत्रालयांतर्गत एक राष्ट्रीय स्तरावरील वाहन नोंदणी डेटाबेस आहे.",
+    "mcqs": [
+     {
+      "question": "सेंट्रल मोटर व्हेईकल (अठरावी दुरुस्ती) नियम, 2026 कधीपासून लागू होतील?",
+      "options": [
+       "1 जानेवारी 2026",
+       "1 जानेवारी 2027",
+       "16 डिसेंबर 2026",
+       "1 एप्रिल 2027"
+      ],
+      "explanation": "हे नियम 1 जानेवारी 2027 पासून लागू होतील अशी अधिसूचना देण्यात आली आहे."
+     },
+     {
+      "question": "औपचारिक मालकी हस्तांतरणापूर्वी अधिकृत डीलर्समध्ये एखादे वाहन जास्तीत जास्त किती वेळा हस्तांतरित केले जाऊ शकते?",
+      "options": [
+       "एकदा",
+       "दोनदा",
+       "तीनदा",
+       "अमर्यादित"
+      ],
+      "explanation": "नवीन नियमांनुसार अधिकृत डीलर्समधील वाहनांची हालचाल जास्तीत जास्त दोन वेळा मर्यादित केली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Road Transport and Highways",
+    "short": "MoRTH",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "948721035059",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350404",
+  "answers": [
+   1,
+   3
+  ],
+  "langs": {
+   "en": {
+    "title": "DoLR advances towards integrated Land Stack under DILRMP",
+    "one_liner": "India is transitioning from digitised land records to an integrated 'Land Stack' to link spatial and textual data for transparent governance.",
+    "summary": "The Department of Land Resources (DoLR) is shifting from simple digitisation of land records to an integrated 'Land Stack' under the Digital India Land Records Modernisation Programme (DILRMP). This initiative aims to link spatial and textual records with multisectoral datasets to improve governance and economic growth. The strategy focuses on three pillars: commercialisation of geospatial products, commoditisation of data for public use, and enhancing national competitiveness in indigenous sensor and software technology.",
+    "points": [
+     "Transitioning from digital records to an integrated 'Land Stack'.",
+     "Focus on commercialisation, commoditisation, and competitiveness.",
+     "Integration of GIS, remote sensing, and satellite imagery for governance.",
+     "Aim to reduce project implementation cycles in watershed development."
+    ],
+    "static_gk": "The SVAMITVA scheme aims to provide an integrated property validation solution for rural India.",
+    "mcqs": [
+     {
+      "question": "What is the primary objective of the 'Land Stack' initiative under DILRMP?",
+      "options": [
+       "To privatise all land records",
+       "To link spatial and textual land records with multisectoral datasets",
+       "To replace all physical land surveys with AI only",
+       "To increase land taxes by 50 percent"
+      ],
+      "explanation": "The Land Stack aims to link spatial and textual land records with multisectoral datasets for better governance."
+     },
+     {
+      "question": "Which of the following is NOT one of the three core priorities for the geospatial ecosystem mentioned by DoLR?",
+      "options": [
+       "Commercialisation",
+       "Commoditisation",
+       "Competitiveness",
+       "Centralisation"
+      ],
+      "explanation": "The three core priorities are Commercialisation, Commoditisation, and Competitiveness."
+     }
+    ]
+   },
+   "bn": {
+    "title": "DILRMP-এর অধীনে ইন্টিগ্রেটেড ল্যান্ড স্ট্যাকের দিকে অগ্রসর হচ্ছে DoLR",
+    "one_liner": "ভারত স্বচ্ছ শাসনের জন্য স্থানিক (spatial) ও পাঠ্য (textual) ডেটা লিঙ্ক করতে ডিজিটাইজড জমির রেকর্ড থেকে একটি ইন্টিগ্রেটেড 'ল্যান্ড স্ট্যাক'-এর দিকে রূপান্তরিত হচ্ছে।",
+    "summary": "ভূমি সম্পদ বিভাগ (Department of Land Resources বা DoLR) ডিজিটাল ইন্ডিয়া ল্যান্ড রেকর্ডস মডার্নাইজেশন প্রোগ্রাম (DILRMP)-এর অধীনে জমির রেকর্ডের সাধারণ ডিজিটাইজেশন থেকে একটি ইন্টিগ্রেটেড 'ল্যান্ড স্ট্যাক'-এর দিকে সরে আসছে। এই উদ্যোগের লক্ষ্য হলো শাসনব্যবস্থা ও অর্থনৈতিক প্রবৃদ্ধি উন্নত করার জন্য স্থানিক ও পাঠ্য রেকর্ডগুলোকে মাল্টিসেক্টরাল ডেটাসেটের সাথে যুক্ত করা। এই কৌশলটি তিনটি স্তম্ভের ওপর আলোকপাত করে: ভূ-স্থানিক পণ্যের বাণিজ্যিকীকরণ, জনসাধারণের ব্যবহারের জন্য ডেটার পণ্যকরণ এবং দেশীয় সেন্সর ও সফটওয়্যার প্রযুক্তিতে জাতীয় প্রতিযোগিতামূলক সক্ষমতা বৃদ্ধি।",
+    "points": [
+     "ডিজিটাল রেকর্ড থেকে একটি ইন্টিগ্রেটেড 'ল্যান্ড স্ট্যাক'-এ রূপান্তর।",
+     "বাণিজ্যিকীকরণ, পণ্যকরণ এবং প্রতিযোগিতামূলক সক্ষমতার ওপর গুরুত্ব।",
+     "শাসনের জন্য GIS, রিমোট সেন্সিং এবং স্যাটেলাইট ইমেজারির একীকরণ।",
+     "ওয়াটারশেড উন্নয়নে প্রকল্পের বাস্তবায়ন চক্র কমানোর লক্ষ্য।"
+    ],
+    "static_gk": "SVAMITVA স্কিমটির লক্ষ্য হলো গ্রামীণ ভারতের জন্য একটি সমন্বিত সম্পত্তি যাচাইকরণ সমাধান প্রদান করা।",
+    "mcqs": [
+     {
+      "question": "DILRMP-এর অধীনে 'ল্যান্ড স্ট্যাক' উদ্যোগের প্রাথমিক উদ্দেশ্য কী?",
+      "options": [
+       "সমস্ত জমির রেকর্ড বেসরকারিকরণ করা",
+       "স্থানিক ও পাঠ্য জমির রেকর্ডগুলোকে মাল্টিসেক্টরাল ডেটাসেটের সাথে যুক্ত করা",
+       "সমস্ত শারীরিক ভূমি জরিপকে শুধুমাত্র AI দিয়ে প্রতিস্থাপন করা",
+       "জমির কর ৫০ শতাংশ বৃদ্ধি করা"
+      ],
+      "explanation": "ল্যান্ড স্ট্যাকের লক্ষ্য হলো উন্নত শাসনের জন্য স্থানিক ও পাঠ্য জমির রেকর্ডগুলোকে মাল্টিসেক্টরাল ডেটাসেটের সাথে যুক্ত করা।"
+     },
+     {
+      "question": "DoLR-এর উল্লিখিত ভূ-স্থানিক ইকোসিস্টেমের তিনটি মূল অগ্রাধিকারের মধ্যে কোনটি অন্তর্ভুক্ত নয়?",
+      "options": [
+       "বাণিজ্যিকীকরণ",
+       "পণ্যকরণ",
+       "প্রতিযোগিতামূলক সক্ষমতা",
+       "কেন্দ্রীকরণ"
+      ],
+      "explanation": "তিনটি মূল অগ্রাধিকার হলো বাণিজ্যিকীকরণ, পণ্যকরণ এবং প্রতিযোগিতামূলক সক্ষমতা।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "DILRMP के तहत एकीकृत लैंड स्टैक की ओर DoLR की प्रगति",
+    "one_liner": "पारदर्शी शासन के लिए स्थानिक (spatial) और पाठ्य (textual) डेटा को जोड़ने के लिए भारत डिज़िटाइज़्ड भूमि अभिलेखों से एक एकीकृत 'लैंड स्टैक' की ओर 전환 कर रहा है।",
+    "summary": "भूमि संसाधन विभाग (DoLR - Department of Land Resources) डिजिटल इंडिया भूमि अभिलेख आधुनिकीकरण कार्यक्रम (DILRMP - Digital India Land Records Modernisation Programme) के तहत भूमि अभिलेखों के साधारण डिज़िटाइज़ेशन से हटकर एक एकीकृत 'लैंड स्टैक' की ओर बढ़ रहा है। इस पहल का उद्देश्य शासन और आर्थिक विकास को बेहतर बनाने के लिए स्थानिक और पाठ्य अभिलेखों को बहु-क्षेत्रीय डेटासेट के साथ जोड़ना है। यह रणनीति तीन स्तंभों पर केंद्रित है: भू-स्थानिक उत्पादों का व्यावसायीकरण, सार्वजनिक उपयोग के लिए डेटा का वस्तुकरण, और स्वदेशी सेंसर तथा सॉफ्टवेयर तकनीक में राष्ट्रीय प्रतिस्पर्धात्मकता बढ़ाना।",
+    "points": [
+     "डिजिटल रिकॉर्ड से एकीकृत 'लैंड स्टैक' की ओर संक्रमण।",
+     "व्यावसायीकरण, वस्तुकरण और प्रतिस्पर्धात्मकता पर ध्यान।",
+     "शासन के लिए जीआईएस (GIS), रिमोट सेंसिंग और उपग्रह इमेजिंग का एकीकरण।",
+     "वाटरशेड विकास में परियोजना कार्यान्वयन चक्र को कम करने का लक्ष्य।"
+    ],
+    "static_gk": "स्वामित्वा (SVAMITVA) योजना का उद्देश्य ग्रामीण भारत के लिए एक एकीकृत संपत्ति सत्यापन समाधान प्रदान करना है।",
+    "mcqs": [
+     {
+      "question": "DILRMP के तहत 'लैंड स्टैक' पहल का प्राथमिक उद्देश्य क्या है?",
+      "options": [
+       "सभी भूमि अभिलेखों का निजीकरण करना",
+       "स्थानिक और पाठ्य भूमि अभिलेखों को बहु-क्षेत्रीय डेटासेट के साथ जोड़ना",
+       "सभी भौतिक भूमि सर्वेक्षणों को केवल एआई (AI) से बदलना",
+       "भूमि कर में 50 प्रतिशत की वृद्धि करना"
+      ],
+      "explanation": "लैंड स्टैक का उद्देश्य बेहतर शासन के लिए स्थानिक और पाठ्य भूमि अभिलेखों को बहु-क्षेत्रीय डेटासेट के साथ जोड़ना है।"
+     },
+     {
+      "question": "DoLR द्वारा उल्लिखित भू-स्थानिक पारिस्थितिकी तंत्र के लिए निम्नलिखित में से कौन सी तीन मुख्य प्राथमिकताओं में से एक नहीं है?",
+      "options": [
+       "व्यावसायीकरण",
+       "वस्तुकरण",
+       "प्रतिस्पर्धात्मकता",
+       "केंद्रीकरण"
+      ],
+      "explanation": "तीन मुख्य प्राथमिकताएं व्यावसायीकरण, वस्तुकरण और प्रतिस्पर्धात्मकता हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "DoLR कडून DILRMP अंतर्गत एकात्मिक 'लँड स्टॅक' (Land Stack) कडे वाटचाल",
+    "one_liner": "भारत डिजिटल जमिनीच्या नोंदींकडून एकात्मिक 'लँड स्टॅक' कडे वळत आहे, जेणेकरून पारदर्शक प्रशासनासाठी अवकाशीय (spatial) आणि मजकूर डेटा जोडता येईल.",
+    "summary": "जमीन संसाधन विभाग (Department of Land Resources - DoLR) डिजिटल इंडिया लँड रेकॉर्ड्स मॉडर्नायझेशन प्रोग्राम (DILRMP) अंतर्गत जमिनीच्या नोंदींच्या साध्या डिजिटलायझेशनकडून एकात्मिक 'लँड स्टॅक' कडे वळत आहे. या उपक्रमाचा उद्देश प्रशासन आणि आर्थिक वाढ सुधारण्यासाठी अवकाशीय आणि मजकूर नोंदींना बहुक्षेत्रीय डेटासेटशी जोडणे हा आहे. ही रणनीती तीन स्तंभांवर लक्ष केंद्रित करते: जिओस्पेशियल उत्पादनांचे व्यापारीकरण, सार्वजनिक वापरासाठी डेटाचे कमोडिटायझेशन आणि स्वदेशी सेन्सर आणि सॉफ्टवेअर तंत्रज्ञानामध्ये राष्ट्रीय स्पर्धात्मकता वाढवणे.",
+    "points": [
+     "डिजिटल नोंदींकडून एकात्मिक 'लँड स्टॅक' कडे संक्रमण.",
+     "व्यापारीकरण, कमोडिटायझेशन आणि स्पर्धात्मकतेवर भर.",
+     "प्रशासनासाठी GIS, रिमोट सेन्सिंग आणि सॅटेलाईट इमेजरीचे एकत्रीकरण.",
+     "वॉटरशेड विकासामध्ये प्रकल्प अंमलबजावणी चक्र कमी करण्याचे उद्दिष्ट."
+    ],
+    "static_gk": "SVAMITVA योजना ग्रामीण भारतासाठी एकात्मिक मालमत्ता प्रमाणीकरण उपाय प्रदान करण्याचे उद्दिष्ट ठेवते.",
+    "mcqs": [
+     {
+      "question": "DILRMP अंतर्गत 'लँड स्टॅक' उपक्रमाचे मुख्य उद्दिष्ट काय आहे?",
+      "options": [
+       "सर्व जमिनीच्या नोंदींचे खाजगीकरण करणे",
+       "अवकाशीय आणि मजकूर जमिनीच्या नोंदींना बहुक्षेत्रीय डेटासेटशी जोडणे",
+       "सर्व भौतिक जमिनीच्या सर्वेक्षणांना केवळ AI द्वारे बदलणे",
+       "जमीन कर 50 टक्क्यांनी वाढवणे"
+      ],
+      "explanation": "लँड स्टॅकचा उद्देश चांगल्या प्रशासनासाठी अवकाशीय आणि मजकूर जमिनीच्या नोंदींना बहुक्षेत्रीय डेटासेटशी जोडणे हा आहे."
+     },
+     {
+      "question": "DoLR ने नमूद केलेल्या जिओस्पेशियल इकोसिस्टमसाठी खालीलपैकी कोणती तीन मुख्य प्राधान्यांपैकी एक नाही?",
+      "options": [
+       "व्यापारीकरण (Commercialisation)",
+       "कमोडिटायझेशन (Commoditisation)",
+       "स्पर्धात्मकता (Competitiveness)",
+       "केंद्रीकरण (Centralisation)"
+      ],
+      "explanation": "तीन मुख्य प्राधान्ये व्यापारीकरण, कमोडिटायझेशन आणि स्पर्धात्मकता ही आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Department of Land Resources",
+    "short": "DoLR",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Rural Development",
+    "short": "MoRD",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "9a81f6a7da9c",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350380",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Year-end review 2026: Department of Pharmaceuticals achievements",
+    "one_liner": "The pharmaceutical sector attracted ₹1.89 lakh crore in FDI since 2000, with significant growth in PLI scheme investments and Jan Aushadhi Kendras.",
+    "summary": "The Department of Pharmaceuticals reported strong growth in 2026, with cumulative FDI in pharma and medical devices reaching ₹1.89 lakh crore since 2000. The PLI scheme for pharmaceuticals saw investments of ₹47,898 crore, while the bulk drug PLI scheme commissioned 39 projects. Additionally, 21,960 Jan Aushadhi Kendras are operational, saving citizens approximately ₹6,486 crore. The RPTUAS scheme has been liberalised to support industry upgrades to WHO-GMP standards.",
+    "points": [
+     "Cumulative FDI in pharma and medical devices: ₹1,89,864 crore.",
+     "21,960 Jan Aushadhi Kendras operational.",
+     "PLI scheme for pharmaceuticals investment: ₹47,898 crore.",
+     "39 projects commissioned under Bulk Drug PLI scheme."
+    ],
+    "static_gk": "The Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP) aims to provide quality generic medicines at affordable prices.",
+    "mcqs": [
+     {
+      "question": "What is the total number of Jan Aushadhi Kendras operational as per the 2026 year-end review?",
+      "options": [
+       "15,000",
+       "21,960",
+       "30,000",
+       "47,898"
+      ],
+      "explanation": "The report states that 21,960 Jan Aushadhi Kendras are currently operational."
+     },
+     {
+      "question": "What is the primary goal of the Revamped Pharmaceuticals Technology Upgradation Assistance Scheme (RPTUAS)?",
+      "options": [
+       "To increase FDI from foreign countries",
+       "To help industry align with WHO-GMP standards",
+       "To provide free medicines to all citizens",
+       "To build new medical colleges"
+      ],
+      "explanation": "RPTUAS helps the industry upgrade to Revised Schedule-M and WHO-GMP standards."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বছরান্তের পর্যালোচনা ২০২৬: ফার্মাসিউটিক্যালস বিভাগের সাফল্য",
+    "one_liner": "ফার্মাসিউটিক্যাল খাত ২০০০ সাল থেকে ১.৮৯ লক্ষ কোটি টাকার FDI আকর্ষণ করেছে, যার মধ্যে PLI স্কিম বিনিয়োগ এবং জন ঔষধি কেন্দ্রগুলোতে উল্লেখযোগ্য প্রবৃদ্ধি হয়েছে।",
+    "summary": "ফার্মাসিউটিক্যালস বিভাগ ২০২৬ সালে শক্তিশালী প্রবৃদ্ধির কথা জানিয়েছে, যেখানে ২০০০ সাল থেকে ফার্মা ও মেডিকেল ডিভাইসে ক্রমবর্ধমান FDI ১.৮৯ লক্ষ কোটি টাকায় পৌঁছেছে। ফার্মাসিউটিক্যালসের জন্য PLI স্কিমে ৪৭,৮৯৮ কোটি টাকার বিনিয়োগ দেখা গেছে, যেখানে বাল্ক ড্রাগ PLI স্কিমের অধীনে ৩৯টি প্রকল্প চালু হয়েছে। এছাড়া, ২১,৯৬০টি জন ঔষধি কেন্দ্র কার্যকর রয়েছে, যা নাগরিকদের প্রায় ৬,৪৮৬ কোটি টাকা সাশ্রয় করেছে। RPTUAS স্কিমটিকে শিল্পকে WHO-GMP মানদণ্ডে উন্নীত করতে সহায়তা করার জন্য উদার করা হয়েছে।",
+    "points": [
+     "ফার্মা ও মেডিকেল ডিভাইসে ক্রমবর্ধমান FDI: ১,৮৯,৮৬৪ কোটি টাকা।",
+     "২১,৯৬০টি জন ঔষধি কেন্দ্র কার্যকর।",
+     "ফার্মাসিউটিক্যালসের জন্য PLI স্কিমে বিনিয়োগ: ৪৭,৮৯৮ কোটি টাকা।",
+     "বাল্ক ড্রাগ PLI স্কিমের অধীনে ৩৯টি প্রকল্প চালু।"
+    ],
+    "static_gk": "প্রধানমন্ত্রী ভারতীয় জনঔষধি পরিযোজনা (PMBJP)-এর লক্ষ্য হলো সাশ্রয়ী মূল্যে মানসম্পন্ন জেনেরিক ওষুধ সরবরাহ করা।",
+    "mcqs": [
+     {
+      "question": "২০২৬ সালের বছরান্তের পর্যালোচনা অনুযায়ী কার্যকর জন ঔষধি কেন্দ্রের মোট সংখ্যা কত?",
+      "options": [
+       "১৫,০০০",
+       "২১,৯৬০",
+       "৩০,০০০",
+       "৪৭,৮৯৮"
+      ],
+      "explanation": "প্রতিবেদনে বলা হয়েছে যে বর্তমানে ২১,৯৬০টি জন ঔষধি কেন্দ্র কার্যকর রয়েছে।"
+     },
+     {
+      "question": "রিভ্যাম্পড ফার্মাসিউটিক্যালস টেকনোলজি আপগ্রেডেশন অ্যাসিস্ট্যান্স স্কিম (RPTUAS)-এর প্রাথমিক লক্ষ্য কী?",
+      "options": [
+       "বিদেশ থেকে FDI বৃদ্ধি করা",
+       "শিল্পকে WHO-GMP মানদণ্ডের সাথে সামঞ্জস্যপূর্ণ হতে সাহায্য করা",
+       "সকল নাগরিককে বিনামূল্যে ওষুধ প্রদান করা",
+       "নতুন মেডিকেল কলেজ তৈরি করা"
+      ],
+      "explanation": "RPTUAS শিল্পকে সংশোধিত শিডিউল-এম এবং WHO-GMP মানদণ্ডে উন্নীত হতে সাহায্য করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "वर्ष-अंत समीक्षा 2026: फार्मास्यूटिकल्स विभाग की उपलब्धियां",
+    "one_liner": "फार्मास्युटिकल क्षेत्र ने 2000 के बाद से एफडीआई (FDI) में 1.89 लाख करोड़ रुपये आकर्षित किए हैं, जिसमें पीएलआई (PLI) योजना के निवेश और जन औषधि केंद्रों में महत्वपूर्ण वृद्धि हुई है।",
+    "summary": "फार्मास्युटिकल विभाग ने 2026 में मजबूत वृद्धि दर्ज की, जिसमें 2000 के बाद से फार्मा और चिकित्सा उपकरणों में संचयी एफडीआई (FDI) 1.89 लाख करोड़ रुपये तक पहुंच गई। फार्मास्यूटिकल्स के लिए पीएलआई (PLI) योजना में 47,898 करोड़ रुपये का निवेश देखा गया, जबकि बल्क ड्रग पीएलआई योजना के तहत 39 परियोजनाओं को चालू किया गया। इसके अतिरिक्त, 21,960 जन औषधि केंद्र चालू हैं, जिससे नागरिकों को लगभग 6,486 करोड़ रुपये की बचत हुई है। उद्योग को डब्ल्यूएचओ-जीएमपी (WHO-GMP) मानकों के उन्नयन में सहायता के लिए RPTUAS योजना को उदार बनाया गया है।",
+    "points": [
+     "फार्मा और चिकित्सा उपकरणों में संचयी एफडीआई (FDI): 1,89,864 करोड़ रुपये।",
+     "21,960 जन औषधि केंद्र चालू हैं।",
+     "फार्मास्यूटिकल्स के लिए पीएलआई (PLI) योजना का निवेश: 47,898 करोड़ रुपये।",
+     "बल्क ड्रग पीएलआई योजना के तहत 39 परियोजनाएं चालू की गईं।"
+    ],
+    "static_gk": "प्रधानमंत्री भारतीय जन औषधि परियोजना (PMBJP) का उद्देश्य किफायती कीमतों पर गुणवत्तापूर्ण जेनेरिक दवाएं प्रदान करना है।",
+    "mcqs": [
+     {
+      "question": "2026 की वर्ष-अंत समीक्षा के अनुसार चालू जन औषधि केंद्रों की कुल संख्या कितनी है?",
+      "options": [
+       "15,000",
+       "21,960",
+       "30,000",
+       "47,898"
+      ],
+      "explanation": "रिपोर्ट बताती है कि वर्तमान में 21,960 जन औषधि केंद्र चालू हैं।"
+     },
+     {
+      "question": "संशोधित फार्मास्युटिकल टेक्नोलॉजी अपग्रेडेशन असिस्टेंस स्कीम (RPTUAS) का प्राथमिक लक्ष्य क्या है?",
+      "options": [
+       "विदेशी देशों से एफडीआई (FDI) बढ़ाना",
+       "उद्योग को डब्ल्यूएचओ-जीएमपी (WHO-GMP) मानकों के अनुरूप ढलने में मदद करना",
+       "सभी नागरिकों को मुफ्त दवाएं प्रदान करना",
+       "नए मेडिकल कॉलेज बनाना"
+      ],
+      "explanation": "RPTUAS उद्योग को संशोधित अनुसूची-एम और डब्ल्यूएचओ-जीएमपी (WHO-GMP) मानकों में उन्नत करने में मदद करता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "वर्षअखेरचा आढावा 2026: औषधनिर्माण विभागाची (Department of Pharmaceuticals) कामगिरी",
+    "one_liner": "औषधनिर्माण क्षेत्राने 2000 सालापासून 1.89 लाख कोटी रुपयांची FDI आकर्षित केली असून, PLI योजना आणि जन औषधी केंद्रांमध्ये मोठी वाढ झाली आहे.",
+    "summary": "औषधनिर्माण विभागाने 2026 मध्ये मजबूत वाढ नोंदवली आहे, ज्यामध्ये फार्मा आणि वैद्यकीय उपकरणांमधील एकत्रित FDI 2000 सालापासून 1.89 लाख कोटी रुपयांपर्यंत पोहोचली आहे. फार्मास्युटिकल्ससाठी PLI योजनेत 47,898 कोटी रुपयांची गुंतवणूक झाली आहे, तर बल्क ड्रग PLI योजनेअंतर्गत 39 प्रकल्प कार्यान्वित झाले आहेत. याव्यतिरिक्त, 21,960 जन औषधी केंद्रे कार्यरत असून, त्यामुळे नागरिकांचे अंदाजे 6,486 कोटी रुपये वाचले आहेत. RPTUAS योजना उद्योगांना WHO-GMP मानकांपर्यंत अपग्रेड करण्यासाठी उदार करण्यात आली आहे.",
+    "points": [
+     "फार्मा आणि वैद्यकीय उपकरणांमधील एकत्रित FDI: 1,89,864 कोटी रुपये.",
+     "21,960 जन औषधी केंद्रे कार्यरत.",
+     "फार्मास्युटिकल्ससाठी PLI योजनेतील गुंतवणूक: 47,898 कोटी रुपये.",
+     "बल्क ड्रग PLI योजनेअंतर्गत 39 प्रकल्प कार्यान्वित."
+    ],
+    "static_gk": "प्रधानमंत्री भारतीय जनऔषधी परियोजना (PMBJP) स्वस्त दरात दर्जेदार जेनेरिक औषधे उपलब्ध करून देण्याचे उद्दिष्ट ठेवते.",
+    "mcqs": [
+     {
+      "question": "2026 च्या वर्षअखेरच्या आढाव्यानुसार कार्यरत असलेल्या जन औषधी केंद्रांची एकूण संख्या किती आहे?",
+      "options": [
+       "15,000",
+       "21,960",
+       "30,000",
+       "47,898"
+      ],
+      "explanation": "अहवालानुसार 21,960 जन औषधी केंद्रे सध्या कार्यरत आहेत."
+     },
+     {
+      "question": "Revamped Pharmaceuticals Technology Upgradation Assistance Scheme (RPTUAS) चे मुख्य ध्येय काय आहे?",
+      "options": [
+       "परदेशातून FDI वाढवणे",
+       "उद्योगांना WHO-GMP मानकांशी जुळवून घेण्यास मदत करणे",
+       "सर्व नागरिकांना मोफत औषधे पुरवणे",
+       "नवीन वैद्यकीय महाविद्यालये बांधणे"
+      ],
+      "explanation": "RPTUAS उद्योगांना सुधारित अनुसूची-M आणि WHO-GMP मानकांपर्यंत अपग्रेड करण्यास मदत करते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Department of Pharmaceuticals",
+    "short": "DoP",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Chemicals and Fertilizers",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Department of Pharmaceuticals: New Delhi"
+   },
+   {
+    "en": "Department of Pharmaceuticals was established in 2008"
+   }
+  ]
+ },
+ {
+  "id": "3c5a8023a6bc",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "chandigarh",
+  "category": "national",
+  "tags": [
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Chandigarh",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350409",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "New world-class Paediatric ICU inaugurated at PGIMER Chandigarh",
+    "one_liner": "PGIMER Chandigarh inaugurated a 16-bedded advanced Paediatric ICU to provide critical care to 800–1,000 children annually at minimal cost.",
+    "summary": "PGIMER, Chandigarh, has inaugurated a state-of-the-art 16-bedded Paediatric Intensive Care Unit (PICU) at its Advanced Paediatric Centre. The facility is equipped with AI-enabled ventilators, advanced patient monitoring systems, and Continuous Renal Replacement Therapy (CRRT) machines. Designed to serve as a major referral centre, it aims to treat 800–1,000 critically ill children annually. The unit provides high-end critical care at minimal costs, with free treatment available for eligible patients under the Ayushman Bharat scheme.",
+    "points": [
+     "16-bedded advanced PICU inaugurated at PGIMER.",
+     "Capacity to treat 800–1,000 children annually.",
+     "Features AI-enabled ventilators and CRRT machines.",
+     "Free treatment available under Ayushman Bharat."
+    ],
+    "static_gk": "PGIMER is a premier medical and research institution located in Chandigarh.",
+    "mcqs": [
+     {
+      "question": "How many beds does the newly inaugurated Paediatric ICU at PGIMER have?",
+      "options": [
+       "10",
+       "12",
+       "16",
+       "20"
+      ],
+      "explanation": "The newly inaugurated Paediatric ICU at PGIMER is a 16-bedded facility."
+     },
+     {
+      "question": "Which scheme provides free treatment to eligible patients at the new PGIMER PICU?",
+      "options": [
+       "Ayushman Bharat",
+       "Jan Aushadhi Yojana",
+       "National Health Mission",
+       "Swasthya Suraksha Yojana"
+      ],
+      "explanation": "Eligible patients receive free treatment under the Ayushman Bharat scheme."
+     }
+    ]
+   },
+   "bn": {
+    "title": "PGIMER চণ্ডীগড়ে নতুন বিশ্বমানের পেডিয়াট্রিক ICU উদ্বোধন",
+    "one_liner": "PGIMER চণ্ডীগড় বার্ষিক ৮০০-১,০০০ শিশুকে ন্যূনতম খরচে ক্রিটিক্যাল কেয়ার প্রদানের জন্য ১৬ শয্যাবিশিষ্ট একটি উন্নত পেডিয়াট্রিক ICU উদ্বোধন করেছে।",
+    "summary": "PGIMER, চণ্ডীগড়, তার অ্যাডভান্সড পেডিয়াট্রিক সেন্টারে একটি অত্যাধুনিক ১৬ শয্যাবিশিষ্ট পেডিয়াট্রিক ইনটেনসিভ কেয়ার ইউনিট (PICU) উদ্বোধন করেছে। এই সুবিধাটি AI-চালিত ভেন্টিলেটর, উন্নত রোগী পর্যবেক্ষণ ব্যবস্থা এবং কন্টিনিউয়াস রেনাল রিপ্লেসমেন্ট থেরাপি (CRRT) মেশিনে সজ্জিত। একটি প্রধান রেফারেল কেন্দ্র হিসেবে কাজ করার জন্য ডিজাইন করা এই ইউনিটটি বার্ষিক ৮০০-১,০০০ গুরুতর অসুস্থ শিশুর চিকিৎসার লক্ষ্য রাখে। ইউনিটটি ন্যূনতম খরচে উচ্চমানের ক্রিটিক্যাল কেয়ার প্রদান করে এবং আয়ুষ্মান ভারত স্কিমের অধীনে যোগ্য রোগীদের জন্য বিনামূল্যে চিকিৎসার ব্যবস্থা রয়েছে।",
+    "points": [
+     "PGIMER-এ ১৬ শয্যাবিশিষ্ট উন্নত PICU উদ্বোধন।",
+     "বার্ষিক ৮০০-১,০০০ শিশুর চিকিৎসার সক্ষমতা।",
+     "AI-চালিত ভেন্টিলেটর এবং CRRT মেশিনের বৈশিষ্ট্য।",
+     "আয়ুষ্মান ভারতের অধীনে বিনামূল্যে চিকিৎসার সুবিধা।"
+    ],
+    "static_gk": "PGIMER হলো চণ্ডীগড়ে অবস্থিত একটি প্রধান চিকিৎসা ও গবেষণা প্রতিষ্ঠান।",
+    "mcqs": [
+     {
+      "question": "PGIMER-এ সদ্য উদ্বোধন হওয়া পেডিয়াট্রিক ICU-তে কতগুলো শয্যা রয়েছে?",
+      "options": [
+       "১০",
+       "১২",
+       "১৬",
+       "২০"
+      ],
+      "explanation": "PGIMER-এ সদ্য উদ্বোধন হওয়া পেডিয়াট্রিক ICU একটি ১৬ শয্যাবিশিষ্ট সুবিধা।"
+     },
+     {
+      "question": "নতুন PGIMER PICU-তে যোগ্য রোগীদের বিনামূল্যে চিকিৎসা প্রদান করে কোন স্কিম?",
+      "options": [
+       "আয়ুষ্মান ভারত",
+       "জন ঔষধি যোজনা",
+       "ন্যাশনাল হেলথ মিশন",
+       "স্বাস্থ্য সুরক্ষা যোজনা"
+      ],
+      "explanation": "যোগ্য রোগীরা আয়ুষ্মান ভারত স্কিমের অধীনে বিনামূল্যে চিকিৎসা পান।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "पीजीआईएमईआर (PGIMER) चंडीगढ़ में नए विश्व स्तरीय बाल चिकित्सा आईसीयू (ICU) का उद्घाटन",
+    "one_liner": "पीजीआईएमईआर (PGIMER) चंडीगढ़ ने न्यूनतम लागत पर सालाना 800-1,000 बच्चों को महत्वपूर्ण देखभाल प्रदान करने के लिए 16 बिस्तरों वाले उन्नत बाल चिकित्सा आईसीयू (ICU) का उद्घाटन किया।",
+    "summary": "पीजीआईएमईआर (PGIMER), चंडीगढ़ ने अपने एडवांस्ड पीडियाट्रिक सेंटर में अत्याधुनिक 16 बिस्तरों वाले बाल चिकित्सा गहन देखभाल इकाई (PICU) का उद्घाटन किया है। यह सुविधा एआई-सक्षम वेंटिलेटर, उन्नत रोगी निगरानी प्रणाली और सतत रीनल रिप्लेसमेंट थेरेपी (CRRT) मशीनों से लैस है। एक प्रमुख रेफरल केंद्र के रूप में काम करने के लिए डिज़ाइन किया गया, इसका उद्देश्य सालाना 800-1,000 गंभीर रूप से बीमार बच्चों का इलाज करना है। यह इकाई आयुष्मान भारत योजना के तहत पात्र रोगियों के लिए मुफ्त इलाज उपलब्ध कराते हुए न्यूनतम लागत पर उच्च अंत महत्वपूर्ण देखभाल प्रदान करती है।",
+    "points": [
+     "पीजीआईएमईआर (PGIMER) में 16 बिस्तरों वाले उन्नत PICU का उद्घाटन।",
+     "सालाना 800-1,000 बच्चों का इलाज करने की क्षमता।",
+     "एआई-सक्षम वेंटिलेटर और CRRT मशीनों की विशेषताएं।",
+     "आयुष्मान भारत के तहत मुफ्त इलाज उपलब्ध।"
+    ],
+    "static_gk": "पीजीआईएमईआर (PGIMER) चंडीगढ़ में स्थित एक प्रमुख चिकित्सा और अनुसंधान संस्थान है।",
+    "mcqs": [
+     {
+      "question": "पीजीआईएमईआर (PGIMER) में नव उद्घाटन बाल चिकित्सा आईसीयू (ICU) में कितने बिस्तर हैं?",
+      "options": [
+       "10",
+       "12",
+       "16",
+       "20"
+      ],
+      "explanation": "पीजीआईएमईआर (PGIMER) में नव उद्घाटन बाल चिकित्सा आईसीयू 16 बिस्तरों की सुविधा है।"
+     },
+     {
+      "question": "कौन सी योजना नए पीजीआईएमईआर (PGIMER) PICU में पात्र रोगियों को मुफ्त इलाज प्रदान करती है?",
+      "options": [
+       "आयुष्मान भारत",
+       "जन औषधि योजना",
+       "राष्ट्रीय स्वास्थ्य मिशन",
+       "स्वास्थ्य सुरक्षा योजना"
+      ],
+      "explanation": "पात्र रोगियों को आयुष्मान भारत योजना के तहत मुफ्त इलाज मिलता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "PGIMER चंदीगड येथे नवीन जागतिक दर्जाच्या बालरोग ICU चे उद्घाटन",
+    "one_liner": "PGIMER चंदीगडने वार्षिक 800-1,000 बालकांना किमान खर्चात गंभीर उपचार देण्यासाठी 16 खाटांच्या प्रगत बालरोग ICU चे उद्घाटन केले.",
+    "summary": "PGIMER, चंदीगडने त्यांच्या प्रगत बालरोग केंद्रात (Advanced Paediatric Centre) अत्याधुनिक 16 खाटांच्या बालरोग अतिदक्षता विभागाचे (PICU) उद्घाटन केले आहे. ही सुविधा AI-सक्षम व्हेंटिलेटर, प्रगत रुग्ण मॉनिटरिंग सिस्टम आणि कंटीन्यूअस रीनल रिप्लेसमेंट थेरपी (CRRT) मशीनने सुसज्ज आहे. एक प्रमुख संदर्भ केंद्र म्हणून काम करण्यासाठी डिझाइन केलेले, हे केंद्र दरवर्षी 800-1,000 गंभीर आजारी मुलांवर उपचार करण्याचे उद्दिष्ट ठेवते. हे युनिट किमान खर्चात उच्च दर्जाचे गंभीर उपचार प्रदान करते, ज्यामध्ये आयुष्मान भारत योजनेअंतर्गत पात्र रुग्णांसाठी मोफत उपचार उपलब्ध आहेत.",
+    "points": [
+     "PGIMER मध्ये 16 खाटांच्या प्रगत PICU चे उद्घाटन.",
+     "दरवर्षी 800-1,000 मुलांवर उपचार करण्याची क्षमता.",
+     "AI-सक्षम व्हेंटिलेटर आणि CRRT मशीनची वैशिष्ट्ये.",
+     "आयुष्मान भारत योजनेअंतर्गत मोफत उपचार उपलब्ध."
+    ],
+    "static_gk": "PGIMER ही चंदीगडमधील एक प्रमुख वैद्यकीय आणि संशोधन संस्था आहे.",
+    "mcqs": [
+     {
+      "question": "PGIMER मधील नव्याने उद्घाटन झालेल्या बालरोग ICU मध्ये किती खाटा आहेत?",
+      "options": [
+       "10",
+       "12",
+       "16",
+       "20"
+      ],
+      "explanation": "PGIMER मधील नव्याने उद्घाटन झालेला बालरोग ICU हा 16 खाटांचा विभाग आहे."
+     },
+     {
+      "question": "नवीन PGIMER PICU मध्ये पात्र रुग्णांना मोफत उपचार कोणती योजना प्रदान करते?",
+      "options": [
+       "आयुष्मान भारत",
+       "जन औषधी योजना",
+       "राष्ट्रीय आरोग्य अभियान",
+       "स्वास्थ्य सुरक्षा योजना"
+      ],
+      "explanation": "पात्र रुग्ण आयुष्मान भारत योजनेअंतर्गत मोफत उपचार मिळवतात."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Postgraduate Institute of Medical Education and Research",
+    "short": "PGIMER",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Chandigarh",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Capital of Chandigarh: Chandigarh"
+   }
+  ]
+ },
+ {
+  "id": "e8c265062abb",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "karnataka",
+  "category": "national",
+  "tags": [
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Bengaluru",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350386",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "DoT announces All India National-Level Telecom Quiz Competition for students",
+    "one_liner": "The Department of Telecommunications is organizing a national-level telecom quiz for students in Classes IX to XII during December 2026 and January 2027.",
+    "summary": "The Department of Telecommunications (DoT) has launched a nationwide quiz competition for students in Classes IX to XII. The event covers topics like India's telecom history, cybersecurity, satellite networks, and indigenous innovation. The competition features an online preliminary stage followed by in-person zonal and national rounds. Winners at the national level will receive cash prizes up to ₹3 lakh, with the finale to be broadcast on national television.",
+    "points": [
+     "Target audience: Students of Classes IX to XII.",
+     "Competition timeline: December 2026 and January 2027.",
+     "National Champion prize: ₹3 lakh and a trophy.",
+     "Format: Online preliminary round followed by in-person zonal and national finals."
+    ],
+    "static_gk": "The Department of Telecommunications functions under the Ministry of Communications, Government of India.",
+    "mcqs": [
+     {
+      "question": "What is the top cash prize for the Champion Team at the national level of the telecom quiz?",
+      "options": [
+       "₹1 lakh",
+       "₹2 lakh",
+       "₹3 lakh",
+       "₹50,000"
+      ],
+      "explanation": "The Champion Team at the national level will win ₹3 lakh and a trophy."
+     },
+     {
+      "question": "Which students are eligible to participate in the All India National-Level Telecom Quiz?",
+      "options": [
+       "Classes VI to VIII",
+       "Classes IX to XII",
+       "Undergraduate students",
+       "Postgraduate students"
+      ],
+      "explanation": "The competition is specifically designed for students in Classes IX to XII."
+     }
+    ]
+   },
+   "bn": {
+    "title": "DoT শিক্ষার্থীদের জন্য সর্বভারতীয় জাতীয় স্তরের টেলিকম কুইজ প্রতিযোগিতার ঘোষণা করেছে",
+    "one_liner": "টেলিযোগাযোগ বিভাগ (DoT) ২০২৬ সালের ডিসেম্বর এবং ২০২৭ সালের জানুয়ারি মাসে নবম থেকে দ্বাদশ শ্রেণির শিক্ষার্থীদের জন্য একটি জাতীয় স্তরের টেলিকম কুইজের আয়োজন করছে।",
+    "summary": "টেলিযোগাযোগ বিভাগ (DoT) নবম থেকে দ্বাদশ শ্রেণির শিক্ষার্থীদের জন্য একটি দেশব্যাপী কুইজ প্রতিযোগিতার সূচনা করেছে। এই ইভেন্টে ভারতের টেলিকম ইতিহাস, সাইবার নিরাপত্তা, স্যাটেলাইট নেটওয়ার্ক এবং দেশীয় উদ্ভাবনের মতো বিষয়গুলো অন্তর্ভুক্ত রয়েছে। প্রতিযোগিতায় একটি অনলাইন প্রাথমিক পর্যায়ের পর সশরীরে জোনাল এবং জাতীয় রাউন্ড অনুষ্ঠিত হবে। জাতীয় স্তরের বিজয়ীরা ৩ লক্ষ টাকা পর্যন্ত নগদ পুরস্কার পাবেন এবং চূড়ান্ত পর্বটি জাতীয় টেলিভিশনে সম্প্রচার করা হবে।",
+    "points": [
+     "লক্ষ্যবস্তু দর্শক: নবম থেকে দ্বাদশ শ্রেণির শিক্ষার্থী।",
+     "প্রতিযোগিতার সময়কাল: ২০২৬ সালের ডিসেম্বর এবং ২০২৭ সালের জানুয়ারি।",
+     "জাতীয় চ্যাম্পিয়ন পুরস্কার: ৩ লক্ষ টাকা এবং একটি ট্রফি।",
+     "বিন্যাস: অনলাইন প্রাথমিক রাউন্ডের পর সশরীরে জোনাল এবং জাতীয় ফাইনাল।"
+    ],
+    "static_gk": "টেলিযোগাযোগ বিভাগ ভারত সরকারের যোগাযোগ মন্ত্রকের অধীনে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "টেলিকম কুইজের জাতীয় স্তরের চ্যাম্পিয়ন দলের জন্য সর্বোচ্চ নগদ পুরস্কার কত?",
+      "options": [
+       "১ লক্ষ টাকা",
+       "২ লক্ষ টাকা",
+       "৩ লক্ষ টাকা",
+       "৫০,০০০ টাকা"
+      ],
+      "explanation": "জাতীয় স্তরের চ্যাম্পিয়ন দল ৩ লক্ষ টাকা এবং একটি ট্রফি জিতবে।"
+     },
+     {
+      "question": "সর্বভারতীয় জাতীয় স্তরের টেলিকম কুইজে কোন শিক্ষার্থীরা অংশগ্রহণের যোগ্য?",
+      "options": [
+       "ষষ্ঠ থেকে অষ্টম শ্রেণি",
+       "নবম থেকে দ্বাদশ শ্রেণি",
+       "স্নাতক স্তরের শিক্ষার্থী",
+       "স্নাতকোত্তর স্তরের শিক্ষার্থী"
+      ],
+      "explanation": "এই প্রতিযোগিতাটি বিশেষভাবে নবম থেকে দ্বাদশ শ্রেণির শিক্ষার্থীদের জন্য তৈরি করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "दूरसंचार विभाग (DoT) ने छात्रों के लिए अखिल भारतीय राष्ट्रीय स्तर की दूरसंचार क्विज़ प्रतियोगिता की घोषणा की",
+    "one_liner": "दूरसंचार विभाग (DoT) दिसंबर 2026 और जनवरी 2027 के दौरान कक्षा IX से XII के छात्रों के लिए एक राष्ट्रीय स्तर की दूरसंचार क्विज़ का आयोजन कर रहा है।",
+    "summary": "दूरसंचार विभाग (DoT) ने कक्षा IX से XII के छात्रों के लिए एक राष्ट्रव्यापी क्विज़ प्रतियोगिता शुरू की है। यह कार्यक्रम भारत के दूरसंचार इतिहास, साइबर सुरक्षा, उपग्रह नेटवर्क और स्वदेशी नवाचार जैसे विषयों को कवर करता है। इस प्रतियोगिता में एक ऑनलाइन प्रारंभिक चरण के बाद व्यक्तिगत रूप से जोनल और राष्ट्रीय राउंड शामिल हैं। राष्ट्रीय स्तर पर विजेताओं को 3 लाख रुपये तक के नकद पुरस्कार मिलेंगे, और इसका फाइनल राष्ट्रीय टेलीविजन पर प्रसारित किया जाएगा।",
+    "points": [
+     "लक्ष्य दर्शक: कक्षा IX से XII के छात्र।",
+     "प्रतियोगिता समयरेखा: दिसंबर 2026 और जनवरी 2027।",
+     "राष्ट्रीय चैंपियन पुरस्कार: 3 लाख रुपये और एक ट्रॉफी।",
+     "प्रारूप: ऑनलाइन प्रारंभिक दौर जिसके बाद व्यक्तिगत रूप से जोनल और राष्ट्रीय फाइनल होंगे।"
+    ],
+    "static_gk": "दूरसंचार विभाग भारत सरकार के संचार मंत्रालय के अधीन कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "दूरसंचार क्विज़ के राष्ट्रीय स्तर पर चैंपियन टीम के लिए शीर्ष नकद पुरस्कार क्या है?",
+      "options": [
+       "1 लाख रुपये",
+       "2 लाख रुपये",
+       "3 लाख रुपये",
+       "50,000 रुपये"
+      ],
+      "explanation": "राष्ट्रीय स्तर की चैंपियन टीम 3 लाख रुपये और एक ट्रॉफी जीतेगी।"
+     },
+     {
+      "question": "अखिल भारतीय राष्ट्रीय स्तर की दूरसंचार क्विज़ में भाग लेने के लिए कौन से छात्र पात्र हैं?",
+      "options": [
+       "कक्षा VI से VIII",
+       "कक्षा IX से XII",
+       "स्नातक छात्र",
+       "स्नातकोत्तर छात्र"
+      ],
+      "explanation": "यह प्रतियोगिता विशेष रूप से कक्षा IX से XII के छात्रों के लिए डिज़ाइन की गई है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "DoT ने विद्यार्थ्यांसाठी अखिल भारतीय राष्ट्रीय-स्तरीय टेलिकॉम क्विझ स्पर्धेची घोषणा केली",
+    "one_liner": "दूरसंचार विभाग (Department of Telecommunications - DoT) डिसेंबर 2026 आणि जानेवारी 2027 दरम्यान इयत्ता नववी ते बारावीच्या विद्यार्थ्यांसाठी राष्ट्रीय-स्तरीय टेलिकॉम क्विझ आयोजित करत आहे.",
+    "summary": "दूरसंचार विभागाने (DoT) इयत्ता नववी ते बारावीच्या विद्यार्थ्यांसाठी एक देशव्यापी प्रश्नमंजुषा स्पर्धा सुरू केली आहे. या स्पर्धेत भारताचा दूरसंचार इतिहास, सायबर सुरक्षा, उपग्रह नेटवर्क आणि स्वदेशी नवोपक्रम यांसारख्या विषयांचा समावेश आहे. या स्पर्धेत ऑनलाइन प्राथमिक फेरी आणि त्यानंतर प्रत्यक्ष क्षेत्रीय (zonal) आणि राष्ट्रीय फेऱ्यांचा समावेश आहे. राष्ट्रीय स्तरावरील विजेत्यांना 3 लाख रुपयांपर्यंतची रोख बक्षिसे दिली जातील आणि अंतिम फेरीचे प्रक्षेपण राष्ट्रीय दूरदर्शनवर केले जाईल.",
+    "points": [
+     "लक्ष्यित गट: इयत्ता नववी ते बारावीचे विद्यार्थी.",
+     "स्पर्धेचे वेळापत्रक: डिसेंबर 2026 आणि जानेवारी 2027.",
+     "राष्ट्रीय चॅम्पियन बक्षीस: 3 लाख रुपये आणि ट्रॉफी.",
+     "स्वरूप: ऑनलाइन प्राथमिक फेरी आणि त्यानंतर प्रत्यक्ष क्षेत्रीय आणि राष्ट्रीय अंतिम फेरी."
+    ],
+    "static_gk": "दूरसंचार विभाग हा भारत सरकारच्या दळणवळण मंत्रालयांतर्गत (Ministry of Communications) कार्य करतो.",
+    "mcqs": [
+     {
+      "question": "टेलिकॉम क्विझच्या राष्ट्रीय स्तरावरील चॅम्पियन टीमसाठी सर्वोच्च रोख बक्षीस किती आहे?",
+      "options": [
+       "1 लाख रुपये",
+       "2 लाख रुपये",
+       "3 लाख रुपये",
+       "50,000 रुपये"
+      ],
+      "explanation": "राष्ट्रीय स्तरावरील चॅम्पियन टीमला 3 लाख रुपये आणि ट्रॉफी मिळेल."
+     },
+     {
+      "question": "अखिल भारतीय राष्ट्रीय-स्तरीय टेलिकॉम क्विझमध्ये कोणते विद्यार्थी सहभागी होण्यास पात्र आहेत?",
+      "options": [
+       "इयत्ता सहावी ते आठवी",
+       "इयत्ता नववी ते बारावी",
+       "पदवीधर विद्यार्थी",
+       "पदव्युत्तर विद्यार्थी"
+      ],
+      "explanation": "ही स्पर्धा विशेषतः इयत्ता नववी ते बारावीच्या विद्यार्थ्यांसाठी तयार करण्यात आली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Department of Telecommunications",
+    "short": "DoT",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": [
+   {
+    "en": "Headquarters of Department of Telecommunications: New Delhi",
+    "bn": "টেলিযোগাযোগ বিভাগ-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "दूरसंचार विभाग का मुख्यालय: नई दिल्ली"
+   }
+  ]
+ },
+ {
+  "id": "d18dde2bae5d",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "gujarat",
+  "category": "national",
+  "tags": [
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Ahmedabad",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350374",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Gujarat’s 8th N-Gen Post Office inaugurated at Gujarat University",
+    "one_liner": "The 8th N-Gen Post Office in Gujarat was inaugurated at Gujarat University, offering modern amenities like Wi-Fi and digital services to students.",
+    "summary": "The Department of Posts inaugurated Gujarat's 8th N-Gen (Next Gen) Post Office at Gujarat University, Ahmedabad. This initiative aims to modernize post offices on educational campuses to better serve the youth. The facility provides services such as Wi-Fi, a cafeteria, a mini-library, and UPI-based digital payments. It also offers a 10% discount on Speed Post and parcel services for students, operating under the philosophy of 'Of the Students, By the Students and For the Students'.",
+    "points": [
+     "Location: Gujarat University, Ahmedabad.",
+     "Total N-Gen Post Offices in Gujarat: 8.",
+     "Key features: Wi-Fi, cafeteria, mini-library, and UPI-based payments.",
+     "Student benefit: 10% discount on Speed Post and parcel services."
+    ],
+    "static_gk": "The Department of Posts operates under the Ministry of Communications, Government of India.",
+    "mcqs": [
+     {
+      "question": "How many N-Gen Post Offices are currently operational in Gujarat?",
+      "options": [
+       "2",
+       "5",
+       "8",
+       "10"
+      ],
+      "explanation": "Postmaster General Krishna Kumar Yadav confirmed that a total of eight N-Gen Post Offices are now operational in Gujarat."
+     },
+     {
+      "question": "What discount do students receive on Speed Post and parcel services at the N-Gen Post Office?",
+      "options": [
+       "5%",
+       "10%",
+       "15%",
+       "20%"
+      ],
+      "explanation": "The N-Gen Post Office offers a special 10% discount on Speed Post and parcel services for students."
+     }
+    ]
+   },
+   "bn": {
+    "title": "গুজরাট বিশ্ববিদ্যালয়ের অষ্টম এন-জেন (N-Gen) পোস্ট অফিসের উদ্বোধন",
+    "one_liner": "গুজরাটের অষ্টম এন-জেন পোস্ট অফিসটি গুজরাট বিশ্ববিদ্যালয়ে উদ্বোধন করা হয়েছে, যা শিক্ষার্থীদের জন্য ওয়াই-ফাই এবং ডিজিটাল পরিষেবার মতো আধুনিক সুযোগ-সুবিধা প্রদান করে।",
+    "summary": "ডাক বিভাগ আহমেদাবাদের গুজরাট বিশ্ববিদ্যালয়ে গুজরাটের অষ্টম এন-জেন (নেক্সট জেন) পোস্ট অফিসের উদ্বোধন করেছে। এই উদ্যোগের লক্ষ্য হলো যুবকদের আরও ভালোভাবে সেবা দেওয়ার জন্য শিক্ষাঙ্গনে পোস্ট অফিসগুলোকে আধুনিকীকরণ করা। এই কেন্দ্রটি ওয়াই-ফাই, ক্যাফেটেরিয়া, মিনি-লাইব্রেরি এবং ইউপিআই-ভিত্তিক ডিজিটাল পেমেন্টের মতো পরিষেবা প্রদান করে। এটি 'শিক্ষার্থীদের দ্বারা, শিক্ষার্থীদের জন্য এবং শিক্ষার্থীদের' দর্শনের অধীনে কাজ করে এবং শিক্ষার্থীদের জন্য স্পিড পোস্ট ও পার্সেল পরিষেবায় ১০% ছাড় দেয়।",
+    "points": [
+     "অবস্থান: গুজরাট বিশ্ববিদ্যালয়, আহমেদাবাদ।",
+     "গুজরাটে মোট এন-জেন পোস্ট অফিসের সংখ্যা: ৮।",
+     "মূল বৈশিষ্ট্য: ওয়াই-ফাই, ক্যাফেটেরিয়া, মিনি-লাইব্রেরি এবং ইউপিআই-ভিত্তিক পেমেন্ট।",
+     "শিক্ষার্থীদের সুবিধা: স্পিড পোস্ট এবং পার্সেল পরিষেবায় ১০% ছাড়।"
+    ],
+    "static_gk": "ডাক বিভাগ ভারত সরকারের যোগাযোগ মন্ত্রকের অধীনে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "গুজরাটে বর্তমানে কতগুলো এন-জেন পোস্ট অফিস চালু আছে?",
+      "options": [
+       "২",
+       "৫",
+       "৮",
+       "১০"
+      ],
+      "explanation": "পোস্টমাস্টার জেনারেল কৃষ্ণ কুমার যাদব নিশ্চিত করেছেন যে গুজরাটে মোট আটটি এন-জেন পোস্ট অফিস এখন চালু আছে।"
+     },
+     {
+      "question": "এন-জেন পোস্ট অফিসে স্পিড পোস্ট এবং পার্সেল পরিষেবায় শিক্ষার্থীরা কত শতাংশ ছাড় পায়?",
+      "options": [
+       "৫%",
+       "১০%",
+       "১৫%",
+       "২০%"
+      ],
+      "explanation": "এন-জেন পোস্ট অফিস শিক্ষার্থীদের জন্য স্পিড পোস্ট এবং পার্সেল পরিষেবায় বিশেষ ১০% ছাড় দেয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "गुजरात यूनिवर्सिटी में गुजरात के 8वें एन-जेन पोस्ट ऑफिस का उद्घाटन किया गया",
+    "one_liner": "गुजरात के 8वें एन-जेन (N-Gen) पोस्ट ऑफिस का उद्घाटन गुजरात यूनिवर्सिटी में किया गया, जो छात्रों को वाई-फाई और डिजिटल सेवाओं जैसी आधुनिक सुविधाएं प्रदान करता है।",
+    "summary": "डाक विभाग (Department of Posts) ने अहमदाबाद के गुजरात यूनिवर्सिटी में गुजरात के 8वें एन-जेन (नेक्स्ट जेन) पोस्ट ऑफिस का उद्घाटन किया। इस पहल का उद्देश्य युवाओं की बेहतर सेवा के लिए शैक्षणिक परिसरों में डाकघरों का आधुनिकीकरण करना है। यह सुविधा वाई-फाई, कैफेटेरिया, एक मिनी-पुस्तकालय और यूपीआई-आधारित डिजिटल भुगतान जैसी सेवाएं प्रदान करती है। यह 'छात्रों का, छात्रों द्वारा और छात्रों के लिए' के दर्शन के तहत काम करते हुए छात्रों के लिए स्पीड पोस्ट और पार्सल सेवाओं पर 10% की छूट भी प्रदान करता है।",
+    "points": [
+     "स्थान: गुजरात यूनिवर्सिटी, अहमदाबाद।",
+     "गुजरात में कुल एन-जेन पोस्ट ऑफिस: 8।",
+     "मुख्य विशेषताएं: वाई-फाई, कैफेटेरिया, मिनी-पुस्तकालय और यूपीआई-आधारित भुगतान।",
+     "छात्र लाभ: स्पीड पोस्ट और पार्सल सेवाओं पर 10% की छूट।"
+    ],
+    "static_gk": "डाक विभाग (Department of Posts) भारत सरकार के संचार मंत्रालय के अधीन कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "वर्तमान में गुजरात में कितने एन-जेन पोस्ट ऑफिस चालू हैं?",
+      "options": [
+       "2",
+       "5",
+       "8",
+       "10"
+      ],
+      "explanation": "पोस्ट मास्टर जनरल कृष्णा कुमार यादव ने पुष्टि की कि गुजरात में अब कुल आठ एन-जेन पोस्ट ऑफिस चालू हैं।"
+     },
+     {
+      "question": "एन-जेन पोस्ट ऑफिस में छात्रों को स्पीड पोस्ट और पार्सल सेवाओं पर कितनी छूट मिलती है?",
+      "options": [
+       "5%",
+       "10%",
+       "15%",
+       "20%"
+      ],
+      "explanation": "एन-जेन पोस्ट ऑफिस छात्रों के लिए स्पीड पोस्ट और पार्सल सेवाओं पर विशेष 10% की छूट प्रदान करता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "गुजरात विद्यापीठात गुजरातच्या 8 व्या N-Gen पोस्ट ऑफिसचे उद्घाटन",
+    "one_liner": "गुजरात विद्यापीठात गुजरातच्या 8 व्या N-Gen (नेक्स्ट जनरेशन) पोस्ट ऑफिसचे उद्घाटन झाले, जे विद्यार्थ्यांना वाय-फाय आणि डिजिटल सेवांसारख्या आधुनिक सुविधा प्रदान करते.",
+    "summary": "टपाल विभागाने (Department of Posts) अहमदाबाद येथील गुजरात विद्यापीठात गुजरातचे 8 वे N-Gen पोस्ट ऑफिस सुरू केले आहे. या उपक्रमाचा उद्देश तरुणांना अधिक चांगल्या प्रकारे सेवा देण्यासाठी शैक्षणिक परिसरातील पोस्ट ऑफिसचे आधुनिकीकरण करणे हा आहे. ही सुविधा वाय-फाय, कॅफेटेरिया, मिनी-लायब्ररी आणि यूपीआय (UPI) आधारित डिजिटल पेमेंट यांसारख्या सेवा प्रदान करते. हे पोस्ट ऑफिस 'विद्यार्थ्यांचे, विद्यार्थ्यांसाठी आणि विद्यार्थ्यांकडून' या तत्त्वज्ञानावर चालते आणि विद्यार्थ्यांना स्पीड पोस्ट आणि पार्सल सेवांवर 10% सवलत देते.",
+    "points": [
+     "ठिकाण: गुजरात विद्यापीठ, अहमदाबाद.",
+     "गुजरातमध्ये एकूण N-Gen पोस्ट ऑफिसची संख्या: 8.",
+     "प्रमुख वैशिष्ट्ये: वाय-फाय, कॅफेटेरिया, मिनी-लायब्ररी आणि यूपीआय आधारित पेमेंट.",
+     "विद्यार्थ्यांसाठी फायदा: स्पीड पोस्ट आणि पार्सल सेवांवर 10% सवलत."
+    ],
+    "static_gk": "टपाल विभाग भारत सरकारच्या दळणवळण मंत्रालयांतर्गत कार्य करतो.",
+    "mcqs": [
+     {
+      "question": "गुजरातमध्ये सध्या किती N-Gen पोस्ट ऑफिस कार्यरत आहेत?",
+      "options": [
+       "2",
+       "5",
+       "8",
+       "10"
+      ],
+      "explanation": "पोस्टमास्टर जनरल कृष्ण कुमार यादव यांनी पुष्टी केली की गुजरातमध्ये आता एकूण आठ N-Gen पोस्ट ऑफिस कार्यरत आहेत."
+     },
+     {
+      "question": "N-Gen पोस्ट ऑफिसमध्ये विद्यार्थ्यांना स्पीड पोस्ट आणि पार्सल सेवांवर किती सवलत मिळते?",
+      "options": [
+       "5%",
+       "10%",
+       "15%",
+       "20%"
+      ],
+      "explanation": "N-Gen पोस्ट ऑफिस विद्यार्थ्यांना स्पीड पोस्ट आणि पार्सल सेवांवर 10% विशेष सवलत देते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "India Post",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Gujarat University",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   }
+  ],
+  "importance": 4,
+  "gk": [
+   {
+    "en": "Headquarters of India Post: New Delhi",
+    "bn": "ভারতীয় ডাক-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय डाक का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय टपाल सेवा चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "India Post was established in 1854",
+    "bn": "ভারতীয় ডাক প্রতিষ্ঠিত হয় 1854 সালে",
+    "hi": "भारतीय डाक की स्थापना: 1854",
+    "mr": "भारतीय टपाल सेवा ची स्थापना: 1854"
+   }
+  ]
+ },
+ {
+  "id": "b372246bbea8",
+  "date": "2026-12-16",
+  "time": "2026-12-16T17:47+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "UPSC",
+   "Bank"
+  ],
+  "source_name": "IRDAI",
+  "source_url": "https://irdai.gov.in/documents/37343/366347/Press+Release+-+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86?version=1.0&t=1797420113949&download=true",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "IRDAI hosts 21st Annual Meeting and Conference of AFIR in Hyderabad",
+    "one_liner": "The 21st Annual Meeting of the Asian Forum of Insurance Regulators (AFIR) concluded in Hyderabad, focusing on digital infrastructure and market conduct.",
+    "summary": "The Insurance Regulatory and Development Authority of India (IRDAI) hosted the 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR) in Hyderabad. The conference focused on the Public Insurance Registry (PIR) as a digital public infrastructure, evolving market conduct supervision, and insurance outcomes in an interconnected world. The event facilitated knowledge exchange among international regulators to enhance policyholder protection, foster innovation, and build resilient insurance markets across the Asian region.",
+    "points": [
+     "Host: Insurance Regulatory and Development Authority of India (IRDAI).",
+     "Venue: Manthan Hall, Hyderabad.",
+     "Key topic: Public Insurance Registry (PIR) as digital public infrastructure.",
+     "Participants included: IAIS, NAIC, and Asian Development Bank."
+    ],
+    "static_gk": "The headquarters of the Insurance Regulatory and Development Authority of India (IRDAI) is located in Hyderabad.",
+    "mcqs": [
+     {
+      "question": "Which organization hosted the 21st Annual Meeting of the Asian Forum of Insurance Regulators?",
+      "options": [
+       "Reserve Bank of India",
+       "Insurance Regulatory and Development Authority of India",
+       "Securities and Exchange Board of India",
+       "Asian Development Bank"
+      ],
+      "explanation": "The conference was hosted by the Insurance Regulatory and Development Authority of India (IRDAI) in Hyderabad."
+     },
+     {
+      "question": "What is the primary objective of the Public Insurance Registry (PIR) discussed at the conference?",
+      "options": [
+       "To increase insurance premiums",
+       "To act as a common digital infrastructure for insurance information",
+       "To replace private insurance companies",
+       "To provide direct insurance coverage to citizens"
+      ],
+      "explanation": "The PIR is envisioned as a common digital infrastructure to address the fragmentation of insurance information and improve transparency."
+     }
+    ]
+   },
+   "bn": {
+    "title": "IRDAI হায়দ্রাবাদে AFIR-এর ২১তম বার্ষিক সভা ও সম্মেলনের আয়োজন করেছে",
+    "one_liner": "এশিয়ান ফোরাম অফ ইন্স্যুরেন্স রেগুলেটরস (AFIR)-এর ২১তম বার্ষিক সভা হায়দ্রাবাদে শেষ হয়েছে, যেখানে ডিজিটাল পরিকাঠামো এবং বাজার আচরণের ওপর আলোকপাত করা হয়েছে।",
+    "summary": "ইনস্যুরেন্স রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি অফ ইন্ডিয়া (IRDAI) হায়দ্রাবাদে এশিয়ান ফোরাম অফ ইন্স্যুরেন্স রেগুলেটরস (AFIR)-এর ২১তম বার্ষিক সভা ও সম্মেলনের আয়োজন করেছে। সম্মেলনটি ডিজিটাল পাবলিক ইনফ্রাস্ট্রাকচার হিসেবে পাবলিক ইন্স্যুরেন্স রেজিস্ট্রি (PIR), বাজার আচরণের তত্ত্বাবধানের বিবর্তন এবং একটি আন্তঃসংযুক্ত বিশ্বে বীমার ফলাফলের ওপর আলোকপাত করেছে। এই ইভেন্টটি পলিসিহোল্ডারদের সুরক্ষা বৃদ্ধি, উদ্ভাবনকে উৎসাহিত করা এবং এশীয় অঞ্চল জুড়ে স্থিতিস্থাপক বীমা বাজার গড়ে তোলার জন্য আন্তর্জাতিক নিয়ন্ত্রকদের মধ্যে জ্ঞান বিনিময়ের সুবিধা প্রদান করেছে।",
+    "points": [
+     "আয়োজক: ইনস্যুরেন্স রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি অফ ইন্ডিয়া (IRDAI)।",
+     "স্থান: মন্থন হল, হায়দ্রাবাদ।",
+     "মূল বিষয়: ডিজিটাল পাবলিক ইনফ্রাস্ট্রাকচার হিসেবে পাবলিক ইন্স্যুরেন্স রেজিস্ট্রি (PIR)।",
+     "অংশগ্রহণকারীদের মধ্যে ছিল: IAIS, NAIC এবং এশিয়ান ডেভেলপমেন্ট ব্যাংক।"
+    ],
+    "static_gk": "ইনস্যুরেন্স রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি অফ ইন্ডিয়া (IRDAI)-এর সদর দপ্তর হায়দ্রাবাদে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন সংস্থা এশিয়ান ফোরাম অফ ইন্স্যুরেন্স রেগুলেটরস-এর ২১তম বার্ষিক সভার আয়োজন করেছে?",
+      "options": [
+       "রিজার্ভ ব্যাংক অফ ইন্ডিয়া",
+       "ইনস্যুরেন্স রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি অফ ইন্ডিয়া",
+       "সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া",
+       "এশিয়ান ডেভেলপমেন্ট ব্যাংক"
+      ],
+      "explanation": "সম্মেলনটি হায়দ্রাবাদে ইনস্যুরেন্স রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি অফ ইন্ডিয়া (IRDAI) দ্বারা আয়োজিত হয়েছিল।"
+     },
+     {
+      "question": "সম্মেলনে আলোচিত পাবলিক ইন্স্যুরেন্স রেজিস্ট্রি (PIR)-এর মূল উদ্দেশ্য কী?",
+      "options": [
+       "বীমার প্রিমিয়াম বাড়ানো",
+       "বীমা তথ্যের জন্য একটি সাধারণ ডিজিটাল পরিকাঠামো হিসেবে কাজ করা",
+       "ব্যক্তিগত বীমা কোম্পানিগুলোকে প্রতিস্থাপন করা",
+       "নাগরিকদের সরাসরি বীমা কভারেজ প্রদান করা"
+      ],
+      "explanation": "PIR-কে বীমা তথ্যের খণ্ডন দূর করতে এবং স্বচ্ছতা উন্নত করার জন্য একটি সাধারণ ডিজিটাল পরিকাঠামো হিসেবে কল্পনা করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "IRDAI ने हैदराबाद में AFIR की 21वीं वार्षिक बैठक और सम्मेलन की मेजबानी की",
+    "one_liner": "एशियन फोरम ऑफ इंश्योरेंस रेगुलेटर्स (AFIR) की 21वीं वार्षिक बैठक हैदराबाद में संपन्न हुई, जिसमें डिजिटल बुनियादी ढांचे और बाजार आचरण पर ध्यान केंद्रित किया गया।",
+    "summary": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) ने हैदराबाद में एशियन फोरम ऑफ इंश्योरेंस रेगुलेटर्स (AFIR) की 21वीं वार्षिक बैठक और सम्मेलन की मेजबानी की। सम्मेलन डिजिटल सार्वजनिक बुनियादी ढांचे के रूप में पब्लिक इंश्योरेंस रजिस्ट्री (PIR), विकसित बाजार आचरण पर्यवेक्षण, और एक परस्पर जुड़ी दुनिया में बीमा परिणामों पर केंद्रित था। इस कार्यक्रम ने एशियाई क्षेत्र में पॉलिसीधारक सुरक्षा को बढ़ाने, नवाचार को बढ़ावा देने और लचीले बीमा बाजारों के निर्माण के लिए अंतरराष्ट्रीय नियामकों के बीच ज्ञान के आदान-प्रदान को सुविधाजनक बनाया।",
+    "points": [
+     "मेजबान: भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI)।",
+     "स्थान: मंथन हॉल, हैदराबाद।",
+     "मुख्य विषय: डिजिटल सार्वजनिक बुनियादी ढांचे के रूप में पब्लिक इंश्योरेंस रजिस्ट्री (PIR)।",
+     "भाग लेने वालों में शामिल: IAIS, NAIC, और एशियाई विकास बैंक।"
+    ],
+    "static_gk": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) का मुख्यालय हैदराबाद में स्थित है।",
+    "mcqs": [
+     {
+      "question": "किस संगठन ने एशियन फोरम ऑफ इंश्योरेंस रेगुलेटर्स की 21वीं वार्षिक बैठक की मेजबानी की?",
+      "options": [
+       "भारतीय रिजर्व बैंक",
+       "भारतीय बीमा विनियामक और विकास प्राधिकरण",
+       "भारतीय प्रतिभूति और विनिमय बोर्ड",
+       "एशियाई विकास बैंक"
+      ],
+      "explanation": "सम्मेलन की मेजबानी हैदराबाद में भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) द्वारा की गई थी।"
+     },
+     {
+      "question": "सम्मेलन में चर्चा की गई पब्लिक इंश्योरेंस रजिस्ट्री (PIR) का प्राथमिक उद्देश्य क्या है?",
+      "options": [
+       "बीमा प्रीमियम बढ़ाना",
+       "बीमा जानकारी के लिए एक सामान्य डिजिटल बुनियादी ढांचे के रूप में कार्य करना",
+       "निजी बीमा कंपनियों को बदलना",
+       "नागरिकों को प्रत्यक्ष बीमा कवरेज प्रदान करना"
+      ],
+      "explanation": "PIR की परिकल्पना बीमा जानकारी के विखंडन को दूर करने और पारदर्शिता में सुधार करने के लिए एक सामान्य डिजिटल बुनियादी ढांचे के रूप में की गई है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "IRDAI ने हैदराबादमध्ये AFIR ची 21 वी वार्षिक बैठक आणि परिषद आयोजित केली",
+    "one_liner": "आशियाई विमा नियामक मंचाची (Asian Forum of Insurance Regulators - AFIR) 21 वी वार्षिक बैठक हैदराबादमध्ये संपन्न झाली, ज्यामध्ये डिजिटल पायाभूत सुविधा आणि बाजार वर्तणुकीवर लक्ष केंद्रित करण्यात आले.",
+    "summary": "भारतीय विमा नियामक आणि विकास प्राधिकरणाने (Insurance Regulatory and Development Authority of India - IRDAI) हैदराबादमध्ये आशियाई विमा नियामक मंचाची (AFIR) 21 वी वार्षिक बैठक आणि परिषद आयोजित केली होती. या परिषदेत डिजिटल सार्वजनिक पायाभूत सुविधा म्हणून सार्वजनिक विमा नोंदणी (Public Insurance Registry - PIR), विकसित होणारी बाजार वर्तणूक देखरेख आणि एकमेकांशी जोडलेल्या जगात विम्याचे परिणाम यावर लक्ष केंद्रित करण्यात आले. या कार्यक्रमामुळे धोरणकर्त्यांचे संरक्षण वाढवण्यासाठी, नाविन्यपूर्णतेला चालना देण्यासाठी आणि आशियाई प्रदेशात लवचिक विमा बाजारपेठ निर्माण करण्यासाठी आंतरराष्ट्रीय नियामकांमध्ये ज्ञानाची देवाणघेवाण सुलभ झाली.",
+    "points": [
+     "आयोजक: भारतीय विमा नियामक आणि विकास प्राधिकरण (IRDAI).",
+     "ठिकाण: मंथन हॉल, हैदराबाद.",
+     "प्रमुख विषय: डिजिटल सार्वजनिक पायाभूत सुविधा म्हणून सार्वजनिक विमा नोंदणी (PIR).",
+     "सहभागी: IAIS, NAIC आणि आशियाई विकास बँक (Asian Development Bank)."
+    ],
+    "static_gk": "भारतीय विमा नियामक आणि विकास प्राधिकरणाचे (IRDAI) मुख्यालय हैदराबाद येथे आहे.",
+    "mcqs": [
+     {
+      "question": "आशियाई विमा नियामक मंचाची 21 वी वार्षिक बैठक कोणत्या संस्थेने आयोजित केली होती?",
+      "options": [
+       "भारतीय रिझर्व्ह बँक (RBI)",
+       "भारतीय विमा नियामक आणि विकास प्राधिकरण (IRDAI)",
+       "भारतीय रोखे आणि विनिमय मंडळ (SEBI)",
+       "आशियाई विकास बँक"
+      ],
+      "explanation": "ही परिषद हैदराबादमध्ये भारतीय विमा नियामक आणि विकास प्राधिकरणाने (IRDAI) आयोजित केली होती."
+     },
+     {
+      "question": "परिषदेत चर्चा केलेल्या सार्वजनिक विमा नोंदणीचा (PIR) मुख्य उद्देश काय आहे?",
+      "options": [
+       "विमा हप्ते वाढवणे",
+       "विमा माहितीसाठी एक सामायिक डिजिटल पायाभूत सुविधा म्हणून काम करणे",
+       "खाजगी विमा कंपन्यांची जागा घेणे",
+       "नागरिकांना थेट विमा संरक्षण प्रदान करणे"
+      ],
+      "explanation": "PIR ही विमा माहितीची विखुरलेली स्थिती दूर करण्यासाठी आणि पारदर्शकता सुधारण्यासाठी एक सामायिक डिजिटल पायाभूत सुविधा म्हणून कल्पिलेली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Insurance Regulatory and Development Authority of India",
+    "short": "IRDAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Asian Forum of Insurance Regulators",
+    "short": "AFIR",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Insurance Regulatory and Development Authority: Hyderabad",
+    "hi": "बीमा विनियामक और विकास प्राधिकरण का मुख्यालय: हैदराबाद",
+    "mr": "विमा नियामक आणि विकास प्राधिकरण चे मुख्यालय: हैदराबाद"
+   }
+  ]
+ },
+ {
   "id": "dcd284ad91d8",
   "date": "2026-12-16",
   "time": "2026-12-16T13:50+05:30",

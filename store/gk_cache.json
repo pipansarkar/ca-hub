@@ -4388,5 +4388,148 @@
 "mr": "खाद्य व कृषी संस्था ची स्थापना: 1945"
 }
 ]
+},
+"organisation:True:national mission for clean ganga": {
+"at": "2026-12-16",
+"facts": []
+},
+"organisation:True:national institute of hydrology": {
+"at": "2026-12-16",
+"facts": []
+},
+"organisation:True:indian institute of technology roorkee": {
+"at": "2026-12-16",
+"facts": []
+},
+"place:True:ganga river": {
+"at": "2026-12-16",
+"facts": []
+},
+"organisation:True:eastern naval command": {
+"at": "2026-12-16",
+"facts": [
+{
+"en": "Headquarters of Eastern Naval Command: Visakhapatnam",
+"bn": "পূর্ব নৌসেনা কমান্ড-এর সদর দপ্তর: বিশাখাপত্তনম",
+"mr": "पूर्व नौदल कमान चे मुख्यालय: विशाखापट्टणम"
+}
+]
+},
+"place:True:visakhapatnam": {
+"at": "2026-12-16",
+"facts": []
+},
+"organisation:True:all india institute of medical sciences kalyani": {
+"at": "2026-12-16",
+"facts": [
+{
+"en": "Headquarters of All India Institute of Medical Sciences, Kalyani: Kalyani",
+"bn": "অখিল ভারতীয় আয়ুর্বিজ্ঞান সংস্থান, কল্যাণী-এর সদর দপ্তর: কল্যাণী",
+"hi": "अखिल भारतीय आयुर्विज्ञान संस्थान, कल्याणी का मुख्यालय: कल्याणी, पश्चिम बंगाल",
+"mr": "अखिल भारतीय आयुर्विज्ञान संस्थान चे मुख्यालय: कल्याणी"
+},
+{
+"en": "All India Institute of Medical Sciences, Kalyani was established in 2019",
+"bn": "অখিল ভারতীয় আয়ুর্বিজ্ঞান সংস্থান, কল্যাণী প্রতিষ্ঠিত হয় 2019 সালে",
+"hi": "अखिल भारतीय आयुर्विज्ञान संस्थान, कल्याणी की स्थापना: 2019",
+"mr": "अखिल भारतीय आयुर्विज्ञान संस्थान ची स्थापना: 2019"
+}
+]
+},
+"organisation:True:border roads organisation": {
+"at": "2026-12-16",
+"facts": [
+{
+"en": "Headquarters of Border Roads Organisation: New Delhi",
+"bn": "সীমান্ত সড়ক সংস্থা-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "सीमा सड़क संगठन का मुख्यालय: नई दिल्ली",
+"mr": "सीमा रस्ते संघटना चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Border Roads Organisation was established in 1960",
+"bn": "সীমান্ত সড়ক সংস্থা প্রতিষ্ঠিত হয় 1960 সালে",
+"hi": "सीमा सड़क संगठन की स्थापना: 1960",
+"mr": "सीमा रस्ते संघटना ची स्थापना: 1960"
+}
+]
+},
+"organisation:True:syama prasad mookerjee port kolkata": {
+"at": "2026-12-16",
+"facts": []
+},
+"organisation:True:hiq-yogayatan budge budge terminal private limited": {
+"at": "2026-12-16",
+"facts": []
+},
+"organisation:True:goa shipyard limited": {
+"at": "2026-12-16",
+"facts": [
+{
+"en": "Headquarters of Goa Shipyard Limited: Goa",
+"bn": "গোয়া শিপইয়ার্ড-এর সদর দপ্তর: গোয়া",
+"mr": "गोवा शिपयार्ड लिमिटेड चे मुख्यालय: गोवा"
+},
+{
+"en": "Goa Shipyard Limited was established in 1957",
+"bn": "গোয়া শিপইয়ার্ড প্রতিষ্ঠিত হয় 1957 সালে",
+"mr": "गोवा शिपयार्ड लिमिटेड ची स्थापना: 1957"
+}
+]
+},
+"organisation:True:garden reach shipbuilders and engineers": {
+"at": "2026-12-16",
+"facts": [
+{
+"en": "Headquarters of Garden Reach Shipbuilders & Engineers: Kolkata",
+"bn": "গার্ডেনরিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স লিমিটেড-এর সদর দপ্তর: কলকাতা",
+"hi": "गार्डन रीच शिपबिल्डर्स एण्ड इंजीनियर्स लिमिटेड का मुख्यालय: कोलकाता"
+},
+{
+"en": "Garden Reach Shipbuilders & Engineers was established in 1884",
+"bn": "গার্ডেনরিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স লিমিটেড প্রতিষ্ঠিত হয় 1884 সালে",
+"hi": "गार्डन रीच शिपबिल्डर्स एण्ड इंजीनियर्स लिमिटेड की स्थापना: 1884"
+}
+]
+},
+"organisation:True:swachh bharat mission urban": {
+"at": "2026-12-16",
+"facts": []
+},
+"organisation:True:department of land resources": {
+"at": "2026-12-16",
+"facts": []
+},
+"organisation:True:postgraduate institute of medical education and research": {
+"at": "2026-12-16",
+"facts": []
+},
+"state:True:chandigarh": {
+"at": "2026-12-16",
+"facts": [
+{
+"en": "Capital of Chandigarh: Chandigarh"
+}
+]
+},
+"organisation:True:india post": {
+"at": "2026-12-16",
+"facts": [
+{
+"en": "Headquarters of India Post: New Delhi",
+"bn": "ভারতীয় ডাক-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "भारतीय डाक का मुख्यालय: नई दिल्ली",
+"mr": "भारतीय टपाल सेवा चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "India Post was established in 1854",
+"bn": "ভারতীয় ডাক প্রতিষ্ঠিত হয় 1854 সালে",
+"hi": "भारतीय डाक की स्थापना: 1854",
+"mr": "भारतीय टपाल सेवा ची स्थापना: 1854"
+}
+]
+},
+"place:True:gujarat university": {
+"at": "2026-12-16",
+"facts": []
 }
 }
