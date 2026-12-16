@@ -5,6 +5,154 @@
    "date": "2026-12-16",
    "items": [
     {
+     "id": "2cefa616fd81",
+     "date": "2026-12-16",
+     "time": "2026-12-16T09:54+05:30",
+     "category": "economy",
+     "region": "odisha",
+     "state": "Odisha",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Railways"
+     ],
+     "source_name": "PIB Bhubaneswar",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350145",
+     "text": {
+      "title": "Paradip Mega Port Achieves Highest Declared Draft of 18.2 Metres",
+      "one_liner": "Paradip Port Authority achieved the highest declared draft of 18.2 metres among India's major ports at Berth No. 19 and Berth No. 23.",
+      "summary": "Paradip Port Authority on India's East Coast achieved a major maritime milestone by declaring a maximum permissible draft of 18.2 metres at Berth No. 19 and Berth No. 23. This surpasses Visakhapatnam Port at 18.1 metres and Kamarajar Port at 18.0 metres, making it the highest declared draft among India's major ports. The enhanced capacity enables the port to handle fully loaded Capesize vessels, boosting maritime logistics and international trade competitiveness.",
+      "key_points": [
+       "Paradip Port Authority declared a maximum permissible draft of 18.2 metres at Berth No. 19 and Berth No. 23.",
+       "It surpassed Visakhapatnam Port (18.1 metres) and Kamarajar Port (18.0 metres).",
+       "The milestone enables the handling of fully loaded Capesize vessels.",
+       "The Marine Department notice regarding this capability was issued on 15 December 2026."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the newly achieved highest declared draft at Paradip Port?",
+       "options": [
+        "18.0 metres",
+        "18.1 metres",
+        "18.2 metres",
+        "18.5 metres"
+       ],
+       "answer": 2,
+       "explanation": "Paradip Port achieved a maximum permissible draft of 18.2 metres at Berth No. 19 and Berth No. 23."
+      },
+      {
+       "question": "Which port previously held the higher draft compared to Kamarajar Port but was surpassed by Paradip Port's 18.2m draft?",
+       "options": [
+        "Visakhapatnam Port",
+        "Jawaharlal Nehru Port",
+        "Mumbai Port",
+        "Chennai Port"
+       ],
+       "answer": 0,
+       "explanation": "Paradip Port moved ahead of Visakhapatnam Port (18.1 metres) and Kamarajar Port (18.0 metres)."
+      }
+     ],
+     "mcq": {
+      "question": "What is the newly achieved highest declared draft at Paradip Port?",
+      "options": [
+       "18.0 metres",
+       "18.1 metres",
+       "18.2 metres",
+       "18.5 metres"
+      ],
+      "answer": 2,
+      "explanation": "Paradip Port achieved a maximum permissible draft of 18.2 metres at Berth No. 19 and Berth No. 23."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "Paradip Mega Port Achieves Highest Declared Draft of 18.2 Metres",
+      "one_liner": "Paradip Port Authority achieved the highest declared draft of 18.2 metres among India's major ports at Berth No. 19 and Berth No. 23.",
+      "summary": "Paradip Port Authority on India's East Coast achieved a major maritime milestone by declaring a maximum permissible draft of 18.2 metres at Berth No. 19 and Berth No. 23. This surpasses Visakhapatnam Port at 18.1 metres and Kamarajar Port at 18.0 metres, making it the highest declared draft among India's major ports. The enhanced capacity enables the port to handle fully loaded Capesize vessels, boosting maritime logistics and international trade competitiveness.",
+      "key_points": [
+       "Paradip Port Authority declared a maximum permissible draft of 18.2 metres at Berth No. 19 and Berth No. 23.",
+       "It surpassed Visakhapatnam Port (18.1 metres) and Kamarajar Port (18.0 metres).",
+       "The milestone enables the handling of fully loaded Capesize vessels.",
+       "The Marine Department notice regarding this capability was issued on 15 December 2026."
+      ]
+     }
+    },
+    {
+     "id": "8c9f0a0b9b44",
+     "date": "2026-12-16",
+     "time": "2026-12-16T09:54+05:30",
+     "category": "national",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350146",
+     "text": {
+      "title": "Prime Minister pays homage on Vijay Diwas 2026",
+      "one_liner": "Prime Minister Shri Narendra Modi paid homage to the brave soldiers of the 1971 war on the occasion of Vijay Diwas.",
+      "summary": "Prime Minister Shri Narendra Modi paid tributes to the soldiers who secured victory in the 1971 war on Vijay Diwas. Remembering their sacrifice, valour, and dedication in the service of Maa Bharati, he shared a Sanskrit Subhashitam underlining that brave warriors prove their valour through their actions on the battlefield rather than empty words.",
+      "key_points": [
+       "Prime Minister paid homage on Vijay Diwas commemorating the 1971 war soldiers.",
+       "The Prime Minister shared a Sanskrit Subhashitam emphasizing action over empty words.",
+       "The day remembers the valiant soldiers who forced the enemy to kneel in 1971."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which historical conflict is remembered and honoured on Vijay Diwas observed on 16 December?",
+       "options": [
+        "1965 War",
+        "1971 War",
+        "1999 Kargil War",
+        "1962 War"
+       ],
+       "answer": 1,
+       "explanation": "Vijay Diwas on 16 December honours the brave soldiers of the 1971 war."
+      },
+      {
+       "question": "What literary verse did the Prime Minister share on X to highlight the bravery of soldiers?",
+       "options": [
+        "A Sanskrit Subhashitam",
+        "A Vedic Sukta",
+        "A stanza from Bhagavad Gita",
+        "A classical Tamil couplet"
+       ],
+       "answer": 0,
+       "explanation": "The Prime Minister shared a Sanskrit Subhashitam highlighting that brave warriors prove valour through actions."
+      }
+     ],
+     "mcq": {
+      "question": "Which historical conflict is remembered and honoured on Vijay Diwas observed on 16 December?",
+      "options": [
+       "1965 War",
+       "1971 War",
+       "1999 Kargil War",
+       "1962 War"
+      ],
+      "answer": 1,
+      "explanation": "Vijay Diwas on 16 December honours the brave soldiers of the 1971 war."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "Prime Minister pays homage on Vijay Diwas 2026",
+      "one_liner": "Prime Minister Shri Narendra Modi paid homage to the brave soldiers of the 1971 war on the occasion of Vijay Diwas.",
+      "summary": "Prime Minister Shri Narendra Modi paid tributes to the soldiers who secured victory in the 1971 war on Vijay Diwas. Remembering their sacrifice, valour, and dedication in the service of Maa Bharati, he shared a Sanskrit Subhashitam underlining that brave warriors prove their valour through their actions on the battlefield rather than empty words.",
+      "key_points": [
+       "Prime Minister paid homage on Vijay Diwas commemorating the 1971 war soldiers.",
+       "The Prime Minister shared a Sanskrit Subhashitam emphasizing action over empty words.",
+       "The day remembers the valiant soldiers who forced the enemy to kneel in 1971."
+      ]
+     }
+    },
+    {
      "id": "dfca7393548a",
      "date": "2026-12-16",
      "time": "2026-12-16T02:02+05:30",
