@@ -2,6 +2,699 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "df4ae574f39e",
+   "date": "2026-12-16",
+   "time": "2026-12-16T21:44+05:30",
+   "category": "polity",
+   "region": "maharashtra",
+   "state": "Maharashtra",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350472",
+   "text": {
+    "title": "MCA Marks 10 Years of Insolvency and Bankruptcy Code in Mumbai",
+    "one_liner": "The Ministry of Corporate Affairs marked the 10th anniversary of the Insolvency and Bankruptcy Code (IBC), 2016, with a conference in Mumbai.",
+    "summary": "The Ministry of Corporate Affairs, in collaboration with the Vidhi Centre for Legal Policy and the Commercial Law Centre of Oxford University, organised a conference titled \"IBC at 10: Unlocking Value, Powering Growth\" in Mumbai to mark 10 years of the IBC, 2016. The event reviewed the code's transition from establishment to consolidation, emphasizing time-bound resolution, value maximisation, and upcoming reforms to strengthen adjudication and rescue finance.",
+    "key_points": [
+     "Event held in Mumbai to mark 10 years of the IBC, 2016.",
+     "Organised by the Ministry of Corporate Affairs alongside academic partners.",
+     "Highlighted the evolution of over 4,000 insolvency professionals under the code.",
+     "Focused on themes including adjudication infrastructure, rescue finance, and the clean slate principle."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "In which city was the conference marking 10 years of the IBC organized?",
+     "options": [
+      "New Delhi",
+      "Mumbai",
+      "Bengaluru",
+      "Chennai"
+     ],
+     "answer": 1,
+     "explanation": "The conference titled \"IBC at 10: Unlocking Value, Powering Growth\" was organized in Mumbai."
+    },
+    {
+     "question": "Which ministry organized the conference celebrating 10 years of the IBC?",
+     "options": [
+      "Ministry of Finance",
+      "Ministry of Law and Justice",
+      "Ministry of Corporate Affairs",
+      "Ministry of Commerce and Industry"
+     ],
+     "answer": 2,
+     "explanation": "The event was organized by the Ministry of Corporate Affairs (MCA)."
+    }
+   ],
+   "mcq": {
+    "question": "In which city was the conference marking 10 years of the IBC organized?",
+    "options": [
+     "New Delhi",
+     "Mumbai",
+     "Bengaluru",
+     "Chennai"
+    ],
+    "answer": 1,
+    "explanation": "The conference titled \"IBC at 10: Unlocking Value, Powering Growth\" was organized in Mumbai."
+   },
+   "gk": [
+    "Headquarters of University of Oxford: Oxford",
+    "University of Oxford was established in 1096"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "MCA Marks 10 Years of Insolvency and Bankruptcy Code in Mumbai",
+    "one_liner": "The Ministry of Corporate Affairs marked the 10th anniversary of the Insolvency and Bankruptcy Code (IBC), 2016, with a conference in Mumbai.",
+    "summary": "The Ministry of Corporate Affairs, in collaboration with the Vidhi Centre for Legal Policy and the Commercial Law Centre of Oxford University, organised a conference titled \"IBC at 10: Unlocking Value, Powering Growth\" in Mumbai to mark 10 years of the IBC, 2016. The event reviewed the code's transition from establishment to consolidation, emphasizing time-bound resolution, value maximisation, and upcoming reforms to strengthen adjudication and rescue finance.",
+    "key_points": [
+     "Event held in Mumbai to mark 10 years of the IBC, 2016.",
+     "Organised by the Ministry of Corporate Affairs alongside academic partners.",
+     "Highlighted the evolution of over 4,000 insolvency professionals under the code.",
+     "Focused on themes including adjudication infrastructure, rescue finance, and the clean slate principle."
+    ]
+   }
+  },
+  {
+   "id": "fdc6981cf714",
+   "date": "2026-12-16",
+   "time": "2026-12-16T21:44+05:30",
+   "category": "national",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "Bank",
+    "SSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350463",
+   "text": {
+    "title": "1 Crore People Update Mobile Numbers Using Aadhaar App",
+    "one_liner": "Over one crore residents used the Aadhaar App to update their mobile numbers, while 56.5 lakh availed the free email update service.",
+    "summary": "The Unique Identification Authority of India (UIDAI) reported wider adoption of the Aadhaar App with 8.5 crore downloads. Over 1 crore residents used it to update mobile numbers, and around 26 lakh completed address updates. Additionally, over 56.5 lakh email additions and updates were processed under the free service available until 31 December 2026. The app also recorded 5.6 crore biometric lock and unlock transactions.",
+    "key_points": [
+     "Aadhaar App crossed 8.5 crore total downloads.",
+     "Over 1 crore residents updated mobile numbers via the app.",
+     "Email update service remains free till 31 December 2026, benefiting over 56.5 lakh users.",
+     "Recorded over 5.6 crore biometric lock and unlock transactions."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Until which date is the email add/update service free on the Aadhaar App?",
+     "options": [
+      "31 March 2027",
+      "31 December 2026",
+      "30 November 2026",
+      "15 August 2027"
+     ],
+     "answer": 1,
+     "explanation": "The add and update email service through the Aadhaar App is free till 31 December 2026."
+    },
+    {
+     "question": "How many mobile number updates were completed using the Aadhaar App as per the release?",
+     "options": [
+      "Over 1 crore",
+      "Over 56.5 lakh",
+      "Over 26 lakh",
+      "Over 8.5 crore"
+     ],
+     "answer": 0,
+     "explanation": "Over 1 crore residents have used the App to update their mobile number in Aadhaar."
+    }
+   ],
+   "mcq": {
+    "question": "Until which date is the email add/update service free on the Aadhaar App?",
+    "options": [
+     "31 March 2027",
+     "31 December 2026",
+     "30 November 2026",
+     "15 August 2027"
+    ],
+    "answer": 1,
+    "explanation": "The add and update email service through the Aadhaar App is free till 31 December 2026."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "1 Crore People Update Mobile Numbers Using Aadhaar App",
+    "one_liner": "Over one crore residents used the Aadhaar App to update their mobile numbers, while 56.5 lakh availed the free email update service.",
+    "summary": "The Unique Identification Authority of India (UIDAI) reported wider adoption of the Aadhaar App with 8.5 crore downloads. Over 1 crore residents used it to update mobile numbers, and around 26 lakh completed address updates. Additionally, over 56.5 lakh email additions and updates were processed under the free service available until 31 December 2026. The app also recorded 5.6 crore biometric lock and unlock transactions.",
+    "key_points": [
+     "Aadhaar App crossed 8.5 crore total downloads.",
+     "Over 1 crore residents updated mobile numbers via the app.",
+     "Email update service remains free till 31 December 2026, benefiting over 56.5 lakh users.",
+     "Recorded over 5.6 crore biometric lock and unlock transactions."
+    ]
+   }
+  },
+  {
+   "id": "4c1bee8ff048",
+   "date": "2026-12-16",
+   "time": "2026-12-16T21:44+05:30",
+   "category": "science",
+   "region": "chhattisgarh",
+   "state": "Chhattisgarh",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350436",
+   "text": {
+    "title": "DSIR Year End Review 2026 Highlights Scientific Achievements",
+    "one_liner": "The DSIR released its Year End Review 2026, highlighting CSIR's indigenous technologies, rural development projects, and renewable energy manufacturing advances.",
+    "summary": "The Department of Scientific and Industrial Research (DSIR) released its Year End Review 2026, detailing achievements in scientific research, affordable healthcare, clean energy, and rural development. CSIR technologies advanced across domains like climate-resilient crops, seaweed cultivation, and wastewater treatment. Central Electronics Limited (CEL) expanded solar manufacturing with a 200 MWp facility. Furthermore, a Skill Satellite Centre was set up in Dhamtari, Chhattisgarh, with an investment of about 90 lakh rupees to empower rural women in Kosa silk processing.",
+    "key_points": [
+     "Central Electronics Limited dedicated a 200 MWp Solar PV Module Manufacturing Facility.",
+     "A Skill Satellite Centre was established in Dhamtari, Chhattisgarh, with ₹90 lakh financial support.",
+     "CSIR registered 173 Indian and 79 foreign patents.",
+     "NRDC recorded 28+ technology transfers from a portfolio of 35+ technologies."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "In which district of Chhattisgarh was the women's Skill Satellite Centre initiated by DSIR?",
+     "options": [
+      "Raipur",
+      "Dhamtari",
+      "Bilaspur",
+      "Durg"
+     ],
+     "answer": 1,
+     "explanation": "The Skill Satellite Centre was initiated at Dhamtari, Chhattisgarh."
+    },
+    {
+     "question": "What is the capacity of the Solar PV Module Manufacturing Facility dedicated by Central Electronics Limited?",
+     "options": [
+      "100 MWp",
+      "200 MWp",
+      "500 MWp",
+      "50 MWp"
+     ],
+     "answer": 1,
+     "explanation": "CEL dedicated a 200 MWp Solar PV Module Manufacturing Facility to the nation."
+    }
+   ],
+   "mcq": {
+    "question": "In which district of Chhattisgarh was the women's Skill Satellite Centre initiated by DSIR?",
+    "options": [
+     "Raipur",
+     "Dhamtari",
+     "Bilaspur",
+     "Durg"
+    ],
+    "answer": 1,
+    "explanation": "The Skill Satellite Centre was initiated at Dhamtari, Chhattisgarh."
+   },
+   "gk": [
+    "Headquarters of Council of Scientific and Industrial Research: New Delhi",
+    "Council of Scientific and Industrial Research was established in 1942",
+    "Capital of Chhattisgarh: Raipur"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "DSIR Year End Review 2026 Highlights Scientific Achievements",
+    "one_liner": "The DSIR released its Year End Review 2026, highlighting CSIR's indigenous technologies, rural development projects, and renewable energy manufacturing advances.",
+    "summary": "The Department of Scientific and Industrial Research (DSIR) released its Year End Review 2026, detailing achievements in scientific research, affordable healthcare, clean energy, and rural development. CSIR technologies advanced across domains like climate-resilient crops, seaweed cultivation, and wastewater treatment. Central Electronics Limited (CEL) expanded solar manufacturing with a 200 MWp facility. Furthermore, a Skill Satellite Centre was set up in Dhamtari, Chhattisgarh, with an investment of about 90 lakh rupees to empower rural women in Kosa silk processing.",
+    "key_points": [
+     "Central Electronics Limited dedicated a 200 MWp Solar PV Module Manufacturing Facility.",
+     "A Skill Satellite Centre was established in Dhamtari, Chhattisgarh, with ₹90 lakh financial support.",
+     "CSIR registered 173 Indian and 79 foreign patents.",
+     "NRDC recorded 28+ technology transfers from a portfolio of 35+ technologies."
+    ]
+   }
+  },
+  {
+   "id": "5603e629bdad",
+   "date": "2026-12-16",
+   "time": "2026-12-16T21:44+05:30",
+   "category": "defence",
+   "region": "maharashtra",
+   "state": "Maharashtra",
+   "tags": [
+    "State PSC",
+    "Police Bharti",
+    "Railways"
+   ],
+   "source_name": "PIB Mumbai",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350496",
+   "text": {
+    "title": "72-Foot High Indian National Flag Inaugurated at Mumbai Harbour",
+    "one_liner": "A 72-foot high Indian National Flag was inaugurated at the historic Cross Island in Mumbai Harbour on Vijay Diwas.",
+    "summary": "A 72-foot high Indian National Flag was inaugurated at the historic Cross Island monument in Mumbai Harbour on Vijay Diwas by Lieutenant General D S Kushwah Pushkar. Sponsored by the Flag Foundation of India, the high-mast tricolour highlights the island's military legacy, dating back to its use as a British-era coastal battery, and its current role as a training node for Humanitarian Assistance and Disaster Relief activities.",
+    "key_points": [
+     "Inaugurated on Vijay Diwas at the historic Cross Island in Mumbai Harbour.",
+     "Height of the flag mast stands at 72 feet.",
+     "Cross Island is located approximately 800 metres from Bhaucha Dhakka Jetty Point.",
+     "Sponsored by the Flag Foundation of India (FFI) with support from the Indian Army, Navy, and Mumbai Port Trust."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the height of the newly inaugurated National Flag mast at Cross Island, Mumbai Harbour?",
+     "options": [
+      "50 ft",
+      "72 ft",
+      "100 ft",
+      "150 ft"
+     ],
+     "answer": 1,
+     "explanation": "The Indian National Flag was hoisted on a 72-ft high mast."
+    },
+    {
+     "question": "On which occasion was the 72-ft high national flag inaugurated at Cross Island?",
+     "options": [
+      "Republic Day",
+      "Independence Day",
+      "Vijay Diwas",
+      "Army Day"
+     ],
+     "answer": 2,
+     "explanation": "The flag was inaugurated at the historic Cross Island monument on the occasion of Vijay Diwas."
+    }
+   ],
+   "mcq": {
+    "question": "What is the height of the newly inaugurated National Flag mast at Cross Island, Mumbai Harbour?",
+    "options": [
+     "50 ft",
+     "72 ft",
+     "100 ft",
+     "150 ft"
+    ],
+    "answer": 1,
+    "explanation": "The Indian National Flag was hoisted on a 72-ft high mast."
+   },
+   "gk": [
+    "Ministry of Defence was established in 1776"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "72-Foot High Indian National Flag Inaugurated at Mumbai Harbour",
+    "one_liner": "A 72-foot high Indian National Flag was inaugurated at the historic Cross Island in Mumbai Harbour on Vijay Diwas.",
+    "summary": "A 72-foot high Indian National Flag was inaugurated at the historic Cross Island monument in Mumbai Harbour on Vijay Diwas by Lieutenant General D S Kushwah Pushkar. Sponsored by the Flag Foundation of India, the high-mast tricolour highlights the island's military legacy, dating back to its use as a British-era coastal battery, and its current role as a training node for Humanitarian Assistance and Disaster Relief activities.",
+    "key_points": [
+     "Inaugurated on Vijay Diwas at the historic Cross Island in Mumbai Harbour.",
+     "Height of the flag mast stands at 72 feet.",
+     "Cross Island is located approximately 800 metres from Bhaucha Dhakka Jetty Point.",
+     "Sponsored by the Flag Foundation of India (FFI) with support from the Indian Army, Navy, and Mumbai Port Trust."
+    ]
+   }
+  },
+  {
+   "id": "d33ab3664d31",
+   "date": "2026-12-16",
+   "time": "2026-12-16T21:44+05:30",
+   "category": "national",
+   "region": "chhattisgarh",
+   "state": "Chhattisgarh",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Railways",
+    "State PSC"
+   ],
+   "source_name": "PIB Raipur",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350451",
+   "text": {
+    "title": "Bhilai Steel Plant Develops 55Si7 Spring Steel Grade",
+    "one_liner": "SAIL's Bhilai Steel Plant successfully developed the 55Si7 spring steel grade for manufacturing Elastic Rail Clips for Indian Railways.",
+    "summary": "The Steel Melting Shop-3 of SAIL's Bhilai Steel Plant has developed the 55Si7 Silicon-Manganese Spring Steel grade primarily for manufacturing Elastic Rail Clips for Indian Railways. Four trial heats were processed, and 150x150 mm billets were successfully cast on December 14, 2026. This specialised steel operates under high stress and has potential applications in the railway, automobile, and industrial sectors.",
+    "key_points": [
+     "Developed by Steel Melting Shop-3 of Bhilai Steel Plant.",
+     "Grade created: 55Si7 Silicon-Manganese Spring Steel.",
+     "Primary objective: Manufacturing Elastic Rail Clips for Indian Railways.",
+     "Billets of 150x150 mm successfully cast on December 14, 2026."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which steel grade was recently developed by Bhilai Steel Plant for railway applications?",
+     "options": [
+      "55Si7",
+      "30NiCr11",
+      "EN24",
+      "C75S"
+     ],
+     "answer": 0,
+     "explanation": "Bhilai Steel Plant developed the 55Si7 Silicon-Manganese Spring Steel grade for Elastic Rail Clips."
+    },
+    {
+     "question": "The 55Si7 steel grade is primarily aimed at manufacturing which component for Indian Railways?",
+     "options": [
+      "Rail tracks",
+      "Elastic Rail Clips",
+      "Coach axles",
+      "Bridge girders"
+     ],
+     "answer": 1,
+     "explanation": "The primary objective of developing the 55Si7 grade is to supply specialised steel for manufacturing Elastic Rail Clips."
+    }
+   ],
+   "mcq": {
+    "question": "Which steel grade was recently developed by Bhilai Steel Plant for railway applications?",
+    "options": [
+     "55Si7",
+     "30NiCr11",
+     "EN24",
+     "C75S"
+    ],
+    "answer": 0,
+    "explanation": "Bhilai Steel Plant developed the 55Si7 Silicon-Manganese Spring Steel grade for Elastic Rail Clips."
+   },
+   "gk": [
+    "Headquarters of Steel Authority of India Limited: India",
+    "Steel Authority of India Limited was established in 1972",
+    "Headquarters of Bhilai Steel Plant: Bhilai",
+    "Bhilai Steel Plant was established in 1955"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "Bhilai Steel Plant Develops 55Si7 Spring Steel Grade",
+    "one_liner": "SAIL's Bhilai Steel Plant successfully developed the 55Si7 spring steel grade for manufacturing Elastic Rail Clips for Indian Railways.",
+    "summary": "The Steel Melting Shop-3 of SAIL's Bhilai Steel Plant has developed the 55Si7 Silicon-Manganese Spring Steel grade primarily for manufacturing Elastic Rail Clips for Indian Railways. Four trial heats were processed, and 150x150 mm billets were successfully cast on December 14, 2026. This specialised steel operates under high stress and has potential applications in the railway, automobile, and industrial sectors.",
+    "key_points": [
+     "Developed by Steel Melting Shop-3 of Bhilai Steel Plant.",
+     "Grade created: 55Si7 Silicon-Manganese Spring Steel.",
+     "Primary objective: Manufacturing Elastic Rail Clips for Indian Railways.",
+     "Billets of 150x150 mm successfully cast on December 14, 2026."
+    ]
+   }
+  },
+  {
+   "id": "7e81ed119573",
+   "date": "2026-12-16",
+   "time": "2026-12-16T21:44+05:30",
+   "category": "international",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350578",
+   "text": {
+    "title": "India and Belgium Upgrade Bilateral Ties to Strategic Partnership",
+    "one_liner": "India and Belgium upgraded bilateral ties to a Strategic Partnership during Prime Minister Narendra Modi's official visit.",
+    "summary": "Prime Minister Narendra Modi visited Belgium on December 16-17, 2026, holding talks with Prime Minister Bart De Wever. Both leaders decided to upgrade bilateral ties to a Strategic Partnership. They welcomed the India-EU Free Trade Agreement signed on December 16, 2026, and signed an MoU on Migration and Mobility. Additionally, formalisation of an investment partnership between Belgium's SFPIM and India's NIIF was announced.",
+    "key_points": [
+     "Prime Minister Narendra Modi visited Belgium on December 16-17, 2026.",
+     "Bilateral ties upgraded to a Strategic Partnership.",
+     "MoU on Migration and Mobility concluded.",
+     "Investment partnership formalised between Belgium's SFPIM and India's NIIF."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "India and Belgium decided to upgrade their bilateral ties to which level during the visit?",
+     "options": [
+      "Special Economic Zone",
+      "Strategic Partnership",
+      "Comprehensive Defense Pact",
+      "Preferred Trade Alliance"
+     ],
+     "answer": 1,
+     "explanation": "The leaders decided to upgrade bilateral ties to a Strategic Partnership."
+    },
+    {
+     "question": "Which Belgian sovereign wealth fund formalised an investment partnership with India's NIIF?",
+     "options": [
+      "SFPIM",
+      "Belfius",
+      "Ageas",
+      "KBC"
+     ],
+     "answer": 0,
+     "explanation": "Belgium's Sovereign Wealth Fund, Federal Holding and Investment Company (SFPIM), formalised an investment partnership with NIIF."
+    }
+   ],
+   "mcq": {
+    "question": "India and Belgium decided to upgrade their bilateral ties to which level during the visit?",
+    "options": [
+     "Special Economic Zone",
+     "Strategic Partnership",
+     "Comprehensive Defense Pact",
+     "Preferred Trade Alliance"
+    ],
+    "answer": 1,
+    "explanation": "The leaders decided to upgrade bilateral ties to a Strategic Partnership."
+   },
+   "gk": [
+    "Capital of Belgium: Brussels",
+    "Currency of Belgium: euro"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "India and Belgium Upgrade Bilateral Ties to Strategic Partnership",
+    "one_liner": "India and Belgium upgraded bilateral ties to a Strategic Partnership during Prime Minister Narendra Modi's official visit.",
+    "summary": "Prime Minister Narendra Modi visited Belgium on December 16-17, 2026, holding talks with Prime Minister Bart De Wever. Both leaders decided to upgrade bilateral ties to a Strategic Partnership. They welcomed the India-EU Free Trade Agreement signed on December 16, 2026, and signed an MoU on Migration and Mobility. Additionally, formalisation of an investment partnership between Belgium's SFPIM and India's NIIF was announced.",
+    "key_points": [
+     "Prime Minister Narendra Modi visited Belgium on December 16-17, 2026.",
+     "Bilateral ties upgraded to a Strategic Partnership.",
+     "MoU on Migration and Mobility concluded.",
+     "Investment partnership formalised between Belgium's SFPIM and India's NIIF."
+    ]
+   }
+  },
+  {
+   "id": "fc643d95a5fc",
+   "date": "2026-12-16",
+   "time": "2026-12-16T21:44+05:30",
+   "category": "polity",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350574",
+   "text": {
+    "title": "Union Jal Shakti Minister Chairs NWDA and SCILR Meetings",
+    "one_liner": "Union Jal Shakti Minister C R Patil chaired the 40th NWDA AGM and 26th SCILR meeting in New Delhi.",
+    "summary": "Union Minister for Jal Shakti Shri C R Patil chaired the 40th Annual General Meeting of NWDA Society and the 26th Meeting of the Special Committee for Interlinking of Rivers in New Delhi on December 16, 2026. The discussions focused on the status of Interlinking of Rivers projects and intra-state links. The Minister urged states to prepare DPRs as per new guidelines and requested southern states to expedite the Godavari-Cauvery link project.",
+    "key_points": [
+     "Meeting held on December 16, 2026, in New Delhi.",
+     "Chaired by Union Minister for Jal Shakti Shri C R Patil.",
+     "Covered 40th AGM of NWDA Society and 26th SCILR meeting.",
+     "Focused on Interlinking of Rivers and preparation of new DPRs."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Who chaired the 40th Annual General Meeting of NWDA Society in New Delhi?",
+     "options": [
+      "Shri C R Patil",
+      "Shri Rajiv Gauba",
+      "Shri Anurag Jain",
+      "Shri Vijay Kumar Choudhary"
+     ],
+     "answer": 0,
+     "explanation": "Union Minister for Jal Shakti Shri C R Patil chaired the 40th AGM of NWDA Society."
+    },
+    {
+     "question": "Which river link project was specifically requested to be expedited by southern states during the meeting?",
+     "options": [
+      "Ken-Betwa Link",
+      "Godavari-Cauvery Link",
+      "Mahanadi-Godavari Link",
+      "Kosi-Mechi Link"
+     ],
+     "answer": 1,
+     "explanation": "The Minister requested southern states to come forward with a positive outlook for expediting the Godavari-Cauvery Link project."
+    }
+   ],
+   "mcq": {
+    "question": "Who chaired the 40th Annual General Meeting of NWDA Society in New Delhi?",
+    "options": [
+     "Shri C R Patil",
+     "Shri Rajiv Gauba",
+     "Shri Anurag Jain",
+     "Shri Vijay Kumar Choudhary"
+    ],
+    "answer": 0,
+    "explanation": "Union Minister for Jal Shakti Shri C R Patil chaired the 40th AGM of NWDA Society."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "Union Jal Shakti Minister Chairs NWDA and SCILR Meetings",
+    "one_liner": "Union Jal Shakti Minister C R Patil chaired the 40th NWDA AGM and 26th SCILR meeting in New Delhi.",
+    "summary": "Union Minister for Jal Shakti Shri C R Patil chaired the 40th Annual General Meeting of NWDA Society and the 26th Meeting of the Special Committee for Interlinking of Rivers in New Delhi on December 16, 2026. The discussions focused on the status of Interlinking of Rivers projects and intra-state links. The Minister urged states to prepare DPRs as per new guidelines and requested southern states to expedite the Godavari-Cauvery link project.",
+    "key_points": [
+     "Meeting held on December 16, 2026, in New Delhi.",
+     "Chaired by Union Minister for Jal Shakti Shri C R Patil.",
+     "Covered 40th AGM of NWDA Society and 26th SCILR meeting.",
+     "Focused on Interlinking of Rivers and preparation of new DPRs."
+    ]
+   }
+  },
+  {
+   "id": "6ff186b7899a",
+   "date": "2026-12-16",
+   "time": "2026-12-16T21:44+05:30",
+   "category": "reports_indices",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350559",
+   "text": {
+    "title": "NITI Aayog Releases Report on Dredging in Maritime Infrastructure",
+    "one_liner": "NITI Aayog released a report estimating India's cumulative dredging requirement at 3,200 million cubic metres for FY 2026-FY 2035.",
+    "summary": "NITI Aayog released a report titled 'The Role and Future of Dredging in Maritime Infrastructure Development' on December 16, 2026. The study estimates India's cumulative dredging requirement at approximately 3,200 million cubic metres between FY 2026 and FY 2035. It projects a requirement for eight additional TSHDs and three CSDs, requiring an estimated investment of ₹11,500 crore, while recommending measures to boost indigenous manufacturing and fleet capacity.",
+    "key_points": [
+     "Report released by NITI Aayog on December 16, 2026.",
+     "Cumulative dredging requirement estimated at 3,200 MCM for FY 2026-FY 2035.",
+     "Estimated investment of ₹11,500 crore required for new dredgers.",
+     "Recommends strengthening domestic manufacturing and granting infrastructure status to eligible dredgers."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is India's estimated cumulative dredging requirement for FY 2026-FY 2035 according to the NITI Aayog report?",
+     "options": [
+      "1,200 million cubic metres",
+      "3,200 million cubic metres",
+      "5,000 million cubic metres",
+      "9,000 million cubic metres"
+     ],
+     "answer": 1,
+     "explanation": "The study estimates India's cumulative dredging requirement at approximately 3,200 million cubic metres during FY 2026–FY 2035."
+    },
+    {
+     "question": "What is the estimated investment required for procuring the additional dredgers outlined in the NITI Aayog report?",
+     "options": [
+      "₹5,500 crore",
+      "₹11,500 crore",
+      "₹20,000 crore",
+      "₹3,200 crore"
+     ],
+     "answer": 1,
+     "explanation": "The report estimates an investment of ₹11,500 crore for eight additional TSHDs and three CSDs."
+    }
+   ],
+   "mcq": {
+    "question": "What is India's estimated cumulative dredging requirement for FY 2026-FY 2035 according to the NITI Aayog report?",
+    "options": [
+     "1,200 million cubic metres",
+     "3,200 million cubic metres",
+     "5,000 million cubic metres",
+     "9,000 million cubic metres"
+    ],
+    "answer": 1,
+    "explanation": "The study estimates India's cumulative dredging requirement at approximately 3,200 million cubic metres during FY 2026–FY 2035."
+   },
+   "gk": [
+    "Headquarters of Niti Aayog: New Delhi",
+    "Niti Aayog was established in 2015"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "NITI Aayog Releases Report on Dredging in Maritime Infrastructure",
+    "one_liner": "NITI Aayog released a report estimating India's cumulative dredging requirement at 3,200 million cubic metres for FY 2026-FY 2035.",
+    "summary": "NITI Aayog released a report titled 'The Role and Future of Dredging in Maritime Infrastructure Development' on December 16, 2026. The study estimates India's cumulative dredging requirement at approximately 3,200 million cubic metres between FY 2026 and FY 2035. It projects a requirement for eight additional TSHDs and three CSDs, requiring an estimated investment of ₹11,500 crore, while recommending measures to boost indigenous manufacturing and fleet capacity.",
+    "key_points": [
+     "Report released by NITI Aayog on December 16, 2026.",
+     "Cumulative dredging requirement estimated at 3,200 MCM for FY 2026-FY 2035.",
+     "Estimated investment of ₹11,500 crore required for new dredgers.",
+     "Recommends strengthening domestic manufacturing and granting infrastructure status to eligible dredgers."
+    ]
+   }
+  },
+  {
+   "id": "f7fc9d3868a4",
+   "date": "2026-12-16",
+   "time": "2026-12-16T21:44+05:30",
+   "category": "international",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350607",
+   "text": {
+    "title": "Outcomes of Prime Minister Narendra Modi's Visit to Brussels",
+    "one_liner": "India and Belgium upgraded bilateral ties to a Strategic Partnership during the Prime Minister's visit to Brussels on 16 December 2026.",
+    "summary": "Prime Minister Narendra Modi visited Brussels on 16 December 2026, resulting in several key bilateral outcomes. Both nations upgraded their relationship to a Strategic Partnership and signed MoUs covering migration, mobility, startup collaboration, business forum institutionalization, and food safety. Additionally, letters of intent for a joint working group on counterterrorism were established, along with Belgium's accession to the Indo-Pacific Ocean's Initiative and the Coalition of Disaster Resilient Infrastructure.",
+    "key_points": [
+     "Bilateral ties upgraded to a Strategic Partnership.",
+     "MoUs signed on Migration and Mobility, and Food Safety.",
+     "India-Belgium Business Forum institutionalized.",
+     "Belgium acceded to the Indo-Pacific Ocean's Initiative and the Coalition of Disaster Resilient Infrastructure."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What level was the bilateral relationship between India and Belgium upgraded to during the Prime Minister's Brussels visit?",
+     "options": [
+      "Preferred Trade Partner",
+      "Strategic Partnership",
+      "Special Economic Alliance",
+      "Comprehensive Defense Pact"
+     ],
+     "answer": 1,
+     "explanation": "During the Prime Minister's visit to Brussels on 16 December 2026, bilateral ties were upgraded to a Strategic Partnership."
+    },
+    {
+     "question": "Which disaster resilience coalition did Belgium accede to during the visit?",
+     "options": [
+      "Coalition of Disaster Resilient Infrastructure",
+      "Global Climate Resilience Network",
+      "International Disaster Relief Alliance",
+      "European Infrastructure Resilience Pact"
+     ],
+     "answer": 0,
+     "explanation": "The outcomes included Belgium's accession to the Coalition of Disaster Resilient Infrastructure."
+    }
+   ],
+   "mcq": {
+    "question": "What level was the bilateral relationship between India and Belgium upgraded to during the Prime Minister's Brussels visit?",
+    "options": [
+     "Preferred Trade Partner",
+     "Strategic Partnership",
+     "Special Economic Alliance",
+     "Comprehensive Defense Pact"
+    ],
+    "answer": 1,
+    "explanation": "During the Prime Minister's visit to Brussels on 16 December 2026, bilateral ties were upgraded to a Strategic Partnership."
+   },
+   "gk": [
+    "Capital of Belgium: Brussels",
+    "Currency of Belgium: euro",
+    "Headquarters of Central Drug Research Institute: Lucknow",
+    "Central Drug Research Institute was established in 1951"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "Outcomes of Prime Minister Narendra Modi's Visit to Brussels",
+    "one_liner": "India and Belgium upgraded bilateral ties to a Strategic Partnership during the Prime Minister's visit to Brussels on 16 December 2026.",
+    "summary": "Prime Minister Narendra Modi visited Brussels on 16 December 2026, resulting in several key bilateral outcomes. Both nations upgraded their relationship to a Strategic Partnership and signed MoUs covering migration, mobility, startup collaboration, business forum institutionalization, and food safety. Additionally, letters of intent for a joint working group on counterterrorism were established, along with Belgium's accession to the Indo-Pacific Ocean's Initiative and the Coalition of Disaster Resilient Infrastructure.",
+    "key_points": [
+     "Bilateral ties upgraded to a Strategic Partnership.",
+     "MoUs signed on Migration and Mobility, and Food Safety.",
+     "India-Belgium Business Forum institutionalized.",
+     "Belgium acceded to the Indo-Pacific Ocean's Initiative and the Coalition of Disaster Resilient Infrastructure."
+    ]
+   }
+  },
+  {
    "id": "922d656ec585",
    "date": "2026-12-16",
    "time": "2026-12-16T17:47+05:30",

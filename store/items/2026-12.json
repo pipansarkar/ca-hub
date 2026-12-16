@@ -1,5 +1,1690 @@
 [
  {
+  "id": "df4ae574f39e",
+  "date": "2026-12-16",
+  "time": "2026-12-16T21:44+05:30",
+  "region": "maharashtra",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350472",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "MCA Marks 10 Years of Insolvency and Bankruptcy Code in Mumbai",
+    "one_liner": "The Ministry of Corporate Affairs marked the 10th anniversary of the Insolvency and Bankruptcy Code (IBC), 2016, with a conference in Mumbai.",
+    "summary": "The Ministry of Corporate Affairs, in collaboration with the Vidhi Centre for Legal Policy and the Commercial Law Centre of Oxford University, organised a conference titled \"IBC at 10: Unlocking Value, Powering Growth\" in Mumbai to mark 10 years of the IBC, 2016. The event reviewed the code's transition from establishment to consolidation, emphasizing time-bound resolution, value maximisation, and upcoming reforms to strengthen adjudication and rescue finance.",
+    "points": [
+     "Event held in Mumbai to mark 10 years of the IBC, 2016.",
+     "Organised by the Ministry of Corporate Affairs alongside academic partners.",
+     "Highlighted the evolution of over 4,000 insolvency professionals under the code.",
+     "Focused on themes including adjudication infrastructure, rescue finance, and the clean slate principle."
+    ],
+    "static_gk": "The Insolvency and Bankruptcy Code (IBC) was enacted in India in the year 2016.",
+    "mcqs": [
+     {
+      "question": "In which city was the conference marking 10 years of the IBC organized?",
+      "options": [
+       "New Delhi",
+       "Mumbai",
+       "Bengaluru",
+       "Chennai"
+      ],
+      "explanation": "The conference titled \"IBC at 10: Unlocking Value, Powering Growth\" was organized in Mumbai."
+     },
+     {
+      "question": "Which ministry organized the conference celebrating 10 years of the IBC?",
+      "options": [
+       "Ministry of Finance",
+       "Ministry of Law and Justice",
+       "Ministry of Corporate Affairs",
+       "Ministry of Commerce and Industry"
+      ],
+      "explanation": "The event was organized by the Ministry of Corporate Affairs (MCA)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মুম্বইয়ে দেউলিয়া ও ঋণখেলাপি বিধি (Insolvency and Bankruptcy Code)-র ১০ বছর পূর্তি উদযাপন করল এমসিএ (MCA)",
+    "one_liner": "দেউলিয়া ও ঋণখেলাপি বিধি (Insolvency and Bankruptcy Code - IBC), ২০১৬-র দশম বার্ষিকী উপলক্ষে মুম্বইয়ে একটি সম্মেলনের আয়োজন করে কর্পোরেট বিষয়ক মন্ত্রক (Ministry of Corporate Affairs - MCA)।",
+    "summary": "আইসিবি (IBC), ২০১৬-র ১০ বছর পূর্তি উদযাপনের জন্য কর্পোরেট বিষয়ক মন্ত্রক, বিধি সেন্টার ফর লিগাল পলিসি (Vidhi Centre for Legal Policy) এবং অক্সফোর্ড বিশ্ববিদ্যালয়ের কমার্শিয়াল ল সেন্টারের সঙ্গে যৌথভাবে মুম্বইয়ে \"আইবিসি অ্যাট ১০: আনলকিং ভ্যালু, পাওয়ারিং গ্রোথ\" শীর্ষক একটি সম্মেলনের আয়োজন করে। এই অনুষ্ঠানে এই আইনের প্রতিষ্ঠা থেকে একত্রীকরণ পর্যন্ত রূপান্তর পর্যালোচনা করা হয় এবং সময়সীমা ভিত্তিক সমাধান, মূল্য সর্বাধিকীকরণ এবং বিচার ব্যবস্থা ও উদ্ধার অর্থায়নকে শক্তিশালী করার আসন্ন সংস্কারের উপর জোর দেওয়া হয়।",
+    "points": [
+     "আইবিসি (IBC), ২০১৬-র ১০ বছর পূর্তি উপলক্ষে মুম্বইয়ে অনুষ্ঠানটি আয়োজিত হয়।",
+     "কর্পোরেট বিষয়ক মন্ত্রক এবং শিক্ষাগত অংশীদারদের দ্বারা এটি আয়োজিত হয়।",
+     "এই আইনের অধীনে ৪,০০০-এর বেশি দেউলিয়া পেশাদারের বিবর্তন তুলে ধরা হয়।",
+     "বিচার পরিকাঠামো, উদ্ধার অর্থায়ন এবং ক্লিন স্লেট নীতি সহ বিভিন্ন থিমের উপর ফোকাস করা হয়।"
+    ],
+    "static_gk": "দেউলিয়া ও ঋণখেলাপি বিধি (Insolvency and Bankruptcy Code - IBC) ২০১৬ সালে ভারতে প্রণীত হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "আইবিসি (IBC)-র ১০ বছর পূর্তি উপলক্ষে সম্মেলনটি কোন শহরে আয়োজিত হয়েছিল?",
+      "options": [
+       "নতুন দিল্লি",
+       "মুম্বই",
+       "বেঙ্গালুরু",
+       "চেন্নাই"
+      ],
+      "explanation": "\"আইবিসি অ্যাট ১০: আনলকিং ভ্যালু, পাওয়ারিং গ্রোথ\" শীর্ষক সম্মেলনটি মুম্বইয়ে আয়োজিত হয়েছিল।"
+     },
+     {
+      "question": "আইবিসি (IBC)-র ১০ বছর পূর্তি উদযাপনকারী সম্মেলনটি কোন মন্ত্রক আয়োজন করেছিল?",
+      "options": [
+       "অর্থ মন্ত্রক",
+       "আইন ও বিচার মন্ত্রক",
+       "কর্পোরেট বিষয়ক মন্ত্রক",
+       "বাণিজ্য ও শিল্প মন্ত্রক"
+      ],
+      "explanation": "এই অনুষ্ঠানটি কর্পোরেট বিষয়ক মন্ত্রক (MCA) দ্বারা আয়োজিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "MCA ने मुंबई में दिवाला और शोधन अक्षमता संहिता (IBC) के 10 वर्ष पूरे होने का जश्न मनाया",
+    "one_liner": "कॉर्पोरेट मामलों के मंत्रालय (MCA) ने मुंबई में एक सम्मेलन के साथ दिवाला और शोधन अक्षमता संहिता (IBC), 2016 की 10वीं वर्षगांठ मनाई।",
+    "summary": "कॉर्पोरेट मामलों के मंत्रालय (Ministry of Corporate Affairs) ने विधि सेंटर फॉर लीगल पॉलिसी (Vidhi Centre for Legal Policy) और ऑक्सफोर्ड यूनिवर्सिटी के कमर्शियल लॉ सेंटर के सहयोग से IBC, 2016 के 10 वर्ष पूरे होने पर मुंबई में \"IBC at 10: Unlocking Value, Powering Growth\" शीर्षक से एक सम्मेलन का आयोजन किया। इस कार्यक्रम में स्थापना से लेकर समेकन तक संहिता की यात्रा की समीक्षा की गई, जिसमें समयबद्ध समाधान, मूल्य अधिकतमकरण और न्यायनिर्णय तथा बचाव वित्त को मजबूत करने के लिए आगामी सुधारों पर जोर दिया गया।",
+    "points": [
+     "IBC, 2016 के 10 वर्ष पूरे होने पर मुंबई में कार्यक्रम आयोजित किया गया।",
+     "कॉर्पोरेट मामलों के मंत्रालय द्वारा अकादमिक साझेदारियों के साथ आयोजित किया गया।",
+     "संहिता के तहत 4,000 से अधिक दिवाला पेशेवरों के विकास पर प्रकाश डाला गया।",
+     "न्यायनिर्णय के बुनियादी ढांचे, बचाव वित्त और स्वच्छ स्लेट सिद्धांत सहित विषयों पर ध्यान केंद्रित किया गया।"
+    ],
+    "static_gk": "दिवाला और शोधन अक्षमता संहिता (IBC) को भारत में वर्ष 2016 में अधिनियमित किया गया था।",
+    "mcqs": [
+     {
+      "question": "IBC के 10 वर्ष पूरे होने का जश्न मनाने वाला सम्मेलन किस शहर में आयोजित किया गया था?",
+      "options": [
+       "नई दिल्ली",
+       "मुंबई",
+       "बेंगलुरु",
+       "चेन्नई"
+      ],
+      "explanation": "\"IBC at 10: Unlocking Value, Powering Growth\" शीर्षक वाला सम्मेलन मुंबई में आयोजित किया गया था।"
+     },
+     {
+      "question": "IBC के 10 वर्ष पूरे होने का जश्न मनाने वाले सम्मेलन का आयोजन किस मंत्रालय ने किया था?",
+      "options": [
+       "वित्त मंत्रालय",
+       "कानून और न्याय मंत्रालय",
+       "कॉर्पोरेट मामलों के मंत्रालय",
+       "वाणिज्य और उद्योग मंत्रालय"
+      ],
+      "explanation": "यह कार्यक्रम कॉर्पोरेट मामलों के मंत्रालय (MCA) द्वारा आयोजित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एमसीएने (MCA) मुंबईत दिवाळखोरी आणि नादारी संहितेची १० वर्षे पूर्ण झाल्याचे साजरे केले",
+    "one_liner": "कॉर्पोरेट व्यवहार मंत्रालयाने (Ministry of Corporate Affairs) मुंबईत एका परिषदेद्वारे दिवाळखोरी आणि नादारी संहिता (Insolvency and Bankruptcy Code - IBC), २०१६ ची १० वर्षे पूर्ण झाल्याचे साजरे केले.",
+    "summary": "कॉर्पोरेट व्यवहार मंत्रालयाने (MCA), विधी सेंटर फॉर लीगल पॉलिसी (Vidhi Centre for Legal Policy) आणि ऑक्सफर्ड विद्यापीठाच्या कमर्शियल लॉ सेंटरच्या (Commercial Law Centre of Oxford University) सहकार्याने, IBC, २०१६ ची १० वर्षे पूर्ण झाल्याबद्दल मुंबईत \"आयबीसी ॲट १०: अनलॉक्युइंग व्हॅल्यू, पॉवरिंग ग्रोथ\" (IBC at 10: Unlocking Value, Powering Growth) या शीर्षकाखाली एका परिषदेचे आयोजन केले होते. या कार्यक्रमात कालबद्ध निराकरण, मूल्य कमाल करणे आणि न्यायनिर्णय व बचाव वित्त बळकट करण्यासाठी आगामी सुधारणांवर भर देत या संहितेच्या स्थापनेपासून ते एकत्रीकरणापर्यंतच्या प्रवासाचा आढावा घेण्यात आला.",
+    "points": [
+     "IBC, २०१६ ची १० वर्षे पूर्ण झाल्याचे साजरी करण्यासाठी मुंबईत कार्यक्रम आयोजित करण्यात आला.",
+     "कॉर्पोरेट व्यवहार मंत्रालयाद्वारे शैक्षणिक भागीदारांच्या सहकार्याने आयोजित.",
+     "संथेटे अंतर्गत ४,००० पेक्षा जास्त दिवाळखोरी व्यावसायिकांच्या विकासावर प्रकाश टाकला.",
+     "न्यायनिर्णय पायाभूत सुविधा, रेस्क्यू फायनान्स आणि क्लिन स्लेट तत्त्वाचा समावेश असलेल्या थीमवर लक्ष केंद्रित केले."
+    ],
+    "static_gk": "दिवाळखोरी आणि नादारी संहिता (IBC) भारतात २०१६ या वर्षात अधिनियमित करण्यात आली.",
+    "mcqs": [
+     {
+      "question": "IBC ची १० वर्षे पूर्ण झाल्याबद्दल कोणती परिषद आयोजित करण्यात आली होती ती कोणत्या शहरात?",
+      "options": [
+       "नवी दिल्ली",
+       "मुंबई",
+       "बेंगळुरू",
+       "चेन्नई"
+      ],
+      "explanation": "\"आयबीसी ॲट १०: अनलॉक्युइंग व्हॅल्यू, पॉवरिंग ग्रोथ\" ही परिषद मुंबईत आयोजित करण्यात आली होती."
+     },
+     {
+      "question": "IBC ची १० वर्षे साजरी करणारी परिषद कोणत्या मंत्रालयाने आयोजित केली होती?",
+      "options": [
+       "अर्थ मंत्रालय",
+       "कायदा आणि न्याय मंत्रालय",
+       "कॉर्पोरेट व्यवहार मंत्रालय",
+       "वाणिज्य आणि उद्योग मंत्रालय"
+      ],
+      "explanation": "हा कार्यक्रम कॉर्पोरेट व्यवहार मंत्रालयाद्वारे (MCA) आयोजित करण्यात आला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Corporate Affairs",
+    "short": "MCA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "University of Oxford",
+    "short": "",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of University of Oxford: Oxford",
+    "bn": "অক্সফোর্ড বিশ্ববিদ্যালয়-এর সদর দপ্তর: অক্সফোর্ড",
+    "hi": "ऑक्सफ़र्ड विश्वविद्यालय का मुख्यालय: ऑक्सफोर्ड",
+    "mr": "ऑक्सफर्ड विद्यापीठ चे मुख्यालय: ऑक्सफर्ड"
+   },
+   {
+    "en": "University of Oxford was established in 1096",
+    "bn": "অক্সফোর্ড বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয় 1096 সালে",
+    "hi": "ऑक्सफ़र्ड विश्वविद्यालय की स्थापना: 1096",
+    "mr": "ऑक्सफर्ड विद्यापीठ ची स्थापना: 1096"
+   }
+  ]
+ },
+ {
+  "id": "fdc6981cf714",
+  "date": "2026-12-16",
+  "time": "2026-12-16T21:44+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "Bank",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350463",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "1 Crore People Update Mobile Numbers Using Aadhaar App",
+    "one_liner": "Over one crore residents used the Aadhaar App to update their mobile numbers, while 56.5 lakh availed the free email update service.",
+    "summary": "The Unique Identification Authority of India (UIDAI) reported wider adoption of the Aadhaar App with 8.5 crore downloads. Over 1 crore residents used it to update mobile numbers, and around 26 lakh completed address updates. Additionally, over 56.5 lakh email additions and updates were processed under the free service available until 31 December 2026. The app also recorded 5.6 crore biometric lock and unlock transactions.",
+    "points": [
+     "Aadhaar App crossed 8.5 crore total downloads.",
+     "Over 1 crore residents updated mobile numbers via the app.",
+     "Email update service remains free till 31 December 2026, benefiting over 56.5 lakh users.",
+     "Recorded over 5.6 crore biometric lock and unlock transactions."
+    ],
+    "static_gk": "UIDAI functions under the administrative control of the Ministry of Electronics and Information Technology (MeitY).",
+    "mcqs": [
+     {
+      "question": "Until which date is the email add/update service free on the Aadhaar App?",
+      "options": [
+       "31 March 2027",
+       "31 December 2026",
+       "30 November 2026",
+       "15 August 2027"
+      ],
+      "explanation": "The add and update email service through the Aadhaar App is free till 31 December 2026."
+     },
+     {
+      "question": "How many mobile number updates were completed using the Aadhaar App as per the release?",
+      "options": [
+       "Over 1 crore",
+       "Over 56.5 lakh",
+       "Over 26 lakh",
+       "Over 8.5 crore"
+      ],
+      "explanation": "Over 1 crore residents have used the App to update their mobile number in Aadhaar."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আধার অ্যাপের মাধ্যমে মোবাইল নম্বর আপডেট করলেন ১ কোটি মানুষ",
+    "one_liner": "এক কোটিরও বেশি বাসিন্দা তাঁদের মোবাইল নম্বর আপডেট করতে আধার অ্যাপ ব্যবহার করেছেন এবং ৫৬.৫ লক্ষ মানুষ বিনামূল্যে ইমেল আপডেট পরিষেবা গ্রহণ করেছেন।",
+    "summary": "ইউনিক আইডেন্টিফিকেশন অথরিটি অফ ইন্ডিয়া (UIDAI) জানিয়েছে যে আধার অ্যাপটি আরও বেশি জনপ্রিয় হয়ে উঠেছে এবং এর ৮.৫ কোটি ডাউনলোড হয়েছে। কোটিরও বেশি বাসিন্দা মোবাইল নম্বর আপডেট করতে এবং প্রায় ২৬ লক্ষ মানুষ ঠিকানা আপডেট করতে এটি ব্যবহার করেছেন। এছাড়া, ২০২৬ সালের ৩১ ডিসেম্বর পর্যন্ত উপলব্ধ বিনামূল্যে পরিষেবার অধীনে ৫৬.৫ লক্ষেরও বেশি ইমেল সংযোজন ও আপডেট প্রক্রিয়াকরণ করা হয়েছে। এই অ্যাপটিতে ৫.৬ কোটিরও বেশি বায়োমেট্রিক লক এবং আনলক লেনদেন রেকর্ড করা হয়েছে।",
+    "points": [
+     "আধার অ্যাপটি মোট ৮.৫ কোটি ডাউনলোড অতিক্রম করেছে।",
+     "অ্যাপটির মাধ্যমে ১ কোটিরও বেশি বাসিন্দা মোবাইল নম্বর আপডেট করেছেন।",
+     "ইমেল আপডেট পরিষেবাটি ২০২৬ সালের ৩১ ডিসেম্বর পর্যন্ত বিনামূল্যে রয়েছে, যা ৫৬.৫ লক্ষেরও বেশি ব্যবহারকারীকে উপকৃত করেছে।",
+     "৫.৬ কোটিরও বেশি বায়োমেট্রিক লক এবং আনলক লেনদেন রেকর্ড করা হয়েছে।"
+    ],
+    "static_gk": "ইউআইডিএআই (UIDAI) ইলেকট্রনিক্স এবং ইনফরমেশন টেকনোলজি মন্ত্রক (MeitY)-এর প্রশাসনিক নিয়ন্ত্রণের অধীনে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "আধার অ্যাপে ইমেল সংযোজন/আপডেট পরিষেবাটি কোন তারিখ পর্যন্ত বিনামূল্যে রয়েছে?",
+      "options": [
+       "৩১ মার্চ ২০২৭",
+       "৩১ ডিসেম্বর ২০২৬",
+       "৩০ নভেম্বর ২০২৬",
+       "১৫ আগস্ট ২০২৭"
+      ],
+      "explanation": "আধার অ্যাপের মাধ্যমে ইমেল সংযোজন এবং আপডেট পরিষেবাটি ২০২৬ সালের ৩১ ডিসেম্বর পর্যন্ত বিনামূল্যে রয়েছে।"
+     },
+     {
+      "question": "বিজ্ঞপ্তি অনুসারে আধার অ্যাপ ব্যবহার করে কতগুলি মোবাইল নম্বর আপডেট সম্পন্ন হয়েছে?",
+      "options": [
+       "১ কোটির বেশি",
+       "৫৬.৫ লক্ষের বেশি",
+       "২৬ লক্ষের বেশি",
+       "৮.৫ কোটির বেশি"
+      ],
+      "explanation": "আদারে নিজেদের মোবাইল নম্বর আপডেট করতে ১ কোটিরও বেশি বাসিন্দা এই অ্যাপটি ব্যবহার করেছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "1 करोड़ लोगों ने आधार ऐप का उपयोग करके मोबाइल नंबर अपडेट किए",
+    "one_liner": "एक करोड़ से अधिक निवासियों ने अपने मोबाइल नंबर अपडेट करने के लिए आधार ऐप का उपयोग किया, जबकि 56.5 लाख लोगों ने मुफ्त ईमेल अपडेट सेवा का लाभ उठाया।",
+    "summary": "भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) ने 8.5 करोड़ डाउनलोड के साथ आधार ऐप को अधिक व्यापक रूप से अपनाने की सूचना दी। 1 करोड़ से अधिक निवासियों ने मोबाइल नंबर अपडेट करने के लिए इसका उपयोग किया, और लगभग 26 लाख लोगों ने पते के अपडेट पूरे किए। इसके अलावा, 31 दिसंबर 2026 तक उपलब्ध मुफ्त सेवा के तहत 56.5 लाख से अधिक ईमेल जोड़े जाने और अपडेट करने की प्रक्रिया पूरी की गई। ऐप ने 5.6 करोड़ बायोमेट्रिक लॉक और अनलॉक लेनदेन भी दर्ज किए।",
+    "points": [
+     "आधार ऐप ने कुल 8.5 करोड़ डाउनलोड का आंकड़ा पार किया।",
+     "1 करोड़ से अधिक निवासियों ने ऐप के माध्यम से मोबाइल नंबर अपडेट किए।",
+     "ईमेल अपडेट सेवा 31 दिसंबर 2026 तक मुफ्त है, जिससे 56.5 लाख से अधिक उपयोगकर्ताओं को लाभ हुआ।",
+     "5.6 करोड़ से अधिक बायोमेट्रिक लॉक और अनलॉक लेनदेन दर्ज किए गए।"
+    ],
+    "static_gk": "UIDAI इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के प्रशासनिक नियंत्रण के तहत कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "आधार ऐप पर ईमेल जोड़ने/अपडेट करने की सेवा किस तारीख तक मुफ्त है?",
+      "options": [
+       "31 मार्च 2027",
+       "31 दिसंबर 2026",
+       "30 नवंबर 2026",
+       "15 अगस्त 2027"
+      ],
+      "explanation": "आधार ऐप के माध्यम से ईमेल जोड़ने और अपडेट करने की सेवा 31 दिसंबर 2026 तक मुफ्त है।"
+     },
+     {
+      "question": "जारी की गई विज्ञप्ति के अनुसार आधार ऐप का उपयोग करके कितने मोबाइल नंबर अपडेट पूरे किए गए?",
+      "options": [
+       "1 करोड़ से अधिक",
+       "56.5 लाख से अधिक",
+       "26 लाख से अधिक",
+       "8.5 करोड़ से अधिक"
+      ],
+      "explanation": "आधार में अपना मोबाइल नंबर अपडेट करने के लिए 1 करोड़ से अधिक निवासियों ने ऐप का उपयोग किया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आधार ॲपचा वापर करून १ कोटी लोकांनी मोबाईल नंबर अपडेट केले",
+    "one_liner": "एक कोटीहून अधिक रहिवाशांनी त्यांचे मोबाईल नंबर अपडेट करण्यासाठी आधार ॲपचा वापर केला, तर ५६.५ लाख लोकांनी मोफत ई-मेल अपडेट सेवेचा लाभ घेतला.",
+    "summary": "भारतीय विशिष्ट ओळख प्राधिकरणाने (UIDAI) आधार ॲपच्या अधिक स्वीकारार्हतेची माहिती दिली असून ८.५ कोटी डाउनलोड्स झाले आहेत. १ कोटीहून अधिक रहिवाशांनी मोबाईल नंबर अपडेट करण्यासाठी याचा वापर केला आणि सुमारे २६ लाख जणांनी पत्ता अपडेट पूर्ण केले. याव्यतिरिक्त, ३१ डिसेंबर २०२६ पर्यंत उपलब्ध असलेल्या मोफत सेवेअंतर्गत ५६.५ लाखांहून अधिक ई-मेल जोडणी आणि अद्यतन प्रक्रिया पार पाडण्यात आली. या ॲपने ५.६ कोटी बायोमेट्रिक लॉक आणि अनलॉक ट्रान्झॅक्शनची नोंद केली आहे.",
+    "points": [
+     "आधार ॲपने एकूण ८.५ कोटी डाउनलोड्सचा टप्पा ओलांडला.",
+     "ॲपद्वारे १ कोटीहून अधिक रहिवाशांनी मोबाईल नंबर अपडेट केले.",
+     "ई-मेल अपडेट सेवा ३१ डिसेंबर २०२६ पर्यंत मोफत राहील, ज्याचा ५६.५ लाखांहून अधिक वापरकर्त्यांना फायदा झाला.",
+     "५.६ कोटीहून अधिक बायोमेट्रिक लॉक आणि अनलॉक ट्रान्झॅक्शनची नोंद झाली."
+    ],
+    "static_gk": "UIDAI हे इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालयाच्या (MeitY) प्रशासकीय नियंत्रणाखाली कार्य करते.",
+    "mcqs": [
+     {
+      "question": "आधार ॲपवर ई-मेल जोडणी/अपडेट करण्याची सेवा कोणत्या तारखेपर्यंत मोफत आहे?",
+      "options": [
+       "३१ मार्च २०२७",
+       "३१ डिसेंबर २०२६",
+       "३० नोव्हेंबर २०२६",
+       "१५ ऑगस्ट २०२७"
+      ],
+      "explanation": "आधार ॲपद्वारे ईमेल जोडणे आणि अपडेट करणे ही सेवा ३१ डिसेंबर २०२६ पर्यंत मोफत आहे."
+     },
+     {
+      "question": "प्रकटनानुसार आधार ॲप वापरून किती मोबाईल नंबर अपडेट पूर्ण झाले?",
+      "options": [
+       "१ कोटीहून अधिक",
+       "५६.५ लाखांपेक्षा जास्त",
+       "२६ लाखांपेक्षा जास्त",
+       "८.५ कोटींहून अधिक"
+      ],
+      "explanation": "आधारमधील मोबाईल नंबर अपडेट करण्यासाठी १ कोटीहून अधिक रहिवाशांनी ॲपचा वापर केला आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Unique Identification Authority of India",
+    "short": "UIDAI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "4c1bee8ff048",
+  "date": "2026-12-16",
+  "time": "2026-12-16T21:44+05:30",
+  "region": "chhattisgarh",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350436",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "DSIR Year End Review 2026 Highlights Scientific Achievements",
+    "one_liner": "The DSIR released its Year End Review 2026, highlighting CSIR's indigenous technologies, rural development projects, and renewable energy manufacturing advances.",
+    "summary": "The Department of Scientific and Industrial Research (DSIR) released its Year End Review 2026, detailing achievements in scientific research, affordable healthcare, clean energy, and rural development. CSIR technologies advanced across domains like climate-resilient crops, seaweed cultivation, and wastewater treatment. Central Electronics Limited (CEL) expanded solar manufacturing with a 200 MWp facility. Furthermore, a Skill Satellite Centre was set up in Dhamtari, Chhattisgarh, with an investment of about 90 lakh rupees to empower rural women in Kosa silk processing.",
+    "points": [
+     "Central Electronics Limited dedicated a 200 MWp Solar PV Module Manufacturing Facility.",
+     "A Skill Satellite Centre was established in Dhamtari, Chhattisgarh, with ₹90 lakh financial support.",
+     "CSIR registered 173 Indian and 79 foreign patents.",
+     "NRDC recorded 28+ technology transfers from a portfolio of 35+ technologies."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "In which district of Chhattisgarh was the women's Skill Satellite Centre initiated by DSIR?",
+      "options": [
+       "Raipur",
+       "Dhamtari",
+       "Bilaspur",
+       "Durg"
+      ],
+      "explanation": "The Skill Satellite Centre was initiated at Dhamtari, Chhattisgarh."
+     },
+     {
+      "question": "What is the capacity of the Solar PV Module Manufacturing Facility dedicated by Central Electronics Limited?",
+      "options": [
+       "100 MWp",
+       "200 MWp",
+       "500 MWp",
+       "50 MWp"
+      ],
+      "explanation": "CEL dedicated a 200 MWp Solar PV Module Manufacturing Facility to the nation."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ডিএসআইআর (DSIR)-এর ২০২৬ সালের বছর শেষের পর্যালোচনা বৈজ্ঞানিক অর্জনগুলি তুলে ধরেছে",
+    "one_liner": "ডিএসআইআর (DSIR) তাদের ২০২৬ সালের বছর শেষের পর্যালোচনা প্রকাশ করেছে, যেখানে সিএসআইআর (CSIR)-এর দেশীয় প্রযুক্তি, গ্রামীণ উন্নয়ন প্রকল্প এবং পুনর্নবীকরণযোগ্য শক্তি উৎপাদন সংক্রান্ত অগ্রগতিগুলি তুলে ধরা হয়েছে।",
+    "summary": "ডিপার্টমেন্ট অফ সায়েন্টিফিক অ্যান্ড ইন্ডাস্ট্রিয়াল রিসার্চ (DSIR) তাদের ২০২৬ সালের বছর শেষের পর্যালোচনা প্রকাশ করেছে, যেখানে বৈজ্ঞানিক গবেষণা, সুলভ স্বাস্থ্যসেবা, পরিচ্ছন্ন শক্তি এবং গ্রামীণ উন্নয়নের ক্ষেত্রগুলির অর্জনগুলির বিবরণ দেওয়া হয়েছে। জলবায়ু-সহনশীল ফসল, সমুদ্রের শৈবাল চাষ এবং বর্জ্য জল শোধনের মতো ক্ষেত্রগুলিতে সিএসআইআর (CSIR)-এর প্রযুক্তিগুলি এগিয়ে গিয়েছে। সেন্ট্রাল ইলেকট্রনিক্স লিমিটেড (CEL) ২০০ মেগাওয়াট পিক (MWp) ক্ষমতার একটি সুবিধার মাধ্যমে সৌর উৎপাদন প্রসারিত করেছে। এছাড়া, কোসা সিল্ক প্রক্রিয়াকরণে গ্রামীণ নারীদের ক্ষমতায়নের জন্য ছত্তিশগড়ের ধমতরিতে প্রায় ৯০ লক্ষ টাকা বিনিয়োগ করে একটি স্কিল স্যাটেলাইট সেন্টার স্থাপন করা হয়েছে।",
+    "points": [
+     "সেন্ট্রাল ইলেকট্রনিক্স লিমিটেড একটি ২০০ মেগাওয়াট পিক সোলার পিভি মডিউল ম্যানুফ্যাকচারিং ফ্যাসিলিটি উৎসর্গ করেছে।",
+     "৯০ লক্ষ টাকা আর্থিক সহায়তায় ছত্তিশগড়ের ধমতরিতে একটি স্কিল স্যাটেলাইট সেন্টার স্থাপন করা হয়েছে।",
+     "সিএসআইআর (CSIR) ১৭৩টি ভারতীয় এবং ৭৯টি বিদেশী পেটেন্ট রেজিস্ট্রিকৃত করেছে।",
+     "এনআরডিসি (NRDC) ৩৫টির বেশি প্রযুক্তির পোর্টফোলিও থেকে ২৮টির বেশি প্রযুক্তি স্থানান্তর রেকর্ড করেছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ছত্তিশগড়ের কোন জেলায় ডিএসআইআর (DSIR) দ্বারা নারীদের স্কিল স্যাটেলাইট সেন্টার শুরু করা হয়েছিল?",
+      "options": [
+       "রায়পুর",
+       "ধমতরি",
+       "বিলাসপুর",
+       "দুর্গ"
+      ],
+      "explanation": "ছত্তিশগড়ের ধমতরিতে স্কিল স্যাটেলাইট সেন্টারটি শুরু করা হয়েছিল।"
+     },
+     {
+      "question": "সেন্ট্রাল ইলেকট্রনিক্স লিমিটেডের উৎসর্গীকৃত সোলার পিভি মডিউল ম্যানুফ্যাকচারিং ফ্যাসিলিটির ক্ষমতা কত?",
+      "options": [
+       "১০০ মেগাওয়াট পিক",
+       "২০০ মেগাওয়াট পিক",
+       "৫০০ মেগাওয়াট পিক",
+       "৫০ মেগাওয়াট পিক"
+      ],
+      "explanation": "সিইএল (CEL) জাতির উদ্দেশ্যে একটি ২০০ মেগাওয়াট পিক সোলার পিভি মডিউল ম্যানুফ্যাকচারিং ফ্যাসিলিটি উৎসর্গ করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "DSIR की वर्ष अंत समीक्षा 2026 में वैज्ञानिक उपलब्धियों पर प्रकाश डाला गया",
+    "one_liner": "DSIR ने अपनी वर्ष अंत समीक्षा 2026 जारी की, जिसमें CSIR की स्वदेशी तकनीकों, ग्रामीण विकास परियोजनाओं और अक्षय ऊर्जा विनिर्माण में प्रगति पर प्रकाश डाला गया।",
+    "summary": "वैज्ञानिक और औद्योगिक अनुसंधान विभाग (DSIR) ने वैज्ञानिक अनुसंधान, किफायती स्वास्थ्य सेवा, स्वच्छ ऊर्जा और ग्रामीण विकास में उपलब्धियों का विवरण देते हुए अपनी वर्ष अंत समीक्षा 2026 जारी की। CSIR की प्रौद्योगिकियों ने जलवायु-सहिष्णु फसलों, समुद्री शैवाल की खेती और अपशिष्ट जल उपचार जैसे क्षेत्रों में प्रगति की। सेंट्रल इलेक्ट्रॉनिक्स लिमिटेड (CEL) ने 200 MWp सुविधा के साथ सौर विनिर्माण का विस्तार किया। इसके अलावा, कोसा सिल्क प्रसंस्करण में ग्रामीण महिलाओं को सशक्त बनाने के लिए छत्तीसगढ़ के धमतरी में लगभग 90 लाख रुपये के निवेश के साथ एक कौशल उपग्रह केंद्र (Skill Satellite Centre) स्थापित किया गया।",
+    "points": [
+     "सेंट्रल इलेक्ट्रॉनिक्स लिमिटेड ने 200 MWp सौर पीवी मॉड्यूल विनिर्माण सुविधा राष्ट्र को समर्पित की।",
+     "छत्तीसगढ़ के धमतरी में 90 लाख रुपये के वित्तीय सहयोग से एक कौशल उपग्रह केंद्र (Skill Satellite Centre) स्थापित किया गया।",
+     "CSIR ने 173 भारतीय और 79 विदेशी पेटेंट पंजीकृत किए।",
+     "NRDC ने 35 से अधिक प्रौद्योगिकियों के पोर्टफोलियो से 28 से अधिक प्रौद्योगिकी हस्तांतरण दर्ज किए।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "छत्तीसगढ़ के किस जिले में DSIR द्वारा महिला कौशल उपग्रह केंद्र (Skill Satellite Centre) शुरू किया गया था?",
+      "options": [
+       "रायपुर",
+       "धमतरी",
+       "बिलासपुर",
+       "दुर्ग"
+      ],
+      "explanation": "कौशल उपग्रह केंद्र छत्तीसगढ़ के धमतरी में शुरू किया गया था।"
+     },
+     {
+      "question": "सेंट्रल इलेक्ट्रॉनिक्स लिमिटेड द्वारा समर्पित सौर पीवी मॉड्यूल विनिर्माण सुविधा की क्षमता क्या है?",
+      "options": [
+       "100 MWp",
+       "200 MWp",
+       "500 MWp",
+       "50 MWp"
+      ],
+      "explanation": "CEL ने राष्ट्र को 200 MWp की सौर पीवी मॉड्यूल विनिर्माण सुविधा समर्पित की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "DSIR चा २०२६ चा वर्ष अखेरचा आढावा वैज्ञानिक उपलब्धींवर प्रकाश टाकतो",
+    "one_liner": "DSIR ने आपले वर्ष अखेरचे पुनरावलोकन (Year End Review) २०२६ जाहीर केले, ज्यामध्ये CSIR चे स्वदेशी तंत्रज्ञान, ग्रामीण विकास प्रकल्प आणि अक्षय ऊर्जा निर्मितीमधील प्रगती अधोरेखित करण्यात आली.",
+    "summary": "वैज्ञानिक आणि औद्योगिक संशोधन विभागाने (DSIR) वैज्ञानिक संशोधन, परवडणारी आरोग्य सेवा, स्वच्छ ऊर्जा आणि ग्रामीण विकासातील उपलब्धींची माहिती देणारा वर्ष अखेरचा आढावा २०२६ जाहीर केला. हवामान-संवेदनशील पिके, सीवीड लागवड आणि सांडपाणी प्रक्रिया यांसारख्या क्षेत्रांमध्ये CSIR चे तंत्रज्ञान विकसित झाले. सेंट्रल इलेक्ट्रॉनिक्स लिमिटेडने (CEL) २०० MWp सुविधेसह सौर उत्पादनाचा विस्तार केला. याशिवाय, कोसा सिल्क प्रक्रियेत ग्रामीण महिलांना सक्षम करण्यासाठी छत्तीसगडमधील धमतरी येथे सुमारे ९० लाख रुपयांच्या गुंतवणुकीसह स्किल सॅटेलाइट सेंटर सुरू करण्यात आले.",
+    "points": [
+     "सेंट्रल इलेक्ट्रॉनिक्स लिमिटेडने २०० MWp सोलर पीव्ही मॉडेल मॅन्युफॅक्चरिंग फॅसिलिटी राष्ट्राला समर्पित केली.",
+     "छत्तीसगडमधील धमतरी येथे ९० लाख रुपयांच्या आर्थिक सहाय्याने स्किल सॅटेलाइट सेंटरची स्थापना करण्यात आली.",
+     "CSIR ने १७३ भारतीय आणि ७९ परदेशी पेटंट नोंदवले.",
+     "NRDC ने ३५+ तंत्रज्ञानाच्या पोर्टफोलिओमधून २८+ तंत्रज्ञान हस्तांतरणाची नोंद केली."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "DSIR द्वारे महिलांचे स्किल सॅटेलाइट सेंटर छत्तीसगडच्या कोणत्या जिल्ह्यात सुरू करण्यात आले?",
+      "options": [
+       "रायपूर",
+       "धमतरी",
+       "बिलासपूर",
+       "दुर्ग"
+      ],
+      "explanation": "छत्तीसगडमधील धमतरी येथे स्किल सॅटेलाइट सेंटर सुरू करण्यात आले."
+     },
+     {
+      "question": "सेंट्रल इलेक्ट्रॉनिक्स लिमिटेडद्वारे समर्पित सोलर पीव्ही मॉडेल मॅन्युफॅक्चरिंग फॅसिलिटीची क्षमता किती आहे?",
+      "options": [
+       "१०० MWp",
+       "२०० MWp",
+       "५०० MWp",
+       "५० MWp"
+      ],
+      "explanation": "CEL ने २०० MWp सोलर पीव्ही मॉडेल मॅन्युफॅक्चरिंग फॅसिलिटी राष्ट्राला समर्पित केली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Department of Scientific and Industrial Research",
+    "short": "DSIR",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Council of Scientific and Industrial Research",
+    "short": "CSIR",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Chhattisgarh",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Central Electronics Limited",
+    "short": "CEL",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Council of Scientific and Industrial Research: New Delhi",
+    "bn": "বৈজ্ঞানিক তথা আয়োগিক অনুসন্ধান পরিষদ-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "वैज्ञानिक एवं औद्योगिक अनुसंधान परिषद का मुख्यालय: नई दिल्ली",
+    "mr": "वैज्ञानिक आणि औद्योगिक संशोधन महामंडळ चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Council of Scientific and Industrial Research was established in 1942",
+    "bn": "বৈজ্ঞানিক তথা আয়োগিক অনুসন্ধান পরিষদ প্রতিষ্ঠিত হয় 1942 সালে",
+    "hi": "वैज्ञानिक एवं औद्योगिक अनुसंधान परिषद की स्थापना: 1942",
+    "mr": "वैज्ञानिक आणि औद्योगिक संशोधन महामंडळ ची स्थापना: 1942"
+   },
+   {
+    "en": "Capital of Chhattisgarh: Raipur",
+    "bn": "ছত্তিশগড়-এর রাজধানী: রায়পুর, ভারত",
+    "hi": "छत्तीसगढ़ की राजधानी: रायपुर",
+    "mr": "छत्तीसगड ची राजधानी: रायपूर"
+   }
+  ]
+ },
+ {
+  "id": "5603e629bdad",
+  "date": "2026-12-16",
+  "time": "2026-12-16T21:44+05:30",
+  "region": "maharashtra",
+  "category": "defence",
+  "tags": [
+   "State PSC",
+   "Police Bharti",
+   "Railways"
+  ],
+  "source_name": "PIB Mumbai",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350496",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "72-Foot High Indian National Flag Inaugurated at Mumbai Harbour",
+    "one_liner": "A 72-foot high Indian National Flag was inaugurated at the historic Cross Island in Mumbai Harbour on Vijay Diwas.",
+    "summary": "A 72-foot high Indian National Flag was inaugurated at the historic Cross Island monument in Mumbai Harbour on Vijay Diwas by Lieutenant General D S Kushwah Pushkar. Sponsored by the Flag Foundation of India, the high-mast tricolour highlights the island's military legacy, dating back to its use as a British-era coastal battery, and its current role as a training node for Humanitarian Assistance and Disaster Relief activities.",
+    "points": [
+     "Inaugurated on Vijay Diwas at the historic Cross Island in Mumbai Harbour.",
+     "Height of the flag mast stands at 72 feet.",
+     "Cross Island is located approximately 800 metres from Bhaucha Dhakka Jetty Point.",
+     "Sponsored by the Flag Foundation of India (FFI) with support from the Indian Army, Navy, and Mumbai Port Trust."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the height of the newly inaugurated National Flag mast at Cross Island, Mumbai Harbour?",
+      "options": [
+       "50 ft",
+       "72 ft",
+       "100 ft",
+       "150 ft"
+      ],
+      "explanation": "The Indian National Flag was hoisted on a 72-ft high mast."
+     },
+     {
+      "question": "On which occasion was the 72-ft high national flag inaugurated at Cross Island?",
+      "options": [
+       "Republic Day",
+       "Independence Day",
+       "Vijay Diwas",
+       "Army Day"
+      ],
+      "explanation": "The flag was inaugurated at the historic Cross Island monument on the occasion of Vijay Diwas."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মুম্বই বন্দরে ৭২ ফুট উচু ভারতীয় জাতীয় পতাকা উদ্বোধিত হলো",
+    "one_liner": "বিজয় দিবসে মুম্বই বন্দরের ঐতিহাসিক ক্রস আইল্যান্ডে ৭২ ফুট উচু ভারতীয় জাতীয় পতাকা উদ্বোধিত হলো।",
+    "summary": "বিজয় দিবসে লেফটেন্যান্ট জেনারেল ডি এস কুশওয়াহ পুষ্করের দ্বারা মুম্বই বন্দরের ঐতিহাসিক ক্রস আইল্যান্ড মনুমেন্টে ৭২ ফুট উচু ভারতীয় জাতীয় পতাকা উদ্বোধিত হয়। ফ্ল্যাগ ফাউন্ডেশন অফ ইন্ডিয়া (Flag Foundation of India)-র পৃষ্ঠপোষকতায় নির্মিত এই উচ্চ-মাস্তুলের তেরঙাটি ব্রিটিশ আমলের উপকূলীয় ব্যাটারি হিসাবে এর ঐতিহাসিক ব্যবহার এবং মানবিক সহায়তা ও দুর্যোগ ত্রাণ কার্যক্রমের (Humanitarian Assistance and Disaster Relief activities) একটি প্রশিক্ষণ কেন্দ্র হিসাবে এর বর্তমান ভূমিকা বহন করে।",
+    "points": [
+     "বিজয় দিবসে মুম্বই বন্দরের ঐতিহাসিক ক্রস আইল্যান্ডে এটি উদ্বোধিত হয়।",
+     "পতাকার মাস্তুলের উচ্চতা ৭২ ফুট।",
+     "ক্রস আইল্যান্ডটি ভাউচা ধাক্কা জেটি পয়েন্ট থেকে প্রায় ৮০০ মিটার দূরে অবস্থিত।",
+     "ভারতীয় সেনা, নৌবাহিনী এবং মুম্বই পোর্ট ট্রাস্টের সহায়তায় ফ্ল্যাগ ফাউন্ডেশন অফ ইন্ডিয়া (FFI)-এর পৃষ্ঠপোষকতায় এটি নির্মিত।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "মুম্বই বন্দরের ক্রস আইল্যান্ডে নবনির্মিত জাতীয় পতাকার মাস্তুলের উচ্চতা কত?",
+      "options": [
+       "৫০ ফুট",
+       "৭২ ফুট",
+       "১০০ ফুট",
+       "১৫০ ফুট"
+      ],
+      "explanation": "৭২ ফুট উচু মাস্তুলে ভারতীয় জাতীয় পতাকা উত্তোলন করা হয়েছিল।"
+     },
+     {
+      "question": "কোন উপলক্ষে ক্রস আইল্যান্ডে ৭২ ফুট উচু জাতীয় পতাকাটি উদ্বোধিত হয়েছিল?",
+      "options": [
+       "প্রজাতন্ত্র দিবস",
+       "স্বাধীনতা দিবস",
+       "বিজয় দিবস",
+       "সেনা দিবস"
+      ],
+      "explanation": "বিজয় দিবস উপলক্ষে ঐতিহাসিক ক্রস আইল্যান্ড মনুমেন্টে পতাকাটি উদ্বোধিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मुंबई हार्बर में 72 फीट ऊंचे भारतीय राष्ट्रीय ध्वज का उद्घाटन किया गया",
+    "one_liner": "विजय दिवस पर मुंबई हार्बर के ऐतिहासिक क्रॉस द्वीप पर 72 फीट ऊंचे भारतीय राष्ट्रीय ध्वज का उद्घाटन किया गया।",
+    "summary": "लेफ्टिनेंट जनरल डी एस कुशवाह पुष्कर द्वारा विजय दिवस पर मुंबई हार्बर के ऐतिहासिक क्रॉस द्वीप स्मारक पर 72 फीट ऊंचे भारतीय राष्ट्रीय ध्वज का उद्घाटन किया गया। द फ्लैग फाउंडेशन ऑफ इंडिया (Flag Foundation of India) द्वारा प्रायोजित, यह हाई-मस्त तिरंगा द्वीप की सैन्य विरासत को उजागर करता है, जो ब्रिटिश काल की तटीय बैटरी के रूप में इसके उपयोग और मानवीय सहायता और आपदा राहत (Humanitarian Assistance and Disaster Relief) गतिविधियों के लिए एक प्रशिक्षण केंद्र के रूप में इसकी वर्तमान भूमिका से जुड़ी है।",
+    "points": [
+     "विजय दिवस पर मुंबई हार्बर के ऐतिहासिक क्रॉस द्वीप पर उद्घाटन किया गया।",
+     "ध्वज मस्तूल की ऊंचाई 72 फीट है।",
+     "क्रॉस द्वीप भाऊचा धक्का जेटी पॉइंट से लगभग 800 मीटर की दूरी पर स्थित है।",
+     "भारतीय सेना, नौसेना और मुंबई पोर्ट ट्रस्ट के समर्थन से द फ्लैग फाउंडेशन ऑफ इंडिया (FFI) द्वारा प्रायोजित।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "मुंबई हार्बर के क्रॉस द्वीप पर नवोद्घाटित राष्ट्रीय ध्वज मस्तूल की ऊंचाई कितनी है?",
+      "options": [
+       "50 फीट",
+       "72 फीट",
+       "100 फीट",
+       "150 फीट"
+      ],
+      "explanation": "भारतीय राष्ट्रीय ध्वज को 72 फीट ऊंचे मस्तूल पर फहराया गया था।"
+     },
+     {
+      "question": "क्रॉस द्वीप पर किस अवसर पर 72 फीट ऊंचे राष्ट्रीय ध्वज का उद्घाटन किया गया?",
+      "options": [
+       "गणतंत्र दिवस",
+       "स्वतंत्रता दिवस",
+       "विजय दिवस",
+       "सेना दिवस"
+      ],
+      "explanation": "विजय दिवस के अवसर पर ऐतिहासिक क्रॉस द्वीप स्मारक पर ध्वज का उद्घाटन किया गया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "मुंबई बंदरात ७२ फूट उंच भारतीय राष्ट्रध्वजाचे उद्घाटन",
+    "one_liner": "विजय दिवसानिमित्त मुंबई बंदरातील ऐतिहासिक क्रॉस आयलंड येथे ७२ फूट उंच भारतीय राष्ट्रध्वजाचे उद्घाटन करण्यात आले.",
+    "summary": "लेफ्टनंट जनरल डी.एस. कुशवाह पुष्कर यांच्या हस्ते विजय दिवसानिमित्त मुंबई बंदरातील ऐतिहासिक क्रॉस आयलंड स्मारकावर ७२ फूट उंच भारतीय राष्ट्रध्वजाचे उद्घाटन करण्यात आले. फ्लॅग फाऊंडेशन ऑफ इंडिया प्रायोजित, हा उच्च-मस्त तिरंगा ब्रिटिशकालीन किनारपट्टीची बॅटरी म्हणून त्याच्या वापरापासूनचा लष्करी वारसा आणि मानवी सहाय्य आणि आपत्ती निवारण उपक्रमांसाठी प्रशिक्षण केंद्र म्हणून त्याची वर्तमान भूमिका अधोरेखित करतो.",
+    "points": [
+     "मुंबई बंदरातील ऐतिहासिक क्रॉस आयलंड येथे विजय दिवसानिमित्त उद्घाटन झाले.",
+     "ध्वजस्तंभाची उंची ७२ फूट आहे.",
+     "क्रॉस आयलंड हे भाऊचा धक्का जेटी पॉईंटपासून अंदाजे ८०० मीटर अंतरावर आहे.",
+     "भारतीय सैन्य, नौदल आणि मुंबई पोर्ट ट्रस्टच्या सहकार्याने फ्लॅग फाऊंडेशन ऑफ इंडिया (FFI) द्वारे प्रायोजित."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "मुंबई बंदरातील क्रॉस आयलंड येथे नव्याने उद्घाटन झालेल्या राष्ट्रध्वज स्तंभाची उंची किती आहे?",
+      "options": [
+       "५० फूट",
+       "७२ फूट",
+       "१०० फूट",
+       "१५० फूट"
+      ],
+      "explanation": "भारतीय राष्ट्रध्वज ७२ फूट उंच स्तंभावर फडकवण्यात आला."
+     },
+     {
+      "question": "क्रॉस आयलंड येथे ७२ फूट उंच राष्ट्रध्वजाचे उद्घाटन कोणत्या प्रसंगी करण्यात आले?",
+      "options": [
+       "प्रजासत्ताक दिन",
+       "स्वातंत्र्य दिन",
+       "विजय दिवस",
+       "लष्कर दिन"
+      ],
+      "explanation": "विजय दिवसाच्या निमित्ताने ऐतिहासिक क्रॉस आयलंड स्मारकावर ध्वजाचे उद्घाटन करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Defence",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Flag Foundation of India",
+    "short": "FFI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Mumbai",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   }
+  ]
+ },
+ {
+  "id": "d33ab3664d31",
+  "date": "2026-12-16",
+  "time": "2026-12-16T21:44+05:30",
+  "region": "chhattisgarh",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Railways",
+   "State PSC"
+  ],
+  "source_name": "PIB Raipur",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350451",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Bhilai Steel Plant Develops 55Si7 Spring Steel Grade",
+    "one_liner": "SAIL's Bhilai Steel Plant successfully developed the 55Si7 spring steel grade for manufacturing Elastic Rail Clips for Indian Railways.",
+    "summary": "The Steel Melting Shop-3 of SAIL's Bhilai Steel Plant has developed the 55Si7 Silicon-Manganese Spring Steel grade primarily for manufacturing Elastic Rail Clips for Indian Railways. Four trial heats were processed, and 150x150 mm billets were successfully cast on December 14, 2026. This specialised steel operates under high stress and has potential applications in the railway, automobile, and industrial sectors.",
+    "points": [
+     "Developed by Steel Melting Shop-3 of Bhilai Steel Plant.",
+     "Grade created: 55Si7 Silicon-Manganese Spring Steel.",
+     "Primary objective: Manufacturing Elastic Rail Clips for Indian Railways.",
+     "Billets of 150x150 mm successfully cast on December 14, 2026."
+    ],
+    "static_gk": "Bhilai Steel Plant is located in Chhattisgarh and was established with Soviet assistance.",
+    "mcqs": [
+     {
+      "question": "Which steel grade was recently developed by Bhilai Steel Plant for railway applications?",
+      "options": [
+       "55Si7",
+       "30NiCr11",
+       "EN24",
+       "C75S"
+      ],
+      "explanation": "Bhilai Steel Plant developed the 55Si7 Silicon-Manganese Spring Steel grade for Elastic Rail Clips."
+     },
+     {
+      "question": "The 55Si7 steel grade is primarily aimed at manufacturing which component for Indian Railways?",
+      "options": [
+       "Rail tracks",
+       "Elastic Rail Clips",
+       "Coach axles",
+       "Bridge girders"
+      ],
+      "explanation": "The primary objective of developing the 55Si7 grade is to supply specialised steel for manufacturing Elastic Rail Clips."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভলাই স্টিল প্ল্যান্ট تطوير 55Si7 স্প্রিং স্টিল গ্রেড তৈরি করেছে",
+    "one_liner": "ভারতীয় রেলওয়ের জন্য ইলাস্টিক রেল ক্লিপ তৈরিতে সেল (SAIL)-এর ভলাই স্টিল প্ল্যান্ট সফলভাবে 55Si7 স্প্রিং স্টিল গ্রেড তৈরি করেছে।",
+    "summary": "সেল (SAIL)-এর ভলাই স্টিল প্ল্যান্টের স্টিল মেল্টিং শপ-3 মূলত ভারতীয় রেলওয়ের জন্য ইলাস্টিক রেল ক্লিপ তৈরির উদ্দেশ্যে 55Si7 সিলিকন-ম্যাঙ্গানিজ স্প্রিং স্টিল গ্রেড তৈরি করেছে। চারটি ট্রায়াল হিট প্রক্রিয়া করা হয়েছিল এবং 2026 সালের 14 ডিসেম্বর সফলভাবে 150x150 মিমি বিলেট ঢালাই করা হয়েছিল। এই বিশেষায়িত ইস্পাতটি উচ্চ চাপে কাজ করে এবং রেলওয়ে, অটোমোবাইল ও শিল্প ক্ষেত্রে এর সম্ভাব্য ব্যবহার রয়েছে।",
+    "points": [
+     "ভলাই স্টিল প্ল্যান্টের স্টিল মেল্টিং শপ-3 দ্বারা বিকশিত।",
+     "তৈরি করা গ্রেড: 55Si7 সিলিকন-ম্যাঙ্গানিজ স্প্রিং স্টিল।",
+     "প্রাথমিক উদ্দেশ্য: ভারতীয় রেলওয়ের জন্য ইলাস্টিক রেল ক্লিপ তৈরি করা।",
+     "2026 সালের 14 ডিসেম্বর সফলভাবে 150x150 মিমি বিলেট ঢালাই করা হয়েছে।"
+    ],
+    "static_gk": "ভলাই স্টিল প্ল্যান্ট ছত্তিশগড়ে অবস্থিত এবং এটি সোভিয়েত সহায়তায় প্রতিষ্ঠিত হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "রেলওয়ে প্রয়োগের জন্য সম্প্রতি কোন স্টিল গ্রেড ভলাই স্টিল প্ল্যান্ট তৈরি করেছে?",
+      "options": [
+       "55Si7",
+       "30NiCr11",
+       "EN24",
+       "C75S"
+      ],
+      "explanation": "ভলাই স্টিল প্ল্যান্ট ইলাস্টিক রেল ক্লিপের জন্য 55Si7 সিলিকন-ম্যাঙ্গানিজ স্প্রিং স্টিল গ্রেড তৈরি করেছে।"
+     },
+     {
+      "question": "55Si7 স্টিল গ্রেডটি মূলত ভারতীয় রেলওয়ের কোন উপাদান তৈরির জন্য লক্ষ্য করা হয়েছে?",
+      "options": [
+       "রেল ট্র্যাক",
+       "ইলাস্টিক রেল ক্লিপ",
+       "কোচ এক্সেল",
+       "ব্রিজ গার্ডার"
+      ],
+      "explanation": "55Si7 গ্রেড তৈরির প্রাথমিক উদ্দেশ্য হলো ইলাস্টিক রেল ক্লিপ তৈরির জন্য বিশেষায়িত ইস্পাত সরবরাহ করা।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भिलाई स्टील प्लांट ने 55Si7 स्प्रिंग स्टील ग्रेड विकसित किया",
+    "one_liner": "सेल (SAIL) के भिलाई स्टील प्लांट ने भारतीय रेलवे के लिए इलास्टिक रेल क्लिप बनाने हेतु 55Si7 स्प्रिंग स्टील ग्रेड सफलतापूर्वक विकसित किया है।",
+    "summary": "सेल (SAIL) के भिलाई स्टील प्लांट की स्टील मेल्टिंग शॉप-3 ने मुख्य रूप से भारतीय रेलवे के लिए इलास्टिक रेल क्लिप के निर्माण हेतु 55Si7 सिलिकॉन-मैंगनीज स्प्रिंग स्टील ग्रेड विकसित किया है। चार ट्रायल हीट प्रोसेस किए गए, और 14 दिसंबर 2026 को 150x150 मिमी के बिलेट्स सफलतापूर्वक ढाले गए। यह विशेष स्टील उच्च तनाव के तहत काम करता है और रेलवे, ऑटोमोबाइल और औद्योगिक क्षेत्रों में इसके संभावित अनुप्रयोग हैं।",
+    "points": [
+     "भिलाई स्टील प्लांट की स्टील मेल्टिंग शॉप-3 द्वारा विकसित।",
+     "विकसित ग्रेड: 55Si7 सिलिकॉन-मैंगनीज स्प्रिंग स्टील।",
+     "प्राथमिक उद्देश्य: भारतीय रेलवे के लिए इलास्टिक रेल क्लिप का निर्माण।",
+     "14 दिसंबर 2026 को 150x150 मिमी के बिलेट्स सफलतापूर्वक ढाले गए।"
+    ],
+    "static_gk": "भिलाई स्टील प्लांट छत्तीसगढ़ में स्थित है और इसकी स्थापना सोवियत सहायता से की गई थी।",
+    "mcqs": [
+     {
+      "question": "रेलवे अनुप्रयोगों के लिए हाल ही में भिलाई स्टील प्लांट द्वारा कौन सा स्टील ग्रेड विकसित किया गया है?",
+      "options": [
+       "55Si7",
+       "30NiCr11",
+       "EN24",
+       "C75S"
+      ],
+      "explanation": "भिलाई स्टील प्लांट ने इलास्टिक रेल क्लिप के लिए 55Si7 सिलिकॉन-मैंगनीज स्प्रिंग स्टील ग्रेड विकसित किया है।"
+     },
+     {
+      "question": "55Si7 स्टील ग्रेड का मुख्य उद्देश्य भारतीय रेलवे के लिए किस घटक का निर्माण करना है?",
+      "options": [
+       "रेल ट्रैक",
+       "इलास्टिक रेल क्लिप",
+       "कोच एक्सल",
+       "ब्रिज गर्डर"
+      ],
+      "explanation": "55Si7 ग्रेड विकसित करने का प्राथमिक उद्देश्य इलास्टिक रेल क्लिप के निर्माण के लिए विशेष स्टील की आपूर्ति करना है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भिलाई स्टील प्लांटने विकसित केला ५५एसआय७ (55Si7) स्प्रिंग स्टील ग्रेड",
+    "one_liner": "भारतीय रेल्वेसाठी इलास्टिक रेल क्लिप्स (Elastic Rail Clips) तयार करण्यासाठी सेल (SAIL) च्या भilai (भिलाई) स्टील प्लांटने यशस्वीपणे ५५एसआय७ (55Si7) स्प्रिंग स्टील ग्रेड विकसित केला आहे.",
+    "summary": "सेल (SAIL) च्या भिलाई स्टील प्लांटच्या स्टील मेल्टिंग शॉप-३ (Steel Melting Shop-3) ने प्रामुख्याने भारतीय रेल्वेसाठी इलास्टिक रेल क्लिप्स (Elastic Rail Clips) तयार करण्यासाठी ५५एसआय७ (55Si7) सिलिकॉन-मँगनीज स्प्रिंग स्टील ग्रेड विकसित केला आहे. चार चाचणी हीट्सवर प्रक्रिया करण्यात आली आणि १४ डिसेंबर २०२६ रोजी १५०x१५० मिमी चे बिलेट्स यशस्वीपणे कास्ट करण्यात आले. हे विशेष स्टील उच्च तानाखाली काम करते आणि रेल्वे, ऑटोमोबाईल व औद्योगिक क्षेत्रात याचे संभाव्य उपयोग आहेत.",
+    "points": [
+     "भिलाई स्टील प्लांटच्या स्टील मेल्टिंग शॉप-३ (Steel Melting Shop-3) द्वारे विकसित.",
+     "तयार केलेला ग्रेड: ५५एसआय७ (55Si7) सिलिकॉन-मँगनीज स्प्रिंग स्टील.",
+     "प्राथमिक उद्देश: भारतीय रेल्वेसाठी इलास्टिक रेल क्लिप्स (Elastic Rail Clips) तयार करणे.",
+     "१४ डिसेंबर २०२६ रोजी १५०x१५० मिमी च्या बिलेट्सचे यशस्वी कास्टिंग."
+    ],
+    "static_gk": "भिलाई स्टील प्लांट छत्तीसगडमध्ये स्थित असून त्याची स्थापना सोव्हिएत मदतीने झाली होती.",
+    "mcqs": [
+     {
+      "question": "रेल्वे अनुप्रयोगांसाठी भिलाई स्टील प्लांटने अलीकडेच कोणता स्टील ग्रेड विकसित केला आहे?",
+      "options": [
+       "५५एसआय७ (55Si7)",
+       "३०एनआयसीआर११ (30NiCr11)",
+       "ईएन२४ (EN24)",
+       "सी७५एस (C75S)"
+      ],
+      "explanation": "भिलाई स्टील प्लांटने इलास्टिक रेल क्लिप्ससाठी ५५एसआय७ (55Si7) सिलिकॉन-मँगनीज स्प्रिंग स्टील ग्रेड विकसित केला आहे."
+     },
+     {
+      "question": "५५एसआय७ (55Si7) स्टील ग्रेडचा मुख्य उद्देश भारतीय रेल्वेसाठी कोणता घटक तयार करणे हा आहे?",
+      "options": [
+       "रेल्वे रुळांचे मार्ग (Rail tracks)",
+       "इलास्टिक रेल क्लिप्स (Elastic Rail Clips)",
+       "कोचचे अक्ष (Coach axles)",
+       "पुलाचे गर्डर (Bridge girders)"
+      ],
+      "explanation": "५५एसआय७ (55Si7) ग्रेड विकसित करण्याचा प्राथमिक उद्देश इलास्टिक रेल क्लिप्स तयार करण्यासाठी विशेष स्टील पुरवणे हा आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Steel Authority of India Limited",
+    "short": "SAIL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Bhilai Steel Plant",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Headquarters of Steel Authority of India Limited: India",
+    "bn": "স্টিল অথরিটি অব ইন্ডিয়া-এর সদর দপ্তর: ভারত",
+    "hi": "भारतीय इस्पात प्राधिकरण का मुख्यालय: भारत",
+    "mr": "स्टील ऑथॉरिटी ऑफ इंडिया लिमिटेड चे मुख्यालय: भारत"
+   },
+   {
+    "en": "Steel Authority of India Limited was established in 1972",
+    "bn": "স্টিল অথরিটি অব ইন্ডিয়া প্রতিষ্ঠিত হয় 1972 সালে",
+    "hi": "भारतीय इस्पात प्राधिकरण की स्थापना: 1972",
+    "mr": "स्टील ऑथॉरिटी ऑफ इंडिया लिमिटेड ची स्थापना: 1972"
+   },
+   {
+    "en": "Headquarters of Bhilai Steel Plant: Bhilai",
+    "bn": "ভিলাই ইস্পাত কারখানা-এর সদর দপ্তর: ভিলাই নগর",
+    "hi": "भिलाइ स्टील प्लान्ट का मुख्यालय: भिलाई"
+   },
+   {
+    "en": "Bhilai Steel Plant was established in 1955",
+    "bn": "ভিলাই ইস্পাত কারখানা প্রতিষ্ঠিত হয় 1955 সালে",
+    "hi": "भिलाइ स्टील प्लान्ट की स्थापना: 1955"
+   }
+  ]
+ },
+ {
+  "id": "7e81ed119573",
+  "date": "2026-12-16",
+  "time": "2026-12-16T21:44+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350578",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "India and Belgium Upgrade Bilateral Ties to Strategic Partnership",
+    "one_liner": "India and Belgium upgraded bilateral ties to a Strategic Partnership during Prime Minister Narendra Modi's official visit.",
+    "summary": "Prime Minister Narendra Modi visited Belgium on December 16-17, 2026, holding talks with Prime Minister Bart De Wever. Both leaders decided to upgrade bilateral ties to a Strategic Partnership. They welcomed the India-EU Free Trade Agreement signed on December 16, 2026, and signed an MoU on Migration and Mobility. Additionally, formalisation of an investment partnership between Belgium's SFPIM and India's NIIF was announced.",
+    "points": [
+     "Prime Minister Narendra Modi visited Belgium on December 16-17, 2026.",
+     "Bilateral ties upgraded to a Strategic Partnership.",
+     "MoU on Migration and Mobility concluded.",
+     "Investment partnership formalised between Belgium's SFPIM and India's NIIF."
+    ],
+    "static_gk": "Capital of Belgium is Brussels and its currency is the Euro.",
+    "mcqs": [
+     {
+      "question": "India and Belgium decided to upgrade their bilateral ties to which level during the visit?",
+      "options": [
+       "Special Economic Zone",
+       "Strategic Partnership",
+       "Comprehensive Defense Pact",
+       "Preferred Trade Alliance"
+      ],
+      "explanation": "The leaders decided to upgrade bilateral ties to a Strategic Partnership."
+     },
+     {
+      "question": "Which Belgian sovereign wealth fund formalised an investment partnership with India's NIIF?",
+      "options": [
+       "SFPIM",
+       "Belfius",
+       "Ageas",
+       "KBC"
+      ],
+      "explanation": "Belgium's Sovereign Wealth Fund, Federal Holding and Investment Company (SFPIM), formalised an investment partnership with NIIF."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারত ও বেলজিয়াম দ্বিপাক্ষিক সম্পর্ককে কৌশলগত অংশীদারিত্বে উন্নীত করেছে",
+    "one_liner": "প্রধানমন্ত্রী নরেন্দ্র মোদীর সরকারি সফরে ভারত ও বেলজিয়াম তাদের দ্বিপাক্ষিক সম্পর্ককে কৌশলগত অংশীদারিত্বে উন্নীত করেছে।",
+    "summary": "প্রধানমন্ত্রী নরেন্দ্র মোদী 2026 সালের 16-17 ডিসেম্বর বেলজিয়াম সফর করেন এবং প্রধানমন্ত্রী বার্ট ডি ওয়েভারের সাথে আলোচনা করেন। উভয় নেতাই দ্বিপাক্ষিক সম্পর্ককে কৌশলগত অংশীদারিত্বে উন্নীত করার সিদ্ধান্ত নেন। তাঁরা 2026 সালের 16 ডিসেম্বর স্বাক্ষরিত ভারত-ইইউ মুক্ত বাণিজ্য চুক্তিকে স্বাগত জানান এবং অভিবাসন ও গতিশীলতা সংক্রান্ত একটি সমঝোতা স্মারক স্বাক্ষর করেন। এছাড়া, বেলজিয়ামের এসএফপিআইএম (SFPIM) এবং ভারতের এনআইআইএফ (NIIF)-এর মধ্যে একটি বিনিয়োগ অংশীদারিত্ব আনুষ্ঠানিক করার ঘোষণা করা হয়।",
+    "points": [
+     "প্রধানমন্ত্রী নরেন্দ্র মোদী 2026 সালের 16-17 ডিসেম্বর বেলজিয়াম সফর করেন।",
+     "দ্বিপাক্ষিক সম্পর্ক কৌশলগত অংশীদারিত্বে উন্নীত হয়েছে।",
+     "অভিবাসন ও গতিশীলতা সংক্রান্ত সমঝোতা স্মারক সম্পাদিত হয়েছে।",
+     "বেলজিয়ামের SFPIM এবং ভারতের NIIF-এর মধ্যে বিনিয়োগ অংশীদারিত্ব আনুষ্ঠানিক করা হয়েছে।"
+    ],
+    "static_gk": "বেলজিয়ামের রাজধানী ব্রাসেলস এবং এর মুদ্রা ইউরো।",
+    "mcqs": [
+     {
+      "question": "সফরের সময় ভারত ও বেলজিয়াম তাদের দ্বিপাক্ষিক সম্পর্ককে কোন স্তরে উন্নীত করার সিদ্ধান্ত নিয়েছে?",
+      "options": [
+       "বিশেষ অর্থনৈতিক অঞ্চল",
+       "কৌশলগত অংশীদারিত্ব",
+       "ব্যাপক প্রতিরক্ষা চুক্তি",
+       "পছন্দসই বাণিজ্য জোট"
+      ],
+      "explanation": "নেতারা দ্বিপাক্ষিক সম্পর্ককে কৌশলগত অংশীদারিত্বে উন্নীত করার সিদ্ধান্ত নিয়েছেন।"
+     },
+     {
+      "question": "কোন বেলজিয়ান সার্বভৌম সম্পদ তহবিল ভারতের NIIF-এর সাথে একটি বিনিয়োগ অংশীদারিত্ব আনুষ্ঠানিক করেছে?",
+      "options": [
+       "SFPIM",
+       "Belfius",
+       "Ageas",
+       "KBC"
+      ],
+      "explanation": "বেলজিয়ামের সার্বভৌম সম্পদ তহবিল, ফেডারেল হোল্ডিং অ্যান্ড ইনভেস্টমেন্ট কোম্পানি (SFPIM), NIIF-এর সাথে একটি বিনিয়োগ অংশীদারিত্ব আনুষ্ঠানিক করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत और बेल्जियम ने द्विपक्षीय संबंधों को रणनीतिक साझेदारी में उन्नत किया",
+    "one_liner": "प्रधानमंत्री नरेंद्र मोदी की आधिकारिक यात्रा के दौरान भारत और बेल्जियम ने द्विपक्षीय संबंधों को रणनीतिक साझेदारी (Strategic Partnership) में उन्नत किया।",
+    "summary": "प्रधानमंत्री नरेंद्र मोदी ने 16-17 दिसंबर 2026 को बेल्जियम का दौरा किया और प्रधानमंत्री बार्ट डी वेवर के साथ वार्ता की। दोनों नेताओं ने द्विपक्षीय संबंधों को रणनीतिक साझेदारी (Strategic Partnership) में उन्नत करने का निर्णय लिया। उन्होंने 16 दिसंबर 2026 को हस्ताक्षरित भारत-ईयू मुक्त व्यापार समझौते का स्वागत किया और प्रवासन एवं गतिशीलता (Migration and Mobility) पर एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए। इसके अतिरिक्त, बेल्जियम के SFPIM और भारत के NIIF के बीच एक निवेश साझेदारी के औपचारिकरण की घोषणा की गई।",
+    "points": [
+     "प्रधानमंत्री नरेंद्र मोदी ने 16-17 दिसंबर 2026 को बेल्जियम का दौरा किया।",
+     "द्विपक्षीय संबंधों को रणनीतिक साझेदारी (Strategic Partnership) में उन्नत किया गया।",
+     "प्रवासन और गतिशीलता पर समझौता ज्ञापन संपन्न हुआ।",
+     "बेल्जियम के SFPIM और भारत के NIIF के बीच निवेश साझेदारी को औपचारिक रूप दिया गया।"
+    ],
+    "static_gk": "बेल्जियम की राजधानी ब्रुसेल्स है और इसकी मुद्रा यूरो है।",
+    "mcqs": [
+     {
+      "question": "यात्रा के दौरान भारत और बेल्जियम ने अपने द्विपक्षीय संबंधों को किस स्तर तक उन्नत करने का निर्णय लिया?",
+      "options": [
+       "विशेष आर्थिक क्षेत्र",
+       "रणनीतिक साझेदारी",
+       "व्यापक रक्षा समझौता",
+       "पसंदीदा व्यापार गठबंधन"
+      ],
+      "explanation": "नेताओं ने द्विपक्षीय संबंधों को रणनीतिक साझेदारी (Strategic Partnership) में उन्नत करने का निर्णय लिया।"
+     },
+     {
+      "question": "किस बेल्जियन सॉवरेन वेल्थ फंड ने भारत के NIIF के साथ एक निवेश साझेदारी को औपचारिक रूप दिया?",
+      "options": [
+       "SFPIM",
+       "बेल्वियस",
+       "एजेस",
+       "केबीसी"
+      ],
+      "explanation": "बेल्जियम के सॉवरेन वेल्थ फंड, फेडरल होल्डिंग एंड इन्वेस्टमेंट कंपनी (SFPIM) ने NIIF के साथ निवेश साझेदारी को औपचारिक रूप दिया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारत आणि बेल्जियमने द्विपक्षीय संबंध धोरणात्मक भागीदारीपर्यंत उंचावले",
+    "one_liner": "पंतप्रधान नरेंद्र मोदी यांच्या अधिकृत भेटीदरम्यान भारत आणि बेल्जियमने द्विपक्षीय संबंध धोरणात्मक भागीदारीपर्यंत (Strategic Partnership) उंचावले.",
+    "summary": "पंतप्रधान नरेंद्र मोदी यांनी १६-१७ डिसेंबर २०२६ रोजी बेल्जियमला भेट दिली आणि पंतप्रधान बार्ट डी वेव्हर (Bart De Wever) यांच्याशी चर्चा केली. दोन्ही नेत्यांनी द्विपक्षीय संबंध धोरणात्मक भागीदारीपर्यंत उंचावण्याचा निर्णय घेतला. त्यांनी १६ डिसेंबर २०२६ रोजी स्वाक्षरी केलेल्या भारत-ईयू मुक्त व्यापार कराराचे स्वागत केले आणि स्थलांतर व गतिशीलता (Migration and Mobility) यावर एका सामंजस्य करारावर (MoU) स्वाक्षरी केली. याव्यतिरिक्त, बेल्जियमच्या एसएफपीआयएम (SFPIM) आणि भारताच्या एनआयआयएफ (NIIF) मधील गुंतवणूक भागीदारीच्या औपचारिकीकरणाची घोषणा करण्यात आली.",
+    "points": [
+     "पंतप्रधान नरेंद्र मोदी यांनी १६-१७ डिसेंबर २०२६ रोजी बेल्जियमला भेट दिली.",
+     "द्विपक्षीय संबंध धोरणात्मक भागीदारीपर्यंत (Strategic Partnership) उंचावले.",
+     "स्थलांतर आणि गतिशीलता यावर सामंजस्य करार (MoU) संपन्न.",
+     "बेल्जियमच्या एसएफपीआयएम (SFPIM) आणि भारताच्या एनआयआयएफ (NIIF) दरम्यान गुंतवणूक भागीदारी औपचारिक केली."
+    ],
+    "static_gk": "बेल्जियमची राजधानी ब्रुसेल्स असून त्याचे चलन युरो आहे.",
+    "mcqs": [
+     {
+      "question": "भेटीदरम्यान भारत आणि बेल्जियमने आपले द्विपक्षीय संबंध कोणत्या स्तरापर्यंत उंचावण्याचा निर्णय घेतला?",
+      "options": [
+       "विशेष आर्थिक क्षेत्र (Special Economic Zone)",
+       "धोरणात्मक भागीदारी (Strategic Partnership)",
+       "सर्वसमावेशक संरक्षण करार (Comprehensive Defense Pact)",
+       "प्राधान्य व्यापार युती (Preferred Trade Alliance)"
+      ],
+      "explanation": "नेत्यांनी द्विपक्षीय संबंध धोरणात्मक भागीदारीपर्यंत (Strategic Partnership) उंचावण्याचा निर्णय घेतला."
+     },
+     {
+      "question": "भारताच्या एनआयआयएफ (NIIF) सोबत कोणत्या बेल्जियन सार्वभौम संपत्ती फंडाने (sovereign wealth fund) गुंतवणूक भागीदारी औपचारिक केली?",
+      "options": [
+       "एसएफपीआयएम (SFPIM)",
+       "बेल्फियस (Belfius)",
+       "एजेअस (Ageas)",
+       "केबीसी (KBC)"
+      ],
+      "explanation": "बेल्जियमचा सार्वभौम संपत्ती फंड, फेडरल होल्डिंग अँड इन्व्हेस्टमेंट कंपनी (SFPIM) ने NIIF सोबत गुंतवणूक भागीदारी औपचारिक केली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Kingdom of Belgium",
+    "short": "Belgium",
+    "kind": "country",
+    "indian": false
+   },
+   {
+    "name": "Republic of India",
+    "short": "India",
+    "kind": "country",
+    "indian": true
+   },
+   {
+    "name": "National Investment and Infrastructure Fund",
+    "short": "NIIF",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Capital of Belgium: Brussels",
+    "bn": "বেলজিয়াম-এর রাজধানী: ব্রাসেলস",
+    "hi": "बेल्जियम की राजधानी: ब्रसेल्स",
+    "mr": "बेल्जियम ची राजधानी: ब्रसेल्स"
+   },
+   {
+    "en": "Currency of Belgium: euro",
+    "bn": "বেলজিয়াম-এর মুদ্রা: ইউরো",
+    "hi": "बेल्जियम की मुद्रा: यूरो",
+    "mr": "बेल्जियम चे चलन: युरो"
+   }
+  ]
+ },
+ {
+  "id": "fc643d95a5fc",
+  "date": "2026-12-16",
+  "time": "2026-12-16T21:44+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350574",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Union Jal Shakti Minister Chairs NWDA and SCILR Meetings",
+    "one_liner": "Union Jal Shakti Minister C R Patil chaired the 40th NWDA AGM and 26th SCILR meeting in New Delhi.",
+    "summary": "Union Minister for Jal Shakti Shri C R Patil chaired the 40th Annual General Meeting of NWDA Society and the 26th Meeting of the Special Committee for Interlinking of Rivers in New Delhi on December 16, 2026. The discussions focused on the status of Interlinking of Rivers projects and intra-state links. The Minister urged states to prepare DPRs as per new guidelines and requested southern states to expedite the Godavari-Cauvery link project.",
+    "points": [
+     "Meeting held on December 16, 2026, in New Delhi.",
+     "Chaired by Union Minister for Jal Shakti Shri C R Patil.",
+     "Covered 40th AGM of NWDA Society and 26th SCILR meeting.",
+     "Focused on Interlinking of Rivers and preparation of new DPRs."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Who chaired the 40th Annual General Meeting of NWDA Society in New Delhi?",
+      "options": [
+       "Shri C R Patil",
+       "Shri Rajiv Gauba",
+       "Shri Anurag Jain",
+       "Shri Vijay Kumar Choudhary"
+      ],
+      "explanation": "Union Minister for Jal Shakti Shri C R Patil chaired the 40th AGM of NWDA Society."
+     },
+     {
+      "question": "Which river link project was specifically requested to be expedited by southern states during the meeting?",
+      "options": [
+       "Ken-Betwa Link",
+       "Godavari-Cauvery Link",
+       "Mahanadi-Godavari Link",
+       "Kosi-Mechi Link"
+      ],
+      "explanation": "The Minister requested southern states to come forward with a positive outlook for expediting the Godavari-Cauvery Link project."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কেন্দ্রীয় জলশক্তি মন্ত্রী NWDA এবং SCILR-এর বৈঠকগুলির সভাপতিত্ব করেছেন",
+    "one_liner": "কেন্দ্রীয় জলশক্তি মন্ত্রী সি আর পাটিল নতুন দিল্লিতে 40তম NWDA এজিএম এবং 26তম SCILR বৈঠকের সভাপতিত্ব করেছেন।",
+    "summary": "জলশক্তি মন্ত্রী শ্রী সি আর পাটিল 2026 সালের 16 ডিসেম্বর নতুন দিল্লিতে এনডব্লিউডিএ (NWDA) সোসাইটির 40তম বার্ষিক সাধারণ সভা এবং নদী সংযোগ সম্পর্কিত বিশেষ কমিটির 26তম বৈঠকের সভাপতিত্ব করেন। আলোচনাগুলি নদী সংযোগ প্রকল্পের স্থিতি এবং আন্তঃরাজ্য সংযোগগুলির ওপর কেন্দ্র করে ছিল। মন্ত্রী রাজ্যগুলিকে নতুন নির্দেশিকা অনুযায়ী ডিপিআর (DPR) প্রস্তুত করার জন্য অনুরোধ করেন এবং দক্ষিণ রাজ্যগুলিকে গেম-কাউভেরি সংযোগ প্রকল্প দ্রুত বাস্তবায়নের অনুরোধ জানান।",
+    "points": [
+     "বৈঠকটি 2026 সালের 16 ডিসেম্বর নতুন দিল্লিতে অনুষ্ঠিত হয়।",
+     "কেন্দ্রীয় জলশক্তি মন্ত্রী শ্রী সি আর পাটিল সভাপতিত্ব করেন।",
+     "NWDA সোসাইটির 40তম AGM এবং 26তম SCILR বৈঠক কভার করা হয়েছে।",
+     "নদী সংযোগ এবং নতুন DPR প্রস্তুত করার ওপর ফোকাস করা হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "নতুন দিল্লিতে NWDA সোসাইটির 40তম বার্ষিক সাধারণ সভার সভাপতিত্ব কে করেছেন?",
+      "options": [
+       "শ্রী সি আর পাটিল",
+       "শ্রী রাজীব গৌবা",
+       "শ্রী অনুরাগ জৈন",
+       "শ্রী বিজয় কুমার চৌধুরী"
+      ],
+      "explanation": "কেন্দ্রীয় জলশক্তি মন্ত্রী শ্রী সি আর পাটিল NWDA সোসাইটির 40তম AGM-এর সভাপতিত্ব করেন।"
+     },
+     {
+      "question": "বৈঠকের সময় দক্ষিণ রাজ্যগুলির দ্বারা বিশেষভাবে কোন নদী সংযোগ প্রকল্পটি দ্রুত সম্পন্ন করার অনুরোধ করা হয়েছিল?",
+      "options": [
+       "কেন-বেতোয়া সংযোগ",
+       "গোদাবরী-কাউভরী সংযোগ",
+       "মহানদী-গোদাবরী সংযোগ",
+       "কোশী-মেচী সংযোগ"
+      ],
+      "explanation": "মন্ত্রী দক্ষিণ রাজ্যগুলিকে গোদাবরী-কাউভরী সংযোগ প্রকল্প দ্রুত বাস্তবায়নের জন্য ইতিবাচক দৃষ্টিভঙ্গি নিয়ে এগিয়ে আসার অনুরোধ করেছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय जल शक्ति मंत्री ने NWDA और SCILR की बैठकों की अध्यक्षता की",
+    "one_liner": "केंद्रीय जल शक्ति मंत्री सी. आर. पाटिल ने नई दिल्ली में NWDA की 40वीं AGM और SCILR की 26वीं बैठक की अध्यक्षता की।",
+    "summary": "जल शक्ति मंत्री श्री सी. आर. पाटिल ने 16 दिसंबर 2026 को नई दिल्ली में NWDA सोसायटी की 40वीं वार्षिक आम बैठक (AGM) और नदी इंटरलिंकिंग संबंधी विशेष समिति की 26वीं बैठक की अध्यक्षता की। चर्चाएं नदियों को आपस में जोड़ने (Interlinking of Rivers) की परियोजनाओं और अंतर-राज्यीय लिंक की स्थिति पर केंद्रित थीं। मंत्री ने राज्यों से नए दिशानिर्देशों के अनुसार डीपीआर (DPR) तैयार करने का आग्रह किया और दक्षिणी राज्यों से गोदावरी-कावेरी लिंक परियोजना में तेजी लाने का अनुरोध किया।",
+    "points": [
+     "बैठक 16 दिसंबर 2026 को नई दिल्ली में आयोजित की गई।",
+     "केंद्रीय जल शक्ति मंत्री श्री सी. आर. पाटिल द्वारा अध्यक्षता की गई।",
+     "NWDA सोसायटी की 40वीं AGM और 26वीं SCILR बैठक को कवर किया गया।",
+     "नदियों को आपस में जोड़ने और नई डीपीआर की तैयारी पर ध्यान केंद्रित किया गया।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नई दिल्ली में NWDA सोसायटी की 40वीं वार्षिक आम बैठक की अध्यक्षता किसने की?",
+      "options": [
+       "श्री सी. आर. पाटिल",
+       "श्री राजीव गाबा",
+       "श्री अनुराग जैन",
+       "श्री विजय कुमार चौधरी"
+      ],
+      "explanation": "केंद्रीय जल शक्ति मंत्री श्री सी. आर. पाटिल ने NWDA सोसायटी की 40वीं AGM की अध्यक्षता की।"
+     },
+     {
+      "question": "बैठक के दौरान दक्षिणी राज्यों से विशेष रूप से किस नदी लिंक परियोजना में तेजी लाने का अनुरोध किया गया था?",
+      "options": [
+       "केन-बेत्वा लिंक",
+       "गोदावरी-कावेरी लिंक",
+       "महानदी-गोदावरी लिंक",
+       "कोसी-मेची लिंक"
+      ],
+      "explanation": "मंत्री ने दक्षिणी राज्यों से गोदावरी-कावेरी लिंक परियोजना में तेजी लाने के लिए सकारात्मक दृष्टिकोण के साथ आगे आने का अनुरोध किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्रीय जलशक्ती मंत्र्यांनी एनडब्ल्यूडीए (NWDA) आणि एससीआयएलआर (SCILR) च्या बैठकीचे अध्यक्षपद भूषवले",
+    "one_liner": "केंद्रीय जलशक्ती मंत्री सी. आर. पाटील यांनी नवी दिल्लीत ४० व्या एनडब्ल्यूडीए (NWDA) एजीएम (AGM) आणि २६ व्या एससीआयएलआर (SCILR) बैठकीचे अध्यक्षपद भूषवले.",
+    "summary": "केंद्रीय जलशक्ती मंत्री श्री सी. आर. पाटील यांनी १६ डिसेंबर २०२६ रोजी नवी दिल्ली येथे एनडब्ल्यूडीए (NWDA) सोसायटीची ४० वी वार्षिक सर्वसाधारण सभा आणि नद्यांच्या जोडणीसाठीच्या विशेष समितीची २६ वी बैठक घेतली. चर्चा नद्यांच्या जोडणी प्रकल्पांच्या स्थितीवर आणि आंतर-राज्य जोडण्यांवर केंद्रित होती. मंत्र्यांनी राज्यांना नवीन मार्गदर्शक तत्त्वांनुसार डीपीआर (DPRs) तयार करण्याचे आवाहन केले आणि दक्षिण राज्यांना गोदावरी-कावेरी जोड प्रकल्प वेगाने पूर्ण करण्याची विनंती केली.",
+    "points": [
+     "१६ डिसेंबर २०२६ रोजी नवी दिल्ली येथे बैठक पार पडली.",
+     "केंद्रीय जलशक्ती मंत्री श्री सी. आर. पाटील यांच्या अध्यक्षतेखाली.",
+     "एनडब्ल्यूडीए (NWDA) सोसायटीची ४० वी एजीएम (AGM) आणि २६ वी एससीआयएलआर (SCILR) बैठक कव्हर केली.",
+     "नद्यांची जोडणी आणि नवीन डीपीआर (DPRs) च्या तयारीवर लक्ष केंद्रित."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नवी दिल्लीत एनडब्ल्यूडीए (NWDA) सोसायटीच्या ४० व्या वार्षिक सर्वसाधारण सभेचे अध्यक्षपद कोणी भूषवले?",
+      "options": [
+       "श्री सी. आर. पाटील",
+       "श्री राजीव गाबा",
+       "श्री अनुराग जैन",
+       "श्री विजय कुमार चौधरी"
+      ],
+      "explanation": "केंद्रीय जलशक्ती मंत्री श्री सी. आर. पाटील यांनी NWDA सोसायटीच्या ४० व्या AGM चे अध्यक्षपद भूषवले."
+     },
+     {
+      "question": "बैठकीदरम्यान कोणत्या नदी जोड प्रकल्पाला दक्षिण राज्यांनी गती द्यावी अशी विशेष विनंती करण्यात आली?",
+      "options": [
+       "केन-बेटवा जोड (Ken-Betwa Link)",
+       "गोदावरी-कावेरी जोड (Godavari-Cauvery Link)",
+       "महानदी-गोदावरी जोड (Mahanadi-Godavari Link)",
+       "कोसी-मेची जोड (Kosi-Mechi Link)"
+      ],
+      "explanation": "मंत्र्यांनी दक्षिण राज्यांना गोदावरी-कावेरी जोड प्रकल्प वेगाने पूर्ण करण्यासाठी सकारात्मक दृष्टिकोनासह पुढे येण्याचे आवाहन केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Water Development Agency",
+    "short": "NWDA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "6ff186b7899a",
+  "date": "2026-12-16",
+  "time": "2026-12-16T21:44+05:30",
+  "region": "national",
+  "category": "reports_indices",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350559",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "NITI Aayog Releases Report on Dredging in Maritime Infrastructure",
+    "one_liner": "NITI Aayog released a report estimating India's cumulative dredging requirement at 3,200 million cubic metres for FY 2026-FY 2035.",
+    "summary": "NITI Aayog released a report titled 'The Role and Future of Dredging in Maritime Infrastructure Development' on December 16, 2026. The study estimates India's cumulative dredging requirement at approximately 3,200 million cubic metres between FY 2026 and FY 2035. It projects a requirement for eight additional TSHDs and three CSDs, requiring an estimated investment of ₹11,500 crore, while recommending measures to boost indigenous manufacturing and fleet capacity.",
+    "points": [
+     "Report released by NITI Aayog on December 16, 2026.",
+     "Cumulative dredging requirement estimated at 3,200 MCM for FY 2026-FY 2035.",
+     "Estimated investment of ₹11,500 crore required for new dredgers.",
+     "Recommends strengthening domestic manufacturing and granting infrastructure status to eligible dredgers."
+    ],
+    "static_gk": "The Chairperson of NITI Aayog is the Prime Minister of India.",
+    "mcqs": [
+     {
+      "question": "What is India's estimated cumulative dredging requirement for FY 2026-FY 2035 according to the NITI Aayog report?",
+      "options": [
+       "1,200 million cubic metres",
+       "3,200 million cubic metres",
+       "5,000 million cubic metres",
+       "9,000 million cubic metres"
+      ],
+      "explanation": "The study estimates India's cumulative dredging requirement at approximately 3,200 million cubic metres during FY 2026–FY 2035."
+     },
+     {
+      "question": "What is the estimated investment required for procuring the additional dredgers outlined in the NITI Aayog report?",
+      "options": [
+       "₹5,500 crore",
+       "₹11,500 crore",
+       "₹20,000 crore",
+       "₹3,200 crore"
+      ],
+      "explanation": "The report estimates an investment of ₹11,500 crore for eight additional TSHDs and three CSDs."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নীতি আয়োগ সামুদ্রিক অবকাঠামোতে ড্রেজিং সম্পর্কিত প্রতিবেদন প্রকাশ করেছে",
+    "one_liner": "নীতি আয়োগ 2026-2035 অর্থবর্ষের জন্য ভারতের ক্রমবর্ধমান ড্রেজিং প্রয়োজনীয়তা 3,200 মিলিয়ন ঘনমিটার অনুমান করে একটি প্রতিবেদন প্রকাশ করেছে।",
+    "summary": "নীতি আয়োগ (NITI Aayog) 2026 সালের 16 ডিসেম্বর 'দ্য রোল অ্যান্ড ফিউচার অফ ড্রেজিং ইন মেরিটাইম ইনফ্রাস্ট্রাকচার ডেভেলপমেন্ট' শীর্ষক একটি প্রতিবেদন প্রকাশ করেছে। এই সমীক্ষায় 2026 থেকে 2035 অর্থবর্ষের মধ্যে ভারতের ক্রমবর্ধমান ড্রেজিং প্রয়োজনীয়তা আনুমানিক 3,200 মিলিয়ন ঘনমিটার বলে অনুমান করা হয়েছে। এতে আটটি অতিরিক্ত টিএসএইচডি (TSHD) এবং তিনটি সিএসডি (CSD)-এর প্রয়োজনীয়তার কথা পূর্বাভাস করা হয়েছে, যার জন্য আনুমানিক 11,500 কোটি টাকা বিনিয়োগ প্রয়োজন, এবং দেশীয় উত্পাদন ও নৌবহর ক্ষমতা বৃদ্ধির ব্যবস্থা করার সুপারিশ করা হয়েছে।",
+    "points": [
+     "নীতি আয়োগ দ্বারা 2026 সালের 16 ডিসেম্বর প্রতিবেদন প্রকাশিত হয়েছে।",
+     "2026-2035 অর্থবর্ষের জন্য ক্রমবর্ধমান ড্রেজিং প্রয়োজনীয়তা 3,200 MCM অনুমান করা হয়েছে।",
+     "নতুন ড্রেজারের জন্য আনুমানিক 11,500 কোটি টাকা বিনিয়োগ প্রয়োজন।",
+     "দেশীয় উত্পাদন শক্তিশালী করা এবং যোগ্য ড্রেজারগুলিকে অবকাঠামোর মর্যাদা দেওয়ার সুপারিশ করা হয়েছে।"
+    ],
+    "static_gk": "নীতি আয়োগের চেয়ারপারসন ভারতের প্রধানমন্ত্রী।",
+    "mcqs": [
+     {
+      "question": "নীতি আয়োগের প্রতিবেদন অনুযায়ী 2026-2035 অর্থবর্ষের জন্য ভারতের আনুমানিক ক্রমবর্ধমান ড্রেজিং প্রয়োজনীয়তা কত?",
+      "options": [
+       "1,200 মিলিয়ন ঘনমিটার",
+       "3,200 মিলিয়ন ঘনমিটার",
+       "5,000 মিলিয়ন ঘনমিটার",
+       "9,000 মিলিয়ন ঘনমিটার"
+      ],
+      "explanation": "সমীক্ষায় 2026-2035 অর্থবর্ষের মধ্যে ভারতের ক্রমবর্ধমান ড্রেজিং প্রয়োজনীয়তা আনুমানিক 3,200 মিলিয়ন ঘনমিটার বলে অনুমান করা হয়েছে।"
+     },
+     {
+      "question": "নীতি আয়োগের প্রতিবেদনে বর্ণিত অতিরিক্ত ড্রেজার সংগ্রহের জন্য আনুমানিক কত বিনিয়োগ প্রয়োজন?",
+      "options": [
+       "5,500 কোটি টাকা",
+       "11,500 কোটি টাকা",
+       "20,000 কোটি টাকা",
+       "3,200 কোটি টাকা"
+      ],
+      "explanation": "প্রতিবেদনে আটটি অতিরিক্ত TSHD এবং তিনটি CSD-এর জন্য 11,500 কোটি টাকা বিনিয়োগের অনুমান করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "नीति आयोग ने समुद्री बुनियादी ढांचे में ड्रेजिंग पर रिपोर्ट जारी की",
+    "one_liner": "नीति आयोग ने वित्त वर्ष 2026-वित्त वर्ष 2035 के लिए भारत की संचयी ड्रेजिंग आवश्यकता का अनुमान 3,200 मिलियन क्यूबिक मीटर लगाया है, जिसपर रिपोर्ट जारी की गई।",
+    "summary": "नीति आयोग ने 16 दिसंबर 2026 को 'समुद्री बुनियादी ढांचे के विकास में ड्रेजिंग की भूमिका और भविष्य' (The Role and Future of Dredging in Maritime Infrastructure Development) शीर्षक से एक रिपोर्ट जारी की। अध्ययन में वित्त वर्ष 2026 और वित्त वर्ष 2035 के बीच भारत की संचयी ड्रेजिंग आवश्यकता का अनुमान लगभग 3,200 मिलियन क्यूबिक मीटर लगाया गया है। यह आठ अतिरिक्त TSHD और तीन CSD की आवश्यकता का अनुमान लगाता है, जिसके लिए अनुमानित ₹11,500 करोड़ के निवेश की आवश्यकता है, जबकि स्वदेशी विनिर्माण और बेड़े की क्षमता को बढ़ावा देने के उपायों की सिफारिश करता है।",
+    "points": [
+     "नीति आयोग द्वारा 16 दिसंबर 2026 को रिपोर्ट जारी की गई।",
+     "वित्त वर्ष 2026-वित्त वर्ष 2035 के लिए संचयी ड्रेजिंग आवश्यकता 3,200 मिलियन क्यूबिक मीटर (MCM) अनुमानित।",
+     "नए ड्रेजरों की खरीद के लिए ₹11,500 करोड़ का अनुमानित निवेश आवश्यक।",
+     "घरेलू विनिर्माण को मजबूत करने और पात्र ड्रेजरों को बुनियादी ढांचे का दर्जा देने की सिफारिश करता है।"
+    ],
+    "static_gk": "नीति आयोग के अध्यक्ष भारत के प्रधानमंत्री होते हैं।",
+    "mcqs": [
+     {
+      "question": "नीति आयोग की रिपोर्ट के अनुसार वित्त वर्ष 2026-वित्त वर्ष 2035 के लिए भारत की अनुमानित संचयी ड्रेजिंग आवश्यकता क्या है?",
+      "options": [
+       "1,200 मिलियन क्यूबिक मीटर",
+       "3,200 मिलियन क्यूबिक मीटर",
+       "5,000 मिलियन क्यूबिक मीटर",
+       "9,000 मिलियन क्यूबिक मीटर"
+      ],
+      "explanation": "अध्ययन में वित्त वर्ष 2026-वित्त वर्ष 2035 के दौरान भारत की संचयी ड्रेजिंग आवश्यकता का अनुमान लगभग 3,200 मिलियन क्यूबिक मीटर लगाया गया है।"
+     },
+     {
+      "question": "नीति आयोग की रिपोर्ट में उल्लिखित अतिरिक्त ड्रेजरों की खरीद के लिए अनुमानित निवेश कितना है?",
+      "options": [
+       "₹5,500 करोड़",
+       "₹11,500 करोड़",
+       "₹20,000 करोड़",
+       "₹3,200 करोड़"
+      ],
+      "explanation": "रिपोर्ट में आठ अतिरिक्त TSHD और तीन CSD के लिए ₹11,500 करोड़ के निवेश का अनुमान लगाया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नीती आयोगाने (NITI Aayog) सागरी पायाभूत सुविधांमधील ड्रेजिंगवर अहवाल जाहीर केला",
+    "one_liner": "नीती आयोगाने (NITI Aayog) आर्थिक वर्ष २०२६ ते आर्थिक वर्ष २०३५ साठी भारताची एकत्रित ड्रेजिंग गरज ३,२०० दशलक्ष घनमीटर असल्याचा अंदाज वर्तवणारा अहवाल जाहीर केला.",
+    "summary": "नीती आयोगाने १६ डिसेंबर २०२६ रोजी 'द रोल अँड फ्यूचर ऑफ ड्रेजिंग इन मॅरीटाईम इन्फ्रास्ट्रक्चर डेव्हलपमेंट' (The Role and Future of Dredging in Maritime Infrastructure Development) नावाचा अहवाल जारी केला. हा अभ्यास आर्थिक वर्ष २०२६ आणि आर्थिक वर्ष २०३५ दरम्यान भारताची एकत्रित ड्रेजिंग गरज अंदाजे ३,२०० दशलक्ष घनमीटर असल्याचे अनुमानित करतो. यात आठ अतिरिक्त टीएसएचडी (TSHDs) आणि तीन सीएसडी (CSDs) ची गरज वर्तवण्यात आली असून, यासाठी अंदाजे ११,५०० कोटी रुपयांच्या गुंतवणुकीची आवश्यकता आहे, तसेच स्थानिक उत्पादन आणि फ्लीट क्षमता वाढवण्यासाठी उपाय सुचवण्यात आले आहेत.",
+    "points": [
+     "नीती आयोगाद्वारे १६ डिसेंबर २०२६ रोजी अहवाल जाहीर.",
+     "आर्थिक वर्ष २०२६ ते आर्थिक वर्ष २०३५ साठी एकत्रित ड्रेजिंगची गरज ३,२०० एमसीएम (MCM) अंदाजित.",
+     "नवीन ड्रेजर खरेदी करण्यासाठी अंदाजे ११,५०० कोटी रुपयांची गुंतवणूक आवश्यक.",
+     "देशंतर्गत उत्पादनाला बळकटी देण्याची आणि पात्र ड्रेजरना पायाभूत सुविधांचा दर्जा देण्याची शिफारस."
+    ],
+    "static_gk": "नीती आयोगाचे अध्यक्ष भारताचे पंतप्रधान असतात.",
+    "mcqs": [
+     {
+      "question": "नीती आयोगाच्या अहवालानुसार आर्थिक वर्ष २०२६ ते आर्थिक वर्ष २०३५ साठी भारताची अंदाजे एकत्रित ड्रेजिंगची गरज किती आहे?",
+      "options": [
+       "१,२०० दशलक्ष घनमीटर",
+       "३,२०० दशलक्ष घनमीटर",
+       "५,००० दशलक्ष घनमीटर",
+       "९,००० दशलक्ष घनमीटर"
+      ],
+      "explanation": "अभ्यासानुसार आर्थिक वर्ष २०२६ ते आर्थिक वर्ष २०३५ दरम्यान भारताची एकत्रित ड्रेजिंगची गरज अंदाजे ३,२०० दशलक्ष घनमीटर आहे."
+     },
+     {
+      "question": "नीती आयोगाच्या अहवालात नमूद केलेल्या अतिरिक्त ड्रेजरच्या खरेदीसाठी अंदाजे किती गुंतवणूक आवश्यक आहे?",
+      "options": [
+       "५,५०० कोटी रुपये",
+       "११,५०० कोटी रुपये",
+       "२०,००० कोटी रुपये",
+       "३,२०० कोटी रुपये"
+      ],
+      "explanation": "अहवालात आठ अतिरिक्त टीएसएचडी (TSHDs) आणि तीन सीएसडी (CSDs) साठी ११,५०० कोटी रुपयांच्या गुंतवणुकीचा अंदाज वर्तवण्यात आला आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "NITI Aayog",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Dredging Corporation of India Limited",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Niti Aayog: New Delhi",
+    "bn": "নীতি আয়োগ-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "नीति आयोग का मुख्यालय: नई दिल्ली",
+    "mr": "नीती आयोग चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Niti Aayog was established in 2015",
+    "bn": "নীতি আয়োগ প্রতিষ্ঠিত হয় 2015 সালে",
+    "hi": "नीति आयोग की स्थापना: 2015",
+    "mr": "नीती आयोग ची स्थापना: 2015"
+   }
+  ]
+ },
+ {
+  "id": "f7fc9d3868a4",
+  "date": "2026-12-16",
+  "time": "2026-12-16T21:44+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350607",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Outcomes of Prime Minister Narendra Modi's Visit to Brussels",
+    "one_liner": "India and Belgium upgraded bilateral ties to a Strategic Partnership during the Prime Minister's visit to Brussels on 16 December 2026.",
+    "summary": "Prime Minister Narendra Modi visited Brussels on 16 December 2026, resulting in several key bilateral outcomes. Both nations upgraded their relationship to a Strategic Partnership and signed MoUs covering migration, mobility, startup collaboration, business forum institutionalization, and food safety. Additionally, letters of intent for a joint working group on counterterrorism were established, along with Belgium's accession to the Indo-Pacific Ocean's Initiative and the Coalition of Disaster Resilient Infrastructure.",
+    "points": [
+     "Bilateral ties upgraded to a Strategic Partnership.",
+     "MoUs signed on Migration and Mobility, and Food Safety.",
+     "India-Belgium Business Forum institutionalized.",
+     "Belgium acceded to the Indo-Pacific Ocean's Initiative and the Coalition of Disaster Resilient Infrastructure."
+    ],
+    "static_gk": "Brussels is the de facto capital of the European Union and the capital of Belgium.",
+    "mcqs": [
+     {
+      "question": "What level was the bilateral relationship between India and Belgium upgraded to during the Prime Minister's Brussels visit?",
+      "options": [
+       "Preferred Trade Partner",
+       "Strategic Partnership",
+       "Special Economic Alliance",
+       "Comprehensive Defense Pact"
+      ],
+      "explanation": "During the Prime Minister's visit to Brussels on 16 December 2026, bilateral ties were upgraded to a Strategic Partnership."
+     },
+     {
+      "question": "Which disaster resilience coalition did Belgium accede to during the visit?",
+      "options": [
+       "Coalition of Disaster Resilient Infrastructure",
+       "Global Climate Resilience Network",
+       "International Disaster Relief Alliance",
+       "European Infrastructure Resilience Pact"
+      ],
+      "explanation": "The outcomes included Belgium's accession to the Coalition of Disaster Resilient Infrastructure."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ব্রাসেলসে প্রধানমন্ত্রী নরেন্দ্র মোদীর সফরের ফলাফল",
+    "one_liner": "১৬ ডিসেম্বর ২০২৬ তারিখে প্রধানমন্ত্রী ব্রাসেলস সফরের সময় ভারত ও বেলজিয়াম তাদের দ্বিপাক্ষিক সম্পর্ককে কৌশলগত অংশীদারিত্বে (Strategic Partnership) উন্নীত করেছে।",
+    "summary": "প্রধানমন্ত্রী নরেন্দ্র মোদী ১৬ ডিসেম্বর ২০২৬ তারিখে ব্রাসেলস সফর করেন, যার ফলে বেশ কিছু গুরুত্বপূর্ণ দ্বিপাক্ষিক ফলাফল অর্জিত হয়। উভয় দেশ তাদের সম্পর্ককে কৌশলগত অংশীদারিত্বে উন্নীত করে এবং অভিবাসন, গতিশীলতা, স্টার্টআপ সহযোগিতা, ব্যবসায়িক ফোরামের প্রাতিষ্ঠানিকীকরণ এবং খাদ্য নিরাপত্তা বিষয়ক সমঝোতা স্মারক (MoU) স্বাক্ষর করে। এছাড়া, সন্ত্রাসবাদ দমনে একটি যৌথ ওয়ার্কিং গ্রুপের জন্য অভিপ্রায় পত্র (Letter of Intent) তৈরি করা হয় এবং বেলজিয়াম ইন্দো-প্যাসিফিক ওশেনস ইনিশিয়েটিভ (IPOI) ও কোয়ালিশন ফর ডিজাস্টার রেজিলিয়েন্ট ইনফ্রাস্ট্রাকচার (CDRI)-এ যোগদান করে।",
+    "points": [
+     "দ্বিপাক্ষিক সম্পর্ককে কৌশলগত অংশীদারিত্বে উন্নীত করা হয়েছে।",
+     "অভিবাসন ও গতিশীলতা এবং খাদ্য নিরাপত্তা বিষয়ে সমঝোতা স্মারক স্বাক্ষরিত হয়েছে।",
+     "ভারত-বেলজিয়াম বিজনেস ফোরামকে প্রাতিষ্ঠানিক রূপ দেওয়া হয়েছে।",
+     "বেলজিয়াম ইন্দো-প্যাসিফিক ওশেনস ইনিশিয়েটিভ এবং কোয়ালিশন ফর ডিজাস্টার রেজিলিয়েন্ট ইনফ্রাস্ট্রাকচার-এ যোগদান করেছে।"
+    ],
+    "static_gk": "ব্রাসেলস হলো ইউরোপীয় ইউনিয়নের কার্যত রাজধানী এবং বেলজিয়ামের রাজধানী।",
+    "mcqs": [
+     {
+      "question": "প্রধানমন্ত্রীর ব্রাসেলস সফরের সময় ভারত ও বেলজিয়ামের দ্বিপাক্ষিক সম্পর্ককে কোন স্তরে উন্নীত করা হয়েছিল?",
+      "options": [
+       "পছন্দসই বাণিজ্য অংশীদার",
+       "কৌশলগত অংশীদারিত্ব",
+       "বিশেষ অর্থনৈতিক জোট",
+       "ব্যাপক প্রতিরক্ষা চুক্তি"
+      ],
+      "explanation": "১৬ ডিসেম্বর ২০২৬ তারিখে প্রধানমন্ত্রীর ব্রাসেলস সফরের সময় দ্বিপাক্ষিক সম্পর্ককে কৌশলগত অংশীদারিত্বে উন্নীত করা হয়েছিল।"
+     },
+     {
+      "question": "সফরের সময় বেলজিয়াম কোন দুর্যোগ সহনশীলতা জোটে যোগদান করেছিল?",
+      "options": [
+       "কোয়ালিশন ফর ডিজাস্টার রেজিলিয়েন্ট ইনফ্রাস্ট্রাকচার",
+       "গ্লোবাল ক্লাইমেট রেজিলিয়েন্স নেটওয়ার্ক",
+       "ইন্টারন্যাশনাল ডিজাস্টার রিলিফ অ্যালায়েন্স",
+       "ইউরোপিয়ান ইনফ্রাস্ট্রাকচার রেজিলিয়েন্স প্যাক্ট"
+      ],
+      "explanation": "ফলাফলের মধ্যে বেলজিয়ামের কোয়ালিশন ফর ডিজাস্টার রেজিলিয়েন্ট ইনফ্রাস্ট্রাকচার-এ যোগদান অন্তর্ভুক্ত ছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "प्रधानमंत्री नरेंद्र मोदी की ब्रुसेल्स यात्रा के परिणाम",
+    "one_liner": "16 दिसंबर 2026 को ब्रुसेल्स की प्रधानमंत्री की यात्रा के दौरान भारत और बेल्जियम ने द्विपक्षीय संबंधों को रणनीतिक साझीदारी (Strategic Partnership) में उन्नत किया।",
+    "summary": "प्रधानमंत्री नरेंद्र मोदी ने 16 दिसंबर 2026 को ब्रुसेल्स का दौरा किया, जिसके परिणामस्वरूप कई प्रमुख द्विपक्षीय परिणाम सामने आए। दोनों देशों ने अपने संबंधों को रणनीतिक साझीदारी में उन्नत किया और प्रवासन, गतिशीलता, स्टार्टअप सहयोग, व्यापार मंच के संस्थागतकरण और खाद्य सुरक्षा को कवर करने वाले समझौता ज्ञापनों पर हस्ताक्षर किए। इसके अलावा, आतंकवाद का मुकाबला करने पर एक संयुक्त कार्य समूह के लिए आशय पत्र स्थापित किए गए, साथ ही बेल्जियम ने इंडो-पैसिफिक ओसियंस इनिशिएटिव और आपदा रोधी बुनियादी ढांचा गठबंधन (Coalition of Disaster Resilient Infrastructure) में प्रवेश किया।",
+    "points": [
+     "द्विपक्षीय संबंधों को रणनीतिक साझीदारी में उन्नत किया गया।",
+     "प्रवासन और गतिशीलता, तथा खाद्य सुरक्षा पर समझौता ज्ञापनों पर हस्ताक्षर किए गए।",
+     "भारत-बेल्जियम व्यापार मंच को संस्थागत रूप दिया गया।",
+     "बेल्जियम इंडो-पैसिफिक ओसियंस इनिशिएटिव और आपदा रोधी बुनियादी ढांचा गठबंधन में शामिल हुआ।"
+    ],
+    "static_gk": "ब्रुसेल्स यूरोपीय संघ की वास्तविक राजधानी और बेल्जियम की राजधानी है।",
+    "mcqs": [
+     {
+      "question": "प्रधानमंत्री की ब्रुसेल्स यात्रा के दौरान भारत और बेल्जियम के द्विपक्षीय संबंधों को किस स्तर पर उन्नत किया गया था?",
+      "options": [
+       "पसंदीदा व्यापार साझीदार",
+       "रणनीतिक साझीदारी (Strategic Partnership)",
+       "विशेष आर्थिक गठबंधन",
+       "व्यापक रक्षा समझौता"
+      ],
+      "explanation": "16 दिसंबर 2026 को ब्रुसेल्स की प्रधानमंत्री की यात्रा के दौरान, द्विपक्षीय संबंधों को रणनीतिक साझीदारी में उन्नत किया गया था।"
+     },
+     {
+      "question": "यात्रा के दौरान बेल्जियम किस आपदा लचीलापन गठबंधन में शामिल हुआ?",
+      "options": [
+       "आपदा रोधी बुनियादी ढांचा गठबंधन (Coalition of Disaster Resilient Infrastructure)",
+       "वैश्विक जलवायु लचीलापन नेटवर्क",
+       "अंतर्राष्ट्रीय आपदा राहत गठबंधन",
+       "यू यूरोपीय बुनियादी ढांचा लचीलापन समझौता"
+      ],
+      "explanation": "परिणामों में आपदा रोधी बुनियादी ढांचा गठबंधन में बेल्जियम का शामिल होना शामिल था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पंतप्रधान नरेंद्र मोदी यांच्या ब्रुसेल्स भेटीचे परिणाम",
+    "one_liner": "१६ डिसेंबर २०२६ रोजी ब्रुसेल्स येथे पंतप्रधानांच्या भेटीदरम्यान भारत आणि बेल्जियमने द्विपक्षीय संबंधांचा दर्जा वाढवून धोरणात्मक भागीदारी (Strategic Partnership) केला.",
+    "summary": "पंतप्रधान नरेंद्र मोदी यांनी १६ डिसेंबर २०२६ रोजी ब्रुसेल्सला भेट दिली, ज्याचे अनेक महत्त्वाचे द्विपक्षीय परिणाम झाले. दोन्ही देशांनी त्यांचे संबंध धोरणात्मक भागीदारीपर्यंत उंचावले आणि स्थलांतर, गतिशीलता, स्टार्टअप सहकार्य, व्यावसायिक मंच संस्थात्मक करणे आणि अन्न सुरक्षा यावर सामंजस्य करारांवर स्वाक्षऱ्या केल्या. याशिवाय, दहशतवादविरोधी संयुक्त कार्यगटासाठी इरादा पत्रे तयार करण्यात आली, तसेच बेल्जियमने इंडो-पॅसिफिक ओशन्स इनिशिएटिव्ह (Indo-Pacific Ocean's Initiative) आणि आपत्ती लवचिक पायाभूत सुविधा युतीमध्ये (Coalition of Disaster Resilient Infrastructure) प्रवेश केला.",
+    "points": [
+     "द्विपक्षीय संबंध धोरणात्मक भागीदारीपर्यंत उंचावले.",
+     "स्थलांतर आणि गतिशीलता आणि अन्न सुरक्षेवर सामंजस्य करारांवर स्वाक्षऱ्या.",
+     "भारत-बेल्जियम बिझनेस फोरम संस्थात्मक केला.",
+     "बेल्जियमने इंडो-पॅसिफिक ओशन्स इनिशिएटिव्ह आणि कोलिशन ऑफ डिझास्टर रेझिलिएंट इन्फ्रास्ट्रक्चरमध्ये प्रवेश केला."
+    ],
+    "static_gk": "ब्रुसेल्स हे युरोपियन युनियनची प्रत्यक्ष राजधानी आणि बेल्जियमची राजधानी आहे.",
+    "mcqs": [
+     {
+      "question": "पंतप्रधानांच्या ब्रुसेल्स भेटीदरम्यान भारत आणि बेल्जियममधील द्विपक्षीय संबंध कोणत्या पातळीवर नेण्यात आले?",
+      "options": [
+       "पसंतीचा व्यापार भागीदार",
+       "धोरणात्मक भागीदारी (Strategic Partnership)",
+       "विशेष आर्थिक युती",
+       "सर्वसमावेशक संरक्षण करार"
+      ],
+      "explanation": "१६ डिसेंबर २०२६ रोजी ब्रुसेल्सला पंतप्रधानांच्या भेटीदरम्यान, द्विपक्षीय संबंध धोरणात्मक भागीदारीपर्यंत उंचावण्यात आले."
+     },
+     {
+      "question": "या भेटीदरम्यान बेल्जियमने कोणत्या आपत्ती लवचिकता युतीमध्ये प्रवेश केला?",
+      "options": [
+       "कोलिशन ऑफ डिझास्टर रेझिलिएंट इन्फ्रास्ट्रक्चर",
+       "ग्लोबल क्लायमेट रेझिलियन्स नेटवर्क",
+       "इंटरनॅशनल डिझास्टर रिलीफ अलायन्स",
+       "युरोपियन इन्फ्रास्ट्रक्चर रेझिलियन्स पॅक्ट"
+      ],
+      "explanation": "या परिणामांमध्ये कोलिशन ऑफ डिझास्टर रेझिलिएंट इन्फ्रास्ट्रक्चरमध्ये बेल्जियमच्या प्रवेशाचा समावेश होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Prime Minister's Office",
+    "short": "PMO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Belgium",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   },
+   {
+    "name": "MEITY StartUp Hub",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Coalition for Disaster Resilient Infrastructure",
+    "short": "CDRI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Capital of Belgium: Brussels",
+    "bn": "বেলজিয়াম-এর রাজধানী: ব্রাসেলস",
+    "hi": "बेल्जियम की राजधानी: ब्रसेल्स",
+    "mr": "बेल्जियम ची राजधानी: ब्रसेल्स"
+   },
+   {
+    "en": "Currency of Belgium: euro",
+    "bn": "বেলজিয়াম-এর মুদ্রা: ইউরো",
+    "hi": "बेल्जियम की मुद्रा: यूरो",
+    "mr": "बेल्जियम चे चलन: युरो"
+   },
+   {
+    "en": "Headquarters of Central Drug Research Institute: Lucknow",
+    "bn": "কেন্দ্রীয় ঔষধ গবেষণা ইনস্টিটিউট, লখনউ-এর সদর দপ্তর: লক্ষ্ণৌ",
+    "hi": "केन्द्रीय औषधि अनुसंधान संस्थान का मुख्यालय: लखनऊ"
+   },
+   {
+    "en": "Central Drug Research Institute was established in 1951",
+    "bn": "কেন্দ্রীয় ঔষধ গবেষণা ইনস্টিটিউট, লখনউ প্রতিষ্ঠিত হয় 1951 সালে",
+    "hi": "केन्द्रीय औषधि अनुसंधान संस्थान की स्थापना: 1951"
+   }
+  ]
+ },
+ {
   "id": "922d656ec585",
   "date": "2026-12-16",
   "time": "2026-12-16T17:47+05:30",

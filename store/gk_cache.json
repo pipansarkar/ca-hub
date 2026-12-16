@@ -4531,5 +4531,82 @@
 "place:True:gujarat university": {
 "at": "2026-12-16",
 "facts": []
+},
+"organisation:False:university of oxford": {
+"at": "2026-12-16",
+"facts": [
+{
+"en": "Headquarters of University of Oxford: Oxford",
+"bn": "অক্সফোর্ড বিশ্ববিদ্যালয়-এর সদর দপ্তর: অক্সফোর্ড",
+"hi": "ऑक्सफ़र्ड विश्वविद्यालय का मुख्यालय: ऑक्सफोर्ड",
+"mr": "ऑक्सफर्ड विद्यापीठ चे मुख्यालय: ऑक्सफर्ड"
+},
+{
+"en": "University of Oxford was established in 1096",
+"bn": "অক্সফোর্ড বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয় 1096 সালে",
+"hi": "ऑक्सफ़र्ड विश्वविद्यालय की स्थापना: 1096",
+"mr": "ऑक्सफर्ड विद्यापीठ ची स्थापना: 1096"
+}
+]
+},
+"organisation:True:department of scientific and industrial research": {
+"at": "2026-12-16",
+"facts": []
+},
+"organisation:True:central electronics limited": {
+"at": "2026-12-16",
+"facts": []
+},
+"organisation:True:flag foundation of india": {
+"at": "2026-12-16",
+"facts": []
+},
+"organisation:True:national investment and infrastructure fund": {
+"at": "2026-12-16",
+"facts": []
+},
+"organisation:True:national water development agency": {
+"at": "2026-12-16",
+"facts": []
+},
+"organisation:True:dredging corporation of india limited": {
+"at": "2026-12-16",
+"facts": []
+},
+"country:False:belgium": {
+"at": "2026-12-16",
+"facts": [
+{
+"en": "Capital of Belgium: Brussels",
+"bn": "বেলজিয়াম-এর রাজধানী: ব্রাসেলস",
+"hi": "बेल्जियम की राजधानी: ब्रसेल्स",
+"mr": "बेल्जियम ची राजधानी: ब्रसेल्स"
+},
+{
+"en": "Currency of Belgium: euro",
+"bn": "বেলজিয়াম-এর মুদ্রা: ইউরো",
+"hi": "बेल्जियम की मुद्रा: यूरो",
+"mr": "बेल्जियम चे चलन: युरो"
+}
+]
+},
+"organisation:True:meity startup hub": {
+"at": "2026-12-16",
+"facts": []
+},
+"organisation:True:coalition for disaster resilient infrastructure": {
+"at": "2026-12-16",
+"facts": [
+{
+"en": "Headquarters of Central Drug Research Institute: Lucknow",
+"bn": "কেন্দ্রীয় ঔষধ গবেষণা ইনস্টিটিউট, লখনউ-এর সদর দপ্তর: লক্ষ্ণৌ",
+"hi": "केन्द्रीय औषधि अनुसंधान संस्थान का मुख्यालय: लखनऊ"
+},
+{
+"en": "Central Drug Research Institute was established in 1951",
+"bn": "কেন্দ্রীয় ঔষধ গবেষণা ইনস্টিটিউট, লখনউ প্রতিষ্ঠিত হয় 1951 সালে",
+"hi": "केन्द्रीय औषधि अनुसंधान संस्थान की स्थापना: 1951"
+}
+]
 }
 }
