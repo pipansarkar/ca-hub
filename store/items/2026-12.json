@@ -1,5 +1,1694 @@
 [
  {
+  "id": "dcd284ad91d8",
+  "date": "2026-12-16",
+  "time": "2026-12-16T13:50+05:30",
+  "region": "uttarakhand",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350161",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "MeitY–STPI Opens IGNITE Centre for Industry 4.0 Startups in Dehradun",
+    "one_liner": "MeitY and STPI established the IGNITE Centre of Entrepreneurship in Dehradun to support Industry 4.0 startups with ready incubation space and tech labs.",
+    "summary": "Software Technology Parks of India (STPI), under MeitY, launched the IGNITE Centre of Entrepreneurship (CoE) for Industry 4.0 technologies at STPI Dehradun, in partnership with the Government of Uttarakhand. Spread across 5,000 sq. ft., the facility offers plug-and-play incubation space, high-speed internet, and an Emerging Technology Lab covering AI, IoT, machine learning, data analytics, and cybersecurity to foster indigenous product development and innovation.",
+    "points": [
+     "Established at IT Park, STPI Dehradun as a joint initiative of MeitY, STPI, and the Government of Uttarakhand.",
+     "Spread across 5,000 sq. ft., featuring 2,500 sq. ft. of plug-and-play incubation space.",
+     "Focuses on Industry 4.0 technologies like smart manufacturing, IoT, AI, automation, and data analytics.",
+     "IIT Roorkee serves as the academic partner, while Industries Association of Uttarakhand assists with industry linkages."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Where has the IGNITE Centre of Entrepreneurship for Industry 4.0 been established?",
+      "options": [
+       "Dehradun",
+       "Roorkee",
+       "New Delhi",
+       "Haridwar"
+      ],
+      "explanation": "The IGNITE Centre of Entrepreneurship has been established at STPI Dehradun, Uttarakhand."
+     },
+     {
+      "question": "Which of the following is the academic partner for the IGNITE CoE in Dehradun?",
+      "options": [
+       "IIT Delhi",
+       "IIT Roorkee",
+       "IISc Bangalore",
+       "IIT Bombay"
+      ],
+      "explanation": "IIT Roorkee is designated as the academic partner for the IGNITE CoE initiative."
+     }
+    ]
+   },
+   "bn": {
+    "title": "MeitY-STPI দেরাদুনে ইন্ডাস্ট্রি ৪.০ স্টার্টআপগুলির জন্য IGNITE কেন্দ্র চালু করেছে",
+    "one_liner": "MeitY এবং STPI দেরাদুনে প্রস্তুত ইনকিউবেশন স্পেস এবং প্রযুক্তি ল্যাব সহ ইন্ডাস্ট্রি ৪.০ স্টার্টআপগুলিকে সহায়তা করার জন্য IGNITE এন্টারপ্রেনারশিপ কেন্দ্র স্থাপন করেছে।",
+    "summary": "MeitY-এর অধীনে সফটওয়্যার টেকনোলজি পার্কস অফ ইন্ডিয়া (STPI), উত্তরাখণ্ড সরকারের অংশীদারিত্বে STPI দেরাদুনে ইন্ডাস্ট্রি ৪.০ প্রযুক্তির জন্য IGNITE সেন্টার অফ এন্টারপ্রেনারশিপ (CoE) চালু করেছে। ৫,০০০ বর্গফুট জুড়ে বিস্তৃত এই সুবিধাটি প্লাগ-অ্যান্ড-প্লে ইনকিউবেশন স্পেস, হাই-স্পিড ইন্টারনেট এবং এআই (AI), আইওটি (IoT), মেশিন লার্নিং, ডেটা অ্যানালিটিক্স এবং সাইবার সিকিউরিটি কভার করে এমন একটি ইমার্জিং টেকনোলজি ল্যাব অফার করে যাতে দেশীয় পণ্য বিকাশ এবং উদ্ভাবনকে উৎসাহিত করা যায়।",
+    "points": [
+     "আইটি পার্ক, STPI দেরাদুনে MeitY, STPI এবং উত্তরাখণ্ড সরকারের একটি যৌথ উদ্যোগ হিসেবে এটি প্রতিষ্ঠিত হয়েছে।",
+     "৫,০০০ বর্গফুট জুড়ে বিস্তৃত, যার মধ্যে ২,৫০০ বর্গফুট প্লাগ-অ্যান্ড-প্লে ইনকিউবেশন স্পেস রয়েছে।",
+     "স্মার্ট ম্যানুফ্যাকচারিং, আইওটি (IoT), এআই (AI), অটোমেশন এবং ডেটা অ্যানালিটিক্সের মতো ইন্ডাস্ট্রি ৪.০ প্রযুক্তির উপর ফোকাস করে।",
+     "আইআইটি রুড়কি (IIT Roorkee) একাডেমিক অংশীদার হিসেবে কাজ করে, যখন উত্তরাখণ্ড ইন্ডাস্ট্রিজ অ্যাসোসিয়েশন শিল্প সংযোগে সহায়তা করে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ইন্ডাস্ট্রি ৪.০ এর জন্য IGNITE সেন্টার অফ এন্টারপ্রেনারশিপ কোথায় প্রতিষ্ঠিত হয়েছে?",
+      "options": [
+       "দেরাদুন",
+       "রুড়কি",
+       "নতুন দিল্লি",
+       "হরিদ্বার"
+      ],
+      "explanation": "IGNITE সেন্টার অফ এন্টারপ্রেনারশিপ উত্তরাখণ্ডের STPI দেরাদুনে প্রতিষ্ঠিত হয়েছে।"
+     },
+     {
+      "question": "দেরাদুনে IGNITE CoE-এর জন্য নিচের কোনটি একাডেমিক অংশীদার?",
+      "options": [
+       "আইআইটি দিল্লি (IIT Delhi)",
+       "আইআইটি রুড়কি (IIT Roorkee)",
+       "আইআইএসসি ব্যাঙ্গালুরু (IISc Bangalore)",
+       "আইআইটি বোম্বে (IIT Bombay)"
+      ],
+      "explanation": "আইআইটি রুড়কি (IIT Roorkee) কে IGNITE CoE উদ্যোগের জন্য একাডেমিক অংশীদার হিসেবে মনোনীত করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मेइटी-एसटीपीआई ने देहरादून में इंडस्ट्री 4.0 स्टार्टअप्स के लिए इग्नाइट सेंटर खोला",
+    "one_liner": "मेइटी (MeitY) और एसटीपीआई (STPI) ने रेडी-टू-यूज़ इनक्यूबेशन स्पेस और टेक लैब के साथ इंडस्ट्री 4.0 स्टार्टअप्स का समर्थन करने के लिए देहरादून में इग्नाइट सेंटर ऑफ आंत्रप्रेन्योरशिप की स्थापना की।",
+    "summary": "मेइटी के अंतर्गत सॉफ्टवेयर टेक्नोलॉजी पार्क्स ऑफ इंडिया (STPI) ने उत्तराखंड सरकार की साझेदारी में एसटीपीआई देहरादून में इंडस्ट्री 4.0 प्रौद्योगिकियों के लिए इग्नाइट सेंटर ऑफ आंत्रप्रेन्योरशिप (CoE) का शुभारंभ किया। 5,000 वर्ग फुट में फैली यह सुविधा प्लग-एंड-प्ले इनक्यूबेशन स्पेस, हाई-स्पीड इंटरनेट और स्वदेशी उत्पाद विकास और नवाचार को बढ़ावा देने के लिए एआई (AI), आईओटी (IoT), मशीन लर्निंग, डेटा एनालिटिक्स और साइबर सुरक्षा को कवर करने वाली एक इमर्जिंग टेक्नोलॉजी लैब प्रदान करती है।",
+    "points": [
+     "मेइटी, एसटीपीआई और उत्तराखंड सरकार की एक संयुक्त पहल के रूप में आईटी पार्क, एसटीपीआई देहरादून में स्थापित।",
+     "2,500 वर्ग फुट प्लग-एंड-प्ले इनक्यूबेशन स्पेस सहित 5,000 वर्ग फुट में फैला हुआ है।",
+     "स्मार्ट मैन्युफैक्चरिंग, आईओटी, एआई, ऑटोमेशन और डेटा एनालिटिक्स जैसी इंडस्ट्री 4.0 प्रौद्योगिकियों पर ध्यान केंद्रित करता है।",
+     "आईआईटी रुड़की (IIT Roorkee) अकादमिक भागीदार के रूप में कार्य करता है, जबकि उत्तराखंड उद्योग संघ उद्योग लिंकेज में सहायता करता है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "इंडस्ट्री 4.0 के लिए इग्नाइट सेंटर ऑफ आंत्रप्रेन्योरशिप कहाँ स्थापित किया गया है?",
+      "options": [
+       "देहरादून",
+       "रुड़की",
+       "नई दिल्ली",
+       "हरिद्वार"
+      ],
+      "explanation": "इग्नाइट सेंटर ऑफ आंत्रप्रेन्योरशिप एसटीपीआई देहरादून, उत्तराखंड में स्थापित किया गया है।"
+     },
+     {
+      "question": "निम्नलिखित में से कौन देहरादून में इग्नाइट CoE के लिए अकादमिक भागीदार है?",
+      "options": [
+       "आईआईटी दिल्ली (IIT Delhi)",
+       "आईआईटी रुड़की (IIT Roorkee)",
+       "आईआईएससी बेंगलुरु (IISc Bangalore)",
+       "आईआईटी बॉम्बे (IIT Bombay)"
+      ],
+      "explanation": "आईआईटी रुड़की को इग्नाइट CoE पहल के लिए अकादमिक भागीदार के रूप में नामित किया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "MeitY-STPI ने देहरादूनमध्ये उद्योग 4.0 स्टार्टअप्ससाठी 'IGNITE' केंद्र सुरू केले",
+    "one_liner": "MeitY आणि STPI ने देहरादूनमध्ये उद्योग 4.0 स्टार्टअप्सना रेडी इन्क्युबेशन स्पेस आणि टेक लॅब्जसह मदत करण्यासाठी 'IGNITE' सेंटर ऑफ आंत्रप्रिनरशिप स्थापन केले.",
+    "summary": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (MeitY) अंतर्गत सॉफ्टवेअर टेक्नॉलॉजी पार्क ऑफ इंडिया (STPI) ने, उत्तराखंड सरकारच्या भागीदारीत, STPI देहरादून येथे उद्योग 4.0 तंत्रज्ञानासाठी 'IGNITE सेंटर ऑफ आंत्रप्रिनरशिप' (CoE) सुरू केले. ५,००० चौ. फूट क्षेत्रफळात पसरलेली ही सुविधा प्लग-अँड-प्ले इन्क्युबेशन स्पेस, हाय-स्पीड इंटरनेट आणि AI, IoT, मशीन लर्निंग, डेटा ॲनालिटिक्स आणि सायबर सुरक्षा या क्षेत्रांचा समावेश असलेली 'इमर्जिंग टेक्नॉलॉजी लॅब' प्रदान करते, ज्यामुळे स्वदेशी उत्पादन विकास आणि नवकल्पनांना प्रोत्साहन मिळते.",
+    "points": [
+     "MeitY, STPI आणि उत्तराखंड सरकारचा संयुक्त उपक्रम म्हणून आयटी पार्क, STPI देहरादून येथे स्थापित.",
+     "५,००० चौ. फूट क्षेत्रफळात पसरलेले, ज्यात २,५०० चौ. फूट प्लग-अँड-प्ले इन्क्युबेशन स्पेसचा समावेश आहे.",
+     "स्मार्ट मॅन्युफॅक्चरिंग, IoT, AI, ऑटोमेशन आणि डेटा ॲनालिटिक्स यांसारख्या उद्योग 4.0 तंत्रज्ञानावर लक्ष केंद्रित करते.",
+     "IIT रुड़की (IIT Roorkee) हे शैक्षणिक भागीदार म्हणून काम करते, तर उत्तराखंड उद्योग संघटना (Industries Association of Uttarakhand) उद्योग जोडणीमध्ये मदत करते."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "उद्योग 4.0 साठी 'IGNITE सेंटर ऑफ आंत्रप्रिनरशिप' कुठे स्थापन करण्यात आले आहे?",
+      "options": [
+       "देहरादून",
+       "रुड़की",
+       "नवी दिल्ली",
+       "हरिद्वार"
+      ],
+      "explanation": "'IGNITE सेंटर ऑफ आंत्रप्रिनरशिप' उत्तराखंडमधील STPI देहरादून येथे स्थापन करण्यात आले आहे."
+     },
+     {
+      "question": "देहरादूनमधील IGNITE CoE साठी खालीलपैकी कोण शैक्षणिक भागीदार आहे?",
+      "options": [
+       "IIT दिल्ली",
+       "IIT रुड़की",
+       "IISc बंगळुरु",
+       "IIT बॉम्बे"
+      ],
+      "explanation": "IIT रुड़की हे IGNITE CoE उपक्रमासाठी शैक्षणिक भागीदार म्हणून नियुक्त केले गेले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Software Technology Parks of India",
+    "short": "STPI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   }
+  ]
+ },
+ {
+  "id": "e4837505fc5e",
+  "date": "2026-12-16",
+  "time": "2026-12-16T13:50+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350162",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "VB–G RAM G Act Enhances Rural Employment Guarantee to 125 Days",
+    "one_liner": "The VB–G RAM G Act, 2025 came into force on 1 July 2026, boosting statutory wage employment guarantee to 125 days per rural household.",
+    "summary": "The Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin), VB–G RAM G Act, 2025, came into force nationwide on 1 July 2026, with a national launch in Tirupati, Andhra Pradesh. It enhances the statutory wage employment guarantee from 100 to 125 days per rural household annually. Between 1 July and 11 December 2026, the scheme generated 66.33 crore person-days, with a Central budget allocation of ₹95,692.31 crore for FY 2026-27.",
+    "points": [
+     "The VB–G RAM G Act, 2025 came into force across the country on 1 July 2026.",
+     "Increases statutory wage employment guarantee from 100 to 125 days per rural household.",
+     "Generated 66.33 crore person-days between 1 July and 11 December 2026.",
+     "Central allocation for FY 2026-27 stands at ₹95,692.31 crore."
+    ],
+    "static_gk": "The Ministry of Rural Development administers major rural welfare schemes including MGNREGA, PMGSY, and PMAY-G in India.",
+    "mcqs": [
+     {
+      "question": "When did the VB–G RAM G Act come into force across the country?",
+      "options": [
+       "15 August 2026",
+       "1 July 2026",
+       "2 October 2026",
+       "1 April 2026"
+      ],
+      "explanation": "The VB–G RAM G Act came into force across the country on 1 July 2026."
+     },
+     {
+      "question": "How many days of statutory wage employment does the VB–G RAM G Act guarantee per rural household?",
+      "options": [
+       "100 days",
+       "150 days",
+       "125 days",
+       "200 days"
+      ],
+      "explanation": "The VB–G RAM G Act enhances the statutory wage employment guarantee from 100 to 125 days per rural household."
+     }
+    ]
+   },
+   "bn": {
+    "title": "VB-G RAM G আইন গ্রামীণ কর্মসংস্থান গ্যারান্টি ১২৫ দিনে উন্নত করেছে",
+    "one_liner": "VB-G RAM G আইন, ২০২৫ ১ জুলাই ২০২৬ তারিখে কার্যকর হয়েছে, যা প্রতি গ্রামীণ পরিবারকে ১২৫ দিনের আইনগত মজুরি কর্মসংস্থানের গ্যারান্টি দেয়।",
+    "summary": "বিকশিত ভারত – গ্যারান্টি ফর রোজগার অ্যান্ড আজীবিকা মিশন (গ্রামীণ), VB-G RAM G আইন, ২০২৫, অন্ধ্রপ্রদেশের তিরুপতিতে একটি জাতীয় সূচনার মাধ্যমে ১ জুলাই ২০২৬ তারিখে দেশব্যাপী কার্যকর হয়। এটি বার্ষিক প্রতি গ্রামীণ পরিবারে বিধিবদ্ধ মজুরি কর্মসংস্থানের গ্যারান্টি ১০০ দিন থেকে বাড়িয়ে ১২৫ দিন করে। ১ জুলাই এবং ১১ ডিসেম্বর ২০২৬ এর মধ্যে, এই স্কিমটি ৬৬.৩৩ কোটি মানব-দিন তৈরি করেছে, যেখানে ২০২৬-২৭ অর্থবছরের জন্য কেন্দ্রীয় বাজেট বরাদ্দ ছিল ৯৫,৬৯২.৩১ কোটি টাকা।",
+    "points": [
+     "VB-G RAM G আইন, ২০২৫ ১ জুলাই ২০২৬ তারিখে সারা দেশে কার্যকর হয়েছে।",
+     "প্রতি গ্রামীণ পরিবারে বিধিবদ্ধ মজুরি কর্মসংস্থানের গ্যারান্টি ১০০ দিন থেকে বাড়িয়ে ১২৫ দিন করে।",
+     "১ জুলাই এবং ১১ ডিসেম্বর ২০২৬ এর মধ্যে ৬৬.৩৩ কোটি মানব-দিন তৈরি করেছে।",
+     "২০২৬-২৭ অর্থবছরের জন্য কেন্দ্রীয় বরাদ্দ রয়েছে ৯৫,৬৯২.৩১ কোটি টাকা।"
+    ],
+    "static_gk": "গ্রামীণ উন্নয়ন মন্ত্রক ভারতে MGNREGA, PMGSY এবং PMAY-G সহ প্রধান গ্রামীণ কল্যাণ প্রকল্পগুলি পরিচালনা করে।",
+    "mcqs": [
+     {
+      "question": "VB-G RAM G আইন কবে সারা দেশে কার্যকর হয়?",
+      "options": [
+       "১৫ আগস্ট ২০২৬",
+       "১ জুলাই ২০২৬",
+       "২ অক্টোবর ২০২৬",
+       "১ এপ্রিল ২০২৬"
+      ],
+      "explanation": "VB-G RAM G আইন ১ জুলাই ২০২৬ তারিখে সারা দেশে কার্যকর হয়।"
+     },
+     {
+      "question": "VB-G RAM G আইন প্রতি গ্রামীণ পরিবারকে কত দিনের বিধিবদ্ধ মজুরি কর্মসংস্থানের গ্যারান্টি দেয়?",
+      "options": [
+       "১০০ দিন",
+       "১৫০ দিন",
+       "১২৫ দিন",
+       "২০০ দিন"
+      ],
+      "explanation": "VB-G RAM G আইন প্রতি গ্রামীণ পরিবারে বিধিবদ্ধ মজুরি কর্মসংস্থানের গ্যারান্টি ১০০ দিন থেকে বাড়িয়ে ১২৫ দিন করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "वीबी-जी राम जी अधिनियम ने ग्रामीण रोजगार गारंटी को 125 दिन किया",
+    "one_liner": "वीबी-जी राम जी अधिनियम, 2025, 1 जुलाई 2026 को लागू हुआ, जिससे प्रति ग्रामीण परिवार वैधानिक मजदूरी रोजगार गारंटी बढ़कर 125 दिन हो गई।",
+    "summary": "विकसित भारत – गारंटी फॉर रोजगार एंड आजीविका मिशन (ग्रामीण), वीबी-जी राम जी (VB–G RAM G) अधिनियम, 2025, तिरुपति, आंध्र प्रदेश में एक राष्ट्रीय लॉन्च के साथ 1 जुलाई 2026 को देश भर में लागू हुआ। यह प्रति ग्रामीण परिवार सालाना वैधानिक मजदूरी रोजगार गारंटी को 100 से बढ़ाकर 125 दिन करता है। 1 जुलाई और 11 दिसंबर 2026 के बीच, इस योजना ने वित्तीय वर्ष 2026-27 के लिए 95,692.31 करोड़ रुपये के केंद्रीय बजट आवंटन के साथ 66.33 करोड़ व्यक्ति-दिवस उत्पन्न किए।",
+    "points": [
+     "वीबी-जी राम जी अधिनियम, 2025 पूरे देश में 1 जुलाई 2026 को लागू हुआ।",
+     "प्रति ग्रामीण परिवार वैधानिक मजदूरी रोजगार गारंटी को 100 से बढ़ाकर 125 दिन करता है।",
+     "1 जुलाई और 11 दिसंबर 2026 के बीच 66.33 करोड़ व्यक्ति-दिवस उत्पन्न किए।",
+     "वित्तीय वर्ष 2026-27 के लिए केंद्रीय आवंटन 95,692.31 करोड़ रुपये है।"
+    ],
+    "static_gk": "ग्रामीण विकास मंत्रालय भारत में मनरेगा (MGNREGA), पीएमजीएसवाई (PMGSY), और पीएमएवाई-जी (PMAY-G) सहित प्रमुख ग्रामीण कल्याण योजनाओं का प्रशासन करता है।",
+    "mcqs": [
+     {
+      "question": "वीबी-जी राम जी अधिनियम पूरे देश में कब लागू हुआ?",
+      "options": [
+       "15 अगस्त 2026",
+       "1 जुलाई 2026",
+       "2 अक्टूबर 2026",
+       "1 अप्रैल 2026"
+      ],
+      "explanation": "वीबी-जी राम जी अधिनियम पूरे देश में 1 जुलाई 2026 को लागू हुआ।"
+     },
+     {
+      "question": "वीबी-जी राम जी अधिनियम प्रति ग्रामीण परिवार कितने दिनों के वैधानिक मजदूरी रोजगार की गारंटी देता है?",
+      "options": [
+       "100 दिन",
+       "150 दिन",
+       "125 दिन",
+       "200 दिन"
+      ],
+      "explanation": "वीबी-जी राम जी अधिनियम प्रति ग्रामीण परिवार वैधानिक मजदूरी रोजगार गारंटी को 100 से बढ़ाकर 125 दिन करता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "VB-G RAM G कायदा ग्रामीण रोजगार हमी १२५ दिवसांपर्यंत वाढवतो",
+    "one_liner": "VB-G RAM G कायदा, 2025 हा १ जुलै 2026 रोजी लागू झाला, ज्यामुळे प्रति ग्रामीण कुटुंबासाठी वैधानिक वेतन रोजगार हमी १२५ दिवसांपर्यंत वाढली.",
+    "summary": "'विकसित भारत - गॅरंटी फॉर रोजगार अँड आजीविका मिशन (ग्रामीण)' (Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission - Gramin), VB-G RAM G कायदा, 2025 हा आंध्र प्रदेशातील तिरुपती येथील राष्ट्रीय लाँचसह, देशभरात १ जुलै 2026 रोजी लागू झाला. हा कायदा प्रति ग्रामीण कुटुंब प्रतिवर्ष वैधानिक वेतन रोजगार हमी १०० दिवसांवरून १२५ दिवसांपर्यंत वाढवतो. १ जुलै ते ११ डिसेंबर 2026 दरम्यान या योजनेने ६६.३३ कोटी व्यक्ति-दिवस (person-days) निर्माण केले, ज्यासाठी आर्थिक वर्ष 2026-27 साठी ₹९५,६९२.३१ कोटी केंद्रीय अर्थसंकल्पीय तरतूद आहे.",
+    "points": [
+     "VB-G RAM G कायदा, 2025 देशभरात १ जुलै 2026 रोजी लागू झाला.",
+     "प्रति ग्रामीण कुटुंबासाठी वैधानिक वेतन रोजगार हमी १०० वरून १२५ दिवसांपर्यंत वाढवतो.",
+     "१ जुलै ते ११ डिसेंबर 2026 दरम्यान ६६.३३ कोटी व्यक्ति-दिवस निर्माण केले.",
+     "आर्थिक वर्ष 2026-27 साठी केंद्रीय तरतूद ₹९५,६९२.३१ कोटी आहे."
+    ],
+    "static_gk": "ग्रामीण विकास मंत्रालय (Ministry of Rural Development) भारतात MGNREGA, PMGSY आणि PMAY-G सह प्रमुख ग्रामीण कल्याणकारी योजनांचे प्रशासन करते.",
+    "mcqs": [
+     {
+      "question": "VB-G RAM G कायदा देशभरात कधी लागू झाला?",
+      "options": [
+       "१५ ऑगस्ट 2026",
+       "१ जुलै 2026",
+       "२ ऑक्टोबर 2026",
+       "१ एप्रिल 2026"
+      ],
+      "explanation": "VB-G RAM G कायदा देशभरात १ जुलै 2026 रोजी लागू झाला."
+     },
+     {
+      "question": "VB-G RAM G कायदा प्रत्येक ग्रामीण कुटुंबाला किती दिवसांच्या वैधानिक वेतन रोजगाराची हमी देतो?",
+      "options": [
+       "१०० दिवस",
+       "१५० दिवस",
+       "१२५ दिवस",
+       "२०० दिवस"
+      ],
+      "explanation": "VB-G RAM G कायदा प्रति ग्रामीण कुटुंबासाठी वैधानिक वेतन रोजगार हमी १०० वरून १२५ दिवसांपर्यंत वाढवतो."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Rural Development",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "1583ee55ff32",
+  "date": "2026-12-16",
+  "time": "2026-12-16T13:50+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350181",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Nation Observes Vijay Diwas to Commemorate 1971 War Victory",
+    "one_liner": "The nation observed Vijay Diwas on December 16, 2026, paying tribute to the armed forces for India's historic 1971 war victory.",
+    "summary": "India observed Vijay Diwas on December 16, 2026, to commemorate the historic victory over Pakistan in the 1971 war, which led to the liberation of Bangladesh. President Droupadi Murmu, Prime Minister Narendra Modi, Raksha Mantri Rajnath Singh, and the Chiefs of the Army, Navy, and Air Force paid homage to the bravehearts and laid wreaths at the National War Memorial in New Delhi.",
+    "points": [
+     "Observed annually on December 16 to mark India's victory in the 1971 war.",
+     "President Droupadi Murmu led the nation in paying tributes to war veterans and fallen heroes.",
+     "Raksha Mantri Rajnath Singh laid a wreath at the National War Memorial in New Delhi.",
+     "Commemorates the military prowess that led to the creation of Bangladesh."
+    ],
+    "static_gk": "Vijay Diwas is celebrated every year on December 16 to mark India's military victory over Pakistan in the 1971 war.",
+    "mcqs": [
+     {
+      "question": "Vijay Diwas is commemorated annually in India on which date?",
+      "options": [
+       "26 January",
+       "15 August",
+       "16 December",
+       "26 July"
+      ],
+      "explanation": "Vijay Diwas is commemorated every year on December 16 to mark India's victory in the 1971 war."
+     },
+     {
+      "question": "Where is the National War Memorial located where wreaths were laid on Vijay Diwas 2026?",
+      "options": [
+       "Mumbai",
+       "New Delhi",
+       "Kolkata",
+       "Bengaluru"
+      ],
+      "explanation": "The National War Memorial is located in New Delhi."
+     }
+    ]
+   },
+   "bn": {
+    "title": "জাতি ১৯৭১ সালের যুদ্ধের বিজয় স্মরণে বিজয় দিবস পালন করেছে",
+    "one_liner": "ভারতের ঐতিহাসিক ১৯৭১ সালের যুদ্ধের বিজয়কে স্মরণ করে সশস্ত্র বাহিনীকে শ্রদ্ধা জানিয়ে জাতি ১৬ ডিসেম্বর, ২০২৬ এ বিজয় দিবস পালন করেছে।",
+    "summary": "১৯৭১ সালের যুদ্ধে পাকিস্তানের বিরুদ্ধে ঐতিহাসিক বিজয়, যা বাংলাদেশের স্বাধীনতার দিকে পরিচালিত করেছিল, তার স্মরণে ভারত ১৬ ডিসেম্বর, ২০২৬ সালে বিজয় দিবস পালন করেছে। রাষ্ট্রপতি দ্রৌপদী মুর্মু, প্রধানমন্ত্রী নরেন্দ্র মোদী, রক্ষা মন্ত্রী রাজনাথ সিং এবং সেনা, নৌ ও বিমান বাহিনীর প্রধানগণ নতুন দিল্লির ন্যাশনাল ওয়ার মেমোরিয়ালে বীর সেনানীদের প্রতি শ্রদ্ধা জানান এবং পুষ্পস্তবক অর্পণ করেন।",
+    "points": [
+     "১৯৭১ সালের যুদ্ধে ভারতের বিজয়কে চিহ্নিত করতে প্রতি বছর ১৬ ডিসেম্বর পালিত হয়।",
+     "যুদ্ধাহত প্রবীণ এবং শহিদ বীরদের প্রতি শ্রদ্ধা নিবেদনে রাষ্ট্রপতি দ্রৌপদী মুর্মু নেতৃত্ব দেন।",
+     "রক্ষা মন্ত্রী রাজনাথ সিং নতুন দিল্লির ন্যাশনাল ওয়ার মেমোরিয়ালে পুষ্পস্তবক অর্পণ করেন।",
+     "বাংলাদেশের সৃষ্টির দিকে পরিচালিত সামরিক দক্ষতাকে স্মরণ করে।"
+    ],
+    "static_gk": "১৯৭১ সালের যুদ্ধে পাকিস্তানের বিরুদ্ধে ভারতের সামরিক বিজয়কে চিহ্নিত করতে প্রতি বছর ১৬ ডিসেম্বর বিজয় দিবস উদযাপিত হয়।",
+    "mcqs": [
+     {
+      "question": "ভারতে প্রতি বছর কোন তারিখে বিজয় দিবস স্মরণ করা হয়?",
+      "options": [
+       "২৬ জানুয়ারি",
+       "১৫ আগস্ট",
+       "১৬ ডিসেম্বর",
+       "২৬ জুলাই"
+      ],
+      "explanation": "১৯৭১ সালের যুদ্ধে ভারতের বিজয়কে চিহ্নিত করতে প্রতি বছর ১৬ ডিসেম্বর বিজয় দিবস স্মরণ করা হয়।"
+     },
+     {
+      "question": "বিজয় দিবস ২০২৬-এ পুষ্পস্তবক অর্পণ করা ন্যাশনাল ওয়ার মেমোরিয়াল কোথায় অবস্থিত?",
+      "options": [
+       "মুম্বাই",
+       "নতুন দিল্লি",
+       "কলকাতা",
+       "বেঙ্গালুরু"
+      ],
+      "explanation": "ন্যাশনাল ওয়ার মেমোরিয়াল নতুন দিল্লিতে অবস্থিত।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "राष्ट्र ने 1971 के युद्ध की जीत की याद में विजय दिवस मनाया",
+    "one_liner": "राष्ट्र ने 16 दिसंबर 2026 को विजय दिवस मनाया, जो भारत की ऐतिहासिक 1971 की युद्ध विजय के लिए सशस्त्र बलों को श्रद्धांजलि अर्पित करता है।",
+    "summary": "भारत ने 1971 के युद्ध में पाकिस्तान पर ऐतिहासिक जीत की याद में 16 दिसंबर 2026 को विजय दिवस मनाया, जिसके कारण बांग्लादेश का मुक्ति संग्राम सफल हुआ था। राष्ट्रपति द्रौपदी मुर्मू, प्रधानमंत्री नरेंद्र मोदी, रक्षा मंत्री राजनाथ सिंह और थल सेना, नौसेना तथा वायु सेना प्रमुखों ने नई दिल्ली में राष्ट्रीय युद्ध स्मारक पर श्रद्धांजलि अर्पित की और पुष्पचक्र अर्पित किए।",
+    "points": [
+     "1971 के युद्ध में भारत की जीत का जश्न मनाने के लिए प्रतिवर्ष 16 दिसंबर को मनाया जाता है।",
+     "राष्ट्रपति द्रौपदी मुर्मू ने युद्ध के दिग्गजों और शहीद नायकों को श्रद्धांजलि देने में राष्ट्र का नेतृत्व किया।",
+     "रक्षा मंत्री राजनाथ सिंह ने नई दिल्ली में राष्ट्रीय युद्ध स्मारक पर पुष्पचक्र अर्पित किया।",
+     "उस सैन्य कौशल का स्मरण करता है जिसके कारण बांग्लादेश का निर्माण हुआ।"
+    ],
+    "static_gk": "1971 के युद्ध में पाकिस्तान पर भारत की सैन्य जीत को चिह्नित करने के लिए हर साल 16 दिसंबर को विजय दिवस मनाया जाता है।",
+    "mcqs": [
+     {
+      "question": "भारत में विजय दिवस प्रतिवर्ष किस तारीख को मनाया जाता है?",
+      "options": [
+       "26 जनवरी",
+       "15 अगस्त",
+       "16 दिसंबर",
+       "26 जुलाई"
+      ],
+      "explanation": "1971 के युद्ध में भारत की जीत को चिह्नित करने के लिए हर साल 16 दिसंबर को विजय दिवस मनाया जाता है।"
+     },
+     {
+      "question": "राष्ट्रीय युद्ध स्मारक कहाँ स्थित है जहाँ विजय दिवस 2026 पर पुष्पचक्र अर्पित किए गए थे?",
+      "options": [
+       "मुंबई",
+       "नई दिल्ली",
+       "कोलकाता",
+       "बेंगलुरु"
+      ],
+      "explanation": "राष्ट्रीय युद्ध स्मारक नई दिल्ली में स्थित है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "देशाने १९७१ च्या युद्धाच्या विजयाच्या स्मरणार्थ 'विजय दिवस' पाळला",
+    "one_liner": "भारताच्या १९७१ च्या ऐतिहासिक युद्धाच्या विजयाबद्दल सशस्त्र दलांना आदरांजली वाहण्यासाठी देशाने १६ डिसेंबर 2026 रोजी 'विजय दिवस' पाळला.",
+    "summary": "बांग्लादेशच्या स्वातंत्र्याला कारणीभूत ठरलेल्या १९७१ च्या युद्धात पाकिस्तानवर मिळवलेल्या ऐतिहासिक विजयाच्या स्मरणार्थ भारताने १६ डिसेंबर 2026 रोजी 'विजय दिवस' पाळला. राष्ट्रपती द्रौपदी मुर्मू, पंतप्रधान नरेंद्र मोदी, रक्षणमंत्री राजनाथ सिंह आणि लष्कर, नौदल व हवाई दलाच्या प्रमुखांनी नवी दिल्ली येथील राष्ट्रीय युद्ध स्मारकावर (National War Memorial) वीर जवानांना आदरांजली वाहून पुष्पहार अर्पण केला.",
+    "points": [
+     "१९७१ च्या युद्धातील भारताच्या विजयाची आठवण म्हणून दरवर्षी १६ डिसेंबर रोजी पाळला जातो.",
+     "युद्ध योद्ध्यांना आणि शहीद जवानांना आदरांजली वाहण्यात राष्ट्रपती द्रौपदी मुर्मू यांनी देशाचे नेतृत्व केले.",
+     "रक्षणमंत्री राजनाथ सिंह यांनी नवी दिल्ली येथील राष्ट्रीय युद्ध स्मारकावर पुष्पहार अर्पण केला.",
+     "बांग्लादेशच्या निर्मितीला कारणीभूत ठरलेल्या लष्करी पराक्रमाचे स्मरण करतो."
+    ],
+    "static_gk": "१९७१ च्या युद्धात पाकिस्तानवर भारताच्या लष्करी विजयाची खूण म्हणून दरवर्षी १६ डिसेंबर रोजी 'विजय दिवस' साजरा केला जातो.",
+    "mcqs": [
+     {
+      "question": "भारतात दरवर्षी 'विजय दिवस' कोणत्या तारखेला पाळला जातो?",
+      "options": [
+       "२६ जानेवारी",
+       "१५ ऑगस्ट",
+       "१६ डिसेंबर",
+       "२६ जुलै"
+      ],
+      "explanation": "१९७१ च्या युद्धातील भारताच्या विजयाचे स्मरण करण्यासाठी दरवर्षी १६ डिसेंबर रोजी विजय दिवस पाळला जातो."
+     },
+     {
+      "question": "विजय दिवस 2026 निमित्त पुष्पहार अर्पण केलेले 'राष्ट्रीय युद्ध स्मारक' कुठे स्थित आहे?",
+      "options": [
+       "मुंबई",
+       "नवी दिल्ली",
+       "कोलकाता",
+       "बेंगळुरु"
+      ],
+      "explanation": "राष्ट्रीय युद्ध स्मारक नवी दिल्ली येथे स्थित आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Defence",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   }
+  ]
+ },
+ {
+  "id": "3c657b3e166d",
+  "date": "2026-12-16",
+  "time": "2026-12-16T13:50+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350182",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Ministry of Jal Shakti Opens Citizen Feedback for JSJB:CTR 2026",
+    "one_liner": "The Ministry of Jal Shakti opened citizen feedback on the Jal Sanchay Jan Bhagidari portal starting 1 December 2026.",
+    "summary": "The Ministry of Jal Shakti opened the Citizen Feedback facility on the Jal Sanchay Jan Bhagidari: Catch the Rain (JSJB:CTR) - 2026 Portal starting 1 December 2026. Citizens can share feedback on rainwater harvesting, artificial groundwater recharge, and water conservation structures. The initiative aims to enhance transparency, verify asset functionality, and promote water conservation as a mass movement (Jan Andolan), originally envisioned by the Prime Minister in Surat on 6 September 2024.",
+    "points": [
+     "Citizen feedback facility opened on the JSJB:CTR 2026 portal from 1 December 2026.",
+     "Allows citizens to provide inputs on rainwater harvesting and artificial groundwater recharge structures.",
+     "Aims to enhance transparency, data credibility, and community ownership in water conservation.",
+     "JSJB initiative was originally launched on 6 September 2024 at Surat, Gujarat."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "When was the Citizen Feedback facility opened on the JSJB:CTR 2026 Portal?",
+      "options": [
+       "1 December 2026",
+       "15 November 2026",
+       "1 January 2027",
+       "6 September 2026"
+      ],
+      "explanation": "The Ministry of Jal Shakti opened the Citizen Feedback facility on the JSJB:CTR 2026 portal with effect from 1 December 2026."
+     },
+     {
+      "question": "Where was the Jal Sanchay Jan Bhagidari initiative originally envisioned by the Prime Minister?",
+      "options": [
+       "New Delhi",
+       "Surat",
+       "Varanasi",
+       "Ahmedabad"
+      ],
+      "explanation": "The initiative was envisioned by the Prime Minister on 6 September 2024 at Surat, Gujarat."
+     }
+    ]
+   },
+   "bn": {
+    "title": "জল শক্তি মন্ত্রক JSJB:CTR ২০২৬-এর জন্য নাগরিকদের মতামত উন্মুক্ত করেছে",
+    "one_liner": "জল শক্তি মন্ত্রক ১ ডিসেম্বর ২০২৬ থেকে জল সঞ্চয় জন অংশীদারি পোর্টালে নাগরিকদের মতামত নেওয়া শুরু করেছে।",
+    "summary": "জল শক্তি মন্ত্রক ১ ডিসেম্বর ২০২৬ থেকে জল সঞ্চয় জন অংশীদারি: ক্যাচ দ্য রেন (JSJB:CTR) - ২০২৬ পোর্টালে নাগরিক মতামত সুবিধা চালু করেছে। নাগরিকরা বৃষ্টির জল সংরক্ষণ, কৃত্রিম ভূগর্ভস্থ জল পুনর্ভরণ এবং জল সংরক্ষণ কাঠামোগুলির উপর মতামত শেয়ার করতে পারবেন। এই উদ্যোগের লক্ষ্য হল স্বচ্ছতা বৃদ্ধি করা, সম্পদের কার্যকারিতা যাচাই করা এবং প্রধানমন্ত্রী কর্তৃক ৬ সেপ্টেম্বর ২০২৪-এ সুরাটে প্রথম কল্পিত জল সংরক্ষণকে একটি গণ আন্দোলনে (জন আন্দোলন) রূপ দেওয়া।",
+    "points": [
+     "১ ডিসেম্বর ২০২৬ থেকে JSJB:CTR ২০২৬ পোর্টালে নাগরিক মতামত সুবিধা চালু করা হয়েছে।",
+     "নাগরিকদের বৃষ্টির জল সংরক্ষণ এবং কৃত্রিম ভূগর্ভস্থ জল পুনর্ভরণ কাঠামোগুলির উপর ইনপুট প্রদান করার সুযোগ দেয়।",
+     "জল সংরক্ষণে স্বচ্ছতা, ডেটার বিশ্বাসযোগ্যতা এবং সম্প্রদায়ের মালিকানা বৃদ্ধি করা লক্ষ্য।",
+     "JSJB উদ্যোগটি মূলত ৬ সেপ্টেম্বর ২০২৪ তারিখে গুজরাটের সুরাটে চালু করা হয়েছিল।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "JSJB:CTR ২০২৬ পোর্টালে নাগরিক মতামত সুবিধা কবে চালু করা হয়েছিল?",
+      "options": [
+       "১ ডিসেম্বর ২০২৬",
+       "১৫ নভেম্বর ২০২৬",
+       "১ জানুয়ারি ২০২৭",
+       "৬ সেপ্টেম্বর ২০২৬"
+      ],
+      "explanation": "জল শক্তি মন্ত্রক ১ ডিসেম্বর ২০২৬ থেকে কার্যকরভাবে JSJB:CTR ২০২৬ পোর্টালে নাগরিক মতামত সুবিধা উন্মুক্ত করেছে।"
+     },
+     {
+      "question": "জল সঞ্চয় জন অংশীদারি উদ্যোগটি প্রধানমন্ত্রী দ্বারা মূলত কোথায় কল্পনা করা হয়েছিল?",
+      "options": [
+       "নতুন দিল্লি",
+       "সুরাট",
+       "বারাণসী",
+       "আমেদাবাদ"
+      ],
+      "explanation": "এই উদ্যোগটি ৬ সেপ্টেম্বর ২০২৪ তারিখে গুজরাটের সুরাটে প্রধানমন্ত্রী কর্তৃক কল্পিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "जल शक्ति मंत्रालय ने जेएसजेबी:सीटीआर 2026 के लिए नागरिकों की प्रतिक्रिया खोली",
+    "one_liner": "जल शक्ति मंत्रालय ने 1 दिसंबर 2026 से जल संचय जन भागीदारी पोर्टल पर नागरिकों की प्रतिक्रिया शुरू की।",
+    "summary": "जल शक्ति मंत्रालय ने 1 दिसंबर 2026 से जल संचय जन भागीदारी: कैच द रेन (JSJB:CTR) - 2026 पोर्टल पर नागरिक प्रतिक्रिया सुविधा खोली। नागरिक वर्षा जल संचय, कृत्रिम भूजल पुनर्भरण और जल संरक्षण संरचनाओं पर प्रतिक्रिया साझा कर सकते हैं। इस पहल का उद्देश्य पारदर्शिता बढ़ाना, संपत्ति की कार्यक्षमता को सत्यापित करना और जल संरक्षण को एक जन आंदोलन के रूप में बढ़ावा देना है, जिसकी कल्पना मूल रूप से प्रधानमंत्री द्वारा 6 सितंबर 2024 को सूरत में की गई थी।",
+    "points": [
+     "1 दिसंबर 2026 से जेएसजेबी:सीटीआर 2026 पोर्टल पर नागरिक प्रतिक्रिया सुविधा खोली गई।",
+     "नागरिकों को वर्षा जल संचय और कृत्रिम भूजल पुनर्भरण संरचनाओं पर इनपुट प्रदान करने की अनुमति देता है।",
+     "जल संरक्षण में पारदर्शिता, डेटा विश्वसनीयता और सामुदायिक स्वामित्व को बढ़ाना है।",
+     "जेएसजेबी पहल मूल रूप से 6 सितंबर 2024 को सूरत, गुजरात में शुरू की गई थी।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "जेएसजेबी:सीटीआर 2026 पोर्टल पर नागरिक प्रतिक्रिया सुविधा कब खोली गई?",
+      "options": [
+       "1 दिसंबर 2026",
+       "15 नवंबर 2026",
+       "1 जनवरी 2027",
+       "6 सितंबर 2026"
+      ],
+      "explanation": "जल शक्ति मंत्रालय ने 1 दिसंबर 2026 से प्रभावी जेएसजेबी:सीटीआर 2026 पोर्टल पर नागरिक प्रतिक्रिया सुविधा खोली।"
+     },
+     {
+      "question": "जल संचय जन भागीदारी पहल की कल्पना मूल रूप से प्रधानमंत्री द्वारा कहाँ की गई थी?",
+      "options": [
+       "नई दिल्ली",
+       "सूरत",
+       "वाराणसी",
+       "अहमदाबाद"
+      ],
+      "explanation": "इस पहल की कल्पना प्रधानमंत्री द्वारा 6 सितंबर 2024 को सूरत, गुजरात में की गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "जलशक्ती मंत्रालयाने JSJB:CTR 2026 साठी नागरिकांचा अभिप्राय खुला केला",
+    "one_liner": "जलशक्ती मंत्रालयाने १ डिसेंबर 2026 पासून 'जल संचय जन भागीदारी' पोर्टलवर नागरिकांचा अभिप्राय सुरू केला.",
+    "summary": "जलशक्ती मंत्रालयाने १ डिसेंबर 2026 पासून 'जल संचय जन भागीदारी: कॅच द रेन' (JSJB:CTR) - 2026 पोर्टलवर नागरिक अभिप्राय सुविधा (Citizen Feedback facility) सुरू केली. नागरिक पाऊस पाणी साठवणूक (rainwater harvesting), कृत्रिम भूजल पुनर्भरण (artificial groundwater recharge) आणि जलसंधारण संरचनांवर अभिप्राय सामायिक करू शकतात. पारदर्शकता वाढवणे, मालमत्तेच्या कार्यक्षमतेची पडताळणी करणे आणि ६ सप्टेंबर 2024 रोजी सुरत येथे पंतप्रधानांनी कल्पिलेल्या जनआंदोलनाप्रमाणे जलसंधारणाला प्रोत्साहन देणे हा या उपक्रमाचा उद्देश आहे.",
+    "points": [
+     "१ डिसेंबर 2026 पासून JSJB:CTR 2026 पोर्टलवर नागरिक अभिप्राय सुविधा सुरू.",
+     "नागरिकांना पाऊस पाणी साठवणूक आणि कृत्रिम भूजल पुनर्भरण संरचनांवर इनपुट देण्याची परवानगी देते.",
+     "जलसंधारणात पारदर्शकता, डेटा विश्वसनीयता आणि समुदाय मालकी वाढवण्याचे उद्दिष्ट आहे.",
+     "JSJB उपक्रम मूळतः ६ सप्टेंबर 2024 रोजी सुरत, गुजरात येथे सुरू करण्यात आला होता."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "JSJB:CTR 2026 पोर्टलवर नागरिक अभिप्राय सुविधा कधी सुरू करण्यात आली?",
+      "options": [
+       "१ डिसेंबर 2026",
+       "१५ नोव्हेंबर 2026",
+       "१ जानेवारी 2027",
+       "६ सप्टेंबर 2026"
+      ],
+      "explanation": "जलशक्ती मंत्रालयाने १ डिसेंबर 2026 पासून प्रभावाने JSJB:CTR 2026 पोर्टलवर नागरिक अभिप्राय सुविधा सुरू केली."
+     },
+     {
+      "question": "'जल संचय जन भागीदारी' उपक्रमाची कल्पना पंतप्रधानांनी मूळतः कुठे मांडली होती?",
+      "options": [
+       "नवी दिल्ली",
+       "सुरत",
+       "वाराणसी",
+       "अहमदाबाद"
+      ],
+      "explanation": "या उपक्रमाची कल्पना पंतप्रधानांनी ६ सप्टेंबर 2024 रोजी सुरत, गुजरात येथे मांडली होती."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Jal Shakti",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "21b5c1777188",
+  "date": "2026-12-16",
+  "time": "2026-12-16T13:50+05:30",
+  "region": "odisha",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Bhubaneswar",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350179",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "OMCs Launch Affordable 10 kg Composite LPG Cylinders for Domestic Consumers",
+    "one_liner": "Public Sector OMCs have introduced a new security deposit model for 10 kg composite LPG cylinders offering nearly 35 percent savings.",
+    "summary": "Public Sector OMCs including IOCL, HPCL, and BPCL launched a new Security Deposit-based model for 10 kg lightweight composite LPG cylinders for domestic consumers at Market Determined Price. Consumers pay a one-time refundable security deposit of Rs. 3,000 per cylinder. In Delhi, the refill price is Rs. 1,096.50, delivering savings of Rs. 583.50 per refill compared to the Rs. 1,680.00 Free Trade LPG variant. These cylinders offer translucent bodies, lightweight design, and corrosion resistance.",
+    "points": [
+     "Launched by public sector OMCs: IOCL, HPCL, and BPCL.",
+     "One-time refundable security deposit is Rs. 3,000 per cylinder.",
+     "Refill price in Delhi under domestic MDP is Rs. 1,096.50, saving around 35 percent compared to FTL.",
+     "Enrollment requires mandatory Aadhaar seeding and biometric-based e-KYC."
+    ],
+    "static_gk": "Indian Oil Corporation Limited (IOCL) headquarters is located in New Delhi.",
+    "mcqs": [
+     {
+      "question": "What is the one-time refundable security deposit for the new 10 kg composite LPG cylinder connection?",
+      "options": [
+       "Rs. 1,096.50",
+       "Rs. 1,680.00",
+       "Rs. 3,000",
+       "Rs. 5,000"
+      ],
+      "explanation": "Domestic consumers can enroll for a 10 kg composite LPG connection by paying a one-time refundable security deposit of Rs. 3,000 per cylinder."
+     },
+     {
+      "question": "What is the Delhi benchmark refill price for the 10 kg composite LPG cylinder under the new domestic MDP model?",
+      "options": [
+       "Rs. 1,096.50",
+       "Rs. 1,680.00",
+       "Rs. 3,000.00",
+       "Rs. 583.50"
+      ],
+      "explanation": "In Delhi, the refill price under the new domestic MDP arrangement is Rs. 1,096.50."
+     }
+    ]
+   },
+   "bn": {
+    "title": "OMC-গুলি পারিবারিক গ্রাহকদের জন্য সাশ্রয়ী ১০ কেজি কম্পোজিট এলপিজি সিলিন্ডার চালু করেছে",
+    "one_liner": "রাষ্ট্রায়ত্ত ওএমসি (OMC) গুলি ১০ কেজি কম্পোজিট এলপিজি (LPG) সিলিন্ডারের জন্য একটি নতুন সিকিউরিটি ডিপোজিট মডেল চালু করেছে যা প্রায় ৩৫ শতাংশ সাশ্রয় প্রদান করে।",
+    "summary": "ইন্ডিয়ান ওয়েল কর্পোরেশন লিমিটেড (IOCL), হিন্দুস্তান পেট্রোলিয়াম কর্পোরেশন লিমিটেড (HPCL) এবং ভারত পেট্রোলিয়াম কর্পোরেশন লিমিটেড (BPCL) সহ রাষ্ট্রায়ত্ত ওএমসি (OMC)-গুলি বাজার নির্ধারিত মূল্যে (Market Determined Price) পারিবারিক গ্রাহকদের জন্য ১০ কেজি ওজনের হালকা কম্পোজিট এলপিজি (LPG) সিলিন্ডারের একটি নতুন সিকিউরিটি ডিপোজিট-ভিত্তিক মডেল চালু করেছে। গ্রাহকরা প্রতি সিলিন্ডারে ৩,০০০ টাকার এককালীন ফেরতযোগ্য সিকিউরিটি ডিপোজিট প্রদান করবেন। দিল্লিতে, রিফিল মূল্য হলো ১,০৯৬.৫০ টাকা, যা ১,৬৮০.০০ টাকার ফ্রি ট্রেড এলপিজি (FTL) ভ্যারিয়েন্টের তুলনায় প্রতি রিফিলে ৫৮৩.৫০ টাকা সাশ্রয় এনে দেয়। এই সিলিন্ডারগুলি স্বচ্ছ বডি, হালকা ডিজাইন এবং ক্ষয়-প্রতিরোধী সুবিধা প্রদান করে।",
+    "points": [
+     "রাষ্ট্রায়ত্ত ওএমসি (OMC): IOCL, HPCL এবং BPCL দ্বারা চালু করা হয়েছে।",
+     "এককালীন ফেরতযোগ্য সিকিউরিটি ডিপোজিট হলো প্রতি সিলিন্ডারে ৩,০০০ টাকা।",
+     "পারিবারিক MDP-এর অধীনে দিল্লিতে রিফিল মূল্য হলো ১,০৯৬.৫০ টাকা, যা FTL-এর তুলনায় প্রায় ৩৫ শতাংশ সাশ্রয় করে।",
+     "এনরোলমেন্টের জন্য বাধ্যতামূলক আধার সিডিং এবং বায়োমেট্রিক-ভিত্তিক ই-কেওয়াইসি (e-KYC) প্রয়োজন।"
+    ],
+    "static_gk": "ইন্ডিয়ান ওয়েল কর্পোরেশন লিমিটেড (IOCL)-এর সদর দফতর নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "নতুন ১০ কেজি কম্পোজিট এলপিজি (LPG) সিলিন্ডার সংযোগের জন্য এককালীন ফেরতযোগ্য সিকিউরিটি ডিপোজিট কত?",
+      "options": [
+       "১,০৯৬.৫০ টাকা",
+       "১,৬৮০.০০ টাকা",
+       "৩,০০০ টাকা",
+       "৫,০০০ টাকা"
+      ],
+      "explanation": "পারিবারিক গ্রাহকরা প্রতি সিলিন্ডারে ৩,০০০ টাকার এককালীন ফেরতযোগ্য সিকিউরিটি ডিপোজিট জমা দিয়ে ১০ কেজি কম্পোজিট এলপিজি সংযোগের জন্য এনরোল করতে পারেন।"
+     },
+     {
+      "question": "নতুন পারিবারিক MDP মডেলের অধীনে ১০ কেজি কম্পোজিট এলপিজি সিলিন্ডারের জন্য দিল্লির বেঞ্চমার্ক রিফিল মূল্য কত?",
+      "options": [
+       "১,০৯৬.৫০ টাকা",
+       "১,৬৮০.০০ টাকা",
+       "৩,০০০.০০ টাকা",
+       "৫৮৩.৫০ টাকা"
+      ],
+      "explanation": "দিল্লিতে, নতুন পারিবারিক MDP ব্যবস্থার অধীনে রিফিল মূল্য হলো ১,০৯৬.৫০ টাকা।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "ओएमसी (OMCs) ने घरेलू उपभोक्ताओं के लिए किफायती 10 किलोग्राम के कंपोजिट एलपीजी (LPG) सिलेंडर लॉन्च किए",
+    "one_liner": "सार्वजनिक क्षेत्र की ओएमसी (OMCs) ने 10 किलोग्राम के कंपोजिट एलपीजी (LPG) सिलेंडरों के लिए एक नया सुरक्षा जमा मॉडल पेश किया है जो लगभग 35 प्रतिशत की बचत प्रदान करता है।",
+    "summary": "आईओसीएल (IOCL), एचपीसीएल (HPCL) और बीपीसीएल (BPCL) सहित सार्वजनिक क्षेत्र की ओएमसी (OMCs) ने बाजार निर्धारित मूल्य पर घरेलू उपभोक्ताओं के लिए 10 किलोग्राम के हल्के कंपोजिट एलपीजी (LPG) सिलेंडरों के लिए एक नया सुरक्षा जमा-आधारित मॉडल लॉन्च किया। उपभोक्ता प्रति सिलेंडर 3,000 रुपये का एक बार वापस मिलने वाला सुरक्षा जमा भुगतान करते हैं। दिल्ली में, रिफिल की कीमत 1,096.50 रुपये है, जो 1,680.00 रुपये के फ्री ट्रेड एलपीजी (FTL) वेरिएंट की तुलना में प्रति रिफिल 583.50 रुपये की बचत देती है। ये सिलेंडर पारदर्शी बॉडी, हल्के डिजाइन और जंग-रोधी क्षमता प्रदान करते हैं।",
+    "points": [
+     "सार्वजनिक क्षेत्र की ओएमसी (OMCs): आईओसीएल (IOCL), एचपीसीएल (HPCL) और बीपीसीएल (BPCL) द्वारा लॉन्च किया गया।",
+     "प्रति सिलेंडर एक बार रिफंड होने वाला सुरक्षा जमा 3,000 रुपये है।",
+     "घरेलू एमडीपी (MDP) के तहत दिल्ली में रिफिल की कीमत 1,096.50 रुपये है, जो एफटीएल (FTL) की तुलना में लगभग 35 प्रतिशत की बचत करती है।",
+     "पंजीकरण के लिए अनिवार्य आधार सीडिंग और बायोमेट्रिक-आधारित ई-केवाईसी (e-KYC) की आवश्यकता होती है।"
+    ],
+    "static_gk": "इंडियन ऑयल कॉर्पोरेशन लिमिटेड (IOCL) का मुख्यालय नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "नए 10 किलोग्राम कंपोजिट एलपीजी (LPG) सिलेंडर कनेक्शन के लिए एक बार रिफंड होने वाला सुरक्षा जमा कितना है?",
+      "options": [
+       "1,096.50 रुपये",
+       "1,680.00 रुपये",
+       "3,000 रुपये",
+       "5,000 रुपये"
+      ],
+      "explanation": "घरेलू उपभोक्ता प्रति सिलेंडर 3,000 रुपये का एक बार रिफंड होने वाला सुरक्षा जमा भुगतान करके 10 किलोग्राम कंपोजिट एलपीजी (LPG) कनेक्शन के लिए पंजीकरण कर सकते हैं।"
+     },
+     {
+      "question": "नए घरेलू एमडीपी (MDP) मॉडल के तहत 10 किलोग्राम कंपोजिट एलपीजी (LPG) सिलेंडर के लिए दिल्ली की बेंचमार्क रिफिल कीमत क्या है?",
+      "options": [
+       "1,096.50 रुपये",
+       "1,680.00 रुपये",
+       "3,000.00 रुपये",
+       "583.50 रुपये"
+      ],
+      "explanation": "दिल्ली में, नई घरेलू एमडीपी (MDP) व्यवस्था के तहत रिफिल की कीमत 1,096.50 रुपये है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "ऑइल मार्केटिंग कंपन्यांनी (OMCs) घरगुती ग्राहकांसाठी परवडणारे १० किलोचे कंपोझिट एलपीजी (LPG) सिलिंडर लाँच केले",
+    "one_liner": "सार्वजनिक क्षेत्रातील ऑइल मार्केटिंग कंपन्यांनी (OMCs) १० किलोच्या कंपोझिट एलपीजी (LPG) सिलिंडरसाठी नवीन सुरक्षा अनामत (Security Deposit) मॉडेल सुरू केले आहे, ज्यामध्ये सुमारे ३५ टक्के बचत होते.",
+    "summary": "इंडियन ऑइल कॉर्पोरेशन लिमिटेड (IOCL), हिंदुस्थान पेट्रोलियम कॉर्पोरेशन लिमिटेड (HPCL) आणि भारत पेट्रोलियम कॉर्पोरेशन लिमिटेड (BPCL) यांसारख्या सार्वजनिक क्षेत्रातील ऑइल मार्केटिंग कंपन्यांनी (OMCs) बाजारपेठ निश्चित किंमतीवर घरगुती ग्राहकांसाठी १० किलो वजनाच्या हलक्या कंपोझिट एलपीजी (LPG) सिलिंडरसाठी नवीन सुरक्षा अनामत (Security Deposit) आधारित मॉडेल लाँच केले. ग्राहक प्रति सिलिंडर ३,००० रुपये इतकी एकदाच परत मिळणारी सुरक्षा अनामत रक्कम भरतात. दिल्लीमध्ये, रिफिलची किंमत १,०९६.५० रुपये आहे, जी १,६८०.०० रुपयांच्या फ्री ट्रेड एलपीजी (FTL) प्रकाराच्या तुलनेत प्रति रिफिल ५८३.५० रुपयांची बचत करते. हे सिलिंडर पारदर्शक शरीर, हलके डिझाइन आणि गंज-प्रतिरोधकता देतात.",
+    "points": [
+     "सार्वजनिक क्षेत्रातील ऑइल मार्केटिंग कंपन्यांद्वारे (OMCs) लाँच केले: IOCL, HPCL आणि BPCL.",
+     "प्रति सिलिंडर एकदाच परत मिळणारी सुरक्षा अनामत (Security Deposit) ३,००० रुपये आहे.",
+     "घरगुती एमडीपी (MDP) अंतर्गत दिल्लीतील रिफिलची किंमत १,०९६.५० रुपये आहे, जी एफटीएल (FTL) च्या तुलनेत सुमारे ३५ टक्के बचत करते.",
+     "नोंदणीसाठी अनिवार्य आधार सीडिंग आणि बायोमेट्रिक-आधारित ई-केवायसी (e-KYC) आवश्यक आहे."
+    ],
+    "static_gk": "इंडियन ऑइल कॉर्पोरेशन लिमिटेडचे (IOCL) मुख्यालय नवी दिल्ली येथे आहे.",
+    "mcqs": [
+     {
+      "question": "नवीन १० किलोच्या कंपोझिट एलपीजी (LPG) सिलिंडर कनेक्शनसाठी एकदाच परत मिळणारी सुरक्षा अनामत (Security Deposit) किती आहे?",
+      "options": [
+       "१,०९६.५० रुपये",
+       "१,६८०.०० रुपये",
+       "३,००० रुपये",
+       "५,००० रुपये"
+      ],
+      "explanation": "घरगुती ग्राहक प्रति सिलिंडर ३,००० रुपये एकदाच परत मिळणारी सुरक्षा अनामत रक्कम भरून १० किलोच्या कंपोझिट एलपीजी (LPG) कनेक्शनसाठी नोंदणी करू शकतात."
+     },
+     {
+      "question": "नवीन घरगुती एमडीपी (MDP) मॉडेल अंतर्गत १० किलोच्या कंपोझिट एलपीजी (LPG) सिलिंडरसाठी दिल्लीतील बेंचमार्क रिफिल किंमत काय आहे?",
+      "options": [
+       "१,०९६.५० रुपये",
+       "१,६८०.०० रुपये",
+       "३,०००.०० रुपये",
+       "५८३.५० रुपये"
+      ],
+      "explanation": "दिल्लीमध्ये, नवीन घरगुती एमडीपी (MDP) व्यवस्थे अंतर्गत रिफिलची किंमत १,०९६.५० रुपये आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Oil Corporation Limited",
+    "short": "IOCL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Hindustan Petroleum Corporation Limited",
+    "short": "HPCL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Bharat Petroleum Corporation Limited",
+    "short": "BPCL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Petroleum and Natural Gas",
+    "short": "MoPNG",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Oil Corporation: New Delhi",
+    "bn": "ইন্ডিয়ান অয়েল কর্পোরেশন-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड का मुख्यालय: नई दिल्ली",
+    "mr": "इंडियन ऑइल कॉर्पोरेशन चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Oil Corporation was established in 1959",
+    "bn": "ইন্ডিয়ান অয়েল কর্পোরেশন প্রতিষ্ঠিত হয় 1959 সালে",
+    "hi": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड की स्थापना: 1959",
+    "mr": "इंडियन ऑइल कॉर्पोरेशन ची स्थापना: 1959"
+   },
+   {
+    "en": "Headquarters of Hindustan Petroleum: Mumbai",
+    "bn": "হিন্দুস্তান পেট্রোলিয়াম-এর সদর দপ্তর: মুম্বই",
+    "hi": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड का मुख्यालय: मुम्बई",
+    "mr": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Hindustan Petroleum was established in 1974",
+    "bn": "হিন্দুস্তান পেট্রোলিয়াম প্রতিষ্ঠিত হয় 1974 সালে",
+    "hi": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड की स्थापना: 1974",
+    "mr": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड ची स्थापना: 1974"
+   },
+   {
+    "en": "Headquarters of Bharat Petroleum: Mumbai",
+    "hi": "भारत पेट्रोलियम कॉर्पोरेशन लिमिटेड का मुख्यालय: मुम्बई",
+    "mr": "भारत पेट्रोलियम चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Bharat Petroleum was established in 1903",
+    "hi": "भारत पेट्रोलियम कॉर्पोरेशन लिमिटेड की स्थापना: 1903",
+    "mr": "भारत पेट्रोलियम ची स्थापना: 1903"
+   }
+  ]
+ },
+ {
+  "id": "87912c70baa0",
+  "date": "2026-12-16",
+  "time": "2026-12-16T13:50+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350183",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "NCVET and CICan Sign Letter of Intent for Vocational Education Cooperation",
+    "one_liner": "NCVET and Colleges and Institutes Canada signed a Letter of Intent to enhance cooperation in technical and vocational education.",
+    "summary": "The National Council for Vocational Education and Training (NCVET) under the Ministry of Skill Development and Entrepreneurship signed a Letter of Intent with Colleges and Institutes Canada (CICan). The agreement establishes a framework for strategic collaboration in technical and vocational education and training (TVET), focusing on institutional partnerships, applied research, innovation, and industry-responsive workforce development in priority sectors like Aviation, Critical Minerals, Energy, Agri-Tech, and AI.",
+    "points": [
+     "Signed on 3rd December 2026 via a virtual ceremony.",
+     "Signed by Smt. Debashree Mukherjee (Chairperson, NCVET) and Ms. Pari Johnston (President and CEO, CICan).",
+     "Aims to strengthen institutional capacity, applied research, and skills recognition.",
+     "Initial priority sectors include Aviation, Critical Minerals and Mining, Energy, Agricultural Technology, and Artificial Intelligence."
+    ],
+    "static_gk": "The National Council for Vocational Education and Training (NCVET) regulates vocational education and training in India.",
+    "mcqs": [
+     {
+      "question": "Which Indian organization signed a Letter of Intent with Colleges and Institutes Canada (CICan)?",
+      "options": [
+       "AICTE",
+       "NCVET",
+       "UGC",
+       "NCERT"
+      ],
+      "explanation": "The National Council for Vocational Education and Training (NCVET) signed the Letter of Intent with CICan."
+     },
+     {
+      "question": "When was the Letter of Intent between NCVET and CICan signed?",
+      "options": [
+       "16 December 2026",
+       "3 December 2026",
+       "15 November 2026",
+       "10 January 2026"
+      ],
+      "explanation": "The LoI was signed during a virtual ceremony on 3rd December 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বৃত্তিমূলক শিক্ষায় সহযোগিতার জন্য NCVET এবং CICan সম্মতিপত্র স্বাক্ষর করেছে",
+    "one_liner": "কারিগরি ও বৃত্তিমূলক শিক্ষায় সহযোগিতা বৃদ্ধির জন্য NCVET এবং কলেজেস অ্যান্ড ইনস্টিটিউটস কানাডা (CICan) একটি সম্মতিপত্র (Letter of Intent) স্বাক্ষর করেছে।",
+    "summary": "দক্ষতা উন্নয়ন ও উদ্যোক্তা মন্ত্রক (MSDE)-এর অধীনে ন্যাশনাল কাউন্সিল ফর ভোকেশনাল এডুকেশন অ্যান্ড ট্রেনিং (NCVET) কলেজেস অ্যান্ড ইনস্টিটিউটস কানাডা (CICan)-র সাথে একটি সম্মতিপত্র (Letter of Intent) স্বাক্ষর করেছে। এই চুক্তিটি কারিগরি ও বৃত্তিমূলক শিক্ষা ও প্রশিক্ষণ (TVET)-এ কৌশলগত সহযোগিতার জন্য একটি কাঠামো তৈরি করে, যা এভিয়েশন, ক্রিটিক্যাল মিনারেলস, শক্তি, কৃষি-প্রযুক্তি এবং এআই (AI)-এর মতো অগ্রাধিকারভিত্তিক ক্ষেত্রগুলিতে প্রাতিষ্ঠানিক অংশীদারিত্ব, ফলিত গবেষণা, উদ্ভাবন এবং শিল্প-সংবেদনশীল কর্মীবাহিনী উন্নয়নের ওপর জোর দেয়।",
+    "points": [
+     "একটি ভার্চুয়াল অনুষ্ঠানের মাধ্যমে ৩রা ডিসেম্বর ২০২৬ তারিখে স্বাক্ষরিত হয়েছে।",
+     "শ্রীমতী দেবাশ্রী মুখার্জি (চেয়ারপারসন, NCVET) এবং মিস পারি জনস্টন (প্রেসিডেন্ট ও সিইও, CICan) দ্বারা স্বাক্ষরিত হয়েছে।",
+     "এর লক্ষ্য হলো প্রাতিষ্ঠানিক সক্ষমতা, ফলিত গবেষণা এবং দক্ষতার স্বীকৃতি জোরদার করা।",
+     "প্রাথমিক অগ্রাধিকারভিত্তিক ক্ষেত্রগুলির মধ্যে রয়েছে এভিয়েশন, ক্রিটিক্যাল মিনারেলস ও মাইনিং, শক্তি, কৃষি প্রযুক্তি এবং কৃত্রিম বুদ্ধিমত্তা (AI)।"
+    ],
+    "static_gk": "ন্যাশনাল কাউন্সিল ফর ভোকেশনাল এডুকেশন অ্যান্ড ট্রেনিং (NCVET) ভারতে বৃত্তিমূলক শিক্ষা ও প্রশিক্ষণ নিয়ন্ত্রণ করে।",
+    "mcqs": [
+     {
+      "question": "কোন ভারতীয় সংস্থা কলেজেস অ্যান্ড ইনস্টিটিউটস কানাডা (CICan)-র সাথে একটি সম্মতিপত্র স্বাক্ষর করেছে?",
+      "options": [
+       "AICTE",
+       "NCVET",
+       "UGC",
+       "NCERT"
+      ],
+      "explanation": "ন্যাশনাল কাউন্সিল ফর ভোকেশনাল এডুকেশন অ্যান্ড ট্রেনিং (NCVET) CICan-এর সাথে সম্মতিপত্রটি স্বাক্ষর করেছে।"
+     },
+     {
+      "question": "NCVET এবং CICan-এর মধ্যে সম্মতিপত্রটি কবে স্বাক্ষরিত হয়েছিল?",
+      "options": [
+       "১৬ ডিসেম্বর ২০২৬",
+       "৩ ডিসেম্বর ২০২৬",
+       "১৫ নভেম্বর ২০২৬",
+       "১০ জানুয়ারি ২০২৬"
+      ],
+      "explanation": "একটি ভার্চুয়াল অনুষ্ঠানের মাধ্যমে ৩রা ডিসেম্বর ২০২৬ তারিখে LoI-টি স্বাক্ষরিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "एनसीवीईटी (NCVET) और सीआईकैन (CICan) ने व्यावसायिक शिक्षा सहयोग के लिए आशय पत्र पर हस्ताक्षर किए",
+    "one_liner": "एनसीवीईटी (NCVET) और कॉलेजेस एंड इंस्टिट्यूट्स कनाडा ने तकनीकी और व्यावसायिक शिक्षा में सहयोग बढ़ाने के लिए एक आशय पत्र पर हस्ताक्षर किए।",
+    "summary": "कौशल विकास और उद्यमिता मंत्रालय के तहत राष्ट्रीय व्यावसायिक शिक्षा और प्रशिक्षण परिषद (NCVET) ने कॉलेजेस एंड इंस्टिट्यूट्स कनाडा (CICan) के साथ एक आशय पत्र पर हस्ताक्षर किए। यह समझौता विमानन, महत्वपूर्ण खनिजों, ऊर्जा, एग्री-टेक और एआई (AI) जैसे प्राथमिकता वाले क्षेत्रों में संस्थागत साझेदारी, अनुप्रयुक्त अनुसंधान, नवाचार और उद्योग-उत्तरदायी कार्यबल विकास पर ध्यान केंद्रित करते हुए तकनीकी और व्यावसायिक शिक्षा और प्रशिक्षण (TVET) में रणनीतिक सहयोग के लिए एक रूपरेखा स्थापित करता है।",
+    "points": [
+     "एक आभासी समारोह के माध्यम से 3 दिसंबर 2026 को हस्ताक्षर किए गए।",
+     "श्रीमती देबाश्री मुखर्जी (अध्यक्ष, NCVET) और सुश्री पेरी जॉनसन (अध्यक्ष और सीईओ, CICan) द्वारा हस्ताक्षर किए गए।",
+     "संस्थागत क्षमता, अनुप्रयुक्त अनुसंधान और कौशल मान्यता को मजबूत करने का लक्ष्य है।",
+     "शुरुआती प्राथमिकता वाले क्षेत्रों में विमानन, महत्वपूर्ण खनिज और खनन, ऊर्जा, कृषि प्रौद्योगिकी और कृत्रिम बुद्धिमत्ता शामिल हैं।"
+    ],
+    "static_gk": "राष्ट्रीय व्यावसायिक शिक्षा और प्रशिक्षण परिषद (NCVET) भारत में व्यावसायिक शिक्षा और प्रशिक्षण को विनियमित करती है।",
+    "mcqs": [
+     {
+      "question": "किस भारतीय संगठन ने कॉलेजेस एंड इंस्टिट्यूट्स कनाडा (CICan) के साथ आशय पत्र पर हस्ताक्षर किए?",
+      "options": [
+       "एआईसीटीई (AICTE)",
+       "एनसीवीईटी (NCVET)",
+       "यूजीसी (UGC)",
+       "एनसीईआरटी (NCERT)"
+      ],
+      "explanation": "राष्ट्रीय व्यावसायिक शिक्षा और प्रशिक्षण परिषद (NCVET) ने CICan के साथ आशय पत्र पर हस्ताक्षर किए।"
+     },
+     {
+      "question": "एनसीवीईटी (NCVET) और सीआईकैन (CICan) के बीच आशय पत्र पर कब हस्ताक्षर किए गए थे?",
+      "options": [
+       "16 दिसंबर 2026",
+       "3 दिसंबर 2026",
+       "15 नवंबर 2026",
+       "10 जनवरी 2026"
+      ],
+      "explanation": "आशय पत्र पर 3 दिसंबर 2026 को एक वर्चुअल समारोह के दौरान हस्ताक्षर किए गए थे।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एनसीव्हेटने (NCVET) आणि सीकॅनने (CICan) व्यावसायिक शिक्षण सहकार्यासाठी आशय पत्र स्वाक्षरी केले",
+    "one_liner": "एनसीव्हेटने (NCVET) आणि कॉलेजेस अँड इन्स्टिट्यूट कॅनडाने (CICan) तांत्रिक आणि व्यावसायिक शिक्षणातील सहकार्य वाढवण्यासाठी आशय पत्रावर (Letter of Intent) स्वाक्षरी केली.",
+    "summary": "कौशल्य विकास आणि उद्योजकता मंत्रालयांतर्गत नॅशनल कौन्सिल फॉर व्होकेशनल एज्युकेशन अँड ट्रेनिंगने (NCVET - नॅशनल कौन्सिल फॉर व्होकेशनल एज्युकेशन अँड ट्रेनिंग) कॉलेजेस अँड इन्स्टिट्यूट्स कॅनडासोबत (CICan - कॉलेजेस अँड इन्स्टिट्यूट्स कॅनडा) एका आशय पत्रावर (Letter of Intent) स्वाक्षरी केली. हा करार तांत्रिक आणि व्यावसायिक शिक्षण आणि प्रशिक्षण (TVET) मधील धोरणात्मक सहकार्यासाठी एक चौकट स्थापित करतो, ज्यामध्ये विमानचालन (Aviation), महत्त्वपूर्ण खनिजे (Critical Minerals), ऊर्जा, कृषी-तंत्रज्ञान आणि कृत्रिम बुद्धिमत्ता (AI) यांसारख्या प्राधान्य क्षेत्रांमध्ये संस्थात्मक भागीदारी, उपयोजित संशोधन, नवोपक्रम आणि उद्योग-प्रतिसादात्मक कार्यबल विकासावर लक्ष केंद्रित केले आहे.",
+    "points": [
+     "३ डिसेंबर २०२६ रोजी आभासी समारंभाद्वारे स्वाक्षरी केली.",
+     "श्रीमती देबाश्री मुखर्जी (अध्यक्ष, NCVET) आणि सुश्री परी जॉन्स्टन (अध्यक्ष आणि सीईओ, CICan) यांच्या Sharp स्वाक्षरी.",
+     "संस्थात्मक क्षमता, उपयोजित संशोधन आणि कौशल्य मान्यता बळकट करणे हा उद्देश आहे.",
+     "प्रारंभिक प्राधान्य क्षेत्रांमध्ये विमानचालन (Aviation), महत्त्वपूर्ण खनिजे आणि खाणकाम, ऊर्जा, कृषी तंत्रज्ञान आणि कृत्रिम बुद्धिमत्ता यांचा समावेश आहे."
+    ],
+    "static_gk": "नॅशनल कौन्सिल फॉर व्होकेशनल एज्युकेशन अँड ट्रेनिंग (NCVET) भारतातील व्यावसायिक शिक्षण आणि प्रशिक्षणाचे नियमन करते.",
+    "mcqs": [
+     {
+      "question": "कोणत्या भारतीय संस्थेने कॉलेजेस अँड इन्स्टिट्यूट्स कॅनडासोबत (CICan) आशय पत्रावर (Letter of Intent) स्वाक्षरी केली?",
+      "options": [
+       "AICTE",
+       "NCVET",
+       "UGC",
+       "NCERT"
+      ],
+      "explanation": "नॅशनल कौन्सिल फॉर व्होकेशनल एज्युकेशन अँड ट्रेनिंगने (NCVET) CICan सोबत आशय पत्रावर स्वाक्षरी केली."
+     },
+     {
+      "question": "NCVET आणि CICan मधील आशय पत्र (Letter of Intent) कधी स्वाक्षरीत करण्यात आले?",
+      "options": [
+       "१६ डिसेंबर २०२६",
+       "३ डिसेंबर २०२६",
+       "१५ नोव्हेंबर २०२६",
+       "१० जानेवारी २०२६"
+      ],
+      "explanation": "३ डिसेंबर २०२६ रोजी एका आभासी समारंभादरम्यान एलओआय (LoI) स्वाक्षरीत करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Council for Vocational Education and Training",
+    "short": "NCVET",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Colleges and Institutes Canada",
+    "short": "CICan",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "Ministry of Skill Development and Entrepreneurship",
+    "short": "MSDE",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Colleges and Institutes Canada: Ottawa"
+   },
+   {
+    "en": "Colleges and Institutes Canada was established in 1972"
+   }
+  ]
+ },
+ {
+  "id": "2906a9b4cd8f",
+  "date": "2026-12-16",
+  "time": "2026-12-16T13:50+05:30",
+  "region": "uttar_pradesh",
+  "category": "polity",
+  "tags": [
+   "State PSC",
+   "Police Bharti",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350245",
+  "answers": [
+   2,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Uttar Pradesh Distributes Appointment Letters to 41,424 Home Guards",
+    "one_liner": "Raksha Mantri Shri Rajnath Singh and UP CM Yogi Adityanath distributed appointment letters to 41,424 newly-selected Home Guard candidates in Lucknow.",
+    "summary": "Raksha Mantri Shri Rajnath Singh and Uttar Pradesh Chief Minister Shri Yogi Adityanath distributed appointment letters to 41,424 newly-selected Home Guard candidates in Lucknow on December 16, 2026. The Raksha Mantri lauded the role of Home Guards in maintaining internal security, disaster management, and assisting police. He noted the measures taken to strengthen the force, including a transparent recruitment process, increased duty allowances, digitalized processes, and a 20 percent reservation for women.",
+    "points": [
+     "Event held in Lucknow on December 16, 2026.",
+     "41,424 appointment letters distributed to newly-selected Home Guard candidates.",
+     "Led by Raksha Mantri Shri Rajnath Singh and UP Chief Minister Shri Yogi Adityanath.",
+     "Includes a 20 percent reservation for women in the force."
+    ],
+    "static_gk": "Lucknow is the capital of Uttar Pradesh and is situated on the banks of the Gomti River.",
+    "mcqs": [
+     {
+      "question": "How many newly-selected Home Guard candidates received appointment letters in Lucknow?",
+      "options": [
+       "25,120",
+       "35,500",
+       "41,424",
+       "50,000"
+      ],
+      "explanation": "Appointment letters were distributed to 41,424 newly-selected Home Guard candidates in Lucknow."
+     },
+     {
+      "question": "What percentage of reservation is provided for women in the Uttar Pradesh Home Guard force as mentioned in the event?",
+      "options": [
+       "10 percent",
+       "15 percent",
+       "20 percent",
+       "33 percent"
+      ],
+      "explanation": "The event highlighted the provision of 20 per cent reservation for women in the force."
+     }
+    ]
+   },
+   "bn": {
+    "title": "উত্তরপ্রদেশ ৪১,৪২৪ জন হোম গার্ডকে নিয়োগপত্র প্রদান করেছে",
+    "one_liner": "প্রতিরক্ষা মন্ত্রী শ্রী রাজনাথ সিং এবং উত্তরপ্রদেশের মুখ্যমন্ত্রী যোগী আদিত্যনাথ লখনউতে ৪১,৪২৪ জন নতুন নির্বাচিত হোম গার্ড প্রার্থীকে নিয়োগপত্র বিতরণ করেছেন।",
+    "summary": "প্রতিরক্ষা মন্ত্রী শ্রী রাজনাথ সিং এবং উত্তরপ্রদেশের মুখ্যমন্ত্রী শ্রী যোগী আদিত্যনাথ ১৬ ডিসেম্বর ২০২৬ তারিখে লখনউতে ৪১,৪২৪ জন নতুন নির্বাচিত হোম গার্ড প্রার্থীকে নিয়োগপত্র বিতরণ করেছেন। অভ্যন্তরীণ নিরাপত্তা রক্ষা, দুর্যোগ ব্যবস্থাপনা এবং পুলিশকে সহায়তায় হোম গার্ডদের ভূমিকার প্রশংসা করেন প্রতিরক্ষা মন্ত্রী। তিনি বাহিনীকে শক্তিশালী করার জন্য গৃহীত পদক্ষেপের কথা উল্লেখ করেন, যার মধ্যে একটি স্বচ্ছ নিয়োগ প্রক্রিয়া, বর্ধিত ডিউটি ভাতা, ডিজিটালাইজড প্রক্রিয়া এবং মহিলাদের জন্য ২০ শতাংশ সংরক্ষণ অন্তর্ভুক্ত রয়েছে।",
+    "points": [
+     "১৬ ডিসেম্বর ২০২৬ তারিখে লখনউতে অনুষ্ঠানটি অনুষ্ঠিত হয়।",
+     "নতুন নির্বাচিত হোম গার্ড প্রার্থীদের ৪১,৪২৪টি নিয়োগপত্র বিতরণ করা হয়েছে।",
+     "প্রতিরক্ষা মন্ত্রী শ্রী রাজনাথ সিং এবং উত্তরপ্রদেশের মুখ্যমন্ত্রী শ্রী যোগী আদিত্যনাথের নেতৃত্বে অনুষ্ঠিত হয়।",
+     "বাহিনীতে মহিলাদের জন্য ২০ শতাংশ সংরক্ষণ অন্তর্ভুক্ত রয়েছে।"
+    ],
+    "static_gk": "লখনউ উত্তরপ্রদেশের রাজধানী এবং এটি গোমতী নদীর তীরে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "লখনউতে কতজন নতুন নির্বাচিত হোম গার্ড প্রার্থী নিয়োগপত্র পেয়েছেন?",
+      "options": [
+       "২৫,১২০",
+       "৩৫,৫০০",
+       "৪১,৪২৪",
+       "৫০,০০০"
+      ],
+      "explanation": "লখনউতে ৪১,৪২৪ জন নতুন নির্বাচিত হোম গার্ড প্রার্থীকে নিয়োগপত্র বিতরণ করা হয়েছিল।"
+     },
+     {
+      "question": "অনুষ্ঠানে উল্লিখিত হিসাবে উত্তরপ্রদেশ হোম গার্ড বাহিনীতে মহিলাদের জন্য কত শতাংশ সংরক্ষণের ব্যবস্থা রয়েছে?",
+      "options": [
+       "১০ শতাংশ",
+       "১৫ শতাংশ",
+       "২০ শতাংশ",
+       "৩৩ শতাংশ"
+      ],
+      "explanation": "অনুষ্ঠানে বাহিনীতে মহিলাদের জন্য ২০ শতাংশ সংরক্ষণের বিধানের ওপর জোর দেওয়া হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "उत्तर प्रदेश ने 41,424 होम गार्ड्स को नियुक्ति पत्र वितरित किए",
+    "one_liner": "रक्षा मंत्री श्री राजनाथ सिंह और यूपी (UP) के सीएम योगी आदित्यनाथ ने लखनऊ में 41,424 नवनिर्वाचित होम गार्ड उम्मीदवारों को नियुक्ति पत्र वितरित किए।",
+    "summary": "रक्षा मंत्री श्री राजनाथ सिंह और उत्तर प्रदेश के मुख्यमंत्री श्री योगी आदित्यनाथ ने 16 दिसंबर 2026 को लखनऊ में 41,424 नवनिर्वाचित होम गार्ड उम्मीदवारों को नियुक्ति पत्र वितरित किए। रक्षा मंत्री ने आंतरिक सुरक्षा, आपदा प्रबंधन बनाए रखने और पुलिस की सहायता करने में होम गार्डों की भूमिका की सराहना की। उन्होंने बल को मजबूत करने के लिए उठाए गए कदमों का उल्लेख किया, जिसमें एक पारदर्शी भर्ती प्रक्रिया, बढ़ा हुआ ड्यूटी भत्ता, डिजिटलीकृत प्रक्रियाएं और महिलाओं के लिए 20 प्रतिशत आरक्षण शामिल है।",
+    "points": [
+     "16 दिसंबर 2026 को लखनऊ में आयोजित कार्यक्रम।",
+     "नवनिर्वाचित होम गार्ड उम्मीदवारों को 41,424 नियुक्ति पत्र वितरित किए गए।",
+     "रक्षा मंत्री श्री राजनाथ सिंह और यूपी (UP) के मुख्यमंत्री श्री योगी आदित्यनाथ के नेतृत्व में।",
+     "बल में महिलाओं के लिए 20 प्रतिशत आरक्षण शामिल है।"
+    ],
+    "static_gk": "लखनऊ उत्तर प्रदेश की राजधानी है और गोमती नदी के तट पर स्थित है।",
+    "mcqs": [
+     {
+      "question": "लखनऊ में कितने नवनिर्वाचित होम गार्ड उम्मीदवारों को नियुक्ति पत्र मिले?",
+      "options": [
+       "25,120",
+       "35,500",
+       "41,424",
+       "50,000"
+      ],
+      "explanation": "लखनऊ में 41,424 नवनिर्वाचित होम गार्ड उम्मीदवारों को नियुक्ति पत्र वितरित किए गए।"
+     },
+     {
+      "question": "कार्यक्रम में बताए गए अनुसार उत्तर प्रदेश होम गार्ड बल में महिलाओं के लिए कितने प्रतिशत आरक्षण का प्रावधान है?",
+      "options": [
+       "10 प्रतिशत",
+       "15 प्रतिशत",
+       "20 प्रतिशत",
+       "33 प्रतिशत"
+      ],
+      "explanation": "कार्यक्रम में बल में महिलाओं के लिए 20 प्रतिशत आरक्षण के प्रावधान पर प्रकाश डाला गया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "उत्तर प्रदेशने ४१,४२४ होमगार्ड्सना नियुक्ती पत्रे वाटप केली",
+    "one_liner": "रक्षामंत्री श्री राजनाथ सिंह आणि उत्तर प्रदेशचे मुख्यमंत्री योगी आदित्यनाथ यांनी लखनौमध्ये ४१,४२४ नवीन निवडलेल्या होमगार्ड उमेदवारांना नियुक्ती पत्रे वाटप केली.",
+    "summary": "रक्षामंत्री श्री राजनाथ सिंह आणि उत्तर प्रदेशचे मुख्यमंत्री श्री योगी आदित्यनाथ यांनी १६ डिसेंबर २०२६ रोजी लखनौमध्ये ४१,४२४ नवीन निवडलेल्या होमगार्ड उमेदवारांना नियुक्ती पत्रे वाटप केली. रक्षामंत्र्यांनी अंतर्गत सुरक्षा राखण्यात, आपत्कालीन व्यवस्थापनात आणि पोलिसांना मदत करण्यात होमगार्डच्या भूमिकेचे कौतुक केले. पारदर्शक भरती प्रक्रिया, वाढीव कर्तव्य भत्ता, डिजिटल प्रक्रिया आणि महिलांसाठी २० टक्के आरक्षण यासह दलाला बळकट करण्यासाठी उचललेल्या पावलांची त्यांनी नोंद घेतली.",
+    "points": [
+     "१६ डिसेंबर २०२६ रोजी लखनौ येथे कार्यक्रम पार पडला.",
+     "नवीन निवडलेल्या होमगार्ड उमेदवारांना ४१,४२४ नियुक्ती पत्रे वाटप करण्यात आली.",
+     "रक्षामंत्री श्री राजनाथ सिंह आणि उत्तर प्रदेशचे मुख्यमंत्री श्री योगी आदित्यनाथ यांच्या नेतृत्वाखाली.",
+     "दलामध्ये महिलांसाठी २० टक्के आरक्षणाचा समावेश आहे."
+    ],
+    "static_gk": "लखनौ ही उत्तर प्रदेशची राजधानी आहे आणि ती गोमती नदीच्या काठावर वसलेली आहे.",
+    "mcqs": [
+     {
+      "question": "लखनौमध्ये किती नवीन निवडलेल्या होमगार्ड उमेदवारांना नियुक्ती पत्रे मिळाली?",
+      "options": [
+       "२५,१२०",
+       "३५,५००",
+       "४१,४२४",
+       "५०,०००"
+      ],
+      "explanation": "लखनौमध्ये ४१,४२४ नवीन निवडलेल्या होमगार्ड उमेदवारांना नियुक्ती पत्रे वाटप करण्यात आली."
+     },
+     {
+      "question": "कार्यक्रमात नमूद केल्याप्रमाणे उत्तर प्रदेश होमगार्ड दलात महिलांसाठी किती टक्के आरक्षण देण्यात आले आहे?",
+      "options": [
+       "१० टक्के",
+       "१५ टक्के",
+       "२० टक्के",
+       "३३ टक्के"
+      ],
+      "explanation": "या कार्यक्रमात दलामध्ये महिलांसाठी २० टक्के आरक्षajच्या तरतूदीवर भर देण्यात आला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Uttar Pradesh",
+    "short": "UP",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Defence",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Uttar Pradesh: Lucknow",
+    "bn": "উত্তরপ্রদেশ-এর রাজধানী: লক্ষ্ণৌ",
+    "hi": "उत्तर प्रदेश की राजधानी: लखनऊ",
+    "mr": "उत्तर प्रदेश ची राजधानी: लखनौ"
+   },
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   }
+  ]
+ },
+ {
+  "id": "c73fd9f9fbb0",
+  "date": "2026-12-16",
+  "time": "2026-12-16T13:50+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350248",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Year-End Review 2026: Animal Husbandry and Dairy Sector Growth",
+    "one_liner": "India's milk production reached 253.81 million tonnes in 2025-26, retaining its global rank as number one.",
+    "summary": "The year-end review of the Department of Animal Husbandry and Dairying for 2026 highlights strong sector growth. India retained its global rank as number one in milk production, reaching 253.81 million tonnes in 2025-26 with a per capita availability of 492 grams per day. India ranks 2nd in egg production (156.88 billion) and 4th in meat production (10.63 million tonnes). Key initiatives include Banas Dairy's Bharat Bovine Breeding and Research Centre in Gujarat and the Vidyapeeth Portal.",
+    "points": [
+     "Milk production reached 253.81 million tonnes in 2025-26, securing India's global rank as No. 1.",
+     "Per capita availability of milk reached 492 grams per day in 2025-26.",
+     "Egg production rose to 156.88 billion Nos., ranking India 2nd globally.",
+     "Meat production increased to 10.63 million tonnes, ranking India 4th globally."
+    ],
+    "static_gk": "The headquarters of the Food and Agriculture Organization (FAO) is located in Rome, Italy.",
+    "mcqs": [
+     {
+      "question": "What was India's milk production in 2025-26 as per the year-end review?",
+      "options": [
+       "146.31 million tonnes",
+       "200.50 million tonnes",
+       "253.81 million tonnes",
+       "300.20 million tonnes"
+      ],
+      "explanation": "Milk production reached 253.81 million tonnes during 2025-26."
+     },
+     {
+      "question": "What is India's global rank in egg production according to FAOSTAT data mentioned in the review?",
+      "options": [
+       "1st",
+       "2nd",
+       "3rd",
+       "4th"
+      ],
+      "explanation": "India ranks 2nd in egg production in the world."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বছরের শেষ পর্যালোচনা ২০২৬: পশুপালন এবং দুগ্ধ খাতের বৃদ্ধি",
+    "one_liner": "২০২৫-২৬ সালে ভারতের দুধ উৎপাদন ২৫৩.৮১ মিলিয়ন টনে পৌঁছে বিশ্বজুড়ে শীর্ষ স্থানটি ধরে রেখেছে।",
+    "summary": "২০২৬ সালের পশুপালন এবং দুগ্ধপালন বিভাগের বছরের শেষ পর্যালোচনাটি এই খাতের শক্তিশালী বৃদ্ধির বিষয়টি তুলে ধরে। ভারত দুধ উৎপাদনে বিশ্বে প্রথম স্থান ধরে রেখেছে, ২০২৫-২৬ সালে দৈনিক মাথাপিছু উপলব্ধতা ৪৯২ গ্রামে এবং মোট উৎপাদন ২৫৩.৮১ মিলিয়ন টনে পৌঁছেছে। ভারত ডিম উৎপাদনে (১৫৬.৮৮ বিলিয়ন) ২য় এবং মাংস উৎপাদনে (১০.৬৩ মিলিয়ন টন) ৪র্থ স্থানে রয়েছে। প্রধান উদ্যোগগুলির মধ্যে রয়েছে গুজরাটে বানাস ডেইরির ভারত বোভাইন ব্রিডিং অ্যান্ড রিসার্চ সেন্টার এবং বিদ্যাপীঠ পোর্টাল।",
+    "points": [
+     "২০২৫-২৬ সালে দুধ উৎপাদন ২৫৩.৮১ মিলিয়ন টনে পৌঁছেছে, যা বিশ্বজুড়ে ভারতের ১ নম্বর স্থানটি নিশ্চিত করেছে।",
+     "২০২৫-২৬ সালে দুধের মাথাপিছু উপলব্ধতা প্রতিদিন ৪৯২ গ্রামে পৌঁছেছে।",
+     "ডিম উৎপাদন বেড়ে ১৫৬.৮৮ বিলিয়নে দাঁড়িয়েছে, যা বিশ্বজুড়ে ভারতকে ২য় স্থানে রেখেছে।",
+     "মাংস উৎপাদন বৃদ্ধি পেয়ে ১০.৬৩ মিলিয়ন টনে দাঁড়িয়েছে, যা বিশ্বজুড়ে ভারতকে ৪র্থ স্থানে রেখেছে।"
+    ],
+    "static_gk": "ফুড অ্যান্ড এগ্রিকালচার অর্গানাইজেশন (FAO)-এর সদর দফতর ইতালির রোমে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "বছরের শেষ পর্যালোচনা অনুসারে ২০২৫-২৬ সালে ভারতের দুধ উৎপাদন কত ছিল?",
+      "options": [
+       "১৪৬.৩১ মিলিয়ন টন",
+       "২০০.৫০ মিলিয়ন টন",
+       "২৫৩.৮১ মিলিয়ন টন",
+       "৩০০.২০ মিলিয়ন টন"
+      ],
+      "explanation": "২০২৫-২৬ সালের মধ্যে দুধ উৎপাদন ২৫৩.৮১ মিলিয়ন টনে পৌঁছেছে।"
+     },
+     {
+      "question": "পর্যালোচনায় উল্লেখিত FAOSTAT ডেটা অনুসারে ডিম উৎপাদনে বিশ্বের মধ্যে ভারতের স্থান কত?",
+      "options": [
+       "১ম",
+       "২য়",
+       "৩য়",
+       "৪র্থ"
+      ],
+      "explanation": "ডিম উৎপাদনে বিশ্বজুড়ে ভারতের অবস্থান ২য়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "वर्ष के अंत की समीक्षा 2026: पशुपालन और डेयरी क्षेत्र का विकास",
+    "one_liner": "भारत का दूध उत्पादन 2025-26 में 253.81 मिलियन टन तक पहुंच गया, जिससे वैश्विक स्तर पर इसका पहला स्थान बरकरार रहा।",
+    "summary": "पशुपालन और डेयरी विभाग की 2026 की वर्ष के अंत की समीक्षा मजबूत क्षेत्रक विकास को उजागर करती है। भारत ने 2025-26 में 253.81 मिलियन टन तक पहुंचकर और 492 ग्राम प्रति व्यक्ति प्रतिदिन की उपलब्धता के साथ दूध उत्पादन में नंबर एक के रूप में अपनी वैश्विक रैंक बरकरार रखी। भारत अंडा उत्पादन (156.88 अरब) में दूसरे और मांस उत्पादन (10.63 मिलियन टन) में चौथे स्थान पर है। प्रमुख पहलों में गुजरात में बनास डेयरी का भारत बोवाइन ब्रीडिंग एंड रिसर्च सेंटर और विद्यापीठ पोर्टल शामिल हैं।",
+    "points": [
+     "दूध उत्पादन 2025-26 में 253.81 मिलियन टन तक पहुंच गया, जिससे वैश्विक स्तर पर भारत का स्थान नंबर 1 सुरक्षित हो गया।",
+     "2025-26 में दूध की प्रति व्यक्ति उपलब्धता 492 ग्राम प्रतिदिन तक पहुंच गई।",
+     "अंडा उत्पादन बढ़कर 156.88 अरब संख्या हो गया, जिससे भारत वैश्विक स्तर पर दूसरे स्थान पर है।",
+     "मांस उत्पादन बढ़कर 10.63 मिलियन टन हो गया, जिससे भारत वैश्विक स्तर पर चौथे स्थान पर है।"
+    ],
+    "static_gk": "खाद्य और कृषि संगठन (FAO) का मुख्यालय रोम, इटली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "वर्ष के अंत की समीक्षा के अनुसार 2025-26 में भारत का दूध उत्पादन कितना था?",
+      "options": [
+       "146.31 मिलियन टन",
+       "200.50 मिलियन टन",
+       "253.81 मिलियन टन",
+       "300.20 मिलियन टन"
+      ],
+      "explanation": "2025-26 के दौरान दूध उत्पादन 253.81 मिलियन टन तक पहुंच गया।"
+     },
+     {
+      "question": "समीक्षा में उल्लिखित एफएओस्टेट (FAOSTAT) डेटा के अनुसार अंडा उत्पादन में भारत की वैश्विक रैंक क्या है?",
+      "options": [
+       "पहला",
+       "दूसरा",
+       "तीसरा",
+       "चौथा"
+      ],
+      "explanation": "भारत दुनिया में अंडा उत्पादन में दूसरे स्थान पर है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "वर्षअखेर पुनरावलोकन २०२६: पशुसंवर्धन आणि दुग्धव्यवसाय क्षेत्राची वाढ",
+    "one_liner": "भारत २०२५-२६ मध्ये २५३.८१ दशलक्ष टनांवर पोहोचून जगातील प्रथम क्रमांकावर आपले जागतिक स्थान राखून दुग्ध उत्पादनात अग्रेसर आहे.",
+    "summary": "पशुसंवर्धन आणि दुग्धव्यवसाय विभागाच्या २०२६ च्या वर्षअखेरच्या पुनरावलोकनात क्षेत्राच्या मजबूत वाढीवर प्रकाश टाकला आहे. भारताने दुग्ध उत्पादनात आपले जागतिक क्रमांक एकचे स्थान कायम ठेवले आहे, २०२५-२६ मध्ये प्रतिव्यक्ती ४९२ ग्रॅम प्रतिदिन उपलब्धतेसह उत्पादन २५३.८१ दशलक्ष टनांवर पोहोचले आहे. अंडी उत्पादनात भारत जगात दुसऱ्या स्थानी (१५६.८८ अब्ज) आणि मांस उत्पादनात चौथ्या स्थानी (१०.६३ दशलक्ष टन) आहे. प्रमुख उपक्रमांमध्ये गुजरातधील बनास डेअरीचे भारत बोवाइन ब्रिटींग अँड रिसर्च सेंटर आणि विद्यापीठ पोर्टलचा समावेश आहे.",
+    "points": [
+     "दुग्ध उत्पादन २०२५-२६ मध्ये २५३.८१ दशलक्ष टनांवर पोहोचले, ज्यामुळे भारताचे जागतिक क्रमांक १ चे स्थान सुनिश्चित झाले.",
+     "२०२५-२६ मध्ये दुधाची प्रतिव्यक्ती उपलब्धता प्रति दिन ४९२ ग्रॅमवर पोहोचली.",
+     "अंडी उत्पादन १५६.८८ अब्ज संख्येवर वाढले, ज्यामुळे भारत जागतिक स्तरावर दुसऱ्या क्रमांकावर आहे.",
+     "मांस उत्पादन वाढून १०.६३ दशलक्ष टन झाले, ज्यामुळे भारत जागतिक स्तरावर चौथ्या क्रमांकावर आहे."
+    ],
+    "static_gk": "अन्न आणि कृषी संघटनेचे (FAO) मुख्यालय इटलीमधील रोम येथे आहे.",
+    "mcqs": [
+     {
+      "question": "वर्षअखेर पुनरावलोकनानुसार २०२५-२६ मध्ये भारताचे दूध उत्पादन किती होते?",
+      "options": [
+       "१४६.३१ दशलक्ष टन",
+       "२००.५० दशलक्ष टन",
+       "२५३.८१ दशलक्ष टन",
+       "३००.२० दशलक्ष टन"
+      ],
+      "explanation": "२०२५-२६ दरम्यान दूध उत्पादन २५३.८१ दशलक्ष टनांवर पोहोचले."
+     },
+     {
+      "question": "पुनरावलोकनात नमूद केलेल्या एफएओस्टॅट (FAOSTAT) डेटा अनुसार अंडी उत्पादनात भारताचा जागतिक क्रमांक काय आहे?",
+      "options": [
+       "पहिला",
+       "दुसरा",
+       "तिसरा",
+       "चौथा"
+      ],
+      "explanation": "अंडी उत्पादनात भारत जगात दुसऱ्या क्रमांकावर आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Fisheries, Animal Husbandry and Dairying",
+    "short": "FAHD",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Banas Dairy",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Food and Agriculture Organization",
+    "short": "FAO",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Banas Dairy: Palanpur",
+    "bn": "বনস ডেইরি-এর সদর দপ্তর: পালানপুর",
+    "hi": "बनास डेयरी का मुख्यालय: पालनपुर",
+    "mr": "बनास डेरी चे मुख्यालय: पालनपूर"
+   },
+   {
+    "en": "Banas Dairy was established in 1969",
+    "bn": "বনস ডেইরি প্রতিষ্ঠিত হয় 1969 সালে",
+    "hi": "बनास डेयरी की स्थापना: 1969",
+    "mr": "बनास डेरी ची स्थापना: 1969"
+   },
+   {
+    "en": "Headquarters of Food and Agriculture Organization of the United Nations: Rome",
+    "bn": "খাদ্য ও কৃষি সংস্থা-এর সদর দপ্তর: রোম",
+    "hi": "संयुक्त राष्ट्र खाद्य एवं कृषि संगठन का मुख्यालय: रोम",
+    "mr": "खाद्य व कृषी संस्था चे मुख्यालय: रोम"
+   },
+   {
+    "en": "Food and Agriculture Organization of the United Nations was established in 1945",
+    "bn": "খাদ্য ও কৃষি সংস্থা প্রতিষ্ঠিত হয় 1945 সালে",
+    "hi": "संयुक्त राष्ट्र खाद्य एवं कृषि संगठन की स्थापना: 1945",
+    "mr": "खाद्य व कृषी संस्था ची स्थापना: 1945"
+   }
+  ]
+ },
+ {
+  "id": "70377401d725",
+  "date": "2026-12-16",
+  "time": "2026-12-16T13:50+05:30",
+  "region": "uttar_pradesh",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Lucknow",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350208",
+  "answers": [
+   0,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "BHASHINI Launches 'My Assamese, My Voice' Campaign for AI Inclusion",
+    "one_liner": "Digital India BHASHINI Division hosted the 'My Assamese, My Voice' campaign at the Asam Sahitya Sabha Convention in Noida.",
+    "summary": "The Digital India BHASHINI Division of MeitY organized the 'My Assamese, My Voice' campaign during the 2nd Annual Convention of the Asam Sahitya Sabha, Noida Branch, on 13 December 2026. The community-led event aimed to promote linguistic diversity and digital inclusion for the Assamese language in AI technologies using platforms like BhashaDaan and Granthika. A delegation from Bhutan also visited the BHASHINI stall to explore India's multilingual AI initiatives.",
+    "points": [
+     "Event held on 13 December 2026 at Noida during the 2nd Annual Convention of Asam Sahitya Sabha, Noida Branch.",
+     "Showcased BHASHINI platforms including BhashaDaan and Granthika for community-driven language data collection.",
+     "Highlighted the National Language Translation Mission (NLTM) for AI-powered multilingual digital inclusion.",
+     "Welcomed a visiting delegation from Bhutan to demonstrate India's language technology initiatives."
+    ],
+    "static_gk": "BHASHINI operates under the National Language Translation Mission (NLTM) managed by the Ministry of Electronics and Information Technology (MeitY).",
+    "mcqs": [
+     {
+      "question": "When was the 'My Assamese, My Voice' campaign event held by the Digital India BHASHINI Division?",
+      "options": [
+       "13 December 2026",
+       "10 January 2026",
+       "16 December 2026",
+       "01 November 2026"
+      ],
+      "explanation": "The campaign was held on 13 December 2026 at Noida during the Asam Sahitya Sabha Convention."
+     },
+     {
+      "question": "Which platforms were highlighted by BHASHINI to strengthen the digital representation of Assamese?",
+      "options": [
+       "BhashaDaan and Granthika",
+       "Bhashini and BhashaKosh",
+       "Granthika and BhashaSetu",
+       "BhashaDaan and BhashaNet"
+      ],
+      "explanation": "BhashaDaan and Granthika were highlighted as key platforms for community contributions and heritage documentation."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এআই অন্তর্ভুক্তির জন্য ভাষািনী (BHASHINI) 'মাই অসমীয়া, মাই ভয়েস' অভিযান শুরু করল",
+    "one_liner": "ডিজিটাল ইন্ডিয়া ভাষািনী বিভাগ (Digital India BHASHINI Division) নোটার অসম সাহিত্য সভা সম্মেলনে 'মাই অসমীয়া, মাই ভয়েস' অভিযান আয়োজন করেছে।",
+    "summary": "MeitY-এর ডিজিটাল ইন্ডিয়া ভাষািনী বিভাগ ১৩ ডিসেম্বর ২০২৬ তারিখে নোটার অসম সাহিত্য সভা, নোদা শাখা-র দ্বিতীয় বার্ষিক সম্মেলনের সময় 'মাই অসমীয়া, মাই ভয়েস' অভিযানটির আয়োজন করে। ভাষা দান (BhashaDaan) এবং গ্রন্থিকা (Granthika)-র মতো প্ল্যাটফর্মগুলি ব্যবহার করে এআই প্রযুক্তিতে অসমীয়া ভাষার ভাষাগত বৈচিত্র্য এবং ডিজিটাল অন্তর্ভুক্তি প্রচার করার লক্ষ্য ছিল এই সম্প্রদায়-নেতৃত্বাধীন অনুষ্ঠানটির। ভারতের বহুভাষিক এআই উদ্যোগগুলি অন্বেষণ করতে ভুটানের একটি প্রতিনিধি দলও ভাষািনীর স্টল পরিদর্শন করেছিল।",
+    "points": [
+     "অনুষ্ঠানটি ১৩ ডিসেম্বর ২০২৬ তারিখে নয়ডার অসম সাহিত্য সভা, নোদা শাখার দ্বিতীয় বার্ষিক সম্মেলনের সময় অনুষ্ঠিত হয়েছিল।",
+     "সম্প্রদায়-চালিত ভাষা ডেটা সংগ্রহের জন্য ভাষা দান (BhashaDaan) এবং গ্রন্থিকা (Granthika) সহ ভাষািনী প্ল্যাটফর্মগুলি প্রদর্শন করা হয়েছিল।",
+     "এআই-চালিত বহুভাষিক ডিজিটাল অন্তর্ভুক্তির জন্য ন্যাশনাল ল্যাঙ্গুয়েজ ট্রান্সলেশন মিশন (NLTM)-কে তুলে ধরা হয়েছিল।",
+     "ভারতের ভাষা প্রযুক্তি উদ্যোগগুলি প্রদর্শন করতে ভুটান থেকে আগত একটি প্রতিনিধি দলকে স্বাগত জানানো হয়েছিল।"
+    ],
+    "static_gk": "ইলেকট্রনিক্স এবং ইনফরমেশন টেকনোলজি মন্ত্রক (MeitY) দ্বারা পরিচালিত ন্যাশনাল ল্যাঙ্গুয়েজ ট্রান্সলেশন মিশন (NLTM)-এর অধীনে ভাষািনী (BHASHINI) কাজ করে।",
+    "mcqs": [
+     {
+      "question": "ডিজিটাল ইন্ডিয়া ভাষািনী বিভাগ কর্তৃক 'মাই অসমীয়া, মাই ভয়েস' অভিযান অনুষ্ঠানটি কবে অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "১৩ ডিসেম্বর ২০২৬",
+       "১০ জানুয়ারি ২০২৬",
+       "১৬ ডিসেম্বর ২০২৬",
+       "০১ নভেম্বর ২০২৬"
+      ],
+      "explanation": "অসম সাহিত্য সভা সম্মেলনের সময় ১৩ ডিসেম্বর ২০২৬ তারিখে নয়ডায় এই অভিযানটি অনুষ্ঠিত হয়েছিল।"
+     },
+     {
+      "question": "অসমীয়ার ডিজিটাল উপস্থাপনাকে শক্তিশালী করতে ভাষািনী দ্বারা কোন প্ল্যাটফর্মগুলি হাইলাইট করা হয়েছিল?",
+      "options": [
+       "ভাষা দান এবং গ্রন্থিকা",
+       "ভাষািনী এবং ভাষা কোষ",
+       "গ্রন্থিকা এবং ভাষা সেতু",
+       "ভাষা দান এবং ভাষা নেট"
+      ],
+      "explanation": "সম্প্রদায়ের অবদান এবং ঐতিহ্য নথিপত্রকরণের জন্য প্রধান প্ল্যাটফর্ম হিসেবে ভাষা দান এবং গ্রন্থিকা হাইলাইট করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "डलीड इंडलश डीशीन ने आई-ईनी वली नीतल के लिए 'मी असमीज़, माई वॉइस' आवियान शुरू किया",
+    "one_liner": "डिजिटल इंडिया भाषिणी (BHASHINI) डिविजन ने नॉइडा में असम साहित्य सभा अधिवेशन में 'मी असमीज़, माई वॉइस' (मई असमीज़, माई वॉइस) आयिवान आयोजित किया।",
+    "summary": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के डिजिटल इंडिया भाषिणी (BHASHINI) डिविजन ने 13 दिसंबर 2026 को असम साहित्य सभा की नॉइडा शाखा के दूसरे वारषिक अधिवेशन के दौरान 'मी असमीज़, माई वॉइस' आयिवान का आयोजन किया। इस समुदाय-नेतृत्व वाले कार्यक्रम का उद्देश्य भाषादान और ग्रंथिका जैसे प्लैटफॉर्म का उपयोग करके AI तकनीकों में असमीअ भाषा के लिए भाषाई विविधता और डिजिटल समावेशन को बढ़ावा देना था। भूटान के एक प्रतिनिधिमंडल ने भारत की बहुभाषी AI पहलों का अन्वेषण करने के लिए भाषिणी (BHASHINI) स्टॉल का दौरा भी किया।",
+    "points": [
+     "13 दिसंबर 2026 को नॉइडा में असम साहित्य सभा, नॉइडा शाखा के दूसरे वारषिक अधिवाशन में कार्यक्रय आयोजित किया गया।",
+     "समुदाय-सचलित भाषा डेटा संग्रह के लिए भाषिणी (BHASHINI) प्लैटफॉर्म जैसे भाषादान और ग्रंथिका को प्रदर्शित किया गया।",
+     "AI-संचालित बहुभाषी डिजिटल समावेशन के लिए राष्ट्रीय भाषा अनुवाद मिशन (NLTM) को रेखांकित किया गया।",
+     "भारत की भाषा तकनीक पहलों का प्रदर्शन करने के लिए भूटान से एक आयुत प्रतिनिधिमंडल का स्वागत किया गया।"
+    ],
+    "static_gk": "भाषिणी (BHASHINI), इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) द्वारा प्रबंधित राष्ट्रीय भाषा अनुवाद मिशन (NLTM) के अदीन काम करती है।",
+    "mcqs": [
+     {
+      "question": "डिजिटल इंडिया भाषिणी (BHASHINI) डिविजन द्वारा 'मी असमीज़, माई वॉइस' आयिवान कब आयोजित किया गया था?",
+      "options": [
+       "13 दिसंबर 2026",
+       "10 जनवरी 2026",
+       "16 दिसंबर 2026",
+       "01 नवम्बर 2026"
+      ],
+      "explanation": "आयिवान 13 दिसंबर 2026 को नॉइडा में असम साहित्य सफा अधिवेशन के दौरान आयोजित किया गया था।"
+     },
+     {
+      "question": "असमीया की डिजिटल प्रतिनिधिता को मजबूत करने के लिए भाषिणी (BHASHINI) द्वारा किन प्लैटफॉर्मों को रेखांकित किया गया था?",
+      "options": [
+       "भाषादान और ग्रंथिका",
+       "भाषिणी और भाषाकोश",
+       "ग्रंथिका और भाषासेतु",
+       "भाषादान और भाषानेट"
+      ],
+      "explanation": "समुदाय योगदान और विरसावेश दस्तवेजीकरण के लिए भाषादान और ग्रंथिका को मुख्य प्लैटफॉर्म के रूप में रेखांकित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भाषिणी (BHASHINI) द्वारे एआय समावेशनासाठी 'माय आसामीज, माय व्हॉइस' मोहीम सुरू",
+    "one_liner": "डिजिटल इंडिया भाषिणी विभागाने (Digital India BHASHINI Division) नोएडा येथे असम साहित्य सभा अधिवेशनात 'माय आसामीज, माय व्हॉइस' मोहिमेचे आयोजन केले.",
+    "summary": "MeitY चा डिजिटल इंडिया भाषिणी विभागाने १३ डिसेंबर २०२६ रोजी नोएडा शाखेच्या असम साहित्य सभेच्या २ व्या वार्षिक अधिवेशनादरम्यान 'माय आसामीज, माय व्हॉइस' मोहिमेचे आयोजन केले. भाषादान (BhashaDaan) आणि ग्रंथिका (Granthika) सारख्या प्लॅटफॉर्मचा वापर करून एआय तंत्रज्ञानामध्ये आसामी भाषेसाठी भाषिक विविधता आणि डिजिटल समावेशनाला चालना देणे हा या समुदाय-नेतृत्वाखालील कार्यक्रमाचा उद्देश होता. भारताच्या बहुभाषिक एआय उपक्रमांचा शोध घेण्यासाठी भुतानच्या शिष्टमंडळानेही भाषिणीच्या स्टॉलला भेट दिली.",
+    "points": [
+     "असम साहित्य सभा, नोएडा शाखाच्या २ व्या वार्षिक अधिवेशनादरम्यान १३ डिसेंबर २०२६ रोजी नोएडा येथे कार्यक्रम आयोजित करण्यात आला.",
+     "समुदाय-संचालित भाषा डेटा संकलनासाठी भाषादान आणि ग्रंथिकासह भाषिणी प्लॅटफॉर्मचे प्रदर्शन करण्यात आले.",
+     "एआय-संचालित बहुभाषिक डिजिटल समावेशनासाठी राष्ट्रीय भाषा भाषांतर मिशन (National Language Translation Mission - NLTM) अधोरेखित केले.",
+     "भारताच्या भाषा तंत्रज्ञान उपक्रमांचे प्रदर्शन करण्यासाठी भुतानमधून आलेल्या शिष्टमंडळाचे स्वागत करण्यात आले."
+    ],
+    "static_gk": "भाषिणी (BHASHINI) ही इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालयाद्वारे (MeitY) व्यवस्थापित राष्ट्रीय भाषा भाषांतर मिशन (NLTM) अंतर्गत कार्य करते.",
+    "mcqs": [
+     {
+      "question": "डिजिटल इंडिया भाषिणी विभागाने 'माय आसामीज, माय व्हॉइस' मोहीम कार्यक्रम कधी आयोजित केला होता?",
+      "options": [
+       "१३ डिसेंबर २०२६",
+       "१० जानेवारी २०२६",
+       "१६ डिसेंबर २०२६",
+       "०१ नोव्हेंबर २०२६"
+      ],
+      "explanation": "असम साहित्य सभा अधिवेशनात नोएडा येथे १३ डिसेंबर २०२६ रोजी ही मोहीम आयोजित करण्यात आली होती."
+     },
+     {
+      "question": "आसामी भाषेचे डिजिटल प्रतिनिधित्व मजबूत करण्यासाठी भाषिणीद्वारे कोणते प्लॅटफॉर्म अधोरेखित करण्यात आले?",
+      "options": [
+       "भाषादान आणि ग्रंथिका (BhashaDaan and Granthika)",
+       "भाषिणी आणि भाषाकोश (Bhashini and BhashaKosh)",
+       "ग्रंथिका आणि भाषासेतू (Granthika and BhashaSetu)",
+       "भाषादान आणि भाषानेट (BhashaDaan and BhashaNet)"
+      ],
+      "explanation": "सामुदायिक योगदान आणि वारसा दस्तऐवजीकरणासाठी भाषादान आणि ग्रंथिका हे मुख्य प्लॅटफॉर्म म्हणून अधोरेखित करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Digital India Corporation",
+    "short": "DIC",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Digital India BHASHINI Division",
+    "short": "DIBD",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Bhutan",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   },
+   {
+    "en": "Capital of Bhutan: Thimphu",
+    "bn": "ভুটান-এর রাজধানী: থিম্ফু",
+    "hi": "भूटान की राजधानी: थिम्फू",
+    "mr": "भूतान ची राजधानी: थिंफू"
+   },
+   {
+    "en": "Currency of Bhutan: ngultrum",
+    "bn": "ভুটান-এর মুদ্রা: ভুটানি ঙুলট্রুম",
+    "hi": "भूटान की मुद्रा: भूटानी नोंग्त्रुम",
+    "mr": "भूतान चे चलन: भूतानी न्गुल्त्रुम"
+   }
+  ]
+ },
+ {
   "id": "2cefa616fd81",
   "date": "2026-12-16",
   "time": "2026-12-16T09:54+05:30",

@@ -4326,5 +4326,67 @@
 "organisation:True:paradip port authority": {
 "at": "2026-12-16",
 "facts": []
+},
+"organisation:True:hindustan petroleum corporation limited": {
+"at": "2026-12-16",
+"facts": [
+{
+"en": "Headquarters of Hindustan Petroleum: Mumbai",
+"bn": "হিন্দুস্তান পেট্রোলিয়াম-এর সদর দপ্তর: মুম্বই",
+"hi": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड का मुख्यालय: मुम्बई",
+"mr": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड चे मुख्यालय: मुंबई"
+},
+{
+"en": "Hindustan Petroleum was established in 1974",
+"bn": "হিন্দুস্তান পেট্রোলিয়াম প্রতিষ্ঠিত হয় 1974 সালে",
+"hi": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड की स्थापना: 1974",
+"mr": "हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड ची स्थापना: 1974"
+}
+]
+},
+"organisation:False:colleges and institutes canada": {
+"at": "2026-12-16",
+"facts": [
+{
+"en": "Headquarters of Colleges and Institutes Canada: Ottawa"
+},
+{
+"en": "Colleges and Institutes Canada was established in 1972"
+}
+]
+},
+"organisation:True:banas dairy": {
+"at": "2026-12-16",
+"facts": [
+{
+"en": "Headquarters of Banas Dairy: Palanpur",
+"bn": "বনস ডেইরি-এর সদর দপ্তর: পালানপুর",
+"hi": "बनास डेयरी का मुख्यालय: पालनपुर",
+"mr": "बनास डेरी चे मुख्यालय: पालनपूर"
+},
+{
+"en": "Banas Dairy was established in 1969",
+"bn": "বনস ডেইরি প্রতিষ্ঠিত হয় 1969 সালে",
+"hi": "बनास डेयरी की स्थापना: 1969",
+"mr": "बनास डेरी ची स्थापना: 1969"
+}
+]
+},
+"organisation:False:food and agriculture organization": {
+"at": "2026-12-16",
+"facts": [
+{
+"en": "Headquarters of Food and Agriculture Organization of the United Nations: Rome",
+"bn": "খাদ্য ও কৃষি সংস্থা-এর সদর দপ্তর: রোম",
+"hi": "संयुक्त राष्ट्र खाद्य एवं कृषि संगठन का मुख्यालय: रोम",
+"mr": "खाद्य व कृषी संस्था चे मुख्यालय: रोम"
+},
+{
+"en": "Food and Agriculture Organization of the United Nations was established in 1945",
+"bn": "খাদ্য ও কৃষি সংস্থা প্রতিষ্ঠিত হয় 1945 সালে",
+"hi": "संयुक्त राष्ट्र खाद्य एवं कृषि संगठन की स्थापना: 1945",
+"mr": "खाद्य व कृषी संस्था ची स्थापना: 1945"
+}
+]
 }
 }
