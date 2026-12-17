@@ -2,6 +2,233 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "e6b970d2835d",
+   "date": "2026-12-17",
+   "time": "2026-12-17T12:10+05:30",
+   "category": "international",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "MEA",
+   "source_url": "https://www.mea.gov.in/press-releases?dtl/42080/Prime_Minister_Shri_Narendra_Modi_and_European_Commission_President_HE_Ursula_von_der_Leyen_participated_in_the_IndiaEU_Business_Roundtable_in_Brussels_December_16_2026",
+   "text": {
+    "title": "PM Modi and EU President Participate in India-EU Business Roundtable",
+    "one_liner": "Prime Minister Shri Narendra Modi and European Commission President Ursula von der Leyen participated in the India-EU Business Roundtable in Brussels.",
+    "summary": "Prime Minister Shri Narendra Modi and European Commission President H.E. Ursula von der Leyen participated in the India-EU Business Roundtable in Brussels on December 16, 2026, following the signing of the India-EU Free Trade Agreement. The Prime Minister highlighted India's 7.9 percent GDP growth and invited European companies to invest in India across sectors like advanced manufacturing, clean energy, and healthcare.",
+    "key_points": [
+     "Event held in Brussels on December 16, 2026.",
+     "India and the EU represent 25 per cent of global GDP and 2 billion people.",
+     "India recorded a GDP growth of 7.9 per cent in the last quarter.",
+     "The Prime Minister urged doubling bilateral trade and tripling European investments in five years."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where was the India-EU Business Roundtable held on December 16, 2026?",
+     "options": [
+      "New Delhi",
+      "Brussels",
+      "Paris",
+      "Berlin"
+     ],
+     "answer": 1,
+     "explanation": "The India-EU Business Roundtable took place in Brussels on December 16, 2026."
+    },
+    {
+     "question": "What percentage of global GDP do India and the EU together represent according to the Prime Minister?",
+     "options": [
+      "10 per cent",
+      "15 per cent",
+      "20 per cent",
+      "25 per cent"
+     ],
+     "answer": 3,
+     "explanation": "India and the EU together represent 25 per cent of global GDP."
+    }
+   ],
+   "mcq": {
+    "question": "Where was the India-EU Business Roundtable held on December 16, 2026?",
+    "options": [
+     "New Delhi",
+     "Brussels",
+     "Paris",
+     "Berlin"
+    ],
+    "answer": 1,
+    "explanation": "The India-EU Business Roundtable took place in Brussels on December 16, 2026."
+   },
+   "gk": [
+    "Headquarters of European Commission: Brussels",
+    "European Commission was established in 1958"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "PM Modi and EU President Participate in India-EU Business Roundtable",
+    "one_liner": "Prime Minister Shri Narendra Modi and European Commission President Ursula von der Leyen participated in the India-EU Business Roundtable in Brussels.",
+    "summary": "Prime Minister Shri Narendra Modi and European Commission President H.E. Ursula von der Leyen participated in the India-EU Business Roundtable in Brussels on December 16, 2026, following the signing of the India-EU Free Trade Agreement. The Prime Minister highlighted India's 7.9 percent GDP growth and invited European companies to invest in India across sectors like advanced manufacturing, clean energy, and healthcare.",
+    "key_points": [
+     "Event held in Brussels on December 16, 2026.",
+     "India and the EU represent 25 per cent of global GDP and 2 billion people.",
+     "India recorded a GDP growth of 7.9 per cent in the last quarter.",
+     "The Prime Minister urged doubling bilateral trade and tripling European investments in five years."
+    ]
+   }
+  },
+  {
+   "id": "65705e80ac42",
+   "date": "2026-12-17",
+   "time": "2026-12-17T12:10+05:30",
+   "category": "science",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350771",
+   "text": {
+    "title": "Breakthrough Smart Glass Developed to Keep Buildings Cool and Save Energy",
+    "one_liner": "Scientists at CeNS Bengaluru and IIT Guwahati developed a self-cleaning smart glass that blocks heat and UV rays.",
+    "summary": "Researchers from the Centre for Nano and Soft Matter Sciences, Bengaluru, and Indian Institute of Technology Guwahati developed an all-dielectric smart window coating using 15 nanoscale layers. The glass blocks 96.2 percent of UV radiation and 76.3 percent of infrared rays while letting in 77.8 percent of visible light. It successfully reduced indoor temperatures by up to 14.5 degree Celsius in tests and features self-cleaning superhydrophilic properties.",
+    "key_points": [
+     "Developed jointly by CeNS Bengaluru and IIT Guwahati.",
+     "Blocks 96.2 per cent UV radiation and 76.3 per cent infrared rays.",
+     "Visible transmittance is maintained at 77.8 per cent.",
+     "Reduced indoor temperatures by up to 14.5 degree Celsius in solar simulator tests."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What percentage of ultraviolet radiation is blocked by the newly developed smart glass?",
+     "options": [
+      "76.3 per cent",
+      "77.8 per cent",
+      "96.2 per cent",
+      "50.0 per cent"
+     ],
+     "answer": 2,
+     "explanation": "The smart glass provides UV blocking of 96.2 per cent."
+    },
+    {
+     "question": "Which institutions collaborated to develop the smart glass technology?",
+     "options": [
+      "CeNS Bengaluru and IIT Guwahati",
+      "IIT Delhi and IISc Bangalore",
+      "IIT Bombay and CeNS Pune",
+      "IIT Madras and IIT Delhi"
+     ],
+     "answer": 0,
+     "explanation": "The technology was developed by a team from CeNS Bengaluru based on simulations from IIT Guwahati."
+    }
+   ],
+   "mcq": {
+    "question": "What percentage of ultraviolet radiation is blocked by the newly developed smart glass?",
+    "options": [
+     "76.3 per cent",
+     "77.8 per cent",
+     "96.2 per cent",
+     "50.0 per cent"
+    ],
+    "answer": 2,
+    "explanation": "The smart glass provides UV blocking of 96.2 per cent."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "Breakthrough Smart Glass Developed to Keep Buildings Cool and Save Energy",
+    "one_liner": "Scientists at CeNS Bengaluru and IIT Guwahati developed a self-cleaning smart glass that blocks heat and UV rays.",
+    "summary": "Researchers from the Centre for Nano and Soft Matter Sciences, Bengaluru, and Indian Institute of Technology Guwahati developed an all-dielectric smart window coating using 15 nanoscale layers. The glass blocks 96.2 percent of UV radiation and 76.3 percent of infrared rays while letting in 77.8 percent of visible light. It successfully reduced indoor temperatures by up to 14.5 degree Celsius in tests and features self-cleaning superhydrophilic properties.",
+    "key_points": [
+     "Developed jointly by CeNS Bengaluru and IIT Guwahati.",
+     "Blocks 96.2 per cent UV radiation and 76.3 per cent infrared rays.",
+     "Visible transmittance is maintained at 77.8 per cent.",
+     "Reduced indoor temperatures by up to 14.5 degree Celsius in solar simulator tests."
+    ]
+   }
+  },
+  {
+   "id": "44667aa1389d",
+   "date": "2026-12-17",
+   "time": "2026-12-17T12:10+05:30",
+   "category": "national",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350783",
+   "text": {
+    "title": "BHASHINI Showcases Sovereign Language AI Stack at Korea-India AI Dialogue 2026",
+    "one_liner": "Digital India BHASHINI Division presented India's language digital public infrastructure at the Korea-India AI Dialogue 2026 in New Delhi.",
+    "summary": "The Digital India BHASHINI Division participated in the Korea-India AI Dialogue 2026 held in New Delhi on December 16, 2026. BHASHINI showcased its six-layer national language technology stack, supporting 36 Indian languages in text and 23 in voice. During the event, BHASHINI provided live English and Korean translations of the keynote address delivered by CEO Shri Amitabh Nag.",
+    "key_points": [
+     "Event held on December 16, 2026, in New Delhi.",
+     "Organised by the Korea Institute for International Economic Policy (KIEP) and Embassy of the Republic of Korea.",
+     "BHASHINI supports 36 Indian languages in text and 23 in voice.",
+     "The platform has enabled over 9 billion cumulative AI inferences."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where was the Korea-India AI Dialogue 2026 held?",
+     "options": [
+      "Seoul",
+      "New Delhi",
+      "Bengaluru",
+      "Mumbai"
+     ],
+     "answer": 1,
+     "explanation": "The Korea-India AI Dialogue 2026 was held at the Taj Mahal Hotel in New Delhi."
+    },
+    {
+     "question": "How many Indian languages does BHASHINI support in text according to the release?",
+     "options": [
+      "23",
+      "30",
+      "35",
+      "36"
+     ],
+     "answer": 3,
+     "explanation": "BHASHINI supports 36 Indian languages in text."
+    }
+   ],
+   "mcq": {
+    "question": "Where was the Korea-India AI Dialogue 2026 held?",
+    "options": [
+     "Seoul",
+     "New Delhi",
+     "Bengaluru",
+     "Mumbai"
+    ],
+    "answer": 1,
+    "explanation": "The Korea-India AI Dialogue 2026 was held at the Taj Mahal Hotel in New Delhi."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "BHASHINI Showcases Sovereign Language AI Stack at Korea-India AI Dialogue 2026",
+    "one_liner": "Digital India BHASHINI Division presented India's language digital public infrastructure at the Korea-India AI Dialogue 2026 in New Delhi.",
+    "summary": "The Digital India BHASHINI Division participated in the Korea-India AI Dialogue 2026 held in New Delhi on December 16, 2026. BHASHINI showcased its six-layer national language technology stack, supporting 36 Indian languages in text and 23 in voice. During the event, BHASHINI provided live English and Korean translations of the keynote address delivered by CEO Shri Amitabh Nag.",
+    "key_points": [
+     "Event held on December 16, 2026, in New Delhi.",
+     "Organised by the Korea Institute for International Economic Policy (KIEP) and Embassy of the Republic of Korea.",
+     "BHASHINI supports 36 Indian languages in text and 23 in voice.",
+     "The platform has enabled over 9 billion cumulative AI inferences."
+    ]
+   }
+  },
+  {
    "id": "14c91d3eb4ec",
    "date": "2026-12-17",
    "time": "2026-12-17T08:32+05:30",
