@@ -2,6 +2,86 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "f6d147568b2f",
+   "date": "2026-12-16",
+   "time": "2026-12-17T15:26+05:30",
+   "category": "science",
+   "region": "west_bengal",
+   "state": "West Bengal",
+   "tags": [
+    "UPSC",
+    "WBCS",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Kolkata",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350828",
+   "text": {
+    "title": "IIT Kharagpur CSE Department Receives Rs 1 Crore CSR Grant",
+    "one_liner": "IIT Kharagpur's CSE Department received a Rs 1 crore CSR grant from Nutanix to strengthen artificial intelligence research infrastructure.",
+    "summary": "The Department of Computer Science and Engineering at IIT Kharagpur secured a Rs 1 crore Corporate Social Responsibility grant from Nutanix to procure dedicated GPU servers. This advanced computing infrastructure will support large-scale AI model training, machine learning, and advanced computing applications for students and researchers. The MoU was signed by IIT Associate Dean Prof. Abhijit Mukherjee and Nutanix CTO Shri Manosiz Bhattacharyya.",
+    "key_points": [
+     "Received a CSR grant of ₹1 crore from Nutanix.",
+     "Grant used to procure dedicated GPU servers for AI research in the CSE Department.",
+     "MoU signed by Prof. Abhijit Mukherjee and Shri Manosiz Bhattacharyya.",
+     "IIT Kharagpur houses the PARAM Shakti supercomputing facility delivering 1.66 petaflops."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How much CSR grant did Nutanix provide to IIT Kharagpur's CSE Department?",
+     "options": [
+      "Rs 50 Lakh",
+      "Rs 1 Crore",
+      "Rs 5 Crore",
+      "Rs 10 Crore"
+     ],
+     "answer": 1,
+     "explanation": "IIT Kharagpur's CSE Department received a ₹1 Crore CSR grant from Nutanix."
+    },
+    {
+     "question": "What is the peak performance of the PARAM Shakti supercomputing facility at IIT Kharagpur?",
+     "options": [
+      "1.00 petaflops",
+      "1.66 petaflops",
+      "2.50 petaflops",
+      "5.00 petaflops"
+     ],
+     "answer": 1,
+     "explanation": "The PARAM Shakti system delivers a peak performance of 1.66 petaflops."
+    }
+   ],
+   "mcq": {
+    "question": "How much CSR grant did Nutanix provide to IIT Kharagpur's CSE Department?",
+    "options": [
+     "Rs 50 Lakh",
+     "Rs 1 Crore",
+     "Rs 5 Crore",
+     "Rs 10 Crore"
+    ],
+    "answer": 1,
+    "explanation": "IIT Kharagpur's CSE Department received a ₹1 Crore CSR grant from Nutanix."
+   },
+   "gk": [
+    "Headquarters of Indian Institute of Technology Kharagpur: Kharagpur",
+    "Indian Institute of Technology Kharagpur was established in 1951",
+    "Headquarters of Nutanix: San Jose",
+    "Nutanix was established in 2009"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "IIT Kharagpur CSE Department Receives Rs 1 Crore CSR Grant",
+    "one_liner": "IIT Kharagpur's CSE Department received a Rs 1 crore CSR grant from Nutanix to strengthen artificial intelligence research infrastructure.",
+    "summary": "The Department of Computer Science and Engineering at IIT Kharagpur secured a Rs 1 crore Corporate Social Responsibility grant from Nutanix to procure dedicated GPU servers. This advanced computing infrastructure will support large-scale AI model training, machine learning, and advanced computing applications for students and researchers. The MoU was signed by IIT Associate Dean Prof. Abhijit Mukherjee and Nutanix CTO Shri Manosiz Bhattacharyya.",
+    "key_points": [
+     "Received a CSR grant of ₹1 crore from Nutanix.",
+     "Grant used to procure dedicated GPU servers for AI research in the CSE Department.",
+     "MoU signed by Prof. Abhijit Mukherjee and Shri Manosiz Bhattacharyya.",
+     "IIT Kharagpur houses the PARAM Shakti supercomputing facility delivering 1.66 petaflops."
+    ]
+   }
+  },
+  {
    "id": "b990ae30b1f3",
    "date": "2026-12-16",
    "time": "2026-12-17T01:39+05:30",

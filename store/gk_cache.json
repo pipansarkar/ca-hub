@@ -4626,5 +4626,49 @@
 "organisation:True:indian institute of technology guwahati": {
 "at": "2026-12-17",
 "facts": []
+},
+"organisation:True:department of military affairs": {
+"at": "2026-12-17",
+"facts": []
+},
+"organisation:True:csir-national institute of oceanography": {
+"at": "2026-12-17",
+"facts": []
+},
+"organisation:False:nutanix": {
+"at": "2026-12-17",
+"facts": [
+{
+"en": "Headquarters of Nutanix: San Jose"
+},
+{
+"en": "Nutanix was established in 2009"
+}
+]
+},
+"organisation:True:rajasthan police": {
+"at": "2026-12-17",
+"facts": []
+},
+"organisation:True:indian computer emergency response team": {
+"at": "2026-12-17",
+"facts": [
+{
+"en": "Headquarters of Indian Computer Emergency Response Team: New Delhi",
+"hi": "भारतीय कंप्यूटर आपातकालीन प्रतिक्रिया दल का मुख्यालय: नई दिल्ली"
+},
+{
+"en": "Indian Computer Emergency Response Team was established in 2004",
+"hi": "भारतीय कंप्यूटर आपातकालीन प्रतिक्रिया दल की स्थापना: 2004"
+}
+]
+},
+"organisation:False:united nations women": {
+"at": "2026-12-17",
+"facts": []
+},
+"organisation:True:all india institute of medical sciences bhubaneswar": {
+"at": "2026-12-17",
+"facts": []
 }
 }
