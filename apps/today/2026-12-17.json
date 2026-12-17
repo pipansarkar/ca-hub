@@ -2,6 +2,83 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "3f16b0ed3809",
+   "date": "2026-12-17",
+   "time": "2026-12-18T03:14+05:30",
+   "category": "national",
+   "region": "west_bengal",
+   "state": "West Bengal",
+   "tags": [
+    "UPSC",
+    "WBCS",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Kolkata",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351239",
+   "text": {
+    "title": "Centre Assures Support to Boost Tourism in West Bengal",
+    "one_liner": "Union Tourism Minister Gajendra Singh Shekhawat assured central support to boost heritage, spiritual, and eco-sustainable tourism in West Bengal.",
+    "summary": "Union Minister for Culture and Tourism Shri Gajendra Singh Shekhawat addressed a programme titled Making Tourism a Game Changer for West Bengal’s Economy in Kolkata, organised by the Merchants’ Chamber of Commerce and Industry. He urged coordinated efforts among the Centre, State Government, and industry stakeholders to enhance tourism infrastructure. He also recommended setting up a MICE Bureau to promote business tourism.",
+    "key_points": [
+     "Event held on December 17, 2026, in Kolkata.",
+     "Organised by the Merchants' Chamber of Commerce and Industry (MCCI).",
+     "Addressed by Union Tourism Minister Shri Gajendra Singh Shekhawat and West Bengal Tourism Minister Shri Shankar Ghosh.",
+     "Focus areas include heritage, spiritual, eco-sustainable, and business tourism."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which chamber of commerce organised the programme on West Bengal's tourism in Kolkata?",
+     "options": [
+      "Federation of Indian Chambers of Commerce and Industry",
+      "Merchants' Chamber of Commerce and Industry",
+      "Confederation of Indian Industry",
+      "PHD Chamber of Commerce and Industry"
+     ],
+     "answer": 1,
+     "explanation": "The programme was organised by the Merchants' Chamber of Commerce and Industry (MCCI) in Kolkata."
+    },
+    {
+     "question": "Who is the Union Minister for Culture and Tourism as per the release?",
+     "options": [
+      "Shri Shankar Ghosh",
+      "Shri Narendra Modi",
+      "Shri Gajendra Singh Shekhawat",
+      "Shri Amit Shah"
+     ],
+     "answer": 2,
+     "explanation": "Shri Gajendra Singh Shekhawat is the Union Minister for Culture and Tourism."
+    }
+   ],
+   "mcq": {
+    "question": "Which chamber of commerce organised the programme on West Bengal's tourism in Kolkata?",
+    "options": [
+     "Federation of Indian Chambers of Commerce and Industry",
+     "Merchants' Chamber of Commerce and Industry",
+     "Confederation of Indian Industry",
+     "PHD Chamber of Commerce and Industry"
+    ],
+    "answer": 1,
+    "explanation": "The programme was organised by the Merchants' Chamber of Commerce and Industry (MCCI) in Kolkata."
+   },
+   "gk": [
+    "Capital of West Bengal: Kolkata"
+   ],
+   "importance": 5,
+   "en": {
+    "title": "Centre Assures Support to Boost Tourism in West Bengal",
+    "one_liner": "Union Tourism Minister Gajendra Singh Shekhawat assured central support to boost heritage, spiritual, and eco-sustainable tourism in West Bengal.",
+    "summary": "Union Minister for Culture and Tourism Shri Gajendra Singh Shekhawat addressed a programme titled Making Tourism a Game Changer for West Bengal’s Economy in Kolkata, organised by the Merchants’ Chamber of Commerce and Industry. He urged coordinated efforts among the Centre, State Government, and industry stakeholders to enhance tourism infrastructure. He also recommended setting up a MICE Bureau to promote business tourism.",
+    "key_points": [
+     "Event held on December 17, 2026, in Kolkata.",
+     "Organised by the Merchants' Chamber of Commerce and Industry (MCCI).",
+     "Addressed by Union Tourism Minister Shri Gajendra Singh Shekhawat and West Bengal Tourism Minister Shri Shankar Ghosh.",
+     "Focus areas include heritage, spiritual, eco-sustainable, and business tourism."
+    ]
+   }
+  },
+  {
    "id": "660aa72b077b",
    "date": "2026-12-17",
    "time": "2026-12-17T23:19+05:30",
