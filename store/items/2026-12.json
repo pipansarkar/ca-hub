@@ -1,5 +1,2826 @@
 [
  {
+  "id": "4bfeb160acf0",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350944",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Department of Space Year-End Review 2026",
+    "one_liner": "The 2026 review highlights ISRO's successful satellite launches, private sector orbital milestones, and significant progress in the Gaganyaan human spaceflight programme.",
+    "summary": "The Department of Space 2026 review highlights major achievements including the successful launch of EOS-05 and NVS-03, which restored NavIC services. Skyroot Aerospace achieved India's first private orbital launch with Vikram-I. ISRO advanced its commercial ecosystem by transferring 83 indigenous technologies and conducting critical tests for the Gaganyaan mission and next-generation launch vehicles. International collaborations, including the NISAR mission with NASA and the BRICS space agencies meeting, further strengthened India's global standing in space exploration.",
+    "points": [
+     "GSLV-F18 launched NVS-03 on 30 October 2026, restoring NavIC services.",
+     "Skyroot Aerospace launched Vikram-I on 18 July 2026, marking India's first private orbital launch.",
+     "ISRO transferred 83 indigenous technologies to industry through 118 agreements by 12 August 2026.",
+     "The Gaganyaan programme completed major crew module qualification tests and parachute system trials."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which satellite launch restored NavIC Position, Navigation and Timing services in 2026?",
+      "options": [
+       "EOS-05",
+       "NVS-03",
+       "Vikram-I",
+       "BlueBird Block-2"
+      ],
+      "explanation": "The GSLV-F18 launched NVS-03 on 30 October 2026, which operationalised and restored NavIC services."
+     },
+     {
+      "question": "Which company achieved India's first private orbital launch from Indian soil in 2026?",
+      "options": [
+       "ISRO",
+       "NSIL",
+       "Skyroot Aerospace",
+       "IN-SPACe"
+      ],
+      "explanation": "Skyroot Aerospace successfully launched the Vikram-I rocket on 18 July 2026, marking the first private orbital launch from India."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মহাকাশ বিভাগ ২০২৬ সালের বার্ষিক পর্যালোচনা",
+    "one_liner": "২০২৬ সালের পর্যালোচনাটি ISRO-এর সফল উপগ্রহ উৎক্ষেপণ, বেসরকারি খাতের কক্ষপথের মাইলফলক এবং গগনযান মানব মহাকাশযান কর্মসূচিতে উল্লেখযোগ্য অগ্রগতির ওপর আলোকপাত করে।",
+    "summary": "মহাকাশ বিভাগ ২০২৬ সালের পর্যালোচনাটি EOS-05 এবং NavIC পরিষেবা পুনরুদ্ধারকারী NVS-03-এর সফল উৎক্ষেপণ সহ প্রধান অর্জনগুলিকে তুলে ধরে। স্কাইরুট অ্যারোস্পেস (Skyroot Aerospace) বিক্রম-I এর সাথে ভারতের প্রথম বেসরকারি কক্ষপথের উৎক্ষেপণ অর্জন করেছে। ISRO ৮৩টি দেশীয় প্রযুক্তি স্থানান্তর করে এবং গগনযান মিশন ও পরবর্তী প্রজন্মের লঞ্চ ভেহিকেলগুলির জন্য গুরুত্বপূর্ণ পরীক্ষা পরিচালনা করে এর বাণিজ্যিক ইকোসিস্টেমকে এগিয়ে নিয়েছে। নাসার (NASA) সাথে NISAR মিশন এবং ব্রিকস (BRICS) মহাকাশ সংস্থাগুলির বৈঠক সহ আন্তর্জাতিক সহযোগিতাগুলি মহাকাশ গবেষণায় ভারতের বৈশ্বিক অবস্থানকে আরও শক্তিশালী করেছে।",
+    "points": [
+     "GSLV-F18 ৩০ অক্টোবর ২০২৬ তারিখে NVS-03 উৎক্ষেপণ করে, যা NavIC পরিষেবাগুলি পুনরুদ্ধার করে।",
+     "স্কাইরুট অ্যারোস্পেস (Skyroot Aerospace) ১৮ জুলাই ২০২৬ তারিখে বিক্রম-I উৎক্ষেপণ করে, যা ভারতের প্রথম বেসরকারি কক্ষপথের উৎক্ষেপণ চিহ্নিত করে।",
+     "ISRO ১২ আগস্ট ২০২৬ সালের মধ্যে ১১৮টি চুক্তির মাধ্যমে শিল্পের কাছে ৮৩টি দেশীয় প্রযুক্তি স্থানান্তর করেছে।",
+     "গগনযান কর্মসূচি প্রধান ক্রু ম módulo যোগ্যতা পরীক্ষা এবং প্যারাসুট সিস্টেম ট্রায়াল সম্পন্ন করেছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "কোন উপগ্রহ উৎক্ষেপণ ২০২৬ সালে NavIC পজিশনিং, নেভিগেশন এবং টাইমিং পরিষেবাগুলি পুনরুদ্ধার করেছে?",
+      "options": [
+       "EOS-05",
+       "NVS-03",
+       "Vikram-I",
+       "BlueBird Block-2"
+      ],
+      "explanation": "GSLV-F18 ৩০ অক্টোবর ২০২৬ তারিখে NVS-03 উৎক্ষেপণ করে, যা NavIC পরিষেবাগুলিকে কার্যকর এবং পুনরুদ্ধার করে।"
+     },
+     {
+      "question": "কোন কোম্পানি ২০২৬ সালে ভারতীয় মাটি থেকে ভারতের প্রথম বেসরকারি কক্ষপথের উৎক্ষেপণ অর্জন করেছে?",
+      "options": [
+       "ISRO",
+       "NSIL",
+       "Skyroot Aerospace",
+       "IN-SPACe"
+      ],
+      "explanation": "স্কাইরুট অ্যারোস্পেস (Skyroot Aerospace) ১৮ জুলাই ২০২৬ তারিখে সফলভাবে বিক্রম-I রকেট উৎক্ষেপণ করে, যা ভারত থেকে প্রথম বেসরকারি কক্ষপথের উৎক্ষেপণ চিহ্নিত করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अंतरिक्ष विभाग (Department of Space) वर्ष-अंत समीक्षा 2026",
+    "one_liner": "2026 की समीक्षा ISRO के सफल उपग्रह प्रक्षेपणों, निजी क्षेत्र के कक्षीय मील के पत्थर और गगनयान (Gaganyaan) मानव अंतरिक्ष उड़ान कार्यक्रम में महत्वपूर्ण प्रगति पर प्रकाश डालती है।",
+    "summary": "अंतरिक्ष विभाग 2026 की समीक्षा में EOS-05 और NVS-03 के सफल प्रक्षेपण जैसी प्रमुख उपलब्धियों पर प्रकाश डाला गया है, जिसने NavIC सेवाओं को बहाल किया। स्काईरूट एयरोस्पेस (Skyroot Aerospace) ने विक्रम-I के साथ भारत का पहला निजी कक्षीय प्रक्षेपण हासिल किया। ISRO ने 83 स्वदेशी प्रौद्योगिकियों को स्थानांतरित करके और गगनयान मिशन तथा अगली पीढ़ी के प्रक्षेपण यानों के लिए महत्वपूर्ण परीक्षण करके अपने वाणिज्यिक पारिस्थितिकी तंत्र को आगे बढ़ाया। NASA के साथ NISAR मिशन और ब्रिक्स (BRICS) अंतरिक्ष एजेंसियों की बैठक सहित अंतरराष्ट्रीय सहयोग ने अंतरिक्ष अन्वेषण में भारत की वैश्विक स्थिति को और मजबूत किया।",
+    "points": [
+     "GSLV-F18 ने 30 अक्टूबर 2026 को NVS-03 लॉन्च किया, जिसने NavIC सेवाओं को बहाल किया।",
+     "स्काईरूट एयरोस्पेस ने 18 जुलाई 2026 को विक्रम-I लॉन्च किया, जो भारत का पहला निजी कक्षीय प्रक्षेपण है।",
+     "ISRO ने 12 अगस्त 2026 तक 118 समझौतों के माध्यम से उद्योग को 83 स्वदेशी प्रौद्योगिकियां हस्तांतरित कीं।",
+     "गगनयान कार्यक्रम ने प्रमुख क्रू मॉड्यूल योग्यता परीक्षण और पैराशूट सिस्टम परीक्षण पूरे किए।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "2026 में किस उपग्रह प्रक्षेपण ने NavIC स्थिति, नेविगेशन और समय सेवाओं को बहाल किया?",
+      "options": [
+       "EOS-05",
+       "NVS-03",
+       "Vikram-I",
+       "BlueBird Block-2"
+      ],
+      "explanation": "GSLV-F18 ने 30 अक्टूबर 2026 को NVS-03 लॉन्च किया, जिसने NavIC सेवाओं को चालू और बहाल किया।"
+     },
+     {
+      "question": "किस कंपनी ने 2026 में भारतीय धरती से भारत का पहला निजी कक्षीय प्रक्षेपण हासिल किया?",
+      "options": [
+       "ISRO",
+       "NSIL",
+       "Skyroot Aerospace",
+       "IN-SPACe"
+      ],
+      "explanation": "स्काईरूट एयरोस्पेस ने 18 जुलाई 2026 को विक्रम-I रॉकेट को सफलतापूर्वक लॉन्च किया, जो भारत से पहला निजी कक्षीय प्रक्षेपण है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "अंतराळ विभाग (Department of Space) वर्ष-अखेर आढावा 2026",
+    "one_liner": "2026 च्या आढाव्यात ISRO ची यशस्वी उपग्रह प्रक्षेपणे, खाजगी क्षेत्रातील कक्षीय टप्पे आणि गगनयान (Gaganyaan) मानवी अंतराळ मोहिमेतील महत्त्वपूर्ण प्रगती अधोरेखित करण्यात आली आहे.",
+    "summary": "अंतराळ विभागाच्या 2026 च्या आढाव्यात EOS-05 आणि NVS-03 चे यशस्वी प्रक्षेपण, ज्याने NavIC सेवा पुनर्संचयित केल्या, यांसारख्या प्रमुख यशांचा समावेश आहे. स्कायरोट एरोस्पेसने (Skyroot Aerospace) विक्रम-I सह भारताचे पहिले खाजगी कक्षीय प्रक्षेपण साध्य केले. ISRO ने 83 स्वदेशी तंत्रज्ञानाचे हस्तांतरण करून आणि गगनयान मोहिमेसाठी तसेच पुढील पिढीच्या प्रक्षेपण वाहनांसाठी महत्त्वपूर्ण चाचण्या घेऊन आपल्या व्यावसायिक परिसंस्थेला प्रगत केले. NASA सोबतची NISAR मोहीम आणि BRICS अंतराळ संस्थांची बैठक यांसारख्या आंतरराष्ट्रीय सहकार्यांनी अंतराळ संशोधनात भारताचे जागतिक स्थान अधिक बळकट केले.",
+    "points": [
+     "GSLV-F18 ने 30 ऑक्टोबर 2026 रोजी NVS-03 प्रक्षेपित केले, ज्यामुळे NavIC सेवा पुनर्संचयित झाल्या.",
+     "स्कायरोट एरोस्पेसने 18 जुलै 2026 रोजी विक्रम-I प्रक्षेपित केले, जे भारताचे पहिले खाजगी कक्षीय प्रक्षेपण ठरले.",
+     "ISRO ने 12 ऑगस्ट 2026 पर्यंत 118 करारांद्वारे उद्योगांना 83 स्वदेशी तंत्रज्ञानाचे हस्तांतरण केले.",
+     "गगनयान कार्यक्रमाने क्रू मॉड्यूल पात्रता चाचण्या आणि पॅराशूट प्रणालीच्या चाचण्या पूर्ण केल्या आहेत."
+    ],
+    "static_gk": "ISRO (भारतीय अंतराळ संशोधन संस्था) ही भारताची राष्ट्रीय अंतराळ संस्था आहे.",
+    "mcqs": [
+     {
+      "question": "2026 मध्ये कोणत्या उपग्रह प्रक्षेपणामुळे NavIC पोझिशन, नेव्हिगेशन आणि टाइमिंग सेवा पुनर्संचयित झाल्या?",
+      "options": [
+       "EOS-05",
+       "NVS-03",
+       "Vikram-I",
+       "BlueBird Block-2"
+      ],
+      "explanation": "GSLV-F18 ने 30 ऑक्टोबर 2026 रोजी NVS-03 प्रक्षेपित केले, ज्याने NavIC सेवा कार्यान्वित आणि पुनर्संचयित केल्या."
+     },
+     {
+      "question": "2026 मध्ये भारतीय भूमीवरून भारताचे पहिले खाजगी कक्षीय प्रक्षेपण कोणत्या कंपनीने साध्य केले?",
+      "options": [
+       "ISRO",
+       "NSIL",
+       "Skyroot Aerospace",
+       "IN-SPACe"
+      ],
+      "explanation": "स्कायरोट एरोस्पेसने 18 जुलै 2026 रोजी विक्रम-I रॉकेट यशस्वीरित्या प्रक्षेपित केले, जे भारतातील पहिले खाजगी कक्षीय प्रक्षेपण ठरले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Space Research Organisation",
+    "short": "ISRO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Aeronautics and Space Administration",
+    "short": "NASA",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "Skyroot Aerospace",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Space Research Organisation: Bengaluru",
+    "bn": "ভারতীয় মহাকাশ গবেষণা সংস্থা-এর সদর দপ্তর: বেঙ্গালুরু",
+    "hi": "भारतीय अंतरिक्ष अनुसंधान संगठन का मुख्यालय: बेंगलुरु",
+    "mr": "भारतीय अंतराळ संशोधन संस्था चे मुख्यालय: बंगळूर"
+   },
+   {
+    "en": "Indian Space Research Organisation was established in 1969",
+    "bn": "ভারতীয় মহাকাশ গবেষণা সংস্থা প্রতিষ্ঠিত হয় 1969 সালে",
+    "hi": "भारतीय अंतरिक्ष अनुसंधान संगठन की स्थापना: 1969",
+    "mr": "भारतीय अंतराळ संशोधन संस्था ची स्थापना: 1969"
+   },
+   {
+    "en": "Headquarters of National Aeronautics and Space Administration: Washington, D.C.",
+    "bn": "নাসা-এর সদর দপ্তর: ওয়াশিংটন ডি. সি.",
+    "hi": "नासा का मुख्यालय: वॉशिंगटन डी॰ सी॰",
+    "mr": "नासा चे मुख्यालय: वॉशिंग्टन"
+   },
+   {
+    "en": "National Aeronautics and Space Administration was established in 1958",
+    "bn": "নাসা প্রতিষ্ঠিত হয় 1958 সালে",
+    "hi": "नासा की स्थापना: 1958",
+    "mr": "नासा ची स्थापना: 1958"
+   },
+   {
+    "en": "Headquarters of Skyroot Aerospace: Hyderabad",
+    "bn": "স্কাইরুট এরোস্পেস-এর সদর দপ্তর: হায়দরাবাদ",
+    "hi": "स्काईरूट एयरोस्पेस का मुख्यालय: हैदराबाद"
+   },
+   {
+    "en": "Skyroot Aerospace was established in 2018",
+    "bn": "স্কাইরুট এরোস্পেস প্রতিষ্ঠিত হয় 2018 সালে",
+    "hi": "स्काईरूट एयरोस्पेस की स्थापना: 2018"
+   }
+  ]
+ },
+ {
+  "id": "7f3e00d332bc",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350951",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "NHAI Implements Structural Health Monitoring for Reinforced Earth Walls",
+    "one_liner": "NHAI has launched an IoT-based Structural Health Monitoring system to transition from reactive maintenance to predictive safety for Reinforced Earth walls.",
+    "summary": "The National Highways Authority of India (NHAI) has introduced a Structural Health Monitoring (SHM) initiative for critical Reinforced Earth (RE) and Reinforced Soil (RS) walls. By utilizing IoT-based sensors like tilt meters and crack meters, the system provides real-time data to a cloud-based dashboard. This shift from visual inspection to an automated Early Warning System (EWS) allows for predictive maintenance, ensuring user safety and extending the lifecycle of highway infrastructure across five designated zones.",
+    "points": [
+     "The system uses IoT and LoRaWAN gateways to monitor structural health.",
+     "Safety trigger levels are categorized as Alert (Green), Action (Amber), and Critical (Red).",
+     "Deployment is targeted for completion within 90 days followed by a 24-month monitoring phase.",
+     "The initiative aims to reduce lifecycle maintenance costs and enhance infrastructure safety."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What technology does NHAI use for the new Structural Health Monitoring system?",
+      "options": [
+       "Satellite imagery",
+       "IoT and LoRaWAN gateways",
+       "Manual drone surveys",
+       "Seismic wave analysis"
+      ],
+      "explanation": "The system relies on the Internet of Things (IoT) and LoRaWAN gateways to connect precision instruments for real-time monitoring."
+     },
+     {
+      "question": "What is the primary goal of NHAI's new SHM initiative?",
+      "options": [
+       "Increasing toll collection",
+       "Expanding highway lanes",
+       "Transitioning to predictive maintenance",
+       "Reducing construction time"
+      ],
+      "explanation": "The initiative aims to shift from reactive visual inspections to predictive maintenance using an automated Early Warning System."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এনএইচএআই রিইনফোর্সড আর্থ দেওয়ালের জন্য স্ট্রাকচারাল হেলথ মনিটরিং বাস্তবায়ন করে",
+    "one_liner": "NHAI রিইনফোর্সড আর্থ দেওয়ালগুলির জন্য প্রতিক্রিয়াশীল রক্ষণাবেক্ষণ থেকে পূর্বাভাসমূলক নিরাপত্তায় রূপান্তরিত হতে একটি IoT-ভিত্তিক স্ট্রাকচারাল হেলথ মনিটরিং সিস্টেম চালু করেছে।",
+    "summary": "ন্যাশনাল হাইওয়ে অথরিটি অফ ইন্ডিয়া (NHAI) সমালোচনামূলক রিইনফোর্সড আর্থ (RE) এবং রিইনফোর্সড সয়েল (RS) দেওয়ালের জন্য একটি স্ট্রাকচারাল হেলথ মনিটরিং (SHM) উদ্যোগ চালু করেছে। টিল্ট মিটার এবং ক্র্যাক মিটারের মতো IoT-ভিত্তিক সেন্সরগুলি ব্যবহার করে, সিস্টেমটি ক্লাউড-ভিত্তিক ড্যাশবোর্ডে রিয়েল-টাইম ডেটা সরবরাহ করে। ভিজ্যুয়াল পরিদর্শন থেকে একটি স্বয়ংক্রিয় প্রারম্ভিক সতর্কতা ব্যবস্থা (EWS)-এ এই পরিবর্তনটি ভবিষ্যদ্বাণমূলক রক্ষণাবেক্ষণের অনুমতি দেয়, যা ব্যবহারকারীর নিরাপত্তা নিশ্চিত করে এবং পাঁচটি নির্ধারিত অঞ্চল জুড়ে মহাসড়ক পরিকাঠামোর জীবনচক্র প্রসারিত করে।",
+    "points": [
+     "সিস্টেমটি কাঠামোগত স্বাস্থ্য পর্যবেক্ষণ করতে IoT এবং LoRaWAN গেটওয়ে ব্যবহার করে।",
+     "নিরাপত্তা ট্রিগার স্তরগুলিকে সতর্কতা (সবুজ), পদক্ষেপ (হলুদ), এবং সংকটজনক (লাল) হিসাবে শ্রেণীবদ্ধ করা হয়েছে।",
+     "নিমোযন ৯০ দিনের মধ্যে সম্পন্ন করার লক্ষ্যমাত্রা নির্ধারণ করা হয়েছে যার পরে ২৪ মাসের পর্যবেক্ষণ পর্ব রয়েছে।",
+     "উদ্যোগটির লক্ষ্য জীবনচক্র রক্ষণাবেক্ষণ খরচ কমানো এবং পরিকাঠামো সুরক্ষা বৃদ্ধি করা।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "নতুন স্ট্রাকচারাল হেলথ মনিটরিং সিস্টেমের জন্য NHAI কোন প্রযুক্তি ব্যবহার করে?",
+      "options": [
+       "স্যাটেলাইট ইমেজেরি",
+       "IoT এবং LoRaWAN গেটওয়ে",
+       "ম্যানুয়াল ড্রোন সার্ভে",
+       "সিসমিক ওয়েভ অ্যানালিসিস"
+      ],
+      "explanation": "রিয়েল-টাইম পর্যবেক্ষণের জন্য নির্ভুল যন্ত্রগুলিকে সংযুক্ত করতে সিস্টেমটি ইন্টারনেট অফ থিংস (IoT) এবং LoRaWAN গেটওয়ের উপর নির্ভর করে।"
+     },
+     {
+      "question": "NHAI-এর নতুন SHM উদ্যোগের প্রাথমিক লক্ষ্য কী?",
+      "options": [
+       "টোল সংগ্রহ বৃদ্ধি",
+       "হাইওয়ে লেন প্রসারিত করা",
+       "পূর্বাভাসমূলক রক্ষণাবেক্ষণে রূপান্তর করা",
+       "নির্মাণ সময় কমানো"
+      ],
+      "explanation": "উদ্যোগটির লক্ষ্য একটি স্বয়ংক্রিয় প্রারম্ভিক সতর্কতা ব্যবস্থা ব্যবহার করে প্রতিক্রিয়াশীল ভিজ্যুয়াল পরিদর্শন থেকে ভবিষ্যদ্বাণমূলক রক্ষণাবেক্ষণে স্থানান্তরিত হওয়া।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NHAI ने प्रबलित पृथ्वी दीवारों (Reinforced Earth Walls) के लिए संरचनात्मक स्वास्थ्य निगरानी लागू की",
+    "one_liner": "NHAI ने प्रबलित पृथ्वी दीवारों के लिए प्रतिक्रियाशील रखरखाव से भविष्य कहनेवाला सुरक्षा (predictive safety) की ओर बढ़ने के लिए IoT-आधारित संरचनात्मक स्वास्थ्य निगरानी प्रणाली शुरू की है।",
+    "summary": "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) ने महत्वपूर्ण प्रबलित पृथ्वी (RE) और प्रबलित मृदा (RS) दीवारों के लिए संरचनात्मक स्वास्थ्य निगरानी (SHM) पहल शुरू की है। टिल्ट मीटर और क्रैक मीटर जैसे IoT-आधारित सेंसर का उपयोग करके, यह प्रणाली क्लाउड-आधारित डैशबोर्ड को वास्तविक समय का डेटा प्रदान करती है। दृश्य निरीक्षण से स्वचालित प्रारंभिक चेतावनी प्रणाली (EWS) की ओर यह बदलाव भविष्य कहनेवाला रखरखाव की अनुमति देता है, जिससे उपयोगकर्ता की सुरक्षा सुनिश्चित होती है और पांच निर्दिष्ट क्षेत्रों में राजमार्ग बुनियादी ढांचे का जीवनचक्र बढ़ता है।",
+    "points": [
+     "यह प्रणाली संरचनात्मक स्वास्थ्य की निगरानी के लिए IoT और LoRaWAN गेटवे का उपयोग करती है।",
+     "सुरक्षा ट्रिगर स्तरों को अलर्ट (हरा), कार्रवाई (एम्बर), और महत्वपूर्ण (लाल) के रूप में वर्गीकृत किया गया है।",
+     "तैनाती 90 दिनों के भीतर पूरी करने का लक्ष्य है, जिसके बाद 24 महीने का निगरानी चरण होगा।",
+     "इस पहल का उद्देश्य जीवनचक्र रखरखाव लागत को कम करना और बुनियादी ढांचे की सुरक्षा को बढ़ाना है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "NHAI नई संरचनात्मक स्वास्थ्य निगरानी प्रणाली के लिए किस तकनीक का उपयोग करता है?",
+      "options": [
+       "उपग्रह इमेजरी",
+       "IoT और LoRaWAN गेटवे",
+       "मैनुअल ड्रोन सर्वेक्षण",
+       "भूकंपीय तरंग विश्लेषण"
+      ],
+      "explanation": "यह प्रणाली वास्तविक समय की निगरानी के लिए सटीक उपकरणों को जोड़ने के लिए इंटरनेट ऑफ थिंग्स (IoT) और LoRaWAN गेटवे पर निर्भर करती है।"
+     },
+     {
+      "question": "NHAI की नई SHM पहल का प्राथमिक लक्ष्य क्या है?",
+      "options": [
+       "टोल संग्रह बढ़ाना",
+       "राजमार्ग लेन का विस्तार करना",
+       "भविष्य कहनेवाला रखरखाव की ओर संक्रमण",
+       "निर्माण समय कम करना"
+      ],
+      "explanation": "इस पहल का उद्देश्य स्वचालित प्रारंभिक चेतावनी प्रणाली का उपयोग करके प्रतिक्रियाशील दृश्य निरीक्षण से भविष्य कहनेवाला रखरखाव की ओर बढ़ना है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "NHAI द्वारे रिइन्फोर्स्ड अर्थ वॉल्ससाठी स्ट्रक्चरल हेल्थ मॉनिटरिंगची अंमलबजावणी",
+    "one_liner": "NHAI ने रिइन्फोर्स्ड अर्थ वॉल्सच्या देखभालीसाठी प्रतिक्रियात्मक पद्धतीकडून प्रतिबंधात्मक सुरक्षिततेकडे जाण्यासाठी IoT-आधारित स्ट्रक्चरल हेल्थ मॉनिटरिंग प्रणाली सुरू केली आहे.",
+    "summary": "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) ने महत्त्वपूर्ण रिइन्फोर्स्ड अर्थ (RE) आणि रिइन्फोर्स्ड सॉइल (RS) भिंतींसाठी स्ट्रक्चरल हेल्थ मॉनिटरिंग (SHM) उपक्रम सुरू केला आहे. टिल्ट मीटर आणि क्रॅक मीटर यांसारख्या IoT-आधारित सेन्सर्सचा वापर करून, ही प्रणाली क्लाउड-आधारित डॅशबोर्डवर रिअल-टाइम डेटा प्रदान करते. दृश्य तपासणीकडून स्वयंचलित अर्ली वॉर्निंग सिस्टम (EWS) कडे झालेला हा बदल प्रतिबंधात्मक देखभालीस अनुमती देतो, ज्यामुळे वापरकर्त्यांची सुरक्षा सुनिश्चित होते आणि पाच नियुक्त क्षेत्रांमधील महामार्ग पायाभूत सुविधांचे आयुष्य वाढते.",
+    "points": [
+     "ही प्रणाली स्ट्रक्चरल आरोग्यावर लक्ष ठेवण्यासाठी IoT आणि LoRaWAN गेटवेचा वापर करते.",
+     "सुरक्षा ट्रिगर स्तर अलर्ट (हिरवा), ॲक्शन (अंबर) आणि क्रिटिकल (लाल) असे वर्गीकृत केले आहेत.",
+     "ही तैनाती 90 दिवसांत पूर्ण करण्याचे आणि त्यानंतर 24 महिन्यांचा देखरेख टप्पा ठेवण्याचे उद्दिष्ट आहे.",
+     "या उपक्रमाचा उद्देश जीवनचक्र देखभाल खर्च कमी करणे आणि पायाभूत सुविधांची सुरक्षा वाढवणे हा आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "NHAI नवीन स्ट्रक्चरल हेल्थ मॉनिटरिंग प्रणालीसाठी कोणते तंत्रज्ञान वापरते?",
+      "options": [
+       "सॅटेलाईट इमेजरी",
+       "IoT आणि LoRaWAN गेटवे",
+       "मॅन्युअल ड्रोन सर्व्हे",
+       "सिस्मिक वेव्ह ॲनालिसिस"
+      ],
+      "explanation": "ही प्रणाली रिअल-टाइम मॉनिटरिंगसाठी अचूक उपकरणांना जोडण्यासाठी इंटरनेट ऑफ थिंग्ज (IoT) आणि LoRaWAN गेटवेवर अवलंबून आहे."
+     },
+     {
+      "question": "NHAI च्या नवीन SHM उपक्रमाचे मुख्य उद्दिष्ट काय आहे?",
+      "options": [
+       "टोल संकलन वाढवणे",
+       "महामार्गाचे लेन विस्तारणे",
+       "प्रतिबंधात्मक देखभालीकडे संक्रमण करणे",
+       "बांधकाम वेळ कमी करणे"
+      ],
+      "explanation": "या उपक्रमाचा उद्देश स्वयंचलित अर्ली वॉर्निंग सिस्टमचा वापर करून प्रतिक्रियात्मक दृश्य तपासणीकडून प्रतिबंधात्मक देखभालीकडे जाणे हा आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Highways Authority of India",
+    "short": "NHAI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "dec78981849b",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "odisha",
+  "category": "awards",
+  "tags": [
+   "State PSC"
+  ],
+  "source_name": "PIB Bhubaneswar",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350975",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Defence Estates Office, Odisha Circle Receives Raksha Mantri Excellence Award",
+    "one_liner": "The Defence Estates Office, Odisha Circle, was awarded the Raksha Mantri Excellence Award for its achievements in land management and digitisation.",
+    "summary": "The Defence Estates Office, Odisha Circle, Bhubaneswar, received the Raksha Mantri Excellence Award in the Land and Records Management category on Defence Estates Day 2026. The award recognises the office's efforts in managing over 11,514 acres of defence land. Key achievements include completing 95% of the land survey in challenging terrains and digitising records through the Raksha Bhoomi 5.0 portal, significantly improving land administration and protection for national defence assets.",
+    "points": [
+     "The award was presented by Raksha Mantri Shri Rajnath Singh.",
+     "The office manages over 11,514 acres of defence land in Odisha.",
+     "Approximately 95% of the defence land survey has been completed.",
+     "Digitisation was achieved through the Raksha Bhoomi 5.0 platform."
+    ],
+    "static_gk": "The Defence Estates Department functions under the Ministry of Defence and is responsible for the management of defence lands.",
+    "mcqs": [
+     {
+      "question": "In which category did the Defence Estates Office, Odisha Circle, receive the Raksha Mantri Excellence Award?",
+      "options": [
+       "Infrastructure Development",
+       "Land and Records Management",
+       "Digital Innovation",
+       "Financial Transparency"
+      ],
+      "explanation": "The office was conferred the award in the category of Land and Records Management."
+     },
+     {
+      "question": "What is the name of the digital platform used for land record digitisation mentioned in the release?",
+      "options": [
+       "Raksha Bhoomi 5.0",
+       "Raksha Digital 2.0",
+       "Bhu-Abhilekh",
+       "Defence Land Portal"
+      ],
+      "explanation": "The office utilised the Raksha Bhoomi 5.0 platform for the digitisation of land records."
+     }
+    ]
+   },
+   "bn": {
+    "title": "প্রতিরক্ষা আবাসন অফিস, ওড়িশা সার্কেল রক্ষা মন্ত্রী উৎকর্ষ পুরষ্কার লাভ করেছে",
+    "one_liner": "প্রতিরক্ষা আবাসন অফিস, ওড়িশা সার্কেল, জমি ব্যবস্থাপনা এবং ডিজিটাইজেশনে তাদের অর্জনের জন্য রক্ষা মন্ত্রী উৎকর্ষ পুরষ্কারে ভূষিত হয়েছে।",
+    "summary": "ভুবনেশ্বরের ডিফেন্স এস্টেটস অফিস, ওড়িশা সার্কেল, ডিফেন্স এস্টেটস ডে ২০২৬-এ ল্যান্ড অ্যান্ড রেকর্ডস ম্যানেজমেন্ট বিভাগে রক্ষা মন্ত্রী উৎকর্ষ পুরষ্কার লাভ করেছে। এই পুরষ্কারটি ১১,৫১৪ একরেরও বেশি প্রতিরক্ষা জমি পরিচালনার জন্য অফিসের প্রচেষ্টাকে স্বীকৃতি দেয়। মূল অর্জনের মধ্যে রয়েছে চ্যালেঞ্জিং ভূখণ্ডে ৯৫% ভূমি সমীক্ষা সম্পন্ন করা এবং রক্ষা ভূমি ৫.০ পোর্টালের মাধ্যমে রেকর্ড ডিজিটাইজ করা, যা জাতীয় প্রতিরক্ষা সম্পদের জন্য ভূমি প্রশাসন এবং সুরক্ষা উল্লেখযোগ্যভাবে উন্নত করে।",
+    "points": [
+     "পুরষ্কারটি প্রদান করেছেন রক্ষা মন্ত্রী শ্রী রাজনাথ সিং।",
+     "অফিসটি ওড়িশায় ১১,৫১৪ একরেরও বেশি প্রতিরক্ষা জমি পরিচালনা করে।",
+     "প্রতিরক্ষা ভূমি সমীক্ষার প্রায় ৯৫% সম্পন্ন হয়েছে।",
+     "রক্ষা ভূমি ৫.০ প্ল্যাটফর্মের মাধ্যমে ডিজিটাইজেশন অর্জিত হয়েছে।"
+    ],
+    "static_gk": "ডিফেন্স এস্টেটস ডিপার্টমেন্ট প্রতিরক্ষা মন্ত্রকের অধীনে কাজ করে এবং প্রতিরক্ষা জমি ব্যবস্থাপনার জন্য দায়ী।",
+    "mcqs": [
+     {
+      "question": "কোন বিভাগে ডিফেন্স এস্টেটস অফিস, ওড়িশা সার্কেল, রক্ষা মন্ত্রী উৎকর্ষ পুরষ্কার পেয়েছে?",
+      "options": [
+       "ইনফ্রাস্ট্রাকচার ডেভেলপমেন্ট",
+       "ল্যান্ড অ্যান্ড রেকর্ডস ম্যানেজমেন্ট",
+       "ডিজিটাল ইনোভেশন",
+       "ফিনান্সিয়াল ট্রান্সপারেন্সি"
+      ],
+      "explanation": "অফিসটিকে ল্যান্ড অ্যান্ড রেকর্ডস ম্যানেজমেন্ট বিভাগে পুরষ্কারে ভূষিত করা হয়েছে।"
+     },
+     {
+      "question": "বিজ্ঞপ্তিতে উল্লিখিত ভূমি রেকর্ড ডিজিটাইজেশনের জন্য ব্যবহৃত ডিজিটাল প্ল্যাটফর্মের নাম কী?",
+      "options": [
+       "রক্ষা ভূমি 5.0",
+       "রক্ষা ডিজিটাল 2.0",
+       "ভূ-অভিলেখ",
+       "ডিফেন্স ল্যান্ড পোর্টাল"
+      ],
+      "explanation": "অফিসটি ভূমি রেকর্ড ডিজিটাইজেশনের জন্য রক্ষা ভূমি ৫.০ প্ল্যাটফর্ম ব্যবহার করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "रक्षा संपदा कार्यालय (Defence Estates Office), ओडिशा सर्कल को रक्षा मंत्री उत्कृष्टता पुरस्कार मिला",
+    "one_liner": "रक्षा संपदा कार्यालय, ओडिशा सर्कल को भूमि प्रबंधन और डिजिटलीकरण में उनकी उपलब्धियों के लिए रक्षा मंत्री उत्कृष्टता पुरस्कार से सम्मानित किया गया।",
+    "summary": "रक्षा संपदा कार्यालय, ओडिशा सर्कल, भुवनेश्वर को रक्षा संपदा दिवस 2026 पर भूमि और रिकॉर्ड प्रबंधन श्रेणी में रक्षा मंत्री उत्कृष्टता पुरस्कार प्राप्त हुआ। यह पुरस्कार 11,514 एकड़ से अधिक रक्षा भूमि के प्रबंधन में कार्यालय के प्रयासों को मान्यता देता है। प्रमुख उपलब्धियों में चुनौतीपूर्ण इलाकों में 95% भूमि सर्वेक्षण पूरा करना और रक्षा भूमि 5.0 (Raksha Bhoomi 5.0) पोर्टल के माध्यम से रिकॉर्ड का डिजिटलीकरण करना शामिल है, जिससे राष्ट्रीय रक्षा संपत्तियों के लिए भूमि प्रशासन और सुरक्षा में काफी सुधार हुआ है।",
+    "points": [
+     "यह पुरस्कार रक्षा मंत्री श्री राजनाथ सिंह द्वारा प्रदान किया गया।",
+     "कार्यालय ओडिशा में 11,514 एकड़ से अधिक रक्षा भूमि का प्रबंधन करता है।",
+     "लगभग 95% रक्षा भूमि सर्वेक्षण पूरा हो चुका है।",
+     "डिजिटलीकरण रक्षा भूमि 5.0 प्लेटफॉर्म के माध्यम से हासिल किया गया था।"
+    ],
+    "static_gk": "रक्षा संपदा विभाग रक्षा मंत्रालय के अधीन कार्य करता है और रक्षा भूमि के प्रबंधन के लिए जिम्मेदार है।",
+    "mcqs": [
+     {
+      "question": "रक्षा संपदा कार्यालय, ओडिशा सर्कल ने किस श्रेणी में रक्षा मंत्री उत्कृष्टता पुरस्कार प्राप्त किया?",
+      "options": [
+       "बुनियादी ढांचा विकास",
+       "भूमि और रिकॉर्ड प्रबंधन",
+       "डिजिटल नवाचार",
+       "वित्तीय पारदर्शिता"
+      ],
+      "explanation": "कार्यालय को भूमि और रिकॉर्ड प्रबंधन श्रेणी में पुरस्कार प्रदान किया गया।"
+     },
+     {
+      "question": "रिलीज में उल्लिखित भूमि रिकॉर्ड डिजिटलीकरण के लिए उपयोग किए जाने वाले डिजिटल प्लेटफॉर्म का नाम क्या है?",
+      "options": [
+       "रक्षा भूमि 5.0",
+       "रक्षा डिजिटल 2.0",
+       "भू-अभिलेख",
+       "रक्षा भूमि पोर्टल"
+      ],
+      "explanation": "कार्यालय ने भूमि रिकॉर्ड के डिजिटलीकरण के लिए रक्षा भूमि 5.0 प्लेटफॉर्म का उपयोग किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "डिफेन्स इस्टेट्स ऑफिस, ओडिशा सर्कलला रक्षा मंत्री उत्कृष्ट पुरस्कार",
+    "one_liner": "डिफेन्स इस्टेट्स ऑफिस, ओडिशा सर्कलला जमीन व्यवस्थापन आणि डिजिटलायझेशनमधील कामगिरीबद्दल रक्षा मंत्री उत्कृष्ट पुरस्काराने सन्मानित करण्यात आले.",
+    "summary": "डिफेन्स इस्टेट्स ऑफिस, ओडिशा सर्कल, भुवनेश्वर यांना डिफेन्स इस्टेट्स डे 2026 रोजी जमीन आणि रेकॉर्ड व्यवस्थापन श्रेणीमध्ये रक्षा मंत्री उत्कृष्ट पुरस्कार मिळाला. हा पुरस्कार कार्यालयाने 11,514 एकरांहून अधिक संरक्षण जमिनीचे व्यवस्थापन करण्यासाठी केलेल्या प्रयत्नांची दखल घेतो. प्रमुख यशांमध्ये आव्हानात्मक भूप्रदेशात 95% जमीन सर्वेक्षण पूर्ण करणे आणि रक्षा भूमी 5.0 पोर्टलद्वारे रेकॉर्डचे डिजिटलायझेशन करणे यांचा समावेश आहे, ज्यामुळे जमीन प्रशासन आणि राष्ट्रीय संरक्षण मालमत्तेचे संरक्षण लक्षणीयरीत्या सुधारले आहे.",
+    "points": [
+     "हा पुरस्कार रक्षा मंत्री श्री राजनाथ सिंह यांच्या हस्ते प्रदान करण्यात आला.",
+     "हे कार्यालय ओडिशामधील 11,514 एकरांहून अधिक संरक्षण जमिनीचे व्यवस्थापन करते.",
+     "संरक्षण जमिनीचे सुमारे 95% सर्वेक्षण पूर्ण झाले आहे.",
+     "रक्षा भूमी 5.0 प्लॅटफॉर्मद्वारे डिजिटलायझेशन साध्य करण्यात आले."
+    ],
+    "static_gk": "डिफेन्स इस्टेट्स विभाग संरक्षण मंत्रालयांतर्गत कार्य करतो आणि संरक्षण जमिनीच्या व्यवस्थापनासाठी जबाबदार आहे.",
+    "mcqs": [
+     {
+      "question": "डिफेन्स इस्टेट्स ऑफिस, ओडिशा सर्कलला कोणत्या श्रेणीत रक्षा मंत्री उत्कृष्ट पुरस्कार मिळाला?",
+      "options": [
+       "पायाभूत सुविधा विकास",
+       "जमीन आणि रेकॉर्ड व्यवस्थापन",
+       "डिजिटल इनोव्हेशन",
+       "आर्थिक पारदर्शकता"
+      ],
+      "explanation": "कार्यालयाला जमीन आणि रेकॉर्ड व्यवस्थापन श्रेणीमध्ये हा पुरस्कार प्रदान करण्यात आला."
+     },
+     {
+      "question": "रिलीजमध्ये नमूद केलेल्या जमीन रेकॉर्ड डिजिटलायझेशनसाठी वापरल्या जाणाऱ्या डिजिटल प्लॅटफॉर्मचे नाव काय आहे?",
+      "options": [
+       "रक्षा भूमी 5.0",
+       "रक्षा डिजिटल 2.0",
+       "भू-अभिलेख",
+       "डिफेन्स लँड पोर्टल"
+      ],
+      "explanation": "कार्यालयाने जमीन रेकॉर्डच्या डिजिटलायझेशनसाठी रक्षा भूमी 5.0 प्लॅटफॉर्मचा वापर केला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Defence",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Odisha",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   },
+   {
+    "en": "Capital of Odisha: Bhubaneswar",
+    "bn": "ওড়িশা-এর রাজধানী: ভুবনেশ্বর",
+    "hi": "ओडिशा की राजधानी: भुवनेश्वर",
+    "mr": "ओडिशा ची राजधानी: भुवनेश्वर"
+   }
+  ]
+ },
+ {
+  "id": "db4cbe326a1b",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "sikkim",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Gangtok",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350989",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "India–EU Free Trade Agreement Opens Export Opportunities for Sikkim",
+    "one_liner": "The India–EU Free Trade Agreement, signed on 16 December 2026, provides Sikkim with zero-duty access to European markets for key sectors.",
+    "summary": "Following the signing of the India–EU Free Trade Agreement on 16 December 2026, Sikkim is set to benefit from preferential market access. The agreement eliminates tariffs on major state exports, including pharmaceuticals, organic spices, tea, and handicrafts. By providing zero-duty access to the EU, the agreement aims to boost local MSMEs, attract European investment, and integrate Sikkim's organic and manufacturing clusters into global supply chains, fostering inclusive economic growth across the state.",
+    "points": [
+     "The India–EU FTA was signed on 16 December 2026.",
+     "Pharmaceuticals receive 100% immediate zero-duty access to the EU market.",
+     "Textiles and handicrafts benefit from 100% immediate zero-duty access.",
+     "Key beneficiary clusters include Rangpo, Namchi, Temi, and Gangtok."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "When was the India–EU Free Trade Agreement signed?",
+      "options": [
+       "17 December 2026",
+       "16 December 2026",
+       "15 December 2026",
+       "18 December 2026"
+      ],
+      "explanation": "The India–EU Free Trade Agreement was signed on 16 December 2026."
+     },
+     {
+      "question": "Which sector in Sikkim receives 100% immediate zero-duty access to the EU market under the FTA?",
+      "options": [
+       "Automotive",
+       "Pharmaceuticals",
+       "Marine Products",
+       "Cereals"
+      ],
+      "explanation": "The release specifies that pharmaceuticals receive 100% immediate zero-duty access to the EU market."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারত-ইইউ মুক্ত বাণিজ্য চুক্তি সিকিমের জন্য রপ্তানির সুযোগ উন্মুক্ত করেছে",
+    "one_liner": "১৬ ডিসেম্বর ২০২৬ তারিখে স্বাক্ষরিত ভারত-ইইউ মুক্ত বাণিজ্য চুক্তি, মূল খাতগুলির জন্য ইউরোপীয় বাজারে সিকিমকে শুল্কমুক্ত প্রবেশাধিকার প্রদান করে।",
+    "summary": "১৬ ডিসেম্বর ২০২৬ তারিখে ভারত-ইইউ মুক্ত বাণিজ্য চুক্তি স্বাক্ষরিত হওয়ার পর, সিকিম অগ্রাধিকারমূলক বাজার অ্যাক্সেসের সুবিধা পেতে চলেছে। চুক্তিটি ফার্মাসিউটিক্যালস, জৈব মশলা, চা এবং হস্তশিল্প সহ প্রধান রাষ্ট্রীয় রপ্তানির উপর শুল্ক দূর করে। ইইউ-তে শূন্য-শুল্ক অ্যাক্সেস প্রদান করে, চুক্তিটির লক্ষ্য স্থানীয় এমএসএমইগুলিকে উৎসাহিত করা, ইউরোপীয় বিনিয়োগ আকর্ষণ করা এবং বিশ্বব্যাপী সরবরাহ শৃঙ্খলে সিকিমের জৈব এবং উত্পাদন ক্লাস্টারগুলিকে একীভূত করা, রাজ্যে অন্তর্ভুক্তিমূলক অর্থনৈতিক প্রবৃদ্ধি বৃদ্ধি করা।",
+    "points": [
+     "ভারত-ইইউ এফটিএ ১৬ ডিসেম্বর ২০২৬ তারিখে স্বাক্ষরিত হয়েছিল।",
+     "ফার্মাসিউটিক্যালস ইইউ বাজারে ১০০% তাত্ক্ষণিক শূন্য-শুল্ক অ্যাক্সেস পায়।",
+     "টেক্সটাইল এবং হস্তশিল্প ১০০% তাৎক্ষণিক শূন্য-শুল্ক অ্যাক্সেস থেকে উপকৃত হয়।",
+     "প্রধান সুবিধাভোগী ক্লাস্টারগুলির মধ্যে রয়েছে রংপো, নামচি, তেমী এবং গ্যাংটক।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ভারত-ইইউ মুক্ত বাণিজ্য চুক্তি কখন স্বাক্ষরিত হয়েছিল?",
+      "options": [
+       "১৭ ডিসেম্বর ২০২৬",
+       "১৬ ডিসেম্বর ২০২৬",
+       "১৫ ডিসেম্বর ২০২৬",
+       "১৮ ডিসেম্বর ২০২৬"
+      ],
+      "explanation": "ভারত-ইইউ মুক্ত বাণিজ্য চুক্তি ১৬ ডিসেম্বর ২০২৬ তারিখে স্বাক্ষরিত হয়েছিল।"
+     },
+     {
+      "question": "এফটিএ-এর অধীনে সিকিমের কোন খাত ইইউ বাজারে ১০০% তাৎক্ষণিক শূন্য-শুল্ক অ্যাক্সেস পায়?",
+      "options": [
+       "অটোমোটিভ",
+       "ফার্মাসিউটিক্যালস",
+       "মেরিন প্রোডাক্টস",
+       "সিরিয়ালস"
+      ],
+      "explanation": "বিজ্ঞপ্তিতে নির্দিষ্ট করা হয়েছে যে ফার্মাসিউটিক্যালস ইইউ বাজারে ১০০% তাৎক্ষণিক শূন্য-শুল্ক অ্যাক্সেস পায়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत-यूरोपीय संघ (India-EU) मुक्त व्यापार समझौता सिक्किम के लिए निर्यात के अवसर खोलता है",
+    "one_liner": "16 दिसंबर 2026 को हस्ताक्षरित भारत-यूरोपीय संघ मुक्त व्यापार समझौता, सिक्किम को प्रमुख क्षेत्रों के लिए यूरोपीय बाजारों तक शून्य-शुल्क पहुंच प्रदान करता है।",
+    "summary": "16 दिसंबर 2026 को भारत-यूरोपीय संघ मुक्त व्यापार समझौते पर हस्ताक्षर के बाद, सिक्किम तरजीही बाजार पहुंच से लाभान्वित होने के लिए तैयार है। यह समझौता फार्मास्यूटिकल्स, जैविक मसालों, चाय और हस्तशिल्प सहित प्रमुख राज्य निर्यात पर शुल्क समाप्त करता है। यूरोपीय संघ तक शून्य-शुल्क पहुंच प्रदान करके, समझौते का उद्देश्य स्थानीय MSMEs को बढ़ावा देना, यूरोपीय निवेश को आकर्षित करना और सिक्किम के जैविक और विनिर्माण समूहों को वैश्विक आपूर्ति श्रृंखलाओं में एकीकृत करना है, जिससे पूरे राज्य में समावेशी आर्थिक विकास को बढ़ावा मिले।",
+    "points": [
+     "भारत-यूरोपीय संघ FTA पर 16 दिसंबर 2026 को हस्ताक्षर किए गए थे।",
+     "फार्मास्यूटिकल्स को यूरोपीय संघ के बाजार में 100% तत्काल शून्य-शुल्क पहुंच प्राप्त है।",
+     "कपड़ा और हस्तशिल्प 100% तत्काल शून्य-शुल्क पहुंच से लाभान्वित होते हैं।",
+     "प्रमुख लाभार्थी समूहों में रंगपो, नामची, तेमी और गंगटोक शामिल हैं।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "भारत-यूरोपीय संघ मुक्त व्यापार समझौते पर हस्ताक्षर कब किए गए थे?",
+      "options": [
+       "17 दिसंबर 2026",
+       "16 दिसंबर 2026",
+       "15 दिसंबर 2026",
+       "18 दिसंबर 2026"
+      ],
+      "explanation": "भारत-यूरोपीय संघ मुक्त व्यापार समझौते पर 16 दिसंबर 2026 को हस्ताक्षर किए गए थे।"
+     },
+     {
+      "question": "FTA के तहत सिक्किम में कौन सा क्षेत्र यूरोपीय संघ के बाजार में 100% तत्काल शून्य-शुल्क पहुंच प्राप्त करता है?",
+      "options": [
+       "ऑटोमोटिव",
+       "फार्मास्यूटिकल्स",
+       "समुद्री उत्पाद",
+       "अनाज"
+      ],
+      "explanation": "रिलीज में निर्दिष्ट है कि फार्मास्यूटिकल्स को यूरोपीय संघ के बाजार में 100% तत्काल शून्य-शुल्क पहुंच प्राप्त है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारत-EU मुक्त व्यापार करारामुळे सिक्कीमसाठी निर्यातीच्या संधी",
+    "one_liner": "16 डिसेंबर 2026 रोजी स्वाक्षरी झालेला भारत-EU मुक्त व्यापार करार (FTA) सिक्कीमला प्रमुख क्षेत्रांसाठी युरोपियन बाजारपेठेत शून्य-शुल्क प्रवेश प्रदान करतो.",
+    "summary": "16 डिसेंबर 2026 रोजी भारत-EU मुक्त व्यापार करारावर स्वाक्षरी झाल्यानंतर, सिक्कीमला प्राधान्य बाजार प्रवेशाचा लाभ मिळणार आहे. हा करार औषधनिर्माण, सेंद्रिय मसाले, चहा आणि हस्तकला यांसह प्रमुख राज्य निर्यातीवरील शुल्क रद्द करतो. EU ला शून्य-शुल्क प्रवेश प्रदान करून, या कराराचा उद्देश स्थानिक MSMEs ला चालना देणे, युरोपियन गुंतवणूक आकर्षित करणे आणि सिक्कीमचे सेंद्रिय आणि उत्पादन क्लस्टर्स जागतिक पुरवठा साखळीत समाकलित करणे, ज्यामुळे संपूर्ण राज्यात सर्वसमावेशक आर्थिक वाढ होईल.",
+    "points": [
+     "भारत-EU FTA वर 16 डिसेंबर 2026 रोजी स्वाक्षरी झाली.",
+     "औषधनिर्माण क्षेत्राला EU बाजारपेठेत 100% त्वरित शून्य-शुल्क प्रवेश मिळतो.",
+     "कापड आणि हस्तकला उद्योगांना 100% त्वरित शून्य-शुल्क प्रवेशाचा लाभ मिळतो.",
+     "रंगपो, नामची, तेमी आणि गंगटोक हे प्रमुख लाभार्थी क्लस्टर्स आहेत."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "भारत-EU मुक्त व्यापार करारावर स्वाक्षरी कधी झाली?",
+      "options": [
+       "17 डिसेंबर 2026",
+       "16 डिसेंबर 2026",
+       "15 डिसेंबर 2026",
+       "18 डिसेंबर 2026"
+      ],
+      "explanation": "भारत-EU मुक्त व्यापार करारावर 16 डिसेंबर 2026 रोजी स्वाक्षरी झाली."
+     },
+     {
+      "question": "FTA अंतर्गत सिक्कीममधील कोणत्या क्षेत्राला EU बाजारपेठेत 100% त्वरित शून्य-शुल्क प्रवेश मिळतो?",
+      "options": [
+       "ऑटोमोटिव्ह",
+       "औषधनिर्माण (Pharmaceuticals)",
+       "सागरी उत्पादने",
+       "तृणधान्ये"
+      ],
+      "explanation": "रिलीजमध्ये नमूद केले आहे की औषधनिर्माण क्षेत्राला EU बाजारपेठेत 100% त्वरित शून्य-शुल्क प्रवेश मिळतो."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Sikkim",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "European Union",
+    "short": "EU",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Sikkim: Gangtok",
+    "bn": "সিকিম-এর রাজধানী: গ্যাংটক",
+    "hi": "सिक्किम की राजधानी: गंगटोक",
+    "mr": "सिक्किम ची राजधानी: गंगटोक"
+   },
+   {
+    "en": "Headquarters of European Union: Brussels",
+    "bn": "ইউরোপীয় ইউনিয়ন-এর সদর দপ্তর: ব্রাসেলস",
+    "hi": "यूरोपीय संघ का मुख्यालय: ब्रसेल्स",
+    "mr": "युरोपीय संघ चे मुख्यालय: ब्रसेल्स"
+   },
+   {
+    "en": "European Union was established in 1993",
+    "bn": "ইউরোপীয় ইউনিয়ন প্রতিষ্ঠিত হয় 1993 সালে",
+    "hi": "यूरोपीय संघ की स्थापना: 1993",
+    "mr": "युरोपीय संघ ची स्थापना: 1993"
+   }
+  ]
+ },
+ {
+  "id": "e99b89a3409d",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "andhra_pradesh",
+  "category": "schemes",
+  "tags": [
+   "State PSC",
+   "UPSC"
+  ],
+  "source_name": "PIB Vijayawada",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350987",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Andhra Pradesh to become major Green Hydrogen Hub",
+    "one_liner": "Union Minister Pralhad Joshi announced a Rs.1.85 lakh crore investment for the Pudimadaka Green Hydrogen Hub in Andhra Pradesh.",
+    "summary": "Union Minister Pralhad Joshi inaugurated the Green Hydrogen Summit 2026 in Amaravati, Andhra Pradesh. The state is set to become a major green hydrogen hub with an envisaged investment of Rs.1.85 lakh crore at Pudimadaka. The project includes a 3 GW electrolyser manufacturing capacity and 8.2 lakh tonnes annual green hydrogen production. Additionally, the Centre will provide Rs.21,000 crore for the Green Energy Corridor and Rs.1,200 crore for a new incentive scheme for small domestic green ammonia producers.",
+    "points": [
+     "Pudimadaka Green Hydrogen Hub investment: Rs.1.85 lakh crore.",
+     "Electrolyser manufacturing capacity: 3 GW.",
+     "Annual green hydrogen production capacity: 8.2 lakh tonnes.",
+     "Centre support for Green Energy Corridor: Rs.21,000 crore."
+    ],
+    "static_gk": "The National Green Hydrogen Mission was launched by the Government of India to make India a global hub for the production, usage and export of Green Hydrogen.",
+    "mcqs": [
+     {
+      "question": "What is the envisaged investment for the Pudimadaka Green Hydrogen Hub in Andhra Pradesh?",
+      "options": [
+       "Rs.1.200 crore",
+       "Rs.21,000 crore",
+       "Rs.1.85 lakh crore",
+       "Rs.1.57 lakh crore"
+      ],
+      "explanation": "The Pudimadaka Green Hydrogen Hub is being developed with an envisaged investment of Rs.1.85 lakh crore."
+     },
+     {
+      "question": "Which state is hosting the Green Hydrogen Summit 2026?",
+      "options": [
+       "Telangana",
+       "Andhra Pradesh",
+       "Gujarat",
+       "Maharashtra"
+      ],
+      "explanation": "The Green Hydrogen Summit 2026 is being held at SRM University-AP, Amaravati, Andhra Pradesh."
+     }
+    ]
+   },
+   "bn": {
+    "title": "অন্ধ্রপ্রদেশ একটি প্রধান গ্রিন হাইড্রোজেন হাব হয়ে উঠবে",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী প্রহ্লাদ জোশী অন্ধ্রপ্রদেশের পুদিমাদাকা গ্রিন হাইড্রোজেন হাবের জন্য ১.৮৫ লক্ষ কোটি টাকার বিনিয়োগের ঘোষণা করেছেন।",
+    "summary": "কেন্দ্রীয় মন্ত্রী প্রহ্লাদ জোশী অন্ধ্রপ্রদেশের অমরাবতীতে গ্রিন হাইড্রোজেন সামিট ২০২৬-এর উদ্বোধন করেছেন। পুদিমাদাকায় ১.৮৫ লক্ষ কোটি টাকার পরিকল্পিত বিনিয়োগের মাধ্যমে রাজ্যটি একটি প্রধান গ্রিন হাইড্রোজেন হাব হয়ে উঠতে চলেছে। এই প্রকল্পের মধ্যে ৩ জিডব্লিউ (GW) ইলেক্ট্রোলাইজার উৎপাদন ক্ষমতা এবং বার্ষিক ৮.২ লক্ষ টন গ্রিন হাইড্রোজেন উৎপাদন অন্তর্ভুক্ত রয়েছে। এছাড়াও, কেন্দ্র গ্রিন এনার্জি করিডোরের জন্য ২১,০০০ কোটি টাকা এবং ছোট দেশীয় গ্রিন অ্যামোনিয়া উৎপাদনকারীদের জন্য একটি নতুন প্রণোদনা প্রকল্পের জন্য ১,২০০ কোটি টাকা প্রদান করবে।",
+    "points": [
+     "পুদিমাদাকা গ্রিন হাইড্রোজেন হাব বিনিয়োগ: ১.৮৫ লক্ষ কোটি টাকা।",
+     "ইলেক্ট্রোলাইজার উৎপাদন ক্ষমতা: ৩ জিডব্লিউ (GW)।",
+     "বার্ষিক গ্রিন হাইড্রোজেন উৎপাদন ক্ষমতা: ৮.২ লক্ষ টন।",
+     "গ্রিন এনার্জি করিডোরের জন্য কেন্দ্রের সহায়তা: ২১,০০০ কোটি টাকা।"
+    ],
+    "static_gk": "ন্যাশনাল গ্রিন হাইড্রোজেন মিশন ভারত সরকার কর্তৃক চালু করা হয়েছিল যাতে ভারতকে গ্রিন হাইড্রোজেনের উৎপাদন, ব্যবহার এবং রপ্তানির একটি বিশ্বব্যাপী হাব হিসেবে গড়ে তোলা যায়।",
+    "mcqs": [
+     {
+      "question": "অন্ধ্রপ্রদেশের পুদিমাদাকা গ্রিন হাইড্রোজেন হাবের জন্য পরিকল্পিত বিনিয়োগ কত?",
+      "options": [
+       "১,২০০ কোটি টাকা",
+       "২১,০০০ কোটি টাকা",
+       "১.৮৫ লক্ষ কোটি টাকা",
+       "১.৫৭ লক্ষ কোটি টাকা"
+      ],
+      "explanation": "পুদিমাদাকা গ্রিন হাইড্রোজেন হাব ১.৮৫ লক্ষ কোটি টাকার পরিকল্পিত বিনিয়োগে তৈরি করা হচ্ছে।"
+     },
+     {
+      "question": "কোন রাজ্য গ্রিন হাইড্রোজেন সামিট ২০২৬ আয়োজন করছে?",
+      "options": [
+       "তেলেঙ্গানা",
+       "অন্ধ্রপ্রদেশ",
+       "গুজরাট",
+       "মহারাষ্ট্র"
+      ],
+      "explanation": "গ্রিন হাইড্রোজেন সামিট ২০২৬ অন্ধ্রপ্রদেশের অমরাবতীর এসআরএম (SRM) ইউনিভার্সিটি-এপি-তে অনুষ্ঠিত হচ্ছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आंध्र प्रदेश बनेगा प्रमुख ग्रीन हाइड्रोजन हब",
+    "one_liner": "केंद्रीय मंत्री प्रल्हाद जोशी ने आंध्र प्रदेश में पुडीमडका ग्रीन हाइड्रोजन हब के लिए 1.85 लाख करोड़ रुपये के निवेश की घोषणा की।",
+    "summary": "केंद्रीय मंत्री प्रल्हाद जोशी ने अमरावती, आंध्र प्रदेश में ग्रीन हाइड्रोजन सम्मिट 2026 (Green Hydrogen Summit 2026) का उद्घाटन किया। पुडीमडका में 1.85 लाख करोड़ रुपये के प्रस्तावित निवेश के साथ यह राज्य एक प्रमुख ग्रीन हाइड्रोजन हब बनने के लिए तैयार है। इस परियोजना में 3 गीगावाट (GW) इलेक्ट्रोलाइज़र निर्माण क्षमता और 8.2 लाख टन वार्षिक ग्रीन हाइड्रोजन उत्पादन शामिल है। इसके अतिरिक्त, केंद्र सरकार ग्रीन एनर्जी कॉरिडोर (Green Energy Corridor) के लिए 21,000 करोड़ रुपये और छोटे घरेलू ग्रीन अमोनिया उत्पादकों के लिए एक नई प्रोत्साहन योजना के तहत 1,200 करोड़ रुपये प्रदान करेगी।",
+    "points": [
+     "पुडीमडका ग्रीन हाइड्रोजन हब निवेश: 1.85 लाख करोड़ रुपये।",
+     "इलेक्ट्रोलाइज़र निर्माण क्षमता: 3 गीगावाट (GW)।",
+     "वार्षिक ग्रीन हाइड्रोजन उत्पादन क्षमता: 8.2 लाख टन।",
+     "ग्रीन एनर्जी कॉरिडोर के लिए केंद्र की सहायता: 21,000 करोड़ रुपये।"
+    ],
+    "static_gk": "भारत को ग्रीन हाइड्रोजन के उत्पादन, उपयोग और निर्यात का वैश्विक हब बनाने के लिए भारत सरकार द्वारा राष्ट्रीय ग्रीन हाइड्रोजन मिशन (National Green Hydrogen Mission) शुरू किया गया था।",
+    "mcqs": [
+     {
+      "question": "आंध्र प्रदेश में पुडीमडका ग्रीन हाइड्रोजन हब के लिए प्रस्तावित निवेश कितना है?",
+      "options": [
+       "1,200 करोड़ रुपये",
+       "21,000 करोड़ रुपये",
+       "1.85 लाख करोड़ रुपये",
+       "1.57 लाख करोड़ रुपये"
+      ],
+      "explanation": "पुडीमडका ग्रीन हाइड्रोजन हब 1.85 लाख करोड़ रुपये के प्रस्तावित निवेश के साथ विकसित किया जा रहा है।"
+     },
+     {
+      "question": "कौन सा राज्य ग्रीन हाइड्रोजन सम्मिट 2026 की मेजबानी कर रहा है?",
+      "options": [
+       "तेलंगाना",
+       "आंध्र प्रदेश",
+       "गुजरात",
+       "महाराष्ट्र"
+      ],
+      "explanation": "ग्रीन हाइड्रोजन सम्मिट 2026 एसआरएम यूनिवर्सिटी-एपी, अमरावती, आंध्र प्रदेश में आयोजित किया जा रहा है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आंध्र प्रदेश प्रमुख ग्रीन हायड्रोजन हब बनणार",
+    "one_liner": "केंद्रीय मंत्री प्रल्हाद जोशी यांनी आंध्र प्रदेशातील पुदिमाडाका ग्रीन हायड्रोजन हबसाठी १.८५ लाख कोटी रुपयांच्या गुंतवणुकीची घोषणा केली.",
+    "summary": "केंद्रीय मंत्री प्रल्हाद जोशी यांनी अमरावती, आंध्र प्रदेश येथे ग्रीन हायड्रोजन समिट २०२६ चे उद्घाटन केले. पुदिमाडाका येथे १.८५ लाख कोटी रुपयांच्या नियोजित गुंतवणुकीसह हे राज्य एक प्रमुख ग्रीन हायड्रोजन हब बनणार आहे. या प्रकल्पात ३ GW इलेक्ट्रोलायझर उत्पादन क्षमता आणि वार्षिक ८.२ लाख टन ग्रीन हायड्रोजन उत्पादनाचा समावेश आहे. याव्यतिरिक्त, केंद्र सरकार ग्रीन एनर्जी कॉरिडॉरसाठी २१,००० कोटी रुपये आणि लहान घरगुती ग्रीन अमोनिया उत्पादकांसाठी नवीन प्रोत्साहन योजनेसाठी १,२०० कोटी रुपये प्रदान करेल.",
+    "points": [
+     "पुदिमाडाका ग्रीन हायड्रोजन हब गुंतवणूक: १.८५ लाख कोटी रुपये.",
+     "इलेक्ट्रोलायझर उत्पादन क्षमता: ३ GW.",
+     "वार्षिक ग्रीन हायड्रोजन उत्पादन क्षमता: ८.२ लाख टन.",
+     "ग्रीन एनर्जी कॉरिडॉरसाठी केंद्राचे सहाय्य: २१,००० कोटी रुपये."
+    ],
+    "static_gk": "नॅशनल ग्रीन हायड्रोजन मिशन (National Green Hydrogen Mission) भारत सरकारने ग्रीन हायड्रोजनचे उत्पादन, वापर आणि निर्यातीसाठी भारताला जागतिक केंद्र बनवण्यासाठी सुरू केले आहे.",
+    "mcqs": [
+     {
+      "question": "आंध्र प्रदेशातील पुदिमाडाका ग्रीन हायड्रोजन हबसाठी नियोजित गुंतवणूक किती आहे?",
+      "options": [
+       "१,२०० कोटी रुपये",
+       "२१,००० कोटी रुपये",
+       "१.८५ लाख कोटी रुपये",
+       "१.५७ लाख कोटी रुपये"
+      ],
+      "explanation": "पुदिमाडाका ग्रीन हायड्रोजन हब १.८५ लाख कोटी रुपयांच्या नियोजित गुंतवणुकीसह विकसित केले जात आहे."
+     },
+     {
+      "question": "कोणते राज्य ग्रीन हायड्रोजन समिट २०२६ चे आयोजन करत आहे?",
+      "options": [
+       "तेलंगणा",
+       "आंध्र प्रदेश",
+       "गुजरात",
+       "महाराष्ट्र"
+      ],
+      "explanation": "ग्रीन हायड्रोजन समिट २०२६ एसआरएम युनिव्हर्सिटी-एपी (SRM University-AP), अमरावती, आंध्र प्रदेश येथे आयोजित केली जात आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of New and Renewable Energy",
+    "short": "MNRE",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Andhra Pradesh",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Capital of Andhra Pradesh: Amaravati",
+    "bn": "অন্ধ্রপ্রদেশ-এর রাজধানী: অমরাবতী, অন্ধ্রপ্রদেশ",
+    "hi": "आन्ध्र प्रदेश की राजधानी: अमरावती, आन्ध्र प्रदेश",
+    "mr": "आंध्र प्रदेश ची राजधानी: अमरावती"
+   }
+  ]
+ },
+ {
+  "id": "44da7f5485b5",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "west_bengal",
+  "category": "economy",
+  "tags": [
+   "State PSC",
+   "WBCS"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351065",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "APEDA facilitates first export of GI-tagged rice to USA",
+    "one_liner": "APEDA facilitated the first-ever export of 5 MT of Tulaipanji and 8 MT of Gobindabhog rice from West Bengal to the USA.",
+    "summary": "The Agricultural and Processed Food Products Export Development Authority (APEDA) has facilitated the first-ever export of GI-tagged Tulaipanji and Gobindabhog rice varieties from West Bengal to the United States. A total of 5 MT of Tulaipanji and 8 MT of Gobindabhog rice were shipped to Tacoma Port, Washington. This initiative aims to expand the international market presence of India's indigenous rice varieties and improve market realization for local farmers.",
+    "points": [
+     "Exported 5 MT of Tulaipanji rice.",
+     "Exported 8 MT of Gobindabhog rice.",
+     "Destination: Tacoma Port, Washington, USA.",
+     "Exporting firm: M/s Standard Traders."
+    ],
+    "static_gk": "GI tag stands for Geographical Indication tag, used for products that have a specific geographical origin and possess qualities or a reputation that are due to that origin.",
+    "mcqs": [
+     {
+      "question": "Which two rice varieties from West Bengal were exported to the USA?",
+      "options": [
+       "Basmati and Sona Masuri",
+       "Tulaipanji and Gobindabhog",
+       "Ambemohar and Wada Kolam",
+       "Joha and Red Rice"
+      ],
+      "explanation": "APEDA facilitated the export of GI-tagged Tulaipanji and Gobindabhog rice from West Bengal to the USA."
+     },
+     {
+      "question": "Which organization facilitated the export of GI-tagged rice to the USA?",
+      "options": [
+       "FSSAI",
+       "APEDA",
+       "NABARD",
+       "TRIFED"
+      ],
+      "explanation": "The Agricultural and Processed Food Products Export Development Authority (APEDA) facilitated the export."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এপিইডিএ (APEDA) মার্কিন যুক্তরাষ্ট্রে জিআই (GI)-ট্যাগযুক্ত চালের প্রথম রপ্তানি সহজতর করেছে",
+    "one_liner": "এপিইডিএ (APEDA) পশ্চিমবঙ্গ থেকে মার্কিন যুক্তরাষ্ট্রে ৫ মেট্রিক টন তুলাইপাঞ্জি এবং ৮ মেট্রিক টন গোবিন্দভোগ চালের প্রথম রপ্তানি সহজতর করেছে।",
+    "summary": "এগ্রিকালচারাল অ্যান্ড প্রসেসড ফুড প্রোডাক্টস এক্সপোর্ট ডেভেলপমেন্ট অথরিটি (APEDA) পশ্চিমবঙ্গ থেকে জিআই (GI)-ট্যাগযুক্ত তুলাইপাঞ্জি এবং গোবিন্দভোগ চালের প্রথম রপ্তানি মার্কিন যুক্তরাষ্ট্রে সহজতর করেছে। মোট ৫ মেট্রিক টন তুলাইপাঞ্জি এবং ৮ মেট্রিক টন গোবিন্দভোগ চাল ওয়াশিংটনের টাকোমা বন্দরে পাঠানো হয়েছে। এই উদ্যোগের লক্ষ্য হলো ভারতের দেশীয় চালের জাতগুলোর আন্তর্জাতিক বাজারের উপস্থিতি বাড়ানো এবং স্থানীয় কৃষকদের জন্য বাজার থেকে প্রাপ্ত আয় উন্নত করা।",
+    "points": [
+     "৫ মেট্রিক টন তুলাইপাঞ্জি চাল রপ্তানি করা হয়েছে।",
+     "৮ মেট্রিক টন গোবিন্দভোগ চাল রপ্তানি করা হয়েছে।",
+     "গন্তব্য: টাকোমা বন্দর, ওয়াশিংটন, মার্কিন যুক্তরাষ্ট্র।",
+     "রপ্তানিকারক সংস্থা: এম/এস স্ট্যান্ডার্ড ট্রেডার্স।"
+    ],
+    "static_gk": "জিআই (GI) ট্যাগ মানে জিওগ্রাফিক্যাল ইন্ডিকেশন ট্যাগ, যা সেইসব পণ্যের জন্য ব্যবহৃত হয় যেগুলোর একটি নির্দিষ্ট ভৌগোলিক উৎস রয়েছে এবং সেই উৎসের কারণে তাদের বিশেষ গুণমান বা খ্যাতি রয়েছে।",
+    "mcqs": [
+     {
+      "question": "পশ্চিমবঙ্গের কোন দুটি চালের জাত মার্কিন যুক্তরাষ্ট্রে রপ্তানি করা হয়েছে?",
+      "options": [
+       "বাসমতি এবং সোনা মসুরি",
+       "তুলাইপাঞ্জি এবং গোবিন্দভোগ",
+       "আম্বেমোহর এবং ওয়াদা কোলাম",
+       "জোহা এবং লাল চাল"
+      ],
+      "explanation": "এপিইডিএ (APEDA) পশ্চিমবঙ্গ থেকে জিআই (GI)-ট্যাগযুক্ত তুলাইপাঞ্জি এবং গোবিন্দভোগ চাল মার্কিন যুক্তরাষ্ট্রে রপ্তানি সহজতর করেছে।"
+     },
+     {
+      "question": "কোন সংস্থা মার্কিন যুক্তরাষ্ট্রে জিআই (GI)-ট্যাগযুক্ত চাল রপ্তানি সহজতর করেছে?",
+      "options": [
+       "এফএসএসএআই (FSSAI)",
+       "এপিইডিএ (APEDA)",
+       "নাবার্ড (NABARD)",
+       "ট্রাইফেড (TRIFED)"
+      ],
+      "explanation": "এগ্রিকালচারাল অ্যান্ড প্রসেসড ফুড প্রোডাক্টস এক্সপোর্ট ডেভেলপমেন্ট অথরিটি (APEDA) এই রপ্তানি সহজতর করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "एपीडा (APEDA) ने अमेरिका को जीआई-टैग वाले चावल के पहले निर्यात को सुगम बनाया",
+    "one_liner": "एपीडा (APEDA) ने पश्चिम बंगाल से अमेरिका को 5 मीट्रिक टन तुलाईपंजी और 8 मीट्रिक टन गोविंदभोग चावल के पहले निर्यात को सुगम बनाया।",
+    "summary": "कृषि और प्रसंस्कृत खाद्य उत्पाद निर्यात विकास प्राधिकरण (APEDA) ने पश्चिम बंगाल से संयुक्त राज्य अमेरिका को जीआई-टैग प्राप्त तुलाईपंजी और गोविंदभोग चावल की किस्मों के पहले निर्यात को सुगम बनाया है। कुल 5 मीट्रिक टन तुलाईपंजी और 8 मीट्रिक टन गोविंदभोग चावल वाशिंगटन के तकोमा पोर्ट (Tacoma Port) भेजे गए। इस पहल का उद्देश्य भारत की स्वदेशी चावल की किस्मों की अंतरराष्ट्रीय बाजार में उपस्थिति का विस्तार करना और स्थानीय किसानों के लिए बाजार मूल्य प्राप्ति में सुधार करना है।",
+    "points": [
+     "5 मीट्रिक टन तुलाईपंजी चावल का निर्यात किया गया।",
+     "8 मीट्रिक टन गोविंदभोग चावल का निर्यात किया गया।",
+     "गंतव्य: तकोमा पोर्ट, वाशिंगटन, अमेरिका।",
+     "निर्यातक फर्म: मेसर्स स्टैंडर्ड ट्रेडर्स (M/s Standard Traders)।"
+    ],
+    "static_gk": "जीआई टैग का मतलब भौगोलिक संकेत (Geographical Indication) टैग है, जिसका उपयोग उन उत्पादों के लिए किया जाता है जिनकी एक विशिष्ट भौगोलिक उत्पत्ति होती है और उस उत्पत्ति के कारण उनमें विशेष गुण या प्रतिष्ठा होती है।",
+    "mcqs": [
+     {
+      "question": "पश्चिम बंगाल से चावल की कौन सी दो किस्में अमेरिका को निर्यात की गईं?",
+      "options": [
+       "बासमती और सोना मसूरी",
+       "तुलाईपंजी और गोविंदभोग",
+       "आंबेमोहर और वाडा कोलम",
+       "जोहा और लाल चावल"
+      ],
+      "explanation": "एपीडा (APEDA) ने पश्चिम बंगाल से जीआई-टैग प्राप्त तुलाईपंजी और गोविंदभोग चावल के अमेरिका को निर्यात को सुगम बनाया।"
+     },
+     {
+      "question": "किस संगठन ने अमेरिका को जीआई-टैग वाले चावल के निर्यात को सुगम बनाया?",
+      "options": [
+       "FSSAI",
+       "APEDA",
+       "NABARD",
+       "TRIFED"
+      ],
+      "explanation": "कृषि और प्रसंस्कृत खाद्य उत्पाद निर्यात विकास प्राधिकरण (APEDA) ने इस निर्यात को सुगम बनाया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "APEDA ने GI-टॅग असलेल्या तांदळाची अमेरिकेला पहिली निर्यात सुलभ केली",
+    "one_liner": "APEDA ने पश्चिम बंगालमधून ५ मेट्रिक टन तुलाईपांजी आणि ८ मेट्रिक टन गोबिंदभोग तांदळाची अमेरिकेला पहिली निर्यात सुलभ केली.",
+    "summary": "ॲग्रिकल्चरल अँड प्रोसेस्ड फूड प्रॉडक्ट्स एक्सपोर्ट डेव्हलपमेंट अथॉरिटी (APEDA) ने पश्चिम बंगालमधील जीआय (GI) टॅग असलेल्या तुलाईपांजी आणि गोबिंदभोग तांदळाच्या जातींची अमेरिकेला पहिली निर्यात सुलभ केली आहे. एकूण ५ मेट्रिक टन तुलाईपांजी आणि ८ मेट्रिक टन गोबिंदभोग तांदूळ टॅकोमा पोर्ट, वॉशिंग्टन येथे पाठवण्यात आले. या उपक्रमाचा उद्देश भारताच्या स्थानिक तांदळाच्या जातींची आंतरराष्ट्रीय बाजारपेठेत उपस्थिती वाढवणे आणि स्थानिक शेतकऱ्यांसाठी बाजारपेठेतील प्राप्ती सुधारणे हा आहे.",
+    "points": [
+     "५ मेट्रिक टन तुलाईपांजी तांदळाची निर्यात.",
+     "८ मेट्रिक टन गोबिंदभोग तांदळाची निर्यात.",
+     "गंतव्य स्थान: टॅकोमा पोर्ट, वॉशिंग्टन, अमेरिका.",
+     "निर्यात करणारी संस्था: मेसर्स स्टँडर्ड ट्रेडर्स."
+    ],
+    "static_gk": "जीआय (GI) टॅग म्हणजे जिओग्राफिकल इंडिकेशन टॅग, जो विशिष्ट भौगोलिक उगम असलेल्या उत्पादनांसाठी वापरला जातो आणि ज्या उत्पादनांचे गुणधर्म किंवा प्रतिष्ठा त्या उगमस्थानामुळे असते.",
+    "mcqs": [
+     {
+      "question": "पश्चिम बंगालमधील तांदळाच्या कोणत्या दोन जाती अमेरिकेला निर्यात केल्या गेल्या?",
+      "options": [
+       "बासमती आणि सोना मसुरी",
+       "तुलाईपांजी आणि गोबिंदभोग",
+       "आंबेमोहर आणि वाडा कोलम",
+       "जोहा आणि रेड राईस"
+      ],
+      "explanation": "APEDA ने पश्चिम बंगालमधील जीआय-टॅग असलेल्या तुलाईपांजी आणि गोबिंदभोग तांदळाची अमेरिकेला निर्यात सुलभ केली."
+     },
+     {
+      "question": "जीआय-टॅग असलेल्या तांदळाची अमेरिकेला निर्यात कोणत्या संस्थेने सुलभ केली?",
+      "options": [
+       "FSSAI",
+       "APEDA",
+       "NABARD",
+       "TRIFED"
+      ],
+      "explanation": "ॲग्रिकल्चरल अँड प्रोसेस्ड फूड प्रॉडक्ट्स एक्सपोर्ट डेव्हलपमेंट अथॉरिटी (APEDA) ने ही निर्यात सुलभ केली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Agricultural and Processed Food Products Export Development Authority",
+    "short": "APEDA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "West Bengal",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Capital of West Bengal: Kolkata",
+    "bn": "পশ্চিমবঙ্গ-এর রাজধানী: কলকাতা",
+    "hi": "पश्चिम बंगाल की राजधानी: कोलकाता",
+    "mr": "पश्चिम बंगाल ची राजधानी: कोलकाता"
+   }
+  ]
+ },
+ {
+  "id": "3e2233336e2c",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "andhra_pradesh",
+  "category": "defence",
+  "tags": [
+   "Police Bharti",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351051",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Indian Navy to commission Amini and DSC A22 at Visakhapatnam",
+    "one_liner": "The Indian Navy will commission the ASW Shallow Water Craft 'Amini' and Diving Support Craft 'DSC A22' at Visakhapatnam on 18 Dec 2026.",
+    "summary": "The Indian Navy is inducting two indigenously built platforms, the Anti-Submarine Warfare Shallow Water Craft (ASW SWC) 'Amini' and the Diving Support Craft 'DSC A22', at Visakhapatnam. 'Amini' was constructed by GRSE, Kolkata, and is designed for coastal anti-submarine operations. 'DSC A22', built by Titagarh Rail Systems Limited, is designed for specialized diving, underwater maintenance, and salvage operations. These inductions strengthen the Navy's coastal maritime capabilities and support the Aatmanirbhar Bharat initiative.",
+    "points": [
+     "Commissioning date: 18 Dec 2026.",
+     "Location: Visakhapatnam.",
+     "Amini builder: Garden Reach Shipbuilders and Engineers (GRSE).",
+     "DSC A22 builder: Titagarh Rail Systems Limited (TRSL)."
+    ],
+    "static_gk": "The Eastern Naval Command of the Indian Navy is headquartered at Visakhapatnam, Andhra Pradesh.",
+    "mcqs": [
+     {
+      "question": "Which craft is designed for specialized diving operations in coastal and harbour waters?",
+      "options": [
+       "INS Amini",
+       "DSC A22",
+       "INS Vikrant",
+       "INS Kolkata"
+      ],
+      "explanation": "DSC A22 is an indigenously constructed Diving Support Craft designed for specialized diving operations."
+     },
+     {
+      "question": "Where is the commissioning ceremony for Amini and DSC A22 being held?",
+      "options": [
+       "Kolkata",
+       "Mumbai",
+       "Visakhapatnam",
+       "Kochi"
+      ],
+      "explanation": "The commissioning ceremony is scheduled to take place at Visakhapatnam."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারতীয় নৌবাহিনী বিশাখাপত্তনমে আমিনি এবং ডিএসসি (DSC) এ২২ কমিশন করবে",
+    "one_liner": "ভারতীয় নৌবাহিনী ১৮ ডিসেম্বর ২০২৬ তারিখে বিশাখাপত্তনমে এএসডব্লিউ (ASW) শ্যালো ওয়াটার ক্রাফট 'আমিনি' এবং ডাইভিং সাপোর্ট ক্রাফট 'ডিএসসি (DSC) এ২২' কমিশন করবে।",
+    "summary": "ভারতীয় নৌবাহিনী বিশাখাপত্তনমে দুটি দেশীয়ভাবে নির্মিত প্ল্যাটফর্ম, অ্যান্টি-সাবমেরিন ওয়ারফেয়ার শ্যালো ওয়াটার ক্রাফট (ASW SWC) 'আমিনি' এবং ডাইভিং সাপোর্ট ক্রাফট 'ডিএসসি (DSC) এ২২' অন্তর্ভুক্ত করছে। 'আমিনি' জিআরএসই (GRSE), কলকাতা দ্বারা নির্মিত এবং এটি উপকূলীয় অ্যান্টি-সাবমেরিন অপারেশনের জন্য ডিজাইন করা হয়েছে। টিটাগড় রেল সিস্টেমস লিমিটেড দ্বারা নির্মিত 'ডিএসসি (DSC) এ২২' বিশেষ ডাইভিং, পানির নিচে রক্ষণাবেক্ষণ এবং উদ্ধার অভিযানের জন্য ডিজাইন করা হয়েছে। এই অন্তর্ভুক্তি নৌবাহিনীর উপকূলীয় সামুদ্রিক সক্ষমতাকে শক্তিশালী করে এবং আত্মনির্ভর ভারত উদ্যোগকে সমর্থন করে।",
+    "points": [
+     "কমিশনিংয়ের তারিখ: ১৮ ডিসেম্বর ২০২৬।",
+     "স্থান: বিশাখাপত্তনম।",
+     "আমিনি নির্মাতা: গার্ডেন রিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স (GRSE)।",
+     "ডিএসসি (DSC) এ২২ নির্মাতা: টিটাগড় রেল সিস্টেমস লিমিটেড (TRSL)।"
+    ],
+    "static_gk": "ভারতীয় নৌবাহিনীর ইস্টার্ন নেভাল কমান্ডের সদর দপ্তর অন্ধ্রপ্রদেশের বিশাখাপত্তনমে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন ক্রাফটটি উপকূলীয় এবং হারবার জলে বিশেষ ডাইভিং অপারেশনের জন্য ডিজাইন করা হয়েছে?",
+      "options": [
+       "আইএনএস (INS) আমিনি",
+       "ডিএসসি (DSC) এ২২",
+       "আইএনএস (INS) বিক্রান্ত",
+       "আইএনএস (INS) কলকাতা"
+      ],
+      "explanation": "ডিএসসি (DSC) এ২২ হলো একটি দেশীয়ভাবে নির্মিত ডাইভিং সাপোর্ট ক্রাফট যা বিশেষ ডাইভিং অপারেশনের জন্য ডিজাইন করা হয়েছে।"
+     },
+     {
+      "question": "আমিনি এবং ডিএসসি (DSC) এ২২-এর কমিশনিং অনুষ্ঠান কোথায় অনুষ্ঠিত হচ্ছে?",
+      "options": [
+       "কলকাতা",
+       "মুম্বাই",
+       "বিশাখাপত্তনম",
+       "কোচি"
+      ],
+      "explanation": "কমিশনিং অনুষ্ঠানটি বিশাখাপত্তনমে অনুষ্ঠিত হওয়ার কথা রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारतीय नौसेना विशाखापटनम में अमिनी और डीएससी A22 को शामिल करेगी",
+    "one_liner": "भारतीय नौसेना 18 दिसंबर 2026 को विशाखापटनम में एएसडब्ल्यू शैलो वॉटर क्राफ्ट 'अमिनी' और डाइविंग सपोर्ट क्राफ्ट 'डीएससी A22' को नौसेना में शामिल करेगी।",
+    "summary": "भारतीय नौसेना विशाखापटनम में स्वदेशी रूप से निर्मित दो पोतों, एंटी-सबमरीन वारफेयर शैलो वॉटर क्राफ्ट (ASW SWC) 'अमिनी' और डाइविंग सपोर्ट क्राफ्ट 'DSC A22' को शामिल कर रही है। 'अमिनी' का निर्माण जीआरएसई (GRSE), कोलकाता द्वारा किया गया था और इसे तटीय पनडुब्बी रोधी अभियानों के लिए डिज़ाइन किया गया है। 'DSC A22', जिसे टीटागढ़ रेल सिस्टम्स लिमिटेड द्वारा बनाया गया है, विशेष डाइविंग, पानी के नीचे रखरखाव और बचाव (साल्वेज) अभियानों के लिए डिज़ाइन किया गया है। ये नए पोत नौसेना की तटीय समुद्री क्षमताओं को मजबूत करते हैं और आत्मनिर्भर भारत पहल का समर्थन करते हैं।",
+    "points": [
+     "नौसेना में शामिल होने की तिथि: 18 दिसंबर 2026।",
+     "स्थान: विशाखापटनम।",
+     "अमिनी का निर्माता: गार्डेन रीच शिपबिल्डर्स एंड इंजीनियर्स (GRSE)।",
+     "डीएससी A22 का निर्माता: टीटागढ़ रेल सिस्टम्स लिमिटेड (TRSL)।"
+    ],
+    "static_gk": "भारतीय नौसेना की पूर्वी नौसेना कमान का मुख्यालय विशाखापटनम, आंध्र प्रदेश में स्थित है।",
+    "mcqs": [
+     {
+      "question": "तटीय और बंदरगाह जल क्षेत्र में विशेष डाइविंग अभियानों के लिए कौन सा पोत डिज़ाइन किया गया है?",
+      "options": [
+       "आईएनएस अमिनी",
+       "डीएससी A22",
+       "आईएनएस विक्रांत",
+       "आईएनएस कोलकाता"
+      ],
+      "explanation": "डीएससी A22 स्वदेशी रूप से निर्मित एक डाइविंग सपोर्ट क्राफ्ट है जिसे विशेष डाइविंग अभियानों के लिए डिज़ाइन किया गया है।"
+     },
+     {
+      "question": "अमिनी और डीएससी A22 का कमीशनिंग समारोह कहाँ आयोजित किया जा रहा है?",
+      "options": [
+       "कोलकाता",
+       "मुंबई",
+       "विशाखापटनम",
+       "कोच्चि"
+      ],
+      "explanation": "कमीशनिंग समारोह विशाखापटनम में आयोजित होने वाला है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारतीय नौदलाद्वारे विशाखापट्टणम येथे 'अमिनी' आणि 'DSC A22' चे कमिशनिंग",
+    "one_liner": "भारतीय नौदल १८ डिसेंबर २०२६ रोजी विशाखापट्टणम येथे एएसडब्ल्यू शॅलो वॉटर क्राफ्ट 'अमिनी' आणि डायव्हिंग सपोर्ट क्राफ्ट 'DSC A22' चे कमिशनिंग करणार आहे.",
+    "summary": "भारतीय नौदल विशाखापट्टणम येथे स्वदेशी बनावटीचे दोन प्लॅटफॉर्म, अँटी-सबमरीन वॉरफेअर शॅलो वॉटर क्राफ्ट (ASW SWC) 'अमिनी' आणि डायव्हिंग सपोर्ट क्राफ्ट 'DSC A22' समाविष्ट करत आहे. 'अमिनी'ची निर्मिती जीआरएसई (GRSE), कोलकाता यांनी केली असून ती किनारपट्टीवरील पाणबुडीविरोधी मोहिमांसाठी डिझाइन केलेली आहे. टिटागड रेल सिस्टम्स लिमिटेडने बनवलेले 'DSC A22' हे विशेष डायव्हिंग, पाण्याखालील देखभाल आणि बचाव कार्यासाठी डिझाइन केलेले आहे. या समावेशामुळे नौदलाची किनारपट्टीवरील सागरी क्षमता मजबूत होईल आणि आत्मनिर्भर भारत उपक्रमाला पाठिंबा मिळेल.",
+    "points": [
+     "कमिशनिंग तारीख: १८ डिसेंबर २०२६.",
+     "स्थान: विशाखापट्टणम.",
+     "अमिनीचे निर्माते: गार्डन रीच शिपबिल्डर्स अँड इंजिनिअर्स (GRSE).",
+     "DSC A22 चे निर्माते: टिटागड रेल सिस्टम्स लिमिटेड (TRSL)."
+    ],
+    "static_gk": "भारतीय नौदलाचे पूर्व नौदल कमांड (Eastern Naval Command) विशाखापट्टणम, आंध्र प्रदेश येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "किनारपट्टी आणि बंदराच्या पाण्यात विशेष डायव्हिंग मोहिमांसाठी कोणते क्राफ्ट डिझाइन केलेले आहे?",
+      "options": [
+       "INS अमिनी",
+       "DSC A22",
+       "INS विक्रांत",
+       "INS कोलकाता"
+      ],
+      "explanation": "DSC A22 हे स्वदेशी बनावटीचे डायव्हिंग सपोर्ट क्राफ्ट आहे जे विशेष डायव्हिंग मोहिमांसाठी डिझाइन केलेले आहे."
+     },
+     {
+      "question": "अमिनी आणि DSC A22 चा कमिशनिंग सोहळा कुठे आयोजित केला जात आहे?",
+      "options": [
+       "कोलकाता",
+       "मुंबई",
+       "विशाखापट्टणम",
+       "कोची"
+      ],
+      "explanation": "कमिशनिंग सोहळा विशाखापट्टणम येथे आयोजित करण्याचे नियोजित आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Navy",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Garden Reach Shipbuilders and Engineers",
+    "short": "GRSE",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Navy: New Delhi",
+    "bn": "ভারতীয় নৌবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय नौसेना का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय नौदल चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Navy was established in 1612",
+    "bn": "ভারতীয় নৌবাহিনী প্রতিষ্ঠিত হয় 1612 সালে",
+    "hi": "भारतीय नौसेना की स्थापना: 1612",
+    "mr": "भारतीय नौदल ची स्थापना: 1612"
+   },
+   {
+    "en": "Headquarters of Garden Reach Shipbuilders & Engineers: Kolkata",
+    "bn": "গার্ডেনরিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স লিমিটেড-এর সদর দপ্তর: কলকাতা",
+    "hi": "गार्डन रीच शिपबिल्डर्स एण्ड इंजीनियर्स लिमिटेड का मुख्यालय: कोलकाता"
+   },
+   {
+    "en": "Garden Reach Shipbuilders & Engineers was established in 1884",
+    "bn": "গার্ডেনরিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স লিমিটেড প্রতিষ্ঠিত হয় 1884 সালে",
+    "hi": "गार्डन रीच शिपबिल्डर्स एण्ड इंजीनियर्स लिमिटेड की स्थापना: 1884"
+   }
+  ]
+ },
+ {
+  "id": "bfccaccededc",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "jammu_kashmir",
+  "category": "national",
+  "tags": [
+   "Railways",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351047",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Third Vande Bharat Express flagged off on Jammu Tawi-Srinagar route",
+    "one_liner": "Union Minister Ashwini Vaishnaw flagged off the third pair of Vande Bharat Express services connecting Jammu Tawi and Srinagar.",
+    "summary": "A new Vande Bharat Express service has been introduced on the Jammu Tawi-Srinagar route, marking the third pair of such services on this corridor. The train operates six days a week, excluding Wednesdays, with stops at Udhampur and Katra. Designed for high-altitude and extreme winter conditions, the train features heated windshields and specialized anti-freezing systems. This expansion aims to improve connectivity, boost tourism, and facilitate the transport of essential goods like cement and foodgrains to the Kashmir Valley.",
+    "points": [
+     "Route: Jammu Tawi to Srinagar.",
+     "Frequency: Six days a week (except Wednesday).",
+     "Key features: Heated windshields, anti-freezing systems for winter.",
+     "Stoppages: Martyr Captain Tushar Mahajan (Udhampur) and Shri Mata Vaishno Devi Katra."
+    ],
+    "static_gk": "The Vande Bharat Express is India's first semi-high-speed train, designed and manufactured indigenously under the Make in India initiative.",
+    "mcqs": [
+     {
+      "question": "On which days of the week does the new Jammu Tawi-Srinagar Vande Bharat Express NOT operate?",
+      "options": [
+       "Monday",
+       "Wednesday",
+       "Friday",
+       "Sunday"
+      ],
+      "explanation": "The service operates six days a week, except Wednesday."
+     },
+     {
+      "question": "Which railway station was renamed after Captain Tushar Mahajan?",
+      "options": [
+       "Kathua",
+       "Jammu Tawi",
+       "Udhampur",
+       "Srinagar"
+      ],
+      "explanation": "Udhampur railway station has been named after Captain Tushar Mahajan."
+     }
+    ]
+   },
+   "bn": {
+    "title": "জম্মু তাউই-শ্রীনগর রুটে তৃতীয় বন্দে ভারত এক্সপ্রেসের যাত্রা শুরু",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী অশ্বিনী বৈষ্ণব জম্মু তাউই এবং শ্রীনগরকে সংযোগকারী বন্দে ভারত এক্সপ্রেস পরিষেবার তৃতীয় জোড়াটির সূচনা করেছেন।",
+    "summary": "জম্মু তাউই-শ্রীনগর রুটে একটি নতুন বন্দে ভারত এক্সপ্রেস পরিষেবা চালু করা হয়েছে, যা এই করিডোরে এই ধরনের পরিষেবার তৃতীয় জোড়া। ট্রেনটি বুধবার ছাড়া সপ্তাহের ছয় দিন চলে এবং উধমপুর ও কাটরায় থামে। উচ্চ উচ্চতা এবং চরম শীতকালীন পরিস্থিতির জন্য ডিজাইন করা এই ট্রেনটিতে উত্তপ্ত উইন্ডশিল্ড এবং বিশেষ অ্যান্টি-ফ্রিজিং সিস্টেম রয়েছে। এই সম্প্রসারণের লক্ষ্য হলো সংযোগ উন্নত করা, পর্যটনকে উৎসাহিত করা এবং কাশ্মীর উপত্যকায় সিমেন্ট ও খাদ্যশস্যের মতো প্রয়োজনীয় পণ্য পরিবহন সহজতর করা।",
+    "points": [
+     "রুট: জম্মু তাউই থেকে শ্রীনগর।",
+     "ফ্রিকোয়েন্সি: সপ্তাহের ছয় দিন (বুধবার ছাড়া)।",
+     "মূল বৈশিষ্ট্য: উত্তপ্ত উইন্ডশিল্ড, শীতের জন্য অ্যান্টি-ফ্রিজিং সিস্টেম।",
+     "স্টপেজ: শহীদ ক্যাপ্টেন তুষার মহাজন (উধমপুর) এবং শ্রী মাতা বৈষ্ণো দেবী কাটরা।"
+    ],
+    "static_gk": "বন্দে ভারত এক্সপ্রেস হলো ভারতের প্রথম সেমি-হাই-স্পিড ট্রেন, যা মেক ইন ইন্ডিয়া উদ্যোগের অধীনে দেশীয়ভাবে ডিজাইন এবং তৈরি করা হয়েছে।",
+    "mcqs": [
+     {
+      "question": "সপ্তাহের কোন দিন নতুন জম্মু তাউই-শ্রীনগর বন্দে ভারত এক্সপ্রেস চলে না?",
+      "options": [
+       "সোমবার",
+       "বুধবার",
+       "শুক্রবার",
+       "রবিবার"
+      ],
+      "explanation": "পরিষেবাটি বুধবার ছাড়া সপ্তাহের ছয় দিন চলে।"
+     },
+     {
+      "question": "কোন রেলওয়ে স্টেশনের নাম ক্যাপ্টেন তুষার মহাজনের নামে রাখা হয়েছে?",
+      "options": [
+       "কাঠুয়া",
+       "জম্মু তাউই",
+       "উধমপুর",
+       "শ্রীনগর"
+      ],
+      "explanation": "উধমপুর রেলওয়ে স্টেশনের নাম ক্যাপ্টেন তুষার মহাজনের নামে রাখা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "जम्मू तवी-श्रीनगर मार्ग पर तीसरी वंदे भारत एक्सप्रेस को हरी झंडी दिखाई गई",
+    "one_liner": "केंद्रीय मंत्री अश्विनी वैष्णव ने जम्मू तवी और श्रीनगर को जोड़ने वाली वंदे भारत एक्सप्रेस सेवाओं की तीसरी जोड़ी को हरी झंडी दिखाई।",
+    "summary": "जम्मू तवी-श्रीनगर मार्ग पर एक नई वंदे भारत एक्सप्रेस सेवा शुरू की गई है, जो इस कॉरिडोर पर ऐसी सेवाओं की तीसरी जोड़ी है। यह ट्रेन बुधवार को छोड़कर सप्ताह में छह दिन चलती है, जिसका उधमपुर और कटरा में ठहराव है। उच्च ऊंचाई और अत्यधिक सर्दियों की स्थितियों के लिए डिज़ाइन की गई इस ट्रेन में हीटेड विंडशील्ड और विशेष एंटी-फ्रीजिंग सिस्टम शामिल हैं। इस विस्तार का उद्देश्य कनेक्टिविटी में सुधार करना, पर्यटन को बढ़ावा देना और कश्मीर घाटी में सीमेंट और खाद्यान्न जैसी आवश्यक वस्तुओं के परिवहन को आसान बनाना है।",
+    "points": [
+     "मार्ग: जम्मू तवी से श्रीनगर।",
+     "आवृत्ति: सप्ताह में छह दिन (बुधवार को छोड़कर)।",
+     "प्रमुख विशेषताएं: हीटेड विंडशील्ड, सर्दियों के लिए एंटी-फ्रीजिंग सिस्टम।",
+     "ठहराव: शहीद कैप्टन तुषार महाजन (उधमपुर) और श्री माता वैष्णो देवी कटरा।"
+    ],
+    "static_gk": "वंदे भारत एक्सप्रेस भारत की पहली सेमी-हाई-स्पीड ट्रेन है, जिसे 'मेक इन इंडिया' (Make in India) पहल के तहत स्वदेशी रूप से डिज़ाइन और निर्मित किया गया है।",
+    "mcqs": [
+     {
+      "question": "नई जम्मू तवी-श्रीनगर वंदे भारत एक्सप्रेस सप्ताह के किस दिन नहीं चलती है?",
+      "options": [
+       "सोमवार",
+       "बुधवार",
+       "शुक्रवार",
+       "रविवार"
+      ],
+      "explanation": "यह सेवा बुधवार को छोड़कर सप्ताह में छह दिन संचालित होती है।"
+     },
+     {
+      "question": "किस रेलवे स्टेशन का नाम बदलकर कैप्टन तुषार महाजन के नाम पर रखा गया था?",
+      "options": [
+       "कठुआ",
+       "जम्मू तवी",
+       "उधमपुर",
+       "श्रीनगर"
+      ],
+      "explanation": "उधमपुर रेलवे स्टेशन का नाम कैप्टन तुषार महाजन के नाम पर रखा गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "जम्मू तवी-श्रीनगर मार्गावर तिसरी वंदे भारत एक्सप्रेस सुरू",
+    "one_liner": "केंद्रीय मंत्री अश्विनी वैष्णव यांनी जम्मू तवी आणि श्रीनगरला जोडणाऱ्या वंदे भारत एक्सप्रेसच्या तिसऱ्या जोडीला हिरवा झेंडा दाखवला.",
+    "summary": "जम्मू तवी-श्रीनगर मार्गावर एक नवीन वंदे भारत एक्सप्रेस सेवा सुरू करण्यात आली आहे, जी या कॉरिडॉरवरील अशा प्रकारची तिसरी जोडी आहे. ही ट्रेन बुधवारी वगळता आठवड्यातून सहा दिवस धावते आणि उधमपूर व कटरा येथे थांबते. अति-उंची आणि अत्यंत हिवाळ्यातील परिस्थितीसाठी डिझाइन केलेल्या या ट्रेनमध्ये गरम विंडशील्ड आणि विशेष अँटी-फ्रीझिंग सिस्टम आहेत. या विस्ताराचा उद्देश कनेक्टिव्हिटी सुधारणे, पर्यटनाला चालना देणे आणि काश्मीर खोऱ्यात सिमेंट आणि अन्नधान्यासारख्या आवश्यक वस्तूंची वाहतूक सुलभ करणे हा आहे.",
+    "points": [
+     "मार्ग: जम्मू तवी ते श्रीनगर.",
+     "वारंवारता: आठवड्यातून सहा दिवस (बुधवार वगळता).",
+     "प्रमुख वैशिष्ट्ये: गरम विंडशील्ड, हिवाळ्यासाठी अँटी-फ्रीझिंग सिस्टम.",
+     "थांबे: शहीद कॅप्टन तुषार महाजन (उधमपूर) आणि श्री माता वैष्णो देवी कटरा."
+    ],
+    "static_gk": "वंदे भारत एक्सप्रेस ही भारताची पहिली सेमी-हाय-स्पीड ट्रेन आहे, जी 'मेक इन इंडिया' उपक्रमांतर्गत स्वदेशी पद्धतीने डिझाइन आणि उत्पादित केली गेली आहे.",
+    "mcqs": [
+     {
+      "question": "नवीन जम्मू तवी-श्रीनगर वंदे भारत एक्सप्रेस आठवड्यातील कोणत्या दिवशी धावत नाही?",
+      "options": [
+       "सोमवार",
+       "बुधवार",
+       "शुक्रवार",
+       "रविवार"
+      ],
+      "explanation": "ही सेवा बुधवार वगळता आठवड्यातून सहा दिवस चालते."
+     },
+     {
+      "question": "कोणत्या रेल्वे स्थानकाचे नाव कॅप्टन तुषार महाजन यांच्या नावावर ठेवण्यात आले आहे?",
+      "options": [
+       "कठुआ",
+       "जम्मू तवी",
+       "उधमपूर",
+       "श्रीनगर"
+      ],
+      "explanation": "उधमपूर रेल्वे स्थानकाचे नाव कॅप्टन तुषार महाजन यांच्या नावावर ठेवण्यात आले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Railways",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Jammu and Kashmir",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Railways: New Delhi",
+    "bn": "ভারতীয় রেল-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय रेल का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय रेल्वे चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Railways was established in 1845",
+    "bn": "ভারতীয় রেল প্রতিষ্ঠিত হয় 1845 সালে",
+    "hi": "भारतीय रेल की स्थापना: 1845",
+    "mr": "भारतीय रेल्वे ची स्थापना: 1845"
+   },
+   {
+    "en": "Capital of Jammu and Kashmir: Srinagar",
+    "bn": "জম্মু ও কাশ্মীর-এর রাজধানী: শ্রীনগর",
+    "hi": "जम्मू और कश्मीर की राजधानी: श्रीनगर",
+    "mr": "जम्मू आणि काश्मीर (केंद्र शासित प्रदेश) ची राजधानी: श्रीनगर"
+   }
+  ]
+ },
+ {
+  "id": "58e0fabb6115",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351031",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "NITI Aayog releases Quantum Risk Assessment Framework for digital resilience",
+    "one_liner": "NITI Aayog launched the Quantum Risk Assessment Framework to help institutions identify and mitigate cryptographic vulnerabilities arising from advancements in quantum computing.",
+    "summary": "NITI Aayog has introduced the Quantum Risk Assessment Framework (QRAF) to bolster India's digital trust and quantum resilience. Developed with the National Quantum Mission and DSCI, the framework provides a structured scoring model (QRA-S) to evaluate digital applications against 18 risk parameters. It assigns a Quantum Risk Score (0-100) to help financial and telecommunications sectors prioritize critical system upgrades, ensuring a transition toward a quantum-safe ecosystem by 2029 for infrastructure and 2033 for enterprises.",
+    "points": [
+     "Framework released on 11 December 2026 by NITI Aayog.",
+     "QRA-S model uses 18 risk parameters to score digital applications.",
+     "Aims for quantum-safe infrastructure by 2029 and enterprises by 2033.",
+     "Focuses on financial and telecommunications sectors initially."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the primary purpose of the Quantum Risk Assessment Framework (QRAF) released by NITI Aayog?",
+      "options": [
+       "To regulate cryptocurrency markets in India",
+       "To assess and prioritize quantum-era cryptographic vulnerabilities",
+       "To provide funding for quantum hardware startups",
+       "To replace existing cybersecurity laws with quantum-based ones"
+      ],
+      "explanation": "The QRAF is designed to help institutions identify and prioritize vulnerabilities in their IT infrastructure against quantum-era risks."
+     },
+     {
+      "question": "Under the QRAF, what is the range of the Quantum Risk Score assigned to digital applications?",
+      "options": [
+       "0 to 10",
+       "1 to 1000",
+       "0 to 100",
+       "1 to 50"
+      ],
+      "explanation": "The framework assigns each application a Quantum Risk Score ranging from 0 to 100 to classify enterprise systems."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ডিজিটাল স্থিতিস্থাপকতার জন্য নীতি আয়োগ (NITI Aayog) কোয়ান্টাম ঝুঁকি মূল্যায়ন কাঠামো প্রকাশ করেছে",
+    "one_liner": "নীতি আয়োগ কোয়ান্টাম রিস্ক অ্যাসেসমেন্ট ফ্রেমওয়ার্ক চালু করেছে যাতে প্রতিষ্ঠানগুলিকে কোয়ান্টাম কম্পিউটিংয়ের অগ্রগতির ফলে উদ্ভূত ক্রিপ্টোগ্রাফিক দুর্বলতাগুলি চিহ্নিত করতে এবং প্রশমিত করতে সহায়তা করা যায়।",
+    "summary": "ভারতের ডিজিটাল বিশ্বাস এবং কোয়ান্টাম স্থিতিস্থাপকতা জোরদার করার জন্য নীতি আয়োগ কোয়ান্টাম রিস্ক অ্যাসেসমেন্ট ফ্রেমওয়ার্ক (QRAF) চালু করেছে। ন্যাশনাল কোয়ান্টাম মিশন এবং ডিএসসিআই (DSCI)-এর সাথে যৌথভাবে তৈরি এই কাঠামোটি ১৮টি ঝুঁকি প্যারামিটারের বিপরীতে ডিজিটাল অ্যাপ্লিকেশনগুলিকে মূল্যায়ন করার জন্য একটি কাঠামোগত স্কোরিং মডেল (QRA-S) প্রদান করে। এটি আর্থিক এবং টেলিযোগাযোগ খাতগুলিকে গুরুত্বপূর্ণ সিস্টেম আপগ্রেডগুলিকে অগ্রাধিকার দিতে সাহায্য করার জন্য একটি কোয়ান্টাম ঝুঁকি স্কোর (০-১০০) প্রদান করে, যা ২০২৯ সালের মধ্যে পরিকাঠামো এবং ২০৩৩ সালের মধ্যে এন্টারপ্রাইজগুলির জন্য একটি কোয়ান্টাম-নিরাপদ ইকোসিস্টেমের দিকে রূপান্তর নিশ্চিত করে।",
+    "points": [
+     "১১ ডিসেম্বর ২০২৬ তারিখে নীতি আয়োগ কর্তৃক কাঠামোটি প্রকাশিত হয়েছে।",
+     "QRA-S মডেল ডিজিটাল অ্যাপ্লিকেশনগুলিকে স্কোর করার জন্য ১৮টি ঝুঁকি প্যারামিটার ব্যবহার করে।",
+     "২০২৯ সালের মধ্যে কোয়ান্টাম-নিরাপদ পরিকাঠামো এবং ২০৩৩ সালের মধ্যে এন্টারপ্রাইজগুলির লক্ষ্য নির্ধারণ করা হয়েছে।",
+     "প্রাথমিকভাবে আর্থিক এবং টেলিযোগাযোগ খাতের উপর আলোকপাত করা হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "নীতি আয়োগ কর্তৃক প্রকাশিত কোয়ান্টাম রিস্ক অ্যাসেসমেন্ট ফ্রেমওয়ার্ক (QRAF)-এর প্রাথমিক উদ্দেশ্য কী?",
+      "options": [
+       "ভারতে ক্রিপ্টোকারেন্সি বাজার নিয়ন্ত্রণ করা",
+       "কোয়ান্টাম-যুগের ক্রিপ্টোগ্রাফিক দুর্বলতাগুলি মূল্যায়ন এবং অগ্রাধিকার দেওয়া",
+       "কোয়ান্টাম হার্ডওয়্যার স্টার্টআপগুলির জন্য তহবিল প্রদান করা",
+       "বিদ্যমান সাইবার নিরাপত্তা আইনগুলিকে কোয়ান্টাম-ভিত্তিক আইন দিয়ে প্রতিস্থাপন করা"
+      ],
+      "explanation": "QRAF প্রতিষ্ঠানগুলিকে কোয়ান্টাম-যুগের ঝুঁকির বিপরীতে তাদের আইটি পরিকাঠামোর দুর্বলতাগুলি চিহ্নিত করতে এবং অগ্রাধিকার দিতে সাহায্য করার জন্য ডিজাইন করা হয়েছে।"
+     },
+     {
+      "question": "QRAF-এর অধীনে, ডিজিটাল অ্যাপ্লিকেশনগুলিকে বরাদ্দ করা কোয়ান্টাম ঝুঁকি স্কোরের পরিসীমা কত?",
+      "options": [
+       "০ থেকে ১০",
+       "১ থেকে ১০০০",
+       "০ থেকে ১০০",
+       "১ থেকে ৫০"
+      ],
+      "explanation": "এন্টারপ্রাইজ সিস্টেমগুলিকে শ্রেণীবদ্ধ করার জন্য কাঠামোটি প্রতিটি অ্যাপ্লিকেশনকে ০ থেকে ১০০ পর্যন্ত একটি কোয়ান্টাম ঝুঁকি স্কোর প্রদান করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "नीति आयोग (NITI Aayog) ने डिजिटल लचीलेपन के लिए क्वांटम रिस्क असेसमेंट फ्रेमवर्क जारी किया",
+    "one_liner": "नीति आयोग ने क्वांटम रिस्क असेसमेंट फ्रेमवर्क लॉन्च किया ताकि संस्थानों को क्वांटम कंप्यूटिंग की प्रगति से उत्पन्न क्रिप्टोग्राफिक कमजोरियों की पहचान करने और उन्हें कम करने में मदद मिल सके।",
+    "summary": "नीति आयोग ने भारत के डिजिटल विश्वास और क्वांटम लचीलेपन को मजबूत करने के लिए क्वांटम रिस्क असेसमेंट फ्रेमवर्क (QRAF) पेश किया है। नेशनल क्वांटम मिशन और DSCI के साथ विकसित, यह फ्रेमवर्क 18 जोखिम मापदंडों के आधार पर डिजिटल अनुप्रयोगों का मूल्यांकन करने के लिए एक संरचित स्कोरिंग मॉडल (QRA-S) प्रदान करता है। यह वित्तीय और दूरसंचार क्षेत्रों को महत्वपूर्ण सिस्टम अपग्रेड को प्राथमिकता देने में मदद करने के लिए क्वांटम रिस्क स्कोर (0-100) प्रदान करता है, जिससे 2029 तक बुनियादी ढांचे और 2033 तक उद्यमों के लिए क्वांटम-सुरक्षित पारिस्थितिकी तंत्र की ओर संक्रमण सुनिश्चित हो सके।",
+    "points": [
+     "फ्रेमवर्क 11 दिसंबर 2026 को नीति आयोग द्वारा जारी किया गया।",
+     "QRA-S मॉडल डिजिटल अनुप्रयोगों को स्कोर करने के लिए 18 जोखिम मापदंडों का उपयोग करता है।",
+     "इसका लक्ष्य 2029 तक क्वांटम-सुरक्षित बुनियादी ढांचा और 2033 तक उद्यम बनाना है।",
+     "यह शुरुआत में वित्तीय और दूरसंचार क्षेत्रों पर केंद्रित है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नीति आयोग द्वारा जारी क्वांटम रिस्क असेसमेंट फ्रेमवर्क (QRAF) का प्राथमिक उद्देश्य क्या है?",
+      "options": [
+       "भारत में क्रिप्टोकरेंसी बाजारों को विनियमित करना",
+       "क्वांटम-युग की क्रिप्टोग्राफिक कमजोरियों का आकलन और प्राथमिकता तय करना",
+       "क्वांटम हार्डवेयर स्टार्टअप्स के लिए फंडिंग प्रदान करना",
+       "मौजूदा साइबर सुरक्षा कानूनों को क्वांटम-आधारित कानूनों से बदलना"
+      ],
+      "explanation": "QRAF को संस्थानों को क्वांटम-युग के जोखिमों के खिलाफ अपने आईटी बुनियादी ढांचे में कमजोरियों की पहचान करने और उन्हें प्राथमिकता देने में मदद करने के लिए डिज़ाइन किया गया है।"
+     },
+     {
+      "question": "QRAF के तहत, डिजिटल अनुप्रयोगों को दिए जाने वाले क्वांटम रिस्क स्कोर की सीमा क्या है?",
+      "options": [
+       "0 से 10",
+       "1 से 1000",
+       "0 से 100",
+       "1 से 50"
+      ],
+      "explanation": "यह फ्रेमवर्क उद्यम प्रणालियों को वर्गीकृत करने के लिए प्रत्येक एप्लिकेशन को 0 से 100 तक का क्वांटम रिस्क स्कोर प्रदान करता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नीती आयोगाने (NITI Aayog) डिजिटल लवचिकतेसाठी 'क्वांटम रिस्क असेसमेंट फ्रेमवर्क' प्रसिद्ध केले",
+    "one_liner": "नीती आयोगाने क्वांटम कॉम्प्युटिंगमधील प्रगतीमुळे निर्माण होणाऱ्या क्रिप्टोग्राफिक असुरक्षितता ओळखण्यासाठी आणि कमी करण्यासाठी 'क्वांटम रिस्क असेसमेंट फ्रेमवर्क' लाँच केले आहे.",
+    "summary": "नीती आयोगाने भारताचा डिजिटल विश्वास आणि क्वांटम लवचिकता वाढवण्यासाठी 'क्वांटम रिस्क असेसमेंट फ्रेमवर्क' (QRAF) सादर केले आहे. नॅशनल क्वांटम मिशन आणि DSCI यांच्या सहकार्याने विकसित केलेले हे फ्रेमवर्क १८ जोखीम घटकांवर आधारित डिजिटल ॲप्लिकेशन्सचे मूल्यमापन करण्यासाठी एक संरचित स्कोअरिंग मॉडेल (QRA-S) प्रदान करते. हे ० ते १०० दरम्यान 'क्वांटम रिस्क स्कोअर' देते, ज्यामुळे वित्तीय आणि दूरसंचार क्षेत्रांना महत्त्वपूर्ण प्रणाली अपग्रेड करण्यास प्राधान्य देणे सोपे होईल. हे धोरण पायाभूत सुविधांसाठी २०२९ पर्यंत आणि उद्योगांसाठी २०३३ पर्यंत क्वांटम-सुरक्षित इकोसिस्टमकडे जाण्याचे उद्दिष्ट ठेवते.",
+    "points": [
+     "हे फ्रेमवर्क ११ डिसेंबर २०२६ रोजी नीती आयोगाद्वारे प्रसिद्ध करण्यात आले.",
+     "QRA-S मॉडेल डिजिटल ॲप्लिकेशन्सना स्कोअर देण्यासाठी १८ जोखीम घटकांचा वापर करते.",
+     "पायाभूत सुविधांसाठी २०२९ पर्यंत आणि उद्योगांसाठी २०३३ पर्यंत क्वांटम-सुरक्षित होण्याचे उद्दिष्ट आहे.",
+     "सुरुवातीला वित्तीय आणि दूरसंचार क्षेत्रांवर लक्ष केंद्रित केले आहे."
+    ],
+    "static_gk": "लागू नाही.",
+    "mcqs": [
+     {
+      "question": "नीती आयोगाने प्रसिद्ध केलेल्या 'क्वांटम रिस्क असेसमेंट फ्रेमवर्क' (QRAF) चा मुख्य उद्देश काय आहे?",
+      "options": [
+       "भारतातील क्रिप्टोकरन्सी बाजाराचे नियमन करणे",
+       "क्वांटम-युगातील क्रिप्टोग्राफिक असुरक्षिततेचे मूल्यांकन करणे आणि त्यांना प्राधान्य देणे",
+       "क्वांटम हार्डवेअर स्टार्टअप्ससाठी निधी उपलब्ध करून देणे",
+       "विद्यमान सायबर सुरक्षा कायद्यांना क्वांटम-आधारित कायद्यांनी बदलणे"
+      ],
+      "explanation": "QRAF हे संस्थांना त्यांच्या आयटी पायाभूत सुविधांमधील क्वांटम-युगातील जोखमींविरुद्ध असुरक्षितता ओळखण्यास आणि त्यांना प्राधान्य देण्यास मदत करण्यासाठी डिझाइन केलेले आहे."
+     },
+     {
+      "question": "QRAF अंतर्गत, डिजिटल ॲप्लिकेशन्सना दिलेल्या 'क्वांटम रिस्क स्कोअर'ची श्रेणी काय आहे?",
+      "options": [
+       "० ते १०",
+       "१ ते १०००",
+       "० ते १००",
+       "१ ते ५०"
+      ],
+      "explanation": "हे फ्रेमवर्क एंटरप्राइझ प्रणालींचे वर्गीकरण करण्यासाठी प्रत्येक ॲप्लिकेशनला ० ते १०० दरम्यान क्वांटम रिस्क स्कोअर देते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "NITI Aayog",
+    "short": "NITI Aayog",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Quantum Mission",
+    "short": "NQM",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Department of Science and Technology",
+    "short": "DST",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Data Security Council of India",
+    "short": "DSCI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Niti Aayog: New Delhi",
+    "bn": "নীতি আয়োগ-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "नीति आयोग का मुख्यालय: नई दिल्ली",
+    "mr": "नीती आयोग चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Niti Aayog was established in 2015",
+    "bn": "নীতি আয়োগ প্রতিষ্ঠিত হয় 2015 সালে",
+    "hi": "नीति आयोग की स्थापना: 2015",
+    "mr": "नीती आयोग ची स्थापना: 2015"
+   },
+   {
+    "en": "Headquarters of Data Security Council of India: New Delhi"
+   },
+   {
+    "en": "Data Security Council of India was established in 2008"
+   }
+  ]
+ },
+ {
+  "id": "ff936aab29e4",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "west_bengal",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Kolkata",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351040",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "IIT Kharagpur and BPR&D partner to advance AI-enabled policing",
+    "one_liner": "IIT Kharagpur and BPR&D signed an MoU to integrate artificial intelligence and advanced technology into India's policing and law enforcement systems.",
+    "summary": "IIT Kharagpur and the Bureau of Police Research & Development (BPR&D) have signed a Memorandum of Understanding to modernize Indian policing. The partnership focuses on leveraging artificial intelligence, data analytics, and interdisciplinary research to address contemporary law enforcement challenges. By combining academic expertise with operational experience, the collaboration aims to develop indigenous technological solutions, enhance investigative capabilities, and provide specialized training to police personnel, promoting ethical and evidence-based adoption of emerging technologies.",
+    "points": [
+     "MoU signed on 17 December 2026 in New Delhi.",
+     "Partnership aims to integrate AI and data analytics into policing.",
+     "BPR&D was established in 1970 under the Ministry of Home Affairs.",
+     "Focuses on capacity building and indigenous technology development."
+    ],
+    "static_gk": "The Bureau of Police Research & Development (BPR&D) is headquartered in New Delhi.",
+    "mcqs": [
+     {
+      "question": "Which institution partnered with BPR&D to advance AI-enabled policing in India?",
+      "options": [
+       "IIT Delhi",
+       "IIT Bombay",
+       "IIT Kharagpur",
+       "IIT Madras"
+      ],
+      "explanation": "IIT Kharagpur signed the MoU with BPR&D to strengthen AI-driven policing."
+     },
+     {
+      "question": "When was the Bureau of Police Research & Development (BPR&D) established?",
+      "options": [
+       "1970",
+       "1985",
+       "1991",
+       "1965"
+      ],
+      "explanation": "The BPR&D was established in 1970 under the Ministry of Home Affairs."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এআই (AI)-চালিত পুলিশিং উন্নত করতে আইআইটি খড়গপুর (IIT Kharagpur) এবং বিপিআর অ্যান্ড ডি (BPR&D)-এর অংশীদারিত্ব",
+    "one_liner": "আইআইটি খড়গপুর এবং বিপিআর অ্যান্ড ডি ভারতের পুলিশিং এবং আইন প্রয়োগকারী ব্যবস্থায় কৃত্রিম বুদ্ধিমত্তা এবং উন্নত প্রযুক্তি অন্তর্ভুক্ত করার জন্য একটি সমঝোতা স্মারক স্বাক্ষর করেছে।",
+    "summary": "আইআইটি খড়গপুর এবং ব্যুরো অফ পুলিশ রিসার্চ অ্যান্ড ডেভেলপমেন্ট (BPR&D) ভারতীয় পুলিশিং ব্যবস্থাকে আধুনিকীকরণের জন্য একটি সমঝোতা স্মারক স্বাক্ষর করেছে। এই অংশীদারিত্বটি সমসাময়িক আইন প্রয়োগকারী চ্যালেঞ্জগুলি মোকাবেলা করার জন্য কৃত্রিম বুদ্ধিমত্তা, ডেটা অ্যানালিটিক্স এবং আন্তঃবিভাগীয় গবেষণাকে কাজে লাগানোর উপর আলোকপাত করে। একাডেমিক দক্ষতার সাথে ব্যবহারিক অভিজ্ঞতার সমন্বয় ঘটিয়ে, এই সহযোগিতাটি দেশীয় প্রযুক্তিগত সমাধান তৈরি, তদন্তের সক্ষমতা বৃদ্ধি এবং পুলিশ কর্মীদের বিশেষ প্রশিক্ষণ প্রদানের লক্ষ্য রাখে, যা উদীয়মান প্রযুক্তির নৈতিক এবং প্রমাণ-ভিত্তিক গ্রহণকে উৎসাহিত করবে।",
+    "points": [
+     "১৭ ডিসেম্বর ২০২৬ তারিখে নতুন দিল্লিতে সমঝোতা স্মারক স্বাক্ষরিত হয়েছে।",
+     "অংশীদারিত্বের লক্ষ্য হলো পুলিশিং ব্যবস্থায় এআই এবং ডেটা অ্যানালিটিক্স অন্তর্ভুক্ত করা।",
+     "বিপিআর অ্যান্ড ডি ১৯৭০ সালে স্বরাষ্ট্র মন্ত্রকের অধীনে প্রতিষ্ঠিত হয়েছিল।",
+     "সক্ষমতা বৃদ্ধি এবং দেশীয় প্রযুক্তি উন্নয়নের উপর আলোকপাত করা হয়েছে।"
+    ],
+    "static_gk": "ব্যুরো অফ পুলিশ রিসার্চ অ্যান্ড ডেভেলপমেন্ট (BPR&D)-এর সদর দপ্তর নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "ভারতে এআই-চালিত পুলিশিং উন্নত করতে কোন প্রতিষ্ঠান বিপিআর অ্যান্ড ডি-এর সাথে অংশীদারিত্ব করেছে?",
+      "options": [
+       "আইআইটি দিল্লি",
+       "আইআইটি বোম্বে",
+       "আইআইটি খড়গপুর",
+       "আইআইটি মাদ্রাজ"
+      ],
+      "explanation": "এআই-চালিত পুলিশিং ব্যবস্থাকে শক্তিশালী করতে আইআইটি খড়গপুর বিপিআর অ্যান্ড ডি-এর সাথে সমঝোতা স্মারক স্বাক্ষর করেছে।"
+     },
+     {
+      "question": "ব্যুরো অফ পুলিশ রিসার্চ অ্যান্ড ডেভেলপমেন্ট (BPR&D) কবে প্রতিষ্ঠিত হয়েছিল?",
+      "options": [
+       "১৯৭০",
+       "১৯৮৫",
+       "১৯৯১",
+       "১৯৬৫"
+      ],
+      "explanation": "বিপিআর অ্যান্ড ডি ১৯৭০ সালে স্বরাষ্ট্র মন্ত্রকের অধীনে প্রতিষ্ঠিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "IIT खड़गपुर और BPR&D ने AI-सक्षम पुलिसिंग को आगे बढ़ाने के लिए साझेदारी की",
+    "one_liner": "IIT खड़गपुर और BPR&D ने भारत की पुलिसिंग और कानून प्रवर्तन प्रणालियों में आर्टिफिशियल इंटेलिजेंस और उन्नत तकनीक को एकीकृत करने के लिए एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए।",
+    "summary": "IIT खड़गपुर और ब्यूरो ऑफ पुलिस रिसर्च एंड डेवलपमेंट (BPR&D) ने भारतीय पुलिसिंग को आधुनिक बनाने के लिए एक समझौता ज्ञापन पर हस्ताक्षर किए हैं। यह साझेदारी समकालीन कानून प्रवर्तन चुनौतियों का समाधान करने के लिए आर्टिफिशियल इंटेलिजेंस, डेटा एनालिटिक्स और अंतःविषय अनुसंधान का लाभ उठाने पर केंद्रित है। शैक्षणिक विशेषज्ञता को परिचालन अनुभव के साथ जोड़कर, यह सहयोग स्वदेशी तकनीकी समाधान विकसित करने, जांच क्षमताओं को बढ़ाने और पुलिस कर्मियों को विशेष प्रशिक्षण प्रदान करने का लक्ष्य रखता है, जिससे उभरती प्रौद्योगिकियों को नैतिक और साक्ष्य-आधारित तरीके से अपनाया जा सके।",
+    "points": [
+     "समझौता ज्ञापन पर 17 दिसंबर 2026 को नई दिल्ली में हस्ताक्षर किए गए।",
+     "साझेदारी का उद्देश्य पुलिसिंग में AI और डेटा एनालिटिक्स को एकीकृत करना है।",
+     "BPR&D की स्थापना 1970 में गृह मंत्रालय के तहत की गई थी।",
+     "यह क्षमता निर्माण और स्वदेशी प्रौद्योगिकी विकास पर केंद्रित है।"
+    ],
+    "static_gk": "ब्यूरो ऑफ पुलिस रिसर्च एंड डेवलपमेंट (BPR&D) का मुख्यालय नई दिल्ली में है।",
+    "mcqs": [
+     {
+      "question": "भारत में AI-सक्षम पुलिसिंग को आगे बढ़ाने के लिए किस संस्थान ने BPR&D के साथ साझेदारी की है?",
+      "options": [
+       "IIT दिल्ली",
+       "IIT बॉम्बे",
+       "IIT खड़गपुर",
+       "IIT मद्रास"
+      ],
+      "explanation": "IIT खड़गपुर ने AI-संचालित पुलिसिंग को मजबूत करने के लिए BPR&D के साथ समझौता ज्ञापन पर हस्ताक्षर किए हैं।"
+     },
+     {
+      "question": "ब्यूरो ऑफ पुलिस रिसर्च एंड डेवलपमेंट (BPR&D) की स्थापना कब हुई थी?",
+      "options": [
+       "1970",
+       "1985",
+       "1991",
+       "1965"
+      ],
+      "explanation": "BPR&D की स्थापना 1970 में गृह मंत्रालय के तहत की गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "IIT खरगपूर आणि BPR&D यांची AI-सक्षम पोलिसिंगला चालना देण्यासाठी भागीदारी",
+    "one_liner": "IIT खरगपूर आणि BPR&D यांनी भारताच्या पोलिसिंग आणि कायदा अंमलबजावणी प्रणालीमध्ये कृत्रिम बुद्धिमत्ता (AI) आणि प्रगत तंत्रज्ञान समाकलित करण्यासाठी सामंजस्य करार (MoU) केला आहे.",
+    "summary": "IIT खरगपूर आणि ब्युरो ऑफ पोलिस रिसर्च अँड डेव्हलपमेंट (BPR&D) यांनी भारतीय पोलिसिंगचे आधुनिकीकरण करण्यासाठी सामंजस्य करारावर स्वाक्षरी केली आहे. ही भागीदारी कायदा अंमलबजावणीतील समकालीन आव्हानांना तोंड देण्यासाठी कृत्रिम बुद्धिमत्ता, डेटा ॲनालिटिक्स आणि आंतरविद्याशाखीय संशोधनाचा वापर करण्यावर लक्ष केंद्रित करते. शैक्षणिक कौशल्य आणि व्यावहारिक अनुभवाचा मेळ घालून, या सहकार्याचा उद्देश स्वदेशी तांत्रिक उपाय विकसित करणे, तपास क्षमता वाढवणे आणि पोलिस कर्मचाऱ्यांना विशेष प्रशिक्षण देणे, तसेच उदयोन्मुख तंत्रज्ञानाचा नैतिक आणि पुराव्यावर आधारित वापर वाढवणे हा आहे.",
+    "points": [
+     "१७ डिसेंबर २०२६ रोजी नवी दिल्ली येथे सामंजस्य करारावर स्वाक्षरी झाली.",
+     "भागीदारीचा उद्देश पोलिसिंगमध्ये AI आणि डेटा ॲनालिटिक्स समाकलित करणे आहे.",
+     "BPR&D ची स्थापना १९७० मध्ये गृह मंत्रालयांतर्गत करण्यात आली होती.",
+     "क्षमता बांधणी आणि स्वदेशी तंत्रज्ञान विकासावर लक्ष केंद्रित केले आहे."
+    ],
+    "static_gk": "ब्युरो ऑफ पोलिस रिसर्च अँड डेव्हलपमेंट (BPR&D) चे मुख्यालय नवी दिल्ली येथे आहे.",
+    "mcqs": [
+     {
+      "question": "भारतात AI-सक्षम पोलिसिंगला चालना देण्यासाठी कोणत्या संस्थेने BPR&D सोबत भागीदारी केली आहे?",
+      "options": [
+       "IIT दिल्ली",
+       "IIT बॉम्बे",
+       "IIT खरगपूर",
+       "IIT मद्रास"
+      ],
+      "explanation": "IIT खरगपूरने AI-आधारित पोलिसिंग मजबूत करण्यासाठी BPR&D सोबत सामंजस्य करार केला आहे."
+     },
+     {
+      "question": "ब्युरो ऑफ पोलिस रिसर्च अँड डेव्हलपमेंट (BPR&D) ची स्थापना कधी झाली?",
+      "options": [
+       "१९७०",
+       "१९८५",
+       "१९९१",
+       "१९६५"
+      ],
+      "explanation": "BPR&D ची स्थापना १९७० मध्ये गृह मंत्रालयांतर्गत करण्यात आली होती."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Institute of Technology Kharagpur",
+    "short": "IIT Kharagpur",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Bureau of Police Research & Development",
+    "short": "BPR&D",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Home Affairs",
+    "short": "MHA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Institute of Technology Kharagpur: Kharagpur",
+    "bn": "ইন্ডিয়ান ইনস্টিটিউট অফ টেকনোলজি, খড়গপুর-এর সদর দপ্তর: খড়্গপুর",
+    "hi": "भारतीय प्रौद्योगिकी संस्थान खड़गपुर का मुख्यालय: खड़गपुर",
+    "mr": "भारतीय तंत्रज्ञान संस्था, खड्गपूर चे मुख्यालय: खरगपूर"
+   },
+   {
+    "en": "Indian Institute of Technology Kharagpur was established in 1951",
+    "bn": "ইন্ডিয়ান ইনস্টিটিউট অফ টেকনোলজি, খড়গপুর প্রতিষ্ঠিত হয় 1951 সালে",
+    "hi": "भारतीय प्रौद्योगिकी संस्थान खड़गपुर की स्थापना: 1951",
+    "mr": "भारतीय तंत्रज्ञान संस्था, खड्गपूर ची स्थापना: 1951"
+   }
+  ]
+ },
+ {
+  "id": "77383b3c07ee",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "chhattisgarh",
+  "category": "economy",
+  "tags": [
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Raipur",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351046",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "SAIL-Bhilai and IOCL sign long-term fuel supply agreement",
+    "one_liner": "SAIL's Bhilai Steel Plant and IOCL signed an agreement for the long-term supply of Low Viscosity Furnace Oil for RMP-2 operations.",
+    "summary": "The Bhilai Steel Plant (BSP) of the Steel Authority of India Limited (SAIL) has entered into a long-term fuel supply agreement with Indian Oil Corporation Limited (IOCL). The pact ensures a steady supply of Low Viscosity Furnace Oil (LVFO), which is essential for the Lime Kiln operations at the plant's Refractory Materials Plant-2 (RMP-2). This partnership between the two Maharatna public sector enterprises aims to minimize supply risks and maintain operational continuity.",
+    "points": [
+     "Agreement signed for Low Viscosity Furnace Oil (LVFO) supply.",
+     "Fuel is critical for RMP-2 Lime Kiln operations at Bhilai Steel Plant.",
+     "Both SAIL and IOCL are Maharatna public sector enterprises.",
+     "The pact aims to ensure uninterrupted industrial production."
+    ],
+    "static_gk": "Bhilai Steel Plant is located in the state of Chhattisgarh.",
+    "mcqs": [
+     {
+      "question": "What fuel is being supplied by IOCL to SAIL's Bhilai Steel Plant under the new agreement?",
+      "options": [
+       "Liquefied Natural Gas",
+       "Low Viscosity Furnace Oil",
+       "High-Speed Diesel",
+       "Coal Tar"
+      ],
+      "explanation": "The agreement is for the long-term supply of Low Viscosity Furnace Oil (LVFO) for Lime Kiln operations."
+     },
+     {
+      "question": "Which plant at SAIL-Bhilai requires the fuel supplied under this agreement?",
+      "options": [
+       "Blast Furnace-1",
+       "Refractory Materials Plant-2",
+       "Steel Melting Shop",
+       "Rolling Mill"
+      ],
+      "explanation": "The fuel is required for the Lime Kiln operations of the Refractory Materials Plant-2 (RMP-2)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সেল-ভিলাই (SAIL-Bhilai) এবং আইওসিএল (IOCL) দীর্ঘমেয়াদী জ্বালানি সরবরাহ চুক্তি স্বাক্ষর করেছে",
+    "one_liner": "সেল-এর ভিলাই স্টিল প্ল্যান্ট এবং আইওসিএল আরএমপি-২ (RMP-2) অপারেশনের জন্য লো ভিসকোসিটি ফার্নেস অয়েল সরবরাহের জন্য একটি চুক্তি স্বাক্ষর করেছে।",
+    "summary": "স্টিল অথরিটি অফ ইন্ডিয়া লিমিটেড (SAIL)-এর ভিলাই স্টিল প্ল্যান্ট (BSP) ইন্ডিয়ান অয়েল কর্পোরেশন লিমিটেড (IOCL)-এর সাথে একটি দীর্ঘমেয়াদী জ্বালানি সরবরাহ চুক্তি করেছে। এই চুক্তিটি লো ভিসকোসিটি ফার্নেস অয়েল (LVFO)-এর নিরবচ্ছিন্ন সরবরাহ নিশ্চিত করে, যা প্ল্যান্টের রিফ্র্যাক্টরি মেটেরিয়ালস প্ল্যান্ট-২ (RMP-2)-এর লাইম কিলন অপারেশনের জন্য অপরিহার্য। দুটি মহারত্ন পাবলিক সেক্টর এন্টারপ্রাইজের মধ্যে এই অংশীদারিত্বের লক্ষ্য হলো সরবরাহের ঝুঁকি কমানো এবং অপারেশনাল ধারাবাহিকতা বজায় রাখা।",
+    "points": [
+     "লো ভিসকোসিটি ফার্নেস অয়েল (LVFO) সরবরাহের জন্য চুক্তি স্বাক্ষরিত হয়েছে।",
+     "ভিলাই স্টিল প্ল্যান্টের আরএমপি-২ লাইম কিলন অপারেশনের জন্য এই জ্বালানি অত্যন্ত গুরুত্বপূর্ণ।",
+     "সেল এবং আইওসিএল উভয়ই মহারত্ন পাবলিক সেক্টর এন্টারপ্রাইজ।",
+     "এই চুক্তির লক্ষ্য হলো নিরবচ্ছিন্ন শিল্প উৎপাদন নিশ্চিত করা।"
+    ],
+    "static_gk": "ভিলাই স্টিল প্ল্যান্ট ছত্তিশগড় রাজ্যে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "নতুন চুক্তির অধীনে আইওসিএল সেল-এর ভিলাই স্টিল প্ল্যান্টে কী জ্বালানি সরবরাহ করছে?",
+      "options": [
+       "লিকুইফাইড ন্যাচারাল গ্যাস",
+       "লো ভিসকোসিটি ফার্নেস অয়েল",
+       "হাই-স্পিড ডিজেল",
+       "কোল টার"
+      ],
+      "explanation": "এই চুক্তিটি লাইম কিলন অপারেশনের জন্য লো ভিসকোসিটি ফার্নেস অয়েল (LVFO)-এর দীর্ঘমেয়াদী সরবরাহের জন্য।"
+     },
+     {
+      "question": "সেল-ভিলাই-এর কোন প্ল্যান্টের জন্য এই চুক্তির অধীনে সরবরাহকৃত জ্বালানি প্রয়োজন?",
+      "options": [
+       "ব্লাস্ট ফার্নেস-১",
+       "রিফ্র্যাক্টরি মেটেরিয়ালস প্ল্যান্ট-২",
+       "স্টিল মেল্টিং শপ",
+       "রোলিং মিল"
+      ],
+      "explanation": "এই জ্বালানিটি রিফ্র্যাক্টরি মেটেরিয়ালস প্ল্যান্ট-২ (RMP-2)-এর লাইম কিলন অপারেশনের জন্য প্রয়োজন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "SAIL-भिलाई और IOCL ने दीर्घकालिक ईंधन आपूर्ति समझौते पर हस्ताक्षर किए",
+    "one_liner": "SAIL के भिलाई स्टील प्लांट और IOCL ने RMP-2 संचालन के लिए लो विस्कोसिटी फर्नेस ऑयल की दीर्घकालिक आपूर्ति के लिए एक समझौते पर हस्ताक्षर किए।",
+    "summary": "स्टील अथॉरिटी ऑफ इंडिया लिमिटेड (SAIL) के भिलाई स्टील प्लांट (BSP) ने इंडियन ऑयल कॉर्पोरेशन लिमिटेड (IOCL) के साथ एक दीर्घकालिक ईंधन आपूर्ति समझौता किया है। यह समझौता लो विस्कोसिटी फर्नेस ऑयल (LVFO) की निरंतर आपूर्ति सुनिश्चित करता है, जो संयंत्र के रिफ्रैक्टरी मैटेरियल्स प्लांट-2 (RMP-2) में लाइम भट्ठा (Lime Kiln) संचालन के लिए आवश्यक है। दो महारत्न सार्वजनिक क्षेत्र के उद्यमों के बीच यह साझेदारी आपूर्ति जोखिमों को कम करने और परिचालन निरंतरता बनाए रखने का लक्ष्य रखती है।",
+    "points": [
+     "लो विस्कोसिटी फर्नेस ऑयल (LVFO) की आपूर्ति के लिए समझौता किया गया।",
+     "यह ईंधन भिलाई स्टील प्लांट में RMP-2 लाइम भट्ठा संचालन के लिए महत्वपूर्ण है।",
+     "SAIL और IOCL दोनों महारत्न सार्वजनिक क्षेत्र के उद्यम हैं।",
+     "इस समझौते का उद्देश्य निर्बाध औद्योगिक उत्पादन सुनिश्चित करना है।"
+    ],
+    "static_gk": "भिलाई स्टील प्लांट छत्तीसगढ़ राज्य में स्थित है।",
+    "mcqs": [
+     {
+      "question": "नए समझौते के तहत IOCL द्वारा SAIL के भिलाई स्टील प्लांट को कौन सा ईंधन आपूर्ति किया जा रहा है?",
+      "options": [
+       "तरलीकृत प्राकृतिक गैस (LNG)",
+       "लो विस्कोसिटी फर्नेस ऑयल (LVFO)",
+       "हाई-स्पीड डीजल",
+       "कोल तार"
+      ],
+      "explanation": "यह समझौता लाइम भट्ठा संचालन के लिए लो विस्कोसिटी फर्नेस ऑयल (LVFO) की दीर्घकालिक आपूर्ति के लिए है।"
+     },
+     {
+      "question": "SAIL-भिलाई के किस संयंत्र को इस समझौते के तहत आपूर्ति किए गए ईंधन की आवश्यकता है?",
+      "options": [
+       "ब्लास्ट फर्नेस-1",
+       "रिफ्रैक्टरी मैटेरियल्स प्लांट-2",
+       "स्टील मेल्टिंग शॉप",
+       "रोलिंग मिल"
+      ],
+      "explanation": "यह ईंधन रिफ्रैक्टरी मैटेरियल्स प्लांट-2 (RMP-2) के लाइम भट्ठा संचालन के लिए आवश्यक है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "SAIL-भिलाई आणि IOCL यांच्यात दीर्घकालीन इंधन पुरवठा करार",
+    "one_liner": "SAIL च्या भिलाई स्टील प्लांटने RMP-2 ऑपरेशन्ससाठी 'लो व्हिस्कोसिटी फर्नेस ऑइल'च्या दीर्घकालीन पुरवठ्यासाठी IOCL सोबत करार केला आहे.",
+    "summary": "स्टील अथॉरिटी ऑफ इंडिया लिमिटेड (SAIL) च्या भिलाई स्टील प्लांटने (BSP) इंडियन ऑइल कॉर्पोरेशन लिमिटेड (IOCL) सोबत दीर्घकालीन इंधन पुरवठा करार केला आहे. हा करार 'लो व्हिस्कोसिटी फर्नेस ऑइल' (LVFO) चा स्थिर पुरवठा सुनिश्चित करतो, जे प्लांटच्या रिफ्रॅक्टरी मटेरिअल्स प्लांट-२ (RMP-2) मधील लाईम किल्न ऑपरेशन्ससाठी आवश्यक आहे. दोन महारत्न सार्वजनिक क्षेत्रातील उपक्रमांमधील ही भागीदारी पुरवठा जोखीम कमी करण्यासाठी आणि ऑपरेशनल सातत्य राखण्यासाठी आहे.",
+    "points": [
+     "लो व्हिस्कोसिटी फर्नेस ऑइल (LVFO) पुरवठ्यासाठी करार करण्यात आला.",
+     "हे इंधन भिलाई स्टील प्लांटच्या RMP-2 लाईम किल्न ऑपरेशन्ससाठी महत्त्वाचे आहे.",
+     "SAIL आणि IOCL दोन्ही महारत्न सार्वजनिक क्षेत्रातील उपक्रम आहेत.",
+     "या कराराचा उद्देश औद्योगिक उत्पादन विनाखंडित ठेवणे आहे."
+    ],
+    "static_gk": "भिलाई स्टील प्लांट छत्तीसगड राज्यात स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "नवीन करारानुसार IOCL द्वारे SAIL च्या भिलाई स्टील प्लांटला कोणते इंधन पुरवले जात आहे?",
+      "options": [
+       "लिक्विफाइड नॅचरल गॅस",
+       "लो व्हिस्कोसिटी फर्नेस ऑइल",
+       "हाय-स्पीड डिझेल",
+       "कोल टार"
+      ],
+      "explanation": "हा करार लाईम किल्न ऑपरेशन्ससाठी लो व्हिस्कोसिटी फर्नेस ऑइल (LVFO) च्या दीर्घकालीन पुरवठ्यासाठी आहे."
+     },
+     {
+      "question": "SAIL-भिलाई मधील कोणत्या प्लांटला या करारानुसार पुरवल्या जाणाऱ्या इंधनाची आवश्यकता आहे?",
+      "options": [
+       "ब्लास्ट फर्नेस-१",
+       "रिफ्रॅक्टरी मटेरिअल्स प्लांट-२",
+       "स्टील मेल्टिंग शॉप",
+       "रोलिंग मिल"
+      ],
+      "explanation": "हे इंधन रिफ्रॅक्टरी मटेरिअल्स प्लांट-२ (RMP-2) च्या लाईम किल्न ऑपरेशन्ससाठी आवश्यक आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Steel Authority of India Limited",
+    "short": "SAIL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Oil Corporation Limited",
+    "short": "IOCL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Chhattisgarh",
+    "short": "Chhattisgarh",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": [
+   {
+    "en": "Headquarters of Steel Authority of India Limited: India",
+    "bn": "স্টিল অথরিটি অব ইন্ডিয়া-এর সদর দপ্তর: ভারত",
+    "hi": "भारतीय इस्पात प्राधिकरण का मुख्यालय: भारत",
+    "mr": "स्टील ऑथॉरिटी ऑफ इंडिया लिमिटेड चे मुख्यालय: भारत"
+   },
+   {
+    "en": "Steel Authority of India Limited was established in 1972",
+    "bn": "স্টিল অথরিটি অব ইন্ডিয়া প্রতিষ্ঠিত হয় 1972 সালে",
+    "hi": "भारतीय इस्पात प्राधिकरण की स्थापना: 1972",
+    "mr": "स्टील ऑथॉरिटी ऑफ इंडिया लिमिटेड ची स्थापना: 1972"
+   },
+   {
+    "en": "Headquarters of Indian Oil Corporation: New Delhi",
+    "bn": "ইন্ডিয়ান অয়েল কর্পোরেশন-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड का मुख्यालय: नई दिल्ली",
+    "mr": "इंडियन ऑइल कॉर्पोरेशन चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Oil Corporation was established in 1959",
+    "bn": "ইন্ডিয়ান অয়েল কর্পোরেশন প্রতিষ্ঠিত হয় 1959 সালে",
+    "hi": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड की स्थापना: 1959",
+    "mr": "इंडियन ऑइल कॉर्पोरेशन ची स्थापना: 1959"
+   },
+   {
+    "en": "Capital of Chhattisgarh: Raipur",
+    "bn": "ছত্তিশগড়-এর রাজধানী: রায়পুর, ভারত",
+    "hi": "छत्तीसगढ़ की राजधानी: रायपुर",
+    "mr": "छत्तीसगड ची राजधानी: रायपूर"
+   }
+  ]
+ },
+ {
+  "id": "b2c046774543",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "tamil_nadu",
+  "category": "national",
+  "tags": [
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351078",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "AIIMS Madurai to Launch OPD and IPD Services in 2027",
+    "one_liner": "Union Health Minister J.P. Nadda announced that AIIMS Madurai will commence OPD services on 15 January 2027 and IPD services on 14 April 2027.",
+    "summary": "Union Health Minister J.P. Nadda announced that AIIMS Madurai will begin outpatient (OPD) services on 15 January 2027, coinciding with Pongal, and inpatient (IPD) services on 14 April 2027, on Tamil New Year. Both phases of the project are scheduled for completion by December 2027. The government is procuring 402 medical equipment items worth ₹238.47 crore to enhance clinical capabilities, aiming to provide world-class healthcare and research facilities to the region.",
+    "points": [
+     "OPD services start on 15 January 2027 (Pongal).",
+     "IPD services start on 14 April 2027 (Tamil New Year).",
+     "Project completion target is December 2027.",
+     "402 medical equipment items worth ₹238.47 crore are being procured."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "When will the IPD services commence at AIIMS Madurai?",
+      "options": [
+       "15 January 2027",
+       "14 April 2027",
+       "15 August 2027",
+       "26 January 2027"
+      ],
+      "explanation": "The Union Health Minister announced that IPD services will commence on 14 April 2027, coinciding with the Tamil New Year."
+     },
+     {
+      "question": "What is the total value of medical equipment being procured for AIIMS Madurai?",
+      "options": [
+       "₹200 crore",
+       "₹238.47 crore",
+       "₹300 crore",
+       "₹500 crore"
+      ],
+      "explanation": "The government is procuring 402 medical equipment items worth ₹238.47 crore for the institute."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এইমস (AIIMS) মাদুরাই ২০২৭ সালে ওপিডি (OPD) এবং আইপিডি (IPD) পরিষেবা চালু করবে",
+    "one_liner": "কেন্দ্রীয় স্বাস্থ্যমন্ত্রী জে.পি. নাড্ডা ঘোষণা করেছেন যে এইমস (AIIMS) মাদুরাই ১৫ জানুয়ারি ২০২৭ তারিখে ওপিডি (OPD) পরিষেবা এবং ১৪ এপ্রিল ২০২৭ তারিখে আইপিডি (IPD) পরিষেবা শুরু করবে।",
+    "summary": "কেন্দ্রীয় স্বাস্থ্যমন্ত্রী জে.পি. নাড্ডা ঘোষণা করেছেন যে এইমস (AIIMS) মাদুরাই ১৫ জানুয়ারি ২০২৭ তারিখে পঙ্গলের দিন বহির্বিভাগ (OPD) পরিষেবা এবং ১৪ এপ্রিল ২০২৭ তারিখে তামিল নববর্ষের দিন অন্তর্বিভাগ (IPD) পরিষেবা শুরু করবে। প্রকল্পের উভয় পর্যায় ২০২৭ সালের ডিসেম্বরের মধ্যে শেষ হওয়ার কথা রয়েছে। ক্লিনিকাল সক্ষমতা বাড়ানোর জন্য সরকার ২৩৮.৪৭ কোটি টাকা মূল্যের ৪০২টি চিকিৎসা সরঞ্জাম সংগ্রহ করছে, যার লক্ষ্য এই অঞ্চলে বিশ্বমানের স্বাস্থ্যসেবা এবং গবেষণার সুবিধা প্রদান করা।",
+    "points": [
+     "ওপিডি (OPD) পরিষেবা ১৫ জানুয়ারি ২০২৭ (পঙ্গল) তারিখে শুরু হবে।",
+     "আইপিডি (IPD) পরিষেবা ১৪ এপ্রিল ২০২৭ (তামিল নববর্ষ) তারিখে শুরু হবে।",
+     "প্রকল্প শেষ করার লক্ষ্যমাত্রা ২০২৭ সালের ডিসেম্বর।",
+     "২৩৮.৪৭ কোটি টাকা মূল্যের ৪০২টি চিকিৎসা সরঞ্জাম সংগ্রহ করা হচ্ছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "এইমস (AIIMS) মাদুরাইতে আইপিডি (IPD) পরিষেবা কবে শুরু হবে?",
+      "options": [
+       "১৫ জানুয়ারি ২০২৭",
+       "১৪ এপ্রিল ২০২৭",
+       "১৫ আগস্ট ২০২৭",
+       "২৬ জানুয়ারি ২০২৭"
+      ],
+      "explanation": "কেন্দ্রীয় স্বাস্থ্যমন্ত্রী ঘোষণা করেছেন যে আইপিডি (IPD) পরিষেবা ১৪ এপ্রিল ২০২৭ তারিখে শুরু হবে, যা তামিল নববর্ষের সাথে মিলে যায়।"
+     },
+     {
+      "question": "এইমস (AIIMS) মাদুরাইয়ের জন্য সংগৃহীত চিকিৎসা সরঞ্জামের মোট মূল্য কত?",
+      "options": [
+       "২০০ কোটি টাকা",
+       "২৩৮.৪৭ কোটি টাকা",
+       "৩০০ কোটি টাকা",
+       "৫০০ কোটি টাকা"
+      ],
+      "explanation": "সরকার এই প্রতিষ্ঠানের জন্য ২৩৮.৪৭ কোটি টাকা মূল্যের ৪০২টি চিকিৎসা সরঞ্জাম সংগ্রহ করছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "AIIMS मदुरै 2027 में OPD और IPD सेवाएं शुरू करेगा",
+    "one_liner": "केंद्रीय स्वास्थ्य मंत्री जे.पी. नड्डा ने घोषणा की कि AIIMS मदुरै 15 जनवरी 2027 को OPD सेवाएं और 14 अप्रैल 2027 को IPD सेवाएं शुरू करेगा।",
+    "summary": "केंद्रीय स्वास्थ्य मंत्री जे.पी. नड्डा ने घोषणा की कि AIIMS मदुरै पोंगल के अवसर पर 15 जनवरी 2027 को बाह्य रोगी (OPD) सेवाएं और तमिल नव वर्ष पर 14 अप्रैल 2027 को अंतरंग रोगी (IPD) सेवाएं शुरू करेगा। परियोजना के दोनों चरणों को दिसंबर 2027 तक पूरा करने का लक्ष्य है। सरकार नैदानिक क्षमताओं को बढ़ाने के लिए ₹238.47 करोड़ के 402 चिकित्सा उपकरण खरीद रही है, जिसका उद्देश्य क्षेत्र को विश्व स्तरीय स्वास्थ्य सेवा और अनुसंधान सुविधाएं प्रदान करना है।",
+    "points": [
+     "OPD सेवाएं 15 जनवरी 2027 (पोंगल) को शुरू होंगी।",
+     "IPD सेवाएं 14 अप्रैल 2027 (तमिल नव वर्ष) को शुरू होंगी।",
+     "परियोजना पूरा करने का लक्ष्य दिसंबर 2027 है।",
+     "₹238.47 करोड़ के 402 चिकित्सा उपकरण खरीदे जा रहे हैं।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "AIIMS मदुरै में IPD सेवाएं कब शुरू होंगी?",
+      "options": [
+       "15 जनवरी 2027",
+       "14 अप्रैल 2027",
+       "15 अगस्त 2027",
+       "26 जनवरी 2027"
+      ],
+      "explanation": "केंद्रीय स्वास्थ्य मंत्री ने घोषणा की कि IPD सेवाएं 14 अप्रैल 2027 को शुरू होंगी, जो तमिल नव वर्ष के साथ मेल खाता है।"
+     },
+     {
+      "question": "AIIMS मदुरै के लिए खरीदे जा रहे चिकित्सा उपकरणों का कुल मूल्य क्या है?",
+      "options": [
+       "₹200 करोड़",
+       "₹238.47 करोड़",
+       "₹300 करोड़",
+       "₹500 करोड़"
+      ],
+      "explanation": "सरकार संस्थान के लिए ₹238.47 करोड़ के 402 चिकित्सा उपकरण खरीद रही है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "AIIMS मदुराई २०२७ मध्ये ओपीडी (OPD) आणि आयपीडी (IPD) सेवा सुरू करणार",
+    "one_liner": "केंद्रीय आरोग्य मंत्री जे.पी. नड्डा यांनी घोषणा केली की AIIMS मदुराई १५ जानेवारी २०२७ रोजी ओपीडी सेवा आणि १४ एप्रिल २०२७ रोजी आयपीडी सेवा सुरू करेल.",
+    "summary": "केंद्रीय आरोग्य मंत्री जे.पी. नड्डा यांनी घोषणा केली की AIIMS मदुराई १५ जानेवारी २०२७ रोजी पोंगलच्या मुहूर्तावर बाह्यरुग्ण (OPD) सेवा आणि १४ एप्रिल २०२७ रोजी तमिळ नवीन वर्षाच्या दिवशी आंतररुग्ण (IPD) सेवा सुरू करेल. प्रकल्पाचे दोन्ही टप्पे डिसेंबर २०२७ पर्यंत पूर्ण करण्याचे उद्दिष्ट आहे. क्लिनिकल क्षमता वाढवण्यासाठी सरकार २३८.४७ कोटी रुपयांची ४०२ वैद्यकीय उपकरणे खरेदी करत आहे, ज्याचा उद्देश या प्रदेशाला जागतिक दर्जाच्या आरोग्य सेवा आणि संशोधन सुविधा उपलब्ध करून देणे आहे.",
+    "points": [
+     "ओपीडी सेवा १५ जानेवारी २०२७ (पोंगल) रोजी सुरू होतील.",
+     "आयपीडी सेवा १४ एप्रिल २०२७ (तमिळ नवीन वर्ष) रोजी सुरू होतील.",
+     "प्रकल्प पूर्ण करण्याचे लक्ष्य डिसेंबर २०२७ आहे.",
+     "२३८.४७ कोटी रुपयांची ४०२ वैद्यकीय उपकरणे खरेदी केली जात आहेत."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "AIIMS मदुराईमध्ये आयपीडी (IPD) सेवा कधी सुरू होतील?",
+      "options": [
+       "१५ जानेवारी २०२७",
+       "१४ एप्रिल २०२७",
+       "१५ ऑगस्ट २०२७",
+       "२६ जानेवारी २०२७"
+      ],
+      "explanation": "केंद्रीय आरोग्य मंत्र्यांनी घोषणा केली की आयपीडी सेवा १४ एप्रिल २०२७ रोजी तमिळ नवीन वर्षाच्या मुहूर्तावर सुरू होतील."
+     },
+     {
+      "question": "AIIMS मदुराईसाठी खरेदी केल्या जाणाऱ्या वैद्यकीय उपकरणांचे एकूण मूल्य किती आहे?",
+      "options": [
+       "२०० कोटी रुपये",
+       "२३८.४७ कोटी रुपये",
+       "३०० कोटी रुपये",
+       "५०० कोटी रुपये"
+      ],
+      "explanation": "सरकार संस्थेसाठी २३८.४७ कोटी रुपयांची ४०२ वैद्यकीय उपकरणे खरेदी करत आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "All India Institute of Medical Sciences Madurai",
+    "short": "AIIMS Madurai",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Health and Family Welfare",
+    "short": "MoHFW",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Tamil Nadu",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Ministry of Health and Family Welfare was established in 1976",
+    "bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রক (ভারত) প্রতিষ্ঠিত হয় 1976 সালে",
+    "hi": "स्वास्थ्य एवं परिवार कल्याण मन्त्रालय, भारत सरकार की स्थापना: 1976",
+    "mr": "आरोग्य व कुटुंब कल्याण मंत्रालय ची स्थापना: 1976"
+   },
+   {
+    "en": "Capital of Tamil Nadu: Chennai",
+    "bn": "তামিলনাড়ু-এর রাজধানী: চেন্নাই",
+    "hi": "तमिल नाडु की राजधानी: चेन्नई",
+    "mr": "तमिळनाडू ची राजधानी: चेन्नई"
+   }
+  ]
+ },
+ {
+  "id": "9f903a22f08d",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351082",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "India and European Union Sign Free Trade Agreement",
+    "one_liner": "India and the European Union signed a Free Trade Agreement covering goods, services, and investment, impacting a combined market of USD 24 trillion.",
+    "summary": "India and the European Union have signed a Free Trade Agreement (FTA) to boost economic integration between the world's fourth-largest economy and the second-largest economic bloc. The deal covers 99% of India's exports by value and includes provisions for goods, services, and intellectual property. It aims to enhance market access while safeguarding sensitive sectors like dairy and poultry. The agreement is expected to support MSMEs and strengthen global value chains for both partners.",
+    "points": [
+     "The agreement covers a combined market of USD 24 trillion.",
+     "It provides preferential access for over 99% of India’s exports by trade value.",
+     "Sensitive sectors like dairy, cereals, and poultry are safeguarded.",
+     "Bilateral merchandise trade between India and the EU was USD 136.54 billion in 2024-25."
+    ],
+    "static_gk": "The European Union is headquartered in Brussels, Belgium.",
+    "mcqs": [
+     {
+      "question": "What percentage of India's exports by trade value is covered by the India-EU FTA?",
+      "options": [
+       "80%",
+       "90%",
+       "99%",
+       "95%"
+      ],
+      "explanation": "The agreement provides preferential access for over 99% of India’s exports by trade value."
+     },
+     {
+      "question": "Which of the following sectors is explicitly mentioned as a safeguarded sector in the India-EU FTA?",
+      "options": [
+       "Textiles",
+       "Dairy",
+       "Gems and Jewellery",
+       "Engineering"
+      ],
+      "explanation": "The FTA includes safeguards for sensitive sectors such as dairy, cereals, poultry, soymeal, and certain fruits and vegetables."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারত এবং ইউরোপীয় ইউনিয়ন মুক্ত বাণিজ্য চুক্তি স্বাক্ষর করেছে",
+    "one_liner": "ভারত এবং ইউরোপীয় ইউনিয়ন পণ্য, পরিষেবা এবং বিনিয়োগ কভার করে একটি মুক্ত বাণিজ্য চুক্তি স্বাক্ষর করেছে, যা ২৪ ট্রিলিয়ন মার্কিন ডলারের সম্মিলিত বাজারকে প্রভাবিত করবে।",
+    "summary": "বিশ্বের চতুর্থ বৃহত্তম অর্থনীতি এবং দ্বিতীয় বৃহত্তম অর্থনৈতিক ব্লকের মধ্যে অর্থনৈতিক সংহতি বাড়ানোর জন্য ভারত এবং ইউরোপীয় ইউনিয়ন একটি মুক্ত বাণিজ্য চুক্তি (FTA) স্বাক্ষর করেছে। এই চুক্তিটি মূল্যের ভিত্তিতে ভারতের রপ্তানির ৯৯% কভার করে এবং এতে পণ্য, পরিষেবা এবং মেধা সম্পদের বিধান অন্তর্ভুক্ত রয়েছে। এর লক্ষ্য হল দুগ্ধ এবং পোল্ট্রির মতো সংবেদনশীল খাতগুলিকে রক্ষা করার পাশাপাশি বাজারের সুযোগ বৃদ্ধি করা। এই চুক্তিটি এমএসএমই (MSME)-গুলিকে সমর্থন করবে এবং উভয় অংশীদারের জন্য বিশ্বব্যাপী ভ্যালু চেইনকে শক্তিশালী করবে বলে আশা করা হচ্ছে।",
+    "points": [
+     "এই চুক্তিটি ২৪ ট্রিলিয়ন মার্কিন ডলারের একটি সম্মিলিত বাজারকে কভার করে।",
+     "এটি বাণিজ্যের মূল্যের ভিত্তিতে ভারতের রপ্তানির ৯৯%-এরও বেশি ক্ষেত্রে অগ্রাধিকারমূলক সুবিধা প্রদান করে।",
+     "দুগ্ধ, শস্য এবং পোল্ট্রির মতো সংবেদনশীল খাতগুলিকে সুরক্ষিত রাখা হয়েছে।",
+     "২০২৪-২৫ সালে ভারত এবং ইইউ (EU)-এর মধ্যে দ্বিপাক্ষিক পণ্য বাণিজ্য ছিল ১৩৬.৫৪ বিলিয়ন মার্কিন ডলার।"
+    ],
+    "static_gk": "ইউরোপীয় ইউনিয়নের সদর দপ্তর বেলজিয়ামের ব্রাসেলসে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "ভারত-ইইউ (EU) এফটিএ (FTA)-তে বাণিজ্যের মূল্যের ভিত্তিতে ভারতের রপ্তানির কত শতাংশ কভার করা হয়েছে?",
+      "options": [
+       "৮০%",
+       "৯০%",
+       "৯৯%",
+       "৯৫%"
+      ],
+      "explanation": "এই চুক্তিটি বাণিজ্যের মূল্যের ভিত্তিতে ভারতের রপ্তানির ৯৯%-এরও বেশি ক্ষেত্রে অগ্রাধিকারমূলক সুবিধা প্রদান করে।"
+     },
+     {
+      "question": "ভারত-ইইউ (EU) এফটিএ (FTA)-তে নিচের কোন খাতটিকে স্পষ্টভাবে সুরক্ষিত খাত হিসেবে উল্লেখ করা হয়েছে?",
+      "options": [
+       "টেক্সটাইল",
+       "দুগ্ধ",
+       "রত্ন এবং অলঙ্কার",
+       "ইঞ্জিনিয়ারিং"
+      ],
+      "explanation": "এফটিএ (FTA)-তে দুগ্ধ, শস্য, পোল্ট্রি, সয়ামিল এবং নির্দিষ্ট কিছু ফল ও সবজির মতো সংবেদনশীল খাতগুলির জন্য সুরক্ষা অন্তর্ভুক্ত রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत और यूरोपीय संघ ने मुक्त व्यापार समझौते पर हस्ताक्षर किए",
+    "one_liner": "भारत और यूरोपीय संघ ने वस्तुओं, सेवाओं और निवेश को कवर करने वाले एक मुक्त व्यापार समझौते पर हस्ताक्षर किए, जो 24 ट्रिलियन अमेरिकी डॉलर के संयुक्त बाजार को प्रभावित करेगा।",
+    "summary": "भारत और यूरोपीय संघ ने दुनिया की चौथी सबसे बड़ी अर्थव्यवस्था और दूसरे सबसे बड़े आर्थिक ब्लॉक के बीच आर्थिक एकीकरण को बढ़ावा देने के लिए एक मुक्त व्यापार समझौते (FTA) पर हस्ताक्षर किए हैं। यह समझौता भारत के 99% निर्यात (मूल्य के आधार पर) को कवर करता है और इसमें वस्तुओं, सेवाओं और बौद्धिक संपदा के प्रावधान शामिल हैं। इसका उद्देश्य डेयरी और पोल्ट्री जैसे संवेदनशील क्षेत्रों की सुरक्षा करते हुए बाजार पहुंच को बढ़ाना है। इस समझौते से MSMEs को समर्थन मिलने और दोनों भागीदारों के लिए वैश्विक मूल्य श्रृंखलाओं को मजबूत करने की उम्मीद है।",
+    "points": [
+     "यह समझौता 24 ट्रिलियन अमेरिकी डॉलर के संयुक्त बाजार को कवर करता है।",
+     "यह व्यापार मूल्य के आधार पर भारत के 99% से अधिक निर्यात के लिए अधिमान्य पहुंच प्रदान करता है।",
+     "डेयरी, अनाज और पोल्ट्री जैसे संवेदनशील क्षेत्रों को सुरक्षित रखा गया है।",
+     "2024-25 में भारत और EU के बीच द्विपक्षीय व्यापार 136.54 बिलियन अमेरिकी डॉलर था।"
+    ],
+    "static_gk": "यूरोपीय संघ का मुख्यालय ब्रुसेल्स, बेल्जियम में है।",
+    "mcqs": [
+     {
+      "question": "भारत-EU FTA द्वारा व्यापार मूल्य के आधार पर भारत का कितना प्रतिशत निर्यात कवर किया गया है?",
+      "options": [
+       "80%",
+       "90%",
+       "99%",
+       "95%"
+      ],
+      "explanation": "यह समझौता व्यापार मूल्य के आधार पर भारत के 99% से अधिक निर्यात के लिए अधिमान्य पहुंच प्रदान करता है।"
+     },
+     {
+      "question": "भारत-EU FTA में निम्नलिखित में से किस क्षेत्र को स्पष्ट रूप से एक सुरक्षित क्षेत्र के रूप में उल्लेखित किया गया है?",
+      "options": [
+       "कपड़ा",
+       "डेयरी",
+       "रत्न और आभूषण",
+       "इंजीनियरिंग"
+      ],
+      "explanation": "FTA में डेयरी, अनाज, पोल्ट्री, सोयामील और कुछ फलों और सब्जियों जैसे संवेदनशील क्षेत्रों के लिए सुरक्षा उपाय शामिल हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारत आणि युरोपियन युनियन (EU) यांच्यात मुक्त व्यापार करारावर स्वाक्षरी",
+    "one_liner": "भारत आणि युरोपियन युनियनने २४ ट्रिलियन डॉलर्सच्या एकत्रित बाजारपेठेवर परिणाम करणारा वस्तू, सेवा आणि गुंतवणुकीचा मुक्त व्यापार करार केला आहे.",
+    "summary": "भारत आणि युरोपियन युनियनने जगातील चौथी सर्वात मोठी अर्थव्यवस्था आणि दुसऱ्या क्रमांकाची मोठी आर्थिक बाजारपेठ यांच्यातील आर्थिक एकत्रीकरण वाढवण्यासाठी मुक्त व्यापार करारावर (FTA) स्वाक्षरी केली आहे. हा करार भारताच्या ९९% निर्यातीला मूल्याच्या आधारावर व्यापतो आणि यात वस्तू, सेवा आणि बौद्धिक संपदेच्या तरतुदींचा समावेश आहे. दुग्धजन्य पदार्थ आणि पोल्ट्री यांसारख्या संवेदनशील क्षेत्रांचे संरक्षण करताना बाजारपेठेत प्रवेश वाढवणे हे याचे उद्दिष्ट आहे. हा करार एमएसएमई (MSME) क्षेत्राला पाठिंबा देईल आणि दोन्ही भागीदारांसाठी जागतिक मूल्य साखळी मजबूत करेल अशी अपेक्षा आहे.",
+    "points": [
+     "हा करार २४ ट्रिलियन डॉलर्सच्या एकत्रित बाजारपेठेला व्यापतो.",
+     "हे भारताच्या ९९% पेक्षा जास्त निर्यातीला व्यापार मूल्याच्या आधारावर प्राधान्यकृत प्रवेश प्रदान करते.",
+     "दुग्धजन्य पदार्थ, तृणधान्ये आणि पोल्ट्री यांसारख्या संवेदनशील क्षेत्रांचे संरक्षण केले आहे.",
+     "२०२४-२५ मध्ये भारत आणि EU दरम्यानचा द्विपक्षीय व्यापारी माल व्यापार १३६.५४ अब्ज डॉलर्स होता."
+    ],
+    "static_gk": "युरोपियन युनियनचे मुख्यालय ब्रुसेल्स, बेल्जियम येथे आहे.",
+    "mcqs": [
+     {
+      "question": "भारत-EU FTA अंतर्गत भारताच्या निर्यातीची किती टक्केवारी व्यापार मूल्याच्या आधारावर समाविष्ट आहे?",
+      "options": [
+       "८०%",
+       "९०%",
+       "९९%",
+       "९५%"
+      ],
+      "explanation": "हा करार भारताच्या ९९% पेक्षा जास्त निर्यातीला व्यापार मूल्याच्या आधारावर प्राधान्यकृत प्रवेश प्रदान करतो."
+     },
+     {
+      "question": "भारत-EU FTA मध्ये खालीलपैकी कोणत्या क्षेत्राचा स्पष्टपणे संरक्षित क्षेत्र म्हणून उल्लेख केला आहे?",
+      "options": [
+       "कापड उद्योग",
+       "दुग्धजन्य पदार्थ",
+       "रत्ने आणि दागिने",
+       "अभियांत्रिकी"
+      ],
+      "explanation": "FTA मध्ये दुग्धजन्य पदार्थ, तृणधान्ये, पोल्ट्री, सोयामील आणि काही फळे व भाज्या यांसारख्या संवेदनशील क्षेत्रांसाठी संरक्षण समाविष्ट आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "European Union",
+    "short": "EU",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "India",
+    "short": "",
+    "kind": "country",
+    "indian": true
+   }
+  ],
+  "importance": 10,
+  "gk": [
+   {
+    "en": "Headquarters of European Union: Brussels",
+    "bn": "ইউরোপীয় ইউনিয়ন-এর সদর দপ্তর: ব্রাসেলস",
+    "hi": "यूरोपीय संघ का मुख्यालय: ब्रसेल्स",
+    "mr": "युरोपीय संघ चे मुख्यालय: ब्रसेल्स"
+   },
+   {
+    "en": "European Union was established in 1993",
+    "bn": "ইউরোপীয় ইউনিয়ন প্রতিষ্ঠিত হয় 1993 সালে",
+    "hi": "यूरोपीय संघ की स्थापना: 1993",
+    "mr": "युरोपीय संघ ची स्थापना: 1993"
+   }
+  ]
+ },
+ {
+  "id": "a71b2f56c2c9",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351093",
+  "answers": [
+   2,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Union Minister Amit Shah Inaugurates Renovated NAFED Headquarters",
+    "one_liner": "Union Minister Amit Shah inaugurated the renovated NAFED headquarters and laid foundation stones for three cooperative projects in Delhi, Gujarat, and Haryana.",
+    "summary": "Union Home and Cooperation Minister Amit Shah inaugurated the modernized NAFED headquarters in New Delhi, built at a cost of ₹20 crore. He also laid foundation stones for three cooperative projects: a pulse mill in Delhi, an integrated pulse and groundnut oil mill in Gujarat, and a waste recovery plant in Haryana. Shah emphasized the goal of 'Sahkar Se Samriddhi' and urged NAFED and NCCF to eliminate intermediaries by adopting direct procurement from farmers.",
+    "points": [
+     "NAFED headquarters modernized at a cost of ₹20 crore.",
+     "NAFED turnover has crossed ₹30,000 crore with ₹500 crore profit.",
+     "Foundation stones laid for projects in Delhi, Gujarat, and Haryana.",
+     "Target set to establish one pulse mill, one rice mill, and 10 waste plants per state."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the current annual turnover of NAFED as mentioned by the Minister?",
+      "options": [
+       "₹10,000 crore",
+       "₹20,000 crore",
+       "₹30,000 crore",
+       "₹50,000 crore"
+      ],
+      "explanation": "The Minister stated that NAFED has crossed a turnover of ₹30,000 crore."
+     },
+     {
+      "question": "Where is the NAFED pulse mill project located?",
+      "options": [
+       "Bhiwani",
+       "Keshod",
+       "Ujwa",
+       "Shillong"
+      ],
+      "explanation": "The Bhoomi Pujan for NAFED’s pulse mill was performed at Ujwa in Najafgarh, Delhi."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কেন্দ্রীয় মন্ত্রী অমিত শাহ সংস্কারকৃত নাফেড (NAFED) সদর দপ্তরের উদ্বোধন করেছেন",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী অমিত শাহ সংস্কারকৃত নাফেড (NAFED) সদর দপ্তরের উদ্বোধন করেছেন এবং দিল্লি, গুজরাট ও হরিয়ানায় তিনটি সমবায় প্রকল্পের ভিত্তিপ্রস্তর স্থাপন করেছেন।",
+    "summary": "কেন্দ্রীয় স্বরাষ্ট্র ও সমবায় মন্ত্রী অমিত শাহ নতুন দিল্লিতে ২০ কোটি টাকা ব্যয়ে নির্মিত আধুনিক নাফেড (NAFED) সদর দপ্তরের উদ্বোধন করেছেন। তিনি তিনটি সমবায় প্রকল্পের ভিত্তিপ্রস্তরও স্থাপন করেছেন: দিল্লিতে একটি ডাল মিল, গুজরাটে একটি সমন্বিত ডাল ও চিনাবাদাম তেল মিল এবং হরিয়ানায় একটি বর্জ্য পুনরুদ্ধার প্ল্যান্ট। শাহ 'সহকার সে সমৃদ্ধি'-র লক্ষ্যের ওপর জোর দেন এবং নাফেড (NAFED) ও এনসিসিএফ (NCCF)-কে কৃষকদের কাছ থেকে সরাসরি সংগ্রহের মাধ্যমে মধ্যস্বত্বভোগীদের নির্মূল করার আহ্বান জানান।",
+    "points": [
+     "নাফেড (NAFED) সদর দপ্তর ২০ কোটি টাকা ব্যয়ে আধুনিকীকরণ করা হয়েছে।",
+     "নাফেড (NAFED)-এর টার্নওভার ৫০০ কোটি টাকা মুনাফাসহ ৩০,০০০ কোটি টাকা অতিক্রম করেছে।",
+     "দিল্লি, গুজরাট এবং হরিয়ানায় প্রকল্পের ভিত্তিপ্রস্তর স্থাপন করা হয়েছে।",
+     "প্রতি রাজ্যে একটি ডাল মিল, একটি চাল কল এবং ১০টি বর্জ্য প্ল্যান্ট স্থাপনের লক্ষ্য নির্ধারণ করা হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "মন্ত্রীর উল্লেখ অনুযায়ী নাফেড (NAFED)-এর বর্তমান বার্ষিক টার্নওভার কত?",
+      "options": [
+       "১০,০০০ কোটি টাকা",
+       "২০,০০০ কোটি টাকা",
+       "৩০,০০০ কোটি টাকা",
+       "৫০,০০০ কোটি টাকা"
+      ],
+      "explanation": "মন্ত্রী জানিয়েছেন যে নাফেড (NAFED)-এর টার্নওভার ৩০,০০০ কোটি টাকা অতিক্রম করেছে।"
+     },
+     {
+      "question": "নাফেড (NAFED)-এর ডাল মিল প্রকল্পটি কোথায় অবস্থিত?",
+      "options": [
+       "ভিওয়ানি",
+       "কেশোদ",
+       "উজওয়া",
+       "শিলং"
+      ],
+      "explanation": "নাফেড (NAFED)-এর ডাল মিলের ভূমি পূজন দিল্লির নাজফগড়ের উজওয়াতে সম্পন্ন হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय मंत्री अमित शाह ने नवीनीकृत NAFED मुख्यालय का उद्घाटन किया",
+    "one_liner": "केंद्रीय मंत्री अमित शाह ने नवीनीकृत NAFED मुख्यालय का उद्घाटन किया और दिल्ली, गुजरात और हरियाणा में तीन सहकारी परियोजनाओं की आधारशिला रखी।",
+    "summary": "केंद्रीय गृह और सहकारिता मंत्री अमित शाह ने नई दिल्ली में ₹20 करोड़ की लागत से बने आधुनिक NAFED मुख्यालय का उद्घाटन किया। उन्होंने तीन सहकारी परियोजनाओं की आधारशिला भी रखी: दिल्ली में एक दाल मिल, गुजरात में एक एकीकृत दाल और मूंगफली तेल मिल, और हरियाणा में एक अपशिष्ट रिकवरी संयंत्र। शाह ने 'सहकार से समृद्धि' के लक्ष्य पर जोर दिया और NAFED और NCCF से किसानों से सीधे खरीद अपनाकर बिचौलियों को खत्म करने का आग्रह किया।",
+    "points": [
+     "NAFED मुख्यालय का ₹20 करोड़ की लागत से आधुनिकीकरण किया गया।",
+     "NAFED का टर्नओवर ₹30,000 करोड़ को पार कर गया है और ₹500 करोड़ का लाभ हुआ है।",
+     "दिल्ली, गुजरात और हरियाणा में परियोजनाओं की आधारशिला रखी गई।",
+     "प्रति राज्य एक दाल मिल, एक चावल मिल और 10 अपशिष्ट संयंत्र स्थापित करने का लक्ष्य रखा गया है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "मंत्री द्वारा उल्लेखित NAFED का वर्तमान वार्षिक टर्नओवर क्या है?",
+      "options": [
+       "₹10,000 करोड़",
+       "₹20,000 करोड़",
+       "₹30,000 करोड़",
+       "₹50,000 करोड़"
+      ],
+      "explanation": "मंत्री ने कहा कि NAFED ने ₹30,000 करोड़ का टर्नओवर पार कर लिया है।"
+     },
+     {
+      "question": "NAFED दाल मिल परियोजना कहाँ स्थित है?",
+      "options": [
+       "भिवानी",
+       "केशोद",
+       "उजवा",
+       "शिलांग"
+      ],
+      "explanation": "NAFED की दाल मिल के लिए भूमि पूजन उजवा, नजफगढ़, दिल्ली में किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्रीय मंत्री अमित शहा यांच्या हस्ते नॅफेड (NAFED) मुख्यालयाचे उद्घाटन",
+    "one_liner": "केंद्रीय मंत्री अमित शहा यांनी नॅफेडच्या नूतनीकरण केलेल्या मुख्यालयाचे उद्घाटन केले आणि दिल्ली, गुजरात आणि हरियाणा येथे तीन सहकारी प्रकल्पांची पायाभरणी केली.",
+    "summary": "केंद्रीय गृह आणि सहकार मंत्री अमित शहा यांनी नवी दिल्ली येथे २० कोटी रुपये खर्चून आधुनिक बनवलेल्या नॅफेड मुख्यालयाचे उद्घाटन केले. त्यांनी तीन सहकारी प्रकल्पांची पायाभरणीही केली: दिल्लीत डाळ गिरणी, गुजरातमध्ये एकात्मिक डाळ आणि शेंगदाणा तेल गिरणी आणि हरियाणात कचरा पुनर्प्राप्ती प्रकल्प. शहा यांनी 'सहकार से समृद्धी' या ध्येयावर भर दिला आणि नॅफेड व एनसीसीएफ (NCCF) ला शेतकऱ्यांकडून थेट खरेदी करून मध्यस्थांना काढून टाकण्याचे आवाहन केले.",
+    "points": [
+     "नॅफेड मुख्यालयाचे २० कोटी रुपये खर्चून आधुनिकीकरण करण्यात आले.",
+     "नॅफेडची उलाढाल ३०,००० कोटी रुपयांच्या पुढे गेली असून ५०० कोटी रुपयांचा नफा झाला आहे.",
+     "दिल्ली, गुजरात आणि हरियाणा येथील प्रकल्पांची पायाभरणी केली.",
+     "प्रत्येक राज्यात एक डाळ गिरणी, एक तांदूळ गिरणी आणि १० कचरा प्रकल्प उभारण्याचे लक्ष्य ठेवले आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "मंत्र्यांनी नमूद केल्यानुसार नॅफेडची सध्याची वार्षिक उलाढाल किती आहे?",
+      "options": [
+       "१०,००० कोटी रुपये",
+       "२०,००० कोटी रुपये",
+       "३०,००० कोटी रुपये",
+       "५०,००० कोटी रुपये"
+      ],
+      "explanation": "मंत्र्यांनी सांगितले की नॅफेडची उलाढाल ३०,००० कोटी रुपयांच्या पुढे गेली आहे."
+     },
+     {
+      "question": "नॅफेडचा डाळ गिरणी प्रकल्प कोठे स्थित आहे?",
+      "options": [
+       "भिवानी",
+       "केशोड",
+       "उजवा",
+       "शिलाँग"
+      ],
+      "explanation": "नॅफेडच्या डाळ गिरणीचे भूमिपूजन दिल्लीतील नजफगड येथील उजवा येथे करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Agricultural Cooperative Marketing Federation of India Limited",
+    "short": "NAFED",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Cooperative Consumers’ Federation of India Limited",
+    "short": "NCCF",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Cooperation",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "dd35db90f613",
+  "date": "2026-12-17",
+  "time": "2026-12-17T19:19+05:30",
+  "region": "meghalaya",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "UPSC"
+  ],
+  "source_name": "RBI",
+  "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "RBI Governor Interacts with MSMEs in Shillong",
+    "one_liner": "RBI Governor Shri Sanjay Malhotra met with MSME entrepreneurs in Shillong to discuss credit delivery and access to finance.",
+    "summary": "Ahead of the 626th Central Board Meeting of the Reserve Bank of India, Governor Shri Sanjay Malhotra held an interaction with MSME entrepreneurs and bank officials in Shillong. The meeting aimed to understand the challenges faced by the MSME sector regarding credit access and to gather suggestions for improving financial delivery. The session provided a direct platform for entrepreneurs to share their experiences with the central bank leadership.",
+    "points": [
+     "Interaction held in Shillong.",
+     "Focus on MSME access to finance and credit delivery.",
+     "Event held on the eve of the 626th RBI Central Board Meeting.",
+     "Governor Shri Sanjay Malhotra led the interaction."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Where was the interaction between the RBI Governor and MSME entrepreneurs held?",
+      "options": [
+       "Delhi",
+       "Mumbai",
+       "Shillong",
+       "Kolkata"
+      ],
+      "explanation": "The interaction took place in Shillong on the eve of the 626th Central Board Meeting of the RBI."
+     },
+     {
+      "question": "What was the primary focus of the RBI Governor's interaction in Shillong?",
+      "options": [
+       "Agricultural loans",
+       "MSME credit delivery",
+       "Foreign exchange rates",
+       "Digital currency adoption"
+      ],
+      "explanation": "The interaction was held to understand perspectives on access to finance and credit delivery to the MSME sector."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আরবিআই (RBI) গভর্নর শিলংয়ে এমএসএমই (MSME)-দের সাথে মতবিনিময় করেছেন",
+    "one_liner": "আরবিআই (RBI) গভর্নর শ্রী সঞ্জয় মালহোত্রা শিলংয়ে এমএসএমই (MSME) উদ্যোক্তাদের সাথে ঋণ প্রদান এবং অর্থায়নের সুযোগ নিয়ে আলোচনা করেছেন।",
+    "summary": "রিজার্ভ ব্যাংক অফ ইন্ডিয়ার ৬২৬তম কেন্দ্রীয় বোর্ড সভার আগে, গভর্নর শ্রী সঞ্জয় মালহোত্রা শিলংয়ে এমএসএমই (MSME) উদ্যোক্তা এবং ব্যাংক কর্মকর্তাদের সাথে একটি মতবিনিময় সভা করেছেন। এই সভার উদ্দেশ্য ছিল ঋণ প্রাপ্তির ক্ষেত্রে এমএসএমই (MSME) খাতের চ্যালেঞ্জগুলি বোঝা এবং আর্থিক পরিষেবা উন্নত করার জন্য পরামর্শ সংগ্রহ করা। এই অধিবেশনটি উদ্যোক্তাদের কেন্দ্রীয় ব্যাংকের নেতৃত্বের সাথে তাদের অভিজ্ঞতা শেয়ার করার একটি সরাসরি প্ল্যাটফর্ম প্রদান করেছে।",
+    "points": [
+     "শিলংয়ে মতবিনিময় সভা অনুষ্ঠিত হয়েছে।",
+     "অর্থায়নের সুযোগ এবং ঋণ প্রদানের ওপর গুরুত্ব দেওয়া হয়েছে।",
+     "আরবিআই (RBI)-এর ৬২৬তম কেন্দ্রীয় বোর্ড সভার প্রাক্কালে এই অনুষ্ঠানটি অনুষ্ঠিত হয়।",
+     "গভর্নর শ্রী সঞ্জয় মালহোত্রা এই মতবিনিময় সভার নেতৃত্ব দেন।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "আরবিআই (RBI) গভর্নর এবং এমএসএমই (MSME) উদ্যোক্তাদের মধ্যে মতবিনিময় সভাটি কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "দিল্লি",
+       "মুম্বাই",
+       "শিলং",
+       "কলকাতা"
+      ],
+      "explanation": "আরবিআই (RBI)-এর ৬২৬তম কেন্দ্রীয় বোর্ড সভার প্রাক্কালে শিলংয়ে এই মতবিনিময় সভাটি অনুষ্ঠিত হয়েছিল।"
+     },
+     {
+      "question": "শিলংয়ে আরবিআই (RBI) গভর্নরের মতবিনিময় সভার মূল লক্ষ্য কী ছিল?",
+      "options": [
+       "কৃষি ঋণ",
+       "এমএসএমই (MSME) ঋণ প্রদান",
+       "বৈদেশিক মুদ্রার হার",
+       "ডিজিটাল মুদ্রা গ্রহণ"
+      ],
+      "explanation": "এমএসএমই (MSME) খাতে অর্থায়নের সুযোগ এবং ঋণ প্রদানের বিষয়ে দৃষ্টিভঙ্গি বোঝার জন্য এই মতবিনিময় সভাটি অনুষ্ঠিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "RBI गवर्नर ने शिलांग में MSMEs के साथ बातचीत की",
+    "one_liner": "RBI गवर्नर श्री संजय मल्होत्रा ने शिलांग में MSME उद्यमियों के साथ ऋण वितरण और वित्त तक पहुंच पर चर्चा की।",
+    "summary": "भारतीय रिजर्व बैंक (RBI) की 626वीं केंद्रीय बोर्ड बैठक से पहले, गवर्नर श्री संजय मल्होत्रा ने शिलांग में MSME उद्यमियों और बैंक अधिकारियों के साथ बातचीत की। बैठक का उद्देश्य MSME क्षेत्र द्वारा ऋण पहुंच के संबंध में सामना की जाने वाली चुनौतियों को समझना और वित्तीय वितरण में सुधार के लिए सुझाव एकत्र करना था। इस सत्र ने उद्यमियों को केंद्रीय बैंक नेतृत्व के साथ अपने अनुभव साझा करने के लिए एक सीधा मंच प्रदान किया।",
+    "points": [
+     "शिलांग में बातचीत आयोजित की गई।",
+     "वित्त तक पहुंच और MSME ऋण वितरण पर ध्यान केंद्रित किया गया।",
+     "यह कार्यक्रम 626वीं RBI केंद्रीय बोर्ड बैठक की पूर्व संध्या पर आयोजित किया गया।",
+     "गवर्नर श्री संजय मल्होत्रा ने बातचीत का नेतृत्व किया।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "RBI गवर्नर और MSME उद्यमियों के बीच बातचीत कहाँ आयोजित की गई थी?",
+      "options": [
+       "दिल्ली",
+       "मुंबई",
+       "शिलांग",
+       "कोलकाता"
+      ],
+      "explanation": "यह बातचीत RBI की 626वीं केंद्रीय बोर्ड बैठक की पूर्व संध्या पर शिलांग में हुई थी।"
+     },
+     {
+      "question": "शिलांग में RBI गवर्नर की बातचीत का प्राथमिक ध्यान क्या था?",
+      "options": [
+       "कृषि ऋण",
+       "MSME ऋण वितरण",
+       "विदेशी मुद्रा दरें",
+       "डिजिटल मुद्रा को अपनाना"
+      ],
+      "explanation": "यह बातचीत MSME क्षेत्र के लिए वित्त तक पहुंच और ऋण वितरण पर दृष्टिकोण को समझने के लिए आयोजित की गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आरबीआय (RBI) गव्हर्नर यांची शिलाँगमध्ये एमएसएमई (MSME) उद्योजकांशी संवाद",
+    "one_liner": "आरबीआय गव्हर्नर श्री संजय मल्होत्रा यांनी शिलाँगमध्ये एमएसएमई उद्योजकांशी कर्ज वितरण आणि वित्तपुरवठ्याबाबत चर्चा केली.",
+    "summary": "भारतीय रिझर्व्ह बँकेच्या ६२६ व्या केंद्रीय मंडळाच्या बैठकीपूर्वी, गव्हर्नर श्री संजय मल्होत्रा यांनी शिलाँगमध्ये एमएसएमई उद्योजक आणि बँक अधिकाऱ्यांशी संवाद साधला. या बैठकीचा उद्देश एमएसएमई क्षेत्राला कर्ज मिळवण्याबाबत येणाऱ्या आव्हानांची माहिती घेणे आणि आर्थिक वितरण सुधारण्यासाठी सूचना गोळा करणे हा होता. या सत्राने उद्योजकांना मध्यवर्ती बँकेच्या नेतृत्वाशी त्यांचे अनुभव शेअर करण्यासाठी थेट व्यासपीठ उपलब्ध करून दिले.",
+    "points": [
+     "शिलाँगमध्ये संवाद कार्यक्रम आयोजित केला होता.",
+     "एमएसएमई क्षेत्राला वित्तपुरवठा आणि कर्ज वितरणावर लक्ष केंद्रित केले.",
+     "हा कार्यक्रम आरबीआयच्या ६२६ व्या केंद्रीय मंडळाच्या बैठकीच्या पूर्वसंध्येला आयोजित केला होता.",
+     "गव्हर्नर श्री संजय मल्होत्रा यांनी या संवादाचे नेतृत्व केले."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "आरबीआय गव्हर्नर आणि एमएसएमई उद्योजक यांच्यातील संवाद कोठे आयोजित करण्यात आला होता?",
+      "options": [
+       "दिल्ली",
+       "मुंबई",
+       "शिलाँग",
+       "कोलकाता"
+      ],
+      "explanation": "हा संवाद आरबीआयच्या ६२६ व्या केंद्रीय मंडळाच्या बैठकीच्या पूर्वसंध्येला शिलाँगमध्ये झाला."
+     },
+     {
+      "question": "शिलाँगमध्ये आरबीआय गव्हर्नर यांच्या संवादाचा मुख्य उद्देश काय होता?",
+      "options": [
+       "कृषी कर्ज",
+       "एमएसएमई कर्ज वितरण",
+       "परकीय चलन दर",
+       "डिजिटल चलन स्वीकारणे"
+      ],
+      "explanation": "हा संवाद एमएसएमई क्षेत्राला वित्तपुरवठा आणि कर्ज वितरणाबाबतचे दृष्टिकोन समजून घेण्यासाठी आयोजित करण्यात आला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Reserve Bank of India",
+    "short": "RBI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Reserve Bank of India: Mumbai",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক-এর সদর দপ্তর: মুম্বই",
+    "hi": "भारतीय रिज़र्व बैंक का मुख्यालय: मुम्बई",
+    "mr": "भारतीय रिझर्व्ह बँक चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Reserve Bank of India was established in 1935",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক প্রতিষ্ঠিত হয় 1935 সালে",
+    "hi": "भारतीय रिज़र्व बैंक की स्थापना: 1935",
+    "mr": "भारतीय रिझर्व्ह बँक ची स्थापना: 1935"
+   }
+  ]
+ },
+ {
   "id": "ca05c1a646cb",
   "date": "2026-12-17",
   "time": "2026-12-17T15:26+05:30",

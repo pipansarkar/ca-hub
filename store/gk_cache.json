@@ -4670,5 +4670,51 @@
 "organisation:True:all india institute of medical sciences bhubaneswar": {
 "at": "2026-12-17",
 "facts": []
+},
+"organisation:True:skyroot aerospace": {
+"at": "2026-12-17",
+"facts": [
+{
+"en": "Headquarters of Skyroot Aerospace: Hyderabad",
+"bn": "স্কাইরুট এরোস্পেস-এর সদর দপ্তর: হায়দরাবাদ",
+"hi": "स्काईरूट एयरोस्पेस का मुख्यालय: हैदराबाद"
+},
+{
+"en": "Skyroot Aerospace was established in 2018",
+"bn": "স্কাইরুট এরোস্পেস প্রতিষ্ঠিত হয় 2018 সালে",
+"hi": "स्काईरूट एयरोस्पेस की स्थापना: 2018"
+}
+]
+},
+"state:True:jammu and kashmir": {
+"at": "2026-12-17",
+"facts": [
+{
+"en": "Capital of Jammu and Kashmir: Srinagar",
+"bn": "জম্মু ও কাশ্মীর-এর রাজধানী: শ্রীনগর",
+"hi": "जम्मू और कश्मीर की राजधानी: श्रीनगर",
+"mr": "जम्मू आणि काश्मीर (केंद्र शासित प्रदेश) ची राजधानी: श्रीनगर"
+}
+]
+},
+"organisation:True:national quantum mission": {
+"at": "2026-12-17",
+"facts": []
+},
+"organisation:True:bureau of police research & development": {
+"at": "2026-12-17",
+"facts": []
+},
+"organisation:True:all india institute of medical sciences madurai": {
+"at": "2026-12-17",
+"facts": []
+},
+"organisation:True:national agricultural cooperative marketing federation of india limited": {
+"at": "2026-12-17",
+"facts": []
+},
+"organisation:True:national cooperative consumers’ federation of india limited": {
+"at": "2026-12-17",
+"facts": []
 }
 }

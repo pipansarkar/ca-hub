@@ -5,6 +5,1152 @@
    "date": "2026-12-17",
    "items": [
     {
+     "id": "4bfeb160acf0",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "science",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350944",
+     "text": {
+      "title": "Department of Space Year-End Review 2026",
+      "one_liner": "The 2026 review highlights ISRO's successful satellite launches, private sector orbital milestones, and significant progress in the Gaganyaan human spaceflight programme.",
+      "summary": "The Department of Space 2026 review highlights major achievements including the successful launch of EOS-05 and NVS-03, which restored NavIC services. Skyroot Aerospace achieved India's first private orbital launch with Vikram-I. ISRO advanced its commercial ecosystem by transferring 83 indigenous technologies and conducting critical tests for the Gaganyaan mission and next-generation launch vehicles. International collaborations, including the NISAR mission with NASA and the BRICS space agencies meeting, further strengthened India's global standing in space exploration.",
+      "key_points": [
+       "GSLV-F18 launched NVS-03 on 30 October 2026, restoring NavIC services.",
+       "Skyroot Aerospace launched Vikram-I on 18 July 2026, marking India's first private orbital launch.",
+       "ISRO transferred 83 indigenous technologies to industry through 118 agreements by 12 August 2026.",
+       "The Gaganyaan programme completed major crew module qualification tests and parachute system trials."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which satellite launch restored NavIC Position, Navigation and Timing services in 2026?",
+       "options": [
+        "EOS-05",
+        "NVS-03",
+        "Vikram-I",
+        "BlueBird Block-2"
+       ],
+       "answer": 1,
+       "explanation": "The GSLV-F18 launched NVS-03 on 30 October 2026, which operationalised and restored NavIC services."
+      },
+      {
+       "question": "Which company achieved India's first private orbital launch from Indian soil in 2026?",
+       "options": [
+        "ISRO",
+        "NSIL",
+        "Skyroot Aerospace",
+        "IN-SPACe"
+       ],
+       "answer": 2,
+       "explanation": "Skyroot Aerospace successfully launched the Vikram-I rocket on 18 July 2026, marking the first private orbital launch from India."
+      }
+     ],
+     "mcq": {
+      "question": "Which satellite launch restored NavIC Position, Navigation and Timing services in 2026?",
+      "options": [
+       "EOS-05",
+       "NVS-03",
+       "Vikram-I",
+       "BlueBird Block-2"
+      ],
+      "answer": 1,
+      "explanation": "The GSLV-F18 launched NVS-03 on 30 October 2026, which operationalised and restored NavIC services."
+     },
+     "gk": [
+      "Headquarters of Indian Space Research Organisation: Bengaluru",
+      "Indian Space Research Organisation was established in 1969",
+      "Headquarters of National Aeronautics and Space Administration: Washington, D.C.",
+      "National Aeronautics and Space Administration was established in 1958",
+      "Headquarters of Skyroot Aerospace: Hyderabad",
+      "Skyroot Aerospace was established in 2018"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "Department of Space Year-End Review 2026",
+      "one_liner": "The 2026 review highlights ISRO's successful satellite launches, private sector orbital milestones, and significant progress in the Gaganyaan human spaceflight programme.",
+      "summary": "The Department of Space 2026 review highlights major achievements including the successful launch of EOS-05 and NVS-03, which restored NavIC services. Skyroot Aerospace achieved India's first private orbital launch with Vikram-I. ISRO advanced its commercial ecosystem by transferring 83 indigenous technologies and conducting critical tests for the Gaganyaan mission and next-generation launch vehicles. International collaborations, including the NISAR mission with NASA and the BRICS space agencies meeting, further strengthened India's global standing in space exploration.",
+      "key_points": [
+       "GSLV-F18 launched NVS-03 on 30 October 2026, restoring NavIC services.",
+       "Skyroot Aerospace launched Vikram-I on 18 July 2026, marking India's first private orbital launch.",
+       "ISRO transferred 83 indigenous technologies to industry through 118 agreements by 12 August 2026.",
+       "The Gaganyaan programme completed major crew module qualification tests and parachute system trials."
+      ]
+     }
+    },
+    {
+     "id": "7f3e00d332bc",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "national",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350951",
+     "text": {
+      "title": "NHAI Implements Structural Health Monitoring for Reinforced Earth Walls",
+      "one_liner": "NHAI has launched an IoT-based Structural Health Monitoring system to transition from reactive maintenance to predictive safety for Reinforced Earth walls.",
+      "summary": "The National Highways Authority of India (NHAI) has introduced a Structural Health Monitoring (SHM) initiative for critical Reinforced Earth (RE) and Reinforced Soil (RS) walls. By utilizing IoT-based sensors like tilt meters and crack meters, the system provides real-time data to a cloud-based dashboard. This shift from visual inspection to an automated Early Warning System (EWS) allows for predictive maintenance, ensuring user safety and extending the lifecycle of highway infrastructure across five designated zones.",
+      "key_points": [
+       "The system uses IoT and LoRaWAN gateways to monitor structural health.",
+       "Safety trigger levels are categorized as Alert (Green), Action (Amber), and Critical (Red).",
+       "Deployment is targeted for completion within 90 days followed by a 24-month monitoring phase.",
+       "The initiative aims to reduce lifecycle maintenance costs and enhance infrastructure safety."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What technology does NHAI use for the new Structural Health Monitoring system?",
+       "options": [
+        "Satellite imagery",
+        "IoT and LoRaWAN gateways",
+        "Manual drone surveys",
+        "Seismic wave analysis"
+       ],
+       "answer": 1,
+       "explanation": "The system relies on the Internet of Things (IoT) and LoRaWAN gateways to connect precision instruments for real-time monitoring."
+      },
+      {
+       "question": "What is the primary goal of NHAI's new SHM initiative?",
+       "options": [
+        "Increasing toll collection",
+        "Expanding highway lanes",
+        "Transitioning to predictive maintenance",
+        "Reducing construction time"
+       ],
+       "answer": 2,
+       "explanation": "The initiative aims to shift from reactive visual inspections to predictive maintenance using an automated Early Warning System."
+      }
+     ],
+     "mcq": {
+      "question": "What technology does NHAI use for the new Structural Health Monitoring system?",
+      "options": [
+       "Satellite imagery",
+       "IoT and LoRaWAN gateways",
+       "Manual drone surveys",
+       "Seismic wave analysis"
+      ],
+      "answer": 1,
+      "explanation": "The system relies on the Internet of Things (IoT) and LoRaWAN gateways to connect precision instruments for real-time monitoring."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "NHAI Implements Structural Health Monitoring for Reinforced Earth Walls",
+      "one_liner": "NHAI has launched an IoT-based Structural Health Monitoring system to transition from reactive maintenance to predictive safety for Reinforced Earth walls.",
+      "summary": "The National Highways Authority of India (NHAI) has introduced a Structural Health Monitoring (SHM) initiative for critical Reinforced Earth (RE) and Reinforced Soil (RS) walls. By utilizing IoT-based sensors like tilt meters and crack meters, the system provides real-time data to a cloud-based dashboard. This shift from visual inspection to an automated Early Warning System (EWS) allows for predictive maintenance, ensuring user safety and extending the lifecycle of highway infrastructure across five designated zones.",
+      "key_points": [
+       "The system uses IoT and LoRaWAN gateways to monitor structural health.",
+       "Safety trigger levels are categorized as Alert (Green), Action (Amber), and Critical (Red).",
+       "Deployment is targeted for completion within 90 days followed by a 24-month monitoring phase.",
+       "The initiative aims to reduce lifecycle maintenance costs and enhance infrastructure safety."
+      ]
+     }
+    },
+    {
+     "id": "dec78981849b",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "awards",
+     "region": "odisha",
+     "state": "Odisha",
+     "tags": [
+      "State PSC"
+     ],
+     "source_name": "PIB Bhubaneswar",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350975",
+     "text": {
+      "title": "Defence Estates Office, Odisha Circle Receives Raksha Mantri Excellence Award",
+      "one_liner": "The Defence Estates Office, Odisha Circle, was awarded the Raksha Mantri Excellence Award for its achievements in land management and digitisation.",
+      "summary": "The Defence Estates Office, Odisha Circle, Bhubaneswar, received the Raksha Mantri Excellence Award in the Land and Records Management category on Defence Estates Day 2026. The award recognises the office's efforts in managing over 11,514 acres of defence land. Key achievements include completing 95% of the land survey in challenging terrains and digitising records through the Raksha Bhoomi 5.0 portal, significantly improving land administration and protection for national defence assets.",
+      "key_points": [
+       "The award was presented by Raksha Mantri Shri Rajnath Singh.",
+       "The office manages over 11,514 acres of defence land in Odisha.",
+       "Approximately 95% of the defence land survey has been completed.",
+       "Digitisation was achieved through the Raksha Bhoomi 5.0 platform."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "In which category did the Defence Estates Office, Odisha Circle, receive the Raksha Mantri Excellence Award?",
+       "options": [
+        "Infrastructure Development",
+        "Land and Records Management",
+        "Digital Innovation",
+        "Financial Transparency"
+       ],
+       "answer": 1,
+       "explanation": "The office was conferred the award in the category of Land and Records Management."
+      },
+      {
+       "question": "What is the name of the digital platform used for land record digitisation mentioned in the release?",
+       "options": [
+        "Raksha Bhoomi 5.0",
+        "Raksha Digital 2.0",
+        "Bhu-Abhilekh",
+        "Defence Land Portal"
+       ],
+       "answer": 0,
+       "explanation": "The office utilised the Raksha Bhoomi 5.0 platform for the digitisation of land records."
+      }
+     ],
+     "mcq": {
+      "question": "In which category did the Defence Estates Office, Odisha Circle, receive the Raksha Mantri Excellence Award?",
+      "options": [
+       "Infrastructure Development",
+       "Land and Records Management",
+       "Digital Innovation",
+       "Financial Transparency"
+      ],
+      "answer": 1,
+      "explanation": "The office was conferred the award in the category of Land and Records Management."
+     },
+     "gk": [
+      "Ministry of Defence was established in 1776",
+      "Capital of Odisha: Bhubaneswar"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "Defence Estates Office, Odisha Circle Receives Raksha Mantri Excellence Award",
+      "one_liner": "The Defence Estates Office, Odisha Circle, was awarded the Raksha Mantri Excellence Award for its achievements in land management and digitisation.",
+      "summary": "The Defence Estates Office, Odisha Circle, Bhubaneswar, received the Raksha Mantri Excellence Award in the Land and Records Management category on Defence Estates Day 2026. The award recognises the office's efforts in managing over 11,514 acres of defence land. Key achievements include completing 95% of the land survey in challenging terrains and digitising records through the Raksha Bhoomi 5.0 portal, significantly improving land administration and protection for national defence assets.",
+      "key_points": [
+       "The award was presented by Raksha Mantri Shri Rajnath Singh.",
+       "The office manages over 11,514 acres of defence land in Odisha.",
+       "Approximately 95% of the defence land survey has been completed.",
+       "Digitisation was achieved through the Raksha Bhoomi 5.0 platform."
+      ]
+     }
+    },
+    {
+     "id": "db4cbe326a1b",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "economy",
+     "region": "sikkim",
+     "state": "Sikkim",
+     "tags": [
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Gangtok",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350989",
+     "text": {
+      "title": "India–EU Free Trade Agreement Opens Export Opportunities for Sikkim",
+      "one_liner": "The India–EU Free Trade Agreement, signed on 16 December 2026, provides Sikkim with zero-duty access to European markets for key sectors.",
+      "summary": "Following the signing of the India–EU Free Trade Agreement on 16 December 2026, Sikkim is set to benefit from preferential market access. The agreement eliminates tariffs on major state exports, including pharmaceuticals, organic spices, tea, and handicrafts. By providing zero-duty access to the EU, the agreement aims to boost local MSMEs, attract European investment, and integrate Sikkim's organic and manufacturing clusters into global supply chains, fostering inclusive economic growth across the state.",
+      "key_points": [
+       "The India–EU FTA was signed on 16 December 2026.",
+       "Pharmaceuticals receive 100% immediate zero-duty access to the EU market.",
+       "Textiles and handicrafts benefit from 100% immediate zero-duty access.",
+       "Key beneficiary clusters include Rangpo, Namchi, Temi, and Gangtok."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When was the India–EU Free Trade Agreement signed?",
+       "options": [
+        "17 December 2026",
+        "16 December 2026",
+        "15 December 2026",
+        "18 December 2026"
+       ],
+       "answer": 1,
+       "explanation": "The India–EU Free Trade Agreement was signed on 16 December 2026."
+      },
+      {
+       "question": "Which sector in Sikkim receives 100% immediate zero-duty access to the EU market under the FTA?",
+       "options": [
+        "Automotive",
+        "Pharmaceuticals",
+        "Marine Products",
+        "Cereals"
+       ],
+       "answer": 1,
+       "explanation": "The release specifies that pharmaceuticals receive 100% immediate zero-duty access to the EU market."
+      }
+     ],
+     "mcq": {
+      "question": "When was the India–EU Free Trade Agreement signed?",
+      "options": [
+       "17 December 2026",
+       "16 December 2026",
+       "15 December 2026",
+       "18 December 2026"
+      ],
+      "answer": 1,
+      "explanation": "The India–EU Free Trade Agreement was signed on 16 December 2026."
+     },
+     "gk": [
+      "Capital of Sikkim: Gangtok",
+      "Headquarters of European Union: Brussels",
+      "European Union was established in 1993"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "India–EU Free Trade Agreement Opens Export Opportunities for Sikkim",
+      "one_liner": "The India–EU Free Trade Agreement, signed on 16 December 2026, provides Sikkim with zero-duty access to European markets for key sectors.",
+      "summary": "Following the signing of the India–EU Free Trade Agreement on 16 December 2026, Sikkim is set to benefit from preferential market access. The agreement eliminates tariffs on major state exports, including pharmaceuticals, organic spices, tea, and handicrafts. By providing zero-duty access to the EU, the agreement aims to boost local MSMEs, attract European investment, and integrate Sikkim's organic and manufacturing clusters into global supply chains, fostering inclusive economic growth across the state.",
+      "key_points": [
+       "The India–EU FTA was signed on 16 December 2026.",
+       "Pharmaceuticals receive 100% immediate zero-duty access to the EU market.",
+       "Textiles and handicrafts benefit from 100% immediate zero-duty access.",
+       "Key beneficiary clusters include Rangpo, Namchi, Temi, and Gangtok."
+      ]
+     }
+    },
+    {
+     "id": "e99b89a3409d",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "schemes",
+     "region": "andhra_pradesh",
+     "state": "Andhra Pradesh",
+     "tags": [
+      "State PSC",
+      "UPSC"
+     ],
+     "source_name": "PIB Vijayawada",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350987",
+     "text": {
+      "title": "Andhra Pradesh to become major Green Hydrogen Hub",
+      "one_liner": "Union Minister Pralhad Joshi announced a Rs.1.85 lakh crore investment for the Pudimadaka Green Hydrogen Hub in Andhra Pradesh.",
+      "summary": "Union Minister Pralhad Joshi inaugurated the Green Hydrogen Summit 2026 in Amaravati, Andhra Pradesh. The state is set to become a major green hydrogen hub with an envisaged investment of Rs.1.85 lakh crore at Pudimadaka. The project includes a 3 GW electrolyser manufacturing capacity and 8.2 lakh tonnes annual green hydrogen production. Additionally, the Centre will provide Rs.21,000 crore for the Green Energy Corridor and Rs.1,200 crore for a new incentive scheme for small domestic green ammonia producers.",
+      "key_points": [
+       "Pudimadaka Green Hydrogen Hub investment: Rs.1.85 lakh crore.",
+       "Electrolyser manufacturing capacity: 3 GW.",
+       "Annual green hydrogen production capacity: 8.2 lakh tonnes.",
+       "Centre support for Green Energy Corridor: Rs.21,000 crore."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the envisaged investment for the Pudimadaka Green Hydrogen Hub in Andhra Pradesh?",
+       "options": [
+        "Rs.1.200 crore",
+        "Rs.21,000 crore",
+        "Rs.1.85 lakh crore",
+        "Rs.1.57 lakh crore"
+       ],
+       "answer": 2,
+       "explanation": "The Pudimadaka Green Hydrogen Hub is being developed with an envisaged investment of Rs.1.85 lakh crore."
+      },
+      {
+       "question": "Which state is hosting the Green Hydrogen Summit 2026?",
+       "options": [
+        "Telangana",
+        "Andhra Pradesh",
+        "Gujarat",
+        "Maharashtra"
+       ],
+       "answer": 1,
+       "explanation": "The Green Hydrogen Summit 2026 is being held at SRM University-AP, Amaravati, Andhra Pradesh."
+      }
+     ],
+     "mcq": {
+      "question": "What is the envisaged investment for the Pudimadaka Green Hydrogen Hub in Andhra Pradesh?",
+      "options": [
+       "Rs.1.200 crore",
+       "Rs.21,000 crore",
+       "Rs.1.85 lakh crore",
+       "Rs.1.57 lakh crore"
+      ],
+      "answer": 2,
+      "explanation": "The Pudimadaka Green Hydrogen Hub is being developed with an envisaged investment of Rs.1.85 lakh crore."
+     },
+     "gk": [
+      "Capital of Andhra Pradesh: Amaravati"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "Andhra Pradesh to become major Green Hydrogen Hub",
+      "one_liner": "Union Minister Pralhad Joshi announced a Rs.1.85 lakh crore investment for the Pudimadaka Green Hydrogen Hub in Andhra Pradesh.",
+      "summary": "Union Minister Pralhad Joshi inaugurated the Green Hydrogen Summit 2026 in Amaravati, Andhra Pradesh. The state is set to become a major green hydrogen hub with an envisaged investment of Rs.1.85 lakh crore at Pudimadaka. The project includes a 3 GW electrolyser manufacturing capacity and 8.2 lakh tonnes annual green hydrogen production. Additionally, the Centre will provide Rs.21,000 crore for the Green Energy Corridor and Rs.1,200 crore for a new incentive scheme for small domestic green ammonia producers.",
+      "key_points": [
+       "Pudimadaka Green Hydrogen Hub investment: Rs.1.85 lakh crore.",
+       "Electrolyser manufacturing capacity: 3 GW.",
+       "Annual green hydrogen production capacity: 8.2 lakh tonnes.",
+       "Centre support for Green Energy Corridor: Rs.21,000 crore."
+      ]
+     }
+    },
+    {
+     "id": "44da7f5485b5",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "economy",
+     "region": "west_bengal",
+     "state": "West Bengal",
+     "tags": [
+      "State PSC",
+      "WBCS"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351065",
+     "text": {
+      "title": "APEDA facilitates first export of GI-tagged rice to USA",
+      "one_liner": "APEDA facilitated the first-ever export of 5 MT of Tulaipanji and 8 MT of Gobindabhog rice from West Bengal to the USA.",
+      "summary": "The Agricultural and Processed Food Products Export Development Authority (APEDA) has facilitated the first-ever export of GI-tagged Tulaipanji and Gobindabhog rice varieties from West Bengal to the United States. A total of 5 MT of Tulaipanji and 8 MT of Gobindabhog rice were shipped to Tacoma Port, Washington. This initiative aims to expand the international market presence of India's indigenous rice varieties and improve market realization for local farmers.",
+      "key_points": [
+       "Exported 5 MT of Tulaipanji rice.",
+       "Exported 8 MT of Gobindabhog rice.",
+       "Destination: Tacoma Port, Washington, USA.",
+       "Exporting firm: M/s Standard Traders."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which two rice varieties from West Bengal were exported to the USA?",
+       "options": [
+        "Basmati and Sona Masuri",
+        "Tulaipanji and Gobindabhog",
+        "Ambemohar and Wada Kolam",
+        "Joha and Red Rice"
+       ],
+       "answer": 1,
+       "explanation": "APEDA facilitated the export of GI-tagged Tulaipanji and Gobindabhog rice from West Bengal to the USA."
+      },
+      {
+       "question": "Which organization facilitated the export of GI-tagged rice to the USA?",
+       "options": [
+        "FSSAI",
+        "APEDA",
+        "NABARD",
+        "TRIFED"
+       ],
+       "answer": 1,
+       "explanation": "The Agricultural and Processed Food Products Export Development Authority (APEDA) facilitated the export."
+      }
+     ],
+     "mcq": {
+      "question": "Which two rice varieties from West Bengal were exported to the USA?",
+      "options": [
+       "Basmati and Sona Masuri",
+       "Tulaipanji and Gobindabhog",
+       "Ambemohar and Wada Kolam",
+       "Joha and Red Rice"
+      ],
+      "answer": 1,
+      "explanation": "APEDA facilitated the export of GI-tagged Tulaipanji and Gobindabhog rice from West Bengal to the USA."
+     },
+     "gk": [
+      "Capital of West Bengal: Kolkata"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "APEDA facilitates first export of GI-tagged rice to USA",
+      "one_liner": "APEDA facilitated the first-ever export of 5 MT of Tulaipanji and 8 MT of Gobindabhog rice from West Bengal to the USA.",
+      "summary": "The Agricultural and Processed Food Products Export Development Authority (APEDA) has facilitated the first-ever export of GI-tagged Tulaipanji and Gobindabhog rice varieties from West Bengal to the United States. A total of 5 MT of Tulaipanji and 8 MT of Gobindabhog rice were shipped to Tacoma Port, Washington. This initiative aims to expand the international market presence of India's indigenous rice varieties and improve market realization for local farmers.",
+      "key_points": [
+       "Exported 5 MT of Tulaipanji rice.",
+       "Exported 8 MT of Gobindabhog rice.",
+       "Destination: Tacoma Port, Washington, USA.",
+       "Exporting firm: M/s Standard Traders."
+      ]
+     }
+    },
+    {
+     "id": "3e2233336e2c",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "defence",
+     "region": "andhra_pradesh",
+     "state": "Andhra Pradesh",
+     "tags": [
+      "Police Bharti",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351051",
+     "text": {
+      "title": "Indian Navy to commission Amini and DSC A22 at Visakhapatnam",
+      "one_liner": "The Indian Navy will commission the ASW Shallow Water Craft 'Amini' and Diving Support Craft 'DSC A22' at Visakhapatnam on 18 Dec 2026.",
+      "summary": "The Indian Navy is inducting two indigenously built platforms, the Anti-Submarine Warfare Shallow Water Craft (ASW SWC) 'Amini' and the Diving Support Craft 'DSC A22', at Visakhapatnam. 'Amini' was constructed by GRSE, Kolkata, and is designed for coastal anti-submarine operations. 'DSC A22', built by Titagarh Rail Systems Limited, is designed for specialized diving, underwater maintenance, and salvage operations. These inductions strengthen the Navy's coastal maritime capabilities and support the Aatmanirbhar Bharat initiative.",
+      "key_points": [
+       "Commissioning date: 18 Dec 2026.",
+       "Location: Visakhapatnam.",
+       "Amini builder: Garden Reach Shipbuilders and Engineers (GRSE).",
+       "DSC A22 builder: Titagarh Rail Systems Limited (TRSL)."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which craft is designed for specialized diving operations in coastal and harbour waters?",
+       "options": [
+        "INS Amini",
+        "DSC A22",
+        "INS Vikrant",
+        "INS Kolkata"
+       ],
+       "answer": 1,
+       "explanation": "DSC A22 is an indigenously constructed Diving Support Craft designed for specialized diving operations."
+      },
+      {
+       "question": "Where is the commissioning ceremony for Amini and DSC A22 being held?",
+       "options": [
+        "Kolkata",
+        "Mumbai",
+        "Visakhapatnam",
+        "Kochi"
+       ],
+       "answer": 2,
+       "explanation": "The commissioning ceremony is scheduled to take place at Visakhapatnam."
+      }
+     ],
+     "mcq": {
+      "question": "Which craft is designed for specialized diving operations in coastal and harbour waters?",
+      "options": [
+       "INS Amini",
+       "DSC A22",
+       "INS Vikrant",
+       "INS Kolkata"
+      ],
+      "answer": 1,
+      "explanation": "DSC A22 is an indigenously constructed Diving Support Craft designed for specialized diving operations."
+     },
+     "gk": [
+      "Headquarters of Indian Navy: New Delhi",
+      "Indian Navy was established in 1612",
+      "Headquarters of Garden Reach Shipbuilders & Engineers: Kolkata",
+      "Garden Reach Shipbuilders & Engineers was established in 1884"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Indian Navy to commission Amini and DSC A22 at Visakhapatnam",
+      "one_liner": "The Indian Navy will commission the ASW Shallow Water Craft 'Amini' and Diving Support Craft 'DSC A22' at Visakhapatnam on 18 Dec 2026.",
+      "summary": "The Indian Navy is inducting two indigenously built platforms, the Anti-Submarine Warfare Shallow Water Craft (ASW SWC) 'Amini' and the Diving Support Craft 'DSC A22', at Visakhapatnam. 'Amini' was constructed by GRSE, Kolkata, and is designed for coastal anti-submarine operations. 'DSC A22', built by Titagarh Rail Systems Limited, is designed for specialized diving, underwater maintenance, and salvage operations. These inductions strengthen the Navy's coastal maritime capabilities and support the Aatmanirbhar Bharat initiative.",
+      "key_points": [
+       "Commissioning date: 18 Dec 2026.",
+       "Location: Visakhapatnam.",
+       "Amini builder: Garden Reach Shipbuilders and Engineers (GRSE).",
+       "DSC A22 builder: Titagarh Rail Systems Limited (TRSL)."
+      ]
+     }
+    },
+    {
+     "id": "bfccaccededc",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "national",
+     "region": "jammu_kashmir",
+     "state": "Jammu and Kashmir",
+     "tags": [
+      "Railways",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351047",
+     "text": {
+      "title": "Third Vande Bharat Express flagged off on Jammu Tawi-Srinagar route",
+      "one_liner": "Union Minister Ashwini Vaishnaw flagged off the third pair of Vande Bharat Express services connecting Jammu Tawi and Srinagar.",
+      "summary": "A new Vande Bharat Express service has been introduced on the Jammu Tawi-Srinagar route, marking the third pair of such services on this corridor. The train operates six days a week, excluding Wednesdays, with stops at Udhampur and Katra. Designed for high-altitude and extreme winter conditions, the train features heated windshields and specialized anti-freezing systems. This expansion aims to improve connectivity, boost tourism, and facilitate the transport of essential goods like cement and foodgrains to the Kashmir Valley.",
+      "key_points": [
+       "Route: Jammu Tawi to Srinagar.",
+       "Frequency: Six days a week (except Wednesday).",
+       "Key features: Heated windshields, anti-freezing systems for winter.",
+       "Stoppages: Martyr Captain Tushar Mahajan (Udhampur) and Shri Mata Vaishno Devi Katra."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "On which days of the week does the new Jammu Tawi-Srinagar Vande Bharat Express NOT operate?",
+       "options": [
+        "Monday",
+        "Wednesday",
+        "Friday",
+        "Sunday"
+       ],
+       "answer": 1,
+       "explanation": "The service operates six days a week, except Wednesday."
+      },
+      {
+       "question": "Which railway station was renamed after Captain Tushar Mahajan?",
+       "options": [
+        "Kathua",
+        "Jammu Tawi",
+        "Udhampur",
+        "Srinagar"
+       ],
+       "answer": 2,
+       "explanation": "Udhampur railway station has been named after Captain Tushar Mahajan."
+      }
+     ],
+     "mcq": {
+      "question": "On which days of the week does the new Jammu Tawi-Srinagar Vande Bharat Express NOT operate?",
+      "options": [
+       "Monday",
+       "Wednesday",
+       "Friday",
+       "Sunday"
+      ],
+      "answer": 1,
+      "explanation": "The service operates six days a week, except Wednesday."
+     },
+     "gk": [
+      "Headquarters of Indian Railways: New Delhi",
+      "Indian Railways was established in 1845",
+      "Capital of Jammu and Kashmir: Srinagar"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Third Vande Bharat Express flagged off on Jammu Tawi-Srinagar route",
+      "one_liner": "Union Minister Ashwini Vaishnaw flagged off the third pair of Vande Bharat Express services connecting Jammu Tawi and Srinagar.",
+      "summary": "A new Vande Bharat Express service has been introduced on the Jammu Tawi-Srinagar route, marking the third pair of such services on this corridor. The train operates six days a week, excluding Wednesdays, with stops at Udhampur and Katra. Designed for high-altitude and extreme winter conditions, the train features heated windshields and specialized anti-freezing systems. This expansion aims to improve connectivity, boost tourism, and facilitate the transport of essential goods like cement and foodgrains to the Kashmir Valley.",
+      "key_points": [
+       "Route: Jammu Tawi to Srinagar.",
+       "Frequency: Six days a week (except Wednesday).",
+       "Key features: Heated windshields, anti-freezing systems for winter.",
+       "Stoppages: Martyr Captain Tushar Mahajan (Udhampur) and Shri Mata Vaishno Devi Katra."
+      ]
+     }
+    },
+    {
+     "id": "58e0fabb6115",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "science",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351031",
+     "text": {
+      "title": "NITI Aayog releases Quantum Risk Assessment Framework for digital resilience",
+      "one_liner": "NITI Aayog launched the Quantum Risk Assessment Framework to help institutions identify and mitigate cryptographic vulnerabilities arising from advancements in quantum computing.",
+      "summary": "NITI Aayog has introduced the Quantum Risk Assessment Framework (QRAF) to bolster India's digital trust and quantum resilience. Developed with the National Quantum Mission and DSCI, the framework provides a structured scoring model (QRA-S) to evaluate digital applications against 18 risk parameters. It assigns a Quantum Risk Score (0-100) to help financial and telecommunications sectors prioritize critical system upgrades, ensuring a transition toward a quantum-safe ecosystem by 2029 for infrastructure and 2033 for enterprises.",
+      "key_points": [
+       "Framework released on 11 December 2026 by NITI Aayog.",
+       "QRA-S model uses 18 risk parameters to score digital applications.",
+       "Aims for quantum-safe infrastructure by 2029 and enterprises by 2033.",
+       "Focuses on financial and telecommunications sectors initially."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the primary purpose of the Quantum Risk Assessment Framework (QRAF) released by NITI Aayog?",
+       "options": [
+        "To regulate cryptocurrency markets in India",
+        "To assess and prioritize quantum-era cryptographic vulnerabilities",
+        "To provide funding for quantum hardware startups",
+        "To replace existing cybersecurity laws with quantum-based ones"
+       ],
+       "answer": 1,
+       "explanation": "The QRAF is designed to help institutions identify and prioritize vulnerabilities in their IT infrastructure against quantum-era risks."
+      },
+      {
+       "question": "Under the QRAF, what is the range of the Quantum Risk Score assigned to digital applications?",
+       "options": [
+        "0 to 10",
+        "1 to 1000",
+        "0 to 100",
+        "1 to 50"
+       ],
+       "answer": 2,
+       "explanation": "The framework assigns each application a Quantum Risk Score ranging from 0 to 100 to classify enterprise systems."
+      }
+     ],
+     "mcq": {
+      "question": "What is the primary purpose of the Quantum Risk Assessment Framework (QRAF) released by NITI Aayog?",
+      "options": [
+       "To regulate cryptocurrency markets in India",
+       "To assess and prioritize quantum-era cryptographic vulnerabilities",
+       "To provide funding for quantum hardware startups",
+       "To replace existing cybersecurity laws with quantum-based ones"
+      ],
+      "answer": 1,
+      "explanation": "The QRAF is designed to help institutions identify and prioritize vulnerabilities in their IT infrastructure against quantum-era risks."
+     },
+     "gk": [
+      "Headquarters of Niti Aayog: New Delhi",
+      "Niti Aayog was established in 2015",
+      "Headquarters of Data Security Council of India: New Delhi",
+      "Data Security Council of India was established in 2008"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "NITI Aayog releases Quantum Risk Assessment Framework for digital resilience",
+      "one_liner": "NITI Aayog launched the Quantum Risk Assessment Framework to help institutions identify and mitigate cryptographic vulnerabilities arising from advancements in quantum computing.",
+      "summary": "NITI Aayog has introduced the Quantum Risk Assessment Framework (QRAF) to bolster India's digital trust and quantum resilience. Developed with the National Quantum Mission and DSCI, the framework provides a structured scoring model (QRA-S) to evaluate digital applications against 18 risk parameters. It assigns a Quantum Risk Score (0-100) to help financial and telecommunications sectors prioritize critical system upgrades, ensuring a transition toward a quantum-safe ecosystem by 2029 for infrastructure and 2033 for enterprises.",
+      "key_points": [
+       "Framework released on 11 December 2026 by NITI Aayog.",
+       "QRA-S model uses 18 risk parameters to score digital applications.",
+       "Aims for quantum-safe infrastructure by 2029 and enterprises by 2033.",
+       "Focuses on financial and telecommunications sectors initially."
+      ]
+     }
+    },
+    {
+     "id": "ff936aab29e4",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "national",
+     "region": "west_bengal",
+     "state": "West Bengal",
+     "tags": [
+      "UPSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Kolkata",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351040",
+     "text": {
+      "title": "IIT Kharagpur and BPR&D partner to advance AI-enabled policing",
+      "one_liner": "IIT Kharagpur and BPR&D signed an MoU to integrate artificial intelligence and advanced technology into India's policing and law enforcement systems.",
+      "summary": "IIT Kharagpur and the Bureau of Police Research & Development (BPR&D) have signed a Memorandum of Understanding to modernize Indian policing. The partnership focuses on leveraging artificial intelligence, data analytics, and interdisciplinary research to address contemporary law enforcement challenges. By combining academic expertise with operational experience, the collaboration aims to develop indigenous technological solutions, enhance investigative capabilities, and provide specialized training to police personnel, promoting ethical and evidence-based adoption of emerging technologies.",
+      "key_points": [
+       "MoU signed on 17 December 2026 in New Delhi.",
+       "Partnership aims to integrate AI and data analytics into policing.",
+       "BPR&D was established in 1970 under the Ministry of Home Affairs.",
+       "Focuses on capacity building and indigenous technology development."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which institution partnered with BPR&D to advance AI-enabled policing in India?",
+       "options": [
+        "IIT Delhi",
+        "IIT Bombay",
+        "IIT Kharagpur",
+        "IIT Madras"
+       ],
+       "answer": 2,
+       "explanation": "IIT Kharagpur signed the MoU with BPR&D to strengthen AI-driven policing."
+      },
+      {
+       "question": "When was the Bureau of Police Research & Development (BPR&D) established?",
+       "options": [
+        "1970",
+        "1985",
+        "1991",
+        "1965"
+       ],
+       "answer": 0,
+       "explanation": "The BPR&D was established in 1970 under the Ministry of Home Affairs."
+      }
+     ],
+     "mcq": {
+      "question": "Which institution partnered with BPR&D to advance AI-enabled policing in India?",
+      "options": [
+       "IIT Delhi",
+       "IIT Bombay",
+       "IIT Kharagpur",
+       "IIT Madras"
+      ],
+      "answer": 2,
+      "explanation": "IIT Kharagpur signed the MoU with BPR&D to strengthen AI-driven policing."
+     },
+     "gk": [
+      "Headquarters of Indian Institute of Technology Kharagpur: Kharagpur",
+      "Indian Institute of Technology Kharagpur was established in 1951"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "IIT Kharagpur and BPR&D partner to advance AI-enabled policing",
+      "one_liner": "IIT Kharagpur and BPR&D signed an MoU to integrate artificial intelligence and advanced technology into India's policing and law enforcement systems.",
+      "summary": "IIT Kharagpur and the Bureau of Police Research & Development (BPR&D) have signed a Memorandum of Understanding to modernize Indian policing. The partnership focuses on leveraging artificial intelligence, data analytics, and interdisciplinary research to address contemporary law enforcement challenges. By combining academic expertise with operational experience, the collaboration aims to develop indigenous technological solutions, enhance investigative capabilities, and provide specialized training to police personnel, promoting ethical and evidence-based adoption of emerging technologies.",
+      "key_points": [
+       "MoU signed on 17 December 2026 in New Delhi.",
+       "Partnership aims to integrate AI and data analytics into policing.",
+       "BPR&D was established in 1970 under the Ministry of Home Affairs.",
+       "Focuses on capacity building and indigenous technology development."
+      ]
+     }
+    },
+    {
+     "id": "77383b3c07ee",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "economy",
+     "region": "chhattisgarh",
+     "state": "Chhattisgarh",
+     "tags": [
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Raipur",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351046",
+     "text": {
+      "title": "SAIL-Bhilai and IOCL sign long-term fuel supply agreement",
+      "one_liner": "SAIL's Bhilai Steel Plant and IOCL signed an agreement for the long-term supply of Low Viscosity Furnace Oil for RMP-2 operations.",
+      "summary": "The Bhilai Steel Plant (BSP) of the Steel Authority of India Limited (SAIL) has entered into a long-term fuel supply agreement with Indian Oil Corporation Limited (IOCL). The pact ensures a steady supply of Low Viscosity Furnace Oil (LVFO), which is essential for the Lime Kiln operations at the plant's Refractory Materials Plant-2 (RMP-2). This partnership between the two Maharatna public sector enterprises aims to minimize supply risks and maintain operational continuity.",
+      "key_points": [
+       "Agreement signed for Low Viscosity Furnace Oil (LVFO) supply.",
+       "Fuel is critical for RMP-2 Lime Kiln operations at Bhilai Steel Plant.",
+       "Both SAIL and IOCL are Maharatna public sector enterprises.",
+       "The pact aims to ensure uninterrupted industrial production."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What fuel is being supplied by IOCL to SAIL's Bhilai Steel Plant under the new agreement?",
+       "options": [
+        "Liquefied Natural Gas",
+        "Low Viscosity Furnace Oil",
+        "High-Speed Diesel",
+        "Coal Tar"
+       ],
+       "answer": 1,
+       "explanation": "The agreement is for the long-term supply of Low Viscosity Furnace Oil (LVFO) for Lime Kiln operations."
+      },
+      {
+       "question": "Which plant at SAIL-Bhilai requires the fuel supplied under this agreement?",
+       "options": [
+        "Blast Furnace-1",
+        "Refractory Materials Plant-2",
+        "Steel Melting Shop",
+        "Rolling Mill"
+       ],
+       "answer": 1,
+       "explanation": "The fuel is required for the Lime Kiln operations of the Refractory Materials Plant-2 (RMP-2)."
+      }
+     ],
+     "mcq": {
+      "question": "What fuel is being supplied by IOCL to SAIL's Bhilai Steel Plant under the new agreement?",
+      "options": [
+       "Liquefied Natural Gas",
+       "Low Viscosity Furnace Oil",
+       "High-Speed Diesel",
+       "Coal Tar"
+      ],
+      "answer": 1,
+      "explanation": "The agreement is for the long-term supply of Low Viscosity Furnace Oil (LVFO) for Lime Kiln operations."
+     },
+     "gk": [
+      "Headquarters of Steel Authority of India Limited: India",
+      "Steel Authority of India Limited was established in 1972",
+      "Headquarters of Indian Oil Corporation: New Delhi",
+      "Indian Oil Corporation was established in 1959",
+      "Capital of Chhattisgarh: Raipur"
+     ],
+     "importance": 5,
+     "en": {
+      "title": "SAIL-Bhilai and IOCL sign long-term fuel supply agreement",
+      "one_liner": "SAIL's Bhilai Steel Plant and IOCL signed an agreement for the long-term supply of Low Viscosity Furnace Oil for RMP-2 operations.",
+      "summary": "The Bhilai Steel Plant (BSP) of the Steel Authority of India Limited (SAIL) has entered into a long-term fuel supply agreement with Indian Oil Corporation Limited (IOCL). The pact ensures a steady supply of Low Viscosity Furnace Oil (LVFO), which is essential for the Lime Kiln operations at the plant's Refractory Materials Plant-2 (RMP-2). This partnership between the two Maharatna public sector enterprises aims to minimize supply risks and maintain operational continuity.",
+      "key_points": [
+       "Agreement signed for Low Viscosity Furnace Oil (LVFO) supply.",
+       "Fuel is critical for RMP-2 Lime Kiln operations at Bhilai Steel Plant.",
+       "Both SAIL and IOCL are Maharatna public sector enterprises.",
+       "The pact aims to ensure uninterrupted industrial production."
+      ]
+     }
+    },
+    {
+     "id": "b2c046774543",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "national",
+     "region": "tamil_nadu",
+     "state": "Tamil Nadu",
+     "tags": [
+      "State PSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351078",
+     "text": {
+      "title": "AIIMS Madurai to Launch OPD and IPD Services in 2027",
+      "one_liner": "Union Health Minister J.P. Nadda announced that AIIMS Madurai will commence OPD services on 15 January 2027 and IPD services on 14 April 2027.",
+      "summary": "Union Health Minister J.P. Nadda announced that AIIMS Madurai will begin outpatient (OPD) services on 15 January 2027, coinciding with Pongal, and inpatient (IPD) services on 14 April 2027, on Tamil New Year. Both phases of the project are scheduled for completion by December 2027. The government is procuring 402 medical equipment items worth ₹238.47 crore to enhance clinical capabilities, aiming to provide world-class healthcare and research facilities to the region.",
+      "key_points": [
+       "OPD services start on 15 January 2027 (Pongal).",
+       "IPD services start on 14 April 2027 (Tamil New Year).",
+       "Project completion target is December 2027.",
+       "402 medical equipment items worth ₹238.47 crore are being procured."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When will the IPD services commence at AIIMS Madurai?",
+       "options": [
+        "15 January 2027",
+        "14 April 2027",
+        "15 August 2027",
+        "26 January 2027"
+       ],
+       "answer": 1,
+       "explanation": "The Union Health Minister announced that IPD services will commence on 14 April 2027, coinciding with the Tamil New Year."
+      },
+      {
+       "question": "What is the total value of medical equipment being procured for AIIMS Madurai?",
+       "options": [
+        "₹200 crore",
+        "₹238.47 crore",
+        "₹300 crore",
+        "₹500 crore"
+       ],
+       "answer": 1,
+       "explanation": "The government is procuring 402 medical equipment items worth ₹238.47 crore for the institute."
+      }
+     ],
+     "mcq": {
+      "question": "When will the IPD services commence at AIIMS Madurai?",
+      "options": [
+       "15 January 2027",
+       "14 April 2027",
+       "15 August 2027",
+       "26 January 2027"
+      ],
+      "answer": 1,
+      "explanation": "The Union Health Minister announced that IPD services will commence on 14 April 2027, coinciding with the Tamil New Year."
+     },
+     "gk": [
+      "Ministry of Health and Family Welfare was established in 1976",
+      "Capital of Tamil Nadu: Chennai"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "AIIMS Madurai to Launch OPD and IPD Services in 2027",
+      "one_liner": "Union Health Minister J.P. Nadda announced that AIIMS Madurai will commence OPD services on 15 January 2027 and IPD services on 14 April 2027.",
+      "summary": "Union Health Minister J.P. Nadda announced that AIIMS Madurai will begin outpatient (OPD) services on 15 January 2027, coinciding with Pongal, and inpatient (IPD) services on 14 April 2027, on Tamil New Year. Both phases of the project are scheduled for completion by December 2027. The government is procuring 402 medical equipment items worth ₹238.47 crore to enhance clinical capabilities, aiming to provide world-class healthcare and research facilities to the region.",
+      "key_points": [
+       "OPD services start on 15 January 2027 (Pongal).",
+       "IPD services start on 14 April 2027 (Tamil New Year).",
+       "Project completion target is December 2027.",
+       "402 medical equipment items worth ₹238.47 crore are being procured."
+      ]
+     }
+    },
+    {
+     "id": "9f903a22f08d",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351082",
+     "text": {
+      "title": "India and European Union Sign Free Trade Agreement",
+      "one_liner": "India and the European Union signed a Free Trade Agreement covering goods, services, and investment, impacting a combined market of USD 24 trillion.",
+      "summary": "India and the European Union have signed a Free Trade Agreement (FTA) to boost economic integration between the world's fourth-largest economy and the second-largest economic bloc. The deal covers 99% of India's exports by value and includes provisions for goods, services, and intellectual property. It aims to enhance market access while safeguarding sensitive sectors like dairy and poultry. The agreement is expected to support MSMEs and strengthen global value chains for both partners.",
+      "key_points": [
+       "The agreement covers a combined market of USD 24 trillion.",
+       "It provides preferential access for over 99% of India’s exports by trade value.",
+       "Sensitive sectors like dairy, cereals, and poultry are safeguarded.",
+       "Bilateral merchandise trade between India and the EU was USD 136.54 billion in 2024-25."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What percentage of India's exports by trade value is covered by the India-EU FTA?",
+       "options": [
+        "80%",
+        "90%",
+        "99%",
+        "95%"
+       ],
+       "answer": 2,
+       "explanation": "The agreement provides preferential access for over 99% of India’s exports by trade value."
+      },
+      {
+       "question": "Which of the following sectors is explicitly mentioned as a safeguarded sector in the India-EU FTA?",
+       "options": [
+        "Textiles",
+        "Dairy",
+        "Gems and Jewellery",
+        "Engineering"
+       ],
+       "answer": 1,
+       "explanation": "The FTA includes safeguards for sensitive sectors such as dairy, cereals, poultry, soymeal, and certain fruits and vegetables."
+      }
+     ],
+     "mcq": {
+      "question": "What percentage of India's exports by trade value is covered by the India-EU FTA?",
+      "options": [
+       "80%",
+       "90%",
+       "99%",
+       "95%"
+      ],
+      "answer": 2,
+      "explanation": "The agreement provides preferential access for over 99% of India’s exports by trade value."
+     },
+     "gk": [
+      "Headquarters of European Union: Brussels",
+      "European Union was established in 1993"
+     ],
+     "importance": 10,
+     "en": {
+      "title": "India and European Union Sign Free Trade Agreement",
+      "one_liner": "India and the European Union signed a Free Trade Agreement covering goods, services, and investment, impacting a combined market of USD 24 trillion.",
+      "summary": "India and the European Union have signed a Free Trade Agreement (FTA) to boost economic integration between the world's fourth-largest economy and the second-largest economic bloc. The deal covers 99% of India's exports by value and includes provisions for goods, services, and intellectual property. It aims to enhance market access while safeguarding sensitive sectors like dairy and poultry. The agreement is expected to support MSMEs and strengthen global value chains for both partners.",
+      "key_points": [
+       "The agreement covers a combined market of USD 24 trillion.",
+       "It provides preferential access for over 99% of India’s exports by trade value.",
+       "Sensitive sectors like dairy, cereals, and poultry are safeguarded.",
+       "Bilateral merchandise trade between India and the EU was USD 136.54 billion in 2024-25."
+      ]
+     }
+    },
+    {
+     "id": "a71b2f56c2c9",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "State PSC",
+      "Bank"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351093",
+     "text": {
+      "title": "Union Minister Amit Shah Inaugurates Renovated NAFED Headquarters",
+      "one_liner": "Union Minister Amit Shah inaugurated the renovated NAFED headquarters and laid foundation stones for three cooperative projects in Delhi, Gujarat, and Haryana.",
+      "summary": "Union Home and Cooperation Minister Amit Shah inaugurated the modernized NAFED headquarters in New Delhi, built at a cost of ₹20 crore. He also laid foundation stones for three cooperative projects: a pulse mill in Delhi, an integrated pulse and groundnut oil mill in Gujarat, and a waste recovery plant in Haryana. Shah emphasized the goal of 'Sahkar Se Samriddhi' and urged NAFED and NCCF to eliminate intermediaries by adopting direct procurement from farmers.",
+      "key_points": [
+       "NAFED headquarters modernized at a cost of ₹20 crore.",
+       "NAFED turnover has crossed ₹30,000 crore with ₹500 crore profit.",
+       "Foundation stones laid for projects in Delhi, Gujarat, and Haryana.",
+       "Target set to establish one pulse mill, one rice mill, and 10 waste plants per state."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the current annual turnover of NAFED as mentioned by the Minister?",
+       "options": [
+        "₹10,000 crore",
+        "₹20,000 crore",
+        "₹30,000 crore",
+        "₹50,000 crore"
+       ],
+       "answer": 2,
+       "explanation": "The Minister stated that NAFED has crossed a turnover of ₹30,000 crore."
+      },
+      {
+       "question": "Where is the NAFED pulse mill project located?",
+       "options": [
+        "Bhiwani",
+        "Keshod",
+        "Ujwa",
+        "Shillong"
+       ],
+       "answer": 2,
+       "explanation": "The Bhoomi Pujan for NAFED’s pulse mill was performed at Ujwa in Najafgarh, Delhi."
+      }
+     ],
+     "mcq": {
+      "question": "What is the current annual turnover of NAFED as mentioned by the Minister?",
+      "options": [
+       "₹10,000 crore",
+       "₹20,000 crore",
+       "₹30,000 crore",
+       "₹50,000 crore"
+      ],
+      "answer": 2,
+      "explanation": "The Minister stated that NAFED has crossed a turnover of ₹30,000 crore."
+     },
+     "gk": [],
+     "importance": 9,
+     "en": {
+      "title": "Union Minister Amit Shah Inaugurates Renovated NAFED Headquarters",
+      "one_liner": "Union Minister Amit Shah inaugurated the renovated NAFED headquarters and laid foundation stones for three cooperative projects in Delhi, Gujarat, and Haryana.",
+      "summary": "Union Home and Cooperation Minister Amit Shah inaugurated the modernized NAFED headquarters in New Delhi, built at a cost of ₹20 crore. He also laid foundation stones for three cooperative projects: a pulse mill in Delhi, an integrated pulse and groundnut oil mill in Gujarat, and a waste recovery plant in Haryana. Shah emphasized the goal of 'Sahkar Se Samriddhi' and urged NAFED and NCCF to eliminate intermediaries by adopting direct procurement from farmers.",
+      "key_points": [
+       "NAFED headquarters modernized at a cost of ₹20 crore.",
+       "NAFED turnover has crossed ₹30,000 crore with ₹500 crore profit.",
+       "Foundation stones laid for projects in Delhi, Gujarat, and Haryana.",
+       "Target set to establish one pulse mill, one rice mill, and 10 waste plants per state."
+      ]
+     }
+    },
+    {
+     "id": "dd35db90f613",
+     "date": "2026-12-17",
+     "time": "2026-12-17T19:19+05:30",
+     "category": "banking",
+     "region": "meghalaya",
+     "state": "Meghalaya",
+     "tags": [
+      "Bank",
+      "UPSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
+     "text": {
+      "title": "RBI Governor Interacts with MSMEs in Shillong",
+      "one_liner": "RBI Governor Shri Sanjay Malhotra met with MSME entrepreneurs in Shillong to discuss credit delivery and access to finance.",
+      "summary": "Ahead of the 626th Central Board Meeting of the Reserve Bank of India, Governor Shri Sanjay Malhotra held an interaction with MSME entrepreneurs and bank officials in Shillong. The meeting aimed to understand the challenges faced by the MSME sector regarding credit access and to gather suggestions for improving financial delivery. The session provided a direct platform for entrepreneurs to share their experiences with the central bank leadership.",
+      "key_points": [
+       "Interaction held in Shillong.",
+       "Focus on MSME access to finance and credit delivery.",
+       "Event held on the eve of the 626th RBI Central Board Meeting.",
+       "Governor Shri Sanjay Malhotra led the interaction."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the interaction between the RBI Governor and MSME entrepreneurs held?",
+       "options": [
+        "Delhi",
+        "Mumbai",
+        "Shillong",
+        "Kolkata"
+       ],
+       "answer": 2,
+       "explanation": "The interaction took place in Shillong on the eve of the 626th Central Board Meeting of the RBI."
+      },
+      {
+       "question": "What was the primary focus of the RBI Governor's interaction in Shillong?",
+       "options": [
+        "Agricultural loans",
+        "MSME credit delivery",
+        "Foreign exchange rates",
+        "Digital currency adoption"
+       ],
+       "answer": 1,
+       "explanation": "The interaction was held to understand perspectives on access to finance and credit delivery to the MSME sector."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the interaction between the RBI Governor and MSME entrepreneurs held?",
+      "options": [
+       "Delhi",
+       "Mumbai",
+       "Shillong",
+       "Kolkata"
+      ],
+      "answer": 2,
+      "explanation": "The interaction took place in Shillong on the eve of the 626th Central Board Meeting of the RBI."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "RBI Governor Interacts with MSMEs in Shillong",
+      "one_liner": "RBI Governor Shri Sanjay Malhotra met with MSME entrepreneurs in Shillong to discuss credit delivery and access to finance.",
+      "summary": "Ahead of the 626th Central Board Meeting of the Reserve Bank of India, Governor Shri Sanjay Malhotra held an interaction with MSME entrepreneurs and bank officials in Shillong. The meeting aimed to understand the challenges faced by the MSME sector regarding credit access and to gather suggestions for improving financial delivery. The session provided a direct platform for entrepreneurs to share their experiences with the central bank leadership.",
+      "key_points": [
+       "Interaction held in Shillong.",
+       "Focus on MSME access to finance and credit delivery.",
+       "Event held on the eve of the 626th RBI Central Board Meeting.",
+       "Governor Shri Sanjay Malhotra led the interaction."
+      ]
+     }
+    },
+    {
      "id": "ca05c1a646cb",
      "date": "2026-12-17",
      "time": "2026-12-17T15:26+05:30",
