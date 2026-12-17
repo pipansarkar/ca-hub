@@ -1,5 +1,117 @@
 [
  {
+  "id": "14c91d3eb4ec",
+  "date": "2026-12-17",
+  "time": "2026-12-17T08:32+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350736",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Joint Press Release following the India-EU Leaders' Meeting",
+    "one_liner": "India and the EU signed a landmark Free Trade Agreement and announced major initiatives in trade, climate, and defence at Brussels.",
+    "summary": "Following the India-EU Leaders' Meeting in Brussels on 16 December 2026, leaders welcomed the signature of the India-EU Free Trade Agreement creating a free trade zone of two billion people. The agreement liberalises trade for over 96% of EU exports to India and over 99% of Indian exports to the EU. Discussions also encompassed Horizon Europe association, a EUR 500 million decarbonisation package, the upgrade of the Trade and Technology Council, and maritime security partnerships.",
+    "points": [
+     "The India-EU Free Trade Agreement liberalises trade for over 96 percent of EU exports to India and over 99 percent of Indian exports to the EU.",
+     "Negotiations for the Free Trade Agreement concluded in New Delhi on 27 January 2026.",
+     "A EUR 500 million financial package was launched to support India's decarbonisation efforts under the climate support partnership.",
+     "The leaders announced the launch of the first wave of Blue Valleys covering chemicals, advanced manufacturing, electronics, and renewable energy."
+    ],
+    "static_gk": "António Costa serves as the President of the European Council and Ursula von der Leyen serves as the President of the European Commission.",
+    "mcqs": [
+     {
+      "question": "When did negotiations for the India-EU Free Trade Agreement conclude in New Delhi?",
+      "options": [
+       "16 December 2026",
+       "27 January 2026",
+       "15 August 2025",
+       "10 June 2026"
+      ],
+      "explanation": "The leaders commended the signature of the FTA following the conclusion of negotiations in New Delhi on 27 January 2026."
+     },
+     {
+      "question": "What percentage of Indian exports to the EU will be liberalised under the India-EU Free Trade Agreement?",
+      "options": [
+       "Over 90%",
+       "Over 95%",
+       "Over 99%",
+       "100%"
+      ],
+      "explanation": "The FTA will liberalise trade for over 96% of EU exports to India and over 99% of Indian exports to the EU."
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत-EU नेताओं की बैठक के बाद संयुक्त प्रेस विज्ञप्ति",
+    "one_liner": "भारत और EU ने ब्रसेल्स में एक ऐतिहासिक मुक्त व्यापार समझौते पर हस्ताक्षर किए और व्यापार, जलवायु तथा रक्षा में प्रमुख पहलों की घोषणा की।",
+    "summary": "16 दिसंबर 2026 को ब्रसेल्स में भारत-EU नेताओं की बैठक के बाद, नेताओं ने भारत-EU मुक्त व्यापार समझौते पर हस्ताक्षर का स्वागत किया, जिससे दो अरब लोगों का एक मुक्त व्यापार क्षेत्र बन गया। यह समझौता भारत को EU के निर्यात के 96% से अधिक और EU को भारतीय निर्यात के 99% से अधिक के लिए व्यापार को उदार बनाता है। चर्चाओं में होराइजन यूरोप (Horizon Europe) संबद्धता, 500 मिलियन यूरो का डीकार्बोनाइजेशन पैकेज, व्यापार और प्रौद्योगिकी परिषद का उन्नयन, और समुद्री सुरक्षा साझेदारियां भी शामिल थीं।",
+    "points": [
+     "भारत-EU मुक्त व्यापार समझौता भारत को EU के निर्यात के 96 प्रतिशत से अधिक और EU को भारतीय निर्यात के 99 प्रतिशत से अधिक के लिए व्यापार को उदार बनाता है।",
+     "मुक्त व्यापार समझौते के लिए वार्ता 27 जनवरी 2026 को नई दिल्ली में समाप्त हुई।",
+     "जलवायु समर्थन साझेदारी के तहत भारत के डीकार्बोनाइजेशन प्रयासों का समर्थन करने के लिए 500 मिलियन यूरो का वित्तीय पैकेज लॉन्च किया गया।",
+     "नेताओं ने रसायनों, उन्नत विनिर्माण, इलेक्ट्रॉनिक्स और नवीकरणीय ऊर्जा को कवर करने वाले ब्लू वैलीज़ की पहली लहर के लॉन्च की घोषणा की।"
+    ],
+    "static_gk": "एंटोनियो कोस्टा (António Costa) यूरोपीय परिषद के अध्यक्ष के रूप में कार्य करते हैं और उर्सुला वॉन डेर लेयेन (Ursula von der Leyen) यूरोपीय आयोग की अध्यक्ष के रूप में कार्य करती हैं।",
+    "mcqs": [
+     {
+      "question": "भारत-EU मुक्त व्यापार समझौते के लिए वार्ता नई दिल्ली में कब समाप्त हुई?",
+      "options": [
+       "16 दिसंबर 2026",
+       "27 जनवरी 2026",
+       "15 अगस्त 2025",
+       "10 जून 2026"
+      ],
+      "explanation": "नेताओं ने 27 जनवरी 2026 को नई दिल्ली में वार्ता की समाप्ति के बाद FTA के हस्ताक्षर की सराहना की।"
+     },
+     {
+      "question": "भारत-EU मुक्त व्यापार समझौते के तहत EU को भारतीय निर्यात का कितना प्रतिशत उदार बनाया जाएगा?",
+      "options": [
+       "90% से अधिक",
+       "95% से अधिक",
+       "99% से अधिक",
+       "100%"
+      ],
+      "explanation": "FTA भारत को EU के निर्यात के 96% और EU को भारतीय निर्यात के 99% से अधिक के लिए व्यापार को उदार बनाएगा।"
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "European Union",
+    "short": "EU",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 10,
+  "gk": [
+   {
+    "en": "Headquarters of European Union: Brussels",
+    "bn": "ইউরোপীয় ইউনিয়ন-এর সদর দপ্তর: ব্রাসেলস",
+    "hi": "यूरोपीय संघ का मुख्यालय: ब्रसेल्स",
+    "mr": "युरोपीय संघ चे मुख्यालय: ब्रसेल्स"
+   },
+   {
+    "en": "European Union was established in 1993",
+    "bn": "ইউরোপীয় ইউনিয়ন প্রতিষ্ঠিত হয় 1993 সালে",
+    "hi": "यूरोपीय संघ की स्थापना: 1993",
+    "mr": "युरोपीय संघ ची स्थापना: 1993"
+   }
+  ]
+ },
+ {
   "id": "b990ae30b1f3",
   "date": "2026-12-16",
   "time": "2026-12-17T01:39+05:30",
@@ -116,6 +228,40 @@
        "500 अब्ज युरो"
       ],
       "explanation": "निवेदनानुसार, गेल्या बारा वर्षांत द्विपक्षीय व्यापार सुमारे 200 अब्ज युरोपर्यंत वाढला आहे."
+     }
+    ]
+   },
+   "hi": {
+    "title": "प्रधान मंत्री मोदी ने भारत-ईयू शिखर सम्मेलन के लिए ब्रुseल्स का दौरा किया",
+    "one_liner": "प्रधान मंत्री नरेंद्र मोदी ने भारत-ईयू शिखर सम्मेलन में भाग लेने के लिए ब्रुसेल्स का दौरा किया और ऐतिहासिक मुक्त व्यापार समझौते पर हस्ताक्षर किए।",
+    "summary": "प्रधान मंत्री नरेंद्र मोदी ने अपनी अंतिम यात्रा के एक दशक बाद ब्रुसेल्स, बेल्जियम का दौरा किया। उन्होंने भारत-ईयू मुक्त व्यापार समझौते को अंतिम रूप देने के लिए यूरोपीय परिषद और आयोग के नेताओं से मुलाकात की, और यह उल्लेख किया कि पिछले बारह वर्षों में द्विपक्षीय व्यापार बढ़कर लगभग 200 अरब यूरो हो गया है। दोनों पक्षों ने स्वच्छ ऊर्जा, प्रौद्योगिकी, प्रतिभा गतिशीलता, रक्षा और सुरक्षा में सहयोग बढ़ाने पर सहमति व्यक्त की, साथ ही अगले पांच वर्षों में व्यापार को दोगुना करने का लक्ष्य रखा।",
+    "points": [
+     "यह यात्रा 16 दिसंबर 2026 को ब्रुसेल्स में हुई थी।",
+     "भारत और यूरोपीय संघ ने एक ऐतिहासिक मुक्त व्यापार समझौते पर हस्ताक्षर किए।",
+     "भारत और यूरोप के बीच द्विपक्षीय व्यापार लगभग 200 अरब यूरो तक पहुंच गया है।",
+     "दोनों पक्षों ने हॉरिजन यूरोप (Horizon Europe) में भाग लेने और व्यापार एवं प्रौद्योगिकी परिषद को मजबूत करने पर सहमति व्यक्त की।"
+    ],
+    "static_gk": "यू यूरोपीय संघ (EU) का मुख्यालय ब्रुसेल्स, बेल्जियम में स्थित है।",
+    "mcqs": [
+     {
+      "question": "प्रधान मंत्री नरेंद्र मोदी ने दिसंबर 2026 में भारत-ईयू शिखर सम्मेलन के लिए किस स्थान का दौरा किया?",
+      "options": [
+       "पेरिस",
+       "ब्रुसेल्स",
+       "बरलिन",
+       "जिनेवा"
+      ],
+      "explanation": "प्रधान मंत्री नरेंद्र मोदी ने भारत-ईयू शिखर सम्मेलन में भाग लेने और मुक्त व्यापार समझौते पर हस्ताक्षर करने के लिए ब्रुसेल्स का दौरा किया।"
+     },
+     {
+      "question": "पिछले बारह वर्षों में भारत और यूरोप के बीच द्विपक्षीय व्यापार लगभग कितना पहुंच गया है?",
+      "options": [
+       "50 अरब यूरो",
+       "100 अरब यूरो",
+       "200 अरब यूरो",
+       "500 अरब यूरो"
+      ],
+      "explanation": "विज्ञप्ति में कहा गया है कि पिछले बारह वर्षों में द्विपक्षीय व्यापार बढ़कर लगभग 200 अरब यूरो हो गया है।"
      }
     ]
    }

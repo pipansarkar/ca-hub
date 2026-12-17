@@ -2,6 +2,84 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "14c91d3eb4ec",
+   "date": "2026-12-17",
+   "time": "2026-12-17T08:32+05:30",
+   "category": "international",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "Bank",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350736",
+   "text": {
+    "title": "Joint Press Release following the India-EU Leaders' Meeting",
+    "one_liner": "India and the EU signed a landmark Free Trade Agreement and announced major initiatives in trade, climate, and defence at Brussels.",
+    "summary": "Following the India-EU Leaders' Meeting in Brussels on 16 December 2026, leaders welcomed the signature of the India-EU Free Trade Agreement creating a free trade zone of two billion people. The agreement liberalises trade for over 96% of EU exports to India and over 99% of Indian exports to the EU. Discussions also encompassed Horizon Europe association, a EUR 500 million decarbonisation package, the upgrade of the Trade and Technology Council, and maritime security partnerships.",
+    "key_points": [
+     "The India-EU Free Trade Agreement liberalises trade for over 96 percent of EU exports to India and over 99 percent of Indian exports to the EU.",
+     "Negotiations for the Free Trade Agreement concluded in New Delhi on 27 January 2026.",
+     "A EUR 500 million financial package was launched to support India's decarbonisation efforts under the climate support partnership.",
+     "The leaders announced the launch of the first wave of Blue Valleys covering chemicals, advanced manufacturing, electronics, and renewable energy."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "When did negotiations for the India-EU Free Trade Agreement conclude in New Delhi?",
+     "options": [
+      "16 December 2026",
+      "27 January 2026",
+      "15 August 2025",
+      "10 June 2026"
+     ],
+     "answer": 1,
+     "explanation": "The leaders commended the signature of the FTA following the conclusion of negotiations in New Delhi on 27 January 2026."
+    },
+    {
+     "question": "What percentage of Indian exports to the EU will be liberalised under the India-EU Free Trade Agreement?",
+     "options": [
+      "Over 90%",
+      "Over 95%",
+      "Over 99%",
+      "100%"
+     ],
+     "answer": 2,
+     "explanation": "The FTA will liberalise trade for over 96% of EU exports to India and over 99% of Indian exports to the EU."
+    }
+   ],
+   "mcq": {
+    "question": "When did negotiations for the India-EU Free Trade Agreement conclude in New Delhi?",
+    "options": [
+     "16 December 2026",
+     "27 January 2026",
+     "15 August 2025",
+     "10 June 2026"
+    ],
+    "answer": 1,
+    "explanation": "The leaders commended the signature of the FTA following the conclusion of negotiations in New Delhi on 27 January 2026."
+   },
+   "gk": [
+    "Headquarters of European Union: Brussels",
+    "European Union was established in 1993"
+   ],
+   "importance": 10,
+   "en": {
+    "title": "Joint Press Release following the India-EU Leaders' Meeting",
+    "one_liner": "India and the EU signed a landmark Free Trade Agreement and announced major initiatives in trade, climate, and defence at Brussels.",
+    "summary": "Following the India-EU Leaders' Meeting in Brussels on 16 December 2026, leaders welcomed the signature of the India-EU Free Trade Agreement creating a free trade zone of two billion people. The agreement liberalises trade for over 96% of EU exports to India and over 99% of Indian exports to the EU. Discussions also encompassed Horizon Europe association, a EUR 500 million decarbonisation package, the upgrade of the Trade and Technology Council, and maritime security partnerships.",
+    "key_points": [
+     "The India-EU Free Trade Agreement liberalises trade for over 96 percent of EU exports to India and over 99 percent of Indian exports to the EU.",
+     "Negotiations for the Free Trade Agreement concluded in New Delhi on 27 January 2026.",
+     "A EUR 500 million financial package was launched to support India's decarbonisation efforts under the climate support partnership.",
+     "The leaders announced the launch of the first wave of Blue Valleys covering chemicals, advanced manufacturing, electronics, and renewable energy."
+    ]
+   }
+  },
+  {
    "id": "c763df40e55e",
    "date": "2026-12-17",
    "time": "2026-12-17T01:39+05:30",
