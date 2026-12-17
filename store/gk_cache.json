@@ -4716,5 +4716,46 @@
 "organisation:True:national cooperative consumers’ federation of india limited": {
 "at": "2026-12-17",
 "facts": []
+},
+"organisation:True:national law university, jodhpur": {
+"at": "2026-12-17",
+"facts": []
+},
+"country:False:senegal": {
+"at": "2026-12-17",
+"facts": [
+{
+"en": "Capital of Senegal: Dakar",
+"bn": "সেনেগাল-এর রাজধানী: ডাকার",
+"hi": "सेनेगल की राजधानी: डाकार",
+"mr": "सेनेगाल ची राजधानी: डकार"
+},
+{
+"en": "Currency of Senegal: West African CFA franc",
+"hi": "सेनेगल की मुद्रा: वेस्ट अफ्रीकन सीएफए फ्रांक",
+"mr": "सेनेगाल चे चलन: पश्चिम आफ्रिकन सीएफए फ्रँक"
+}
+]
+},
+"organisation:True:icmr-national institute of health research": {
+"at": "2026-12-17",
+"facts": []
+},
+"organisation:True:bharatiya tatrakshak": {
+"at": "2026-12-17",
+"facts": [
+{
+"en": "Headquarters of Indian Coast Guard: New Delhi",
+"bn": "ভারতীয় উপকূলরক্ষী বাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "भारतीय तटरक्षक का मुख्यालय: नई दिल्ली",
+"mr": "भारतीय तटरक्षक चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Indian Coast Guard was established in 1978",
+"bn": "ভারতীয় উপকূলরক্ষী বাহিনী প্রতিষ্ঠিত হয় 1978 সালে",
+"hi": "भारतीय तटरक्षक की स्थापना: 1978",
+"mr": "भारतीय तटरक्षक ची स्थापना: 1978"
+}
+]
 }
 }
