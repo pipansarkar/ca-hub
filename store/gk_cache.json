@@ -4761,5 +4761,24 @@
 "organisation:True:merchants' chamber of commerce and industry": {
 "at": "2026-12-17",
 "facts": []
+},
+"organisation:True:indian council of agricultural research": {
+"at": "2026-12-18",
+"facts": []
+},
+"organisation:True:icar-national research centre on pig": {
+"at": "2026-12-18",
+"facts": []
+},
+"organisation:False:national center for biotechnology information": {
+"at": "2026-12-18",
+"facts": [
+{
+"en": "Headquarters of National Center for Biotechnology Information: Bethesda"
+},
+{
+"en": "National Center for Biotechnology Information was established in 1988"
+}
+]
 }
 }

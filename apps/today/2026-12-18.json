@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "id": "a66557a92e78",
+   "date": "2026-12-18",
+   "time": "2026-12-18T11:07+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Bank",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351248",
+   "text": {
+    "title": "Prime Minister highlights economic growth from three new trade deals",
+    "one_liner": "Prime Minister Shri Narendra Modi stated that three new trade deals concluded this week will boost the economy and create opportunities for youth.",
+    "summary": "Prime Minister Shri Narendra Modi highlighted that three trade deals concluded during the week will propel the national economy to new heights and generate numerous opportunities for the youth. He shared a Sanskrit Subhashitam emphasizing that individuals skilled in trade and commerce connect with distant lands and earn manifold prosperity through enterprise.",
+    "key_points": [
+     "Three trade deals were concluded during the week.",
+     "The Prime Minister shared a Sanskrit Subhashitam underlining the benefits of trade and enterprise across distant regions.",
+     "The deals aim to boost economic growth and create opportunities for the youth."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many trade deals did the Prime Minister mention were concluded during the week?",
+     "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "answer": 1,
+     "explanation": "The Prime Minister highlighted three trade deals concluded during the week."
+    },
+    {
+     "question": "What kind of literature did the Prime Minister share to highlight the prosperity gained through trade?",
+     "options": [
+      "Tamil Tirukkural",
+      "Sanskrit Subhashitam",
+      "Pali Stanza",
+      "Persian Rubaiyat"
+     ],
+     "answer": 1,
+     "explanation": "The Prime Minister shared a Sanskrit Subhashitam highlighting the prosperity gained through trade."
+    }
+   ],
+   "mcq": {
+    "question": "How many trade deals did the Prime Minister mention were concluded during the week?",
+    "options": [
+     "Two",
+     "Three",
+     "Four",
+     "Five"
+    ],
+    "answer": 1,
+    "explanation": "The Prime Minister highlighted three trade deals concluded during the week."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "Prime Minister highlights economic growth from three new trade deals",
+    "one_liner": "Prime Minister Shri Narendra Modi stated that three new trade deals concluded this week will boost the economy and create opportunities for youth.",
+    "summary": "Prime Minister Shri Narendra Modi highlighted that three trade deals concluded during the week will propel the national economy to new heights and generate numerous opportunities for the youth. He shared a Sanskrit Subhashitam emphasizing that individuals skilled in trade and commerce connect with distant lands and earn manifold prosperity through enterprise.",
+    "key_points": [
+     "Three trade deals were concluded during the week.",
+     "The Prime Minister shared a Sanskrit Subhashitam underlining the benefits of trade and enterprise across distant regions.",
+     "The deals aim to boost economic growth and create opportunities for the youth."
+    ]
+   }
+  },
+  {
+   "id": "963b23861b4d",
+   "date": "2026-12-18",
+   "time": "2026-12-18T11:07+05:30",
+   "category": "science",
+   "region": "assam",
+   "state": "Assam",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351253",
+   "text": {
+    "title": "ICAR-NRCP decodes whole-genome sequence of indigenous Ghoongroo pig",
+    "one_liner": "Scientists at ICAR-NRCP in Guwahati have successfully decoded the whole-genome sequence of the indigenous Ghoongroo pig breed.",
+    "summary": "Scientists at the ICAR-National Research Centre on Pig in Guwahati, Assam, have decoded the whole-genome sequence of India's first registered pig breed, the Ghoongroo pig. The data has been deposited in the NCBI repository under BioProject ID PRJNA1522140. This scientific breakthrough aims to support the conservation, precision breeding, and genetic improvement of indigenous pig genetic resources to enhance productivity, disease resistance, and climate resilience.",
+    "key_points": [
+     "The whole-genome sequence of the Ghoongroo pig breed was decoded by ICAR-NRCP in Guwahati, Assam.",
+     "Ghoongroo is recognized as India's first registered pig breed, originally found in West Bengal and also present in Assam.",
+     "The sequencing generated over 527.8 million spot pairs and was deposited in the NCBI repository under BioProject ID PRJNA1522140.",
+     "The initiative was led by Dr. Pranab Jyoti Das, Principal Scientist at ICAR-NRCP."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which institution decoded the whole-genome sequence of the Ghoongroo pig breed?",
+     "options": [
+      "ICAR-National Research Centre on Pig",
+      "Indian Veterinary Research Institute",
+      "National Dairy Research Institute",
+      "CSIR-Centre for Cellular and Molecular Biology"
+     ],
+     "answer": 0,
+     "explanation": "Scientists at the ICAR-National Research Centre on Pig (ICAR-NRCP) in Guwahati decoded the Ghoongroo pig genome."
+    },
+    {
+     "question": "What is the BioProject ID for the Ghoongroo pig whole-genome sequence deposited in NCBI?",
+     "options": [
+      "PRJNA1522140",
+      "PRJNA1122334",
+      "PRJNA988765",
+      "PRJNA4433221"
+     ],
+     "answer": 0,
+     "explanation": "The sequence data was submitted to NCBI under BioProject ID PRJNA1522140."
+    }
+   ],
+   "mcq": {
+    "question": "Which institution decoded the whole-genome sequence of the Ghoongroo pig breed?",
+    "options": [
+     "ICAR-National Research Centre on Pig",
+     "Indian Veterinary Research Institute",
+     "National Dairy Research Institute",
+     "CSIR-Centre for Cellular and Molecular Biology"
+    ],
+    "answer": 0,
+    "explanation": "Scientists at the ICAR-National Research Centre on Pig (ICAR-NRCP) in Guwahati decoded the Ghoongroo pig genome."
+   },
+   "gk": [
+    "Headquarters of National Center for Biotechnology Information: Bethesda",
+    "National Center for Biotechnology Information was established in 1988",
+    "Capital of Assam: Dispur"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "ICAR-NRCP decodes whole-genome sequence of indigenous Ghoongroo pig",
+    "one_liner": "Scientists at ICAR-NRCP in Guwahati have successfully decoded the whole-genome sequence of the indigenous Ghoongroo pig breed.",
+    "summary": "Scientists at the ICAR-National Research Centre on Pig in Guwahati, Assam, have decoded the whole-genome sequence of India's first registered pig breed, the Ghoongroo pig. The data has been deposited in the NCBI repository under BioProject ID PRJNA1522140. This scientific breakthrough aims to support the conservation, precision breeding, and genetic improvement of indigenous pig genetic resources to enhance productivity, disease resistance, and climate resilience.",
+    "key_points": [
+     "The whole-genome sequence of the Ghoongroo pig breed was decoded by ICAR-NRCP in Guwahati, Assam.",
+     "Ghoongroo is recognized as India's first registered pig breed, originally found in West Bengal and also present in Assam.",
+     "The sequencing generated over 527.8 million spot pairs and was deposited in the NCBI repository under BioProject ID PRJNA1522140.",
+     "The initiative was led by Dr. Pranab Jyoti Das, Principal Scientist at ICAR-NRCP."
+    ]
+   }
+  }
+ ]
+}

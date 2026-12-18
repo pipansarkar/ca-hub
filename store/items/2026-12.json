@@ -1,5 +1,372 @@
 [
  {
+  "id": "a66557a92e78",
+  "date": "2026-12-18",
+  "time": "2026-12-18T11:07+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Bank",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351248",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Prime Minister highlights economic growth from three new trade deals",
+    "one_liner": "Prime Minister Shri Narendra Modi stated that three new trade deals concluded this week will boost the economy and create opportunities for youth.",
+    "summary": "Prime Minister Shri Narendra Modi highlighted that three trade deals concluded during the week will propel the national economy to new heights and generate numerous opportunities for the youth. He shared a Sanskrit Subhashitam emphasizing that individuals skilled in trade and commerce connect with distant lands and earn manifold prosperity through enterprise.",
+    "points": [
+     "Three trade deals were concluded during the week.",
+     "The Prime Minister shared a Sanskrit Subhashitam underlining the benefits of trade and enterprise across distant regions.",
+     "The deals aim to boost economic growth and create opportunities for the youth."
+    ],
+    "static_gk": "Sanskrit subhashitas are traditional aphorisms or maxims found in classical Sanskrit literature offering moral, ethical, or practical wisdom.",
+    "mcqs": [
+     {
+      "question": "How many trade deals did the Prime Minister mention were concluded during the week?",
+      "options": [
+       "Two",
+       "Three",
+       "Four",
+       "Five"
+      ],
+      "explanation": "The Prime Minister highlighted three trade deals concluded during the week."
+     },
+     {
+      "question": "What kind of literature did the Prime Minister share to highlight the prosperity gained through trade?",
+      "options": [
+       "Tamil Tirukkural",
+       "Sanskrit Subhashitam",
+       "Pali Stanza",
+       "Persian Rubaiyat"
+      ],
+      "explanation": "The Prime Minister shared a Sanskrit Subhashitam highlighting the prosperity gained through trade."
+     }
+    ]
+   },
+   "bn": {
+    "title": "প্রধানমন্ত্রী তিনটি নতুন বাণিজ্য চুক্তির মাধ্যমে অর্থনৈতিক বৃদ্ধির ওপর আলোকপাত করলেন",
+    "one_liner": "প্রধানমন্ত্রী শ্রী নরেন্দ্র মোদী জানিয়েছেন যে এই সপ্তাহে সম্পন্ন হওয়া তিনটি নতুন বাণিজ্য চুক্তি অর্থনীতিকে চাঙ্গা করবে এবং যুবসমাজ ও তরুণদের জন্য সুযোগ সৃষ্টি করবে।",
+    "summary": "প্রধানমন্ত্রী শ্রী নরেন্দ্র মোদী উল্লেখ করেছেন যে এই সপ্তাহে সম্পন্ন হওয়া তিনটি বাণিজ্য চুক্তি জাতীয় অর্থনীতিকে নতুন উচ্চতায় নিয়ে যাবে এবং যুবসমাজ ও তরুণদের জন্য প্রচুর সুযোগ তৈরি করবে। তিনি একটি সংস্কৃত সুভাষিত শেয়ার করেছেন যেখানে জোর দেওয়া হয়েছে যে বাণিজ্য ও ব্যবসায় দক্ষ ব্যক্তিরা দূর-দূরান্তের অঞ্চলের সঙ্গে সংযোগ স্থাপন করেন এবং উদ্যোগের মাধ্যমে বহু গুণ সমৃদ্ধি অর্জন করেন।",
+    "points": [
+     "এই সপ্তাহে তিনটি বাণিজ্য চুক্তি সম্পন্ন হয়েছে।",
+     "প্রধানমন্ত্রী একটি সংস্কৃত সুভাষিত শেয়ার করেছেন যা দূর-দূরান্তের অঞ্চলে বাণিজ্য ও উদ্যোগের সুবিধাগুলিকে তুলে ধরে।",
+     "এই চুক্তিগুলির লক্ষ্য হল অর্থনৈতিক বৃদ্ধিকে ত্বরান্বিত করা এবং যুবসমাজের জন্য সুযোগ তৈরি করা।"
+    ],
+    "static_gk": "সংস্কৃত সুভাষিত হল ধ্রুপদী সংস্কৃত সাহিত্যে প্রাপ্ত ঐতিহ্যবাহী প্রবচন বা নীতিবাক্য যা নৈতিক, আদর্শগত বা ব্যবহারিক জ্ঞান প্রদান করে।",
+    "mcqs": [
+     {
+      "question": "প্রধানমন্ত্রী এই সপ্তাহে কয়টি বাণিজ্য চুক্তি সম্পন্ন হয়েছে বলে উল্লেখ করেছেন?",
+      "options": [
+       "দুটি",
+       "তিনটি",
+       "চারটি",
+       "পাঁচটি"
+      ],
+      "explanation": "প্রধানমন্ত্রী এই সপ্তাহে সম্পন্ন হওয়া তিনটি বাণিজ্য চুক্তির ওপর আলোকপাত করেছেন।"
+     },
+     {
+      "question": "বাণিজ্যের মাধ্যমে অর্জিত সমৃদ্ধি তুলে ধরতে প্রধানমন্ত্রী কোন ধরনের সাহিত্য শেয়ার করেছেন?",
+      "options": [
+       "তামিল তিরুক্কুরাল",
+       "সংস্কৃত সুভাষিত",
+       "পালি শ্লোক",
+       "ফার্সি রুবাইয়াত"
+      ],
+      "explanation": "প্রধানমন্ত্রী বাণিজ্যের মাধ্যমে অর্জিত সমৃদ্ধি তুলে ধরতে একটি সংস্কৃত সুভাষিত শেয়ার করেছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "प्रधान मंत्री ने तीन नए व्यापार समझौतों से आर्थिक विकास पर प्रकाश डाला",
+    "one_liner": "प्रधान मंत्री श्री नरेंद्र मोदी ने कहा कि इस सप्ताह संपन्न हुए तीन नए व्यापार समझौते अर्थव्यवस्था को बढ़ावा देंगे और युवाओं के लिए अवसर पैदा करेंगे।",
+    "summary": "प्रधान मंत्री श्री नरेंद्र मोदी ने इस बात पर प्रकाश डाला कि इस सप्ताह संपन्न हुए तीन व्यापार समझौते राष्ट्रीय अर्थव्यवस्था को नई ऊंचाइयों पर ले जाएंगे और युवाओं के लिए कई अवसर पैदा करेंगे। उन्होंने एक संस्कृत सुभाषित साझा किया जिसमें इस बात पर जोर दिया गया है कि व्यापार और वाणिज्य में कुशल व्यक्ति दूर-दूर के देशों से जुड़ते हैं और उद्यम के माध्यम से बहुविध समृद्धि अर्जित करते हैं।",
+    "points": [
+     "इस सप्ताह तीन व्यापार समझौते संपन्न हुए।",
+     "प्रधान मंत्री ने दूर-दूर के क्षेत्रों में व्यापार और उद्यम के लाभों को रेखांकित करते हुए एक संस्कृत सुभाषित साझा किया।",
+     "इन समझौतों का उद्देश्य आर्थिक विकास को बढ़ावा देना और युवाओं के लिए अवसर पैदा करना है।"
+    ],
+    "static_gk": "संस्कृत सुभाषित पारंपरिक सूक्तियाँ या कहावतें हैं जो शास्त्रीय संस्कृत साहित्य में मिलती हैं और नैतिक, आनैतिक या व्यावहारिक ज्ञान प्रदान करती हैं।",
+    "mcqs": [
+     {
+      "question": "प्रधान मंत्री ने सप्ताह के दौरान कितने व्यापार समझौतों के संपन्न होने का उल्लेख किया?",
+      "options": [
+       "दो",
+       "तीन",
+       "चार",
+       "पाँच"
+      ],
+      "explanation": "प्रधान मंत्री ने सप्ताह के दौरान संपन्न हुए तीन व्यापार समझौतों पर प्रकाश डाला।"
+     },
+     {
+      "question": "व्यापार के माध्यम से प्राप्त समृद्धि को उजागर करने के लिए प्रधान मंत्री ने किस प्रकार के साहित्य को साझा किया?",
+      "options": [
+       "तमिल तिरukkural (Tirukkural)",
+       "संस्कृत सुभाषित",
+       "पाली श्लोक",
+       "फारसी रुबाइयों"
+      ],
+      "explanation": "प्रधान मंत्री ने व्यापार के माध्यम से प्राप्त समृद्धि को उजागर करने के लिए एक संस्कृत सुभाषित साझा किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पंतप्रधानांनी तीन नवीन व्यापारी करारांमधून आर्थिक वृद्धी अधोरेखित केली",
+    "one_liner": "पंतप्रधान श्री नरेंद्र मोदी यांनीम्हटले की या आठवड्यात पूर्ण झालेले तीन नवीन व्यापारी करार अर्थव्यवस्थेला चालना देतील आणि तरुणांसाठी संधी निर्माण करतील.",
+    "summary": "पंतप्रधान श्री नरेंद्र मोदी यांनी अधोरेखित केले की या आठवड्यात पूर्ण झालेल्या तीन व्यापारी कररांमुळे राष्ट्रीय अर्थव्यवस्था नवीन उच्चंकावर जाईल आणि तरुणांसाठी मोठ्या प्रमाणावर संधी निर्माण होतील. त्यांनी एक संस्कृत सुभाषित सामायिक केले ज्यामध्ये व्यापार आणि उद्योगात कुशल व्यक्ती दूरच्या प्रदेशांशी जोडल्या जातात आणि उद्योजकतेद्वारे बहुगुणित समृद्धी मिळवतात यावर भर देण्यात आला आहे.",
+    "points": [
+     "या आठवड्यात तीन व्यापारी करार पूर्ण झाले.",
+     "पंतप्रधानांनी दूरच्या प्रदेशांमध्ये व्यापार आणि उद्योजकतेचे फायदे अधोरेखित करणारे संस्कृत सुभाषित सामायिक केले.",
+     "या करारांचा उद्देश आर्थिक वृद्धीला चालना देणे आणि तरुणांसाठी संधी निर्माण करणे हा आहे."
+    ],
+    "static_gk": "संस्कृत सुभाषिते ही शास्त्रीय संस्कृत साहित्यात आढळणारी पारंपारिक वचने किंवा सुवचने आहेत जी नैतिक, आचारधर्म किंवा व्यावहारिक शहाणपण देतात.",
+    "mcqs": [
+     {
+      "question": "या आठवड्यात किती व्यापारी करार पूर्ण झाल्याचे पंतप्रधानांनी नमूद केले?",
+      "options": [
+       "दोन",
+       "तीन",
+       "चार",
+       "पाच"
+      ],
+      "explanation": "पंतप्रधानांनी या आठवड्यात पूर्ण झालेल्या तीन व्यापारी करारांवर प्रकाश टाकला."
+     },
+     {
+      "question": "व्यापारातून मिळालेली समृद्धी अधोरेखित करण्यासाठी पंतप्रधानांनी कोणत्या प्रकारच्या साहित्याचा सामायिक केला?",
+      "options": [
+       "तमिळ तिरukkural",
+       "संस्कृत सुभाषित",
+       "पाली श्लोक",
+       "फारसी रुबाईयात"
+      ],
+      "explanation": "पंतप्रधानांनी व्यापाऱ्यामधून मिळालेल्या समृद्धीवर प्रकाश टाकण्यासाठी एक संस्कृत सुभाषित सामायिक केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Prime Minister's Office",
+    "short": "PMO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Government of India",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "963b23861b4d",
+  "date": "2026-12-18",
+  "time": "2026-12-18T11:07+05:30",
+  "region": "assam",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351253",
+  "answers": [
+   0,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "ICAR-NRCP decodes whole-genome sequence of indigenous Ghoongroo pig",
+    "one_liner": "Scientists at ICAR-NRCP in Guwahati have successfully decoded the whole-genome sequence of the indigenous Ghoongroo pig breed.",
+    "summary": "Scientists at the ICAR-National Research Centre on Pig in Guwahati, Assam, have decoded the whole-genome sequence of India's first registered pig breed, the Ghoongroo pig. The data has been deposited in the NCBI repository under BioProject ID PRJNA1522140. This scientific breakthrough aims to support the conservation, precision breeding, and genetic improvement of indigenous pig genetic resources to enhance productivity, disease resistance, and climate resilience.",
+    "points": [
+     "The whole-genome sequence of the Ghoongroo pig breed was decoded by ICAR-NRCP in Guwahati, Assam.",
+     "Ghoongroo is recognized as India's first registered pig breed, originally found in West Bengal and also present in Assam.",
+     "The sequencing generated over 527.8 million spot pairs and was deposited in the NCBI repository under BioProject ID PRJNA1522140.",
+     "The initiative was led by Dr. Pranab Jyoti Das, Principal Scientist at ICAR-NRCP."
+    ],
+    "static_gk": "The Indian Council of Agricultural Research (ICAR) is headquartered in New Delhi.",
+    "mcqs": [
+     {
+      "question": "Which institution decoded the whole-genome sequence of the Ghoongroo pig breed?",
+      "options": [
+       "ICAR-National Research Centre on Pig",
+       "Indian Veterinary Research Institute",
+       "National Dairy Research Institute",
+       "CSIR-Centre for Cellular and Molecular Biology"
+      ],
+      "explanation": "Scientists at the ICAR-National Research Centre on Pig (ICAR-NRCP) in Guwahati decoded the Ghoongroo pig genome."
+     },
+     {
+      "question": "What is the BioProject ID for the Ghoongroo pig whole-genome sequence deposited in NCBI?",
+      "options": [
+       "PRJNA1522140",
+       "PRJNA1122334",
+       "PRJNA988765",
+       "PRJNA4433221"
+      ],
+      "explanation": "The sequence data was submitted to NCBI under BioProject ID PRJNA1522140."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইসিএআর-এনআরসিপি (ICAR-NRCP) দেশীয় ঘুঙরু শূকরের সম্পূর্ণ জিনোম সিকোয়েন্স পাঠোদ্ধার করল",
+    "one_liner": "গুয়াহাটির আইসিএআর-এনআরসিপি (ICAR-NRCP)-এর বিজ্ঞানীরা সফলভাবে দেশীয় ঘুঙরু শূকরের জাতের সম্পূর্ণ জিনোম সিকোয়েন্স পাঠোদ্ধার করেছেন।",
+    "summary": "আসামের গুয়াহাটিতে অবস্থিত আইসিএআর-জাতীয় শূকর গবেষণা কেন্দ্র (ICAR-National Research Centre on Pig)-এর বিজ্ঞানীরা ভারতের প্রথম নিবন্ধিত শূকরের জাত ঘুঙরু শূকরের সম্পূর্ণ জিনোম সিকোয়েন্স পাঠোদ্ধার করেছেন। এই তথ্য বায়োপ্ৰজেক্ট আইডি পিআরজেএনএ১৫২২১৪০ (BioProject ID PRJNA1522140)-এর অধীনে এনসিবিআই (NCBI) সংগ্রহশালায় জমা করা হয়েছে। এই বৈজ্ঞানিক সাফল্য উৎপাদনশীলতা, রোগ প্রতিরোধ ক্ষমতা এবং জলবায়ু সহনশীলতা বৃদ্ধির জন্য দেশীয় শূকরের জিনগত সম্পদের সংরক্ষণ, নিখুঁত প্রজনন এবং জিনগত উন্নতিতে সহায়তা করার উদ্দেশ্যে তৈরি করা হয়েছে।",
+    "points": [
+     "আসামের গুয়াহাটিতে আইসিএআর-এনআরসিপি (ICAR-NRCP) দ্বারা ঘুঙরু শূকরের জাতের সম্পূর্ণ জিনোম সিকোয়েন্স পাঠোদ্ধার করা হয়েছিল।",
+     "ঘুঙরু ভারতের প্রথম নিবন্ধিত শূকরের জাত হিসাবে স্বীকৃত, যা মূলত পশ্চিমবঙ্গে পাওয়া যায় এবং আসামেও উপস্থিত রয়েছে।",
+     "এই সিকোয়েন্সিংয়ের মাধ্যমে ৫২৭.৮ মিলিয়নেরও বেশি স্পট জোড়া তৈরি হয়েছে এবং বায়োপ্ৰজেক্ট আইডি পিআরজেএনএ১৫২২১৪০ (BioProject ID PRJNA1522140)-এর অধীনে এনসিবিআই (NCBI) সংগ্রহশালায় জমা করা হয়েছে।",
+     "এই উদ্যোগের নেতৃত্ব দিয়েছিলেন আইসিএআর-এনআরসিপি (ICAR-NRCP)-এর প্রধান বিজ্ঞানী ড. প্রণব জ্যোতি দাস।"
+    ],
+    "static_gk": "ভারতীয় কৃষি গবেষণা পরিষদ (Indian Council of Agricultural Research বা ICAR)-এর সদর দফতর নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন প্রতিষ্ঠান ঘুঙরু শূকরের জাতের সম্পূর্ণ জিনোম সিকোয়েন্স পাঠোদ্ধার করেছে?",
+      "options": [
+       "আইসিএআর-জাতীয় শূকর গবেষণা কেন্দ্র (ICAR-National Research Centre on Pig)",
+       "ভারতীয় ভেটেরিনারি গবেষণা ইনস্টিটিউট (Indian Veterinary Research Institute)",
+       "জাতীয় ডেথ গবেষণা ইনস্টিটিউট (National Dairy Research Institute)",
+       "সিএসআইআর-কোষীয় এবং আণবিক জীববিজ্ঞান কেন্দ্র (CSIR-Centre for Cellular and Molecular Biology)"
+      ],
+      "explanation": "গুয়াহাটির আইসিএআর-জাতীয় শূকর গবেষণা কেন্দ্র (ICAR-National Research Centre on Pig বা ICAR-NRCP)-এর বিজ্ঞানীরা ঘুঙরু শূকরের জিনোম পাঠোদ্ধার করেছেন।"
+     },
+     {
+      "question": "এনসিবিআই (NCBI)-তে জমা দেওয়া ঘুঙরু শূকরের সম্পূর্ণ জিনোম সিকোয়েন্সের বায়োপ্ৰজেক্ট আইডি (BioProject ID) কী?",
+      "options": [
+       "PRJNA1522140",
+       "PRJNA1122334",
+       "PRJNA988765",
+       "PRJNA4433221"
+      ],
+      "explanation": "বায়োপ্ৰজেক্ট আইডি পিআরজেএনএ১৫২২১৪০ (BioProject ID PRJNA1522140)-এর অধীনে সিকোয়েন্স ডেটা এনসিবিআই (NCBI)-তে জমা দেওয়া হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "ICAR-NRCP ने स्वदेशी घूंगरू सुअर के संपूर्ण-जीनोम अनुक्रम को डिकोड किया",
+    "one_liner": "गुवाहाटी में ICAR-NRCP के वैज्ञानिकों ने स्वदेशी घूंगरू सुअर नस्ल के संपूर्ण-जीनोम अनुक्रम को सफलतापूर्वक डिकोड कर लिया है।",
+    "summary": "गुवाहाटी, असम में ICAR-राष्ट्रीय सुअर अनुसंधान केंद्र (ICAR-National Research Centre on Pig - ICAR-NRCP) के वैज्ञानिकों ने भारत की पहली पंजीकृत सुअर नस्ल, घूंगरू सुअर के संपूर्ण-जीनोम अनुक्रम को डिकोड किया है। डेटा को बायोप्रोजेक्ट आईडी (BioProject ID) PRJNA1522140 के तहत NCBI रिपॉजिटरी में जमा किया गया है। इस वैज्ञानिक सफलता का उद्देश्य उत्पादकता, रोग प्रतिरोधक क्षमता और जलवायु लचीलेपन को बढ़ाने के लिए स्वदेशी सुअर आनुवंशिक संसाधनों के संरक्षण, सटीक प्रजनन और आनुवंशिक सुधार का समर्थन करना है।",
+    "points": [
+     "घूंगरू सुअर नस्ल का संपूर्ण-जीनोम अनुक्रम गुवाहाटी, असम में ICAR-NRCP द्वारा डिकोड किया गया था।",
+     "घूंगरू को भारत की पहली पंजीकृत सुअर नस्ल के रूप में मान्यता प्राप्त है, जो मूल रूप से पश्चिम बंगाल में पाई जाती है और असम में भी मौजूद है।",
+     "अनुक्रमण ने 527.8 मिलियन से अधिक स्पॉट जोड़े उत्पन्न किए और इसे बायोप्रोजेक्ट आईडी PRJNA1522140 के तहत NCBI रिपॉजिटरी में जमा किया गया।",
+     "इस पहल का नेतृत्व ICAR-NRCP के प्रधान वैज्ञानिक डॉ. प्रणब ज्योति दास ने किया।"
+    ],
+    "static_gk": "भारतीय कृषि अनुसंधान परिषद (Indian Council of Agricultural Research - ICAR) का मुख्यालय नई दिल्ली में है।",
+    "mcqs": [
+     {
+      "question": "किस संस्थान ने घूंगरू सुअर नस्ल के संपूर्ण-जीनोम अनुक्रम को डिकोड किया?",
+      "options": [
+       "ICAR-राष्ट्रीय सुअर अनुसंधान केंद्र (ICAR-National Research Centre on Pig)",
+       "भारतीय पशुचिकित्सा अनुसंधान संस्थान",
+       "राष्ट्रीय डेयरी अनुसंधान संस्थान",
+       "CSIR-कोशिकीय और आणविक जीवविज्ञान केंद्र"
+      ],
+      "explanation": "गुवाहाटी में ICAR-राष्ट्रीय सुअर अनुसंधान केंद्र (ICAR-NRCP) के वैज्ञानिकों ने घूंगरू सुअर के जीनोम को डिकोड किया।"
+     },
+     {
+      "question": "NCBI में जमा किए गए घूंगरू सुअर के संपूर्ण-जीनोम अनुक्रम के लिए बायोप्रोजेक्ट आईडी क्या है?",
+      "options": [
+       "PRJNA1522140",
+       "PRJNA1122334",
+       "PRJNA988765",
+       "PRJNA4433221"
+      ],
+      "explanation": "अनुक्रम डेटा बायोप्रोजेक्ट आईडी PRJNA1522140 के तहत NCBI को प्रस्तुत किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "ICAR-NRCP ने स्वदेशी घुंगरू डुकराच्या संपूर्ण जीनोम अनुक्रमेचे डिकोडिंग केले",
+    "one_liner": "गुवाहाटी येथील ICAR-NRCP मधील शास्त्रज्ञांनी स्वदेशी घुंगरू डुकराच्या जातीच्या संपूर्ण जीनोम अनुक्रमाचे यशस्वीपणे डिकोडिंग केले आहे.",
+    "summary": "आसाममधील गुवाहाटी येथील ICAR-National Research Centre on Pig (ICAR-NRCP) मधील शास्त्रज्ञांनी भारताच्या पहिल्या नोंदणीकृत डुकराच्या जातीच्या, घुंगरू डुकराच्या संपूर्ण जीनोम अनुक्रमाचे डिकोडिंग केले आहे. हा डेटा BioProject ID PRJNA1522140 अंतर्गत NCBI रिपॉझिटरीत जमा करण्यात आला आहे. या वैज्ञानिक यशोगाथेचा उद्देश उत्पादकता, रोग प्रतिकारशक्ती आणि हवामान टिकवून ठेवण्याची क्षमता वाढवण्यासाठी स्वदेशी डुकराच्या जनुकीय संसाधनांचे संवर्धन, अचूक प्रजनन आणि अनुवांशिक सुधारणांना समर्थन देणे हा आहे.",
+    "points": [
+     "घुंगरू डुकराच्या जातीचा संपूर्ण जीनोम अनुक्रम गुवाहाटी, आसाम येथील ICAR-NRCP द्वारे डिकोड केला गेला.",
+     "घुंगरू ही भारताची पहिली नोंदणीकृत डुकराची जात म्हणून ओळखली जाते, जी मूळची पश्चिम बंगालमध्ये आढळते आणि आसाममध्येही अस्तित्वात आहे.",
+     "अनुक्रमेने ५२७.८ दशलक्षांपेक्षा जास्त स्पॉट जोड्या तयार केल्या आणि BioProject ID PRJNA1522140 अंतर्गत NCBI रिपॉझिटरीत जमा केले गेले.",
+     "या उपक्रमाचे नेतृत्व ICAR-NRCP चे मुख्य वैज्ञानिक डॉ. प्रणव ज्योती दास यांनी केले."
+    ],
+    "static_gk": "भारतीय कृषी संशोधन परिषद (ICAR) चे मुख्यालय नवी दिल्ली येथे आहे.",
+    "mcqs": [
+     {
+      "question": "कोणत्या संस्थेने घुंगरू डुकराच्या जातीच्या संपूर्ण जीनोम अनुक्रमाचे डिकोडिंग केले?",
+      "options": [
+       "ICAR-National Research Centre on Pig",
+       "भारतीय पशुवैद्यकीय संशोधन संस्था",
+       "राष्ट्रीय दुग्ध संशोधन संस्था",
+       "CSIR-सेंटर फॉर सेल्युलर अँड मॉलिक्युलर बायोलॉजी"
+      ],
+      "explanation": "गुवाहाटी येथील ICAR-National Research Centre on Pig (ICAR-NRCP) मधील शास्त्रज्ञांनी घुंगरू डुकराच्या जीनोमचे डिकोडिंग केले."
+     },
+     {
+      "question": "NCBI मध्ये जमा केलेल्या घुंगरू डुकराच्या संपूर्ण जीनोम अनुक्रमासाठी BioProject ID काय आहे?",
+      "options": [
+       "PRJNA1522140",
+       "PRJNA1122334",
+       "PRJNA988765",
+       "PRJNA4433221"
+      ],
+      "explanation": "अनुक्रम डेटा BioProject ID PRJNA1522140 अंतर्गत NCBI कडे सादर करण्यात आला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Council of Agricultural Research",
+    "short": "ICAR",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "ICAR-National Research Centre on Pig",
+    "short": "ICAR-NRCP",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Center for Biotechnology Information",
+    "short": "NCBI",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "Assam",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of National Center for Biotechnology Information: Bethesda"
+   },
+   {
+    "en": "National Center for Biotechnology Information was established in 1988"
+   },
+   {
+    "en": "Capital of Assam: Dispur",
+    "bn": "আসাম-এর রাজধানী: দিসপুর",
+    "hi": "असम की राजधानी: दिसपुर",
+    "mr": "आसाम ची राजधानी: दिसपूर"
+   }
+  ]
+ },
+ {
   "id": "3f16b0ed3809",
   "date": "2026-12-17",
   "time": "2026-12-18T03:14+05:30",
