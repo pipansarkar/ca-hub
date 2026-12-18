@@ -1,5 +1,188 @@
 [
  {
+  "id": "c39f261bcbd8",
+  "date": "2026-12-18",
+  "time": "2026-12-19T02:20+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351746",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Union Minister Shri Ashwini Vaishnaw launches Pillar 1 under Semicon 2.0",
+    "one_liner": "Union Minister Ashwini Vaishnaw launched Pillar 1 (Design) guidelines under the second phase of the Semicon India Programme (Semicon 2.0).",
+    "summary": "Union Minister Shri Ashwini Vaishnaw launched Pillar 1 (Design) guidelines under the second phase of the Semicon India Programme (Semicon 2.0) for applications under Design Infrastructure Support. Semicon 2.0 has a fiscal outlay of ₹1,27,500 crore under the India Semiconductor Mission and focuses on six strategic pillars. Applications for Pillars 1, 2, 3, and 4 are now live on the official ISM website. Additionally, chips from 10 DLI-supported startups were launched during the event.",
+    "points": [
+     "Union Minister Shri Ashwini Vaishnaw launched Pillar 1 (Design) under Semicon 2.0 on 18 DEC 2026.",
+     "Semicon 2.0 has been approved by the Union Cabinet with a fiscal outlay of ₹1,27,500 crore.",
+     "Semicon 1.0 achieved 12 approved projects across six states with a total investment of Rs.1.64 lakh crore.",
+     "Chips from 10 DLI-supported startups under Semicon 1.0 were launched at the event."
+    ],
+    "static_gk": "The Ministry of Electronics and Information Technology (MeitY) is responsible for the formulation of policy on information technology, electronics, and internet in India.",
+    "mcqs": [
+     {
+      "question": "What is the total fiscal outlay approved by the Union Cabinet for Semicon 2.0?",
+      "options": [
+       "Rs.1.64 lakh crore",
+       "₹1,27,500 crore",
+       "₹50,000 crore",
+       "Rs.2,00,000 crore"
+      ],
+      "explanation": "The Union Cabinet has approved Semicon 2.0 with a fiscal outlay of ₹1,27,500 crore under the ISM."
+     },
+     {
+      "question": "Pillar 1 launched under the second phase of the Semicon India Programme (Semicon 2.0) corresponds to which domain?",
+      "options": [
+       "Fabs",
+       "Research & Development",
+       "Design",
+       "Talent Development"
+      ],
+      "explanation": "Pillar 1 under Semicon 2.0 is focused on Design, launched under Design Infrastructure Support (DIS)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কেন্দ্রীয় মন্ত্রী শ্রী অশ্বিনী বৈষ্ণব সেমিকন ২.০ (Semicon 2.0)-এর অধীনে স্তম্ভ ১ (Pillar 1) চালু করেছেন",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী অশ্বিনী বৈষ্ণব সেমিকন ইন্ডিয়া প্রোগ্রামের (Semicon India Programme) দ্বিতীয় ধাপের (সেমিকন ২.০) অধীনে স্তম্ভ ১ (ডিজাইন) নির্দেশিকা চালু করেছেন।",
+    "summary": "কেন্দ্রীয় মন্ত্রী শ্রী অশ্বিনী বৈষ্ণব ডিজাইন ইনফ্রাস্ট্রাকচার সাপোর্ট (Design Infrastructure Support)-এর আবেদনগুলির জন্য সেমিকন ইন্ডিয়া প্রোগ্রামের (Semicon India Programme) দ্বিতীয় ধাপের (Semicon 2.0) অধীনে স্তম্ভ ১ (Design) নির্দেশিকা চালু করেছেন। Semicon 2.0-এর ইন্ডিয়া সেমিকন্ডাক্টর মিশন (India Semiconductor Mission)-এর অধীনে ১,২৭,৫০০ কোটি টাকার আর্থিক ব্যয় বরাদ্দ রয়েছে এবং এটি ছয়টি কৌশলগত স্তম্ভের উপর ফোকাস করে। স্তম্ভ ১, ২, ৩ এবং ৪-এর আবেদনগুলি এখন অফিসিয়াল ISM ওয়েবসাইটে লাইভ রয়েছে। এছাড়াও, অনুষ্ঠানের সময় ১০টি DLI-সমর্থিত স্টার্টআপের চিপ চালু করা হয়েছিল।",
+    "points": [
+     "কেন্দ্রীয় মন্ত্রী শ্রী অশ্বিনী বৈষ্ণব ১৮ ডিসেম্বর ২০২৬ সালে Semicon 2.0-এর অধীনে স্তম্ভ ১ (Design) চালু করেছেন।",
+     "Semicon 2.0 কেন্দ্রীয় মন্ত্রিসভা দ্বারা ১,২৭,৫০০ কোটি টাকার আর্থিক ব্যয় বরাদ্দের সাথে অনুমোদিত হয়েছে।",
+     "Semicon 1.0 ১.৬৪ লক্ষ কোটি টাকার মোট বিনিয়োগ সহ ছয়টি রাজ্যে ১২টি অনুমোদিত প্রকল্প অর্জন করেছে।",
+     "অনুষ্ঠানে Semicon 1.0-এর অধীনে ১০টি DLI-সমর্থিত স্টার্টআপের চিপ চালু করা হয়েছিল।"
+    ],
+    "static_gk": "ইলেকট্রনিক্স এবং ইনফরমেশন টেকনোলজি মন্ত্রক (MeitY) ভারতে তথ্য প্রযুক্তি, ইলেকট্রনিক্স এবং ইন্টারনেট সম্পর্কিত নীতি প্রণয়নের জন্য দায়ী।",
+    "mcqs": [
+     {
+      "question": "Semicon 2.0-এর জন্য কেন্দ্রীয় মন্ত্রিসভা কর্তৃক অনুমোদিত মোট আর্থিক ব্যয় কত?",
+      "options": [
+       "১.৬৪ লক্ষ কোটি টাকা",
+       "১,২৭,৫০০ কোটি টাকা",
+       "৫০,০০০ কোটি টাকা",
+       "২,০০,০০০ কোটি টাকা"
+      ],
+      "explanation": "কেন্দ্রীয় মন্ত্রিসভা ISM-এর অধীনে ১,২৭,৫০০ কোটি টাকার আর্থিক ব্যয় বরাদ্দ সহ Semicon 2.0 অনুমোদন করেছে।"
+     },
+     {
+      "question": "সেমিকন ইন্ডিয়া প্রোগ্রাম (Semicon 2.0)-এর দ্বিতীয় ধাপের অধীনে চালু করা স্তম্ভ ১ কোন ক্ষেত্রের সাথে সম্পর্কিত?",
+      "options": [
+       "ফ্যাবস (Fabs)",
+       "গবেষণা ও উন্নয়ন (Research & Development)",
+       "ডিজাইন (Design)",
+       "প্রতিভা বিকাশ (Talent Development)"
+      ],
+      "explanation": "Semicon 2.0-এর অধীনে স্তম্ভ ১ ডিজাইন ইনফ্রাস্ট্রাকচার সাপোর্ট (DIS)-এর অধীনে চালু করা ডিজাইনের উপর ফোকাস করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंदृय मंती शी अश्विनी वैषणव ने सेमिकॉन 2.0 (सेमिकॉन इंडिया डायरेक्ट्री 2.0) के अंतर्गत स्तम्भ 1 (डिज़ाइन) लॉन्च किया",
+    "one_liner": "केंदृय मंती अश्विनी वैषणव ने सेमिकॉन इंडिया कार्यक्रम (Semicon India Programme) के दूसरे चरण (सेमिकॉन 2.0) के अंतर्गठ स्तम्भ 1 (डिज़ाइन) की दिशा-निर्देश लॉन्च किए।",
+    "summary": "केंदृय मंती शी अश्विनी वैषणव ने डिज़ाइन इन्फ्रास्ट्रक्चर सपोर्ट के अंतर्गत आवेदनों के लिए सेमिकॉन इंडिया कार्यक्रम (Semicon India Programme) के दूसरे चरण (सेमिकॉन 2.0) के अंतर्गठ स्तम्य 1 (डिज़ाइन) की दिशा-निर्देश लॉन्च किए। सेमिकॉन 2.0 में इंडिया सेमिकणडक्टर मिशन (आई.एस.एम.) के अंतर्गठ १,२७,५०० करोड रुपये का वित्तीय बयान (खर्च) है और यह छह रणनीतिक स्तम्ठों पर केंद्रित है। स्तम्ठ 1, 2, 3 और 4 के आवेदन अब आधिकारिक ISM वेबसाइट पर लाइव हैं। इसे अतिरिक्त, अतिरिक्त आयोजन के दौरान 10 DLI-समर्थित स्टारट-अप के चिप लॉन्च किए गए।",
+    "points": [
+     "केंदृय मंती शी अश्विनी वैषणव ने 18 DEC 2026 को सेमिकॉन 2.0 के अंतर्गठ स्तम्ठ 1 (डिज़ाइन) लॉन्च किया।",
+     "सेमिकॉन 2.0 को केंद्रीय मान्त्रिमण्डल द्वारा १,२७,५०० करोड रुपये के वित्तीय बयान के साथ मंजूर किया गया है।",
+     "सेमिकॉन 1.0 ने कुल Rs.1.64 लाख करोड के निवेश के साथ छह राज्यों में 12 शुभ परियोजनाओं को प्राप्त किया।",
+     "सेमिकॉन 1.0 के अंतर्गठ 10 DLI-समर्थित स्टार्याप के चिप आयोजन पर लॉन्च किए गए।"
+    ],
+    "static_gk": "इलेक्ट्रॉनिकी और सुचना प्रौद्योगिकी मंत्रलय (MeitY) भारत में सूचना प्रौद्योगिकी, इलेक्ट्रहानिकी और इन्टरनेट पर नीति के निर्माण के लिए उत्तरदायी है।",
+    "mcqs": [
+     {
+      "question": "सेमिकॉन 2.0 के लिए केन्द्रीय मान्त्रिमण्डल द्वारा नीतिगत वित्तीय बयान (खर्च) कितना है?",
+      "options": [
+       "Rs.1.64 लाख करोड",
+       "१,२७,५०० करोड रुपये",
+       "५०,००० करोड रुपये",
+       "Rs.2,00,000 करोड"
+      ],
+      "explanation": "केन्द्रीय मान्त्रिमण्डल ने ISM के अंतर्गठ १,२७,५०० करोड रुपये के वित्तीय बयान के साथ सेमिकॉन 2.0 को मंजूरी दी है।"
+     },
+     {
+      "question": "सेमिकॉन इंडिया कार्यक्रय (Semicon India Programme) के दूसरे चरण (सेमिकॉन 2.0) के अंतर्गठ लॉन्च स्तम्य 1 किस क्षेत्र से सम्बन्धित है?",
+      "options": [
+       "फैब्स (Fabs)",
+       "अनुसंधान और विकास",
+       "डिज़ाइन",
+       "प्रतिभा विकास"
+      ],
+      "explanation": "सेमिकॉन 2.0 के अंतर्गठ स्तम्ठ 1 डिज़ाइन पर केंद्रित है, जो डिज़ाइन इन्फ्रास्ट्रक्चर सपोर्ट (DIS) के अन्तर्गठ शुरू किया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्रीय मंत्री श्री अश्विनी वैष्णव यांनी सेमीकॉन २.० (Semicon 2.0) अंतर्गत पिलर १ चे उद्घाटन केले",
+    "one_liner": "केंद्रीय मंत्री अश्विनी वैष्णव यांनी सेमीकॉन इंडिया कार्यक्रमाच्या (Semicon India Programme) दुसऱ्या टप्प्यांतर्गत (सेमीकॉन २.०) पिलर १ (डिझाईन) मार्गदर्शक तत्त्वे लाँच केली.",
+    "summary": "केंद्रीय मंत्री श्री अश्विनी वैष्णव यांनी डिझाईन इन्फ्रास्ट्रक्चर सपोर्ट (Design Infrastructure Support) अंतर्गत अर्जांसाठी सेमीकॉन इंडिया कार्यक्रमाच्या (Semicon India Programme) दुसऱ्या टप्प्यातील (सेमीकॉन २.०) पिलर १ (डिझाईन) मार्गदर्शक तत्त्वे लाँच केली. इंडिया सेमीकंडक्टर मिशन (India Semiconductor Mission) अंतर्गत सेमीकॉन २.० चा आर्थिक खर्च ₹१,२७,५०० कोटी आहे आणि हा कार्यक्रम सहा धोरणात्मक पिलर्सवर लक्ष केंद्रित करतो. पिलर १, २, ३ आणि ४ साठीचे अर्ज आता अधिकृत ISM वेबसाईटवर सुरू आहेत. याशिवाय, कार्यक्रमादरम्यान १० DLI-समर्थित स्टार्टअप्सचे चिप्स लाँच करण्यात आले.",
+    "points": [
+     "केंद्रीय मंत्री श्री अश्विनी वैष्णव यांनी १८ डिसेंबर २०२६ रोजी सेमीकॉन २.० (Semicon 2.0) अंतर्गत पिलर १ (डिझाईन) लाँच केले.",
+     "सेमीकॉन २.० ला केंद्रीय मंत्रिमंडळाने ₹१,२७,५०० कोटींच्या आर्थिक खर्चासह मंजुरी दिली आहे.",
+     "सेमीकॉन १.० (Semicon 1.0) अंतर्गत सहा राज्यांमध्ये एकूण १.६४ लाख कोटी रुपयांच्या गुंतवणुकीसह १२ मंजूर प्रकल्प साध्य झाले.",
+     "सेमीकॉन १.० (Semicon 1.0) मधील १० DLI-समर्थित स्टार्टअप्सचे चिप्स या कार्यक्रमात लाँच करण्यात आले."
+    ],
+    "static_gk": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालयाकडे (Ministry of Electronics and Information Technology - MeitY) भारतातील माहिती तंत्रज्ञान, इलेक्ट्रॉनिक्स आणि इंटरनेटवरील धोरण तयार करण्याची जबाबदारी आहे.",
+    "mcqs": [
+     {
+      "question": "सेमीकॉन २.० (Semicon 2.0) साठी केंद्रीय मंत्रिमंडळाने मंजूर केलेला एकूण आर्थिक खर्च किती आहे?",
+      "options": [
+       "रु. १.६४ लाख कोटी",
+       "₹१,२७,५०० कोटी",
+       "₹५०,००० कोटी",
+       "रु. २,००,००० कोटी"
+      ],
+      "explanation": "केंद्रीय मंत्रिमंडळाने ISM अंतर्गत सेमीकॉन २.० साठी ₹१,२७,५०० कोटींच्या आर्थिक खर्चास मंजुरी दिली आहे."
+     },
+     {
+      "question": "सेमीकॉन इंडिया कार्यक्रमाच्या (Semicon India Programme) दुसऱ्या टप्प्यांतर्गत (सेमीकॉन २.०) लाँच केलेला पिलर १ कोणत्या क्षेत्राशी संबंधित आहे?",
+      "options": [
+       "फॅब्स (Fabs)",
+       "संशोधन आणि विकास (Research & Development)",
+       "डिझाईन (Design)",
+       "कौशल्य विकास (Talent Development)"
+      ],
+      "explanation": "सेमीकॉन २.० मधील पिलर १ हा डिझाईन इन्फ्रास्ट्रक्चर सपोर्ट (DIS) अंतर्गत लाँच केलेल्या डिझाईनवर केंद्रित आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "India Semiconductor Mission",
+    "short": "ISM",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 10,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   }
+  ]
+ },
+ {
   "id": "b050b3adb332",
   "date": "2026-12-18",
   "time": "2026-12-18T22:56+05:30",

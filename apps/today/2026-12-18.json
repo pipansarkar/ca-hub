@@ -2,6 +2,84 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "c39f261bcbd8",
+   "date": "2026-12-18",
+   "time": "2026-12-19T02:20+05:30",
+   "category": "science",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351746",
+   "text": {
+    "title": "Union Minister Shri Ashwini Vaishnaw launches Pillar 1 under Semicon 2.0",
+    "one_liner": "Union Minister Ashwini Vaishnaw launched Pillar 1 (Design) guidelines under the second phase of the Semicon India Programme (Semicon 2.0).",
+    "summary": "Union Minister Shri Ashwini Vaishnaw launched Pillar 1 (Design) guidelines under the second phase of the Semicon India Programme (Semicon 2.0) for applications under Design Infrastructure Support. Semicon 2.0 has a fiscal outlay of ₹1,27,500 crore under the India Semiconductor Mission and focuses on six strategic pillars. Applications for Pillars 1, 2, 3, and 4 are now live on the official ISM website. Additionally, chips from 10 DLI-supported startups were launched during the event.",
+    "key_points": [
+     "Union Minister Shri Ashwini Vaishnaw launched Pillar 1 (Design) under Semicon 2.0 on 18 DEC 2026.",
+     "Semicon 2.0 has been approved by the Union Cabinet with a fiscal outlay of ₹1,27,500 crore.",
+     "Semicon 1.0 achieved 12 approved projects across six states with a total investment of Rs.1.64 lakh crore.",
+     "Chips from 10 DLI-supported startups under Semicon 1.0 were launched at the event."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the total fiscal outlay approved by the Union Cabinet for Semicon 2.0?",
+     "options": [
+      "Rs.1.64 lakh crore",
+      "₹1,27,500 crore",
+      "₹50,000 crore",
+      "Rs.2,00,000 crore"
+     ],
+     "answer": 1,
+     "explanation": "The Union Cabinet has approved Semicon 2.0 with a fiscal outlay of ₹1,27,500 crore under the ISM."
+    },
+    {
+     "question": "Pillar 1 launched under the second phase of the Semicon India Programme (Semicon 2.0) corresponds to which domain?",
+     "options": [
+      "Fabs",
+      "Research & Development",
+      "Design",
+      "Talent Development"
+     ],
+     "answer": 2,
+     "explanation": "Pillar 1 under Semicon 2.0 is focused on Design, launched under Design Infrastructure Support (DIS)."
+    }
+   ],
+   "mcq": {
+    "question": "What is the total fiscal outlay approved by the Union Cabinet for Semicon 2.0?",
+    "options": [
+     "Rs.1.64 lakh crore",
+     "₹1,27,500 crore",
+     "₹50,000 crore",
+     "Rs.2,00,000 crore"
+    ],
+    "answer": 1,
+    "explanation": "The Union Cabinet has approved Semicon 2.0 with a fiscal outlay of ₹1,27,500 crore under the ISM."
+   },
+   "gk": [
+    "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "Ministry of Electronics and Information Technology was established in 2016"
+   ],
+   "importance": 10,
+   "en": {
+    "title": "Union Minister Shri Ashwini Vaishnaw launches Pillar 1 under Semicon 2.0",
+    "one_liner": "Union Minister Ashwini Vaishnaw launched Pillar 1 (Design) guidelines under the second phase of the Semicon India Programme (Semicon 2.0).",
+    "summary": "Union Minister Shri Ashwini Vaishnaw launched Pillar 1 (Design) guidelines under the second phase of the Semicon India Programme (Semicon 2.0) for applications under Design Infrastructure Support. Semicon 2.0 has a fiscal outlay of ₹1,27,500 crore under the India Semiconductor Mission and focuses on six strategic pillars. Applications for Pillars 1, 2, 3, and 4 are now live on the official ISM website. Additionally, chips from 10 DLI-supported startups were launched during the event.",
+    "key_points": [
+     "Union Minister Shri Ashwini Vaishnaw launched Pillar 1 (Design) under Semicon 2.0 on 18 DEC 2026.",
+     "Semicon 2.0 has been approved by the Union Cabinet with a fiscal outlay of ₹1,27,500 crore.",
+     "Semicon 1.0 achieved 12 approved projects across six states with a total investment of Rs.1.64 lakh crore.",
+     "Chips from 10 DLI-supported startups under Semicon 1.0 were launched at the event."
+    ]
+   }
+  },
+  {
    "id": "b050b3adb332",
    "date": "2026-12-18",
    "time": "2026-12-18T22:56+05:30",
