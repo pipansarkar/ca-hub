@@ -4864,5 +4864,50 @@
 "organisation:True:registrar general and census commissioner of india": {
 "at": "2026-12-18",
 "facts": []
+},
+"organisation:True:central council for research in siddha": {
+"at": "2026-12-18",
+"facts": []
+},
+"organisation:True:national institute of siddha": {
+"at": "2026-12-18",
+"facts": []
+},
+"organisation:True:government of tamil nadu": {
+"at": "2026-12-18",
+"facts": [
+{
+"en": "Headquarters of Government of Tamil Nadu: Chennai",
+"bn": "তামিলনাড়ু সরকার-এর সদর দপ্তর: চেন্নাই",
+"hi": "तमिल नाडु सरकार का मुख्यालय: चेन्नई",
+"mr": "तामिळनाडू शासन चे मुख्यालय: चेन्नई"
+},
+{
+"en": "Government of Tamil Nadu was established in 1969",
+"bn": "তামিলনাড়ু সরকার প্রতিষ্ঠিত হয় 1969 সালে",
+"hi": "तमिल नाडु सरकार की स्थापना: 1969",
+"mr": "तामिळनाडू शासन ची स्थापना: 1969"
+}
+]
+},
+"place:True:ranchi": {
+"at": "2026-12-18",
+"facts": []
+},
+"organisation:True:directorate general of gst intelligence": {
+"at": "2026-12-18",
+"facts": []
+},
+"organisation:False:japan international cooperation agency": {
+"at": "2026-12-18",
+"facts": [
+{
+"en": "Headquarters of Japan International Cooperation Agency: Nibanchō"
+},
+{
+"en": "Japan International Cooperation Agency was established in 1974",
+"bn": "জাপান আন্তর্জাতিক সহযোগিতা সংস্থা প্রতিষ্ঠিত হয় 1974 সালে"
+}
+]
 }
 }

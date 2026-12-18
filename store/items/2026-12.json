@@ -1,5 +1,1540 @@
 [
  {
+  "id": "b050b3adb332",
+  "date": "2026-12-18",
+  "time": "2026-12-18T22:56+05:30",
+  "region": "national",
+  "category": "important_days",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351584",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Ministry of Ayush Declares 21st December as Annual Siddha Day",
+    "one_liner": "The Ministry of Ayush has formally notified 21st December as Siddha Day to promote the ancient Siddha system of medicine.",
+    "summary": "The Ministry of Ayush has notified 21st December as Siddha Day to be observed annually nationwide. The 10th Siddha Day national celebrations will take place in Chennai on 21st December 2026 under the theme ‘Siddha for One Health’. Organised by the Central Council for Research in Siddha, National Institute of Siddha, and Tamil Nadu government, the event highlights traditional practices like Kaya Karpam, Unave Marunthu, and Envagai Thervu (eight-fold diagnosis).",
+    "points": [
+     "Ministry of Ayush notified 21st December as annual Siddha Day in the Gazette of India.",
+     "10th Siddha Day national celebrations organised in Chennai on 21st December 2026.",
+     "Theme for the 2026 national celebrations is ‘Siddha for One Health’.",
+     "Sage Agastya is traditionally revered as the foremost among 18 Siddhars and father of Siddha medicine."
+    ],
+    "static_gk": "Sage Agastya is traditionally revered as the father of Siddha medicine.",
+    "mcqs": [
+     {
+      "question": "Which date has been formally notified by the Ministry of Ayush to be observed annually as Siddha Day?",
+      "options": [
+       "15th November",
+       "21st December",
+       "2nd October",
+       "10th January"
+      ],
+      "explanation": "The Ministry of Ayush issued a Gazette notification declaring 21st December as Siddha Day to be observed annually across India."
+     },
+     {
+      "question": "What is the theme for the 10th Siddha Day celebrations held in Chennai?",
+      "options": [
+       "Siddha for Global Health",
+       "Siddha for One Health",
+       "Holistic Wellness through Siddha",
+       "Traditional Medicine for All"
+      ],
+      "explanation": "The official theme for the 10th Siddha Day national celebrations in Chennai is ‘Siddha for One Health’."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আয়ুষ মন্ত্রক ২১শে ডিসেম্বরকে বার্ষিক সিদ্ধা দিবস হিসেবে ঘোষণা করেছে",
+    "one_liner": "আয়ুষ মন্ত্রক প্রাচীন সিদ্ধা চিকিৎসা পদ্ধতিকে প্রচারের জন্য ২১শে ডিসেম্বরকে আনুষ্ঠানিকভাবে সিদ্ধা দিবস হিসেবে ঘোষণা করেছে।",
+    "summary": "আয়ুষ মন্ত্রক ২১শে ডিসেম্বরকে প্রতি বছর দেশজুড়ে পালন করার জন্য সিদ্ধা দিবস হিসেবে বিজ্ঞপ্তি জারি করেছে। দশম সিদ্ধা দিবস জাতীয় উদযাপন ২১শে ডিসেম্বর ২০২৬ তারিখে চেন্নাইতে ‘সিদ্ধা ফর ওয়ান হেলথ’ (Siddha for One Health) থিমের অধীনে অনুষ্ঠিত হবে। সেন্ট্রাল কাউন্সিল ফর রিসার্চ ইন সিদ্ধা, ন্যাশনাল ইনস্টিটিউট অফ সিদ্ধা এবং তামিলনাড়ু সরকার দ্বারা আয়োজিত এই অনুষ্ঠানটি কায়া করপম, উনাভে মারুন্ধু এবং এনভাগাই থেরভু (আট প্রকার রোগ নির্ণয়)-এর মতো ঐতিহ্যবাহী অনুশীলনগুলিকে তুলে ধরে।",
+    "points": [
+     "আয়ুষ মন্ত্রক ভারতের গেজেটে ২১শে ডিসেম্বরকে বার্ষিক সিদ্ধা দিবস হিসেবে বিজ্ঞপ্তি দিয়েছে।",
+     "দশম সিদ্ধা দিবস জাতীয় উদযাপন ২১শে ডিসেম্বর ২০২৬ তারিখে চেন্নাইতে আয়োজিত হয়েছে।",
+     "২০২৬ সালের জাতীয় উদযাপনের থিম হলো ‘সিদ্ধা ফর ওয়ান হেলথ’ (Siddha for One Health)।",
+     "ঋষি অগস্ত্যকে ঐতিহ্যগতভাবে ১৮ জন সিদ্ধার মধ্যে প্রধান এবং সিদ্ধা চিকিৎসার জনক হিসেবে গণ্য করা হয়।"
+    ],
+    "static_gk": "ঋষি অগস্ত্যকে ঐতিহ্যগতভাবে সিদ্ধা চিকিৎসার জনক হিসেবে গণ্য করা হয়।",
+    "mcqs": [
+     {
+      "question": "আয়ুষ মন্ত্রক কোন তারিখটিকে প্রতি বছর সিদ্ধা দিবস হিসেবে পালন করার জন্য আনুষ্ঠানিকভাবে বিজ্ঞপ্তি দিয়েছে?",
+      "options": [
+       "১৫ই নভেম্বর",
+       "২১শে ডিসেম্বর",
+       "২রা অক্টোবর",
+       "১০ই জানুয়ারি"
+      ],
+      "explanation": "আয়ুষ মন্ত্রক একটি গেজেট বিজ্ঞপ্তির মাধ্যমে ২১শে ডিসেম্বরকে প্রতি বছর ভারতজুড়ে সিদ্ধা দিবস হিসেবে পালন করার ঘোষণা দিয়েছে।"
+     },
+     {
+      "question": "চেন্নাইতে আয়োজিত দশম সিদ্ধা দিবস উদযাপনের থিম কী?",
+      "options": [
+       "সিদ্ধা ফর গ্লোবাল হেলথ",
+       "সিদ্ধা ফর ওয়ান হেলথ",
+       "হোলিস্টিক ওয়েলনেস থ্রু সিদ্ধা",
+       "ট্র্যাডিশনাল মেডিসিন ফর অল"
+      ],
+      "explanation": "চেন্নাইতে আয়োজিত দশম সিদ্ধা দিবস জাতীয় উদযাপনের আনুষ্ঠানিক থিম হলো ‘সিদ্ধা ফর ওয়ান হেলথ’ (Siddha for One Health)।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आयुष मंत्रालय ने 21 दिसंबर को वार्षिक सिद्ध दिवस घोषित किया",
+    "one_liner": "आयुष मंत्रालय (Ministry of Ayush) ने प्राचीन सिद्ध चिकित्सा प्रणाली को बढ़ावा देने के लिए 21 दिसंबर को आधिकारिक तौर पर सिद्ध दिवस के रूप में अधिसूचित किया है।",
+    "summary": "आयुष मंत्रालय ने 21 दिसंबर को देश भर में प्रतिवर्ष मनाए जाने वाले सिद्ध दिवस के रूप में अधिसूचित किया है। 10वां राष्ट्रीय सिद्ध दिवस समारोह 21 दिसंबर 2026 को चेन्नई में 'वन हेल्थ के लिए सिद्ध' (Siddha for One Health) विषय के तहत आयोजित किया जाएगा। केंद्रीय सिद्ध अनुसंधान परिषद (Central Council for Research in Siddha), राष्ट्रीय सिद्ध संस्थान (National Institute of Siddha) और तमिलनाडु सरकार द्वारा आयोजित यह कार्यक्रम काया कल्पम, उनावे मरुंथु और एनवगई थेर्वु (आठ गुना निदान) जैसी पारंपरिक प्रथाओं को उजागर करता है।",
+    "points": [
+     "आयुष मंत्रालय ने भारत के राजपत्र में 21 दिसंबर को वार्षिक सिद्ध दिवस के रूप में अधिसूचित किया।",
+     "10वें राष्ट्रीय सिद्ध दिवस समारोह का आयोजन 21 दिसंबर 2026 को चेन्नई में किया गया।",
+     "2026 के राष्ट्रीय समारोह की थीम 'वन हेल्थ के लिए सिद्ध' (Siddha for One Health) है।",
+     "महर्षि अगस्त्य को पारंपरिक रूप से 18 सिद्धों में सर्वोपरि और सिद्ध चिकित्सा का जनक माना जाता है।"
+    ],
+    "static_gk": "महर्षि अगस्त्य को पारंपरिक रूप से सिद्ध चिकित्सा का जनक माना जाता है।",
+    "mcqs": [
+     {
+      "question": "किस तिथि को आयुष मंत्रालय द्वारा प्रतिवर्ष सिद्ध दिवस के रूप में मनाए जाने के लिए आधिकारिक तौर पर अधिसूचित किया गया है?",
+      "options": [
+       "15 नवंबर",
+       "21 दिसंबर",
+       "2 अक्टूबर",
+       "10 जनवरी"
+      ],
+      "explanation": "आयुष मंत्रालय ने पूरे भारत में प्रतिवर्ष 21 दिसंबर को सिद्ध दिवस के रूप में मनाने के लिए एक राजपत्र अधिसूचना जारी की।"
+     },
+     {
+      "question": "चेन्नई में आयोजित 10वें सिद्ध दिवस समारोह की थीम क्या है?",
+      "options": [
+       "ग्लोबल हेल्थ के लिए सिद्ध",
+       "वन हेल्थ के लिए सिद्ध",
+       "सिद्ध के माध्यम से समग्र कल्याण",
+       "सभी के लिए पारंपरिक चिकित्सा"
+      ],
+      "explanation": "चेन्नई में 10वें राष्ट्रीय सिद्ध दिवस समारोह की आधिकारिक थीम 'वन हेल्थ के लिए सिद्ध' (Siddha for One Health) है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आयुष मंत्रालयाने २१ डिसेंबर हा वार्षिक सिद्ध दिन म्हणून घोषित केला",
+    "one_liner": "आयुष मंत्रालयाने सिद्ध वैद्यकशास्त्राच्या प्राचीन प्रणालीला प्रोत्साहन देण्यासाठी २१ डिसेंबर हा दिवस अधिकृतपणे सिद्ध दिन म्हणून घोषित केला आहे.",
+    "summary": "आयुष मंत्रालयाने २१ डिसेंबर हा दिवस दरवर्षी देशभरात सिद्ध दिन म्हणून साजरा करण्याची अधिसूचना जारी केली आहे. १० वा राष्ट्रीय सिद्ध दिन २१ डिसेंबर २०२६ रोजी चेन्नई येथे 'सिद्ध फॉर वन हेल्थ' (Siddha for One Health) या संकल्पनेवर आधारित साजरा केला जाईल. सेंट्रल कौन्सिल फॉर रिसर्च इन सिद्ध (CCRS), नॅशनल इन्स्टिट्यूट ऑफ सिद्ध (NIS) आणि तामिळनाडू सरकारद्वारे आयोजित हा कार्यक्रम काया कल्पम, उनावे मरुंधू आणि एनवगाई थेरवू (आठ-पट निदान) यांसारख्या पारंपारिक पद्धतींवर प्रकाश टाकतो.",
+    "points": [
+     "आयुष मंत्रालयाने २१ डिसेंबर हा वार्षिक सिद्ध दिन म्हणून भारत सरकारच्या राजपत्रात अधिसूचित केला.",
+     "१० वा राष्ट्रीय सिद्ध दिन २१ डिसेंबर २०२६ रोजी चेन्नई येथे आयोजित केला जाईल.",
+     "२०२६ च्या राष्ट्रीय उत्सवाची संकल्पना 'सिद्ध फॉर वन हेल्थ' अशी आहे.",
+     "ऋषी अगस्त्य यांना पारंपारिकपणे १८ सिद्धांमधील अग्रगण्य आणि सिद्ध वैद्यकशास्त्राचे जनक मानले जाते."
+    ],
+    "static_gk": "ऋषी अगस्त्य यांना पारंपारिकपणे सिद्ध वैद्यकशास्त्राचे जनक मानले जाते.",
+    "mcqs": [
+     {
+      "question": "आयुष मंत्रालयाने कोणत्या तारखेला दरवर्षी सिद्ध दिन म्हणून साजरा करण्याची अधिकृत अधिसूचना जारी केली आहे?",
+      "options": [
+       "१५ नोव्हेंबर",
+       "२१ डिसेंबर",
+       "२ ऑक्टोबर",
+       "१० जानेवारी"
+      ],
+      "explanation": "आयुष मंत्रालयाने २१ डिसेंबर हा दिवस दरवर्षी भारतात सिद्ध दिन म्हणून साजरा करण्याची राजपत्र अधिसूचना जारी केली आहे."
+     },
+     {
+      "question": "चेन्नई येथे आयोजित १० व्या सिद्ध दिन उत्सवाची संकल्पना काय आहे?",
+      "options": [
+       "सिद्ध फॉर ग्लोबल हेल्थ",
+       "सिद्ध फॉर वन हेल्थ",
+       "होलिस्टिक वेलनेस थ्रू सिद्ध",
+       "ट्रॅडिशनल मेडिसिन फॉर ऑल"
+      ],
+      "explanation": "चेन्नई येथे आयोजित १० व्या राष्ट्रीय सिद्ध दिन उत्सवाची अधिकृत संकल्पना 'सिद्ध फॉर वन हेल्थ' अशी आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Ayush",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Central Council for Research in Siddha",
+    "short": "CCRS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Institute of Siddha",
+    "short": "NIS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Government of Tamil Nadu",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Government of Tamil Nadu: Chennai",
+    "bn": "তামিলনাড়ু সরকার-এর সদর দপ্তর: চেন্নাই",
+    "hi": "तमिल नाडु सरकार का मुख्यालय: चेन्नई",
+    "mr": "तामिळनाडू शासन चे मुख्यालय: चेन्नई"
+   },
+   {
+    "en": "Government of Tamil Nadu was established in 1969",
+    "bn": "তামিলনাড়ু সরকার প্রতিষ্ঠিত হয় 1969 সালে",
+    "hi": "तमिल नाडु सरकार की स्थापना: 1969",
+    "mr": "तामिळनाडू शासन ची स्थापना: 1969"
+   }
+  ]
+ },
+ {
+  "id": "0d0108309c2b",
+  "date": "2026-12-18",
+  "time": "2026-12-18T22:56+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351620",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Centre Approves Pulses and Oilseeds MSP Procurement for UP, Chhattisgarh",
+    "one_liner": "Agriculture Minister Shivraj Singh Chouhan approved procurement of over 3 lakh metric tonnes of pulses and oilseeds at MSP for UP and Chhattisgarh.",
+    "summary": "Union Agriculture Minister Shivraj Singh Chouhan approved the procurement of over 3 lakh metric tonnes of pulses and oilseeds under the Price Support Scheme (PSS) for the Kharif 2026-27 season in Uttar Pradesh and Chhattisgarh. Uttar Pradesh will see procurement of 2.74 lakh metric tonnes of Urad. Chhattisgarh will procure 235 metric tonnes of Moong, 20,250 metric tonnes of Tur, and 7,450 metric tonnes of Groundnut at MSP.",
+    "points": [
+     "Over 3 lakh metric tonnes of pulses and oilseeds approved for procurement under Price Support Scheme (PSS).",
+     "Approved procurement of 2,74,000 metric tonnes of Urad at MSP in Uttar Pradesh.",
+     "Approved procurement of 235 MT Moong, 20,250 MT Tur, and 7,450 MT Groundnut in Chhattisgarh.",
+     "Initiative approved by Union Agriculture Minister Shivraj Singh Chouhan for Kharif 2026-27 season."
+    ],
+    "static_gk": "The Price Support Scheme (PSS) is implemented by central agencies like NAFED for procurement of pulses, oilseeds, and copra when market prices fall below MSP.",
+    "mcqs": [
+     {
+      "question": "Under the Price Support Scheme for Kharif 2026, how much Urad procurement was approved for Uttar Pradesh at MSP?",
+      "options": [
+       "1,50,000 metric tonnes",
+       "2,74,000 metric tonnes",
+       "3,10,000 metric tonnes",
+       "5,00,000 metric tonnes"
+      ],
+      "explanation": "The Union Government approved the procurement of 2,74,000 metric tonnes of Urad at MSP for Uttar Pradesh."
+     },
+     {
+      "question": "Which of the following crops were approved for procurement at MSP in Chhattisgarh for the Kharif 2026-27 season?",
+      "options": [
+       "Soyabean, Mustard, and Sesame",
+       "Moong, Tur, and Groundnut",
+       "Wheat, Barley, and Gram",
+       "Maize, Paddy, and Jowar"
+      ],
+      "explanation": "The Centre approved procurement of 235 MT Moong, 20,250 MT Tur, and 7,450 MT Groundnut in Chhattisgarh under PSS."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কেন্দ্র উত্তরপ্রদেশ ও ছত্তিশগড়ের জন্য ডাল ও তৈলবীজ এমএসপি (MSP) সংগ্রহ অনুমোদন করেছে",
+    "one_liner": "কৃষিমন্ত্রী শিবরাজ সিং চৌহান উত্তরপ্রদেশ ও ছত্তিশগড়ের জন্য ৩ লক্ষ মেট্রিক টনেরও বেশি ডাল ও তৈলবীজ এমএসপি (MSP)-তে সংগ্রহের অনুমোদন দিয়েছেন।",
+    "summary": "কেন্দ্রীয় কৃষিমন্ত্রী শিবরাজ সিং চৌহান উত্তরপ্রদেশ ও ছত্তিশগড়ে খরিফ ২০২৬-২৭ মরসুমের জন্য প্রাইস সাপোর্ট স্কিম (PSS)-এর অধীনে ৩ লক্ষ মেট্রিক টনেরও বেশি ডাল ও তৈলবীজ সংগ্রহের অনুমোদন দিয়েছেন। উত্তরপ্রদেশে ২.৭৪ লক্ষ মেট্রিক টন বিউলির ডাল (Urad) সংগ্রহ করা হবে। ছত্তিশগড় এমএসপি (MSP)-তে ২৩৫ মেট্রিক টন মুগ ডাল, ২০,২৫০ মেট্রিক টন তুর ডাল এবং ৭,৪৫০ মেট্রিক টন চিনাবাদাম সংগ্রহ করবে।",
+    "points": [
+     "প্রাইস সাপোর্ট স্কিম (PSS)-এর অধীনে ৩ লক্ষ মেট্রিক টনেরও বেশি ডাল ও তৈলবীজ সংগ্রহের অনুমোদন দেওয়া হয়েছে।",
+     "উত্তরপ্রদেশে এমএসপি (MSP)-তে ২,৭৪,০০০ মেট্রিক টন বিউলির ডাল সংগ্রহের অনুমোদন দেওয়া হয়েছে।",
+     "ছত্তিশগড়ে ২৩৫ মেট্রিক টন মুগ, ২০,২৫০ মেট্রিক টন তুর এবং ৭,৪৫০ মেট্রিক টন চিনাবাদাম সংগ্রহের অনুমোদন দেওয়া হয়েছে।",
+     "এই উদ্যোগটি কেন্দ্রীয় কৃষিমন্ত্রী শিবরাজ সিং চৌহান খরিফ ২০২৬-২৭ মরসুমের জন্য অনুমোদন করেছেন।"
+    ],
+    "static_gk": "প্রাইস সাপোর্ট স্কিম (PSS) কেন্দ্রীয় সংস্থা যেমন NAFED দ্বারা বাস্তবায়িত হয়, যখন ডাল, তৈলবীজ এবং কোপরা-র বাজার দর এমএসপি (MSP)-এর নিচে নেমে যায় তখন তা সংগ্রহের জন্য।",
+    "mcqs": [
+     {
+      "question": "খরিফ ২০২৬-এর প্রাইস সাপোর্ট স্কিমের অধীনে উত্তরপ্রদেশের জন্য এমএসপি (MSP)-তে কত পরিমাণ বিউলির ডাল সংগ্রহের অনুমোদন দেওয়া হয়েছে?",
+      "options": [
+       "১,৫০,০০০ মেট্রিক টন",
+       "২,৭৪,০০০ মেট্রিক টন",
+       "৩,১০,০০০ মেট্রিক টন",
+       "৫,০০,০০০ মেট্রিক টন"
+      ],
+      "explanation": "কেন্দ্রীয় সরকার উত্তরপ্রদেশের জন্য এমএসপি (MSP)-তে ২,৭৪,০০০ মেট্রিক টন বিউলির ডাল সংগ্রহের অনুমোদন দিয়েছে।"
+     },
+     {
+      "question": "খরিফ ২০২৬-২৭ মরসুমের জন্য ছত্তিশগড়ে এমএসপি (MSP)-তে সংগ্রহের জন্য নিচের কোন ফসলগুলি অনুমোদিত হয়েছে?",
+      "options": [
+       "সয়াবিন, সর্ষে এবং তিল",
+       "মুগ, তুর এবং চিনাবাদাম",
+       "গম, বার্লি এবং ছোলা",
+       "ভুট্টা, ধান এবং জোয়ার"
+      ],
+      "explanation": "কেন্দ্র সরকার PSS-এর অধীনে ছত্তিশগড়ে ২৩৫ মেট্রিক টন মুগ, ২০,২৫০ মেট্রিক টন তুর এবং ৭,৪৫০ মেট্রিক টন চিনাবাদাম সংগ্রহের অনুমোদন দিয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्र ने यूपी, छत्तीसगढ़ के लिए एमएसपी पर दलहन और तिलहन खरीद को मंजूरी दी",
+    "one_liner": "केंद्रीय कृषि मंत्री शिवराज सिंह चौहान ने यूपी और छत्तीसगढ़ के लिए एमएसपी पर 3 लाख मीट्रिक टन से अधिक दलहन और तिलहन की खरीद को मंजूरी दी।",
+    "summary": "केंद्रीय कृषि मंत्री शिवराज सिंह चौहान ने उत्तर प्रदेश और छत्तीसगढ़ में खरीफ 2026-27 सीजन के लिए मूल्य समर्थन योजना (Price Support Scheme - PSS) के तहत 3 लाख मीट्रिक टन से अधिक दलहन और तिलहन की खरीद को मंजूरी दी। उत्तर प्रदेश में 2.74 लाख मीट्रिक टन उड़द की खरीद की जाएगी। छत्तीसगढ़ में एमएसपी पर 235 मीट्रिक टन मूंग, 20,250 मीट्रिक टन तूर और 7,450 मीट्रिक टन मूंगफली की खरीद की जाएगी।",
+    "points": [
+     "मूल्य समर्थन योजना (PSS) के तहत 3 लाख मीट्रिक टन से अधिक दलहन और तिलहन की खरीद को मंजूरी दी गई।",
+     "उत्तर प्रदेश में एमएसपी पर 2,74,000 मीट्रिक टन उड़द की खरीद को मंजूरी मिली।",
+     "छत्तीसगढ़ में 235 मीट्रिक टन मूंग, 20,250 मीट्रिक टन तूर, और 7,450 मीट्रिक टन मूंगफली की खरीद को मंजूरी मिली।",
+     "खरीफ 2026-27 सीजन के लिए केंद्रीय कृषि मंत्री शिवराज सिंह चौहान द्वारा इस पहल को मंजूरी दी गई।"
+    ],
+    "static_gk": "मूल्य समर्थन योजना (PSS) को नेफेड (NAFED) जैसी केंद्रीय एजेंसियों द्वारा लागू किया जाता है, जब बाजार मूल्य एमएसपी से नीचे गिर जाते हैं तो दलहन, तिलहन और खोपरा की खरीद की जाती है।",
+    "mcqs": [
+     {
+      "question": "खरीफ 2026 के लिए मूल्य समर्थन योजना के तहत, उत्तर प्रदेश के लिए एमएसपी पर कितनी उड़द खरीद की मंजूरी दी गई?",
+      "options": [
+       "1,50,000 मीट्रिक टन",
+       "2,74,000 मीट्रिक टन",
+       "3,10,000 मीट्रिक टन",
+       "5,00,000 मीट्रिक टन"
+      ],
+      "explanation": "केंद्र सरकार ने उत्तर प्रदेश के लिए एमएसपी पर 2,74,000 मीट्रिक टन उड़द की खरीद को मंजूरी दी।"
+     },
+     {
+      "question": "खरीफ 2026-27 सीजन के लिए छत्तीसगढ़ में निम्नलिखित में से किस फसल की एमएसपी पर खरीद को मंजूरी दी गई?",
+      "options": [
+       "सोयाबीन, सरसों और तिल",
+       "मूंग, तूर और मूंगफली",
+       "गेहूं, जौ और चना",
+       "मक्का, धान और ज्वार"
+      ],
+      "explanation": "केंद्र ने PSS के तहत छत्तीसगढ़ में 235 मीट्रिक टन मूंग, 20,250 मीट्रिक टन तूर और 7,450 मीट्रिक टन मूंगफली की खरीद को मंजूरी दी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्राची उत्तर प्रदेश आणि छत्तीसगडसाठी कडधान्ये आणि तेलबियांच्या एमएसपी (MSP) खरेदीला मंजुरी",
+    "one_liner": "कृषी मंत्री शिवराज सिंह चौहान यांनी उत्तर प्रदेश आणि छत्तीसगडसाठी ३ लाख मेट्रिक टनांहून अधिक कडधान्ये आणि तेलबियांच्या एमएसपीवर खरेदीला मंजुरी दिली.",
+    "summary": "केंद्रीय कृषी मंत्री शिवराज सिंह चौहान यांनी उत्तर प्रदेश आणि छत्तीसगडमध्ये खरीप २०२६-२७ हंगामासाठी प्राईस सपोर्ट स्कीम (PSS) अंतर्गत ३ लाख मेट्रिक टनांहून अधिक कडधान्ये आणि तेलबियांच्या खरेदीला मंजुरी दिली. उत्तर प्रदेशमध्ये २.७४ लाख मेट्रिक टन उडीद खरेदी केली जाईल. छत्तीसगडमध्ये एमएसपीवर २३५ मेट्रिक टन मूग, २०,२५० मेट्रिक टन तूर आणि ७,४५० मेट्रिक टन भुईमूग खरेदी केले जाईल.",
+    "points": [
+     "प्राईस सपोर्ट स्कीम (PSS) अंतर्गत ३ लाख मेट्रिक टनांहून अधिक कडधान्ये आणि तेलबियांच्या खरेदीला मंजुरी दिली.",
+     "उत्तर प्रदेशमध्ये एमएसपीवर २,७४,००० मेट्रिक टन उडीद खरेदीला मंजुरी दिली.",
+     "छत्तीसगडमध्ये २३५ मेट्रिक टन मूग, २०,२५० मेट्रिक टन तूर आणि ७,४५० मेट्रिक टन भुईमूग खरेदीला मंजुरी दिली.",
+     "ही पुढाकार केंद्रीय कृषी मंत्री शिवराज सिंह चौहान यांनी खरीप २०२६-२७ हंगामासाठी मंजूर केली आहे."
+    ],
+    "static_gk": "प्राईस सपोर्ट स्कीम (PSS) ही नाफेड (NAFED) सारख्या केंद्रीय संस्थांद्वारे राबविली जाते, जेव्हा बाजारातील भाव एमएसपीपेक्षा कमी होतात तेव्हा कडधान्ये, तेलबिया आणि खोबरे खरेदी करण्यासाठी याचा वापर होतो.",
+    "mcqs": [
+     {
+      "question": "खरीप २०२६ साठी प्राईस सपोर्ट स्कीम अंतर्गत उत्तर प्रदेशसाठी एमएसपीवर किती उडीद खरेदीला मंजुरी देण्यात आली?",
+      "options": [
+       "१,५०,००० मेट्रिक टन",
+       "२,७४,००० मेट्रिक टन",
+       "३,१०,००० मेट्रिक टन",
+       "५,००,००० मेट्रिक टन"
+      ],
+      "explanation": "केंद्र सरकारने उत्तर प्रदेशसाठी एमएसपीवर २,७४,००० मेट्रिक टन उडीद खरेदीला मंजुरी दिली आहे."
+     },
+     {
+      "question": "खरीप २०२६-२७ हंगामासाठी छत्तीसगडमध्ये एमएसपीवर खालीलपैकी कोणत्या पिकांच्या खरेदीला मंजुरी देण्यात आली?",
+      "options": [
+       "सोयाबीन, मोहरी आणि तीळ",
+       "मूग, तूर आणि भुईमूग",
+       "गहू, बार्ली आणि हरभरा",
+       "मका, भात आणि ज्वारी"
+      ],
+      "explanation": "केंद्राने पीएसएस (PSS) अंतर्गत छत्तीसगडमध्ये २३५ मेट्रिक टन मूग, २०,२५० मेट्रिक टन तूर आणि ७,४५० मेट्रिक टन भुईमूग खरेदीला मंजुरी दिली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Agriculture and Farmers Welfare",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Uttar Pradesh",
+    "short": "UP",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Chhattisgarh",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Uttar Pradesh: Lucknow",
+    "bn": "উত্তরপ্রদেশ-এর রাজধানী: লক্ষ্ণৌ",
+    "hi": "उत्तर प्रदेश की राजधानी: लखनऊ",
+    "mr": "उत्तर प्रदेश ची राजधानी: लखनौ"
+   },
+   {
+    "en": "Capital of Chhattisgarh: Raipur",
+    "bn": "ছত্তিশগড়-এর রাজধানী: রায়পুর, ভারত",
+    "hi": "छत्तीसगढ़ की राजधानी: रायपुर",
+    "mr": "छत्तीसगड ची राजधानी: रायपूर"
+   }
+  ]
+ },
+ {
+  "id": "d4d053fd5dc3",
+  "date": "2026-12-18",
+  "time": "2026-12-18T22:56+05:30",
+  "region": "jharkhand",
+  "category": "defence",
+  "tags": [
+   "State PSC",
+   "UPSC",
+   "SSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351622",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Jharkhand Establishes Independent National Cadet Corps Directorate in Ranchi",
+    "one_liner": "An independent National Cadet Corps Directorate for Jharkhand was inaugurated in Ranchi by Governor Santosh Kumar Gangwar and Raksha Rajya Mantri Sanjay Seth.",
+    "summary": "An independent National Cadet Corps (NCC) Directorate was inaugurated in Ranchi, Jharkhand, on 18 December 2026 by Governor Santosh Kumar Gangwar and Raksha Rajya Mantri Sanjay Seth. Raksha Rajya Mantri urged the state government to support a dedicated state-level NCC Training Academy with a capacity of 700 cadets. He also announced a Maha Marathon on February 21, 2027, themed “Nasha Mukt Jharkhand, Nasha Mukt Bharat”.",
+    "points": [
+     "Independent NCC Directorate inaugurated in Ranchi, Jharkhand on 18 December 2026.",
+     "Inaugurated by Jharkhand Governor Santosh Kumar Gangwar and Raksha Rajya Mantri Sanjay Seth.",
+     "Call made for establishing a state-level NCC Training Academy in Jharkhand with 700-cadet capacity.",
+     "Maha Marathon announced for February 21, 2027, under the theme “Nasha Mukt Jharkhand, Nasha Mukt Bharat”."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "In which city was the independent National Cadet Corps (NCC) Directorate for Jharkhand inaugurated?",
+      "options": [
+       "Jamshedpur",
+       "Dhanbad",
+       "Ranchi",
+       "Bokaro"
+      ],
+      "explanation": "The independent NCC Directorate for Jharkhand was inaugurated in Ranchi on 18 December 2026."
+     },
+     {
+      "question": "What is the proposed capacity of the state-level NCC Training Academy requested for Jharkhand?",
+      "options": [
+       "500 cadets",
+       "700 cadets",
+       "1000 cadets",
+       "1200 cadets"
+      ],
+      "explanation": "Raksha Rajya Mantri Sanjay Seth called for establishing an NCC Training Academy in Jharkhand with a capacity of approximately 700 cadets."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ঝাড়খণ্ড রাঁচিতে স্বতন্ত্র ন্যাশনাল ক্যাডেট কোর (NCC) ডিরেক্টরেট প্রতিষ্ঠা করেছে",
+    "one_liner": "ঝাড়খণ্ডের জন্য একটি স্বতন্ত্র ন্যাশনাল ক্যাডেট কোর (NCC) ডিরেক্টরেট রাঁচিতে রাজ্যপাল সন্তোষ কুমার গঙ্গওয়ার এবং প্রতিরক্ষা প্রতিমন্ত্রী সঞ্জয় শেঠ উদ্বোধন করেছেন।",
+    "summary": "ঝাড়খণ্ডের রাঁচিতে ১৮ ডিসেম্বর ২০২৬ তারিখে রাজ্যপাল সন্তোষ কুমার গঙ্গওয়ার এবং প্রতিরক্ষা প্রতিমন্ত্রী সঞ্জয় শেঠ একটি স্বতন্ত্র ন্যাশনাল ক্যাডেট কোর (NCC) ডিরেক্টরেট উদ্বোধন করেছেন। প্রতিরক্ষা প্রতিমন্ত্রী রাজ্য সরকারকে ৭০০ ক্যাডেট ধারণক্ষমতা সম্পন্ন একটি ডেডিকেটেড রাজ্য-স্তরের এনসিসি (NCC) ট্রেনিং একাডেমিকে সমর্থন করার আহ্বান জানিয়েছেন। তিনি ২১ ফেব্রুয়ারি ২০২৭ তারিখে “নশা মুক্ত ঝাড়খণ্ড, নশা মুক্ত ভারত” থিমের অধীনে একটি মহা ম্যারাথনেরও ঘোষণা করেছেন।",
+    "points": [
+     "১৮ ডিসেম্বর ২০২৬ তারিখে ঝাড়খণ্ডের রাঁচিতে স্বতন্ত্র এনসিসি (NCC) ডিরেক্টরেট উদ্বোধন করা হয়েছে।",
+     "ঝাড়খণ্ডের রাজ্যপাল সন্তোষ কুমার গঙ্গওয়ার এবং প্রতিরক্ষা প্রতিমন্ত্রী সঞ্জয় শেঠ এটি উদ্বোধন করেছেন।",
+     "ঝাড়খণ্ডে ৭০০ ক্যাডেট ধারণক্ষমতা সম্পন্ন একটি রাজ্য-স্তরের এনসিসি (NCC) ট্রেনিং একাডেমি প্রতিষ্ঠার আহ্বান জানানো হয়েছে।",
+     "২১ ফেব্রুয়ারি ২০২৭-এর জন্য “নশা মুক্ত ঝাড়খণ্ড, নশা মুক্ত ভারত” থিমের অধীনে একটি মহা ম্যারাথনের ঘোষণা করা হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ঝাড়খণ্ডের জন্য স্বতন্ত্র ন্যাশনাল ক্যাডেট কোর (NCC) ডিরেক্টরেট কোন শহরে উদ্বোধন করা হয়েছে?",
+      "options": [
+       "জামশেদপুর",
+       "ধানবাদ",
+       "রাঁচি",
+       "বোকারো"
+      ],
+      "explanation": "ঝাড়খণ্ডের জন্য স্বতন্ত্র এনসিসি (NCC) ডিরেক্টরেট ১৮ ডিসেম্বর ২০২৬ তারিখে রাঁচিতে উদ্বোধন করা হয়েছে।"
+     },
+     {
+      "question": "ঝাড়খণ্ডের জন্য প্রস্তাবিত রাজ্য-স্তরের এনসিসি (NCC) ট্রেনিং একাডেমির ধারণক্ষমতা কত?",
+      "options": [
+       "৫০০ ক্যাডেট",
+       "৭০০ ক্যাডেট",
+       "১০০০ ক্যাডেট",
+       "১২০০ ক্যাডেট"
+      ],
+      "explanation": "প্রতিরক্ষা প্রতিমন্ত্রী সঞ্জয় শেঠ ঝাড়খণ্ডে প্রায় ৭০০ ক্যাডেট ধারণক্ষমতা সম্পন্ন একটি এনসিসি (NCC) ট্রেনিং একাডেমি প্রতিষ্ঠার আহ্বান জানিয়েছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "झारखंड ने रांची में स्वतंत्र राष्ट्रीय कैडेट कोर निदेशालय की स्थापना की",
+    "one_liner": "राज्यपाल संतोष कुमार गंगवार और रक्षा राज्य मंत्री संजय सेठ द्वारा रांची में झारखंड के लिए एक स्वतंत्र राष्ट्रीय कैडेट कोर निदेशालय का उद्घाटन किया गया।",
+    "summary": "18 दिसंबर 2026 को रांची, झारखंड में राज्यपाल संतोष कुमार गंगवार और रक्षा राज्य मंत्री संजय सेठ द्वारा एक स्वतंत्र राष्ट्रीय कैडेट कोर (National Cadet Corps - NCC) निदेशालय का उद्घाटन किया गया। रक्षा राज्य मंत्री ने राज्य सरकार से 700 कैडेटों की क्षमता वाले एक समर्पित राज्य स्तरीय एनसीसी प्रशिक्षण अकादमी का समर्थन करने का आग्रह किया। उन्होंने 21 फरवरी 2027 को \"नशा मुक्त झारखंड, नशा मुक्त भारत\" की थीम के तहत एक महा मैराथन की भी घोषणा की।",
+    "points": [
+     "18 दिसंबर 2026 को रांची, झारखंड में स्वतंत्र एनसीसी निदेशालय का उद्घाटन किया गया।",
+     "झारखंड के राज्यपाल संतोष कुमार गंगवार और रक्षा राज्य मंत्री संजय सेठ द्वारा उद्घाटन किया गया।",
+     "झारखंड में 700 कैडेटों की क्षमता वाली राज्य स्तरीय एनसीसी प्रशिक्षण अकादमी स्थापित करने का आह्वान किया गया।",
+     "21 फरवरी 2027 के लिए \"नशा मुक्त झारखंड, नशा मुक्त भारत\" थीम के तहत महा मैराथन की घोषणा की गई।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "झारखंड के लिए स्वतंत्र राष्ट्रीय कैडेट कोर (NCC) निदेशालय का उद्घाटन किस शहर में किया गया था?",
+      "options": [
+       "जमशेदपुर",
+       "धनबाद",
+       "रांची",
+       "बोकारो"
+      ],
+      "explanation": "झारखंड के लिए स्वतंत्र एनसीसी निदेशालय का उद्घाटन 18 दिसंबर 2026 को रांची में किया गया था।"
+     },
+     {
+      "question": "झारखंड के लिए अनुरोधित राज्य स्तरीय एनसीसी प्रशिक्षण अकादमी की प्रस्तावित क्षमता क्या है?",
+      "options": [
+       "500 कैडेट",
+       "700 कैडेट",
+       "1000 कैडेट",
+       "1200 कैडेट"
+      ],
+      "explanation": "रक्षा राज्य मंत्री संजय सेठ ने झारखंड में लगभग 700 कैडेटों की क्षमता वाली एनसीसी प्रशिक्षण अकादमी स्थापित करने का आह्वान किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "झारखंडने रांचीमध्ये स्वतंत्र नॅशनल कॅडेट कोअर (NCC) संचालनालय स्थापन केले",
+    "one_liner": "झारखंडसाठी स्वतंत्र नॅशनल कॅडेट कोअर (NCC) संचालनालयाचे उद्घाटन रांचीमध्ये राज्यपाल संतोष कुमार गंगवार आणि संरक्षण राज्यमंत्री संजय सेठ यांच्या हस्ते झाले.",
+    "summary": "झारखंडच्या रांचीमध्ये १८ डिसेंबर २०२६ रोजी स्वतंत्र नॅशनल कॅडेट कोअर (NCC) संचालनालयाचे उद्घाटन राज्यपाल संतोष कुमार गंगवार आणि संरक्षण राज्यमंत्री संजय सेठ यांच्या हस्ते झाले. संरक्षण राज्यमंत्र्यांनी राज्य सरकारला ७०० कॅडेट्सची क्षमता असलेल्या समर्पित राज्यस्तरीय एनसीसी प्रशिक्षण अकादमीला पाठिंबा देण्याचे आवाहन केले. त्यांनी २१ फेब्रुवारी २०२७ रोजी 'नशा मुक्त झारखंड, नशा मुक्त भारत' या संकल्पनेवर आधारित महा मॅरेथॉनची घोषणा केली.",
+    "points": [
+     "झारखंडसाठी स्वतंत्र एनसीसी संचालनालयाचे उद्घाटन १८ डिसेंबर २०२६ रोजी रांची येथे झाले.",
+     "याचे उद्घाटन झारखंडचे राज्यपाल संतोष कुमार गंगवार आणि संरक्षण राज्यमंत्री संजय सेठ यांच्या हस्ते झाले.",
+     "झारखंडमध्ये ७०० कॅडेट्सची क्षमता असलेल्या राज्यस्तरीय एनसीसी प्रशिक्षण अकादमी स्थापन करण्याचे आवाहन केले.",
+     "२१ फेब्रुवारी २०२७ रोजी 'नशा मुक्त झारखंड, नशा मुक्त भारत' या संकल्पनेवर महा मॅरेथॉनची घोषणा केली."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "झारखंडसाठी स्वतंत्र नॅशनल कॅडेट कोअर (NCC) संचालनालयाचे उद्घाटन कोणत्या शहरात करण्यात आले?",
+      "options": [
+       "जमशेदपूर",
+       "धनबाद",
+       "रांची",
+       "बोकारो"
+      ],
+      "explanation": "झारखंडसाठी स्वतंत्र एनसीसी संचालनालयाचे उद्घाटन १८ डिसेंबर २०२६ रोजी रांची येथे करण्यात आले."
+     },
+     {
+      "question": "झारखंडसाठी प्रस्तावित राज्यस्तरीय एनसीसी प्रशिक्षण अकादमीची क्षमता किती आहे?",
+      "options": [
+       "५०० कॅडेट्स",
+       "७०० कॅडेट्स",
+       "१००० कॅडेट्स",
+       "१२०० कॅडेट्स"
+      ],
+      "explanation": "संरक्षण राज्यमंत्री संजय सेठ यांनी झारखंडमध्ये सुमारे ७०० कॅडेट्सची क्षमता असलेल्या एनसीसी प्रशिक्षण अकादमी स्थापन करण्याचे आवाहन केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Cadet Corps",
+    "short": "NCC",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Jharkhand",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Ranchi",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Jharkhand: Ranchi",
+    "bn": "ঝাড়খণ্ড-এর রাজধানী: রাঁচি",
+    "hi": "झारखण्ड की राजधानी: राँची",
+    "mr": "झारखंड ची राजधानी: रांची"
+   }
+  ]
+ },
+ {
+  "id": "e59eacdcc498",
+  "date": "2026-12-18",
+  "time": "2026-12-18T22:56+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "SSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351683",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "DGGI seizes 115 tons of agricultural urea diverted for cattle feed",
+    "one_liner": "The DGGI seized 115 tons of subsidised agricultural grade urea being illegally repacked and sold as technical grade urea for cattle feed manufacturing.",
+    "summary": "The Directorate General of GST Intelligence (DGGI) Coimbatore Zonal Unit uncovered a racket involving the diversion of subsidised agricultural grade urea (AGU) for cattle feed. Investigations revealed that AGU was being mis-declared as B-Fix Granules and repacked as Technical Grade Urea (TGU) to evade detection. The operation resulted in the seizure of 115 MT of urea and exposed a subsidy misuse of approximately Rs. 83 crore between FY 2022-23 and November 2026.",
+    "points": [
+     "DGGI seized 115 tons of agricultural grade urea in Tamil Nadu.",
+     "The urea was illegally repacked as technical grade urea for cattle feed.",
+     "The diversion caused an estimated Rs. 83 crore loss in government subsidies.",
+     "Two Kerala-based units were found using fake invoices to facilitate the diversion."
+    ],
+    "static_gk": "The Directorate General of GST Intelligence (DGGI) functions under the Central Board of Indirect Taxes and Customs (CBIC).",
+    "mcqs": [
+     {
+      "question": "What was the primary purpose of the illegal diversion of agricultural grade urea in the DGGI case?",
+      "options": [
+       "Industrial chemical manufacturing",
+       "Unauthorised export to neighbouring countries",
+       "Cattle feed manufacturing",
+       "Textile processing"
+      ],
+      "explanation": "The investigation revealed that the subsidised urea was being repacked and supplied to cattle feed manufacturers."
+     },
+     {
+      "question": "Which agency conducted the operation to seize the diverted urea in Coimbatore and surrounding areas?",
+      "options": [
+       "Directorate of Revenue Intelligence",
+       "Directorate General of GST Intelligence",
+       "Central Bureau of Investigation",
+       "Enforcement Directorate"
+      ],
+      "explanation": "The DGGI Coimbatore Zonal Unit was responsible for the intelligence and subsequent seizure of the urea."
+     }
+    ]
+   },
+   "bn": {
+    "title": "গবাদি পশুর খাদ্যের জন্য ঘুরিয়ে দেওয়া 115 টন কৃষি গ্রেডের ইউরিয়া বাজেয়াপ্ত করল DGGI",
+    "one_liner": "DGGI গবাদি পশুর খাদ্য তৈরির জন্য টেকনিক্যাল গ্রেড ইউরিয়া হিসেবে বেআইনিভাবে পুনরায় প্যাক করে বিক্রি করা 115 টন ভর্তুকিযুক্ত কৃষি গ্রেডের ইউরিয়া বাজেয়াপ্ত করেছে।",
+    "summary": "ডিরেক্টরেট জেনারেল অব জিএসটি ইন্টেলিজেন্স (Directorate General of GST Intelligence - DGGI)-এর কোয়েম্বাটুর জোনাল ইউনিট গবাদি পশুর খাদ্যের জন্য ভর্তুকিযুক্ত কৃষি গ্রেডের ইউরিয়া (AGU) ঘুরিয়ে দেওয়ার একটি চক্রের সন্ধান পেয়েছে। তদন্তে জানা গেছে যে ধরা পড়া এড়াতে AGU-কে 'বি-ফিক্স গ্র্যানিউলস' হিসেবে ভুল ঘোষণা করা হচ্ছিল এবং টেকনিক্যাল গ্রেড ইউরিয়া (TGU) হিসেবে পুনরায় প্যাক করা হচ্ছিল। এই অভিযানের ফলে 115 মেট্রিক টন ইউরিয়া বাজেয়াপ্ত করা হয় এবং অর্থবর্ষ 2022-23 থেকে 2026 সালের নভেম্বর মাসের মধ্যে আনুমানিক 83 কোটি টাকার ভর্তুকি অপব্যবহারের বিষয়টি সামনে আসে।",
+    "points": [
+     "DGGI তামিলনাড়ুতে 115 টন কৃষি গ্রেডের ইউরিয়া বাজেয়াপ্ত করেছে।",
+     "ইউরিয়াটি গবাদি পশুর খাদ্যের জন্য টেকনিক্যাল গ্রেড ইউরিয়া হিসেবে বেআইনিভাবে পুনরায় প্যাক করা হয়েছিল।",
+     "এই ইউরিয়া ঘুরিয়ে দেওয়ার ফলে সরকারি ভর্তুকিতে আনুমানিক 83 কোটি টাকার ক্ষতি হয়েছে।",
+     "এই কাজ সহজ করতে কেরল-ভিত্তিক দুটি ইউনিট ভুয়ো চালান (invoice) ব্যবহার করছিল বলে জানা গেছে।"
+    ],
+    "static_gk": "ডিরেক্টরেট জেনারেল অব জিএসটি ইন্টেলিজেন্স (DGGI) সেন্ট্রাল বোর্ড অব ইনডাইরেক্ট ট্যাক্সেস অ্যান্ড কাস্টমস (CBIC)-এর অধীনে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "DGGI-এর মামলায় কৃষি গ্রেডের ইউরিয়া বেআইনিভাবে ঘুরিয়ে দেওয়ার প্রাথমিক উদ্দেশ্য কী ছিল?",
+      "options": [
+       "শিল্প রাসায়নিক তৈরি",
+       "প্রতিবেশী দেশগুলিতে অননুমোদিত রফতানি",
+       "গবাদি পশুর খাদ্য তৈরি",
+       "টেক্সটাইল প্রক্রিয়াকরণ"
+      ],
+      "explanation": "তদন্তে প্রকাশ পেয়েছে যে ভর্তুকিযুক্ত ইউরিয়া পুনরায় প্যাক করে গবাদি পশুর খাদ্য প্রস্তুতকারকদের সরবরাহ করা হচ্ছিল।"
+     },
+     {
+      "question": "কোয়েম্বাটুর এবং আশেপাশের এলাকায় ঘুরিয়ে দেওয়া ইউরিয়া বাজেয়াপ্ত করার অভিযানটি কোন সংস্থা পরিচালনা করেছিল?",
+      "options": [
+       "ডিরেক্টরেট অব রেভিনিউ ইন্টেলিজেন্স",
+       "ডিরেক্টরেট জেনারেল অব জিএসটি ইন্টেলিজেন্স",
+       "সেন্ট্রাল ব্যুরো অব ইনভেস্টিগেশন",
+       "এনফোর্সমেন্ট ডিরেক্টরেট"
+      ],
+      "explanation": "গোয়েন্দা তথ্য সংগ্রহ এবং পরবর্তীকালে ইউরিয়া বাজেয়াপ্ত করার দায়িত্বে ছিল DGGI কোয়েম্বাটুর জোনাল ইউনিট।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "DGGI ने पशु आहार के लिए डायवर्ट किए गए 115 टन कृषि यूरिया को जब्त किया",
+    "one_liner": "DGGI ने सब्सिडी वाले कृषि ग्रेड यूरिया को अवैध रूप से रिपैक करके पशु आहार निर्माण के लिए तकनीकी ग्रेड यूरिया के रूप में बेचे जाने पर जब्त किया है।",
+    "summary": "डायरेक्टरेट जनरल ऑफ जीएसटी इंटेलिजेंस (DGGI) कोयंबटूर जोनल यूनिट ने पशु आहार के लिए सब्सिडी वाले कृषि ग्रेड यूरिया (AGU) के डायवर्जन से जुड़े एक रैकेट का भंडाफोड़ किया है। जांच से पता चला कि AGU को B-Fix ग्रेन्यूल्स के रूप में गलत घोषित किया जा रहा था और पहचान से बचने के लिए इसे तकनीकी ग्रेड यूरिया (TGU) के रूप में रिपैक किया जा रहा था। इस ऑपरेशन के परिणामस्वरूप 115 मीट्रिक टन यूरिया जब्त किया गया और वित्त वर्ष 2022-23 से नवंबर 2026 के बीच लगभग 83 करोड़ रुपये की सब्सिडी के दुरुपयोग का खुलासा हुआ।",
+    "points": [
+     "DGGI ने तमिलनाडु में 115 टन कृषि ग्रेड यूरिया जब्त किया।",
+     "यूरिया को अवैध रूप से पशु आहार के लिए तकनीकी ग्रेड यूरिया के रूप में रिपैक किया गया था।",
+     "इस डायवर्जन के कारण सरकारी सब्सिडी में लगभग 83 करोड़ रुपये का नुकसान हुआ।",
+     "केरल स्थित दो इकाइयां डायवर्जन को सुविधाजनक बनाने के लिए फर्जी चालान का उपयोग करती पाई गईं।"
+    ],
+    "static_gk": "डायरेक्टरेट जनरल ऑफ जीएसटी इंटेलिजेंस (DGGI) सेंट्रल बोर्ड ऑफ इनडायरेक्ट टैक्सेस एंड कस्टम्स (CBIC) के तहत कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "DGGI मामले में कृषि ग्रेड यूरिया के अवैध डायवर्जन का प्राथमिक उद्देश्य क्या था?",
+      "options": [
+       "औद्योगिक रसायन निर्माण",
+       "पड़ोसी देशों को अनधिकृत निर्यात",
+       "पशु आहार निर्माण",
+       "कपड़ा प्रसंस्करण"
+      ],
+      "explanation": "जांच से पता चला कि सब्सिडी वाले यूरिया को रिपैक करके पशु आहार निर्माताओं को आपूर्ति की जा रही थी।"
+     },
+     {
+      "question": "कोयंबटूर और आसपास के क्षेत्रों में डायवर्ट किए गए यूरिया को जब्त करने के लिए किस एजेंसी ने ऑपरेशन चलाया?",
+      "options": [
+       "डायरेक्टरेट ऑफ रेवेन्यू इंटेलिजेंस",
+       "डायरेक्टरेट जनरल ऑफ जीएसटी इंटेलिजेंस",
+       "सेंट्रल ब्यूरो ऑफ इन्वेस्टिगेशन",
+       "एनफोर्समेंट डायरेक्टरेट"
+      ],
+      "explanation": "DGGI कोयंबटूर जोनल यूनिट खुफिया जानकारी और यूरिया की बाद की जब्ती के लिए जिम्मेदार थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "DGGI कडून जनावरांच्या खाद्यासाठी वापरण्यात येणारा 115 टन कृषी युरिया जप्त",
+    "one_liner": "DGGI ने जनावरांच्या खाद्य निर्मितीसाठी टेक्निकल ग्रेड युरिया म्हणून बेकायदेशीरपणे रीपॅक करून विकला जाणारा 115 टन अनुदानित ॲग्रीकल्चरल ग्रेड युरिया (Agricultural Grade Urea) जप्त केला.",
+    "summary": "जीएसटी इंटेलिजन्स महासंचालनालयाच्या (DGGI - Directorate General of GST Intelligence) कोइम्बतूर विभागीय युनिटने जनावरांच्या खाद्यासाठी अनुदानित ॲग्रीकल्चरल ग्रेड युरिया (AGU) वळवणाऱ्या रॅकेटचा पर्दाफाश केला. तपासात असे दिसून आले की कारवाई टाळण्यासाठी AGU ची 'B-Fix Granules' म्हणून चुकीची घोषणा केली जात होती आणि टेक्निकल ग्रेड युरिया (TGU) म्हणून रीपॅक केला जात होता. या कारवाईत 115 मेट्रिक टन युरिया जप्त करण्यात आला आणि आर्थिक वर्ष 2022-23 ते नोव्हेंबर 2026 दरम्यान अंदाजे 83 कोटी रुपयांच्या अनुदानाचा गैरवापर उघडकीस आला.",
+    "points": [
+     "DGGI ने तमिळनाडूमध्ये 115 टन ॲग्रीकल्चरल ग्रेड युरिया जप्त केला.",
+     "हा युरिया जनावरांच्या खाद्यासाठी टेक्निकल ग्रेड युरिया म्हणून बेकायदेशीरपणे रीपॅक करण्यात आला होता.",
+     "या युरिया वळवण्यामुळे सरकारी अनुदानात अंदाजे 83 कोटी रुपयांचे नुकसान झाले.",
+     "केरळमधील दोन युनिट्स या युरिया वळवण्यासाठी बनावट इनव्हॉइसचा वापर करत असल्याचे आढळले."
+    ],
+    "static_gk": "जीएसटी इंटेलिजन्स महासंचालनालय (DGGI) हे केंद्रीय अप्रत्यक्ष कर आणि सीमाशुल्क मंडळाच्या (CBIC - Central Board of Indirect Taxes and Customs) अंतर्गत कार्य करते.",
+    "mcqs": [
+     {
+      "question": "DGGI प्रकरणात ॲग्रीकल्चरल ग्रेड युरियाच्या बेकायदेशीर वळवण्याचा मुख्य उद्देश काय होता?",
+      "options": [
+       "औद्योगिक रासायनिक उत्पादन",
+       "शेजारील देशांमध्ये अनधिकृत निर्यात",
+       "जनावरांच्या खाद्य निर्मिती",
+       "कापड प्रक्रिया"
+      ],
+      "explanation": "तपासात असे दिसून आले की अनुदानित युरिया रीपॅक करून जनावरांच्या खाद्य उत्पादकांना पुरवला जात होता."
+     },
+     {
+      "question": "कोइम्बतूर आणि आसपासच्या भागात वळवलेला युरिया जप्त करण्याची कारवाई कोणत्या एजन्सीने केली?",
+      "options": [
+       "महसूल गुप्तचर महासंचालनालय",
+       "जीएसटी इंटेलिजन्स महासंचालनालय",
+       "केंद्रीय तपास संस्था",
+       "प्रवर्तन संचालनालय"
+      ],
+      "explanation": "DGGI कोइम्बतूर विभागीय युनिट या गुप्त माहितीसाठी आणि त्यानंतरच्या युरिया जप्तीसाठी जबाबदार होते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Directorate General of GST Intelligence",
+    "short": "DGGI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Tamil Nadu",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Kerala",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Tamil Nadu: Chennai",
+    "bn": "তামিলনাড়ু-এর রাজধানী: চেন্নাই",
+    "hi": "तमिल नाडु की राजधानी: चेन्नई",
+    "mr": "तमिळनाडू ची राजधानी: चेन्नई"
+   },
+   {
+    "en": "Capital of Kerala: Thiruvananthapuram",
+    "bn": "কেরল-এর রাজধানী: তিরুবনন্তপুরম",
+    "hi": "केरल की राजधानी: तिरुवनन्तपुरम",
+    "mr": "केरळ ची राजधानी: तिरुवनंतपुरम"
+   }
+  ]
+ },
+ {
+  "id": "64488eb29cfa",
+  "date": "2026-12-18",
+  "time": "2026-12-18T22:56+05:30",
+  "region": "mizoram",
+  "category": "national",
+  "tags": [
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351682",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "DRI seizes 66,915 kg of subsidised urea in Mizoram",
+    "one_liner": "The DRI seized nearly 67,000 kg of Bharat Urea in Mizoram, suspected of being diverted for unauthorised export to Myanmar.",
+    "summary": "The Directorate of Revenue Intelligence (DRI) intercepted three trucks in the Saitual District of Mizoram, recovering 1,487 bags of 'Bharat Urea' weighing 66,915 kg. The consignment, originating from Churachandpur, Manipur, was allegedly being diverted from domestic agricultural channels for illegal export to Myanmar. The seizure was conducted under the Customs Act, 1962, as the transporters failed to provide valid documentation for the movement of the subsidised fertiliser.",
+    "points": [
+     "DRI seized 66,915 kg of Bharat Urea in Mizoram.",
+     "The urea was suspected to be diverted for illegal export to Myanmar.",
+     "The interception occurred on the Aizawl–Sinzawl Road in Saitual District.",
+     "Bharat Urea is distributed under the Pradhan Mantri Bhartiya Jan Urvarak Pariyojana."
+    ],
+    "static_gk": "The Directorate of Revenue Intelligence (DRI) is the apex anti-smuggling intelligence, investigation and operations agency of India.",
+    "mcqs": [
+     {
+      "question": "Where was the consignment of 'Bharat Urea' intercepted by the DRI?",
+      "options": [
+       "Champhai–Zokhawthar border",
+       "Aizawl–Sinzawl Road, Mizoram",
+       "Churachandpur, Manipur",
+       "Imphal airport"
+      ],
+      "explanation": "The DRI intercepted the trucks on the Aizawl–Sinzawl Road in Saitual District, Mizoram."
+     },
+     {
+      "question": "Under which initiative is 'Bharat Urea' introduced in India?",
+      "options": [
+       "One Nation One Fertilizer",
+       "Pradhan Mantri Krishi Sinchai Yojana",
+       "Soil Health Card Scheme",
+       "National Mission for Sustainable Agriculture"
+      ],
+      "explanation": "'Bharat Urea' is the brand introduced under the Government of India's One Nation One Fertilizer initiative."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মিজোরামে 66,915 কেজি ভর্তুকিযুক্ত ইউরিয়া বাজেয়াপ্ত করল DRI",
+    "one_liner": "মিজোরামে মিয়ানমারে অননুমোদিত রফতানির উদ্দেশ্যে ঘুরিয়ে দেওয়ার সন্দেহে প্রায় 67,000 কেজি ভারত ইউরিয়া বাজেয়াপ্ত করেছে DRI।",
+    "summary": "ডিরেক্টরেট অব রেভিনিউ ইন্টেলিজেন্স (Directorate of Revenue Intelligence - DRI) মিজোরামের সাইতুয়াল জেলায় তিনটি ট্রাক আটকে 66,915 কেজি ওজনের 1,487 বস্তা 'ভারত ইউরিয়া' উদ্ধার করেছে। মণিপুরের চূড়াচাঁদপুর থেকে আসা এই চালানটি মিয়ানমারে অবৈধ রফতানির জন্য ঘরোয়া কৃষি খাত থেকে ঘুরিয়ে দেওয়া হচ্ছিল বলে অভিযোগ। ভর্তুকিযুক্ত সার পরিবহনের জন্য পরিবহনকারীরা বৈধ নথিপত্র দেখাতে না পারায় কাস্টমস অ্যাক্ট, 1962-এর অধীনে এই বাজেয়াপ্তকরণ কার্যকর করা হয়।",
+    "points": [
+     "DRI মিজোরামে 66,915 কেজি ভারত ইউরিয়া বাজেয়াপ্ত করেছে।",
+     "ইউরিয়াটি মিয়ানমারে অবৈধ রফতানির জন্য ঘুরিয়ে দেওয়া হয়েছিল বলে সন্দেহ করা হচ্ছে।",
+     "সাইতুয়াল জেলার আইজল-সিনজল রোডে ট্রাকগুলি আটক করা হয়।",
+     "প্রধানমন্ত্রী ভারতীয় জন উর্বরক পরিযোজনা (Pradhan Mantri Bhartiya Jan Urvarak Pariyojana)-এর অধীনে ভারত ইউরিয়া বণ্টন করা হয়।"
+    ],
+    "static_gk": "ডিরেক্টরেট অব রেভিনিউ ইন্টেলিজেন্স (DRI) হলো ভারতের শীর্ষ চোরাচালান বিরোধী গোয়েন্দা, তদন্ত ও অভিযান পরিচালনাকারী সংস্থা।",
+    "mcqs": [
+     {
+      "question": "DRI দ্বারা 'ভারত ইউরিয়া'-র চালানটি কোথায় আটক করা হয়েছিল?",
+      "options": [
+       "চামফাই-জোখাওথার সীমান্ত",
+       "আইজল-সিনজল রোড, মিজোরাম",
+       "চূড়াচাঁদপুর, মণিপুর",
+       "ইম্ফল বিমানবন্দর"
+      ],
+      "explanation": "DRI মিজোরামের সাইতুয়াল জেলার আইজল-সিনজল রোডে ট্রাকগুলি আটক করে।"
+     },
+     {
+      "question": "ভারতে 'ভারত ইউরিয়া' কোন উদ্যোগের অধীনে চালু করা হয়েছে?",
+      "options": [
+       "ওয়ান নেশন ওয়ান ফার্টিলাইজার",
+       "প্রধানমন্ত্রী কৃষি সিঞ্চায়ী যোজনা",
+       "সোয়েল হেলথ কার্ড স্কিম",
+       "ন্যাশনাল মিশন ফর সাসটেইনেবল এগ্রিকালচার"
+      ],
+      "explanation": "'ভারত ইউরিয়া' হলো ভারত সরকারের 'ওয়ান নেশন ওয়ান ফার্টিলাইজার' (এক দেশ এক সার) উদ্যোগের অধীনে চালু হওয়া ব্র্যান্ড।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "DRI ने मिजोरम में 66,915 किलोग्राम सब्सिडी वाला यूरिया जब्त किया",
+    "one_liner": "DRI ने मिजोरम में लगभग 67,000 किलोग्राम 'भारत यूरिया' जब्त किया, जिसके म्यांमार को अनधिकृत निर्यात के लिए डायवर्ट किए जाने का संदेह है।",
+    "summary": "डायरेक्टरेट ऑफ रेवेन्यू इंटेलिजेंस (DRI) ने मिजोरम के सैतुअल जिले में तीन ट्रकों को रोका और 66,915 किलोग्राम वजन वाले 'भारत यूरिया' के 1,487 बैग बरामद किए। चुराचांदपुर, मणिपुर से आने वाली यह खेप कथित तौर पर म्यांमार को अवैध निर्यात के लिए घरेलू कृषि चैनलों से डायवर्ट की जा रही थी। यह जब्ती सीमा शुल्क अधिनियम, 1962 के तहत की गई, क्योंकि ट्रांसपोर्टर सब्सिडी वाले उर्वरक की आवाजाही के लिए वैध दस्तावेज प्रदान करने में विफल रहे।",
+    "points": [
+     "DRI ने मिजोरम में 66,915 किलोग्राम भारत यूरिया जब्त किया।",
+     "यूरिया को म्यांमार में अवैध निर्यात के लिए डायवर्ट किए जाने का संदेह था।",
+     "यह जब्ती सैतुअल जिले में आइजोल-सिंजावल रोड पर हुई।",
+     "भारत यूरिया को प्रधानमंत्री भारतीय जन उर्वरक परियोजना के तहत वितरित किया जाता है।"
+    ],
+    "static_gk": "डायरेक्टरेट ऑफ रेवेन्यू इंटेलिजेंस (DRI) भारत की शीर्ष तस्करी विरोधी खुफिया, जांच और संचालन एजेंसी है।",
+    "mcqs": [
+     {
+      "question": "DRI द्वारा 'भारत यूरिया' की खेप को कहाँ रोका गया था?",
+      "options": [
+       "चम्फाई-ज़ोखावथर सीमा",
+       "आइजोल-सिंजावल रोड, मिजोरम",
+       "चुराचांदपुर, मणिपुर",
+       "इंफाल हवाई अड्डा"
+      ],
+      "explanation": "DRI ने मिजोरम के सैतुअल जिले में आइजोल-सिंजावल रोड पर ट्रकों को रोका था।"
+     },
+     {
+      "question": "भारत में 'भारत यूरिया' किस पहल के तहत शुरू किया गया है?",
+      "options": [
+       "वन नेशन वन फर्टिलाइजर",
+       "प्रधानमंत्री कृषि सिंचाई योजना",
+       "सॉइल हेल्थ कार्ड स्कीम",
+       "नेशनल मिशन फॉर सस्टेनेबल एग्रीकल्चर"
+      ],
+      "explanation": "'भारत यूरिया' भारत सरकार की वन नेशन वन फर्टिलाइजर पहल के तहत शुरू किया गया ब्रांड है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "DRI कडून मिझोरममध्ये 66,915 किलोग्रॅम अनुदानित युरिया जप्त",
+    "one_liner": "DRI ने मिझोरममध्ये म्यानमारला अनधिकृत निर्यातीसाठी वळवल्याच्या संशयावरून सुमारे 67,000 किलोग्रॅम 'भारत युरिया' जप्त केला.",
+    "summary": "महसूल गुप्तचर महासंचालनालयाने (DRI - Directorate of Revenue Intelligence) मिझोरममधील सायतुल जिल्ह्यात तीन ट्रक अडवून 66,915 किलोग्रॅम वजनाच्या 'भारत युरिया'च्या 1,487 गोण्या जप्त केल्या. चुराचांदपूर, मणिपूर येथून आलेला हा साठा म्यानमारला बेकायदेशीर निर्यातीसाठी देशांतर्गत कृषी वाहिन्यांमधून वळवला जात असल्याचा आरोप आहे. अनुदानित खताच्या वाहतुकीसाठी वाहतूकदार वैध कागदपत्रे सादर करू शकले नसल्याने ही जप्ती सीमाशुल्क कायदा, 1962 (Customs Act, 1962) अंतर्गत करण्यात आली.",
+    "points": [
+     "DRI ने मिझोरममध्ये 66,915 किलोग्रॅम भारत युरिया जप्त केला.",
+     "हा युरिया म्यानमारला बेकायदेशीर निर्यातीसाठी वळवला जात असल्याचा संशय होता.",
+     "ही कारवाई सायतुल जिल्ह्यातील आयझॉल-सिंझॉल रस्त्यावर झाली.",
+     "भारत युरियाचे वितरण 'प्रधानमंत्री भारतीय जनउर्वरक योजने' (Pradhan Mantri Bhartiya Jan Urvarak Pariyojana) अंतर्गत केले जाते."
+    ],
+    "static_gk": "महसूल गुप्तचर महासंचालनालय (DRI) ही भारतातील तस्करीविरोधी सर्वोच्च गुप्तचर, तपास आणि कारवाई एजन्सी आहे.",
+    "mcqs": [
+     {
+      "question": "DRI ने 'भारत युरिया'चा साठा कोठे अडवला?",
+      "options": [
+       "चंफाई-झोखावथर सीमा",
+       "आयझॉल-सिंझॉल रोड, मिझोरम",
+       "चुराचांदपूर, मणिपूर",
+       "इम्फाळ विमानतळ"
+      ],
+      "explanation": "DRI ने मिझोरममधील सायतुल जिल्ह्यातील आयझॉल-सिंझॉल रस्त्यावर हे ट्रक अडवले."
+     },
+     {
+      "question": "भारतात 'भारत युरिया' कोणत्या उपक्रमांतर्गत सादर करण्यात आला आहे?",
+      "options": [
+       "वन नेशन वन फर्र्टिलायझर",
+       "प्रधानमंत्री कृषी सिंचाई योजना",
+       "सोईल हेल्थ कार्ड योजना",
+       "नॅशनल मिशन फॉर सस्टेनेबल ॲग्रीकल्चर"
+      ],
+      "explanation": "'भारत युरिया' हा भारत सरकारच्या 'वन नेशन वन फर्र्टिलायझर' (One Nation One Fertilizer) उपक्रमांतर्गत सुरू करण्यात आलेला ब्रँड आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Directorate of Revenue Intelligence",
+    "short": "DRI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Mizoram",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Myanmar",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Headquarters of Directorate of Revenue Intelligence: New Delhi",
+    "hi": "राजस्व-आसूचना निदेशालय का मुख्यालय: नई दिल्ली",
+    "mr": "महसूल गुप्तचर संचालनालय चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Capital of Mizoram: Aizawl",
+    "bn": "মিজোরাম-এর রাজধানী: আইজল",
+    "hi": "मिज़ोरम की राजधानी: आइज़ोल",
+    "mr": "मिझोरम ची राजधानी: ऐझॉल"
+   },
+   {
+    "en": "Capital of Myanmar: Naypyidaw",
+    "bn": "মিয়ানমার-এর রাজধানী: নেপিডো",
+    "hi": "म्यान्मार की राजधानी: नाएप्यीडॉ",
+    "mr": "म्यानमार ची राजधानी: नेपिडो"
+   },
+   {
+    "en": "Currency of Myanmar: kyat",
+    "bn": "মিয়ানমার-এর মুদ্রা: মিয়ানমার ক্যত",
+    "hi": "म्यान्मार की मुद्रा: म्यान्मार क्यात",
+    "mr": "म्यानमार चे चलन: म्यानमारी क्यात"
+   }
+  ]
+ },
+ {
+  "id": "4704765fb74e",
+  "date": "2026-12-18",
+  "time": "2026-12-18T22:56+05:30",
+  "region": "delhi",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351689",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Japan commits Rs. 6,624.22 crore ODA for Delhi Metro Phase 5A",
+    "one_liner": "Japan has committed an ODA loan of approximately Rs. 6,624.22 crore to India for the Delhi Mass Rapid Transport System Project (Phase 5A).",
+    "summary": "The Government of Japan has signed a loan agreement with India through the Japan International Cooperation Agency (JICA) for the Delhi Mass Rapid Transport System Project (Phase 5A). The project, estimated at Rs. 12,014.91 crore, involves three corridors spanning 16.076 km with 13 stations. These corridors aim to improve connectivity to Central Delhi, IGI Airport Terminal-1, and South Delhi, further strengthening the bilateral strategic partnership between India and Japan.",
+    "points": [
+     "Japan committed Rs. 6,624.22 crore as an ODA loan.",
+     "The project covers 16.076 km across three corridors.",
+     "Phase 5A includes 13 stations, comprising 10 underground and 3 elevated.",
+     "Key corridors include R.K. Ashram Marg to Indraprastha and Aerocity to IGD Airport T-1."
+    ],
+    "static_gk": "The Japan International Cooperation Agency (JICA) is a governmental agency that coordinates Official Development Assistance (ODA) for the government of Japan.",
+    "mcqs": [
+     {
+      "question": "What is the total estimated cost of the Delhi Mass Rapid Transport System Project (Phase 5A)?",
+      "options": [
+       "Rs. 6,624.22 crore",
+       "Rs. 12,014.91 crore",
+       "Rs. 10,000 crore",
+       "Rs. 15,500 crore"
+      ],
+      "explanation": "The estimated cost of the Delhi Mass Rapid Transport System (Phase 5A) project is Rs. 12,014.91 crore."
+     },
+     {
+      "question": "Which organisation signed the loan agreement with the Government of India for the Delhi Metro project?",
+      "options": [
+       "World Bank",
+       "Asian Development Bank",
+       "Japan International Cooperation Agency",
+       "New Development Bank"
+      ],
+      "explanation": "The loan agreement was signed between the Government of India and the Japan International Cooperation Agency (JICA)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "দিল্লি মেট্রো ফেজ 5A-এর জন্য 6,624.22 কোটি টাকার ODA প্রতিশ্রুতি দিল জাপান",
+    "one_liner": "দিল্লি মাস র‍্যাপিড ট্রান্সপোর্ট সিস্টেম প্রজেক্ট (ফেজ 5A)-এর জন্য জাপান ভারতকে আনুমানিক 6,624.22 কোটি টাকার ODA ঋণ দেওয়ার প্রতিশ্রুতি দিয়েছে।",
+    "summary": "জাপান সরকার জাপান ইন্টারন্যাশনাল কোঅপারেশন এজেন্সি (Japan International Cooperation Agency - JICA)-র মাধ্যমে দিল্লি মাস র‍্যাপিড ট্রান্সপোর্ট সিস্টেম প্রজেক্ট (ফেজ 5A)-এর জন্য ভারতের সাথে একটি ঋণ চুক্তি স্বাক্ষর করেছে। 12,014.91 কোটি টাকা আনুমানিক ব্যয়ের এই প্রকল্পটিতে 16.076 কিমি জুড়ে বিস্তৃত 13টি স্টেশনসহ তিনটি করিডোর রয়েছে। এই করিডোরগুলির লক্ষ্য মধ্য দিল্লি, IGI বিমানবন্দর টার্মিনাল-1 এবং দক্ষিণ দিল্লির সাথে যোগাযোগ উন্নত করা, যা ভারত ও জাপানের দ্বিপাক্ষিক কৌশলগত অংশীদারিত্বকে আরও শক্তিশালী করবে।",
+    "points": [
+     "জাপান ODA ঋণ হিসেবে 6,624.22 কোটি টাকা প্রদানের প্রতিশ্রুতি দিয়েছে।",
+     "প্রকল্পটি তিনটি করিডোর জুড়ে 16.076 কিমি এলাকা কভার করে।",
+     "ফেজ 5A-তে 13টি স্টেশন রয়েছে, যার মধ্যে 10টি ভূগর্ভস্থ এবং 3টি উড়াল (elevated)।",
+     "প্রধান করিডোরগুলির মধ্যে রয়েছে আর.কে. আশ্রম মার্গ থেকে ইন্দ্রপ্রস্থ এবং অ্যারোসিটি থেকে IGI বিমানবন্দর T-1।"
+    ],
+    "static_gk": "জাপান ইন্টারন্যাশনাল কোঅপারেশন এজেন্সি (JICA) হলো একটি সরকারি সংস্থা যা জাপান সরকারের জন্য অফিসিয়াল ডেভেলপমেন্ট অ্যাসিস্ট্যান্স (ODA) সমন্বয় করে।",
+    "mcqs": [
+     {
+      "question": "দিল্লি মাস র‍্যাপিড ট্রান্সপোর্ট সিস্টেম প্রজেক্ট (ফেজ 5A)-এর মোট আনুমানিক ব্যয় কত?",
+      "options": [
+       "6,624.22 কোটি টাকা",
+       "12,014.91 কোটি টাকা",
+       "10,000 কোটি টাকা",
+       "15,500 কোটি টাকা"
+      ],
+      "explanation": "দিল্লি মাস র‍্যাপিড ট্রান্সপোর্ট সিস্টেম (ফেজ 5A) প্রকল্পের আনুমানিক ব্যয় হলো 12,014.91 কোটি টাকা।"
+     },
+     {
+      "question": "দিল্লি মেট্রো প্রকল্পের জন্য ভারত সরকারের সাথে কোন সংস্থা ঋণ চুক্তি স্বাক্ষর করেছে?",
+      "options": [
+       "ওয়ার্ল্ড ব্যাংক",
+       "এশিয়ান ডেভেলপমেন্ট ব্যাংক",
+       "জাপান ইন্টারন্যাশনাল কোঅপারেশন এজেন্সি",
+       "নিউ ডেভেলপমেন্ট ব্যাংক"
+      ],
+      "explanation": "ভারত সরকার এবং জাপান ইন্টারন্যাশনাল কোঅপারেশন এজেন্সি (JICA)-এর মধ্যে এই ঋণ চুক্তিটি স্বাক্ষরিত হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "जापान ने दिल्ली मेट्रो फेज 5A के लिए 6,624.22 करोड़ रुपये के ODA की प्रतिबद्धता जताई",
+    "one_liner": "जापान ने दिल्ली मास रैपिड ट्रांजिट सिस्टम प्रोजेक्ट (फेज 5A) के लिए भारत को लगभग 6,624.22 करोड़ रुपये के ODA ऋण की प्रतिबद्धता जताई है।",
+    "summary": "जापान सरकार ने जापान इंटरनेशनल कोऑपरेशन एजेंसी (JICA) के माध्यम से दिल्ली मास रैपिड ट्रांजिट सिस्टम प्रोजेक्ट (फेज 5A) के लिए भारत के साथ एक ऋण समझौते पर हस्ताक्षर किए हैं। 12,014.91 करोड़ रुपये की अनुमानित इस परियोजना में 13 स्टेशनों के साथ 16.076 किमी के तीन कॉरिडोर शामिल हैं। इन कॉरिडोर का उद्देश्य सेंट्रल दिल्ली, IGI एयरपोर्ट टर्मिनल-1 और साउथ दिल्ली तक कनेक्टिविटी में सुधार करना है, जिससे भारत और जापान के बीच द्विपक्षीय रणनीतिक साझेदारी और मजबूत होगी।",
+    "points": [
+     "जापान ने ODA ऋण के रूप में 6,624.22 करोड़ रुपये की प्रतिबद्धता जताई।",
+     "यह परियोजना तीन कॉरिडोर में 16.076 किमी को कवर करती है।",
+     "फेज 5A में 13 स्टेशन शामिल हैं, जिनमें 10 भूमिगत और 3 एलिवेटेड हैं।",
+     "प्रमुख कॉरिडोर में आर.के. आश्रम मार्ग से इंद्रप्रस्थ और एयरोसिटी से IGD एयरपोर्ट T-1 शामिल हैं।"
+    ],
+    "static_gk": "जापान इंटरनेशनल कोऑपरेशन एजेंसी (JICA) एक सरकारी एजेंसी है जो जापान सरकार के लिए आधिकारिक विकास सहायता (ODA) का समन्वय करती है।",
+    "mcqs": [
+     {
+      "question": "दिल्ली मास रैपिड ट्रांजिट सिस्टम प्रोजेक्ट (फेज 5A) की कुल अनुमानित लागत क्या है?",
+      "options": [
+       "6,624.22 करोड़ रुपये",
+       "12,014.91 करोड़ रुपये",
+       "10,000 करोड़ रुपये",
+       "15,500 करोड़ रुपये"
+      ],
+      "explanation": "दिल्ली मास रैपिड ट्रांजिट सिस्टम (फेज 5A) परियोजना की अनुमानित लागत 12,014.91 करोड़ रुपये है।"
+     },
+     {
+      "question": "दिल्ली मेट्रो परियोजना के लिए भारत सरकार के साथ ऋण समझौते पर किस संगठन ने हस्ताक्षर किए?",
+      "options": [
+       "विश्व बैंक",
+       "एशियाई विकास बैंक",
+       "जापान इंटरनेशनल कोऑपरेशन एजेंसी",
+       "न्यू डेवलपमेंट बैंक"
+      ],
+      "explanation": "ऋण समझौते पर भारत सरकार और जापान इंटरनेशनल कोऑपरेशन एजेंसी (JICA) के बीच हस्ताक्षर किए गए थे।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "जपानकडून दिल्ली मेट्रो टप्पा 5A साठी 6,624.22 कोटी रुपयांचे ODA मंजूर",
+    "one_liner": "जपानने दिल्ली मास रॅपिड ट्रान्सपोर्ट सिस्टीम प्रकल्पासाठी (टप्पा 5A) भारताला अंदाजे 6,624.22 कोटी रुपयांचे ODA कर्ज देण्याचे वचन दिले आहे.",
+    "summary": "जपान सरकारने जपान इंटरनॅशनल कॉर्पोरेशन एजन्सी (JICA - Japan International Cooperation Agency) द्वारे दिल्ली मास रॅपिड ट्रान्सपोर्ट सिस्टीम प्रकल्पासाठी (टप्पा 5A) भारतासोबत कर्ज करारावर स्वाक्षरी केली आहे. 12,014.91 कोटी रुपये अंदाजित खर्चाच्या या प्रकल्पात 13 स्थानकांसह 16.076 किमी लांबीच्या तीन कॉरिडॉरचा समावेश आहे. या कॉरिडॉरचे उद्दिष्ट मध्य दिल्ली, आयजीआय विमानतळ टर्मिनल-1 आणि दक्षिण दिल्लीशी कनेक्टिव्हिटी सुधारणे हे आहे, ज्यामुळे भारत आणि जपानमधील द्विपक्षीय धोरणात्मक भागीदारी अधिक मजबूत होईल.",
+    "points": [
+     "जपानने ODA कर्ज म्हणून 6,624.22 कोटी रुपये देण्याचे वचन दिले.",
+     "हा प्रकल्प तीन कॉरिडॉरमध्ये 16.076 किमी क्षेत्र व्यापतो.",
+     "टप्पा 5A मध्ये 13 स्थानकांचा समावेश आहे, ज्यामध्ये 10 भूमिगत आणि 3 उन्नत (एलिव्हेटेड) आहेत.",
+     "प्रमुख कॉरिडॉरमध्ये आर.के. आश्रम मार्ग ते इंद्रप्रस्थ आणि एरोसिटी ते आयजीआय विमानतळ T-1 यांचा समावेश आहे."
+    ],
+    "static_gk": "जपान इंटरनॅशनल कॉर्पोरेशन एजन्सी (JICA) ही एक सरकारी एजन्सी आहे जी जपान सरकारसाठी अधिकृत विकास मदत (ODA - Official Development Assistance) समन्वयित करते.",
+    "mcqs": [
+     {
+      "question": "दिल्ली मास रॅपिड ट्रान्सपोर्ट सिस्टीम प्रकल्पाचा (टप्पा 5A) एकूण अंदाजित खर्च किती आहे?",
+      "options": [
+       "6,624.22 कोटी रुपये",
+       "12,014.91 कोटी रुपये",
+       "10,000 कोटी रुपये",
+       "15,500 कोटी रुपये"
+      ],
+      "explanation": "दिल्ली मास रॅपिड ट्रान्सपोर्ट सिस्टीम (टप्पा 5A) प्रकल्पाचा अंदाजित खर्च 12,014.91 कोटी रुपये आहे."
+     },
+     {
+      "question": "दिल्ली मेट्रो प्रकल्पासाठी भारत सरकारसोबत कोणी कर्ज करारावर स्वाक्षरी केली?",
+      "options": [
+       "जागतिक बँक",
+       "आशियाई विकास बँक",
+       "जपान इंटरनॅशनल कॉर्पोरेशन एजन्सी",
+       "न्यू डेव्हलपमेंट बँक"
+      ],
+      "explanation": "भारत सरकार आणि जपान इंटरनॅशनल कॉर्पोरेशन एजन्सी (JICA) यांच्यात कर्ज करारावर स्वाक्षरी झाली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Japan International Cooperation Agency",
+    "short": "JICA",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "Delhi",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Japan",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Japan International Cooperation Agency: Nibanchō"
+   },
+   {
+    "en": "Japan International Cooperation Agency was established in 1974",
+    "bn": "জাপান আন্তর্জাতিক সহযোগিতা সংস্থা প্রতিষ্ঠিত হয় 1974 সালে"
+   },
+   {
+    "en": "Capital of Japan: Tokyo",
+    "bn": "জাপান-এর রাজধানী: টোকিও",
+    "hi": "जापान की राजधानी: टोक्यो",
+    "mr": "जपान ची राजधानी: तोक्यो"
+   },
+   {
+    "en": "Currency of Japan: yen",
+    "bn": "জাপান-এর মুদ্রা: জাপানি ইয়েন",
+    "hi": "जापान की मुद्रा: जापानी येन",
+    "mr": "जपान चे चलन: जपानी येन"
+   }
+  ]
+ },
+ {
+  "id": "704c92309cac",
+  "date": "2026-12-18",
+  "time": "2026-12-18T22:56+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "State PSC"
+  ],
+  "source_name": "MEA",
+  "source_url": "https://www.mea.gov.in/press-releases?dtl/42090/Seventeenth_Meeting_of_the_IndiaNepal_Bilateral_Consultative_Group_on_Security_Issues_December_1718_2026",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "17th India-Nepal Bilateral Consultative Group on Security Issues held",
+    "one_liner": "The 17th meeting of the India-Nepal Bilateral Consultative Group on Security Issues took place in Kathmandu to discuss defence and security cooperation.",
+    "summary": "The seventeenth meeting of the India-Nepal Bilateral Consultative Group on Security Issues (INBCGSI) was held in Kathmandu on December 17-18, 2026. The discussions focused on strengthening bilateral defence ties, including equipment supplies, training, and joint military exercises. Both nations also reviewed cooperation in humanitarian assistance and disaster relief, particularly following the Bhotekoshi floods. The INBCGSI, established in 2003, remains the primary institutional mechanism for security dialogue between the two countries.",
+    "points": [
+     "The 17th INBCGSI meeting was held in Kathmandu.",
+     "The group was established in 2003 as an umbrella mechanism for security cooperation.",
+     "Discussions covered military training, joint exercises, and equipment supplies.",
+     "Cooperation in disaster relief was reviewed following the Bhotekoshi floods."
+    ],
+    "static_gk": "The India-Nepal Bilateral Consultative Group on Security Issues (INBCGSI) was established in 2003.",
+    "mcqs": [
+     {
+      "question": "Where was the 17th meeting of the India-Nepal Bilateral Consultative Group on Security Issues held?",
+      "options": [
+       "New Delhi",
+       "Kathmandu",
+       "Pokhara",
+       "Lucknow"
+      ],
+      "explanation": "The meeting was held in Kathmandu, Nepal, from December 17-18, 2026."
+     },
+     {
+      "question": "In which year was the India-Nepal Bilateral Consultative Group on Security Issues (INBCGSI) established?",
+      "options": [
+       "2000",
+       "2003",
+       "2005",
+       "2010"
+      ],
+      "explanation": "The INBCGSI was established in 2003 to serve as the institutional mechanism for security cooperation."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নিরাপত্তা সংক্রান্ত 17তম ভারত-নেপাল দ্বিপাক্ষিক পরামর্শদাতা গোষ্ঠীর বৈঠক অনুষ্ঠিত হলো",
+    "one_liner": "প্রতিরক্ষা ও নিরাপত্তা সহযোগিতা নিয়ে আলোচনার জন্য কাঠমান্ডুতে নিরাপত্তা সংক্রান্ত ভারত-নেপাল দ্বিপাক্ষিক পরামর্শদাতা গোষ্ঠীর 17তম বৈঠক অনুষ্ঠিত হয়েছে।",
+    "summary": "নিরাপত্তা সংক্রান্ত ভারত-নেপাল দ্বিপাক্ষিক পরামর্শদাতা গোষ্ঠী (India-Nepal Bilateral Consultative Group on Security Issues - INBCGSI)-র সপ্তদশ বৈঠকটি 2026 সালের 17-18 ডিসেম্বর কাঠমান্ডুতে অনুষ্ঠিত হয়। আলোচনায় সামরিক সরঞ্জাম সরবরাহ, প্রশিক্ষণ এবং যৌথ সামরিক মহড়া সহ দ্বিপাক্ষিক প্রতিরক্ষা সম্পর্ক জোরদার করার ওপর জোর দেওয়া হয়েছে। বিশেষ করে ভোটেকোশী বন্যার পর মানবিক সহায়তা ও দুর্যোগ ত্রাণে সহযোগিতাও উভয় দেশ পর্যালোচনা করেছে। 2003 সালে প্রতিষ্ঠিত INBCGSI হলো দুই দেশের মধ্যে নিরাপত্তা সংক্রান্ত আলোচনার প্রধান প্রাতিষ্ঠানিক প্রক্রিয়া।",
+    "points": [
+     "17তম INBCGSI বৈঠকটি কাঠমান্ডুতে অনুষ্ঠিত হয়েছিল।",
+     "নিরাপত্তা সহযোগিতার জন্য একটি প্রধান প্রক্রিয়া হিসেবে 2003 সালে এই গোষ্ঠীটি প্রতিষ্ঠিত হয়েছিল।",
+     "আলোচনায় সামরিক প্রশিক্ষণ, যৌথ মহড়া এবং সামরিক সরঞ্জাম সরবরাহ অন্তর্ভুক্ত ছিল।",
+     "ভোটেকোশী বন্যার পর দুর্যোগ ত্রাণে সহযোগিতা পর্যালোচনা করা হয়েছিল।"
+    ],
+    "static_gk": "নিরাপত্তা সংক্রান্ত ভারত-নেপাল দ্বিপাক্ষিক পরামর্শদাতা গোষ্ঠী (INBCGSI) 2003 সালে প্রতিষ্ঠিত হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "নিরাপত্তা সংক্রান্ত ভারত-নেপাল দ্বিপাক্ষিক পরামর্শদাতা গোষ্ঠীর 17তম বৈঠকটি কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "নতুন দিল্লি",
+       "কাঠমান্ডু",
+       "পোখরা",
+       "লখনউ"
+      ],
+      "explanation": "বৈঠকটি 2026 সালের 17-18 ডিসেম্বর নেপালের কাঠমান্ডুতে অনুষ্ঠিত হয়েছিল।"
+     },
+     {
+      "question": "কোন বছরে নিরাপত্তা সংক্রান্ত ভারত-নেপাল দ্বিপাক্ষিক পরামর্শদাতা গোষ্ঠী (INBCGSI) প্রতিষ্ঠিত হয়েছিল?",
+      "options": [
+       "2000",
+       "2003",
+       "2005",
+       "2010"
+      ],
+      "explanation": "নিরাপত্তা সহযোগিতার প্রাতিষ্ঠানিক প্রক্রিয়া হিসেবে কাজ করার জন্য 2003 সালে INBCGSI প্রতিষ্ঠিত হয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "17वीं भारत-नेपाल सुरक्षा मुद्दों पर द्विपक्षीय परामर्श समूह की बैठक आयोजित",
+    "one_liner": "भारत-नेपाल सुरक्षा मुद्दों पर द्विपक्षीय परामर्श समूह की 17वीं बैठक रक्षा और सुरक्षा सहयोग पर चर्चा के लिए काठमांडू में आयोजित की गई।",
+    "summary": "भारत-नेपाल सुरक्षा मुद्दों पर द्विपक्षीय परामर्श समूह (INBCGSI) की सत्रहवीं बैठक 17-18 दिसंबर, 2026 को काठमांडू में आयोजित की गई। चर्चाओं में उपकरण आपूर्ति, प्रशिक्षण और संयुक्त सैन्य अभ्यास सहित द्विपक्षीय रक्षा संबंधों को मजबूत करने पर ध्यान केंद्रित किया गया। दोनों देशों ने विशेष रूप से भोटेकोशी बाढ़ के बाद मानवीय सहायता और आपदा राहत में सहयोग की भी समीक्षा की। 2003 में स्थापित INBCGSI, दोनों देशों के बीच सुरक्षा वार्ता के लिए प्राथमिक संस्थागत तंत्र बना हुआ है।",
+    "points": [
+     "17वीं INBCGSI बैठक काठमांडू में आयोजित की गई।",
+     "इस समूह की स्थापना 2003 में सुरक्षा सहयोग के लिए एक व्यापक तंत्र के रूप में की गई थी।",
+     "चर्चाओं में सैन्य प्रशिक्षण, संयुक्त अभ्यास और उपकरण आपूर्ति शामिल थी।",
+     "भोटेकोशी बाढ़ के बाद आपदा राहत में सहयोग की समीक्षा की गई।"
+    ],
+    "static_gk": "भारत-नेपाल सुरक्षा मुद्दों पर द्विपक्षीय परामर्श समूह (INBCGSI) की स्थापना 2003 में हुई थी।",
+    "mcqs": [
+     {
+      "question": "भारत-नेपाल सुरक्षा मुद्दों पर द्विपक्षीय परामर्श समूह की 17वीं बैठक कहाँ आयोजित की गई थी?",
+      "options": [
+       "नई दिल्ली",
+       "काठमांडू",
+       "पोखरा",
+       "लखनऊ"
+      ],
+      "explanation": "यह बैठक 17-18 दिसंबर, 2026 को काठमांडू, नेपाल में आयोजित की गई थी।"
+     },
+     {
+      "question": "भारत-नेपाल सुरक्षा मुद्दों पर द्विपक्षीय परामर्श समूह (INBCGSI) की स्थापना किस वर्ष हुई थी?",
+      "options": [
+       "2000",
+       "2003",
+       "2005",
+       "2010"
+      ],
+      "explanation": "INBCGSI की स्थापना 2003 में सुरक्षा सहयोग के लिए संस्थागत तंत्र के रूप में कार्य करने के लिए की गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "सुरक्षा मुद्द्यांवर 17 वी भारत-नेपाळ द्विपक्षीय सल्लागार गट बैठक पार पडली",
+    "one_liner": "संरक्षण आणि सुरक्षा सहकार्यावर चर्चा करण्यासाठी काठमांडू येथे सुरक्षा मुद्द्यांवर भारत-नेपाळ द्विपक्षीय सल्लागार गटाची 17 वी बैठक पार पडली.",
+    "summary": "सुरक्षा मुद्द्यांवर भारत-नेपाळ द्विपक्षीय सल्लागार गटाची (INBCGSI - India-Nepal Bilateral Consultative Group on Security Issues) 17 वी बैठक 17-18 डिसेंबर 2026 रोजी काठमांडू येथे आयोजित करण्यात आली होती. यामध्ये उपकरणांचा पुरवठा, प्रशिक्षण आणि संयुक्त लष्करी सराव यासह द्विपक्षीय संरक्षण संबंध मजबूत करण्यावर चर्चा केंद्रित होती. दोन्ही देशांनी विशेषतः भोटेकोशीच्या पुरानंतर मानवतावादी मदत आणि आपत्ती निवारणातील सहकार्याचा आढावा घेतला. 2003 मध्ये स्थापन झालेली INBCGSI ही दोन्ही देशांमधील सुरक्षा संवादासाठी प्राथमिक संस्थात्मक यंत्रणा आहे.",
+    "points": [
+     "17 वी INBCGSI बैठक काठमांडू येथे झाली.",
+     "हा गट 2003 मध्ये सुरक्षा सहकार्यासाठी एक छत्री यंत्रणा म्हणून स्थापन करण्यात आला होता.",
+     "चर्चेत लष्करी प्रशिक्षण, संयुक्त सराव आणि उपकरणांचा पुरवठा समाविष्ट होता.",
+     "भोटेकोशीच्या पुरानंतर आपत्ती निवारणातील सहकार्याचा आढावा घेण्यात आला."
+    ],
+    "static_gk": "सुरक्षा मुद्द्यांवर भारत-नेपाळ द्विपक्षीय सल्लागार गट (INBCGSI) 2003 मध्ये स्थापन करण्यात आला होता.",
+    "mcqs": [
+     {
+      "question": "सुरक्षा मुद्द्यांवर भारत-नेपाळ द्विपक्षीय सल्लागार गटाची 17 वी बैठक कोठे झाली?",
+      "options": [
+       "नवी दिल्ली",
+       "काठमांडू",
+       "पोखरा",
+       "लखनऊ"
+      ],
+      "explanation": "ही बैठक 17-18 डिसेंबर 2026 दरम्यान काठमांडू, नेपाळ येथे पार पडली."
+     },
+     {
+      "question": "सुरक्षा मुद्द्यांवर भारत-नेपाळ द्विपक्षीय सल्लागार गट (INBCGSI) कोणत्या वर्षी स्थापन करण्यात आला?",
+      "options": [
+       "2000",
+       "2003",
+       "2005",
+       "2010"
+      ],
+      "explanation": "सुरक्षा सहकार्यासाठी संस्थात्मक यंत्रणा म्हणून काम करण्यासाठी 2003 मध्ये INBCGSI ची स्थापना करण्यात आली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of External Affairs",
+    "short": "MEA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Nepal",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 5,
+  "gk": [
+   {
+    "en": "Ministry of External Affairs was established in 1946",
+    "bn": "বিদেশ মন্ত্রক প্রতিষ্ঠিত হয় 1946 সালে",
+    "hi": "विदेश मन्त्रालय की स्थापना: 1946",
+    "mr": "परराष्ट्र मंत्रालय (भारत) ची स्थापना: 1946"
+   },
+   {
+    "en": "Capital of Nepal: Kathmandu",
+    "bn": "নেপাল-এর রাজধানী: কাঠমান্ডু",
+    "hi": "नेपाल की राजधानी: काठमांडू",
+    "mr": "नेपाळ ची राजधानी: काठमांडू"
+   },
+   {
+    "en": "Currency of Nepal: Nepalese rupee",
+    "bn": "নেপাল-এর মুদ্রা: নেপালি রুপি",
+    "hi": "नेपाल की मुद्रा: नेपाली रुपया",
+    "mr": "नेपाळ चे चलन: नेपाळी रुपया"
+   }
+  ]
+ },
+ {
+  "id": "fa271de81eed",
+  "date": "2026-12-18",
+  "time": "2026-12-18T22:56+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "SEBI",
+  "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "SEBI Holds Interaction with CSR Heads to Boost SSE Participation",
+    "one_liner": "SEBI conducted an interaction with CSR heads to encourage corporate participation in the Social Stock Exchange framework.",
+    "summary": "Securities and Exchange Board of India organized an interactive session with Corporate Social Responsibility leaders to encourage active participation in the Social Stock Exchange framework. The Social Stock Exchange framework offers a dedicated platform enabling social enterprises to raise funds for community development projects. Through this engagement, SEBI sought to increase awareness among corporate entities about leveraging the SSE platform for channeling CSR funds into social welfare initiatives.",
+    "points": [
+     "SEBI hosted an interactive meeting with corporate CSR heads.",
+     "The objective was to promote participation in the Social Stock Exchange (SSE) framework.",
+     "The SSE framework facilitates capital raising for social enterprises and non-profit organizations.",
+     "The initiative aims to streamline corporate social funding through regulated market mechanisms."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which market regulator hosted an interactive session with corporate CSR heads to promote participation in the Social Stock Exchange framework?",
+      "options": [
+       "Securities and Exchange Board of India",
+       "Reserve Bank of India",
+       "Insurance Regulatory and Development Authority of India",
+       "Pension Fund Regulatory and Development Authority"
+      ],
+      "explanation": "SEBI organized the interaction with CSR heads to boost corporate participation in the Social Stock Exchange (SSE) framework."
+     },
+     {
+      "question": "What was the main purpose of SEBI's meeting with CSR leaders in December 2026?",
+      "options": [
+       "To launch new sovereign gold bonds",
+       "To promote participation in the Social Stock Exchange framework",
+       "To mandate immediate listing of all start-ups",
+       "To change bank repo rate guidelines"
+      ],
+      "explanation": "SEBI held the interaction specifically to drive participation and awareness regarding the Social Stock Exchange (SSE) framework among CSR heads."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এসএসই (SSE) অংশগ্রহণ বাড়াতে সিএসআর (CSR) প্রধানদের সাথে বৈঠক করল সেবি (SEBI)",
+    "one_liner": "সোশ্যাল স্টক এক্সচেঞ্জ কাঠামোয় কর্পোরেট অংশগ্রহণকে উৎসাহিত করতে সিএসআর (CSR) প্রধানদের সাথে একটি মতবিনিময় সভার আয়োজন করল সেবি (SEBI)।",
+    "summary": "সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া (SEBI) সোশ্যাল স্টক এক্সচেঞ্জ কাঠামোয় সক্রিয় অংশগ্রহণকে উৎসাহিত করতে কর্পোরেট সোশ্যাল রেসপন্সিবিলিটি (CSR) নেতাদের সাথে একটি মতবিনিময় সভার আয়োজন করেছে। সোশ্যাল স্টক এক্সচেঞ্জ কাঠামোটি একটি বিশেষ প্ল্যাটফর্ম প্রদান করে যা সামাজিক প্রতিষ্ঠানগুলিকে জনকল্যাণমূলক প্রকল্পের জন্য তহবিল সংগ্রহ করতে সক্ষম করে। এই আলোচনার মাধ্যমে, সেবি (SEBI) সামাজিক কল্যাণমূলক উদ্যোগে সিএসআর (CSR) তহবিল ব্যবহারের উদ্দেশ্যে এসএসই (SSE) প্ল্যাটফর্ম সম্পর্কে কর্পোরেট সংস্থাগুলির মধ্যে সচেতনতা বাড়াতে চেয়েছে।",
+    "points": [
+     "সেবি (SEBI) কর্পোরেট সিএসআর (CSR) প্রধানদের সাথে একটি মতবিনিময় সভার আয়োজন করেছে।",
+     "এর উদ্দেশ্য ছিল সোশ্যাল স্টক এক্সচেঞ্জ (SSE) কাঠামোয় অংশগ্রহণকে উৎসাহিত করা।",
+     "এসএসই (SSE) কাঠামোটি সামাজিক প্রতিষ্ঠান এবং অলাভজনক সংস্থাগুলির জন্য মূলধন সংগ্রহের সুবিধা প্রদান করে।",
+     "এই উদ্যোগের লক্ষ্য হল নিয়ন্ত্রিত বাজার ব্যবস্থার মাধ্যমে কর্পোরেট সামাজিক অর্থায়নকে সুসংগঠিত করা।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "সোশ্যাল স্টক এক্সচেঞ্জ কাঠামোয় অংশগ্রহণ বৃদ্ধির জন্য কোন বাজার নিয়ন্ত্রক সংস্থা কর্পোরেট সিএসআর (CSR) প্রধানদের সাথে একটি মতবিনিময় সভার আয়োজন করেছিল?",
+      "options": [
+       "সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া",
+       "রিজার্ভ ব্যাঙ্ক অফ ইন্ডিয়া",
+       "ইন্স্যুরেন্স রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি অফ ইন্ডিয়া",
+       "পেনশন ফান্ড রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি"
+      ],
+      "explanation": "সোশ্যাল স্টক এক্সচেঞ্জ (SSE) কাঠামোয় কর্পোরেট অংশগ্রহণ বাড়ানোর জন্য সেবি (SEBI) সিএসআর (CSR) প্রধানদের সাথে এই মতবিনিময় সভার আয়োজন করেছিল।"
+     },
+     {
+      "question": "২০২৬ সালের ডিসেম্বরে সিএসআর (CSR) নেতাদের সাথে সেবি (SEBI)-র বৈঠকের প্রধান উদ্দেশ্য কী ছিল?",
+      "options": [
+       "নতুন সোভেরিন গোল্ড বন্ড চালু করা",
+       "সোশ্যাল স্টক এক্সচেঞ্জ কাঠামোয় অংশগ্রহণকে উৎসাহিত করা",
+       "সমস্ত স্টার্ট-আপের জন্য অবিলম্বে তালিকাভুক্তিকরণ বাধ্যতামূলক করা",
+       "ব্যাঙ্কের রেপো রেট নির্দেশিকা পরিবর্তন করা"
+      ],
+      "explanation": "সিএসআর (CSR) প্রধানদের মধ্যে সোশ্যাল স্টক এক্সচেঞ্জ (SSE) কাঠামো সম্পর্কে সচেতনতা ও অংশগ্রহণ বাড়াতে সেবি (SEBI) বিশেষভাবে এই বৈঠকের আয়োজন করেছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "SEBI ने SSE भागीदारी को बढ़ावा देने के लिए CSR प्रमुखों के साथ बातचीत की",
+    "one_liner": "SEBI ने सोशल स्टॉक एक्सचेंज ढांचे में कॉर्पोरेट भागीदारी को प्रोत्साहित करने के लिए CSR प्रमुखों के साथ एक संवाद आयोजित किया।",
+    "summary": "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) ने सोशल स्टॉक एक्सचेंज (SSE) ढांचे में सक्रिय भागीदारी को प्रोत्साहित करने के लिए कॉर्पोरेट सामाजिक उत्तरदायित्व (CSR) नेताओं के साथ एक संवादात्मक सत्र आयोजित किया। सोशल स्टॉक एक्सचेंज ढांचा एक समर्पित मंच प्रदान करता है जो सामाजिक उद्यमों को सामुदायिक विकास परियोजनाओं के लिए धन जुटाने में सक्षम बनाता है। इस जुड़ाव के माध्यम से, SEBI ने सामाजिक कल्याण पहलों में CSR फंड को चैनल करने के लिए SSE मंच का लाभ उठाने के बारे में कॉर्पोरेट संस्थाओं के बीच जागरूकता बढ़ाने का प्रयास किया।",
+    "points": [
+     "SEBI ने कॉर्पोरेट CSR प्रमुखों के साथ एक संवादात्मक बैठक की मेजबानी की।",
+     "इसका उद्देश्य सोशल स्टॉक एक्सचेंज (SSE) ढांचे में भागीदारी को बढ़ावा देना था।",
+     "SSE ढांचा सामाजिक उद्यमों और गैर-लाभकारी संगठनों के लिए पूंजी जुटाने की सुविधा प्रदान करता है।",
+     "यह पहल विनियमित बाजार तंत्र के माध्यम से कॉर्पोरेट सामाजिक फंडिंग को सुव्यवस्थित करने का लक्ष्य रखती है।"
+    ],
+    "static_gk": "सोशल स्टॉक एक्सचेंज (SSE) एक ऐसा मंच है जो सामाजिक उद्यमों को निवेशकों से धन जुटाने की अनुमति देता है।",
+    "mcqs": [
+     {
+      "question": "सोशल स्टॉक एक्सचेंज ढांचे में भागीदारी को बढ़ावा देने के लिए किस बाजार नियामक ने कॉर्पोरेट CSR प्रमुखों के साथ एक संवादात्मक सत्र की मेजबानी की?",
+      "options": [
+       "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI)",
+       "भारतीय रिज़र्व बैंक (RBI)",
+       "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI)",
+       "पेंशन फंड विनियामक और विकास प्राधिकरण (PFRDA)"
+      ],
+      "explanation": "SEBI ने सोशल स्टॉक एक्सचेंज (SSE) ढांचे में कॉर्पोरेट भागीदारी को बढ़ावा देने के लिए CSR प्रमुखों के साथ बातचीत का आयोजन किया।"
+     },
+     {
+      "question": "दिसंबर 2026 में CSR नेताओं के साथ SEBI की बैठक का मुख्य उद्देश्य क्या था?",
+      "options": [
+       "नए सॉवरेन गोल्ड बॉन्ड लॉन्च करना",
+       "सोशल स्टॉक एक्सचेंज ढांचे में भागीदारी को बढ़ावा देना",
+       "सभी स्टार्ट-अप्स की तत्काल लिस्टिंग को अनिवार्य करना",
+       "बैंक रेपो दर दिशानिर्देशों को बदलना"
+      ],
+      "explanation": "SEBI ने विशेष रूप से CSR प्रमुखों के बीच सोशल स्टॉक एक्सचेंज (SSE) ढांचे के बारे में भागीदारी और जागरूकता बढ़ाने के लिए यह बातचीत आयोजित की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "SSE मधील सहभाग वाढवण्यासाठी सेबीने सीएसआर प्रमुखांसोबत आयोजित केली संवाद बैठक",
+    "one_liner": "सोशियल स्टॉक एक्सचेंज (SSE) चौकटीत कॉर्पोरेट सहभागाला प्रोत्साहन देण्यासाठी सेबीने (SEBI) सीएसआर (CSR) प्रमुखांशी संवाद साधला.",
+    "summary": "भारतीय रोखे आणि विनिमय मंडळाने (Securities and Exchange Board of India - SEBI) सोशियल स्टॉक एक्सचेंज (Social Stock Exchange - SSE) चौकटीत सक्रिय सहभागाला प्रोत्साहन देण्यासाठी कॉर्पोरेट सोशल रिस्पॉन्सिबिलिटी (CSR) नेत्यांसोबत एका संवाद सत्राचे आयोजन केले. सोशियल स्टॉक एक्सचेंज चौकट ही सामाजिक उपक्रमांना समुदाय विकास प्रकल्पांसाठी निधी उभारणीस सक्षम करणारे एक समर्पित व्यासपीठ प्रदान करते. या संवादाद्वारे, सेबीने सामाजिक कल्याणकारी उपक्रमांमध्ये सीएसआर निधी वळवण्यासाठी एसएसई व्यासपीठाचा वापर करण्याबाबत कॉर्पोरेट संस्थांमध्ये जागरूकता वाढवण्याचा प्रयत्न केला.",
+    "points": [
+     "सेबीने कॉर्पोरेट सीएसआर (CSR) प्रमुखांसोबत एका संवाद बैठकीचे आयोजन केले.",
+     "सोशियल स्टॉक एक्सचेंज (SSE) चौकटीतील सहभागाला प्रोत्साहन देणे हा यामागचा उद्देश होता.",
+     "एसएसई (SSE) चौकट ही सामाजिक उपक्रम आणि नाफा-नाही संस्थांसाठी भांडवल उभारणी सुलभ करते.",
+     "नियमित बाजार यंत्रणेद्वारे कॉर्पोरेट सामाजिक निधी सुलभ करणे हे या उपक्रमाचे उद्दिष्ट आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "सोशियल स्टॉक एक्सचेंज चौकटीतील सहभागाला प्रोत्साहन देण्यासाठी कोणत्या बाजार नियमकाने कॉर्पोरेट सीएसआर प्रमुखांसोबत संवाद सत्राचे आयोजन केले होते?",
+      "options": [
+       "भारतीय रोखे आणि विनिमय मंडळ (SEBI)",
+       "भारतीय रिझर्व्ह बँक (RBI)",
+       "भारतीय विमा नियामक आणि विकास प्राधिकरण (IRDAI)",
+       "पेन्शन फंड नियामक आणि विकास प्राधिकरण (PFRDA)"
+      ],
+      "explanation": "सोशियल स्टॉक एक्सचेंज (SSE) चौकटीत कॉर्पोरेट सहभाग वाढवण्यासाठी सेबीने (SEBI) सीएसआर प्रमुखांसोबत या संवादाचे आयोजन केले होते."
+     },
+     {
+      "question": "डिसेंबर 2026 मध्ये सेबीच्या सीएसआर नेत्यांसोबत झालेल्या बैठकीचा मुख्य उद्देश काय होता?",
+      "options": [
+       "नवीन सॉव्हरेन गोल्ड बाँड्स सुरू करणे",
+       "सोशियल स्टॉक एक्सचेंज चौकटीतील सहभागाला प्रोत्साहन देणे",
+       "सर्व स्टार्ट-अप्सचे तत्काळ लिस्टिंग अनिवार्य करणे",
+       "बँक रेपो दर मार्गदर्शक तत्त्वांमध्ये बदल करणे"
+      ],
+      "explanation": "सेबीने सीएसआर प्रमुखांमध्ये सोशियल स्टॉक एक्सचेंज (SSE) चौकटीबद्दल जागरूकता आणि सहभाग वाढवण्यासाठी विशेषतः हा संवाद आयोजित केला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Securities and Exchange Board of India",
+    "short": "SEBI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Headquarters of Securities and Exchange Board of India: Mumbai",
+    "bn": "সিকিউরিটি অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া-এর সদর দপ্তর: মুম্বই",
+    "hi": "भारतीय प्रतिभूति और विनिमय बोर्ड का मुख्यालय: मुम्बई",
+    "mr": "सिक्‍युरिटीज अँड एक्‍स्चेंज बोर्ड ऑफ इंडिया चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Securities and Exchange Board of India was established in 1992",
+    "bn": "সিকিউরিটি অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া প্রতিষ্ঠিত হয় 1992 সালে",
+    "hi": "भारतीय प्रतिभूति और विनिमय बोर्ड की स्थापना: 1992",
+    "mr": "सिक्‍युरिटीज अँड एक्‍स्चेंज बोर्ड ऑफ इंडिया ची स्थापना: 1992"
+   }
+  ]
+ },
+ {
   "id": "7ad13008aad3",
   "date": "2026-12-18",
   "time": "2026-12-18T18:56+05:30",
@@ -60618,185 +62153,6 @@
   ],
   "importance": 8,
   "gk": []
- },
- {
-  "id": "fa271de81eed",
-  "date": "2026-12-08",
-  "time": "2026-12-08T20:57+05:30",
-  "region": "national",
-  "category": "banking",
-  "tags": [
-   "Bank",
-   "UPSC",
-   "SSC"
-  ],
-  "source_name": "SEBI",
-  "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
-  "answers": [
-   1,
-   1
-  ],
-  "langs": {
-   "en": {
-    "title": "SEBI Interacts with CSR Heads to Promote Social Stock Exchange Framework",
-    "one_liner": "SEBI held an interaction with Corporate Social Responsibility (CSR) heads to promote participation in the Social Stock Exchange Framework.",
-    "summary": "The Securities and Exchange Board of India (SEBI) organized an interaction session with Corporate Social Responsibility (CSR) heads on December 8, 2026. The objective of the engagement was to promote greater participation and awareness regarding the Social Stock Exchange (SSE) Framework.",
-    "points": [
-     "Regulator: Securities and Exchange Board of India (SEBI).",
-     "Target group: Corporate Social Responsibility (CSR) heads.",
-     "Objective: Promote participation in the Social Stock Exchange (SSE) Framework.",
-     "Press Release Number: 83/2026."
-    ],
-    "static_gk": "SEBI is headquartered in Mumbai, Maharashtra.",
-    "mcqs": [
-     {
-      "question": "Which regulatory body held an interaction with CSR heads regarding the SSE Framework?",
-      "options": [
-       "RBI",
-       "SEBI",
-       "IRDAI",
-       "PFRDA"
-      ],
-      "explanation": "SEBI held the interaction with CSR heads to promote participation in the SSE Framework."
-     },
-     {
-      "question": "What does SSE stand for in the context of the SEBI press release?",
-      "options": [
-       "Sustainable Stock Exchange",
-       "Social Stock Exchange",
-       "Securities and Social Enterprise",
-       "Small Scale Enterprise"
-      ],
-      "explanation": "SSE stands for Social Stock Exchange."
-     }
-    ]
-   },
-   "bn": {
-    "title": "সোশ্যাল স্টক এক্সচেঞ্জ কাঠামো প্রচারের জন্য সিএসই (SEBI)-র সিএসআর (CSR) প্রধানদের সাথে আলোচনা",
-    "one_liner": "সোশ্যাল স্টক এক্সচেঞ্জ কাঠামোতে অংশগ্রহণ প্রচারের জন্য সিএসই (SEBI) কর্পোরেট সোশ্যাল রেসপন্সিবিলিটি (CSR) প্রধানদের সাথে একটি বৈঠক করেছে।",
-    "summary": "সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া (SEBI) ২০২৬ সালের ৮ ডিসেম্বর কর্পোরেট সোশ্যাল রেসপন্সিবিলিটি (CSR) প্রধানদের সাথে একটি মতবিনিময় সেশনের আয়োজন করেছিল। এই যোগাযোগের উদ্দেশ্য ছিল সোশ্যাল স্টক এক্সচেঞ্জ (SSE) কাঠামো সম্পর্কিত বৃহত্তর অংশগ্রহণ এবং সচেতনতা প্রচার করা।",
-    "points": [
-     "নিয়ামক: সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া (SEBI)।",
-     "লক্ষ্য গোষ্ঠী: কর্পোরেট সোশ্যাল রেসপন্সিবিলিটি (CSR) প্রধানগণ।",
-     "উদ্দেশ্য: সোশ্যাল স্টক এক্সচেঞ্জ (SSE) কাঠামোতে অংশগ্রহণ প্রচার করা।",
-     "প্রেস বিজ্ঞপ্তি নম্বর: ৮৩/২০২৬।"
-    ],
-    "static_gk": "সিএসই (SEBI)-এর সদর দপ্তর মহারাষ্ট্রের মুম্বাইতে অবস্থিত।",
-    "mcqs": [
-     {
-      "question": "কোন নিয়ন্ত্রক সংস্থা এসএসই (SSE) কাঠামো সম্পর্কিত সিএসআর (CSR) প্রধানদের সাথে আলোচনা করেছে?",
-      "options": [
-       "আরবিআই (RBI)",
-       "সেবি (SEBI)",
-       "আইআরডিএআই (IRDAI)",
-       "পিএফআরডিএ (PFRDA)"
-      ],
-      "explanation": "এসইই (SSE) কাঠামোতে অংশগ্রহণ প্রচারের জন্য সেবি (SEBI) সিএসআর (CSR) প্রধানদের সাথে আলোচনা করেছে।"
-     },
-     {
-      "question": "সেবি-র প্রেস বিজ্ঞপ্তির প্রেক্ষাপটে এসএসই (SSE)-এর সম্পূর্ণ রূপ কী?",
-      "options": [
-       "সাস্টেইনেবল স্টক এক্সচেঞ্জ (Sustainable Stock Exchange)",
-       "সোশ্যাল স্টক এক্সচেঞ্জ (Social Stock Exchange)",
-       "সিকিউরিটিজ অ্যান্ড সোশ্যাল এন্টারপ্রাইজ (Securities and Social Enterprise)",
-       "স্মল স্কেল এন্টারপ্রাইজ (Small Scale Enterprise)"
-      ],
-      "explanation": "এসএসই (SSE)-এর সম্পূর্ণ রূপ হলো সোশ্যাল স্টক এক্সচেঞ্জ (Social Stock Exchange)।"
-     }
-    ]
-   },
-   "hi": {
-    "title": "सेबी ने सोशल स्टॉक एक्सचेंज फ्रेमवर्क को बढ़ावा देने के लिए सीएसआर प्रमुखों के साथ बातचीत की",
-    "one_liner": "सेबी ने सोशल स्टॉक एक्सचेंज फ्रेमवर्क में भागीदारी को बढ़ावा देने के लिए कॉर्पोरेट सामाजिक उत्तरदायित्व (CSR) प्रमुखों के साथ बातचीत की।",
-    "summary": "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) ने 8 दिसंबर 2026 को कॉर्पोरेट सामाजिक उत्तरदायित्व (CSR) प्रमुखों के साथ एक संवाद सत्र आयोजित किया। इस जुड़ाव का उद्देश्य सोशल स्टॉक एक्सचेंज (SSE) फ्रेमवर्क के संबंध में अधिक भागीदारी और जागरूकता को बढ़ावा देना था।",
-    "points": [
-     "नियामक: भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI)।",
-     "लक्ष्य समूह: कॉर्पोरेट सामाजिक उत्तरदायित्व (CSR) प्रमुख।",
-     "उद्देश्य: सोशल स्टॉक एक्सचेंज (SSE) फ्रेमवर्क में भागीदारी को बढ़ावा देना।",
-     "प्रेस विज्ञप्ति संख्या: 83/2026।"
-    ],
-    "static_gk": "सेबी का मुख्यालय मुंबई, महाराष्ट्र में है।",
-    "mcqs": [
-     {
-      "question": "किस विनियामक निकाय ने SSE फ्रेमवर्क के संबंध में CSR प्रमुखों के साथ बातचीत की?",
-      "options": [
-       "RBI",
-       "SEBI",
-       "IRDAI",
-       "PFRDA"
-      ],
-      "explanation": "सेबी ने SSE फ्रेमवर्क में भागीदारी को बढ़ावा देने के लिए CSR प्रमुखों के साथ बातचीत की।"
-     },
-     {
-      "question": "सेबी प्रेस विज्ञप्ति के संदर्भ में SSE का क्या अर्थ है?",
-      "options": [
-       "सस्टेनेबल स्टॉक एक्सचेंज",
-       "सोशल स्टॉक एक्सचेंज",
-       "सिक्योरिटीज एंड सोशल एंटरप्राइज",
-       "स्माल स्केल एंटरप्राइज"
-      ],
-      "explanation": "SSE का अर्थ सोशल स्टॉक एक्सचेंज है।"
-     }
-    ]
-   },
-   "mr": {
-    "title": "सोशल स्टॉक एक्सचेंज फ्रेमवर्कला प्रोत्साहन देण्यासाठी सेबीची सीएसआर प्रमुखांसोबत चर्चा",
-    "one_liner": "सोशल स्टॉक एक्सचेंज फ्रेमवर्कमधील सहभाग वाढवण्यासाठी सेबीने कॉर्पोरेट सोशल रिस्पॉन्सिबिलिटी (CSR) प्रमुखांसोबत संवाद साधला.",
-    "summary": "भारतीय सिक्युरिटीज अँड एक्सचेंज बोर्ड (SEBI) ने ८ डिसेंबर २०२६ रोजी कॉर्पोरेट सोशल रिस्पॉन्सिबिलिटी (CSR) प्रमुखांसोबत एक संवाद सत्राचे आयोजन केले. सोशल स्टॉक एक्सचेंज (SSE) फ्रेमवर्कबाबत अधिक सहभाग आणि जनजागृती वाढवणे हा या संवादाचा उद्देश होता.",
-    "points": [
-     "नियमक: सिक्युरिटीज अँड एक्सचेंज बोर्ड ऑफ इंडिया (SEBI).",
-     "लक्ष्य गट: कॉर्पोरेट सोशल रिस्पॉन्सिबिलिटी (CSR) प्रमुख.",
-     "उद्देश: सोशल स्टॉक एक्सचेंज (SSE) फ्रेमवर्कमधील सहभागास प्रोत्साहन देणे.",
-     "प्रेस विज्ञप्ति क्रमांक: ८३/२०२६."
-    ],
-    "static_gk": "सेबीचे मुख्यालय मुंबई, महाराष्ट्र येथे आहे.",
-    "mcqs": [
-     {
-      "question": "एसएसई (SSE) फ्रेमवर्कबाबत कोणत्या नियमक संस्थेने सीएसआर प्रमुखांसोबत संवाद साधला?",
-      "options": [
-       "RBI",
-       "SEBI",
-       "IRDAI",
-       "PFRDA"
-      ],
-      "explanation": "एसएसई फ्रेमवर्कमधील सहभाग वाढवण्यासाठी सेबीने सीएसआर प्रमुखांसोबत संवाद साधला."
-     },
-     {
-      "question": "सेबीच्या प्रेस विज्ञप्तिच्या संदर्भात SSE चा विस्तार काय आहे?",
-      "options": [
-       "सस्टेनेबल स्टॉक एक्सचेंज (Sustainable Stock Exchange)",
-       "सोशल स्टॉक एक्सचेंज (Social Stock Exchange)",
-       "सिक्युरिटीज अँड सोशल एंटरप्राइजेस (Securities and Social Enterprise)",
-       "स्मॉल स्केल एंटरप्राइज (Small Scale Enterprise)"
-      ],
-      "explanation": "SSE म्हणजे सोशल स्टॉक एक्सचेंज (Social Stock Exchange) होय."
-     }
-    ]
-   }
-  },
-  "entities": [
-   {
-    "name": "Securities and Exchange Board of India",
-    "short": "SEBI",
-    "kind": "organisation",
-    "indian": true
-   }
-  ],
-  "importance": 7,
-  "gk": [
-   {
-    "en": "Headquarters of Securities and Exchange Board of India: Mumbai",
-    "bn": "সিকিউরিটি অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া-এর সদর দপ্তর: মুম্বই",
-    "hi": "भारतीय प्रतिभूति और विनिमय बोर्ड का मुख्यालय: मुम्बई",
-    "mr": "सिक्‍युरिटीज अँड एक्‍स्चेंज बोर्ड ऑफ इंडिया चे मुख्यालय: मुंबई"
-   },
-   {
-    "en": "Securities and Exchange Board of India was established in 1992",
-    "bn": "সিকিউরিটি অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া প্রতিষ্ঠিত হয় 1992 সালে",
-    "hi": "भारतीय प्रतिभूति और विनिमय बोर्ड की स्थापना: 1992",
-    "mr": "सिक्‍युरिटीज अँड एक्‍स्चेंज बोर्ड ऑफ इंडिया ची स्थापना: 1992"
-   }
-  ]
  },
  {
   "id": "31a715a41579",
