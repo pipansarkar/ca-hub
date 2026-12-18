@@ -4780,5 +4780,42 @@
 "en": "National Center for Biotechnology Information was established in 1988"
 }
 ]
+},
+"organisation:True:indian institute of technology (indian school of mines) dhanbad": {
+"at": "2026-12-18",
+"facts": []
+},
+"organisation:True:india optel limited": {
+"at": "2026-12-18",
+"facts": []
+},
+"organisation:True:borosil renewables limited": {
+"at": "2026-12-18",
+"facts": []
+},
+"organisation:True:asiatic society, kolkata": {
+"at": "2026-12-18",
+"facts": []
+},
+"organisation:True:university of calcutta": {
+"at": "2026-12-18",
+"facts": [
+{
+"en": "Headquarters of University of Calcutta: Kolkata",
+"bn": "কলকাতা বিশ্ববিদ্যালয়-এর সদর দপ্তর: কলকাতা",
+"hi": "कोलकाता विश्वविद्यालय का मुख्यालय: कोलकाता",
+"mr": "कोलकाता विद्यापीठ चे मुख्यालय: कोलकाता"
+},
+{
+"en": "University of Calcutta was established in 1857",
+"bn": "কলকাতা বিশ্ববিদ্যালয় প্রতিষ্ঠিত হয় 1857 সালে",
+"hi": "कोलकाता विश्वविद्यालय की स्थापना: 1857",
+"mr": "कोलकाता विद्यापीठ ची स्थापना: 1857"
+}
+]
+},
+"organisation:True:ficci ladies organisation": {
+"at": "2026-12-18",
+"facts": []
 }
 }
