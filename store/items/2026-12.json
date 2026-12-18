@@ -1,5 +1,812 @@
 [
  {
+  "id": "7ad13008aad3",
+  "date": "2026-12-18",
+  "time": "2026-12-18T18:56+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351442",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "India Operates First International Flight Using Indigenously Produced Sustainable Aviation Fuel",
+    "one_liner": "Air India successfully operated its first international commercial flight from New Delhi to London using indigenously produced Sustainable Aviation Fuel (SAF).",
+    "summary": "Air India completed its first international commercial flight from New Delhi to London powered by indigenously produced Sustainable Aviation Fuel (SAF). The fuel was supplied by Indian Oil Corporation Limited (IOCL) and produced at its Panipat Refinery using used cooking oil. This initiative aligns with India's SAF blending targets of 1% by 2027, 2% by 2028, and 5% by 2030, supporting the global decarbonisation of aviation and the 'Atmanirbhar Bharat' vision.",
+    "points": [
+     "The flight operated from New Delhi to London using SAF produced at IOCL's Panipat Refinery.",
+     "India has set SAF blending targets of 1% by 2027, 2% by 2028, and 5% by 2030.",
+     "SAF can reduce lifecycle carbon emissions by up to 80% compared to conventional jet fuel.",
+     "The initiative supports the ICAO's Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA)."
+    ],
+    "static_gk": "The headquarters of the International Civil Aviation Organization (ICAO) is in Montreal, Canada.",
+    "mcqs": [
+     {
+      "question": "What is the SAF blending target set by India for international flights by the year 2030?",
+      "options": [
+       "1 percent",
+       "2 percent",
+       "5 percent",
+       "10 percent"
+      ],
+      "explanation": "India has announced SAF blending targets of 1% by 2027, 2% by 2028, and 5% by 2030 for international flights."
+     },
+     {
+      "question": "Which refinery produced the indigenous Sustainable Aviation Fuel used for the Air India flight?",
+      "options": [
+       "Mathura Refinery",
+       "Panipat Refinery",
+       "Mumbai Refinery",
+       "Paradip Refinery"
+      ],
+      "explanation": "The SAF used for the flight was indigenously produced at IndianOil’s Panipat Refinery."
+     }
+    ]
+   },
+   "bn": {
+    "title": "দেশীয়ভাবে উৎপাদিত সাস্টেইনেবল অ্যাভিয়েশন ফুয়েল ব্যবহার করে ভারত প্রথম আন্তর্জাতিক ফ্লাইট পরিচালনা করল",
+    "one_liner": "এয়ার ইন্ডিয়া (Air India) দেশীয়ভাবে উৎপাদিত সাস্টেইনেবল অ্যাভিয়েশন ফুয়েল (SAF) ব্যবহার করে নতুন দিল্লি থেকে লন্ডন পর্যন্ত তার প্রথম আন্তর্জাতিক বাণিজ্যিক ফ্লাইট সফলভাবে পরিচালনা করেছে।",
+    "summary": "এয়ার ইন্ডিয়া দেশীয়ভাবে উৎপাদিত সাস্টেইনেবল অ্যাভিয়েশন ফুয়েল (SAF) দ্বারা পরিচালিত নতুন দিল্লি থেকে লন্ডন পর্যন্ত তার প্রথম আন্তর্জাতিক বাণিজ্যিক ফ্লাইট সম্পন্ন করেছে। এই জ্বালানি ইন্ডিয়ান ওয়েল কর্পোরেশন লিমিটেড (IOCL) দ্বারা সরবরাহ করা হয়েছিল এবং ব্যবহৃত রান্নার তেল ব্যবহার করে তাদের পানিপথ রিফাইনারিতে এটি উৎপাদিত হয়েছিল। এই উদ্যোগটি ২০২৭ সালের মধ্যে ১%, ২০২৮ সালের মধ্যে ২% এবং ২০৩০ সালের মধ্যে ৫% এসএএফ মিশ্রণের ভারতের লক্ষ্যের সাথে সঙ্গতিপূর্ণ, যা বিমান চালনার বৈশ্বিক ডিকার্বোনাইজেশন এবং 'আত্মনির্ভর ভারত' দৃষ্টিভঙ্গিকে সমর্থন করে।",
+    "points": [
+     "ফ্লাইটটি আইওসিএল (IOCL)-এর পানিপথ রিফাইনারিতে উৎপাদিত এসএএফ (SAF) ব্যবহার করে নতুন দিল্লি থেকে লন্ডনে পরিচালিত হয়েছিল।",
+     "ভারত ২০২৭ সালের মধ্যে ১%, ২০২৮ সালের মধ্যে ২% এবং ২০৩০ সালের মধ্যে ৫% এসএএফ মিশ্রণের লক্ষ্য নির্ধারণ করেছে।",
+     "প্রচলিত জেট জ্বালানির তুলনায় এসএএফ জীবনচক্রের কার্বন নির্গমন ৮০% পর্যন্ত হ্রাস করতে পারে।",
+     "এই উদ্যোগটি আইসিএও (ICAO)-এর কার্বন অফসেটিং অ্যান্ড রিডাকশন স্কিম ফর ইন্টারন্যাশনাল অ্যাভিয়েশন (CORSIA)-কে সমর্থন করে।"
+    ],
+    "static_gk": "ইন্টারন্যাশনাল সিভিল অ্যাভিয়েশন অর্গানাইজেশন (ICAO)-এর সদর দপ্তর কানাডার মন্ট্রিঅলে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "২০৩০ সালের মধ্যে আন্তর্জাতিক ফ্লাইটের জন্য ভারত কত শতাংশ এসএএফ (SAF) মিশ্রণের লক্ষ্য নির্ধারণ করেছে?",
+      "options": [
+       "১ শতাংশ",
+       "২ শতাংশ",
+       "৫ শতাংশ",
+       "১০ শতাংশ"
+      ],
+      "explanation": "ভারত আন্তর্জাতিক ফ্লাইটের জন্য ২০২৭ সালের মধ্যে ১%, ২০২৮ সালের মধ্যে ২% এবং ২০৩০ সালের মধ্যে ৫% এসএএফ মিশ্রণের লক্ষ্য ঘোষণা করেছে।"
+     },
+     {
+      "question": "এয়ার ইন্ডিয়ার ফ্লাইটে ব্যবহৃত দেশীয় সাস্টেইনেবল অ্যাভিয়েশন ফুয়েল কোন শোধনাগারে উৎপাদিত হয়েছিল?",
+      "options": [
+       "মথুরা রিফাইনারি",
+       "পানিপথ রিফাইনারি",
+       "মুম্বাই রিফাইনারি",
+       "পারাদীপ রিফাইনারি"
+      ],
+      "explanation": "ফ্লাইটে ব্যবহৃত এসএএফ-টি ইন্ডিয়ানওয়েলের পানিপথ রিফাইনারিতে দেশীয়ভাবে উৎপাদিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत ने स्वदेशी रूप से उत्पादित सस्टेनेबल एविएशन फ्यूल का उपयोग करके पहली अंतर्राष्ट्रीय उड़ान का संचालन किया",
+    "one_liner": "एयर इंडिया ने स्वदेशी रूप से उत्पादित सस्टेनेबल एविएशन फ्यूल (SAF) का उपयोग करके नई दिल्ली से लंदन के लिए अपनी पहली अंतर्राष्ट्रीय व्यावसायिक उड़ान का सफलतापूर्वक संचालन किया।",
+    "summary": "एयर इंडिया ने स्वदेशी रूप से उत्पादित सस्टेनेबल एविएशन फ्यूल (SAF) से संचालित नई दिल्ली से लंदन के लिए अपनी पहली अंतर्राष्ट्रीय व्यावसायिक उड़ान पूरी की। यह ईंधन इंडियन ऑयल कॉर्पोरेशन लिमिटेड (IOCL) द्वारा आपूर्ति किया गया था और इसकी पानीपत रिफाइनरी में इस्तेमाल किए गए खाना पकाने के तेल का उपयोग करके निर्मित किया गया था। यह पहल 2027 तक 1%, 2028 तक 2% और 2030 तक 5% के भारत के SAF सम्मिश्रण लक्ष्यों के अनुरूप है, जो विमानन के वैश्विक डीकार्बोनाइजेशन और 'आत्मनिर्भर भारत' दृष्टिकोण का समर्थन करती है।",
+    "points": [
+     "यह उड़ान IOCL की पानीपत रिफाइनरी में उत्पादित SAF का उपयोग करके नई दिल्ली से लंदन के लिए संचालित की गई थी।",
+     "भारत ने SAF सम्मिश्रण लक्ष्य 2027 तक 1%, 2028 तक 2% और 2030 तक 5% निर्धारित किए हैं।",
+     "पारंपरिक जेट ईंधन की तुलना में SAF लाइफसाइकिल कार्बन उत्सर्जन को 80% तक कम कर सकता है।",
+     "यह पहल ICAO की कार्बन ऑफसेटिंग एंड रिडक्शन स्कीम फॉर इंटरनेशनल एविएशन (CORSIA) का समर्थन करती है।"
+    ],
+    "static_gk": "अंतर्राष्ट्रीय नागरिक उड्डयन संगठन (ICAO) का मुख्यालय मॉन्ट्रियल, कनाडा में है।",
+    "mcqs": [
+     {
+      "question": "वर्ष 2030 तक अंतर्राष्ट्रीय उड़ानों के लिए भारत द्वारा निर्धारित SAF सम्मिश्रण लक्ष्य क्या है?",
+      "options": [
+       "1 प्रतिशत",
+       "2 प्रतिशत",
+       "5 प्रतिशत",
+       "10 प्रतिशत"
+      ],
+      "explanation": "भारत ने अंतर्राष्ट्रीय उड़ानों के लिए 2027 तक 1%, 2028 तक 2% और 2030 तक 5% के SAF सम्मिश्रण लक्ष्यों की घोषणा की है।"
+     },
+     {
+      "question": "एयर इंडिया की उड़ान के लिए उपयोग किए गए स्वदेशी सस्टेनेबल एविएशन फ्यूल का उत्पादन किस रिफाइनरी ने किया?",
+      "options": [
+       "मथुरा रिफाइनरी",
+       "पानीपत रिफाइनरी",
+       "मुंबई रिफाइनरी",
+       "पारादीप रिफाइनरी"
+      ],
+      "explanation": "उड़ान के लिए उपयोग किया गया SAF इंडियन ऑयल की पानीपत रिफाइनरी में स्वदेशी रूप से उत्पादित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "स्वदेशी बनावटीच्या टिकवणूकदार विमान इंधनाचा (Sustainable Aviation Fuel - SAF) वापर करून भारताने चालवली पहिली आंतरराष्ट्रीय विमान उड्डाण सेवा",
+    "one_liner": "एअर इंडियाने (Air India) स्वदेशी बनावटीच्या टिकवणूकदार विमान इंधनाचा (Sustainable Aviation Fuel - SAF) वापर करून नवी दिल्ली ते लंडन ही पहिली आंतरराष्ट्रीय व्यावसायिक विमान उड्डाण सेवा यशस्वीपणे पार पाडली.",
+    "summary": "एअर इंडियाने स्वदेशी बनावटीच्या टिकवणूकदार विमान इंधनावर (Sustainable Aviation Fuel - SAF) चालणारी नवी दिल्ली ते लंडन ही पहिली आंतरराष्ट्रीय व्यावसायिक विमान उड्डाण सेवा पूर्ण केली. इंडियन ऑइल कॉर्पोरेशन लिमिटेडने (Indian Oil Corporation Limited - IOCL) हे इंधन पुरवले होते आणि त्यांच्या पानिपत रिफायनरीमध्ये वापरलेल्या स्वयंपाकाच्या तेलापासून ते तयार करण्यात आले होते. हा उपक्रम भारताच्या 2027 पर्यंत 1%, 2028 पर्यंत 2% आणि 2030 पर्यंत 5% या एसएएफ (SAF) मिश्रणाच्या लक्ष्यांशी सुसंगत आहे, ज्यामुळे विमानांच्या जागतिक डीकार्बनायझेशनला आणि 'आत्मनिर्भर भारत' व्हिजनला पाठिंबा मिळतो.",
+    "points": [
+     "आयओसीएल (IOCL) च्या पानिपत रिफायनरीमध्ये उत्पादित एसएएफ (SAF) चा वापर करून हे उड्डाण नवी दिल्ली ते लंडन दरम्यान चालवण्यात आले.",
+     "भारताने 2027 पर्यंत 1%, 2028 पर्यंत 2% आणि 2030 पर्यंत 5% एसएएफ (SAF) मिश्रणाचे लक्ष्य ठेवले आहे.",
+     "पारंपरिक जेट इंधनाच्या तुलनेत एसएएफ (SAF) मुळे लाईफसायकल कार्बन उत्सर्जनात 80% पर्यंत घट होऊ शकते.",
+     "हा उपक्रम आयसीएओ (ICAO) च्या कार्बन ऑफसेटिंग अँड रिडक्शन स्कीम फॉर इंटरनॅशनल एव्हिएशन (Carbon Offsetting and Reduction Scheme for International Aviation - CORSIA) चे समर्थन करतो."
+    ],
+    "static_gk": "आंतरराष्ट्रीय नागरी विमान वाहतूक संघटनेचे (International Civil Aviation Organization - ICAO) मुख्यालय मॉन्ट्रियल, कॅनडा येथे आहे.",
+    "mcqs": [
+     {
+      "question": "2030 या वर्षापर्यंत आंतरराष्ट्रीय उड्डाणांसाठी भारताने किती टक्के एसएएफ (SAF) मिश्रणाचे लक्ष्य निश्चित केले आहे?",
+      "options": [
+       "1 टक्के",
+       "2 टक्के",
+       "5 टक्के",
+       "10 टक्के"
+      ],
+      "explanation": "भारताने आंतरराष्ट्रीय उड्डाणांसाठी 2027 पर्यंत 1%, 2028 पर्यंत 2% आणि 2030 पर्यंत 5% एसएएफ (SAF) मिश्रणाची उद्दिष्टे जाहीर केली आहेत."
+     },
+     {
+      "question": "एअर इंडियाच्या उड्डाणासाठी वापरलेले स्वदेशी टिकाऊ विमान इंधन कोणत्या रिफायनरीने तयार केले?",
+      "options": [
+       "मथुरा रिफायनरी",
+       "पानिपत रिफायनरी",
+       "मुंबई रिफायनरी",
+       "पारदीप रिफायनरी"
+      ],
+      "explanation": "उड्डाणासाठी वापरलेले एसएएफ (SAF) हे इंडियन ऑइलच्या पानिपत रिफायनरीमध्ये स्वदेशी तंत्रज्ञानाने तयार केले गेले होते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Air India",
+    "short": "AI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Oil Corporation Limited",
+    "short": "IOCL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Civil Aviation",
+    "short": "MoCA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "International Civil Aviation Organization",
+    "short": "ICAO",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Air India: Gurgaon",
+    "bn": "এয়ার ইন্ডিয়া-এর সদর দপ্তর: গুরুগ্রাম",
+    "hi": "एअर इंडिया का मुख्यालय: गुरुग्राम",
+    "mr": "एअर इंडिया चे मुख्यालय: गुरगांव"
+   },
+   {
+    "en": "Air India was established in 1932",
+    "bn": "এয়ার ইন্ডিয়া প্রতিষ্ঠিত হয় 1932 সালে",
+    "hi": "एअर इंडिया की स्थापना: 1932",
+    "mr": "एअर इंडिया ची स्थापना: 1932"
+   },
+   {
+    "en": "Headquarters of Indian Oil Corporation: New Delhi",
+    "bn": "ইন্ডিয়ান অয়েল কর্পোরেশন-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड का मुख्यालय: नई दिल्ली",
+    "mr": "इंडियन ऑइल कॉर्पोरेशन चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Oil Corporation was established in 1959",
+    "bn": "ইন্ডিয়ান অয়েল কর্পোরেশন প্রতিষ্ঠিত হয় 1959 সালে",
+    "hi": "इण्डियन ऑयल कॉर्पोरेशन लिमिटेड की स्थापना: 1959",
+    "mr": "इंडियन ऑइल कॉर्पोरेशन ची स्थापना: 1959"
+   },
+   {
+    "en": "Headquarters of Ministry of Civil Aviation: New Delhi",
+    "bn": "অসামরিক বিমান পরিবহন মন্ত্রণালয় (ভারত)-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "नागरिक उड्डयन मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+    "mr": "नागरी विमान वाहतूक मंत्रालय चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "International Civil Aviation Organization was established in 1944",
+    "bn": "আন্তর্জাতিক বেসামরিক বিমান চলাচল সংস্থা প্রতিষ্ঠিত হয় 1944 সালে",
+    "hi": "अन्तर्राष्ट्रीय नागर विमानन संगठन की स्थापना: 1944",
+    "mr": "आंतरराष्ट्रीय नागरी उड्डाण संस्था ची स्थापना: 1944"
+   }
+  ]
+ },
+ {
+  "id": "de3db8361815",
+  "date": "2026-12-18",
+  "time": "2026-12-18T18:56+05:30",
+  "region": "haryana",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351409",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "India’s Largest Single-site Government-owned Commercial Data Centre Inaugurated in Manesar",
+    "one_liner": "The POWERGRID Data Centre at Manesar, Haryana, was inaugurated as India's largest single-site, government-owned commercial data centre.",
+    "summary": "The POWERGRID Data Centre in Manesar, Haryana, was inaugurated by the Union Minister of Power. Built by the Power Grid Corporation of India Limited (POWERGRID) at an investment of ₹440 crore, the facility is the largest government-owned data centre in the Delhi NCR region. It features a 14MW capacity, is Tier III certified, and is designed to support India's digital infrastructure and AI ambitions through a sovereign cloud platform.",
+    "points": [
+     "The data centre is located in Manesar, Haryana, and covers 1.1 acres.",
+     "It has an initial capacity of 250 racks, scalable up to 1,000 racks.",
+     "The facility is built for Seismic Zone IV and is Tier III certified.",
+     "It was developed by POWERGRID through its telecom arm, PowerTel."
+    ],
+    "static_gk": "POWERGRID is a Maharatna Central Public Sector Enterprise (CPSE) under the Ministry of Power.",
+    "mcqs": [
+     {
+      "question": "Where is India’s largest single-site, government-owned commercial data centre located?",
+      "options": [
+       "Gurgaon",
+       "Manesar",
+       "New Delhi",
+       "Chennai"
+      ],
+      "explanation": "The POWERGRID Data Centre is located at Manesar, Haryana."
+     },
+     {
+      "question": "Which organization owns and operates the newly inaugurated data centre in Manesar?",
+      "options": [
+       "MeitY",
+       "BHEL",
+       "POWERGRID",
+       "NTPC"
+      ],
+      "explanation": "The facility is owned, operated, and managed by POWERGRID."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মানেসরে ভারতের বৃহত্তম সিঙ্গেল-সাইট সরকারি মালিকানাধীন বাণিজ্যিক ডেটা সেন্টার উদ্বোধন করা হয়েছে",
+    "one_liner": "হরিয়ানার মানেসরে পাওয়াগ্রিড (POWERGRID) ডেটা সেন্টারটি ভারতের বৃহত্তম সিঙ্গেল-সাইট, সরকারি মালিকানাধীন বাণিজ্যিক ডেটা সেন্টার হিসেবে উদ্বোধন করা হয়েছে।",
+    "summary": "হরিয়ানার মানেসরে পাওয়াগ্রিড (POWERGRID) ডেটা সেন্টারটি কেন্দ্রীয় বিদ্যুৎ মন্ত্রী কর্তৃক উদ্বোধন করা হয়েছে। পাওয়ার গ্রিড কর্পোরেশন অফ ইন্ডিয়া লিমিটেড (POWERGRID) দ্বারা 440 কোটি টাকা বিনিয়োগে তৈরি এই সুবিধাটি দিল্লি এনসিআর (Delhi NCR) অঞ্চলের বৃহত্তম সরকারি মালিকানাধীন ডেটা সেন্টার। এটি 14MW ক্ষমতা সম্পন্ন, Tier III সনদপ্রাপ্ত এবং একটি সার্বভৌম ক্লাউড প্ল্যাটফর্মের মাধ্যমে ভারতের ডিজিটাল পরিকাঠামো ও এআই (AI) লক্ষ্যকে সহায়তা করার জন্য ডিজাইন করা হয়েছে।",
+    "points": [
+     "ডেটা সেন্টারটি হরিয়ানার মানেসরে অবস্থিত এবং এটি 1.1 একর এলাকা জুড়ে বিস্তৃত।",
+     "এর প্রাথমিক ক্ষমতা 250টি র‍্যাক, যা 1,000টি র‍্যাক পর্যন্ত বৃদ্ধি করা সম্ভব।",
+     "সুবিধাটি ভূকম্পন অঞ্চল IV (Seismic Zone IV)-এর জন্য নির্মিত এবং Tier III সনদপ্রাপ্ত।",
+     "এটি পাওয়াগ্রিড (POWERGRID) দ্বারা তার টেলিকম শাখা পাওয়ারটেল (PowerTel)-এর মাধ্যমে তৈরি করা হয়েছে।"
+    ],
+    "static_gk": "পাওয়াগ্রিড (POWERGRID) হল বিদ্যুৎ মন্ত্রকের অধীনে একটি মহারত্ন কেন্দ্রীয় রাষ্ট্রায়ত্ত সংস্থা (CPSE)।",
+    "mcqs": [
+     {
+      "question": "ভারতের বৃহত্তম সিঙ্গেল-সাইট, সরকারি মালিকানাধীন বাণিজ্যিক ডেটা সেন্টারটি কোথায় অবস্থিত?",
+      "options": [
+       "গুরগাঁও",
+       "মানেসর",
+       "নতুন দিল্লি",
+       "চেন্নাই"
+      ],
+      "explanation": "পাওয়াগ্রিড (POWERGRID) ডেটা সেন্টারটি হরিয়ানার মানেসরে অবস্থিত।"
+     },
+     {
+      "question": "মানেসরে নতুন উদ্বোধন করা ডেটা সেন্টারটির মালিকানা ও পরিচালনায় কোন সংস্থা রয়েছে?",
+      "options": [
+       "MeitY",
+       "BHEL",
+       "POWERGRID",
+       "NTPC"
+      ],
+      "explanation": "এই সুবিধাটির মালিকানা, পরিচালনা এবং ব্যবস্থাপনায় রয়েছে পাওয়াগ্রিড (POWERGRID)।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मानेसर में भारत के सबसे बड़े सिंगल-साइट सरकारी स्वामित्व वाले वाणिज्यिक डेटा सेंटर का उद्घाटन किया गया",
+    "one_liner": "हरियाणा के मानेसर में पावरग्रिड (POWERGRID) डेटा सेंटर का उद्घाटन भारत के सबसे बड़े सिंगल-साइट, सरकारी स्वामित्व वाले वाणिज्यिक डेटा सेंटर के रूप में किया गया।",
+    "summary": "हरियाणा के मानेसर में पावरग्रिड डेटा सेंटर का उद्घाटन केंद्रीय विद्युत मंत्री द्वारा किया गया। पावर ग्रिड कॉर्पोरेशन ऑफ इंडिया लिमिटेड (POWERGRID) द्वारा ₹440 करोड़ के निवेश से निर्मित यह सुविधा दिल्ली NCR क्षेत्र में सबसे बड़ा सरकारी स्वामित्व वाला डेटा सेंटर है। इसमें 14MW क्षमता है, यह टियर III प्रमाणित है, और इसे संप्रभु क्लाउड प्लेटफॉर्म के माध्यम से भारत के डिजिटल बुनियादी ढांचे और AI महत्वाकांक्षाओं का समर्थन करने के लिए डिज़ाइन किया गया है।",
+    "points": [
+     "डेटा सेंटर हरियाणा के मानेसर में स्थित है और 1.1 एकड़ क्षेत्र को कवर करता है।",
+     "इसकी प्रारंभिक क्षमता 250 रैक है, जिसे 1,000 रैक तक बढ़ाया जा सकता है।",
+     "यह सुविधा सीस्मिक ज़ोन IV के लिए निर्मित है और टियर III प्रमाणित है।",
+     "इसे पावरग्रिड द्वारा अपनी दूरसंचार शाखा, पॉवरटेल (PowerTel) के माध्यम से विकसित किया गया था।"
+    ],
+    "static_gk": "पावरग्रिड (POWERGRID) विद्युत मंत्रालय के तहत एक महारत्न केंद्रीय सार्वजनिक क्षेत्र उद्यम (CPSE) है।",
+    "mcqs": [
+     {
+      "question": "भारत का सबसे बड़ा सिंगल-साइट, सरकारी स्वामित्व वाला वाणिज्यिक डेटा सेंटर कहां स्थित है?",
+      "options": [
+       "गुड़गांव",
+       "मानेसर",
+       "नई दिल्ली",
+       "चेन्नई"
+      ],
+      "explanation": "पावरग्रिड डेटा सेंटर मानेसर, हरियाणा में स्थित है।"
+     },
+     {
+      "question": "मानेसर में नए उद्घाटन किए गए डेटा सेंटर का स्वामित्व और संचालन किस संगठन के पास है?",
+      "options": [
+       "MeitY",
+       "BHEL",
+       "POWERGRID",
+       "NTPC"
+      ],
+      "explanation": "यह सुविधा पावरग्रिड (POWERGRID) के स्वामित्व, संचालन और प्रबंधन में है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "मानेसरमध्ये भारतातील सर्वात मोठ्या एकाच ठिकाणच्या सरकारी मालकीच्या व्यावसायिक डेटा सेंटरचे उद्घाटन",
+    "one_liner": "हरियाणातील मानेसर येथील पॉवरग्रिड डेटा सेंटरचे (POWERGRID Data Centre) भारतातील सर्वात मोठे एकाच ठिकाणचे, सरकारी मालकीचे व्यावसायिक डेटा सेंटर म्हणून उद्घाटन करण्यात आले.",
+    "summary": "हरियाणातील मानेसर येथील पॉवरग्रिड डेटा सेंटरचे उद्घाटन केंद्रीय ऊर्जा मंत्र्यांच्या हस्ते करण्यात आले. पॉवर ग्रिड कॉर्पोरेशन ऑफ इंडिया लिमिटेडने (Power Grid Corporation of India Limited - POWERGRID) ₹440 कोटींच्या गुंतवणुकीतून उभारलेली ही सुविधा दिल्ली एनसीआर (NCR) क्षेत्रातील सरकारी मालकीचे सर्वात मोठे डेटा सेंटर आहे. यात 14MW ची क्षमता आहे, हे टियर III (Tier III) प्रमाणित आहे आणि सार्वभौम क्लाउड प्लॅटफॉर्मद्वारे भारताच्या डिजिटल पायाभूत सुविधांना आणि एआय (AI) आकांक्षांना पाठिंबा देण्यासाठी डिझाइन केले आहे.",
+    "points": [
+     "हे डेटा सेंटर मानेसर, हरियाणा येथे स्थित असून ते 1.1 एकर क्षेत्रावर पसरलेले आहे.",
+     "याची सुरुवातीची क्षमता 250 रॅक्स आहे, जी 1,000 रॅक्सपर्यंत वाढवता येऊ शकते.",
+     "ही सुविधा सिस्मिश झोन IV (Seismic Zone IV) साठी बनवली गेली आहे आणि ती टियर III (Tier III) प्रमाणित आहे.",
+     "हे सेंटर पॉवरग्रिडने (POWERGRID) आपल्या पॉवरटेल (PowerTel) या दूरसंचार शाखेद्वारे विकसित केले आहे."
+    ],
+    "static_gk": "पॉवरग्रिड (POWERGRID) हे केंद्रीय ऊर्जा मंत्रालयाच्या अखत्यारीतील महारत्न केंद्रीय सार्वजनिक क्षेत्रातील उद्योग (CPSE) आहे.",
+    "mcqs": [
+     {
+      "question": "भारतातील सर्वात मोठे एकाच ठिकाणचे, सरकारी मालकीचे व्यावसायिक डेटा सेंटर कोठे स्थित आहे?",
+      "options": [
+       "गुडगाव",
+       "मानेसर",
+       "नवी दिल्ली",
+       "चेन्नई"
+      ],
+      "explanation": "पॉवरग्रिड (POWERGRID) डेटा सेंटर मानेसर, हरियाणा येथे आहे."
+     },
+     {
+      "question": "मानेसर येथे नव्याने उद्घाटन झालेले डेटा सेंटर कोणत्या संस्थेच्या मालकीचे आहे आणि तिच त्याचे संचालन करते?",
+      "options": [
+       "MeitY",
+       "BHEL",
+       "POWERGRID",
+       "NTPC"
+      ],
+      "explanation": "ही सुविधा पॉवरग्रिडच्या (POWERGRID) मालकीची, संचालित आणि व्यवस्थापित आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Power Grid Corporation of India Limited",
+    "short": "POWERGRID",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Haryana",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Power Grid Corporation of India: Gurgaon",
+    "bn": "পাওয়ার গ্রিড কর্পোরেশন অফ ইন্ডিয়া-এর সদর দপ্তর: গুরুগ্রাম",
+    "hi": "पावर ग्रिड कारपोरेशन ऑफ इंडिया लिमिटेड का मुख्यालय: गुरुग्राम",
+    "mr": "पॉवर ग्रिड कॉर्पोरेशन ऑफ इंडिया चे मुख्यालय: गुरगांव"
+   },
+   {
+    "en": "Power Grid Corporation of India was established in 1989",
+    "bn": "পাওয়ার গ্রিড কর্পোরেশন অফ ইন্ডিয়া প্রতিষ্ঠিত হয় 1989 সালে",
+    "hi": "पावर ग्रिड कारपोरेशन ऑफ इंडिया लिमिटेड की स्थापना: 1989",
+    "mr": "पॉवर ग्रिड कॉर्पोरेशन ऑफ इंडिया ची स्थापना: 1989"
+   },
+   {
+    "en": "Capital of Haryana: Chandigarh",
+    "bn": "হরিয়ানা-এর রাজধানী: চণ্ডীগড়",
+    "hi": "हरियाणा की राजधानी: चण्डीगढ़",
+    "mr": "हरियाणा ची राजधानी: चंदिगढ"
+   }
+  ]
+ },
+ {
+  "id": "a594b2501042",
+  "date": "2026-12-18",
+  "time": "2026-12-18T18:56+05:30",
+  "region": "west_bengal",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Kolkata",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351516",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "INS Amini Commissioned into Indian Navy to Strengthen Coastal Defence",
+    "one_liner": "INS Amini, the fifth of eight Anti-Submarine Warfare Shallow Water Crafts built by GRSE, was commissioned into the Indian Navy at Visakhapatnam.",
+    "summary": "INS Amini, an Anti-Submarine Warfare Shallow Water Craft (ASW-SWC), was commissioned into the Indian Navy at Visakhapatnam. Built by Garden Reach Shipbuilders and Engineers Ltd. (GRSE), the vessel features over 88% indigenous content. Designed for coastal operations, it is equipped for underwater surveillance, search and attack missions, and anti-submarine warfare. This is the 119th warship built by GRSE and the 81st commissioned into the Navy, highlighting India's commitment to indigenous defence manufacturing.",
+    "points": [
+     "INS Amini is the fifth of eight ASW-SWC vessels built by GRSE.",
+     "The vessel contains over 88% indigenous components.",
+     "It is named after an inhabited island in the Lakshadweep archipelago.",
+     "The ship is designed for underwater surveillance and anti-submarine warfare."
+    ],
+    "static_gk": "Garden Reach Shipbuilders and Engineers Ltd. (GRSE) is headquartered in Kolkata, West Bengal.",
+    "mcqs": [
+     {
+      "question": "INS Amini, recently commissioned into the Indian Navy, was built by which shipyard?",
+      "options": [
+       "Mazagon Dock Shipbuilders",
+       "Cochin Shipyard",
+       "Garden Reach Shipbuilders and Engineers",
+       "Goa Shipyard"
+      ],
+      "explanation": "INS Amini was built by Garden Reach Shipbuilders and Engineers Ltd. (GRSE)."
+     },
+     {
+      "question": "What is the primary role of the INS Amini warship?",
+      "options": [
+       "Anti-Submarine Warfare",
+       "Aircraft Carrier support",
+       "Deep-sea oil exploration",
+       "Strategic missile testing"
+      ],
+      "explanation": "INS Amini is an Anti-Submarine Warfare Shallow Water Craft (ASW-SWC) designed for coastal operations and anti-submarine warfare."
+     }
+    ]
+   },
+   "bn": {
+    "title": "উপকূলীয় প্রতিরক্ষা শক্তিশালী করতে ভারতীয় নৌবাহিনীতে কমিশন করা হলো আইএনএস আমিনি",
+    "one_liner": "জিআরএসই (GRSE) দ্বারা নির্মিত আটটি অ্যান্টি-সাবমেরিন ওয়ারফেয়ার শ্যালো ওয়াটার ক্র্যাফ্টের মধ্যে পঞ্চম আইএনএস আমিনি (INS Amini) বিশাখাপত্তনমে ভারতীয় নৌবাহিনীতে কমিশন করা হয়েছে।",
+    "summary": "একটি অ্যান্টি-সাবমেরিন ওয়ারফেয়ার শ্যালো ওয়াটার ক্র্যাফ্ট (ASW-SWC), আইএনএস আমিনি, বিশাখাপত্তনমে ভারতীয় নৌবাহিনীতে কমিশন করা হয়েছে। গার্ডেন রিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স লিমিটেড (GRSE) দ্বারা নির্মিত এই যুদ্ধজাহাজটিতে ৮৮%-এরও বেশি দেশীয় উপাদান রয়েছে। উপকূলীয় অভিযানের জন্য তৈরি, এটি জলের নিচে নজরদারি, অনুসন্ধান ও আক্রমণ অভিযান এবং অ্যান্টি-সাবমেরিন যুদ্ধ পরিচালনায় সক্ষম। এটি জিআরএসই দ্বারা নির্মিত ১১৯তম যুদ্ধজাহাজ এবং নৌবাহিনীতে কমিশন করা ৮১তম যুদ্ধজাহাজ, যা দেশীয় প্রতিরক্ষা উৎপাদনে ভারতের প্রতিশ্রুতিকে তুলে ধরে।",
+    "points": [
+     "আইএনএস আমিনি হলো জিআরএসই দ্বারা নির্মিত আটটি এএসডব্লিউ-এসডব্লিউসি (ASW-SWC) জাহাজের মধ্যে পঞ্চম।",
+     "জাহাজটিতে ৮৮%-এরও বেশি দেশীয় উপাদান রয়েছে।",
+     "লক্ষদ্বীপ দ্বীপপুঞ্জের একটি জনবসতিপূর্ণ দ্বীপের নামানুসারে এর নামকরণ করা হয়েছে।",
+     "জাহাজটি জলের নিচে নজরদারি এবং অ্যান্টি-সাবমেরিন যুদ্ধের জন্য ডিজাইন করা হয়েছে।"
+    ],
+    "static_gk": "গার্ডেন রিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স লিমিটেড (GRSE)-এর সদর দপ্তর পশ্চিমবঙ্গের কলকাতায় অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "সম্প্রতি ভারতীয় নৌবাহিনীতে কমিশন করা আইএনএস আমিনি কোন শিপইয়ার্ড দ্বারা নির্মিত হয়েছিল?",
+      "options": [
+       "মাজগাঁও ডক শিপবিল্ডার্স",
+       "কোচিন শিপইয়ার্ড",
+       "গার্ডেন রিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স",
+       "গোয়া শিপইয়ার্ড"
+      ],
+      "explanation": "আইএনএস আমিনি গার্ডেন রিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স লিমিটেড (GRSE) দ্বারা নির্মিত হয়েছিল।"
+     },
+     {
+      "question": "আইএনএস আমিনি যুদ্ধজাহাজের প্রাথমিক ভূমিকা কী?",
+      "options": [
+       "অ্যান্টি-সাবমেরিন ওয়ারফেয়ার",
+       "এয়ারক্রাফ্ট ক্যারিয়ার সাপোর্ট",
+       "গভীর সমুদ্রে তেল অনুসন্ধান",
+       "কৌশলগত ক্ষেপণাস্ত্র পরীক্ষা"
+      ],
+      "explanation": "আইএনএস আমিনি হলো একটি অ্যান্টি-সাবমেরিন ওয়ারফেয়ার শ্যালো ওয়াটার ক্র্যাফ্ট (ASW-SWC) যা উপকূলীয় অভিযান এবং অ্যান্টি-সাবমেরিন যুদ্ধের জন্য ডিজাইন করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "तटीय सुरक्षा को मजबूत करने के लिए आईएनएस अमिनी को भारतीय नौसेना में शामिल किया गया",
+    "one_liner": "जीआरएसई (GRSE) द्वारा निर्मित आठ एंटी-सबमरीन वारफेयर शैलो वाटर क्राफ्ट में से पांचवें, आईएनएस अमिनी को विशाखापट्टनम में भारतीय नौसेना में शामिल किया गया।",
+    "summary": "एक एंटी-सबमरीन वारफेयर शैलो वाटर क्राफ्ट (ASW-SWC), आईएनएस अमिनी (INS Amini) को विशाखापट्टनम में भारतीय नौसेना में शामिल किया गया। गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स लिमिटेड (GRSE) द्वारा निर्मित इस पोत में 88% से अधिक स्वदेशी सामग्री है। तटीय अभियानों के लिए डिज़ाइन किया गया, यह पानी के नीचे निगरानी, खोज और हमले के मिशन, और पनडुब्बी रोधी युद्ध के लिए सुसज्जित है। यह जीआरएसई द्वारा निर्मित 119वां युद्धपोत है और नौसेना में शामिल 81वां युद्धपोत है, जो स्वदेशी रक्षा निर्माण के प्रति भारत की प्रतिबद्धता को उजागर करता है।",
+    "points": [
+     "आईएनएस अमिनी GRSE द्वारा निर्मित आठ ASW-SWC पोतों में से पांचवां है।",
+     "पोत में 88% से अधिक स्वदेशी घटक शामिल हैं।",
+     "इसका नाम लक्षद्वीप द्वीपसमूह के एक बसे हुए द्वीप के नाम पर रखा गया है।",
+     "यह जहाज पानी के नीचे निगरानी और पनडुब्बी रोधी युद्ध के लिए डिज़ाइन किया गया है।"
+    ],
+    "static_gk": "गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स लिमिटेड (GRSE) का मुख्यालय कोलकाता, पश्चिम बंगाल में है।",
+    "mcqs": [
+     {
+      "question": "हाल ही में भारतीय नौसेना में शामिल किए गए आईएनएस अमिनी का निर्माण किस शिपयार्ड द्वारा किया गया था?",
+      "options": [
+       "मझगांव डॉक शिपबिल्डर्स",
+       "कोचीन शिपयार्ड",
+       "गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स",
+       "गोवा शिपयार्ड"
+      ],
+      "explanation": "आईएनएस अमिनी का निर्माण गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स लिमिटेड (GRSE) द्वारा किया गया था।"
+     },
+     {
+      "question": "आईएनएस अमिनी युद्धपोत की प्राथमिक भूमिका क्या है?",
+      "options": [
+       "पनडुब्बी रोधी युद्ध",
+       "विमानवाहक पोत सहायता",
+       "गहरे समुद्र में तेल अन्वेषण",
+       "रणनीतिक मिसाइल परीक्षण"
+      ],
+      "explanation": "आईएनएस अमिनी एक एंटी-सबमरीन वारफेयर शैलो वाटर क्राफ्ट (ASW-SWC) है जिसे तटीय अभियानों और पनडुब्बी रोधी युद्ध के लिए डिज़ाइन किया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "किनारपट्टी संरक्षणाला बळ देण्यासाठी आयएनएस अमिनी भारतीय नौदलात दाखल",
+    "one_liner": "जीआरएसई (GRSE) द्वारे निर्मित आठ अँटी-सबमरीन वॉरफेअर शॅलो वॉटर क्राफ्ट्सपैकी पाचवे जहाज, आयएनएस अमिनी (INS Amini), विशाखापट्टणम येथे भारतीय नौदलात सामील झाले.",
+    "summary": "विशाखापट्टणम येथे अँटी-सबमरीन वॉरफेअर शॅलो वॉटर क्राफ्ट (ASW-SWC) प्रकारातील आयएनएस अमिनी (INS Amini) हे जहाज भारतीय नौदलात सामील झाले. गार्डेन रीच शिपबिल्डर्स अँड इंजिनियर्स लिमिटेडने (Garden Reach Shipbuilders and Engineers Ltd. - GRSE) बनवलेल्या या जहाजात 88% हून अधिक स्वदेशी घटक आहेत. किनारपट्टीवरील ऑपरेशन्ससाठी डिझाइन केलेले हे जहाज पाण्याखालील पाळत ठेवणे, शोध आणि हल्ला मोहिमा आणि पाणबुडीविरोधी युद्धासाठी सज्ज आहे. हे जीआरएसईने बनवलेले 119 वे युद्धनौका आणि नौदलात सामील झालेले 81 वे जहाज आहे, जे स्वदेशी संरक्षण उत्पादनाप्रति भारताची वचनबद्धता दर्शवते.",
+    "points": [
+     "आयएनएस अमिनी (INS Amini) हे जीआरएसई (GRSE) ने निर्मित आठ एएसडब्ल्यू-एसडब्ल्यूसी (ASW-SWC) जहाजांपैकी पाचवे जहाज आहे.",
+     "या जहाजात 88% पेक्षा जास्त स्वदेशी सुटे भाग / घटक आहेत.",
+     "लक्षद्वीप बेटांच्या समूहातील एका मानवी वस्ती असलेल्या बेटावरून याचे नाव देण्यात आले आहे.",
+     "हे जहाज पाण्याखालील पाळत ठेवणे आणि पाणबुडीविरोधी युद्धासाठी डिझाइन केलेले आहे."
+    ],
+    "static_gk": "गार्डेन रीच शिपबिल्डर्स अँड इंजिनियर्स लिमिटेड (GRSE) चे मुख्यालय कोलकाता, पश्चिम बंगाल येथे आहे.",
+    "mcqs": [
+     {
+      "question": "नुकतेच भारतीय नौदलात दाखल झालेले आयएनएस अमिनी (INS Amini) हे जहाज कोणत्या शिपयार्डने बनवले आहे?",
+      "options": [
+       "माझगाव डॉक शिपबिल्डर्स",
+       "कोचीन शिपयार्ड",
+       "गार्डन रीच शिपबिल्डर्स अँड इंजिनियर्स",
+       "गोवा शिपयार्ड"
+      ],
+      "explanation": "आयएनएस अमिनी (INS Amini) ची निर्मिती गार्डन रीच शिपबिल्डर्स अँड इंजिनियर्स लिमिटेड (GRSE) द्वारे करण्यात आली आहे."
+     },
+     {
+      "question": "आयएनएस अमिनी (INS Amini) या युद्धनौकेची मुख्य भूमिका कोणती आहे?",
+      "options": [
+       "अँटी-सबमरीन वॉरफेअर (पाणबुडीविरोधी युद्ध)",
+       "विमानवाहू जहाजाला सहकार्य",
+       "खोल समुद्रात तेलाचा शोध",
+       "धोरणात्मक क्षेपणास्त्र चाचणी"
+      ],
+      "explanation": "आयएनएस अमिनी (INS Amini) हे अँटी-सबमरीन वॉरफेअर शॅलो वॉटर क्राफ्ट (ASW-SWC) असून ते किनारपट्टीवरील ऑपरेशन्स आणि पाणबुडीविरोधी युद्धासाठी डिझाइन केलेले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Garden Reach Shipbuilders and Engineers Ltd.",
+    "short": "GRSE",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Navy",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Lakshadweep",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Garden Reach Shipbuilders & Engineers: Kolkata",
+    "bn": "গার্ডেনরিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স লিমিটেড-এর সদর দপ্তর: কলকাতা",
+    "hi": "गार्डन रीच शिपबिल्डर्स एण्ड इंजीनियर्स लिमिटेड का मुख्यालय: कोलकाता"
+   },
+   {
+    "en": "Garden Reach Shipbuilders & Engineers was established in 1884",
+    "bn": "গার্ডেনরিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স লিমিটেড প্রতিষ্ঠিত হয় 1884 সালে",
+    "hi": "गार्डन रीच शिपबिल्डर्स एण्ड इंजीनियर्स लिमिटेड की स्थापना: 1884"
+   },
+   {
+    "en": "Headquarters of Indian Navy: New Delhi",
+    "bn": "ভারতীয় নৌবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय नौसेना का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय नौदल चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Navy was established in 1612",
+    "bn": "ভারতীয় নৌবাহিনী প্রতিষ্ঠিত হয় 1612 সালে",
+    "hi": "भारतीय नौसेना की स्थापना: 1612",
+    "mr": "भारतीय नौदल ची स्थापना: 1612"
+   },
+   {
+    "en": "Capital of Lakshadweep: Kavaratti",
+    "bn": "লাক্ষাদ্বীপ-এর রাজধানী: কাবারাত্তি",
+    "hi": "लक्षद्वीप की राजधानी: कवरत्ती",
+    "mr": "लक्षद्वीप ची राजधानी: कवरत्ती"
+   }
+  ]
+ },
+ {
+  "id": "5f654b5ad663",
+  "date": "2026-12-18",
+  "time": "2026-12-18T18:56+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Bank",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351537",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "UIDAI Deactivates Over 3 Crore Aadhaar Numbers of Deceased Individuals",
+    "one_liner": "UIDAI has deactivated over 3 crore Aadhaar numbers of deceased persons to prevent identity fraud.",
+    "summary": "The Unique Identification Authority of India has deactivated more than 3 crore Aadhaar numbers belonging to deceased individuals to safeguard the integrity of the Aadhaar database. UIDAI collated information from multiple entities, including the Registrar General of India, states, banks, and welfare programmes like PDS and NSAP. UIDAI also launched a service on the myAadhaar portal allowing authenticated family members to report deaths directly without physical visits.",
+    "points": [
+     "More than 3 crore Aadhaar numbers of deceased citizens have been deactivated.",
+     "Data was gathered from RGI, state governments, PDS, major banks, and NSAP.",
+     "Aadhaar numbers of deceased individuals are permanently deactivated and never reassigned to others.",
+     "Citizens can report a relative's demise using the Death Registration Number on the myAadhaar portal."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "How many Aadhaar numbers of deceased individuals were recently deactivated by the UIDAI?",
+      "options": [
+       "Over 1 crore",
+       "Over 2 crore",
+       "Over 3 crore",
+       "Over 5 crore"
+      ],
+      "explanation": "UIDAI deactivated more than 3 crore Aadhaar numbers of deceased individuals to curb identity fraud."
+     },
+     {
+      "question": "Which online portal enables family members to report the demise of a relative for Aadhaar deactivation?",
+      "options": [
+       "Jeevan Pramaan Portal",
+       "myAadhaar Portal",
+       "Parivahan Portal",
+       "UMANG Portal"
+      ],
+      "explanation": "UIDAI introduced the 'Reporting of Death of a Family Member' service on the myAadhaar portal."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মৃত ব্যক্তিদের ৩ কোটিরও বেশি আধার নম্বর নিষ্ক্রিয় করল UIDAI",
+    "one_liner": "পরিচয় সংক্রান্ত প্রতারণা রুখতে মৃত ব্যক্তিদের ৩ কোটিরও বেশি আধার নম্বর নিষ্ক্রিয় করেছে UIDAI।",
+    "summary": "আধার ডেটাবেসের সুরক্ষা ও যথার্থতা বজায় রাখতে ইউনিক আইডেন্টিফিকেশন অথরিটি অফ ইন্ডিয়া (UIDAI) মৃত ব্যক্তিদের ৩ কোটিরও বেশি আধার নম্বর নিষ্ক্রিয় করেছে। রেজিস্ট্রার জেনারেল অফ ইন্ডিয়া (RGI), রাজ্য সরকারগুলি, ব্যাঙ্ক এবং পিডিএস (PDS) ও এনএসএপি (NSAP)-র মতো বিভিন্ন কল্যাণমূলক প্রকল্পসহ একাধিক উৎস থেকে তথ্য সংগ্রহ করেছে UIDAI। এ ছাড়াও UIDAI 'মাইআধার' (myAadhaar) পোর্টালে একটি নতুন পরিষেবা চালু করেছে, যার মাধ্যমে পরিবারের যাচাইকৃত সদস্যরা সশরীরে কোথাও না গিয়ে সরাসরি মৃত্যুর তথ্য জানাতে পারবেন।",
+    "points": [
+     "মৃত নাগরিকদের ৩ কোটিরও বেশি আধার নম্বর নিষ্ক্রিয় করা হয়েছে।",
+     "RGI, রাজ্য সরকারসমূহ, PDS, প্রধান ব্যাঙ্কসমূহ এবং NSAP থেকে ডেটা সংগ্রহ করা হয়েছে।",
+     "মৃত ব্যক্তিদের আধার নম্বর স্থায়ীভাবে নিষ্ক্রিয় করা হয় এবং তা কখনোই অন্য কাউকে পুনরায় বরাদ্দ করা হয় না।",
+     "নাগরিকরা myAadhaar পোর্টালে ডেথ রেজিস্ট্রেশন নম্বর ব্যবহার করে কোনো আত্মীয়ের মৃত্যুর তথ্য জানাতে পারেন।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "সম্প্রতি UIDAI মৃত ব্যক্তিদের কতগুলি আধার নম্বর নিষ্ক্রিয় করেছে?",
+      "options": [
+       "১ কোটির বেশি",
+       "২ কোটির বেশি",
+       "৩ কোটির বেশি",
+       "৫ কোটির বেশি"
+      ],
+      "explanation": "পরিচয় সংক্রান্ত জালিয়াতি রুখতে UIDAI মৃত ব্যক্তিদের ৩ কোটিরও বেশি আধার নম্বর নিষ্ক্রিয় করেছে।"
+     },
+     {
+      "question": "আধার নিষ্ক্রিয় করার জন্য পরিবারের সদস্যরা কোন অনলাইন পোর্টালের মাধ্যমে কোনো আত্মীয়ের মৃত্যুর তথ্য জানাতে পারেন?",
+      "options": [
+       "জীবন প্রমাণ পোর্টাল (Jeevan Pramaan Portal)",
+       "মাইআধার পোর্টাল (myAadhaar Portal)",
+       "পরিবহন পোর্টাল (Parivahan Portal)",
+       "উমং পোর্টাল (UMANG Portal)"
+      ],
+      "explanation": "UIDAI myAadhaar পোর্টালে 'পরিবারের সদস্যের মৃত্যুর তথ্য প্রদান' (Reporting of Death of a Family Member) পরিষেবা চালু করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "यूआईडीएआई ने 3 करोड़ से अधिक मृतक व्यक्तियों के आधार नंबर निष्क्रिय किए",
+    "one_liner": "पहचान धोखाधड़ी को रोकने के लिए भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) ने 3 करोड़ से अधिक मृतक व्यक्तियों के आधार नंबर निष्क्रिय कर दिए हैं।",
+    "summary": "भारतीय विशिष्ट पहचान प्राधिकरण (Unique Identification Authority of India - UIDAI) ने आधार डेटाबेस की अखंडता को सुरक्षित रखने के लिए मृतक व्यक्तियों के 3 करोड़ से अधिक आधार नंबर निष्क्रिय कर दिए हैं। UIDAI ने भारत के महारजिस्ट्रार (Registrar General of India - RGI), राज्यों, बैंकों और सार्वजनिक वितरण प्रणाली (Public Distribution System - PDS) तथा राष्ट्रीय सामाजिक सहायता कार्यक्रम (National Social Assistance Programme - NSAP) जैसे कल्याणकारी कार्यक्रमों सहित कई संस्थाओं से जानकारी एकत्रित की। UIDAI ने माईआधार (myAadhaar) पोर्टल पर एक सेवा भी शुरू की है, जिससे प्रमाणित परिवार के सदस्य बिना व्यक्तिगत रूप से जाए सीधे मृत्यु की रिपोर्ट कर सकते हैं।",
+    "points": [
+     "मृतक नागरिकों के 3 करोड़ से अधिक आधार नंबर निष्क्रिय कर दिए गए हैं।",
+     "डेटा भारत के महारजिस्ट्रार (RGI), राज्य सरकारों, पीडीएस (PDS), प्रमुख बैंकों और एनएसएपी (NSAP) से जुटाया गया था।",
+     "मृतक व्यक्तियों के आधार नंबर स्थायी रूप से निष्क्रिय कर दिए जाते हैं और कभी भी किसी अन्य व्यक्ति को पुनः आवंटित नहीं किए जाते हैं।",
+     "नागरिक माईआधार (myAadhaar) पोर्टल पर मृत्यु पंजीकरण संख्या का उपयोग करके किसी रिश्तेदार के निधन की रिपोर्ट कर सकते हैं।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "हाल ही में यूआईडीएआई (UIDAI) द्वारा मृतक व्यक्तियों के कितने आधार नंबर निष्क्रिय किए गए?",
+      "options": [
+       "1 करोड़ से अधिक",
+       "2 करोड़ से अधिक",
+       "3 करोड़ से अधिक",
+       "5 करोड़ से अधिक"
+      ],
+      "explanation": "पहचान की धोखाधड़ी को रोकने के लिए UIDAI ने मृतक व्यक्तियों के 3 करोड़ से अधिक आधार नंबरों को निष्क्रिय कर दिया।"
+     },
+     {
+      "question": "कौन सा ऑनलाइन पोर्टल परिवार के सदस्यों को आधार निष्क्रियकरण के लिए किसी रिश्तेदार के निधन की रिपोर्ट करने में सक्षम बनाता है?",
+      "options": [
+       "जीवन प्रमाण पोर्टल (Jeevan Pramaan Portal)",
+       "माईआधार पोर्टल (myAadhaar Portal)",
+       "परिवहन पोर्टल (Parivahan Portal)",
+       "उमंग पोर्टल (UMANG Portal)"
+      ],
+      "explanation": "UIDAI ने माईआधार (myAadhaar) पोर्टल पर 'परिवार के सदस्य की मृत्यु की रिपोर्टिंग' सेवा शुरू की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "यु UIDAI ने मृत व्यक्तींचे 3 कोटींहून अधिक आधार क्रमांक निष्क्रीय केले (UIDAI Deactivates Over 3 Crore Aadhaar Numbers of Deceased Individuals)",
+    "one_liner": "ओळख चोरी रोखण्यासाठी यु UIDAI ने मृत व्यक्तींचे 3 कोटींहून अधिक आधार क्रमांक निष्क्रीय केले आहेत.",
+    "summary": "आधार डेटाबेसची सुरक्षितता टिकवून ठेवण्यासाठी भारतीय विशिष्ट ओळख प्राधिकरणाने (UIDAI - Unique Identification Authority of India) मृत व्यक्तींचे 3 कोटींहून अधिक आधार क्रमांक निष्क्रीय केले आहेत. यु UIDAI ने भारताचे महाररजिस्ट्रार (RGI), राज्ये, बँका आणि पीपीडीएस (PDS) व एनएसएपी (NSAP) सारख्या कल्याणकारी योजनांसह अनेक घटकांकडून माहिती गोळा केली. यु UIDAI ने मायआधार (myAadhaar) पोर्टलवर एक सेवा देखील सुरू केली आहे जी प्रमाणित कुटुंबातील सदस्यांना प्रत्यक्ष भेट न देता थेट मृत्यूची तक्रार करण्याची परवानगी देते.",
+    "points": [
+     "मृत नागरिकांचे 3 कोटींहून अधिक आधार क्रमांक निष्क्रीय करण्यात आले आहेत.",
+     "आरजीआय (RGI), राज्य सरकारे, पीपीडीएस (PDS), प्रमुख बँका आणि एनएसएपी (NSAP) यांच्याकडून डेटा गोळा करण्यात आला.",
+     "मृत व्यक्तींचे आधार क्रमांक कायमस्वरूपी निष्क्रीय केले जातात आणि कधीही इतरांना पुन्हा दिले जात नाहीत.",
+     "नागरिक मायआधार (myAadhaar) पोर्टलवर मृत्यू नोंदणी क्रमांक वापरून नातेवाईकाच्या निधनाची नोंद करू शकतात."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "यु UIDAI द्वारे नुकतेच मृत व्यक्तींचे किती आधार क्रमांक निष्क्रीय करण्यात आले?",
+      "options": [
+       "1 कोटींहून अधिक",
+       "2 कोटींहून अधिक",
+       "3 कोटींहून अधिक",
+       "5 कोटींहून अधिक"
+      ],
+      "explanation": "ओळख चोरी रोखण्यासाठी यु UIDAI ने मृत व्यक्तींचे 3 कोटींहून अधिक आधार क्रमांक निष्क्रीय केले."
+     },
+     {
+      "question": "कोणते ऑनलाइन पोर्टल कुटुंबातील सदस्यांना आधार निष्क्रीय करण्यासाठी नातेवाईकाच्या निधनाची तक्रार करण्यास सक्षम करते?",
+      "options": [
+       "जीवन प्रमाण पोर्टल (Jeevan Pramaan Portal)",
+       "मायआधार पोर्टल (myAadhaar Portal)",
+       "परिवहन पोर्टल (Parivahan Portal)",
+       "उमंग पोर्टल (UMANG Portal)"
+      ],
+      "explanation": "यु UIDAI ने मायआधार (myAadhaar) पोर्टलवर 'कुटुंबातील सदस्याच्या मृत्यूची तक्रार' ही सेवा सुरू केली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Unique Identification Authority of India",
+    "short": "UIDAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Registrar General and Census Commissioner of India",
+    "short": "RGI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   }
+  ]
+ },
+ {
   "id": "b9feaa58dfbc",
   "date": "2026-12-18",
   "time": "2026-12-18T15:04+05:30",

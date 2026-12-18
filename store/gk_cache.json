@@ -4817,5 +4817,52 @@
 "organisation:True:ficci ladies organisation": {
 "at": "2026-12-18",
 "facts": []
+},
+"organisation:False:international civil aviation organization": {
+"at": "2026-12-18",
+"facts": [
+{
+"en": "International Civil Aviation Organization was established in 1944",
+"bn": "আন্তর্জাতিক বেসামরিক বিমান চলাচল সংস্থা প্রতিষ্ঠিত হয় 1944 সালে",
+"hi": "अन्तर्राष्ट्रीय नागर विमानन संगठन की स्थापना: 1944",
+"mr": "आंतरराष्ट्रीय नागरी उड्डाण संस्था ची स्थापना: 1944"
+}
+]
+},
+"organisation:True:power grid corporation of india limited": {
+"at": "2026-12-18",
+"facts": [
+{
+"en": "Headquarters of Power Grid Corporation of India: Gurgaon",
+"bn": "পাওয়ার গ্রিড কর্পোরেশন অফ ইন্ডিয়া-এর সদর দপ্তর: গুরুগ্রাম",
+"hi": "पावर ग्रिड कारपोरेशन ऑफ इंडिया लिमिटेड का मुख्यालय: गुरुग्राम",
+"mr": "पॉवर ग्रिड कॉर्पोरेशन ऑफ इंडिया चे मुख्यालय: गुरगांव"
+},
+{
+"en": "Power Grid Corporation of India was established in 1989",
+"bn": "পাওয়ার গ্রিড কর্পোরেশন অফ ইন্ডিয়া প্রতিষ্ঠিত হয় 1989 সালে",
+"hi": "पावर ग्रिड कारपोरेशन ऑफ इंडिया लिमिटेड की स्थापना: 1989",
+"mr": "पॉवर ग्रिड कॉर्पोरेशन ऑफ इंडिया ची स्थापना: 1989"
+}
+]
+},
+"organisation:True:garden reach shipbuilders and engineers ltd.": {
+"at": "2026-12-18",
+"facts": [
+{
+"en": "Headquarters of Garden Reach Shipbuilders & Engineers: Kolkata",
+"bn": "গার্ডেনরিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স লিমিটেড-এর সদর দপ্তর: কলকাতা",
+"hi": "गार्डन रीच शिपबिल्डर्स एण्ड इंजीनियर्स लिमिटेड का मुख्यालय: कोलकाता"
+},
+{
+"en": "Garden Reach Shipbuilders & Engineers was established in 1884",
+"bn": "গার্ডেনরিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স লিমিটেড প্রতিষ্ঠিত হয় 1884 সালে",
+"hi": "गार्डन रीच शिपबिल्डर्स एण्ड इंजीनियर्स लिमिटेड की स्थापना: 1884"
+}
+]
+},
+"organisation:True:registrar general and census commissioner of india": {
+"at": "2026-12-18",
+"facts": []
 }
 }

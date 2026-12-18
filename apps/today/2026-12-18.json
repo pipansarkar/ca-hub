@@ -2,6 +2,322 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "7ad13008aad3",
+   "date": "2026-12-18",
+   "time": "2026-12-18T18:56+05:30",
+   "category": "science",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351442",
+   "text": {
+    "title": "India Operates First International Flight Using Indigenously Produced Sustainable Aviation Fuel",
+    "one_liner": "Air India successfully operated its first international commercial flight from New Delhi to London using indigenously produced Sustainable Aviation Fuel (SAF).",
+    "summary": "Air India completed its first international commercial flight from New Delhi to London powered by indigenously produced Sustainable Aviation Fuel (SAF). The fuel was supplied by Indian Oil Corporation Limited (IOCL) and produced at its Panipat Refinery using used cooking oil. This initiative aligns with India's SAF blending targets of 1% by 2027, 2% by 2028, and 5% by 2030, supporting the global decarbonisation of aviation and the 'Atmanirbhar Bharat' vision.",
+    "key_points": [
+     "The flight operated from New Delhi to London using SAF produced at IOCL's Panipat Refinery.",
+     "India has set SAF blending targets of 1% by 2027, 2% by 2028, and 5% by 2030.",
+     "SAF can reduce lifecycle carbon emissions by up to 80% compared to conventional jet fuel.",
+     "The initiative supports the ICAO's Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA)."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the SAF blending target set by India for international flights by the year 2030?",
+     "options": [
+      "1 percent",
+      "2 percent",
+      "5 percent",
+      "10 percent"
+     ],
+     "answer": 2,
+     "explanation": "India has announced SAF blending targets of 1% by 2027, 2% by 2028, and 5% by 2030 for international flights."
+    },
+    {
+     "question": "Which refinery produced the indigenous Sustainable Aviation Fuel used for the Air India flight?",
+     "options": [
+      "Mathura Refinery",
+      "Panipat Refinery",
+      "Mumbai Refinery",
+      "Paradip Refinery"
+     ],
+     "answer": 1,
+     "explanation": "The SAF used for the flight was indigenously produced at IndianOil’s Panipat Refinery."
+    }
+   ],
+   "mcq": {
+    "question": "What is the SAF blending target set by India for international flights by the year 2030?",
+    "options": [
+     "1 percent",
+     "2 percent",
+     "5 percent",
+     "10 percent"
+    ],
+    "answer": 2,
+    "explanation": "India has announced SAF blending targets of 1% by 2027, 2% by 2028, and 5% by 2030 for international flights."
+   },
+   "gk": [
+    "Headquarters of Air India: Gurgaon",
+    "Air India was established in 1932",
+    "Headquarters of Indian Oil Corporation: New Delhi",
+    "Indian Oil Corporation was established in 1959",
+    "Headquarters of Ministry of Civil Aviation: New Delhi",
+    "International Civil Aviation Organization was established in 1944"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "India Operates First International Flight Using Indigenously Produced Sustainable Aviation Fuel",
+    "one_liner": "Air India successfully operated its first international commercial flight from New Delhi to London using indigenously produced Sustainable Aviation Fuel (SAF).",
+    "summary": "Air India completed its first international commercial flight from New Delhi to London powered by indigenously produced Sustainable Aviation Fuel (SAF). The fuel was supplied by Indian Oil Corporation Limited (IOCL) and produced at its Panipat Refinery using used cooking oil. This initiative aligns with India's SAF blending targets of 1% by 2027, 2% by 2028, and 5% by 2030, supporting the global decarbonisation of aviation and the 'Atmanirbhar Bharat' vision.",
+    "key_points": [
+     "The flight operated from New Delhi to London using SAF produced at IOCL's Panipat Refinery.",
+     "India has set SAF blending targets of 1% by 2027, 2% by 2028, and 5% by 2030.",
+     "SAF can reduce lifecycle carbon emissions by up to 80% compared to conventional jet fuel.",
+     "The initiative supports the ICAO's Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA)."
+    ]
+   }
+  },
+  {
+   "id": "de3db8361815",
+   "date": "2026-12-18",
+   "time": "2026-12-18T18:56+05:30",
+   "category": "national",
+   "region": "haryana",
+   "state": "Haryana",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351409",
+   "text": {
+    "title": "India’s Largest Single-site Government-owned Commercial Data Centre Inaugurated in Manesar",
+    "one_liner": "The POWERGRID Data Centre at Manesar, Haryana, was inaugurated as India's largest single-site, government-owned commercial data centre.",
+    "summary": "The POWERGRID Data Centre in Manesar, Haryana, was inaugurated by the Union Minister of Power. Built by the Power Grid Corporation of India Limited (POWERGRID) at an investment of ₹440 crore, the facility is the largest government-owned data centre in the Delhi NCR region. It features a 14MW capacity, is Tier III certified, and is designed to support India's digital infrastructure and AI ambitions through a sovereign cloud platform.",
+    "key_points": [
+     "The data centre is located in Manesar, Haryana, and covers 1.1 acres.",
+     "It has an initial capacity of 250 racks, scalable up to 1,000 racks.",
+     "The facility is built for Seismic Zone IV and is Tier III certified.",
+     "It was developed by POWERGRID through its telecom arm, PowerTel."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where is India’s largest single-site, government-owned commercial data centre located?",
+     "options": [
+      "Gurgaon",
+      "Manesar",
+      "New Delhi",
+      "Chennai"
+     ],
+     "answer": 1,
+     "explanation": "The POWERGRID Data Centre is located at Manesar, Haryana."
+    },
+    {
+     "question": "Which organization owns and operates the newly inaugurated data centre in Manesar?",
+     "options": [
+      "MeitY",
+      "BHEL",
+      "POWERGRID",
+      "NTPC"
+     ],
+     "answer": 2,
+     "explanation": "The facility is owned, operated, and managed by POWERGRID."
+    }
+   ],
+   "mcq": {
+    "question": "Where is India’s largest single-site, government-owned commercial data centre located?",
+    "options": [
+     "Gurgaon",
+     "Manesar",
+     "New Delhi",
+     "Chennai"
+    ],
+    "answer": 1,
+    "explanation": "The POWERGRID Data Centre is located at Manesar, Haryana."
+   },
+   "gk": [
+    "Headquarters of Power Grid Corporation of India: Gurgaon",
+    "Power Grid Corporation of India was established in 1989",
+    "Capital of Haryana: Chandigarh"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "India’s Largest Single-site Government-owned Commercial Data Centre Inaugurated in Manesar",
+    "one_liner": "The POWERGRID Data Centre at Manesar, Haryana, was inaugurated as India's largest single-site, government-owned commercial data centre.",
+    "summary": "The POWERGRID Data Centre in Manesar, Haryana, was inaugurated by the Union Minister of Power. Built by the Power Grid Corporation of India Limited (POWERGRID) at an investment of ₹440 crore, the facility is the largest government-owned data centre in the Delhi NCR region. It features a 14MW capacity, is Tier III certified, and is designed to support India's digital infrastructure and AI ambitions through a sovereign cloud platform.",
+    "key_points": [
+     "The data centre is located in Manesar, Haryana, and covers 1.1 acres.",
+     "It has an initial capacity of 250 racks, scalable up to 1,000 racks.",
+     "The facility is built for Seismic Zone IV and is Tier III certified.",
+     "It was developed by POWERGRID through its telecom arm, PowerTel."
+    ]
+   }
+  },
+  {
+   "id": "a594b2501042",
+   "date": "2026-12-18",
+   "time": "2026-12-18T18:56+05:30",
+   "category": "defence",
+   "region": "west_bengal",
+   "state": "West Bengal",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Kolkata",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351516",
+   "text": {
+    "title": "INS Amini Commissioned into Indian Navy to Strengthen Coastal Defence",
+    "one_liner": "INS Amini, the fifth of eight Anti-Submarine Warfare Shallow Water Crafts built by GRSE, was commissioned into the Indian Navy at Visakhapatnam.",
+    "summary": "INS Amini, an Anti-Submarine Warfare Shallow Water Craft (ASW-SWC), was commissioned into the Indian Navy at Visakhapatnam. Built by Garden Reach Shipbuilders and Engineers Ltd. (GRSE), the vessel features over 88% indigenous content. Designed for coastal operations, it is equipped for underwater surveillance, search and attack missions, and anti-submarine warfare. This is the 119th warship built by GRSE and the 81st commissioned into the Navy, highlighting India's commitment to indigenous defence manufacturing.",
+    "key_points": [
+     "INS Amini is the fifth of eight ASW-SWC vessels built by GRSE.",
+     "The vessel contains over 88% indigenous components.",
+     "It is named after an inhabited island in the Lakshadweep archipelago.",
+     "The ship is designed for underwater surveillance and anti-submarine warfare."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "INS Amini, recently commissioned into the Indian Navy, was built by which shipyard?",
+     "options": [
+      "Mazagon Dock Shipbuilders",
+      "Cochin Shipyard",
+      "Garden Reach Shipbuilders and Engineers",
+      "Goa Shipyard"
+     ],
+     "answer": 2,
+     "explanation": "INS Amini was built by Garden Reach Shipbuilders and Engineers Ltd. (GRSE)."
+    },
+    {
+     "question": "What is the primary role of the INS Amini warship?",
+     "options": [
+      "Anti-Submarine Warfare",
+      "Aircraft Carrier support",
+      "Deep-sea oil exploration",
+      "Strategic missile testing"
+     ],
+     "answer": 0,
+     "explanation": "INS Amini is an Anti-Submarine Warfare Shallow Water Craft (ASW-SWC) designed for coastal operations and anti-submarine warfare."
+    }
+   ],
+   "mcq": {
+    "question": "INS Amini, recently commissioned into the Indian Navy, was built by which shipyard?",
+    "options": [
+     "Mazagon Dock Shipbuilders",
+     "Cochin Shipyard",
+     "Garden Reach Shipbuilders and Engineers",
+     "Goa Shipyard"
+    ],
+    "answer": 2,
+    "explanation": "INS Amini was built by Garden Reach Shipbuilders and Engineers Ltd. (GRSE)."
+   },
+   "gk": [
+    "Headquarters of Garden Reach Shipbuilders & Engineers: Kolkata",
+    "Garden Reach Shipbuilders & Engineers was established in 1884",
+    "Headquarters of Indian Navy: New Delhi",
+    "Indian Navy was established in 1612",
+    "Capital of Lakshadweep: Kavaratti"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "INS Amini Commissioned into Indian Navy to Strengthen Coastal Defence",
+    "one_liner": "INS Amini, the fifth of eight Anti-Submarine Warfare Shallow Water Crafts built by GRSE, was commissioned into the Indian Navy at Visakhapatnam.",
+    "summary": "INS Amini, an Anti-Submarine Warfare Shallow Water Craft (ASW-SWC), was commissioned into the Indian Navy at Visakhapatnam. Built by Garden Reach Shipbuilders and Engineers Ltd. (GRSE), the vessel features over 88% indigenous content. Designed for coastal operations, it is equipped for underwater surveillance, search and attack missions, and anti-submarine warfare. This is the 119th warship built by GRSE and the 81st commissioned into the Navy, highlighting India's commitment to indigenous defence manufacturing.",
+    "key_points": [
+     "INS Amini is the fifth of eight ASW-SWC vessels built by GRSE.",
+     "The vessel contains over 88% indigenous components.",
+     "It is named after an inhabited island in the Lakshadweep archipelago.",
+     "The ship is designed for underwater surveillance and anti-submarine warfare."
+    ]
+   }
+  },
+  {
+   "id": "5f654b5ad663",
+   "date": "2026-12-18",
+   "time": "2026-12-18T18:56+05:30",
+   "category": "national",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Bank",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351537",
+   "text": {
+    "title": "UIDAI Deactivates Over 3 Crore Aadhaar Numbers of Deceased Individuals",
+    "one_liner": "UIDAI has deactivated over 3 crore Aadhaar numbers of deceased persons to prevent identity fraud.",
+    "summary": "The Unique Identification Authority of India has deactivated more than 3 crore Aadhaar numbers belonging to deceased individuals to safeguard the integrity of the Aadhaar database. UIDAI collated information from multiple entities, including the Registrar General of India, states, banks, and welfare programmes like PDS and NSAP. UIDAI also launched a service on the myAadhaar portal allowing authenticated family members to report deaths directly without physical visits.",
+    "key_points": [
+     "More than 3 crore Aadhaar numbers of deceased citizens have been deactivated.",
+     "Data was gathered from RGI, state governments, PDS, major banks, and NSAP.",
+     "Aadhaar numbers of deceased individuals are permanently deactivated and never reassigned to others.",
+     "Citizens can report a relative's demise using the Death Registration Number on the myAadhaar portal."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many Aadhaar numbers of deceased individuals were recently deactivated by the UIDAI?",
+     "options": [
+      "Over 1 crore",
+      "Over 2 crore",
+      "Over 3 crore",
+      "Over 5 crore"
+     ],
+     "answer": 2,
+     "explanation": "UIDAI deactivated more than 3 crore Aadhaar numbers of deceased individuals to curb identity fraud."
+    },
+    {
+     "question": "Which online portal enables family members to report the demise of a relative for Aadhaar deactivation?",
+     "options": [
+      "Jeevan Pramaan Portal",
+      "myAadhaar Portal",
+      "Parivahan Portal",
+      "UMANG Portal"
+     ],
+     "answer": 1,
+     "explanation": "UIDAI introduced the 'Reporting of Death of a Family Member' service on the myAadhaar portal."
+    }
+   ],
+   "mcq": {
+    "question": "How many Aadhaar numbers of deceased individuals were recently deactivated by the UIDAI?",
+    "options": [
+     "Over 1 crore",
+     "Over 2 crore",
+     "Over 3 crore",
+     "Over 5 crore"
+    ],
+    "answer": 2,
+    "explanation": "UIDAI deactivated more than 3 crore Aadhaar numbers of deceased individuals to curb identity fraud."
+   },
+   "gk": [
+    "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "Ministry of Electronics and Information Technology was established in 2016"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "UIDAI Deactivates Over 3 Crore Aadhaar Numbers of Deceased Individuals",
+    "one_liner": "UIDAI has deactivated over 3 crore Aadhaar numbers of deceased persons to prevent identity fraud.",
+    "summary": "The Unique Identification Authority of India has deactivated more than 3 crore Aadhaar numbers belonging to deceased individuals to safeguard the integrity of the Aadhaar database. UIDAI collated information from multiple entities, including the Registrar General of India, states, banks, and welfare programmes like PDS and NSAP. UIDAI also launched a service on the myAadhaar portal allowing authenticated family members to report deaths directly without physical visits.",
+    "key_points": [
+     "More than 3 crore Aadhaar numbers of deceased citizens have been deactivated.",
+     "Data was gathered from RGI, state governments, PDS, major banks, and NSAP.",
+     "Aadhaar numbers of deceased individuals are permanently deactivated and never reassigned to others.",
+     "Citizens can report a relative's demise using the Death Registration Number on the myAadhaar portal."
+    ]
+   }
+  },
+  {
    "id": "b9feaa58dfbc",
    "date": "2026-12-18",
    "time": "2026-12-18T15:04+05:30",
