@@ -4978,5 +4978,26 @@
 "organisation:True:all india institute of medical sciences guwahati": {
 "at": "2026-12-19",
 "facts": []
+},
+"organisation:True:national institute of social defence": {
+"at": "2026-12-19",
+"facts": []
+},
+"country:False:slovenia": {
+"at": "2026-12-19",
+"facts": [
+{
+"en": "Capital of Slovenia: Ljubljana",
+"bn": "স্লোভেনিয়া-এর রাজধানী: লিউব্লিয়ানা",
+"hi": "स्लोवेनिया की राजधानी: लुब्लियाना",
+"mr": "स्लोव्हेनिया ची राजधानी: लियुब्लियाना"
+},
+{
+"en": "Currency of Slovenia: euro",
+"bn": "স্লোভেনিয়া-এর মুদ্রা: ইউরো",
+"hi": "स्लोवेनिया की मुद्रा: यूरो",
+"mr": "स्लोव्हेनिया चे चलन: युरो"
+}
+]
 }
 }
