@@ -4957,5 +4957,26 @@
 "organisation:False:world bank group": {
 "at": "2026-12-19",
 "facts": []
+},
+"organisation:True:export-import bank of india": {
+"at": "2026-12-19",
+"facts": [
+{
+"en": "Headquarters of EXIM Bank India: Mumbai",
+"hi": "Exim Bank का मुख्यालय: मुम्बई"
+},
+{
+"en": "EXIM Bank India was established in 1982",
+"hi": "Exim Bank की स्थापना: 1982"
+}
+]
+},
+"organisation:True:titagarh rail systems ltd": {
+"at": "2026-12-19",
+"facts": []
+},
+"organisation:True:all india institute of medical sciences guwahati": {
+"at": "2026-12-19",
+"facts": []
 }
 }
