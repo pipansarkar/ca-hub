@@ -4913,5 +4913,49 @@
 "organisation:True:india semiconductor mission": {
 "at": "2026-12-18",
 "facts": []
+},
+"place:True:bharat mandapam": {
+"at": "2026-12-19",
+"facts": []
+},
+"country:False:morocco": {
+"at": "2026-12-19",
+"facts": [
+{
+"en": "Capital of Morocco: Rabat",
+"bn": "মরক্কো-এর রাজধানী: রাবাত",
+"hi": "मोरक्को की राजधानी: रबात",
+"mr": "मोरोक्को ची राजधानी: रबात"
+},
+{
+"en": "Currency of Morocco: Moroccan dirham",
+"hi": "मोरक्को की मुद्रा: मोरक्की दिरहम",
+"mr": "मोरोक्को चे चलन: मोरोक्कन दिरहाम"
+}
+]
+},
+"organisation:False:mauritius national coast guard": {
+"at": "2026-12-19",
+"facts": []
+},
+"country:False:mauritius": {
+"at": "2026-12-19",
+"facts": [
+{
+"en": "Capital of Mauritius: Port Louis",
+"bn": "মরিশাস-এর রাজধানী: পোর্ট লুইস",
+"hi": "मॉरिशस की राजधानी: पोर्ट लुई",
+"mr": "मॉरिशस ची राजधानी: पोर्ट लुईस"
+},
+{
+"en": "Currency of Mauritius: Mauritian rupee",
+"hi": "मॉरिशस की मुद्रा: मॉरिशियाई रुपया",
+"mr": "मॉरिशस चे चलन: मॉरिशियन रुपया"
+}
+]
+},
+"organisation:False:world bank group": {
+"at": "2026-12-19",
+"facts": []
 }
 }

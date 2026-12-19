@@ -2,6 +2,397 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-19",
+   "items": [
+    {
+     "id": "9505f9b89a7a",
+     "date": "2026-12-19",
+     "time": "2026-12-19T13:42+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351787",
+     "text": {
+      "title": "MoRD Inaugurates SARAS Shakti Collection Pavilion at IWTF 2026",
+      "one_liner": "Rural Development Ministry launched the SARAS Shakti Collection Pavilion at IWTF 2026 in New Delhi.",
+      "summary": "The Ministry of Rural Development inaugurated the SARAS Shakti Collection Pavilion at the India Women Trade Fair 2026 held at Bharat Mandapam, New Delhi. Organised by FICCI Ladies Organisation from December 18 to 20, 2026, under DAY-NRLM, the pavilion features premium handloom and craft creations by rural Self-Help Group women entrepreneurs. Participating Lakhpati Didis from Jharkhand, West Bengal, Gujarat, and Rajasthan exhibited regional crafts to enhance urban market linkages.",
+      "key_points": [
+       "Inaugurated by Rural Development Secretary Rohit Kansal at Bharat Mandapam, New Delhi.",
+       "Held during the three-day India Women Trade Fair organised by FICCI Ladies Organisation.",
+       "Showcases crafts from four states: Dhokra metal and Tussar silk (Jharkhand), Kantha (West Bengal), Kala Cotton (Gujarat), and Kota Doria (Rajasthan).",
+       "Supports the initiative targeting 6 crore Lakhpati Didis across rural India by 2029."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which trade fair hosted the 'SARAS Shakti Collection' Pavilion inaugurated by the Ministry of Rural Development in December 2026?",
+       "options": [
+        "India International Trade Fair",
+        "India Women Trade Fair",
+        "SARAS Aajeevika Mela",
+        "Pragati Mahotsav"
+       ],
+       "answer": 1,
+       "explanation": "The SARAS Shakti Collection Pavilion was inaugurated at the India Women Trade Fair (IWTF) 2026 at Bharat Mandapam, New Delhi."
+      },
+      {
+       "question": "Under the DAY-NRLM roadmap mentioned at the SARAS Shakti Collection launch, what is the target network size for Lakhpati Didis by 2029?",
+       "options": [
+        "3 crore",
+        "10 crore",
+        "6 crore",
+        "4 crore"
+       ],
+       "answer": 2,
+       "explanation": "The Ministry noted that the showcase accelerates the mission of scaling the Lakhpati Didi network toward 6 crore rural women by 2029."
+      }
+     ],
+     "mcq": {
+      "question": "Which trade fair hosted the 'SARAS Shakti Collection' Pavilion inaugurated by the Ministry of Rural Development in December 2026?",
+      "options": [
+       "India International Trade Fair",
+       "India Women Trade Fair",
+       "SARAS Aajeevika Mela",
+       "Pragati Mahotsav"
+      ],
+      "answer": 1,
+      "explanation": "The SARAS Shakti Collection Pavilion was inaugurated at the India Women Trade Fair (IWTF) 2026 at Bharat Mandapam, New Delhi."
+     },
+     "gk": [],
+     "importance": 6,
+     "en": {
+      "title": "MoRD Inaugurates SARAS Shakti Collection Pavilion at IWTF 2026",
+      "one_liner": "Rural Development Ministry launched the SARAS Shakti Collection Pavilion at IWTF 2026 in New Delhi.",
+      "summary": "The Ministry of Rural Development inaugurated the SARAS Shakti Collection Pavilion at the India Women Trade Fair 2026 held at Bharat Mandapam, New Delhi. Organised by FICCI Ladies Organisation from December 18 to 20, 2026, under DAY-NRLM, the pavilion features premium handloom and craft creations by rural Self-Help Group women entrepreneurs. Participating Lakhpati Didis from Jharkhand, West Bengal, Gujarat, and Rajasthan exhibited regional crafts to enhance urban market linkages.",
+      "key_points": [
+       "Inaugurated by Rural Development Secretary Rohit Kansal at Bharat Mandapam, New Delhi.",
+       "Held during the three-day India Women Trade Fair organised by FICCI Ladies Organisation.",
+       "Showcases crafts from four states: Dhokra metal and Tussar silk (Jharkhand), Kantha (West Bengal), Kala Cotton (Gujarat), and Kota Doria (Rajasthan).",
+       "Supports the initiative targeting 6 crore Lakhpati Didis across rural India by 2029."
+      ]
+     }
+    },
+    {
+     "id": "a1586027e9aa",
+     "date": "2026-12-19",
+     "time": "2026-12-19T13:42+05:30",
+     "category": "environment",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351786",
+     "text": {
+      "title": "Government Outlines Revised CAFE Norms for 2027 to 2032",
+      "one_liner": "Revised CAFE norms for 2027–2032 introduce tighter fuel efficiency limits for M1 category passenger vehicles.",
+      "summary": "The government notified revised Corporate Average Fuel Economy norms for the period April 1, 2027, to March 31, 2032, under the Energy Conservation Act, 2001. Applying to M1 passenger vehicles, the new benchmark lowers fuel consumption from 3.996 to 3.3273 litres per 100 km at a reference weight of 1,229 kg. Key features include carbon neutrality credits, super credits for electric vehicles, and compliance blocks with credit trading.",
+      "key_points": [
+       "Norms cover M1 passenger vehicles with up to eight passenger seats from April 1, 2027, to March 31, 2032.",
+       "Reference kerb weight raised to 1,229 kg, with benchmark reducing from 3.996 to 3.3273 litres per 100 km (16.7% drop).",
+       "Manufacturers producing or importing fewer than 1,000 eligible vehicles annually are exempt from mandatory targets.",
+       "Allows reporting under both Modified Indian Driving Cycle (MIDC) and Worldwide Harmonised Light Vehicles Test Procedure (WLTP)."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Corporate Average Fuel Economy (CAFE) norms in India are framed under the provisions of which Act?",
+       "options": [
+        "Motor Vehicles Act, 1988",
+        "Environment (Protection) Act, 1986",
+        "Air (Prevention and Control of Pollution) Act, 1981",
+        "Energy Conservation Act, 2001"
+       ],
+       "answer": 3,
+       "explanation": "CAFE norms are introduced under the Energy Conservation Act, 2001, to enforce fleet-wide fuel efficiency limits."
+      },
+      {
+       "question": "Under the new CAFE norms for 2027–2032, what is the annual production or import threshold below which manufacturers are exempt from target compliance?",
+       "options": [
+        "Fewer than 1,000 vehicles",
+        "Fewer than 500 vehicles",
+        "Fewer than 2,500 vehicles",
+        "Fewer than 5,000 vehicles"
+       ],
+       "answer": 0,
+       "explanation": "Manufacturers that produce or import fewer than 1,000 eligible vehicles in a reporting year are exempt from target compliance."
+      }
+     ],
+     "mcq": {
+      "question": "Corporate Average Fuel Economy (CAFE) norms in India are framed under the provisions of which Act?",
+      "options": [
+       "Motor Vehicles Act, 1988",
+       "Environment (Protection) Act, 1986",
+       "Air (Prevention and Control of Pollution) Act, 1981",
+       "Energy Conservation Act, 2001"
+      ],
+      "answer": 3,
+      "explanation": "CAFE norms are introduced under the Energy Conservation Act, 2001, to enforce fleet-wide fuel efficiency limits."
+     },
+     "gk": [
+      "Headquarters of Niti Aayog: New Delhi",
+      "Niti Aayog was established in 2015"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Government Outlines Revised CAFE Norms for 2027 to 2032",
+      "one_liner": "Revised CAFE norms for 2027–2032 introduce tighter fuel efficiency limits for M1 category passenger vehicles.",
+      "summary": "The government notified revised Corporate Average Fuel Economy norms for the period April 1, 2027, to March 31, 2032, under the Energy Conservation Act, 2001. Applying to M1 passenger vehicles, the new benchmark lowers fuel consumption from 3.996 to 3.3273 litres per 100 km at a reference weight of 1,229 kg. Key features include carbon neutrality credits, super credits for electric vehicles, and compliance blocks with credit trading.",
+      "key_points": [
+       "Norms cover M1 passenger vehicles with up to eight passenger seats from April 1, 2027, to March 31, 2032.",
+       "Reference kerb weight raised to 1,229 kg, with benchmark reducing from 3.996 to 3.3273 litres per 100 km (16.7% drop).",
+       "Manufacturers producing or importing fewer than 1,000 eligible vehicles annually are exempt from mandatory targets.",
+       "Allows reporting under both Modified Indian Driving Cycle (MIDC) and Worldwide Harmonised Light Vehicles Test Procedure (WLTP)."
+      ]
+     }
+    },
+    {
+     "id": "bde4339fd15b",
+     "date": "2026-12-19",
+     "time": "2026-12-19T13:42+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351788",
+     "text": {
+      "title": "India and Morocco Hold Bilateral Trade and Investment Talks",
+      "one_liner": "India and Morocco held bilateral discussions in New Delhi targeting doubled bilateral trade over five years.",
+      "summary": "Minister of State for Commerce and Industry Jitin Prasada held talks with Morocco’s Minister Delegate for Foreign Trade Omar Hejira in New Delhi. The discussions reviewed economic ties following the Joint Commission's goal to double bilateral trade in five years. Key topics included digital public infrastructure such as UPI and Aadhaar, automotive collaboration, phosphate fertilizers, AI, and infrastructure development ahead of the 2030 FIFA World Cup.",
+      "key_points": [
+       "Bilateral merchandise trade stood at approximately USD 3.96 billion in financial year 2025–26.",
+       "India and Morocco are set to commemorate the 70th anniversary of diplomatic relations in 2027.",
+       "Morocco expressed interest in adopting India's Digital Public Infrastructure, including UPI and Aadhaar ecosystems.",
+       "Indian firms were encouraged to participate in Moroccan infrastructure projects for the FIFA World Cup 2030."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "In which upcoming year will India and Morocco commemorate the 70th anniversary of the establishment of diplomatic ties?",
+       "options": [
+        "2026",
+        "2027",
+        "2028",
+        "2030"
+       ],
+       "answer": 1,
+       "explanation": "The release notes that India and Morocco will commemorate the 70th anniversary of diplomatic relations in 2027."
+      },
+      {
+       "question": "What was the approximate bilateral merchandise trade value between India and Morocco in FY 2025–26?",
+       "options": [
+        "USD 1.07 billion",
+        "USD 2.90 billion",
+        "USD 3.96 billion",
+        "USD 5.50 billion"
+       ],
+       "answer": 2,
+       "explanation": "Bilateral merchandise trade between India and Morocco stood at approximately USD 3.96 billion in FY 2025–26."
+      }
+     ],
+     "mcq": {
+      "question": "In which upcoming year will India and Morocco commemorate the 70th anniversary of the establishment of diplomatic ties?",
+      "options": [
+       "2026",
+       "2027",
+       "2028",
+       "2030"
+      ],
+      "answer": 1,
+      "explanation": "The release notes that India and Morocco will commemorate the 70th anniversary of diplomatic relations in 2027."
+     },
+     "gk": [
+      "Capital of Morocco: Rabat",
+      "Currency of Morocco: Moroccan dirham"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "India and Morocco Hold Bilateral Trade and Investment Talks",
+      "one_liner": "India and Morocco held bilateral discussions in New Delhi targeting doubled bilateral trade over five years.",
+      "summary": "Minister of State for Commerce and Industry Jitin Prasada held talks with Morocco’s Minister Delegate for Foreign Trade Omar Hejira in New Delhi. The discussions reviewed economic ties following the Joint Commission's goal to double bilateral trade in five years. Key topics included digital public infrastructure such as UPI and Aadhaar, automotive collaboration, phosphate fertilizers, AI, and infrastructure development ahead of the 2030 FIFA World Cup.",
+      "key_points": [
+       "Bilateral merchandise trade stood at approximately USD 3.96 billion in financial year 2025–26.",
+       "India and Morocco are set to commemorate the 70th anniversary of diplomatic relations in 2027.",
+       "Morocco expressed interest in adopting India's Digital Public Infrastructure, including UPI and Aadhaar ecosystems.",
+       "Indian firms were encouraged to participate in Moroccan infrastructure projects for the FIFA World Cup 2030."
+      ]
+     }
+    },
+    {
+     "id": "c931bec30f71",
+     "date": "2026-12-19",
+     "time": "2026-12-19T13:42+05:30",
+     "category": "defence",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351793",
+     "text": {
+      "title": "Indian Navy Intercepts Methamphetamine Worth Rs 500 Crore off Mauritius",
+      "one_liner": "Indian Navy ship INS Ikshak and Mauritius Coast Guard seized 360 kg of methamphetamine off Mauritius.",
+      "summary": "In a joint operation with the Mauritius National Coast Guard, the Indian Navy intercepted a suspicious dhow and seized approximately 360 kg of crystal methamphetamine valued at over Rs 500 crore. An Indian Navy P-8I aircraft localized the vessel roughly 450 nautical miles north-east of Port Louis. INS Ikshak, carrying embarked Mauritian commandos, recovered 18 jettisoned packages and escorted the boat to Port Louis.",
+      "key_points": [
+       "Seized approximately 360 kg of crystal methamphetamine valued at over Rs 500 crore.",
+       "Target vessel was detected 450 nautical miles north-east of Port Louis by an Indian Navy P-8I aircraft.",
+       "Operation executed by survey vessel INS Ikshak carrying Mauritius National Coast Guard commandos.",
+       "Interception occurred after Mauritius requested Indian naval assistance against narcotics trafficking."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which Indian Navy ship carried out the anti-narcotics interception off Mauritius in December 2026?",
+       "options": [
+        "INS Sandhayak",
+        "INS Ikshak",
+        "INS Nirdeshak",
+        "INS Imphal"
+       ],
+       "answer": 1,
+       "explanation": "INS Ikshak, with embarked Mauritius National Coast Guard Commandos, intercepted the vessel and recovered the narcotics."
+      },
+      {
+       "question": "Which maritime surveillance aircraft of the Indian Navy was deployed to locate the suspicious dhow off Mauritius?",
+       "options": [
+        "P-8I",
+        "Dornier 228",
+        "IL-38",
+        "C-130J"
+       ],
+       "answer": 0,
+       "explanation": "An Indian Navy P-8I maritime surveillance aircraft was deployed to localize the boat approximately 450 nautical miles north-east of Port Louis."
+      }
+     ],
+     "mcq": {
+      "question": "Which Indian Navy ship carried out the anti-narcotics interception off Mauritius in December 2026?",
+      "options": [
+       "INS Sandhayak",
+       "INS Ikshak",
+       "INS Nirdeshak",
+       "INS Imphal"
+      ],
+      "answer": 1,
+      "explanation": "INS Ikshak, with embarked Mauritius National Coast Guard Commandos, intercepted the vessel and recovered the narcotics."
+     },
+     "gk": [
+      "Headquarters of Indian Navy: New Delhi",
+      "Indian Navy was established in 1612",
+      "Capital of Mauritius: Port Louis",
+      "Currency of Mauritius: Mauritian rupee"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Indian Navy Intercepts Methamphetamine Worth Rs 500 Crore off Mauritius",
+      "one_liner": "Indian Navy ship INS Ikshak and Mauritius Coast Guard seized 360 kg of methamphetamine off Mauritius.",
+      "summary": "In a joint operation with the Mauritius National Coast Guard, the Indian Navy intercepted a suspicious dhow and seized approximately 360 kg of crystal methamphetamine valued at over Rs 500 crore. An Indian Navy P-8I aircraft localized the vessel roughly 450 nautical miles north-east of Port Louis. INS Ikshak, carrying embarked Mauritian commandos, recovered 18 jettisoned packages and escorted the boat to Port Louis.",
+      "key_points": [
+       "Seized approximately 360 kg of crystal methamphetamine valued at over Rs 500 crore.",
+       "Target vessel was detected 450 nautical miles north-east of Port Louis by an Indian Navy P-8I aircraft.",
+       "Operation executed by survey vessel INS Ikshak carrying Mauritius National Coast Guard commandos.",
+       "Interception occurred after Mauritius requested Indian naval assistance against narcotics trafficking."
+      ]
+     }
+    },
+    {
+     "id": "e6e60f241a68",
+     "date": "2026-12-19",
+     "time": "2026-12-19T13:42+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351808",
+     "text": {
+      "title": "National Workshop on Leveraging AI in Rural Development 2.0",
+      "one_liner": "The Ministry of Rural Development organized the National Workshop on Leveraging AI in Rural Development 2.0 at Bharat Mandapam, New Delhi.",
+      "summary": "The Department of Rural Development organized the one-day National Workshop on Leveraging AI in Rural Development 2.0 on 21 December 2026 at Bharat Mandapam, New Delhi. The event focused on building a future-ready rural India through artificial intelligence, innovation, and convergence. It aimed to establish the Rural Data Stack as a foundational Digital Public Infrastructure, create an AI for Rural Development Partner Network, and shape the Department's upcoming IT and AI Policy.",
+      "key_points": [
+       "Event: National Workshop on Leveraging AI in Rural Development 2.0",
+       "Date: 21 December 2026",
+       "Venue: Bharat Mandapam, New Delhi",
+       "Organizer: Department of Rural Development, Ministry of Rural Development"
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the National Workshop on Leveraging AI in Rural Development 2.0 held?",
+       "options": [
+        "Vigyan Bhawan, New Delhi",
+        "Bharat Mandapam, New Delhi",
+        "IARI Pusa, New Delhi",
+        "Ashoka Hall, Rashtrapati Bhavan"
+       ],
+       "answer": 1,
+       "explanation": "The workshop was held on 21 December 2026 at Bharat Mandapam, New Delhi."
+      },
+      {
+       "question": "Which foundation digital public infrastructure is positioned for rural intelligence in the workshop?",
+       "options": [
+        "National Health Stack",
+        "Unified Payments Interface",
+        "Rural Data Stack",
+        "India Stack"
+       ],
+       "answer": 2,
+       "explanation": "The workshop positioned the Rural Data Stack (RDS) as a foundational Digital Public Infrastructure (DPI) for rural intelligence."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the National Workshop on Leveraging AI in Rural Development 2.0 held?",
+      "options": [
+       "Vigyan Bhawan, New Delhi",
+       "Bharat Mandapam, New Delhi",
+       "IARI Pusa, New Delhi",
+       "Ashoka Hall, Rashtrapati Bhavan"
+      ],
+      "answer": 1,
+      "explanation": "The workshop was held on 21 December 2026 at Bharat Mandapam, New Delhi."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016",
+      "Headquarters of Niti Aayog: New Delhi",
+      "Niti Aayog was established in 2015"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "National Workshop on Leveraging AI in Rural Development 2.0",
+      "one_liner": "The Ministry of Rural Development organized the National Workshop on Leveraging AI in Rural Development 2.0 at Bharat Mandapam, New Delhi.",
+      "summary": "The Department of Rural Development organized the one-day National Workshop on Leveraging AI in Rural Development 2.0 on 21 December 2026 at Bharat Mandapam, New Delhi. The event focused on building a future-ready rural India through artificial intelligence, innovation, and convergence. It aimed to establish the Rural Data Stack as a foundational Digital Public Infrastructure, create an AI for Rural Development Partner Network, and shape the Department's upcoming IT and AI Policy.",
+      "key_points": [
+       "Event: National Workshop on Leveraging AI in Rural Development 2.0",
+       "Date: 21 December 2026",
+       "Venue: Bharat Mandapam, New Delhi",
+       "Organizer: Department of Rural Development, Ministry of Rural Development"
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "items": [
     {
