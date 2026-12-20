@@ -2,6 +2,86 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "ddbcff4c3169",
+   "date": "2026-12-20",
+   "time": "2026-12-20T23:10+05:30",
+   "category": "defence",
+   "region": "maharashtra",
+   "state": "Maharashtra",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Mumbai",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352149",
+   "text": {
+    "title": "70th All India Police Duty Meet Concludes in Mumbai",
+    "one_liner": "Telangana Police won the overall championship at the 70th All India Police Duty Meet held in Mumbai, Maharashtra.",
+    "summary": "The 70th All India Police Duty Meet 2026–27, organised by Indian Railways through the Railway Protection Force, concluded in Mumbai. Telangana Police won the Overall Best Team championship and the Andhra Pradesh Chief Minister’s Trophy. Maharashtra Police clinched the Dog Squad Championship, and CRPF’s dog 'VAMSI' was declared the Best Police Dog. The event featured 29 teams and 148 trained police dogs showcasing professional and technical excellence across various disciplines.",
+    "key_points": [
+     "Event held from December 15 to 20, 2026, at Mahalaxmi Railway Sports Ground, Mumbai.",
+     "Telangana Police won the Overall Championship and the Andhra Pradesh Chief Minister’s Trophy.",
+     "Maharashtra Police won the Dog Squad Championship, and CRPF dog 'VAMSI' was named Best Police Dog.",
+     "Organised by Indian Railways through the Railway Protection Force."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which police force won the Overall Championship at the 70th All India Police Duty Meet?",
+     "options": [
+      "Maharashtra Police",
+      "Tamil Nadu Police",
+      "Telangana Police",
+      "Jammu and Kashmir Police"
+     ],
+     "answer": 2,
+     "explanation": "Telangana Police emerged as the Overall Best Team and won the Andhra Pradesh Chief Minister’s Trophy."
+    },
+    {
+     "question": "Which CRPF dog was adjudged the Best Police Dog at the event?",
+     "options": [
+      "VAMSI",
+      "Shera",
+      "Rocky",
+      "Zoravar"
+     ],
+     "answer": 0,
+     "explanation": "CRPF’s trained police dog 'VAMSI' was adjudged the Best Police Dog."
+    }
+   ],
+   "mcq": {
+    "question": "Which police force won the Overall Championship at the 70th All India Police Duty Meet?",
+    "options": [
+     "Maharashtra Police",
+     "Tamil Nadu Police",
+     "Telangana Police",
+     "Jammu and Kashmir Police"
+    ],
+    "answer": 2,
+    "explanation": "Telangana Police emerged as the Overall Best Team and won the Andhra Pradesh Chief Minister’s Trophy."
+   },
+   "gk": [
+    "Headquarters of Railway Protection Force: New Delhi",
+    "Railway Protection Force was established in 1984",
+    "Capital of Maharashtra: Mumbai",
+    "Capital of Telangana: Hyderabad"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "70th All India Police Duty Meet Concludes in Mumbai",
+    "one_liner": "Telangana Police won the overall championship at the 70th All India Police Duty Meet held in Mumbai, Maharashtra.",
+    "summary": "The 70th All India Police Duty Meet 2026–27, organised by Indian Railways through the Railway Protection Force, concluded in Mumbai. Telangana Police won the Overall Best Team championship and the Andhra Pradesh Chief Minister’s Trophy. Maharashtra Police clinched the Dog Squad Championship, and CRPF’s dog 'VAMSI' was declared the Best Police Dog. The event featured 29 teams and 148 trained police dogs showcasing professional and technical excellence across various disciplines.",
+    "key_points": [
+     "Event held from December 15 to 20, 2026, at Mahalaxmi Railway Sports Ground, Mumbai.",
+     "Telangana Police won the Overall Championship and the Andhra Pradesh Chief Minister’s Trophy.",
+     "Maharashtra Police won the Dog Squad Championship, and CRPF dog 'VAMSI' was named Best Police Dog.",
+     "Organised by Indian Railways through the Railway Protection Force."
+    ]
+   }
+  },
+  {
    "id": "8087ea54300d",
    "date": "2026-12-20",
    "time": "2026-12-20T20:02+05:30",

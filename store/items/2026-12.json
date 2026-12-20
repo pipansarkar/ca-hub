@@ -1,5 +1,213 @@
 [
  {
+  "id": "ddbcff4c3169",
+  "date": "2026-12-20",
+  "time": "2026-12-20T23:10+05:30",
+  "region": "maharashtra",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Mumbai",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352149",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "70th All India Police Duty Meet Concludes in Mumbai",
+    "one_liner": "Telangana Police won the overall championship at the 70th All India Police Duty Meet held in Mumbai, Maharashtra.",
+    "summary": "The 70th All India Police Duty Meet 2026–27, organised by Indian Railways through the Railway Protection Force, concluded in Mumbai. Telangana Police won the Overall Best Team championship and the Andhra Pradesh Chief Minister’s Trophy. Maharashtra Police clinched the Dog Squad Championship, and CRPF’s dog 'VAMSI' was declared the Best Police Dog. The event featured 29 teams and 148 trained police dogs showcasing professional and technical excellence across various disciplines.",
+    "points": [
+     "Event held from December 15 to 20, 2026, at Mahalaxmi Railway Sports Ground, Mumbai.",
+     "Telangana Police won the Overall Championship and the Andhra Pradesh Chief Minister’s Trophy.",
+     "Maharashtra Police won the Dog Squad Championship, and CRPF dog 'VAMSI' was named Best Police Dog.",
+     "Organised by Indian Railways through the Railway Protection Force."
+    ],
+    "static_gk": "The Railway Protection Force is a security force under the ownership of the Ministry of Railways, Government of India.",
+    "mcqs": [
+     {
+      "question": "Which police force won the Overall Championship at the 70th All India Police Duty Meet?",
+      "options": [
+       "Maharashtra Police",
+       "Tamil Nadu Police",
+       "Telangana Police",
+       "Jammu and Kashmir Police"
+      ],
+      "explanation": "Telangana Police emerged as the Overall Best Team and won the Andhra Pradesh Chief Minister’s Trophy."
+     },
+     {
+      "question": "Which CRPF dog was adjudged the Best Police Dog at the event?",
+      "options": [
+       "VAMSI",
+       "Shera",
+       "Rocky",
+       "Zoravar"
+      ],
+      "explanation": "CRPF’s trained police dog 'VAMSI' was adjudged the Best Police Dog."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মুম্বইয়ে সত্তরতম সর্বভারতীয় পুলিশ ডিউটি মিট সমাপ্ত হল",
+    "one_liner": "মহারাষ্ট্রের মুম্বইয়ে অনুষ্ঠিত সত্তরতম সর্বভারতীয় পুলিশ ডিউটি মিটে সামগ্রিক চ্যাম্পিয়নশিপ জিতেছে তেলেঙ্গানা পুলিশ।",
+    "summary": "রেলওয়ে প্রোটেকশন ফোর্স (RPF)-এর মাধ্যমে ভারতীয় রেল কর্তৃক আয়োজিত সত্তরতম সর্বভারতীয় পুলিশ ডিউটি মিট ২০২৬-২৭ মুম্বইয়ে সমাপ্ত হয়েছে। তেলেঙ্গানা পুলিশ সামগ্রিক সেরা দলের চ্যাম্পিয়নশিপ এবং অন্ধপ্রদেশ মুখ্যমন্ত্রীর ট্রফি জিতেছে। মহারাষ্ট্র পুলিশ ডগ স্কোয়াড চ্যাম্পিয়নশিপ জিতেছে এবং সিআরপিএফ (CRPF)-এর কুকুর 'ভামসি' (VAMSI) সেরা পুলিশ কুকুর ঘোষিত হয়েছে। এই ইভেন্টে ২৯টি দল এবং ১৪৮টি প্রশিক্ষিত পুলিশ কুকুর বিভিন্ন বিভাগে পেশাদার এবং প্রযুক্তিগত উৎকর্ষ প্রদর্শন করেছে।",
+    "points": [
+     "২০২৬ সালের ১৫ থেকে ২০ ডিসেম্বর মুম্বইয়ের মহলক্ষ্মী রেলওয়ে স্পোর্টস গ্রাউন্ডে ইভেন্টটি অনুষ্ঠিত হয়।",
+     "তেলেঙ্গানা পুলিশ সামগ্রিক চ্যাম্পিয়নশিপ এবং অন্ধপ্রদেশ মুখ্যমন্ত্রীর ট্রফি জিতেছে।",
+     "মহারাষ্ট্র পুলিশ ডগ স্কোয়াড চ্যাম্পিয়নশিপ জিতেছে এবং সিআরপিএফ (CRPF)-এর কুকুর 'ভামসি' (VAMSI) সেরা পুলিশ কুকুর হিসেবে ভূষিত হয়েছে।",
+     "রেলওয়ে প্রোটেকশন ফোর্স (RPF)-এর মাধ্যমে ভারতীয় রেল কর্তৃক আয়োজিত।"
+    ],
+    "static_gk": "রেলওয়ে প্রোটেকশন ফোর্স (RPF) হল ভারত সরকারের রেল মন্ত্রকের মালিকানাধীন একটি নিরাপত্তা বাহিনী।",
+    "mcqs": [
+     {
+      "question": "সত্তরতম সর্বভারতীয় পুলিশ ডিউটি মিটে কোন পুলিশ বাহিনী সামগ্রিক চ্যাম্পিয়নশিপ জিতেছে?",
+      "options": [
+       "মহারাষ্ট্র পুলিশ",
+       "তামিলনাড়ু পুলিশ",
+       "তেলেঙ্গানা পুলিশ",
+       "জম্মু ও কাশ্মীর পুলিশ"
+      ],
+      "explanation": "তেলেঙ্গানা পুলিশ সামগ্রিক সেরা দল হিসেবে আবির্ভূত হয় এবং অন্ধপ্রদেশ মুখ্যমন্ত্রীর ট্রফি জিতেছিল।"
+     },
+     {
+      "question": "এই ইভেন্টে সিআরপিএফ (CRPF)-এর কোন কুকুরটিকে সেরা পুলিশ কুকুর হিসেবে ঘোষণা করা হয়েছিল?",
+      "options": [
+       "ভামসি (VAMSI)",
+       "সেরা (Shera)",
+       "রকি (Rocky)",
+       "জোরাবর (Zoravar)"
+      ],
+      "explanation": "সিআরপিএফ (CRPF)-এর প্রশিক্ষিত পুলিশ কুকুর 'ভামসি' (VAMSI) সেরা পুলিশ কুকুর হিসেবে বিবেচিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "70वीं अखिल भारतीय पुलिस कर्तव्य मीट मुंबई में संपन्न",
+    "one_liner": "महाराष्ट्र के मुंबई में आयोजित 70वीं अखिल भारतीय पुलिस कर्तव्य मीट में तेलंगाना पुलिस ने समग्र चैंपियनशिप जीती।",
+    "summary": "भारतीय रेलवे द्वारा रेलवे सुरक्षा बल (RPF) के माध्यम से आयोजित 70वीं अखिल भारतीय पुलिस कर्तव्य मीट 2026-27 मुंबई में संपन्न हुई। तेलंगाना पुलिस ने ओवरऑल बेस्ट टीम चैंपियनशिप और आंध्र प्रदेश मुख्यमंत्री ट्रॉफी जीती। महाराष्ट्र पुलिस ने डॉग स्क्वाड चैंपियनशिप हासिल की, और CRPF के कुत्ते 'VAMSI' को सर्वश्रेष्ठ पुलिस डॉग घोषित किया गया। इस आयोजन में 29 टीमों और 148 प्रशिक्षित पुलिस कुत्तों ने विभिन्न विषयों में पेशेवर और तकनीकी उत्कृष्टता का प्रदर्शन किया।",
+    "points": [
+     "यह आयोजन 15 से 20 दिसंबर 2026 तक महालक्ष्मी रेलवे स्पोर्ट्स ग्राउंड, मुंबई में हुआ।",
+     "तेलंगाना पुलिस ने समग्र चैंपियनशिप और आंध्र प्रदेश मुख्यमंत्री की ट्रॉफी जीती।",
+     "महाराष्ट्र पुलिस ने डॉग स्क्वाड चैंपियनशिप जीती, और CRPF के कुत्ते 'VAMSI' को सर्वश्रेष्ठ पुलिस डॉग नामित किया गया।",
+     "यह आयोजन भारतीय रेलवे द्वारा रेलवे सुरक्षा बल के माध्यम से आयोजित किया गया था।"
+    ],
+    "static_gk": "रेलवे सुरक्षा बल (RPF) भारत सरकार के रेल मंत्रालय के स्वामित्व के अधीन एक सुरक्षा बल है।",
+    "mcqs": [
+     {
+      "question": "किस पुलिस बल ने 70वीं अखिल भारतीय पुलिस कर्तव्य मीट में समग्र चैंपियनशिप जीती?",
+      "options": [
+       "महाराष्ट्र पुलिस",
+       "तमिलनाडु पुलिस",
+       "तेलंगाना पुलिस",
+       "जम्मू और कश्मीर पुलिस"
+      ],
+      "explanation": "तेलंगाना पुलिस समग्र सर्वश्रेष्ठ टीम के रूप में उभरी और उसने आंध्र प्रदेश के मुख्यमंत्री की ट्रॉफी जीती।"
+     },
+     {
+      "question": "इस आयोजन में किस CRPF डॉग को सर्वश्रेष्ठ पुलिस डॉग घोषित किया गया?",
+      "options": [
+       "VAMSI",
+       "शेरा",
+       "रॉकी",
+       "जोरावर"
+      ],
+      "explanation": "CRPF के प्रशिक्षित पुलिस कुत्ते 'VAMSI' को सर्वश्रेष्ठ पुलिस डॉग घोषित किया गया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "७० व्या अखिल भारतीय पोलीस कर्तव्य मेळाव्याचा मुंबईत समारोप",
+    "one_liner": "मुंबई, महाराष्ट्र येथे पार पडलेल्या ७० व्या अखिल भारतीय पोलीस कर्तव्य मेळाव्यात तेलंगणा पोलिसांनी सर्वसाधारण विजेतेपद पटकावले.",
+    "summary": "भारतीय रेल्वेद्वारे रेल्वे सुरक्षा दलाच्या (RPF) माध्यमातून आयोजित ७० वा अखिल भारतीय पोलीस कर्तव्य मेळावा २०२६-२७ मुंबईत संपन्न झाला. तेलंगणा पोलिसांनी सर्वोत्कृष्ट सर्वसमावेशक संघ (Overall Best Team) विजेतेपद आणि आंध्र प्रदेश मुख्यमंत्री प्रजासत्ताक करंडक जिंकला. महाराष्ट्र पोलिसांनी श्वान पथक विजेतेपद (Dog Squad Championship) पटकावले आणि सीआरपीएफच्या (CRPF) 'वामसी' (VAMSI) या श्वानाला सर्वोत्कृष्ट पोलीस श्वान म्हणून घोषित केले. या कार्यक्रमात २९ संघ आणि १४८ प्रशिक्षित पोलीस श्वानांनी विविध विषयांमध्ये व्यावसायिक आणि तांत्रिक उत्कृष्टतेचे प्रदर्शन केले.",
+    "points": [
+     "हा कार्यक्रम १५ ते २० डिसेंबर २०२६ दरम्यान महालक्ष्मी रेल्वे क्रीडा मैदान, मुंबई येथे आयोजित करण्यात आला होता.",
+     "तेलंगणा पोलिसांनी सर्वसाधारण विजेतेपद आणि आंध्र प्रदेशचे मुख्यमंत्री करंडक जिंकला.",
+     "महाराष्ट्र पोलिसांनी श्वान पथक विजेतेपद जिंकले आणि सीआरपीएफचा श्वान 'वामसी' सर्वोत्कृष्ट पोलीस श्वान ठरला.",
+     "भारतीय रेल्वेद्वारे रेल्वे सुरक्षा दलाच्या माध्यमातून याचे आयोजन करण्यात आले होते."
+    ],
+    "static_gk": "रेल्वे सुरक्षा दल हे भारत सरकारच्या रेल्वे मंत्रालयाच्या मालकीचे एक सुरक्षा दल आहे.",
+    "mcqs": [
+     {
+      "question": "७० व्या अखिल भारतीय पोलीस कर्तव्य मेळाव्यात कोणत्या पोलीस दलाने सर्वसाधारण विजेतेपद पटकावले?",
+      "options": [
+       "महाराष्ट्र पोलीस",
+       "तमिळनाडू पोलीस",
+       "तेलंगणा पोलीस",
+       "जम्मू आणि काश्मीर पोलीस"
+      ],
+      "explanation": "तेलंगणा पोलीस सर्वोत्कृष्ट संघ म्हणून उदयास आले आणि त्यांनी आंध्र प्रदेशचे मुख्यमंत्री करंडक जिंकले."
+     },
+     {
+      "question": "या कार्यक्रमात कोणत्या सीआरपीएफ श्वानाला सर्वोत्कृष्ट पोलीस श्वान घोषित करण्यात आले?",
+      "options": [
+       "वामसी",
+       "शेरा",
+       "रॉकी",
+       "झोरावर"
+      ],
+      "explanation": "सीआरपीएफचा प्रशिक्षित पोलीस श्वान 'वामसी' याला सर्वोत्कृष्ट पोलीस श्वान घोषित करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Railway Protection Force",
+    "short": "RPF",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Central Reserve Police Force",
+    "short": "CRPF",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Maharashtra",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Telangana",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Railway Protection Force: New Delhi",
+    "hi": "रेलवे सुरक्षा बल का मुख्यालय: नई दिल्ली",
+    "mr": "Railway Protection Force चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Railway Protection Force was established in 1984",
+    "hi": "रेलवे सुरक्षा बल की स्थापना: 1984",
+    "mr": "Railway Protection Force ची स्थापना: 1984"
+   },
+   {
+    "en": "Capital of Maharashtra: Mumbai",
+    "bn": "মহারাষ্ট্র-এর রাজধানী: মুম্বই",
+    "hi": "महाराष्ट्र की राजधानी: मुम्बई",
+    "mr": "महाराष्ट्र ची राजधानी: मुंबई"
+   },
+   {
+    "en": "Capital of Telangana: Hyderabad",
+    "bn": "তেলেঙ্গানা-এর রাজধানী: হায়দরাবাদ",
+    "hi": "तेलंगाना की राजधानी: हैदराबाद",
+    "mr": "तेलंगणा ची राजधानी: हैदराबाद"
+   }
+  ]
+ },
+ {
   "id": "8087ea54300d",
   "date": "2026-12-20",
   "time": "2026-12-20T20:02+05:30",
