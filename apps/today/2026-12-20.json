@@ -2,6 +2,81 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "61ca42f025b4",
+   "date": "2026-12-20",
+   "time": "2026-12-21T03:06+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Bank"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352188",
+   "text": {
+    "title": "Prime Minister Highlights Global Opportunities from Three Trade Agreements",
+    "one_liner": "Prime Minister Narendra Modi noted that three recent trade agreements opened global markets importing goods worth over Rs. 1,000 lakh crore.",
+    "summary": "Prime Minister Shri Narendra Modi highlighted that three recent trade agreements have unlocked global market opportunities in regions importing goods worth more than Rs. 1,000 lakh crore annually. Emphasizing the human element and local craftsmanship behind products like shoes from Agra, footballs from Jalandhar, diamonds from Surat, garments from Tiruppur, and jewellery from Jaipur, he aims to take products from every Indian district to the entire world.",
+    "key_points": [
+     "Trade agreements have opened global markets importing goods worth over Rs. 1,000 lakh crore annually.",
+     "Mentioned iconic manufacturing products like shoes from Agra and footballs from Jalandhar.",
+     "Highlighted items such as diamonds from Surat, garments from Tiruppur, and jewellery from Jaipur.",
+     "Stated goal is to take products from every district of India to every corner of the world."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "According to the Prime Minister, recent trade agreements opened markets importing goods worth more than how much?",
+     "options": [
+      "Rs. 100 lakh crore",
+      "Rs. 500 lakh crore",
+      "Rs. 1,000 lakh crore",
+      "Rs. 10,000 lakh crore"
+     ],
+     "answer": 2,
+     "explanation": "The Prime Minister stated that the recent trade agreements opened opportunities in global markets that import goods worth more than Rs. 1,000 lakh crore every year."
+    },
+    {
+     "question": "Which city was specifically associated with the manufacturing of a football in the Prime Minister's remarks?",
+     "options": [
+      "Agra",
+      "Jalandhar",
+      "Surat",
+      "Jaipur"
+     ],
+     "answer": 1,
+     "explanation": "The Prime Minister highlighted a football made in Jalandhar alongside other regional products."
+    }
+   ],
+   "mcq": {
+    "question": "According to the Prime Minister, recent trade agreements opened markets importing goods worth more than how much?",
+    "options": [
+     "Rs. 100 lakh crore",
+     "Rs. 500 lakh crore",
+     "Rs. 1,000 lakh crore",
+     "Rs. 10,000 lakh crore"
+    ],
+    "answer": 2,
+    "explanation": "The Prime Minister stated that the recent trade agreements opened opportunities in global markets that import goods worth more than Rs. 1,000 lakh crore every year."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "Prime Minister Highlights Global Opportunities from Three Trade Agreements",
+    "one_liner": "Prime Minister Narendra Modi noted that three recent trade agreements opened global markets importing goods worth over Rs. 1,000 lakh crore.",
+    "summary": "Prime Minister Shri Narendra Modi highlighted that three recent trade agreements have unlocked global market opportunities in regions importing goods worth more than Rs. 1,000 lakh crore annually. Emphasizing the human element and local craftsmanship behind products like shoes from Agra, footballs from Jalandhar, diamonds from Surat, garments from Tiruppur, and jewellery from Jaipur, he aims to take products from every Indian district to the entire world.",
+    "key_points": [
+     "Trade agreements have opened global markets importing goods worth over Rs. 1,000 lakh crore annually.",
+     "Mentioned iconic manufacturing products like shoes from Agra and footballs from Jalandhar.",
+     "Highlighted items such as diamonds from Surat, garments from Tiruppur, and jewellery from Jaipur.",
+     "Stated goal is to take products from every district of India to every corner of the world."
+    ]
+   }
+  },
+  {
    "id": "ddbcff4c3169",
    "date": "2026-12-20",
    "time": "2026-12-20T23:10+05:30",

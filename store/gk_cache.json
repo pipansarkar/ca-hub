@@ -5019,5 +5019,17 @@
 "organisation:True:central reserve police force": {
 "at": "2026-12-20",
 "facts": []
+},
+"place:True:agra": {
+"at": "2026-12-20",
+"facts": []
+},
+"place:True:jalandhar": {
+"at": "2026-12-20",
+"facts": []
+},
+"place:True:surat": {
+"at": "2026-12-20",
+"facts": []
 }
 }
