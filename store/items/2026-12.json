@@ -1,5 +1,380 @@
 [
  {
+  "id": "ac43b95051c5",
+  "date": "2026-12-20",
+  "time": "2026-12-20T16:17+05:30",
+  "region": "national",
+  "category": "environment",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352047",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "NBA Disburses Rs. 13.97 Crore Under Access and Benefit-Sharing",
+    "one_liner": "The National Biodiversity Authority disbursed Rs. 13.97 crore under the Access and Benefit-Sharing mechanism for biodiversity conservation and community welfare across India.",
+    "summary": "The National Biodiversity Authority disbursed Rs. 13.97 crore under the Access and Benefit-Sharing mechanism derived from 14 agricultural crops. Funds were distributed across 28 states, 5 union territories, and 6 agricultural research institutions to support biodiversity conservation and community welfare. Rice contributed the highest ABS amount of Rs. 6.36 crore, followed by cotton at Rs. 5.35 crore. Maharashtra received the highest state allocation.",
+    "points": [
+     "NBA disbursed Rs. 13.97 crore under the Access and Benefit-Sharing mechanism.",
+     "Funds were realized from 14 agricultural crops including rice, cotton, and 12 vegetable crops.",
+     "Rice accounted for the highest contribution of Rs. 6.36 crore.",
+     "Maharashtra received the highest state allocation of Rs. 2,01,31,892."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "How much amount was disbursed by the National Biodiversity Authority under the ABS mechanism?",
+      "options": [
+       "Rs. 11.69 crore",
+       "Rs. 13.97 crore",
+       "Rs. 278.00 crore",
+       "Rs. 5.35 crore"
+      ],
+      "explanation": "The NBA disbursed Rs. 13.97 crore under the Access and Benefit-Sharing mechanism."
+     },
+     {
+      "question": "Which crop accounted for the highest ABS contribution among the categories?",
+      "options": [
+       "Cotton",
+       "Vegetable crops",
+       "Rice",
+       "Wheat"
+      ],
+      "explanation": "Rice accounted for the highest ABS contribution of Rs. 6.36 crore."
+     }
+    ]
+   },
+   "bn": {
+    "title": "অ্যাক্সেস এবং বেনিফিট-শেয়ারিং এর অধীনে এনবিএ (NBA) ১৩.৯৭ কোটি টাকা বিতরণ করেছে",
+    "one_liner": "জাতীয় জীববৈচিত্র্য কর্তৃপক্ষ (National Biodiversity Authority) সমগ্র ভারতে জীববৈচিত্র্য সংরক্ষণ এবং সম্প্রদায় কল্যাণের জন্য অ্যাক্সেস এবং বেনিফিট-শেয়ারিং পদ্ধতির অধীনে ১৩.৯৭ কোটি টাকা বিতরণ করেছে।",
+    "summary": "জাতীয় জীববৈচিত্র্য কর্তৃপক্ষ (National Biodiversity Authority) ১৪টি কৃষি ফসল থেকে প্রাপ্ত অ্যাক্সেস এবং বেনিফিট-শেয়ারিং পদ্ধতির অধীনে ১৩.৯৭ কোটি টাকা বিতরণ করেছে। জীববৈচিত্র্য সংরক্ষণ এবং সম্প্রদায় কল্যাণকে সমর্থন করার জন্য ২৮টি রাজ্য, ৫টি কেন্দ্রশাসিত অঞ্চল এবং ৬টি কৃষি গবেষণা প্রতিষ্ঠানের মধ্যে তহবিল বিতরণ করা হয়েছিল। ধান সর্বোচ্চ ৬.৩৬ কোটি টাকা এবিএস (ABS) পরিমাণ অবদান রেখেছে, তারপরে তুলা ৫.৩৫ কোটি টাকা অবদান রেখেছে। মহারাষ্ট্র সর্বোচ্চ রাজ্য বরাদ্দ পেয়েছে।",
+    "points": [
+     "এনবিএ (NBA) অ্যাক্সেস এবং বেনিফিট-শেয়ারিং পদ্ধতির অধীনে ১৩.৯৭ কোটি টাকা বিতরণ করেছে।",
+     "ধান, তুলা এবং ১২টি শাকসবজি ফসল সহ ১৪টি কৃষি ফসল থেকে তহবিল সংগ্রহ করা হয়েছিল।",
+     "সবচেয়ে বেশি অবদান রেখেছে ধান, যার পরিমাণ ৬.৩৬ কোটি টাকা।",
+     "মহারাষ্ট্র সর্বোচ্চ ২,০১,৩১,৮৯২ টাকা রাজ্য বরাদ্দ পেয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "জাতীয় জীববৈচিত্র্য কর্তৃপক্ষ এবিএস (ABS) পদ্ধতির অধীনে কত টাকা বিতরণ করেছে?",
+      "options": [
+       "১১.৬৯ কোটি টাকা",
+       "১৩.৯৭ কোটি টাকা",
+       "২৭৮.০০ কোটি টাকা",
+       "৫.৩৫ কোটি টাকা"
+      ],
+      "explanation": "এনবিএ (NBA) অ্যাক্সেস এবং বেনিফিট-শেয়ারিং পদ্ধতির অধীনে ১৩.৯৭ কোটি টাকা বিতরণ করেছে।"
+     },
+     {
+      "question": "কোন ফসলটি বিভাগগুলির মধ্যে সর্বোচ্চ এবিএস (ABS) অবদান রেখেছে?",
+      "options": [
+       "তুলা",
+       "শাকসবজি ফসল",
+       "ধান",
+       "গম"
+      ],
+      "explanation": "সবচেয়ে বেশি ৬.৩৬ কোটি টাকা এবিএস (ABS) অবদান রেখেছে ধান।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NBA ने एक्सेस एंड बेनिफिट-शेयरिंग के तहत 13.97 करोड़ रुपये वितरित किए",
+    "one_liner": "राष्ट्रीय जैव विविधता प्राधिकरण (NBA - National Biodiversity Authority) ने पूरे भारत में जैव विविधता संरक्षण और सामुदायिक कल्याण के लिए एक्सेस एंड बेनिफिट-शेयरिंग तंत्र के तहत 13.97 करोड़ रुपये वितरित किए।",
+    "summary": "राष्ट्रीय जैव विविधता प्राधिकरण (NBA) ने 14 कृषि फसलों से प्राप्त एक्सेस एंड बेनिफिट-शेयरिंग (ABS) तंत्र के तहत 13.97 करोड़ रुपये वितरित किए। जैव विविधता संरक्षण और सामुदायिक कल्याण का समर्थन करने के लिए धन को 28 राज्यों, 5 केंद्र शासित प्रदेशों और 6 कृषि अनुसंधान संस्थानों में वितरित किया गया था। चावल ने 6.36 करोड़ रुपये की सबसे अधिक ABS राशि का योगदान दिया, इसके बाद कपास ने 5.35 करोड़ रुपये का योगदान दिया। महाराष्ट्र को सबसे अधिक राज्य आवंटन प्राप्त हुआ।",
+    "points": [
+     "NBA ने एक्सेस एंड बेनिफिट-शेयरिंग तंत्र के तहत 13.97 करोड़ रुपये वितरित किए।",
+     "चावल, कपास और 12 सब्जियों की फसलों सहित 14 कृषि फसलों से धन की प्राप्ति हुई।",
+     "चावल ने 6.36 करोड़ रुपये का सबसे अधिक योगदान दिया।",
+     "महाराष्ट्र को 2,01,31,892 रुपये का सबसे अधिक राज्य आवंटन प्राप्त हुआ।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "राष्ट्रीय जैव विविधता प्राधिकरण द्वारा ABS तंत्र के तहत कितनी राशि वितरित की गई?",
+      "options": [
+       "11.69 करोड़ रुपये",
+       "13.97 करोड़ रुपये",
+       "278.00 करोड़ रुपये",
+       "5.35 करोड़ रुपये"
+      ],
+      "explanation": "NBA ने एक्सेस एंड बेनिफिट-शेयरिंग तंत्र के तहत 13.97 करोड़ रुपये वितरित किए।"
+     },
+     {
+      "question": "श्रेणियों में किस फसल का ABS योगदान सबसे अधिक था?",
+      "options": [
+       "कपास",
+       "सब्जी फसलें",
+       "चावल",
+       "गेहूं"
+      ],
+      "explanation": "चावल का ABS योगदान 6.36 करोड़ रुपये सबसे अधिक था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एनबीएने (NBA) प्रवेश आणि लाभ-वाटपांतर्गत (Access and Benefit-Sharing) १३.९७ कोटी रुपये वितरित केले",
+    "one_liner": "नॅशनल बायोडायव्हर्सिटी अथॉरिटीने (NBA) भारतामध्ये जैवविविधता संवर्धन आणि समुदाय कल्याणासाठी प्रवेश आणि लाभ-वाटप यंत्रणेअंतर्गत १३.९७ कोटी रुपये वितरित केले.",
+    "summary": "नॅशनल बायोडायव्हर्सिटी अथॉरिटीने (NBA) १४ कृषी पिकांमधून प्राप्त झालेल्या प्रवेश आणि लाभ-वाटप (Access and Benefit-Sharing) यंत्रणेअंतर्गत १३.९७ कोटी रुपये वितरित केले. जैवविविधता संवर्धन आणि समुदाय कल्याणाला समर्थन देण्यासाठी हे निधी २८ राज्ये, ५ केंद्रशासित प्रदेश आणि ६ कृषी संशोधन संस्थांमध्ये वितरित करण्यात आले. तांदूळ पिकाने सर्वाधिक ६.३६ कोटी रुपयांचे एबीएस (ABS) योगदान दिले, त्यानंतर ५.३५ कोटी रुपयांसह कापूस होता. महाराष्ट्राला सर्वाधिक राज्य वाटप मिळाले.",
+    "points": [
+     "एनबीएने (NBA) प्रवेश आणि लाभ-वाटप यंत्रणेअंतर्गत १३.९७ कोटी रुपये वितरित केले.",
+     "तांदूळ, कापूस आणि १२ भाजीपाला पिकांसह १४ कृषी पिकांमधून निधी गोळा करण्यात आला.",
+     "तांदूळ पिकाचा सर्वाधिक ६.३६ कोटी रुपयांचा वाटा होता.",
+     "महाराष्ट्राला २,०१,३१,८९२ रुपयांचे सर्वोच्च राज्य वाटप मिळाले."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नॅशनल बायोडायव्हर्सिटी अथॉरिटीने एबीएस (ABS) यंत्रणेअंतर्गत किती रक्कम वितरित केली?",
+      "options": [
+       "११.६९ कोटी रुपये",
+       "१३.९७ कोटी रुपये",
+       "२७८.०० कोटी रुपये",
+       "५.३५ कोटी रुपये"
+      ],
+      "explanation": "एनबीएने (NBA) प्रवेश आणि लाभ-वाटप यंत्रणेअंतर्गत १३.९७ कोटी रुपये वितरित केले."
+     },
+     {
+      "question": "कोणत्या पिकाने श्रेणींमध्ये सर्वाधिक एबीएस (ABS) योगदान दिले?",
+      "options": [
+       "कापूस",
+       "भाजीपाला पिके",
+       "तांदूळ",
+       "गहू"
+      ],
+      "explanation": "तांदूळ पिकाचे सर्वाधिक ६.३६ कोटी रुपयांचे एबीएस योगदान होते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Biodiversity Authority",
+    "short": "NBA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Environment, Forest and Climate Change",
+    "short": "MoEFCC",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Seed Works International Pvt. Ltd.",
+    "short": "",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "Nunhems India Pvt. Ltd.",
+    "short": "",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "e224a5656b3a",
+  "date": "2026-12-20",
+  "time": "2026-12-20T16:17+05:30",
+  "region": "tamil_nadu",
+  "category": "culture",
+  "tags": [
+   "State PSC",
+   "UPSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Chennai",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352051",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Tamil Nadu Governor Graces 10th Siddha Day Celebrations",
+    "one_liner": "The 10th Siddha Day celebrations were held with the theme Siddha for One Health at Kalaivanar Arangam in Chennai.",
+    "summary": "The Central Council for Research in Siddha and the National Institute of Siddha jointly celebrated the 10th Siddha Day in Chennai. The governor of Tamil Nadu graced the inaugural ceremony as the chief guest. Siddha Day is observed annually on December 21. The theme for this milestone 10th edition is Siddha for One Health, focusing on human, animal, plant, and environmental health.",
+    "points": [
+     "The 10th Siddha Day was celebrated on 21 December 2026.",
+     "The event took place at Kalaivanar Arangam in Chennai, Tamil Nadu.",
+     "The theme for the 10th edition is Siddha for One Health.",
+     "Siddha Day is historically linked to the birth star of Siddhar Agathiyar and fixed on December 21."
+    ],
+    "static_gk": "Siddha medicine is one of the oldest traditional system of medicine originating in ancient South India, particularly Tamil Nadu.",
+    "mcqs": [
+     {
+      "question": "What is the theme of the 10th Siddha Day celebrations?",
+      "options": [
+       "Siddha for Immunity",
+       "Siddha for Traditional Healing",
+       "Siddha for One Health",
+       "Siddha for Biodiversity"
+      ],
+      "explanation": "The 10th edition is centered on the theme Siddha for One Health."
+     },
+     {
+      "question": "On which fixed date is Siddha Day observed annually?",
+      "options": [
+       "21 December",
+       "15 August",
+       "21 June",
+       "10 January"
+      ],
+      "explanation": "Siddha Day is enshrined on a fixed annual date, 21 December."
+     }
+    ]
+   },
+   "bn": {
+    "title": "তামিলনাড়ুর রাজ্যপাল দশম সিদ্ধা দিবস উদযাপনে উপস্থিত ছিলেন",
+    "one_liner": "চেন্নাইয়ের কালাইভানার আরঙ্গমে 'সিদ্ধা ফর ওয়ান হেলথ' (Siddha for One Health) থিম নিয়ে দশম সিদ্ধা দিবস উদযাপিত হয়েছে।",
+    "summary": "সেন্ট্রাল কাউন্সিল ফর রিসার্চ ইন সিদ্ধা (Central Council for Research in Siddha) এবং ন্যাশনাল ইনস্টিটিউট অফ সিদ্ধা (National Institute of Siddha) যৌথভাবে চেন্নাইতে দশম সিদ্ধা দিবস উদযাপন করেছে। তামিলনাড়ুর রাজ্যপাল প্রধান অতিথি হিসেবে উদ্বোধনী অনুষ্ঠানে উপস্থিত ছিলেন। প্রতি বছর ২১ ডিসেম্বর সিদ্ধা দিবস পালিত হয়। এই মাইলফলক দশম সংস্করণের থিম হল 'সিদ্ধ যা ফর ওয়ান হেলথ' (Siddha for One Health), যা মানব, প্রাণী, উদ্ভিদ এবং পরিবেশগত স্বাস্থ্যের উপর ফোকাস করে।",
+    "points": [
+     "২০২৬ সালের ২১ ডিসেম্বর দশম সিদ্ধা দিবস উদযাপিত হয়।",
+     "অনুষ্ঠানটি ভারতের তামিলনাড়ুর চেন্নাইয়ের কালাইভানার আরঙ্গমে অনুষ্ঠিত হয়েছিল।",
+     "দশম সংস্করণের থিম হল 'সিদ্ধা ফর ওয়ান হেলথ' (Siddha for One Health)।",
+     "সিদ্ধা দিবস ঐতিহাসিকভাব সিদ্ধার অগস্তিয়ারের জন্ম নক্ষত্রের সাথে যুক্ত এবং ২১ ডিসেম্বর নির্ধারিত।"
+    ],
+    "static_gk": "সিদ্ধা চিকিৎসা প্রাচীন দক্ষিণ ভারতে, বিশেষ করে তামিলনাড়ুতে উদ্ভূত প্রাচীনতম ঐতিহ্যবাহী চিকিৎসা ব্যবস্থাগুলির মধ্যে একটি।",
+    "mcqs": [
+     {
+      "question": "দশম সিদ্ধা দিবস উদযাপনের থিম কী?",
+      "options": [
+       "সিদ্ধা ফর ইমিউনিটি",
+       "সিদ্ধা ফর ট্র্যাডিশনাল হিলিং",
+       "সিদ্ধা ফর ওয়ান হেলথ",
+       "সিদ্ধা ফর বায়োডাইভারসিটি"
+      ],
+      "explanation": "দশম সংস্করণটি 'সিদ্ধা ফর ওয়ান হেলথ' (Siddha for One Health) থিমের উপর কেন্দ্র করে তৈরি।"
+     },
+     {
+      "question": "প্রতি বছর কোন নির্দিষ্ট তারিখে সিদ্ধা দিবস পালিত হয়?",
+      "options": [
+       "২১ ডিসেম্বর",
+       "১৫ আগস্ট",
+       "২১ জুন",
+       "১০ জানুয়ারি"
+      ],
+      "explanation": "সিদ্ধা দিবস প্রতি বছর ২১ ডিসেম্বর একটি নির্দিষ্ট তারিখে পালিত হয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "तमिलनाडु के राज्यपाल ने 10वें सिद्ध दिवस समारोह की शोभा बढ़ाई",
+    "one_liner": "चेन्नई के कलैवनार अरंगम में 'सिद्ध फॉर वन हेल्थ' (Siddha for One Health) विषय के साथ 10वां सिद्ध दिवस समारोह आयोजित किया गया।",
+    "summary": "सेंट्रल काउंसिल फॉर रिसर्च इन सिद्ध (CCRS) और नेशनल इंस्टीट्यूट ऑफ सिद्ध (NIS) ने संयुक्त रूप से चेन्नई में 10वें सिद्ध दिवस का जश्न मनाया। तमिलनाडु के राज्यपाल ने मुख्य अतिथि के रूप में उद्घाटन समारोह की शोभा बढ़ाई। सिद्ध दिवस प्रतिवर्ष 21 दिसंबर को मनाया जाता है। इस मील के पत्थर 10वें संस्करण का विषय 'सिद्ध फॉर वन हेल्थ' (Siddha for One Health) है, जो मानव, पशु, पौधे और पर्यावरणीय स्वास्थ्य पर केंद्रित है।",
+    "points": [
+     "10वां सिद्ध दिवस 21 दिसंबर 2026 को मनाया गया।",
+     "यह कार्यक्रम कलैवनार अरंगम, चेन्नई, तमिलनाडु में हुआ।",
+     "10वें संस्करण का विषय 'सिद्ध फॉर वन हेल्थ' (Siddha for One Health) है।",
+     "सिद्ध दिवस ऐतिहासिक रूप से सिद्धार अगस्तियार के जन्म नक्षत्र से जुड़ा है और 21 दिसंबर को तय किया गया है।"
+    ],
+    "static_gk": "सिद्ध चिकित्सा प्राचीन दक्षिण भारत, विशेष रूप से तमिलनाडु में उत्पन्न चिकित्सा की सबसे पुरानी पारंपरिक प्रणालियों में से एक है।",
+    "mcqs": [
+     {
+      "question": "10वें सिद्ध दिवस समारोह का विषय क्या है?",
+      "options": [
+       "प्रतिरक्षा के लिए सिद्ध (Siddha for Immunity)",
+       "पारंपरिक उपचार के लिए सिद्ध (Siddha for Traditional Healing)",
+       "सिद्ध फॉर वन हेल्थ (Siddha for One Health)",
+       "जैव विविधता के लिए सिद्ध (Siddha for Biodiversity)"
+      ],
+      "explanation": "10वां संस्करण 'सिद्ध फॉर वन हेल्थ' (Siddha for One Health) विषय पर केंद्रित है।"
+     },
+     {
+      "question": "सिद्ध दिवस प्रतिवर्ष किस निश्चित तारीख को मनाया जाता है?",
+      "options": [
+       "21 दिसंबर",
+       "15 अगस्त",
+       "21 जून",
+       "10 जनवरी"
+      ],
+      "explanation": "सिद्ध दिवस प्रतिवर्ष एक निश्चित तारीख 21 दिसंबर को मनाया जाता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "तमिळनाडूच्या राज्यपालांनी १० व्या सिद्ध दिनानिमित्त आयोजित कार्यक्रमास हजेरी लावली",
+    "one_liner": "चेन्नई येथील कलैवानर अरंगम येथे 'सिद्ध फॉर वन हेल्थ' (Siddha for One Health) या थीमसह १० वा सिद्ध दिन साजरा करण्यात आला.",
+    "summary": "सेंट्रल कौन्सिल फॉर रिसर्च इन सिद्ध आणि नॅशनल इन्स्टिट्यूट ऑफ सिद्ध यांनी चेन्नईमध्ये संयुक्तपणे १० वा सिद्ध दिन साजरा केला. तमिळनाडूच्या राज्यपालांनी उद्घाटन सोहळ्याला प्रमुख पाहुणे म्हणून हजेरी लावली. सिद्ध दिन दरवर्षी २१ डिसेंबर रोजी पाळला जातो. या १० व्या आवृत्तीची थीम 'सिद्ध फॉर वन हेल्थ' (Siddha for One Health) ही आहे, जी मानव, प्राणी, वनस्पती आणि पर्यावरणीय आरोग्यावर केंद्रित आहे.",
+    "points": [
+     "१० वा सिद्ध दिन २१ डिसेंबर २०२६ रोजी साजरा करण्यात आला.",
+     "हा कार्यक्रम तमिळनाडूतील चेन्नई येथील कलैवानर अरंगम येथे झाला.",
+     "१० व्या आवृत्तीची थीम 'सिद्ध फॉर वन हेल्थ' (Siddha for One Health) ही आहे.",
+     "सिद्ध दिन हा ऐतिहासिकदृष्ट्या सिद्धार अगस्तियार यांच्या जन्म नक्षत्राशी जोडलेला असून तो २१ डिसेंबर रोजी निश्चित करण्यात आला आहे."
+    ],
+    "static_gk": "सिद्ध औषधशास्त्र ही प्राचीन दक्षिण भारतात, विशेषतः तमिळनाडूमध्ये उगम पावलेली सर्वात जुनी पारंपारिक वैद्यकीय प्रणालींपैकी एक आहे.",
+    "mcqs": [
+     {
+      "question": "१० व्या सिद्ध दिन सोहळ्याची थीम काय आहे?",
+      "options": [
+       "सिद्ध फॉर इम्युनिटी",
+       "सिद्ध फॉर ट्रेडिशनल हीलिंग",
+       "सिद्ध फॉर वन हेल्थ",
+       "सिद्ध फॉर बायोडायव्हर्सिटी"
+      ],
+      "explanation": "१० वी आवृत्ती 'सिद्ध फॉर वन हेल्थ' या थीमवर केंद्रित आहे."
+     },
+     {
+      "question": "सिद्ध दिन दरवर्षी कोणत्या निश्चित तारखेला पाळला जातो?",
+      "options": [
+       "२१ डिसेंबर",
+       "१५ ऑगस्ट",
+       "२१ जून",
+       "१० जानेवारी"
+      ],
+      "explanation": "सिद्ध दिन दरवर्षी २१ डिसेंबर या निश्चित तारखेला पाळला जातो."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Central Council for Research in Siddha",
+    "short": "CCRS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Institute of Siddha",
+    "short": "NIS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Ayush",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Tamil Nadu",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Tamil Nadu: Chennai",
+    "bn": "তামিলনাড়ু-এর রাজধানী: চেন্নাই",
+    "hi": "तमिल नाडु की राजधानी: चेन्नई",
+    "mr": "तमिळनाडू ची राजधानी: चेन्नई"
+   }
+  ]
+ },
+ {
   "id": "dd42ce1d210e",
   "date": "2026-12-20",
   "time": "2026-12-20T12:20+05:30",

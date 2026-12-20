@@ -2,6 +2,156 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "ac43b95051c5",
+   "date": "2026-12-20",
+   "time": "2026-12-20T16:17+05:30",
+   "category": "environment",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352047",
+   "text": {
+    "title": "NBA Disburses Rs. 13.97 Crore Under Access and Benefit-Sharing",
+    "one_liner": "The National Biodiversity Authority disbursed Rs. 13.97 crore under the Access and Benefit-Sharing mechanism for biodiversity conservation and community welfare across India.",
+    "summary": "The National Biodiversity Authority disbursed Rs. 13.97 crore under the Access and Benefit-Sharing mechanism derived from 14 agricultural crops. Funds were distributed across 28 states, 5 union territories, and 6 agricultural research institutions to support biodiversity conservation and community welfare. Rice contributed the highest ABS amount of Rs. 6.36 crore, followed by cotton at Rs. 5.35 crore. Maharashtra received the highest state allocation.",
+    "key_points": [
+     "NBA disbursed Rs. 13.97 crore under the Access and Benefit-Sharing mechanism.",
+     "Funds were realized from 14 agricultural crops including rice, cotton, and 12 vegetable crops.",
+     "Rice accounted for the highest contribution of Rs. 6.36 crore.",
+     "Maharashtra received the highest state allocation of Rs. 2,01,31,892."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How much amount was disbursed by the National Biodiversity Authority under the ABS mechanism?",
+     "options": [
+      "Rs. 11.69 crore",
+      "Rs. 13.97 crore",
+      "Rs. 278.00 crore",
+      "Rs. 5.35 crore"
+     ],
+     "answer": 1,
+     "explanation": "The NBA disbursed Rs. 13.97 crore under the Access and Benefit-Sharing mechanism."
+    },
+    {
+     "question": "Which crop accounted for the highest ABS contribution among the categories?",
+     "options": [
+      "Cotton",
+      "Vegetable crops",
+      "Rice",
+      "Wheat"
+     ],
+     "answer": 2,
+     "explanation": "Rice accounted for the highest ABS contribution of Rs. 6.36 crore."
+    }
+   ],
+   "mcq": {
+    "question": "How much amount was disbursed by the National Biodiversity Authority under the ABS mechanism?",
+    "options": [
+     "Rs. 11.69 crore",
+     "Rs. 13.97 crore",
+     "Rs. 278.00 crore",
+     "Rs. 5.35 crore"
+    ],
+    "answer": 1,
+    "explanation": "The NBA disbursed Rs. 13.97 crore under the Access and Benefit-Sharing mechanism."
+   },
+   "gk": [],
+   "importance": 9,
+   "en": {
+    "title": "NBA Disburses Rs. 13.97 Crore Under Access and Benefit-Sharing",
+    "one_liner": "The National Biodiversity Authority disbursed Rs. 13.97 crore under the Access and Benefit-Sharing mechanism for biodiversity conservation and community welfare across India.",
+    "summary": "The National Biodiversity Authority disbursed Rs. 13.97 crore under the Access and Benefit-Sharing mechanism derived from 14 agricultural crops. Funds were distributed across 28 states, 5 union territories, and 6 agricultural research institutions to support biodiversity conservation and community welfare. Rice contributed the highest ABS amount of Rs. 6.36 crore, followed by cotton at Rs. 5.35 crore. Maharashtra received the highest state allocation.",
+    "key_points": [
+     "NBA disbursed Rs. 13.97 crore under the Access and Benefit-Sharing mechanism.",
+     "Funds were realized from 14 agricultural crops including rice, cotton, and 12 vegetable crops.",
+     "Rice accounted for the highest contribution of Rs. 6.36 crore.",
+     "Maharashtra received the highest state allocation of Rs. 2,01,31,892."
+    ]
+   }
+  },
+  {
+   "id": "e224a5656b3a",
+   "date": "2026-12-20",
+   "time": "2026-12-20T16:17+05:30",
+   "category": "culture",
+   "region": "tamil_nadu",
+   "state": "Tamil Nadu",
+   "tags": [
+    "State PSC",
+    "UPSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Chennai",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352051",
+   "text": {
+    "title": "Tamil Nadu Governor Graces 10th Siddha Day Celebrations",
+    "one_liner": "The 10th Siddha Day celebrations were held with the theme Siddha for One Health at Kalaivanar Arangam in Chennai.",
+    "summary": "The Central Council for Research in Siddha and the National Institute of Siddha jointly celebrated the 10th Siddha Day in Chennai. The governor of Tamil Nadu graced the inaugural ceremony as the chief guest. Siddha Day is observed annually on December 21. The theme for this milestone 10th edition is Siddha for One Health, focusing on human, animal, plant, and environmental health.",
+    "key_points": [
+     "The 10th Siddha Day was celebrated on 21 December 2026.",
+     "The event took place at Kalaivanar Arangam in Chennai, Tamil Nadu.",
+     "The theme for the 10th edition is Siddha for One Health.",
+     "Siddha Day is historically linked to the birth star of Siddhar Agathiyar and fixed on December 21."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the theme of the 10th Siddha Day celebrations?",
+     "options": [
+      "Siddha for Immunity",
+      "Siddha for Traditional Healing",
+      "Siddha for One Health",
+      "Siddha for Biodiversity"
+     ],
+     "answer": 2,
+     "explanation": "The 10th edition is centered on the theme Siddha for One Health."
+    },
+    {
+     "question": "On which fixed date is Siddha Day observed annually?",
+     "options": [
+      "21 December",
+      "15 August",
+      "21 June",
+      "10 January"
+     ],
+     "answer": 0,
+     "explanation": "Siddha Day is enshrined on a fixed annual date, 21 December."
+    }
+   ],
+   "mcq": {
+    "question": "What is the theme of the 10th Siddha Day celebrations?",
+    "options": [
+     "Siddha for Immunity",
+     "Siddha for Traditional Healing",
+     "Siddha for One Health",
+     "Siddha for Biodiversity"
+    ],
+    "answer": 2,
+    "explanation": "The 10th edition is centered on the theme Siddha for One Health."
+   },
+   "gk": [
+    "Capital of Tamil Nadu: Chennai"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Tamil Nadu Governor Graces 10th Siddha Day Celebrations",
+    "one_liner": "The 10th Siddha Day celebrations were held with the theme Siddha for One Health at Kalaivanar Arangam in Chennai.",
+    "summary": "The Central Council for Research in Siddha and the National Institute of Siddha jointly celebrated the 10th Siddha Day in Chennai. The governor of Tamil Nadu graced the inaugural ceremony as the chief guest. Siddha Day is observed annually on December 21. The theme for this milestone 10th edition is Siddha for One Health, focusing on human, animal, plant, and environmental health.",
+    "key_points": [
+     "The 10th Siddha Day was celebrated on 21 December 2026.",
+     "The event took place at Kalaivanar Arangam in Chennai, Tamil Nadu.",
+     "The theme for the 10th edition is Siddha for One Health.",
+     "Siddha Day is historically linked to the birth star of Siddhar Agathiyar and fixed on December 21."
+    ]
+   }
+  },
+  {
    "id": "dd42ce1d210e",
    "date": "2026-12-20",
    "time": "2026-12-20T12:20+05:30",

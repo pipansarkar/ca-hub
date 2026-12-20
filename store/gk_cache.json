@@ -5007,5 +5007,13 @@
 "organisation:True:institute of hotel management, lucknow": {
 "at": "2026-12-19",
 "facts": []
+},
+"organisation:False:seed works international pvt. ltd.": {
+"at": "2026-12-20",
+"facts": []
+},
+"organisation:False:nunhems india pvt. ltd.": {
+"at": "2026-12-20",
+"facts": []
 }
 }
