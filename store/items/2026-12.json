@@ -1,5 +1,566 @@
 [
  {
+  "id": "dd42ce1d210e",
+  "date": "2026-12-20",
+  "time": "2026-12-20T12:20+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Railways",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352019",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "IAF to Induct Indigenous HTT-40 Ankur Trainer at Tambaram",
+    "one_liner": "The Indian Air Force will formally induct the indigenous HTT-40 basic trainer aircraft, named 'Ankur', at Air Force Station Tambaram on 22 December 2026.",
+    "summary": "The Indian Air Force is set to formally induct the indigenous HTT-40 basic trainer aircraft, designated as 'Ankur', at Air Force Station Tambaram on 22 December 2026. Built by Hindustan Aeronautics Limited, the aircraft features a modern glass cockpit and advanced avionics. The induction ceremony will be attended by Chief of the Air Staff Air Chief Marshal Ashutosh Dixit and Air Officer Commanding-in-Chief Training Command Air Marshal S Shrinivas, who will also pilot the aircraft during an aerial display.",
+    "points": [
+     "Aircraft inducted: HTT-40 basic trainer named 'Ankur'",
+     "Date of induction: 22 December 2026",
+     "Venue: Air Force Station Tambaram",
+     "Manufacturer: Hindustan Aeronautics Limited (HAL)"
+    ],
+    "static_gk": "Hindustan Aeronautics Limited (HAL) is headquartered in Bengaluru, Karnataka.",
+    "mcqs": [
+     {
+      "question": "What is the name given by the Indian Air Force to the indigenous HTT-40 basic trainer aircraft?",
+      "options": [
+       "Tejas",
+       "Ankur",
+       "Cheetah",
+       "Dhruv"
+      ],
+      "explanation": "The Indian Air Force named the indigenous HTT-40 basic trainer aircraft as 'Ankur'."
+     },
+     {
+      "question": "At which Air Force Station is the induction ceremony of the HTT-40 'Ankur' scheduled to take place?",
+      "options": [
+       "Air Force Station Tambaram",
+       "Air Force Station Hindan",
+       "Air Force Station Palam",
+       "Air Force Station Pune"
+      ],
+      "explanation": "The induction ceremony of the HTT-40 'Ankur' is scheduled at Air Force Station Tambaram."
+     }
+    ]
+   },
+   "bn": {
+    "title": "তাম্বরমে ভারতীয় বিমান বাহিনী (IAF) দেশীয় HTT-40 অঙ্কুর (Ankur) ট্রেনার বিমান অন্তর্ভুক্ত করবে",
+    "one_liner": "ভারতীয় বিমান বাহিনী ২০২৬ সালের ২২ ডিসেম্বর তাম্বরম বিমান ঘাঁটিতে দেশীয় HTT-40 বেসিক ট্রেনার বিমানটি আনুষ্ঠানিকভাবে অন্তর্ভুক্ত করবে যার নাম দেওয়া হয়েছে 'অঙ্কুর' (Ankur)।",
+    "summary": "ভারতীয় বিমান বাহিনী ২০২৬ সালের ২২ ডিসেম্বর তাম্বরম বিমান ঘাঁটিতে 'অঙ্কুর' (Ankur) নামে অভিহিত দেশীয় HTT-40 বেসিক ট্রেনার বিমানটি আনুষ্ঠানিকভাবে অন্তর্ভুক্ত করতে চলেছে। হিন্দুস্থান অ্যারোনটিক্স লিমিটেড (HAL) দ্বারা নির্মিত এই বিমানে একটি আধুনিক গ্লাস ককপিট এবং উন্নত অ্যাভিওনিক্স রয়েছে। অন্তর্ভুক্তি অনুষ্ঠানে উপস্থিত থাকবেন বিমান বাহিনীর প্রধান এয়ার চিফ মার্শাল আশুতোষ দীক্ষিত এবং এয়ার অফিসার কমান্ডিং-ইন-চিফ ট্রেনিং কমান্ড এয়ার মার্শাল এস শ্রীনিবাস, যিনি একটি আকাশ প্রদর্শনী চলাকালীন বিমানটিও চালাবেন।",
+    "points": [
+     "অন্তর্ভুক্ত বিমান: HTT-40 বেসিক ট্রেনার যার নাম 'অঙ্কুর' (Ankur)",
+     "অন্তর্ভুক্তির তারিখ: ২২ ডিসেম্বর ২০২৬",
+     "স্থান: তাম্বরম বিমান ঘাঁটি",
+     "প্রস্তুতকারক: হিন্দুস্থান অ্যারোনটিক্স লিমিটেড (HAL)"
+    ],
+    "static_gk": "হিন্দুস্থান অ্যারোনটিক্স লিমিটেড (HAL)-এর সদর দফতর কর্ণাটকের বেঙ্গালুরুতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "দেশীয় HTT-40 বেসিক ট্রেনার বিমানটির ভারতীয় বিমান বাহিনী কী নাম দিয়েছে?",
+      "options": [
+       "তেজস (Tejas)",
+       "অঙ্কুর (Ankur)",
+       "চিত্তিয়া (Cheetah)",
+       "ধ্রুব (Dhruv)"
+      ],
+      "explanation": "ভারতীয় বিমান বাহিনী দেশীয় HTT-40 বেসিক ট্রেনার বিমানটির নাম 'অঙ্কুর' (Ankur) রেখেছে।"
+     },
+     {
+      "question": "কোন বিমান ঘাঁটিতে HTT-40 'অঙ্কুর' (Ankur)-এর অন্তর্ভুক্তি অনুষ্ঠান অনুষ্ঠিত হওয়ার কথা রয়েছে?",
+      "options": [
+       "তাম্বরম বিমান ঘাঁটি",
+       "হিন্ডন বিমান ঘাঁটি",
+       "পালাম বিমান ঘাঁটি",
+       "পুনে বিমান ঘাঁটি"
+      ],
+      "explanation": "HTT-40 'অঙ্কুর' (Ankur)-এর অন্তর্ভুক্তি অনুষ্ঠান তাম্বরম বিমান ঘাঁটিতে নির্ধারিত রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "तांबरम में स्वदेशी एचटीटी-40 अंकुर ट्रेनर को शामिल करेगी वायु सेना",
+    "one_liner": "भारतीय वायु सेना 22 दिसंबर 2026 को वायु सेना स्टेशन तांबरम में स्वदेशी एचटीटी-40 (HTT-40) बेसिक ट्रेनर विमान, जिसका नाम 'अंकुर' है, को औपचारिक रूप से शामिल करेगी।",
+    "summary": "भारतीय वायु सेना 22 दिसंबर 2026 को वायु सेना स्टेशन तांबरम में 'अंकुर' के रूप में नामित स्वदेशी एचटीटी-40 बेसिक ट्रेनर विमान को औपचारिक रूप से शामिल करने के लिए तैयार है। हिंदुस्तान एयरोनॉटिक्स लिमिटेड (Hindustan Aeronautics Limited) द्वारा निर्मित इस विमान में आधुनिक ग्लास कॉकपिट और उन्नत एवियोनिक्स हैं। शामिल करने के इस समारोह में वायु सेना प्रमुख एयर चीफ मार्शल आशुतोष दीक्षित और प्रशिक्षण कमान के एयर ऑफिसर कमांडिंग-इन-चीफ एयर मार्शल एस श्रीनिवास शामिल होंगे, जो एक हवाई प्रदर्शन के दौरान विमान को भी उड़ाएंगे।",
+    "points": [
+     "शामिल किया गया विमान: 'अंकुर' नाम का एचटीटी-40 बेसिक ट्रेनर",
+     "शामिल करने की तिथि: 22 दिसंबर 2026",
+     "स्थल: वायु सेना स्टेशन तांबरम",
+     "निर्माता: हिंदुस्तान एयरोनॉटिक्स लिमिटेड (HAL)"
+    ],
+    "static_gk": "हिंदुस्तान एयरोनॉटिक्स लिमिटेड (HAL) का मुख्यालय बेंगलुरु, कर्नाटक में है।",
+    "mcqs": [
+     {
+      "question": "भारतीय वायु सेना द्वारा स्वदेशी एचटीटी-40 बेसिक ट्रेनर विमान को क्या नाम दिया गया है?",
+      "options": [
+       "तेजस",
+       "अंकुर",
+       "चीता",
+       "ध्रुव"
+      ],
+      "explanation": "भारतीय वायु सेना ने स्वदेशी एचटीटी-40 बेसिक ट्रेनर विमान का नाम 'अंकुर' रखा है।"
+     },
+     {
+      "question": "किस वायु सेना स्टेशन पर एचटीटी-40 'अंकुर' का शामिल करने का समारोह आयोजित होने वाला है?",
+      "options": [
+       "वायु सेना स्टेशन तांबरम",
+       "वायु सेना स्टेशन हिंडन",
+       "वायु सेना स्टेशन पालम",
+       "वायु सेना स्टेशन पुणे"
+      ],
+      "explanation": "एचटीटी-40 'अंकुर' का शामिल करने का समारोह वायु सेना स्टेशन तांबरम में निर्धारित है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "तांबरम येथे एचटीटी-४० अंकुर (HTT-40 Ankur) स्वदेशी ट्रेनर विमानाचा हवाई दलात समावेश",
+    "one_liner": "भारतीय वायू दल २२ डिसेंबर २०२६ रोजी तांबरम हवाई दल तळावर 'अंकुर' नावाच्या स्वदेशी एचटीटी-४० (HTT-40) मूलभूत ट्रेनर विमानाचा औपचारिकपणे समावेश करणार आहे.",
+    "summary": "भारतीय वायू दल २२ डिसेंबर २०२६ रोजी तांबरम हवाई दल तळावर 'अंकुर' म्हणून नामित स्वदेशी एचटीटी-४० (HTT-40) मूलभूत ट्रेनर विमानाचा औपचारिक समावेश करण्यास सज्ज आहे. हिंदुस्थान एरोनॉटिक्स लिमिटेड (Hindustan Aeronautics Limited - HAL) द्वारे निर्मित, या विमानात आधुनिक ग्लास कॉकपिट आणि प्रगत एव्हिओनिक्स आहेत. या समावेश सोहळ्याला एअर स्टाफचे प्रमुख एअर चिफ मार्शल आशुतोष दीक्षित आणि ट्रेनिंग कमांडचे एअर ऑफिसर कमांडिंग-इन-चीफ एअर मार्शल एस श्रीनिवास उपस्थित राहणार आहेत, जे हवाई प्रदर्शनादरम्यान विमानाचे उड्डाण देखील करतील.",
+    "points": [
+     "समाविष्ट विमान: 'अंकुर' नावाचे एचटीटी-४० (HTT-40) मूलभूत ट्रेनर",
+     "समावेशनाची तारीख: २२ डिसेंबर २०२६",
+     "ठिकाण: हवाई दल तळ तांबरम",
+     "निर्माता: हिंदुस्थान एरोनॉटिक्स लिमिटेड (HAL)"
+    ],
+    "static_gk": "हिंदुस्थान एरोनॉटिक्स लिमिटेड (HAL) चे मुख्यालय कर्नाटकातील बेंगळुरू येथे आहे.",
+    "mcqs": [
+     {
+      "question": "भारतीय वायू दलाने स्वदेशी एचटीटी-४० (HTT-40) मूलभूत ट्रेनर विमानाला कोणते नाव दिले आहे?",
+      "options": [
+       "तेजस",
+       "अंकुर",
+       "चीता",
+       "ध्रुव"
+      ],
+      "explanation": "भारतीय वायू दलाने स्वदेशी एचटीटी-४० (HTT-40) मूलभूत ट्रेनर विमानाचे नाव 'अंकुर' ठेवले आहे."
+     },
+     {
+      "question": "एचटीटी-४० (HTT-40) 'अंकुर' चा समावेश सोहळा कोणत्या हवाई दल तळावर होणार आहे?",
+      "options": [
+       "हवाई दल तळ तांबरम",
+       "हवाई दल तळ हिंडन",
+       "हवाई दल तळ पालम",
+       "हवाई दल तळ पुणे"
+      ],
+      "explanation": "एचटीटी-४० (HTT-40) 'अंकुर' चा समावेश सोहळा हवाई दल तळ तांबरम येथे आयोजित केला आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Air Force",
+    "short": "IAF",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Hindustan Aeronautics Limited",
+    "short": "HAL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Defence",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Air Force: New Delhi",
+    "bn": "ভারতীয় বিমানবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय वायुसेना का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय वायुसेना चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Air Force was established in 1932",
+    "bn": "ভারতীয় বিমানবাহিনী প্রতিষ্ঠিত হয় 1932 সালে",
+    "hi": "भारतीय वायुसेना की स्थापना: 1932",
+    "mr": "भारतीय वायुसेना ची स्थापना: 1932"
+   },
+   {
+    "en": "Headquarters of Hindustan Aeronautics Limited: Bengaluru",
+    "bn": "হিন্দুস্তান অ্যারোনটিক্স লিমিটেড-এর সদর দপ্তর: বেঙ্গালুরু",
+    "hi": "हिन्दुस्तान ऐरोनॉटिक्स लिमिटेड का मुख्यालय: बेंगलुरु",
+    "mr": "हिंदुस्तान एरोनॉटिक्स लिमिटेड चे मुख्यालय: बंगळूर"
+   },
+   {
+    "en": "Hindustan Aeronautics Limited was established in 1940",
+    "bn": "হিন্দুস্তান অ্যারোনটিক্স লিমিটেড প্রতিষ্ঠিত হয় 1940 সালে",
+    "hi": "हिन्दुस्तान ऐरोनॉटिक्स लिमिटेड की स्थापना: 1940",
+    "mr": "हिंदुस्तान एरोनॉटिक्स लिमिटेड ची स्थापना: 1940"
+   },
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   }
+  ]
+ },
+ {
+  "id": "ad78242a2f0f",
+  "date": "2026-12-20",
+  "time": "2026-12-20T12:20+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352018",
+  "answers": [
+   0,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Raksha Mantri to Hold Bilateral Talks with Egyptian Counterpart",
+    "one_liner": "Raksha Mantri Shri Rajnath Singh will hold bilateral talks with Egypt's Defense Minister Lieutenant General Ashraf Salem Zaher in New Delhi on December 21, 2026.",
+    "summary": "Raksha Mantri Shri Rajnath Singh is scheduled to hold a bilateral meeting with Egypt’s Minister of Defense & Military Production and Commander-in-Chief of the Armed Forces Lieutenant General Ashraf Salem Zaher in New Delhi on December 21, 2026. The two-day visit aims to strengthen bilateral defence relations, enhance strategic trust, and promote stability in the Indian Ocean Region, with a specific focus on defence manufacturing, joint ventures, and technology cooperation.",
+    "points": [
+     "Indian official: Raksha Mantri Shri Rajnath Singh",
+     "Foreign counterpart: Lieutenant General Ashraf Salem Zaher",
+     "Date of meeting: December 21, 2026",
+     "Location: New Delhi"
+    ],
+    "static_gk": "Egypt's capital is Cairo and its currency is the Egyptian Pound.",
+    "mcqs": [
+     {
+      "question": "Who is the Egyptian Minister of Defense & Military Production visiting New Delhi in December 2026?",
+      "options": [
+       "Lieutenant General Ashraf Salem Zaher",
+       "General Abdel Fattah el-Sisi",
+       "Major General Mohamed Zaki",
+       "Lieutenant General Osama Askar"
+      ],
+      "explanation": "Lieutenant General Ashraf Salem Zaher is Egypt's Minister of Defense & Military Production."
+     },
+     {
+      "question": "In which year were India-Egypt bilateral ties elevated to a Strategic Partnership?",
+      "options": [
+       "2021",
+       "2022",
+       "2023",
+       "2024"
+      ],
+      "explanation": "Overall bilateral relationship has seen an upward trajectory since the elevation of ties to a Strategic Partnership in 2023."
+     }
+    ]
+   },
+   "bn": {
+    "title": "প্রতিরক্ষামন্ত্রী তাঁর মিশরীয় সমকক্ষ দ্বিপক্ষীয় আলোচনা করবেন",
+    "one_liner": "প্রতিরক্ষামন্ত্রী শ্রী রাজনাথ সিং ২০২৬ সালের ২১ ডিসেম্বর নতুন দিল্লিতে মিশরের প্রতিরক্ষা মন্ত্রী লেফটেন্যান্ট জেনারেল আশরাফ সালেম জাহেরের সাথে দ্বিপক্ষীয় আলোচনা করবেন।",
+    "summary": "প্রতিরক্ষামন্ত্রী শ্রী রাজনাথ সিং ২০২৬ সালের ২১ ডিসেম্বর নতুন দিল্লিতে মিশরের প্রতিরক্ষা ও সামরিক উৎপাদন মন্ত্রী এবং সশস্ত্র বাহিনীর কমান্ডার-ইন-চিফ লেফটেন্যান্ট জেনারেল আশরাফ সালেম জাহেরের সাথে একটি দ্বিপক্ষীয় বৈঠক করার কথা রয়েছে। দুদিনের এই সফরের লক্ষ্য হল দ্বিপক্ষীয় প্রতিরক্ষা সম্পর্ক জোরদার করা, কৌশলগত বিশ্বাস বৃদ্ধি করা এবং ভারত মহাসাগরীয় অঞ্চলে স্থিতিশীলতা প্রচার করা, যেখানে প্রতিরক্ষা উৎপাদন, যৌথ উদ্যোগ এবং প্রযুক্তি সহযোগিতার ওপর বিশেষ ফোকাস থাকবে।",
+    "points": [
+     "ভারতীয় কর্মকর্তা: প্রতিরক্ষামন্ত্রী শ্রী রাজনাথ সিং",
+     "বিদেশী সমকক্ষ: লেফটেন্যান্ট জেনারেল আশরাফ সালেম জাহের",
+     "বৈঠকের তারিখ: ২১ ডিসেম্বর ২০২৬",
+     "স্থান: নতুন দিল্লি"
+    ],
+    "static_gk": "মিশরের রাজধানী কায়রো এবং এর মুদ্রা হল মিশরীয় পাউন্ড।",
+    "mcqs": [
+     {
+      "question": "২০২৬ সালের ডিসেম্বরে নতুন দিল্লি সফররত মিশরের প্রতিরক্ষা ও সামরিক উৎপাদন মন্ত্রী কে?",
+      "options": [
+       "লেফটেন্যান্ট জেনারেল আশরাফ সালেম জাহের",
+       "জেনারেল আবদেল ফাত্তাহ এল-সিসি",
+       "মেজর জেনারেল মোহামেদ জাকি",
+       "লেফটেন্যান্ট জেনারেল ওসামা আসকার"
+      ],
+      "explanation": "লেফটেন্যান্ট জেনারেল আশরাফ সালেম জাহের হলেন মিশরের প্রতিরক্ষা ও সামরিক উৎপাদন মন্ত্রী।"
+     },
+     {
+      "question": "ভারত-মিশর দ্বিপক্ষীয় সম্পর্ক কোন সালে একটি কৌশলগত অংশীদারিত্বে উন্নীত হয়েছিল?",
+      "options": [
+       "২০২১",
+       "২০২২",
+       "২০২৩",
+       "২০২৪"
+      ],
+      "explanation": "২০২৩ সালে কৌশলগত অংশীদারিত্বে সম্পর্ক উন্নীত হওয়ার পর থেকে সামগ্রিক দ্বিপক্ষীয় সম্পর্ক ঊর্ধ্বমুখী গতিপথ দেখেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "रक्षा मंत्री अपने मिस्र के समकक्ष के साथ द्विपक्षीय वार्ता करेंगे",
+    "one_liner": "रक्षा मंत्री श्री राजनाथ सिंह 21 दिसंबर 2026 को नई दिल्ली में मिस्र के रक्षा मंत्री लेफ्टिनेंट जनरल अशरफ सालेम जाहेर के साथ द्विपक्षीय वार्ता करेंगे।",
+    "summary": "रक्षा मंत्री श्री राजनाथ सिंह 21 दिसंबर 2026 को नई दिल्ली में मिस्र के रक्षा एवं सैन्य उत्पादन मंत्री और सशस्त्र बलों के कमांडर-इन-चीफ लेफ्टिनेंट जनरल अशरफ सालेम जाहेर के साथ द्विपक्षीय बैठक करने के लिए निर्धारित हैं। दो दिवसीय यात्रा का उद्देश्य द्विपक्षीय रक्षा संबंधों को मजबूत करना, रणनीतिक विश्वास को बढ़ाना और हिंद महासागर क्षेत्र में स्थिरता को बढ़ावा देना है, जिसमें रक्षा विनिर्माण, संयुक्त उद्यमों और प्रौद्योगिकी सहयोग पर विशेष ध्यान दिया जाएगा।",
+    "points": [
+     "भारतीय अधिकारी: रक्षा मंत्री श्री राजनाथ सिंह",
+     "विदेशी समकक्ष: लेफ्टिनेंट जनरल अशरफ सालेम जाहेर",
+     "बैठक की तिथि: 21 दिसंबर 2026",
+     "स्थान: नई दिल्ली"
+    ],
+    "static_gk": "मिस्र की राजधानी काइनो है और इसकी मुद्रा मिस्र पाउंड है।",
+    "mcqs": [
+     {
+      "question": "दिसंबर 2026 में नई दिल्ली का दौरा करने वाले मिस्र के रक्षा एवं सैन्य उत्पादन मंत्री कौन हैं?",
+      "options": [
+       "लेफ्टिनेंट जनरल अशरफ सालेम जाहेर",
+       "जनरल अब्देल फतह अल-सिसी",
+       "मेजर जनरल मोहम्मद जकी",
+       "लेफ्टिनेंट जनरल ओसामा अस्कर"
+      ],
+      "explanation": "लेफ्टिनेंट जनरल अशरफ सालेम जाहेर मिस्र के रक्षा और सैन्य उत्पादन मंत्री हैं।"
+     },
+     {
+      "question": "भारत-मिस्र के द्विपक्षीय संबंधों को किस वर्ष रणनीतिक साझेदारी में उन्नत किया गया था?",
+      "options": [
+       "2021",
+       "2022",
+       "2023",
+       "2024"
+      ],
+      "explanation": "2023 में रणनीतिक साझेदारी में संबंधों के उन्नयन के बाद से समग्र द्विपक्षीय संबंध ऊपर की ओर बढ़ रहे हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "ररक्षा मंत्र्यांची इजिप्तच्या समकक्षांसोबत द्विपक्षीय चर्चा होणार",
+    "one_liner": "ररक्षा मंत्री श्री राजनाथ सिंह २१ डिसेंबर २०२६ रोजी नवी दिल्ली येथे इजिप्तचे संरक्षण मंत्री लेफ्टनंट जनरल अश्रफ सालेम झाहेर यांच्याशी द्विपक्षीय चर्चा करतील.",
+    "summary": "रक्षा मंत्री श्री राजनाथ सिंह २१ डिसेंबर २०२६ रोजी नवी दिल्ली येथे इजिप्तचे संरक्षण व लष्करी उत्पादन मंत्री आणि सशस्त्र दलाचे कमांडर-इन-चीफ लेफ्टनंट जनरल अश्रफ सालेम झाहेर यांच्याशी द्विपक्षीय बैठक घेणार आहेत. या दोन दिवसीय भेटीचा उद्देश द्विपक्षीय धोरणात्मक संबंध मजबूत करणे, धोरणात्मक विश्वास वाढवणे आणि हिंदी महासागर क्षेत्रात स्थिरता प्रस्थापित करणे हा आहे, ज्यामध्ये संरक्षण निर्मिती, संयुक्त उपक्रम आणि तंत्रज्ञान सहकार्यावर विशेष लक्ष केंद्रित केले जाईल.",
+    "points": [
+     "भारतीय अधिकारी: रक्षा मंत्री श्री राजनाथ सिंह",
+     "परदेशी समकक्ष: लेफ्टनंट जनरल अश्रफ सालेम झाहेर",
+     "बैठकीची तारीख: २१ डिसेंबर २०२६",
+     "ठिकाण: नवी दिल्ली"
+    ],
+    "static_gk": "इजिप्तची राजधानी कैरो आहे आणि त्याचे चलन इजिप्शियन पाउंड आहे.",
+    "mcqs": [
+     {
+      "question": "डिसेंबर २०२६ मध्ये नवी दिल्लीला भेट देणारे इजिप्तचे संरक्षण व लष्करी उत्पादन मंत्री कोण आहेत?",
+      "options": [
+       "लेफ्टनंट जनरल अश्रफ सालेम झाहेर",
+       "जनरल अब्देल फत्ताह अल-सिसी",
+       "मेजर जनरल मोहम्मद झकी",
+       "लेफ्टनंट जनरल ओसामा अस्कार"
+      ],
+      "explanation": "लेफ्टनंट जनरल अश्रफ सालेम झाहेर हे इजिप्तचे संरक्षण व लष्करी उत्पादन मंत्री आहेत."
+     },
+     {
+      "question": "भारत-इजिप्त द्विपक्षीय संबंध कोणत्या वर्षी धोरणात्मक भागीदारीपर्यंत उंचावण्यात आले?",
+      "options": [
+       "२०२१",
+       "२०२२",
+       "२०२३",
+       "२०२४"
+      ],
+      "explanation": "२०२३ मध्ये संबंध धोरणात्मक भागीदारीपर्यंत उंचावल्यापासून एकूण द्विपक्षीय संबंधांमध्ये सकारात्मक वाढ झाली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Defence",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   }
+  ]
+ },
+ {
+  "id": "2b0f1ba9c6d6",
+  "date": "2026-12-20",
+  "time": "2026-12-20T12:20+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352043",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "National Symposium on NAKSHA Concludes with Expansion Roadmap",
+    "one_liner": "The two-day National Symposium on NAKSHA concluded with a roadmap to expand urban land administration coverage from 150 to 1,000 Urban Local Bodies.",
+    "summary": "The two-day National Symposium on ‘NAKSHA – Progress, Learnings and Path to Future Ready Urban Land Administration’ concluded with discussions on expanding the programme from 150 to 1,000 Urban Local Bodies (ULBs). Organised by the Department of Land Resources, the symposium focused on modern land governance, citizen participation, and interoperable land information systems. NAKSHA Excellence Awards were conferred to recognize states and institutions for programme implementation.",
+    "points": [
+     "Event: National Symposium on NAKSHA",
+     "Organiser: Department of Land Resources, Ministry of Rural Development",
+     "Expansion target: From 150 to 1,000 Urban Local Bodies (ULBs)",
+     "Top award recipient for Excellence: Government of Maharashtra"
+    ],
+    "static_gk": "The Ministry of Rural Development is currently headed by the Union Minister Shivraj Singh Chouhan.",
+    "mcqs": [
+     {
+      "question": "The NAKSHA symposium discussed expanding the programme from 150 ULBs to how many Urban Local Bodies?",
+      "options": [
+       "500 ULBs",
+       "750 ULBs",
+       "1,000 ULBs",
+       "2,000 ULBs"
+      ],
+      "explanation": "The symposium focused on charting a roadmap for expanding the programme from 150 to 1,000 Urban Local Bodies."
+     },
+     {
+      "question": "Which state government received the NAKSHA Excellence Award during the symposium?",
+      "options": [
+       "Government of Maharashtra",
+       "Government of Kerala",
+       "Government of Tamil Nadu",
+       "Government of Karnataka"
+      ],
+      "explanation": "The Government of Maharashtra was conferred the NAKSHA Excellence Award."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নকশা (NAKSHA) জাতীয় সিম্পোজিয়াম সম্প্রসারণের রোডম্যাপ নিয়ে শেষ হলো",
+    "one_liner": "দুদিনের নকশা (NAKSHA) জাতীয় সিম্পোজিয়ামটি শহুরে ভূমি প্রশাসনের পরিধি ১৫০ থেকে বাড়িয়ে ১,০০০ নগর স্থানীয় সংস্থায় (ULB) উন্নীত করার রোডম্যাপের মাধ্যমে শেষ হয়েছে।",
+    "summary": "'নকশা (NAKSHA) - অগ্রগতি, শিক্ষা এবং ভবিষ্যৎমুখী শহুরে ভূমি প্রশাসনের পথ' শীর্ষক দুদিনের জাতীয় সিম্পোজিয়ামটি ১৫০ থেকে বাড়িয়ে ১,০০০ নগর স্থানীয় সংস্থায় (ULB) কর্মসূচি সম্প্রসারণের আলোচনার মধ্য দিয়ে শেষ হয়। ভূমি সম্পদ বিভাগ (Department of Land Resources) কর্তৃক আয়োজিত এই সিম্পোজিয়ামে আধুনিক ভূমি শাসন, নাগরিকদের অংশগ্রহণ এবং আন্তঃক্রিয়াশীল ভূমি তথ্য ব্যবস্থার ওপর জোর দেওয়া হয়। কর্মসূচি বাস্তবায়নের জন্য রাজ্য ও প্রতিষ্ঠানগুলোকে স্বীকৃতি দিতে নকশা এক্সিলেন্স অ্যাওয়ার্ড প্রদান করা হয়।",
+    "points": [
+     "ইভেন্ট: নকশা (NAKSHA) জাতীয় সিম্পোজিয়াম",
+     "সংগঠক: ভূমি সম্পদ বিভাগ (Department of Land Resources), গ্রামীণ উন্নয়ন মন্ত্রক",
+     "সম্প্রসারণের লক্ষ্য: ১৫০ থেকে ১,০০০ নগর স্থানীয় সংস্থা (ULB)",
+     "এক্সিলেন্সের জন্য শীর্ষ পুরস্কার প্রাপক: মহারাষ্ট্র সরকার"
+    ],
+    "static_gk": "গ্রামীণ উন্নয়ন মন্ত্রকের বর্তমান দায়িত্বে রয়েছেন কেন্দ্রীয় মন্ত্রী শিবরাজ সিং চৌহান।",
+    "mcqs": [
+     {
+      "question": "নকশা (NAKSHA) সিম্পোজিয়ামে কর্মসূচিটি ১৫০টি ইউএলবি (ULB) থেকে বাড়িয়ে কতগুলি নগর স্থানীয় সংস্থায় সম্প্রসারণের বিষয়ে আলোচনা করা হয়েছিল?",
+      "options": [
+       "৫০০ ইউএলবি (ULB)",
+       "৭৫০ ইউএলবি (ULB)",
+       "১,০০০ ইউএলবি (ULB)",
+       "২,০০০ ইউএলবি (ULB)"
+      ],
+      "explanation": "সিম্পোজিয়ামে কর্মসূচিটিকে ১৫০ থেকে ১,০০০ নগর স্থানীয় সংস্থায় সম্প্রসারণের জন্য একটি রোডম্যাপ তৈরির ওপর ফোকাস করা হয়েছিল।"
+     },
+     {
+      "question": "সিম্পোজিয়ামের সময় কোন রাজ্য সরকার নকশা এক্সিলেন্স অ্যাওয়ার্ড (NAKSHA Excellence Award) লাভ করেছে?",
+      "options": [
+       "মহারাষ্ট্র সরকার",
+       "কেরালা সরকার",
+       "তামিলনাড়ু সরকার",
+       "কর্ণাটক সরকার"
+      ],
+      "explanation": "মহারাষ্ট্র সরকারকে নকশা এক্সিলেন্স অ্যাওয়ার্ড (NAKSHA Excellence Award) প্রদান করা হয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "विस्तार रोडमैप के साथ नक्शा पर राष्ट्रीय संगोष्ठी संपन्न",
+    "one_liner": "नक्शा पर दो दिवसीय राष्ट्रीय संगोष्ठी शहरी भूमि प्रशासन कवरेज को 150 से बढ़ाकर 1,000 शहरी स्थानीय निकायों तक करने के रोडमैप के साथ संपन्न हुई।",
+    "summary": "'नक्शा - प्रगति, सीख और भविष्य के लिए तैयार शहरी भूमि प्रशासन का मार्ग' पर दो दिवसीय राष्ट्रीय संगोष्ठी कार्यक्रम को 150 से बढ़ाकर 1,000 शहरी स्थानीय निकायों (ULBs) तक विस्तारित करने पर चर्चा के साथ संपन्न हुई। भूमि संसाधन विभाग द्वारा आयोजित, इस संगोष्ठी में आधुनिक भूमि शासन, नागरिक भागीदारी और इंटरऑपरेबल भूमि सूचना प्रणालियों पर ध्यान केंद्रित किया गया। कार्यक्रम के कार्यान्वयन के लिए राज्यों और संस्थानों को मान्यता देने के लिए नक्शा उत्कृष्टता पुरस्कार प्रदान किए गए।",
+    "points": [
+     "इवेंट: नक्शा पर राष्ट्रीय संगोष्ठी",
+     "आयोजक: भूमि संसाधन विभाग, ग्रामीण विकास मंत्रालय",
+     "विस्तार लक्ष्य: 150 से 1,000 शहरी स्थानीय निकायों (ULBs) तक",
+     "उत्कृष्टता के लिए शीर्ष पुरस्कार प्राप्तकर्ता: महाराष्ट्र सरकार"
+    ],
+    "static_gk": "ग्रामीण विकास मंत्रालय वर्तमान में केंद्रीय मंत्री शिवराज सिंह चौहान के नेतृत्व में है।",
+    "mcqs": [
+     {
+      "question": "नक्शा संगोष्ठी में कार्यक्रम को 150 ULB से बढ़ाकर कितने शहरी स्थानीय निकायों तक करने पर चर्चा की गई?",
+      "options": [
+       "500 ULB",
+       "750 ULB",
+       "1,000 ULB",
+       "2,000 ULB"
+      ],
+      "explanation": "संगोष्ठी कार्यक्रम को 150 से 1,000 शहरी स्थानीय निकायों तक विस्तारित करने के लिए एक रोडमैप तैयार करने पर केंद्रित थी।"
+     },
+     {
+      "question": "संगोष्ठी के दौरान किस राज्य सरकार को नक्शा उत्कृष्टता पुरस्कार प्राप्त हुआ?",
+      "options": [
+       "महाराष्ट्र सरकार",
+       "केरल सरकार",
+       "तमिलनाडु सरकार",
+       "कर्नाटक सरकार"
+      ],
+      "explanation": "महाराष्ट्र सरकार को नक्शा उत्कृष्टता पुरस्कार प्रदान किया गया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नक्शा (NAKSHA) वरील राष्ट्रीय परिसंवाद विस्ताराच्या रोडमॅपसह संपन्न",
+    "one_liner": "नक्शा (NAKSHA) वरील दोन दिवसीय राष्ट्रीय परिसंवाद शहरी भूमी प्रशासन व्याप्ती १५० वरून १,००० शहरी स्थानिक स्वराज्य संस्थांपर्यंत (Urban Local Bodies) वाढवण्याच्या रोडमॅपसह संपन्न झाला.",
+    "summary": "‘नक्शा (NAKSHA) - प्रगती, शिकवणी आणि भविष्य-तयार शहरी भूमी प्रशासनाचा मार्ग’ या विषयावरील दोन दिवसीय राष्ट्रीय परिसंवाड कार्यक्रमाचा विस्तार १५० वरून १,००० शहरी स्थानिक स्वराज्य संस्थांपर्यंत (ULB) करण्याच्या चर्चेसह संपन्न झाला. भूमी संसाधन विभागाद्वारे आयोजित, हा परिसंवाद आधुनिक भूमी प्रशासन, नागरिक सहभाग आणि परस्परसंवादी भूमी माहिती प्रणालीवर केंद्रित होता. कार्यक्रम अंमलबजावणीसाठी राज्ये आणि संस्थांचा सन्मान करण्यासाठी नक्शा (NAKSHA) एक्सलन्स अवॉर्ड्स प्रदान करण्यात आले.",
+    "points": [
+     "कार्यक्रम: नक्शा (NAKSHA) वर राष्ट्रीय परिसंवाद",
+     "आयोजक: भूमी संसाधन विभाग, ग्रामीण विकास मंत्रालय",
+     "विस्तार लक्ष्य: १५० वरून १,००० शहरी स्थानिक स्वराज्य संस्था (ULBs)",
+     "उत्कृष्टतेसाठी शीर्ष पुरस्कार प्राप्तकर्ता: महाराष्ट्र सरकार"
+    ],
+    "static_gk": "ग्रामीण विकास मंत्रालयाचे सध्याचे नेतृत्व केंद्रीय मंत्री शिवराज सिंह चौहान करत आहेत.",
+    "mcqs": [
+     {
+      "question": "नक्शा (NAKSHA) परिसंवादात हा कार्यक्रम १५० ULB वरून किती शहरी स्थानिक स्वराज्य संस्थांपर्यंत वाढवण्याबाबत चर्चा झाली?",
+      "options": [
+       "५०० ULB",
+       "७५० ULB",
+       "१,००० ULB",
+       "२,००० ULB"
+      ],
+      "explanation": "परिसंवादात हा कार्यक्रम १५० वरून १,००० शहरी स्थानिक स्वराज्य संस्थांपर्यंत विस्तारण्यासाठीचा रोडमॅप तयार करण्यावर भर देण्यात आला."
+     },
+     {
+      "question": "परिसंवाद दरम्यान कोणत्या राज्य सरकारला नक्शा (NAKSHA) एक्सलन्स अवॉर्ड मिळाला?",
+      "options": [
+       "महाराष्ट्र सरकार",
+       "केरळ सरकार",
+       "तमिळनाडू सरकार",
+       "कर्नाटक सरकार"
+      ],
+      "explanation": "महाराष्ट्र सरकारला नक्शा (NAKSHA) एक्सलन्स अवॉर्ड प्रदान करण्यात आला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Rural Development",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Chemicals and Fertilizers",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Housing and Urban Affairs",
+    "short": "MoHUA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
   "id": "8ae323d05ef1",
   "date": "2026-12-19",
   "time": "2026-12-20T00:32+05:30",
