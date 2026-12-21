@@ -1,5 +1,2760 @@
 [
  {
+  "id": "bffe1c405dd1",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352328",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "National Ayurveda AI Challenge Concludes at IIT Bombay",
+    "one_liner": "IIT Bombay hosted the finale of AyushTech Innovate: National Open Ayurveda AI Challenge featuring solutions built on AyurParam.",
+    "summary": "The national finale of AyushTech Innovate: National Open Ayurveda AI Challenge concluded at IIT Bombay. Organized by Techfest, IIT Bombay, alongside the Ministry of Ayush and AIIA-iCAINE, the event brought together 64 interdisciplinary teams comprising Ayurveda and technology students. Thirty-four teams presented prototypes leveraging AyurParam, IIT Bombay's open-source 2.9-billion-parameter Ayurveda Large Language Model. A total prize pool of ₹1.5 lakh was awarded by AIIA to the top three winning teams.",
+    "points": [
+     "National finale of AyushTech Innovate held at IIT Bombay from December 15 to 18.",
+     "Participants developed solutions using AyurParam, a 2.9-billion-parameter Ayurveda LLM.",
+     "Teams required at least one Ayurveda student (BAMS, MD, or PhD) collaborating with tech students.",
+     "Total prize pool of ₹1.5 lakh provided by All India Institute of Ayurveda for top three teams."
+    ],
+    "static_gk": "The All India Institute of Ayurveda (AIIA), an autonomous institute under the Ministry of Ayush, is located in New Delhi.",
+    "mcqs": [
+     {
+      "question": "What is the parameter size of 'AyurParam', the open-source Ayurveda Large Language Model developed by IIT Bombay?",
+      "options": [
+       "1.5 billion parameters",
+       "2.9 billion parameters",
+       "7.0 billion parameters",
+       "13.0 billion parameters"
+      ],
+      "explanation": "AyurParam is IIT Bombay's open-source 2.9-billion-parameter Ayurveda Large Language Model used by participants during the challenge."
+     },
+     {
+      "question": "AyushTech Innovate was launched during the foundation day celebration of which incubation centre?",
+      "options": [
+       "AIIA-iCAINE",
+       "SINE IIT Bombay",
+       "Atal Incubation Centre",
+       "C-CAMP"
+      ],
+      "explanation": "The challenge was launched on October 29, 2026, during the sixth Foundation Day of AIIA-iCAINE, the incubation centre of AIIA."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইআইটি বোম্বেতে (IIT Bombay) ন্যাশনাল আয়ুর্বেদ এআই চ্যালেঞ্জ সম্পন্ন",
+    "one_liner": "আইআইটি বোম্বেতে 'আয়ুষটেক ইনোভেট: ন্যাশনাল ওপেন আয়ুর্বেদ এআই চ্যালেঞ্জ'-এর সমাপ্তি অনুষ্ঠান আয়োজিত হয়, যেখানে আয়ুরপ্যারাম (AyurParam)-এর ওপর ভিত্তি করে তৈরি বিভিন্ন সমাধান প্রদর্শিত হয়।",
+    "summary": "আইআইটি বোম্বেতে 'আয়ুষটেক ইনোভেট: ন্যাশনাল ওপেন আয়ুর্বেদ এআই চ্যালেঞ্জ'-এর জাতীয় ফাইনাল সম্পন্ন হয়েছে। টেকফেস্ট, আইআইটি বোম্বে, আয়ুষ মন্ত্রক এবং এআইআইএ-আইকেইন (AIIA-iCAINE)-এর যৌথ উদ্যোগে আয়োজিত এই ইভেন্টে আয়ুর্বেদ ও প্রযুক্তিবিদ্যার শিক্ষার্থীদের সমন্বয়ে ৬৪টি আন্তঃবিভাগীয় দল অংশগ্রহণ করে। ৩৪টি দল আইআইটি বোম্বের ২.৯ বিলিয়ন প্যারামিটার বিশিষ্ট ওপেন-সোর্স আয়ুর্বেদ লার্জ ল্যাঙ্গুয়েজ মডেল 'আয়ুরপ্যারাম' ব্যবহার করে তাদের প্রোটোটাইপ উপস্থাপন করে। এআইআইএ (AIIA) শীর্ষ তিনটি বিজয়ী দলকে মোট ১.৫ লক্ষ টাকার পুরস্কার প্রদান করে।",
+    "points": [
+     "১৫ থেকে ১৮ ডিসেম্বর আইআইটি বোম্বেতে আয়ুষটেক ইনোভেট-এর জাতীয় ফাইনাল অনুষ্ঠিত হয়।",
+     "অংশগ্রহণকারীরা ২.৯ বিলিয়ন প্যারামিটার বিশিষ্ট আয়ুর্বেদ এলএলএম (LLM) 'আয়ুরপ্যারাম' ব্যবহার করে সমাধান তৈরি করেছে।",
+     "দলগুলিতে অন্তত একজন আয়ুর্বেদ শিক্ষার্থীকে (বিএএমএস, এমডি বা পিএইচডি) প্রযুক্তিবিদ্যার শিক্ষার্থীদের সাথে কাজ করতে হয়েছিল।",
+     "শীর্ষ তিনটি দলের জন্য অল ইন্ডিয়া ইনস্টিটিউট অফ আয়ুর্বেদ (AIIA) মোট ১.৫ লক্ষ টাকার পুরস্কার প্রদান করেছে।"
+    ],
+    "static_gk": "অল ইন্ডিয়া ইনস্টিটিউট অফ আয়ুর্বেদ (AIIA) হলো আয়ুষ মন্ত্রকের অধীন একটি স্বায়ত্তশাসিত প্রতিষ্ঠান, যা নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "আইআইটি বোম্বে দ্বারা তৈরি ওপেন-সোর্স আয়ুর্বেদ লার্জ ল্যাঙ্গুয়েজ মডেল 'আয়ুরপ্যারাম'-এর প্যারামিটার সাইজ কত?",
+      "options": [
+       "১.৫ বিলিয়ন প্যারামিটার",
+       "২.৯ বিলিয়ন প্যারামিটার",
+       "৭.০ বিলিয়ন প্যারামিটার",
+       "১৩.০ বিলিয়ন প্যারামিটার"
+      ],
+      "explanation": "আয়ুরপ্যারাম হলো আইআইটি বোম্বের ২.৯ বিলিয়ন প্যারামিটার বিশিষ্ট ওপেন-সোর্স আয়ুর্বেদ লার্জ ল্যাঙ্গুয়েজ মডেল, যা চ্যালেঞ্জ চলাকালীন অংশগ্রহণকারীরা ব্যবহার করেছিল।"
+     },
+     {
+      "question": "কোন ইনকিউবেশন সেন্টারের প্রতিষ্ঠা বার্ষিকী উদযাপনের সময় আয়ুষটেক ইনোভেট চালু করা হয়েছিল?",
+      "options": [
+       "এআইআইএ-আইকেইন (AIIA-iCAINE)",
+       "সাইন আইআইটি বোম্বে (SINE IIT Bombay)",
+       "অটল ইনকিউবেশন সেন্টার",
+       "সি-ক্যাম্প (C-CAMP)"
+      ],
+      "explanation": "এই চ্যালেঞ্জটি ২৯ অক্টোবর, ২০২৬ তারিখে এআইআইএ-আইকেইন-এর ষষ্ঠ প্রতিষ্ঠা বার্ষিকীতে চালু করা হয়েছিল, যা এআইআইএ-এর ইনকিউবেশন সেন্টার।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "IIT बॉम्बे में नेशनल आयुर्वेद AI चैलेंज संपन्न",
+    "one_liner": "IIT बॉम्बे ने आयुषटेक इनोवेट: नेशनल ओपन आयुर्वेद AI चैलेंज के फाइनल की मेजबानी की, जिसमें आयुर्वेदपराम पर बने समाधान प्रदर्शित किए गए।",
+    "summary": "आयुषटेक इनोवेट: नेशनल ओपन आयुर्वेद AI चैलेंज का राष्ट्रीय फाइनल IIT बॉम्बे में संपन्न हुआ। टेकफेस्ट, IIT बॉम्बे द्वारा आयुष मंत्रालय और AIIA-iCAINE के साथ मिलकर आयोजित इस कार्यक्रम में आयुर्वेद और प्रौद्योगिकी के छात्रों वाली 64 अंतःविषय टीमों ने हिस्सा लिया। 34 टीमों ने IIT बॉम्बे के ओपन-सोर्स 2.9 बिलियन-पैरामीटर वाले आयुर्वेद लार्ज लैंग्वेज मॉडल, आयुर्वेदपराम (AyurParam) का उपयोग करके प्रोटोटाइप प्रस्तुत किए। AIIA द्वारा शीर्ष 3 विजेता टीमों को कुल ₹1.5 लाख की पुरस्कार राशि प्रदान की गई।",
+    "points": [
+     "आयुषटेक इनोवेट का राष्ट्रीय फाइनल 15 से 18 दिसंबर तक IIT बॉम्बे में आयोजित किया गया।",
+     "प्रतिभागियों ने 2.9 बिलियन-पैरामीटर वाले आयुर्वेद LLM, आयुर्वेदपराम का उपयोग करके समाधान विकसित किए।",
+     "टीमों में प्रौद्योगिकी छात्रों के साथ कम से कम एक आयुर्वेद छात्र (BAMS, MD, या PhD) का होना आवश्यक था।",
+     "शीर्ष तीन टीमों के लिए अखिल भारतीय आयुर्वेद संस्थान (All India Institute of Ayurveda - AIIA) द्वारा ₹1.5 लाख का कुल पुरस्कार पूल प्रदान किया गया।"
+    ],
+    "static_gk": "अखिल भारतीय आयुर्वेद संस्थान (AIIA), आयुष मंत्रालय के तहत एक स्वायत्त संस्थान है, जो नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "IIT बॉम्बे द्वारा विकसित ओपन-सोर्स आयुर्वेद लार्ज लैंग्वेज मॉडल 'आयुर्वेदपराम' का पैरामीटर आकार कितना है?",
+      "options": [
+       "1.5 बिलियन पैरामीटर",
+       "2.9 बिलियन पैरामीटर",
+       "7.0 बिलियन पैरामीटर",
+       "13.0 बिलियन पैरामीटर"
+      ],
+      "explanation": "आयुर्वेदपराम IIT बॉम्बे का ओपन-सोर्स 2.9 बिलियन-पैरामीटर वाला आयुर्वेद लार्ज लैंग्वेज मॉडल है जिसका उपयोग प्रतिभागियों ने चैलेंज के दौरान किया था।"
+     },
+     {
+      "question": "आयुषटेक इनोवेट किस इनक्यूबेशन सेंटर के स्थापना दिवस समारोह के दौरान लॉन्च किया गया था?",
+      "options": [
+       "AIIA-iCAINE",
+       "SINE IIT बॉम्बे",
+       "अटल इनक्यूबेशन सेंटर",
+       "C-CAMP"
+      ],
+      "explanation": "यह चैलेंज 29 अक्टूबर 2026 को AIIA के इनक्यूबेशन सेंटर AIIA-iCAINE के छठे स्थापना दिवस के अवसर पर लॉन्च किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "IIT बॉम्बे येथे राष्ट्रीय आयुर्वेद एआय चॅलेंज संपन्न",
+    "one_liner": "आयआयटी बॉम्बे (IIT Bombay) येथे 'आयुषटेक इनोव्हेट: नॅशनल ओपन आयुर्वेद एआय चॅलेंज' (AyushTech Innovate: National Open Ayurveda AI Challenge) चा अंतिम सोहळा पार पडला, ज्यामध्ये 'आयुपरम' (AyurParam) वर आधारित उपायांचे प्रदर्शन करण्यात आले.",
+    "summary": "आयआयटी बॉम्बे (IIT Bombay) येथील 'आयुषटेक इनोव्हेट: नॅशनल ओपन आयुर्वेद एआय चॅलेंज' चा राष्ट्रीय अंतिम सोहळा संपन्न झाला. आयआयटी बॉम्बेच्या 'टेकफेस्ट' (Techfest) तर्फे, आयुर्वेद मंत्रालय आणि AIIA-iCAINE यांच्या सहकार्याने आयोजित या कार्यक्रमात आयुर्वेद आणि तंत्रज्ञान विद्यार्थ्यांचे ६४ आंतरविद्याशाखीय संघ एकत्र आले. आयआयटी बॉम्बेच्या 'आयुपरम' या २.९ अब्ज पॅरामीटर असलेल्या ओपन-सोर्स आयुर्वेद लार्ज लँग्वेज मॉडेलचा लाभ घेत ३४ संघांनी आपले प्रोटोटाइप सादर केले. AIIA द्वारे शीर्ष ३ विजयी संघांना एकूण १.५ लाख रुपयांचे बक्षीस देण्यात आले.",
+    "points": [
+     "आयुषटेक इनोव्हेटचा राष्ट्रीय अंतिम सोहळा १५ ते १८ डिसेंबर दरम्यान आयआयटी बॉम्बे येथे आयोजित करण्यात आला.",
+     "सहभागींनी २.९ अब्ज पॅरामीटर असलेल्या आयुर्वेद एलएलएम (LLM) 'आयुपरम'चा वापर करून उपाय विकसित केले.",
+     "संघांमध्ये तंत्रज्ञान विद्यार्थ्यांसोबत किमान एक आयुर्वेद विद्यार्थी (BAMS, MD, किंवा PhD) असणे आवश्यक होते.",
+     "शीर्ष ३ संघांसाठी अखिल भारतीय आयुर्वेद संस्थान (All India Institute of Ayurveda) द्वारे एकूण १.५ लाख रुपयांचे बक्षीस देण्यात आले."
+    ],
+    "static_gk": "अखिल भारतीय आयुर्वेद संस्थान (All India Institute of Ayurveda - AIIA), आयुर्वेद मंत्रालयांतर्गत एक स्वायत्त संस्था असून नवी दिल्ली येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "आयआयटी बॉम्बे द्वारे विकसित केलेले ओपन-सोर्स आयुर्वेद लार्ज लँग्वेज मॉडेल 'आयुपरम' चे पॅरामीटर आकारमान किती आहे?",
+      "options": [
+       "१.५ अब्ज पॅरामीटर्स",
+       "२.९ अब्ज पॅरामीटर्स",
+       "७.० अब्ज पॅरामीटर्स",
+       "१३.० अब्ज पॅरामीटर्स"
+      ],
+      "explanation": "आयुपरम हे आयआयटी बॉम्बेचे ओपन-सोर्स २.९ अब्ज पॅरामीटर असलेले आयुर्वेद लार्ज लँग्वेज मॉडेल आहे, ज्याचा वापर स्पर्धेदरम्यान सहभागींनी केला होता."
+     },
+     {
+      "question": "कोणत्या इन्क्युबेशन सेंटरच्या स्थापना दिवस सोहळ्यादरम्यान 'आयुषटेक इनोव्हेट' सुरू करण्यात आले?",
+      "options": [
+       "AIIA-iCAINE",
+       "SINE IIT Bombay",
+       "अटल इन्क्युबेशन सेंटर",
+       "C-CAMP"
+      ],
+      "explanation": "ही स्पर्धा २९ ऑक्टोबर २०२६ रोजी AIIA चे इन्क्युबेशन सेंटर असलेल्या AIIA-iCAINE च्या सहाव्या स्थापना दिवस सोहळ्यात सुरू करण्यात आली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Ayush",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Institute of Technology Bombay",
+    "short": "IIT Bombay",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "All India Institute of Ayurveda",
+    "short": "AIIA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": []
+ },
+ {
+  "id": "dcc6691e9aad",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352326",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Centre Approves Financial Aid under Journalist Welfare Scheme",
+    "one_liner": "Government approved financial aid of ₹1.22 crore across 37 cases in FY 2026-27 under the Journalist Welfare Scheme.",
+    "summary": "The Central Government approved financial assistance for 35 families of deceased journalists and two journalists suffering from severe ailments under the Journalist Welfare Scheme (JWS). During FY 2026-27, 37 cases worth ₹1.22 crore have been cleared. Since FY 2014-15, the JWS has disbursed over ₹20.63 crore across 493 cases. The scheme covers both accredited and non-accredited journalists, offering one-time ex-gratia relief for death, disability, or serious illness.",
+    "points": [
+     "Financial aid approved for 35 families of deceased journalists and 2 ailing journalists.",
+     "A total of ₹1.22 crore approved under JWS in FY 2026-27 so far.",
+     "Over ₹20.63 crore provided to 493 journalists and their families since FY 2014-15.",
+     "The JWS Committee is chaired by the Secretary, Ministry of Information and Broadcasting."
+    ],
+    "static_gk": "The Press Information Bureau (PIB) is the nodal agency of the Government of India to disseminate information to print and electronic media.",
+    "mcqs": [
+     {
+      "question": "Who chairs the Journalist Welfare Scheme (JWS) Committee?",
+      "options": [
+       "Principal Director General of Press Information Bureau",
+       "Secretary, Ministry of Information and Broadcasting",
+       "Union Minister of Information and Broadcasting",
+       "Chairman of the Press Council of India"
+      ],
+      "explanation": "The JWS Committee is chaired by the Secretary, Ministry of Information and Broadcasting."
+     },
+     {
+      "question": "How much financial assistance has been provided under the Journalist Welfare Scheme since FY 2014-15?",
+      "options": [
+       "Over ₹10.50 crore across 250 cases",
+       "Over ₹50.00 crore across 1,000 cases",
+       "Over ₹20.63 crore across 493 cases",
+       "Over ₹1.22 crore across 37 cases"
+      ],
+      "explanation": "Since FY 2014-15, the Government has provided over ₹20.63 crore in 493 cases under the Journalist Welfare Scheme."
+     }
+    ]
+   },
+   "bn": {
+    "title": "জার্নালিস্ট ওয়েলফেয়ার স্কিম-এর অধীনে আর্থিক সহায়তার অনুমোদন",
+    "one_liner": "সরকার ২০২৬-২৭ অর্থবর্ষে জার্নালিস্ট ওয়েলফেয়ার স্কিম-এর অধীনে ৩৭টি ক্ষেত্রে ১.২২ কোটি টাকার আর্থিক সহায়তা অনুমোদন করেছে।",
+    "summary": "কেন্দ্রীয় সরকার জার্নালিস্ট ওয়েলফেয়ার স্কিম (JWS)-এর অধীনে মৃত সাংবাদিকদের ৩৫টি পরিবার এবং গুরুতর অসুস্থ ২ জন সাংবাদিকের জন্য আর্থিক সহায়তা অনুমোদন করেছে। ২০২৬-২৭ অর্থবর্ষে ১.২২ কোটি টাকার ৩৭টি কেস নিষ্পত্তি করা হয়েছে। ২০১৪-১৫ অর্থবর্ষ থেকে, জেডব্লিউএস (JWS) ৪৯৩টি ক্ষেত্রে ২০.৬৩ কোটি টাকারও বেশি অর্থ বিতরণ করেছে। এই প্রকল্পটি স্বীকৃত এবং অ-স্বীকৃত উভয় সাংবাদিককেই মৃত্যু, অক্ষমতা বা গুরুতর অসুস্থতার জন্য এককালীন অনুদান প্রদান করে।",
+    "points": [
+     "মৃত সাংবাদিকদের ৩৫টি পরিবার এবং ২ জন অসুস্থ সাংবাদিকের জন্য আর্থিক সহায়তা অনুমোদিত হয়েছে।",
+     "২০২৬-২৭ অর্থবর্ষে জেডব্লিউএস-এর অধীনে মোট ১.২২ কোটি টাকা অনুমোদিত হয়েছে।",
+     "২০১৪-১৫ অর্থবর্ষ থেকে ৪৯৩ জন সাংবাদিক এবং তাদের পরিবারকে ২০.৬৩ কোটি টাকারও বেশি প্রদান করা হয়েছে।",
+     "জেডব্লিউএস কমিটি তথ্য ও সম্প্রচার মন্ত্রকের সচিবের সভাপতিত্বে পরিচালিত হয়।"
+    ],
+    "static_gk": "প্রেস ইনফরমেশন ব্যুরো (PIB) হলো ভারত সরকারের নোডাল এজেন্সি যা প্রিন্ট এবং ইলেকট্রনিক মিডিয়ার কাছে তথ্য প্রচার করে।",
+    "mcqs": [
+     {
+      "question": "জার্নালিস্ট ওয়েলফেয়ার স্কিম (JWS) কমিটির সভাপতিত্ব কে করেন?",
+      "options": [
+       "প্রেস ইনফরমেশন ব্যুরোর প্রিন্সিপাল ডিরেক্টর জেনারেল",
+       "তথ্য ও সম্প্রচার মন্ত্রকের সচিব",
+       "কেন্দ্রীয় তথ্য ও সম্প্রচার মন্ত্রী",
+       "প্রেস কাউন্সিল অফ ইন্ডিয়ার চেয়ারম্যান"
+      ],
+      "explanation": "জেডব্লিউএস কমিটি তথ্য ও সম্প্রচার মন্ত্রকের সচিবের সভাপতিত্বে পরিচালিত হয়।"
+     },
+     {
+      "question": "২০১৪-১৫ অর্থবর্ষ থেকে জার্নালিস্ট ওয়েলফেয়ার স্কিম-এর অধীনে কত আর্থিক সহায়তা প্রদান করা হয়েছে?",
+      "options": [
+       "২৫০টি ক্ষেত্রে ১০.৫০ কোটি টাকার বেশি",
+       "১,০০০টি ক্ষেত্রে ৫০.০০ কোটি টাকার বেশি",
+       "৪৯৩টি ক্ষেত্রে ২০.৬৩ কোটি টাকার বেশি",
+       "৩৭টি ক্ষেত্রে ১.২২ কোটি টাকার বেশি"
+      ],
+      "explanation": "২০১৪-১৫ অর্থবর্ষ থেকে, সরকার জার্নালিস্ট ওয়েলফেয়ার স্কিম-এর অধীনে ৪৯৩টি ক্ষেত্রে ২০.৬৩ কোটি টাকারও বেশি প্রদান করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्र ने पत्रकार कल्याण योजना के तहत वित्तीय सहायता को मंजूरी दी",
+    "one_liner": "सरकार ने वित्त वर्ष 2026-27 में पत्रकार कल्याण योजना के तहत 37 मामलों में ₹1.22 करोड़ की वित्तीय सहायता को मंजूरी दी।",
+    "summary": "केंद्र सरकार ने पत्रकार कल्याण योजना (Journalist Welfare Scheme - JWS) के तहत 35 दिवंगत पत्रकारों के परिवारों और गंभीर बीमारियों से पीड़ित 2 पत्रकारों के लिए वित्तीय सहायता को मंजूरी दी है। वित्त वर्ष 2026-27 के दौरान ₹1.22 करोड़ के 37 मामलों को मंजूरी दी गई है। वित्त वर्ष 2014-15 से, JWS ने 493 मामलों में ₹20.63 करोड़ से अधिक का वितरण किया है। यह योजना मान्यता प्राप्त और गैर-मान्यता प्राप्त दोनों पत्रकारों को कवर करती है, जो मृत्यु, विकलांगता या गंभीर बीमारी के लिए एकमुश्त अनुग्रह राहत प्रदान करती है।",
+    "points": [
+     "35 दिवंगत पत्रकारों के परिवारों और 2 बीमार पत्रकारों के लिए वित्तीय सहायता स्वीकृत की गई।",
+     "वित्त वर्ष 2026-27 में अब तक JWS के तहत कुल ₹1.22 करोड़ स्वीकृत किए गए हैं।",
+     "वित्त वर्ष 2014-15 से 493 पत्रकारों और उनके परिवारों को ₹20.63 करोड़ से अधिक प्रदान किए गए हैं।",
+     "JWS समिति की अध्यक्षता सूचना और प्रसारण मंत्रालय के सचिव करते हैं।"
+    ],
+    "static_gk": "पत्र सूचना कार्यालय (Press Information Bureau - PIB) प्रिंट और इलेक्ट्रॉनिक मीडिया को जानकारी प्रसारित करने वाली भारत सरकार की नोडल एजेंसी है।",
+    "mcqs": [
+     {
+      "question": "पत्रकार कल्याण योजना (JWS) समिति की अध्यक्षता कौन करता है?",
+      "options": [
+       "पत्र सूचना कार्यालय के प्रधान महानिदेशक",
+       "सचिव, सूचना और प्रसारण मंत्रालय",
+       "केंद्रीय सूचना और प्रसारण मंत्री",
+       "भारतीय प्रेस परिषद के अध्यक्ष"
+      ],
+      "explanation": "JWS समिति की अध्यक्षता सूचना और प्रसारण मंत्रालय के सचिव करते हैं।"
+     },
+     {
+      "question": "वित्त वर्ष 2014-15 से पत्रकार कल्याण योजना के तहत कितनी वित्तीय सहायता प्रदान की गई है?",
+      "options": [
+       "250 मामलों में ₹10.50 करोड़ से अधिक",
+       "1,000 मामलों में ₹50.00 करोड़ से अधिक",
+       "493 मामलों में ₹20.63 करोड़ से अधिक",
+       "37 मामलों में ₹1.22 करोड़ से अधिक"
+      ],
+      "explanation": "वित्त वर्ष 2014-15 से सरकार ने पत्रकार कल्याण योजना के तहत 493 मामलों में ₹20.63 करोड़ से अधिक प्रदान किए हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्र सरकारने पत्रकार कल्याण योजना अंतर्गत आर्थिक मदतीस मंजुरी दिली",
+    "one_liner": "शासनाने २०२६-२७ या आर्थिक वर्षात पत्रकार कल्याण योजनेअंतर्गत ३७ प्रकरणांमध्ये १.२२ कोटी रुपयांच्या आर्थिक मदतीस मंजुरी दिली.",
+    "summary": "केंद्र सरकारने पत्रकार कल्याण योजनेअंतर्गत (Journalist Welfare Scheme - JWS) मृत पत्रकारांच्या ३५ कुटुंबांना आणि गंभीर आजारांनी ग्रस्त असलेल्या दोन पत्रकारांना आर्थिक सहाय्य मंजूर केले. २०२६-२७ या आर्थिक वर्षात १.२२ कोटी रुपयांची ३७ प्रकरणे मंजूर करण्यात आली आहेत. २०१४-१५ या आर्थिक वर्षापासून JWS ने ४९३ प्रकरणांमध्ये २०.६३ कोटी रुपयांहून अधिक रक्कम वितरित केली आहे. या योजनेत अधिस्वीकृती प्राप्त आणि अधिस्वीकृती नसलेले दोन्ही पत्रकार समाविष्ट आहेत, जे मृत्यू, अपंगत्व किंवा गंभीर आजारासाठी एकरकमी सानुग्रह मदत देतात.",
+    "points": [
+     "मृत पत्रकारांच्या ३५ कुटुंबांना आणि २ आजारी पत्रकारांना आर्थिक मदत मंजूर.",
+     "२०२६-२७ या आर्थिक वर्षात आतापर्यंत JWS अंतर्गत एकूण १.२२ कोटी रुपये मंजूर.",
+     "२०१४-१५ या आर्थिक वर्षापासून ४९३ पत्रकार व त्यांच्या कुटुंबांना २०.६३ कोटी रुपयांहून अधिक रक्कम प्रदान.",
+     "JWS समितीचे अध्यक्ष माहिती आणि प्रसारण मंत्रालयाचे सचिव असतात."
+    ],
+    "static_gk": "पत्र माहिती कार्यालय (Press Information Bureau - PIB) ही मुद्रित आणि इलेक्ट्रॉनिक माध्यमांपर्यंत माहिती पोहोचवणारी भारत सरकारची नोडल एजन्सी आहे.",
+    "mcqs": [
+     {
+      "question": "पत्रकार कल्याण योजना (JWS) समितीचे अध्यक्ष कोण असतात?",
+      "options": [
+       "पत्र माहिती कार्यालयाचे प्रधान महासंचालक",
+       "सचिव, माहिती आणि प्रसारण मंत्रालय",
+       "केंद्रीय माहिती आणि प्रसारण मंत्री",
+       "भारतीय प्रेस कौन्सिलचे अध्यक्ष"
+      ],
+      "explanation": "JWS समितीचे अध्यक्ष माहिती आणि प्रसारण मंत्रालयाचे सचिव असतात."
+     },
+     {
+      "question": "२०१४-१५ या आर्थिक वर्षापासून पत्रकार कल्याण योजनेअंतर्गत किती आर्थिक सहाय्य प्रदान केले गेले आहे?",
+      "options": [
+       "२५० प्रकरणांमध्ये १०.५० कोटी रुपयांहून अधिक",
+       "१,००० प्रकरणांमध्ये ५०.०० कोटी रुपयांहून अधिक",
+       "४९३ प्रकरणांमध्ये २०.६३ कोटी रुपयांहून अधिक",
+       "३७ प्रकरणांमध्ये १.२२ कोटी रुपयांहून अधिक"
+      ],
+      "explanation": "२०१४-१५ या आर्थिक वर्षापासून सरकारने पत्रकार कल्याण योजनेअंतर्गत ४९३ प्रकरणांमध्ये २०.६३ कोटी रुपयांहून अधिक रक्कम प्रदान केली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Information and Broadcasting",
+    "short": "MIB",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Press Information Bureau",
+    "short": "PIB",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Information and Broadcasting: New Delhi",
+    "bn": "তথ্য ও সম্প্রচার মন্ত্রণালয় (ভারত)-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "सूचना एवं प्रसारण मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+    "mr": "माहिती व प्रसारण मंत्रालय, भारत चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Headquarters of Press Information Bureau: National Media Centre, New Delhi",
+    "hi": "पत्र सूचना कार्यालय का मुख्यालय: राष्ट्रीय मीडिया केन्द्र"
+   },
+   {
+    "en": "Press Information Bureau was established in 1919",
+    "hi": "पत्र सूचना कार्यालय की स्थापना: 1919",
+    "mr": "पत्र सूचना कार्यालय ची स्थापना: 1919"
+   }
+  ]
+ },
+ {
+  "id": "4bcbcc4d86e6",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352412",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Indian Coast Guard Commissions Fast Patrol Vessel Aparajit",
+    "one_liner": "Indian Coast Guard commissioned indigenous new-generation Fast Patrol Vessel 'Aparajit' built by Goa Shipyard Limited.",
+    "summary": "The Indian Coast Guard (ICG) commissioned 'Aparajit', a new-generation Fast Patrol Vessel (FPV) designed and built indigenously by Goa Shipyard Limited (GSL). Commissioned on December 21, 2026, by Inspector General Bhisham Sharma, Commander Coast Guard Region (West), the ship will boost maritime surveillance, search and rescue operations, coastal security, and marine environmental protection under the Make-in-India initiative.",
+    "points": [
+     "Fast Patrol Vessel (FPV) 'Aparajit' commissioned into the Indian Coast Guard on 21 December 2026.",
+     "Indigenously designed and constructed by Goa Shipyard Limited (GSL).",
+     "Commissioned by Commander, Coast Guard Region (West) Inspector General Bhisham Sharma.",
+     "Vessel will undertake coastal security, law enforcement, search and rescue, and environmental protection."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which shipyard designed and constructed the newly commissioned Fast Patrol Vessel 'Aparajit'?",
+      "options": [
+       "Mazagon Dock Shipbuilders Limited",
+       "Cochin Shipyard Limited",
+       "Goa Shipyard Limited",
+       "Garden Reach Shipbuilders & Engineers"
+      ],
+      "explanation": "ICGS Aparajit was indigenously designed and built by Goa Shipyard Limited (GSL)."
+     },
+     {
+      "question": "What type of vessel is the newly commissioned ICGS 'Aparajit'?",
+      "options": [
+       "Fast Patrol Vessel",
+       "Offshore Patrol Vessel",
+       "Pollution Control Vessel",
+       "Fleet Replenishment Tanker"
+      ],
+      "explanation": "ICGS Aparajit is a new-generation Fast Patrol Vessel (FPV) commissioned into the Indian Coast Guard."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ইন্ডিয়ান কোস্ট গার্ড-এ ফাস্ট পেট্রোল ভেসেল 'অপরাজিত' কমিশন করা হলো",
+    "one_liner": "ইন্ডিয়ান কোস্ট গার্ড গোয়া শিপইয়ার্ড লিমিটেড দ্বারা নির্মিত দেশীয় নতুন প্রজন্মের ফাস্ট পেট্রোল ভেসেল 'অপরাজিত' কমিশন করেছে।",
+    "summary": "ইন্ডিয়ান কোস্ট গার্ড (ICG) 'অপরাজিত' নামে একটি নতুন প্রজন্মের ফাস্ট পেট্রোল ভেসেল (FPV) কমিশন করেছে, যা গোয়া শিপইয়ার্ড লিমিটেড (GSL) দ্বারা দেশীয়ভাবে ডিজাইন ও নির্মিত হয়েছে। ২১ ডিসেম্বর, ২০২৬ তারিখে কোস্ট গার্ড রিজিয়ন (পশ্চিম)-এর কমান্ডার ইন্সপেক্টর জেনারেল ভীষ্ম শর্মা এটি কমিশন করেন। এই জাহাজটি 'মেক-ইন-ইন্ডিয়া' উদ্যোগের অধীনে সামুদ্রিক নজরদারি, অনুসন্ধান ও উদ্ধার অভিযান, উপকূলীয় নিরাপত্তা এবং সামুদ্রিক পরিবেশ সুরক্ষায় সহায়তা করবে।",
+    "points": [
+     "২১ ডিসেম্বর ২০২৬ তারিখে ইন্ডিয়ান কোস্ট গার্ড-এ ফাস্ট পেট্রোল ভেসেল (FPV) 'অপরাজিত' কমিশন করা হয়।",
+     "এটি গোয়া শিপইয়ার্ড লিমিটেড (GSL) দ্বারা দেশীয়ভাবে ডিজাইন ও নির্মিত।",
+     "কোস্ট গার্ড রিজিয়ন (পশ্চিম)-এর কমান্ডার ইন্সপেক্টর জেনারেল ভীষ্ম শর্মা এটি কমিশন করেন।",
+     "জাহাজটি উপকূলীয় নিরাপত্তা, আইন প্রয়োগ, অনুসন্ধান ও উদ্ধার এবং পরিবেশ সুরক্ষার কাজ করবে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "কোন শিপইয়ার্ড নতুন কমিশন করা ফাস্ট পেট্রোল ভেসেল 'অপরাজিত' ডিজাইন ও নির্মাণ করেছে?",
+      "options": [
+       "মাজাগন ডক শিপবিল্ডার্স লিমিটেড",
+       "কোচিন শিপইয়ার্ড লিমিটেড",
+       "গোয়া শিপইয়ার্ড লিমিটেড",
+       "গার্ডেন রিচ শিপবিল্ডার্স অ্যান্ড ইঞ্জিনিয়ার্স"
+      ],
+      "explanation": "আইসিজিএস (ICGS) অপরাজিত গোয়া শিপইয়ার্ড লিমিটেড (GSL) দ্বারা দেশীয়ভাবে ডিজাইন ও নির্মিত হয়েছিল।"
+     },
+     {
+      "question": "নতুন কমিশন করা আইসিজিএস 'অপরাজিত' কী ধরনের জাহাজ?",
+      "options": [
+       "ফাস্ট পেট্রোল ভেসেল",
+       "অফশোর পেট্রোল ভেসেল",
+       "পলিউশন কন্ট্রোল ভেসেল",
+       "ফ্লিট রিপ্লেনিশমেন্ট ট্যাঙ্কার"
+      ],
+      "explanation": "আইসিজিএস অপরাজিত হলো একটি নতুন প্রজন্মের ফাস্ট পেট্রোল ভেসেল (FPV) যা ইন্ডিয়ান কোস্ট গার্ড-এ কমিশন করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारतीय तटरक्षक बल ने फास्ट पेट्रोल वेसल 'अपराजित' को कमीशन किया",
+    "one_liner": "भारतीय तटरक्षक बल ने गोवा शिपयार्ड लिमिटेड द्वारा निर्मित स्वदेशी नई पीढ़ी के फास्ट पेट्रोल वेसल 'अपराजित' को कमीशन किया।",
+    "summary": "भारतीय तटरक्षक बल (ICG) ने गोवा शिपयार्ड लिमिटेड (GSL) द्वारा स्वदेशी रूप से डिजाइन और निर्मित नई पीढ़ी के फास्ट पेट्रोल वेसल (FPV) 'अपराजित' को कमीशन किया। तटरक्षक क्षेत्र (पश्चिम) के कमांडर महानिरीक्षक भीष्म शर्मा द्वारा 21 दिसंबर 2026 को कमीशन किया गया यह जहाज मेक-इन-इंडिया पहल के तहत समुद्री निगरानी, ​​खोज और बचाव अभियानों, तटीय सुरक्षा और समुद्री पर्यावरण संरक्षण को बढ़ावा देगा।",
+    "points": [
+     "फास्ट पेट्रोल वेसल (FPV) 'अपराजित' 21 दिसंबर 2026 को भारतीय तटरक्षक बल में कमीशन किया गया।",
+     "गोवा शिपयार्ड लिमिटेड (GSL) द्वारा स्वदेशी रूप से डिजाइन और निर्मित।",
+     "कमांडर, कोस्ट गार्ड रीजन (पश्चिम) महानिरीक्षक भीष्म शर्मा द्वारा कमीशन किया गया।",
+     "यह जहाज तटीय सुरक्षा, कानून प्रवर्तन, खोज और बचाव, तथा पर्यावरण संरक्षण का कार्य करेगा।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "किस शिपयार्ड ने नवनिर्मित फास्ट पेट्रोल वेसल 'अपराजित' को डिजाइन और निर्मित किया है?",
+      "options": [
+       "मझगांव डॉक शिपबिल्डर्स लिमिटेड",
+       "कोचीन शिपयार्ड लिमिटेड",
+       "गोवा शिपयार्ड लिमिटेड",
+       "गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स"
+      ],
+      "explanation": "ICGS अपराजित को गोवा शिपयार्ड लिमिटेड (GSL) द्वारा स्वदेशी रूप से डिजाइन और बनाया गया था।"
+     },
+     {
+      "question": "नवनिर्मित ICGS 'अपराजित' किस प्रकार का पोत है?",
+      "options": [
+       "फास्ट पेट्रोल वेसल",
+       "अपतटीय गश्ती पोत (Offshore Patrol Vessel)",
+       "प्रदूषण नियंत्रण पोत",
+       "फ्लीट रिप्लेनिशमेंट टैंकर"
+      ],
+      "explanation": "ICGS अपराजित भारतीय तटरक्षक बल में कमीशन किया गया एक नई पीढ़ी का फास्ट पेट्रोल वेसल (FPV) है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारतीय तटरक्षक दलाने 'अपराजित' या जलद गस्त नौकेचे जलावतरण केले",
+    "one_liner": "भारतीय तटरक्षक दलाने गोवा शिपयार्ड लिमिटेडद्वारे बांधलेल्या स्वदेशी नवीन पिढीच्या 'अपराजित' जलद गस्त नौकेचे (Fast Patrol Vessel) कमीशनिंग केले.",
+    "summary": "भारतीय तटरक्षक दलाने (Indian Coast Guard - ICG) गोवा शिपयार्ड लिमिटेड (Goa Shipyard Limited - GSL) द्वारे स्वदेशी डिझाइन केलेली आणि बांधलेली नवीन पिढीची जलद गस्त नौका (FPV) 'अपराजित' सेवेत समाविष्ट केली. तटरक्षक दल क्षेत्र (पश्चिम) चे कमांडर, इन्स्पेक्टर जनरल भीष्म शर्मा यांच्या हस्ते २१ डिसेंबर २०२६ रोजी या जहाजाचे कमीशनिंग करण्यात आले. मेक इन इंडिया उपक्रमांतर्गत हे जहाज सागरी पाळत ठेवणे, शोध व बचाव मोहीम, किनारपट्टी सुरक्षा आणि सागरी पर्यावरण संरक्षणाला बळकटी देईल.",
+    "points": [
+     "जलद गस्त नौका (FPV) 'अपराजित' २१ डिसेंबर २०२६ रोजी भारतीय तटरक्षक दलात समाविष्ट.",
+     "गोवा शिपयार्ड लिमिटेड (GSL) द्वारे स्वदेशी डिझाइन आणि निर्माण.",
+     "तटरक्षक दल क्षेत्र (पश्चिम) चे कमांडर, इन्स्पेक्टर जनरल भीष्म शर्मा यांच्या हस्ते कमीशनिंग.",
+     "हे जहाज किनारपट्टी सुरक्षा, कायदा अंमलबजावणी, शोध व बचाव आणि पर्यावरण संरक्षण हाती घेईल."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नुकत्याच कमीशन केलेल्या 'अपराजित' या जलद गस्त नौकेचे डिझाइन आणि निर्माण कोणत्या शिपयार्डने केले आहे?",
+      "options": [
+       "मझगाव डॅक शिपबिल्डर्स लिमिटेड",
+       "कोचीन शिपयार्ड लिमिटेड",
+       "गोवा शिपयार्ड लिमिटेड",
+       "गार्डन रीच शिपबिल्डर्स अँड इंजिनियर्स"
+      ],
+      "explanation": "ICGS अपराजितचे स्वदेशी डिझाइन आणि निर्माण गोवा शिपयार्ड लिमिटेड (GSL) द्वारे केले गेले आहे."
+     },
+     {
+      "question": "नुकतीच कमीशन केलेली ICGS 'अपराजित' ही कोणत्या प्रकारची नौका आहे?",
+      "options": [
+       "जलद गस्त नौका (Fast Patrol Vessel)",
+       "ऑफशोअर गस्त नौका (Offshore Patrol Vessel)",
+       "प्रदूषण नियंत्रण नौका (Pollution Control Vessel)",
+       "फ्लीट रिप्लेनिशमेंट टँकर (Fleet Replenishment Tanker)"
+      ],
+      "explanation": "ICGS अपराजित ही भारतीय तटरक्षक दलात समाविष्ट केलेली नवीन पिढीची जलद गस्त नौका (FPV) आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Coast Guard",
+    "short": "ICG",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Goa Shipyard Limited",
+    "short": "GSL",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Coast Guard: New Delhi",
+    "bn": "ভারতীয় উপকূলরক্ষী বাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय तटरक्षक का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय तटरक्षक चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Coast Guard was established in 1978",
+    "bn": "ভারতীয় উপকূলরক্ষী বাহিনী প্রতিষ্ঠিত হয় 1978 সালে",
+    "hi": "भारतीय तटरक्षक की स्थापना: 1978",
+    "mr": "भारतीय तटरक्षक ची स्थापना: 1978"
+   },
+   {
+    "en": "Headquarters of Goa Shipyard Limited: Goa",
+    "bn": "গোয়া শিপইয়ার্ড-এর সদর দপ্তর: গোয়া",
+    "mr": "गोवा शिपयार्ड लिमिटेड चे मुख्यालय: गोवा"
+   },
+   {
+    "en": "Goa Shipyard Limited was established in 1957",
+    "bn": "গোয়া শিপইয়ার্ড প্রতিষ্ঠিত হয় 1957 সালে",
+    "mr": "गोवा शिपयार्ड लिमिटेड ची स्थापना: 1957"
+   }
+  ]
+ },
+ {
+  "id": "8875dc9d4b34",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "maharashtra",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Railways",
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352387",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "NHAI Awards Contract for Six-Laning of Kagal–Satara Section",
+    "one_liner": "NHAI awarded a contract for the balance six-laning work of the Kagal-Satara section on NH-48 in Maharashtra to M/s. Agrawal Infrabuild Private Limited.",
+    "summary": "The National Highways Authority of India has issued a Letter of Acceptance to M/s. Agrawal Infrabuild Private Limited for completing the balance work of the 56.2 km long six-laning of the Kagal-Satara section of NH-48 in Maharashtra. Costing Rs. 944.82 crore on EPC mode, the project aims to improve traffic flow, enhance safety, and strengthen connectivity between southern Maharashtra, Pune, and Bengaluru.",
+    "points": [
+     "Project involves 56.2 km long six-laning of Kagal-Satara section (Package-I) of NH-48 in Maharashtra.",
+     "Awarded to M/s. Agrawal Infrabuild Private Limited at a cost of Rs. 944.82 crore on EPC mode.",
+     "Previous contract with M/s. Roadways Solution India Infra Ltd was terminated due to contract defaults.",
+     "Enhances connectivity across Kagal, Kolhapur, Sangli, Karad, Satara, and links to NH-166."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which company has been awarded the contract for completing the remaining six-laning work of the Kagal-Satara section?",
+      "options": [
+       "M/s. Agrawal Infrabuild Private Limited",
+       "M/s. Roadways Solution India Infra Ltd.",
+       "Larsen & Toubro Limited",
+       "Tata Projects Limited"
+      ],
+      "explanation": "The balance work of the Kagal-Satara section on NH-48 was awarded to M/s. Agrawal Infrabuild Private Limited."
+     },
+     {
+      "question": "What is the total length of the Kagal-Satara section (Package-I) of NH-48 covered under this contract?",
+      "options": [
+       "45.5 km",
+       "56.2 km",
+       "65.0 km",
+       "72.4 km"
+      ],
+      "explanation": "The contract is for the balance work of the 56.2 km long six-laning of the Kagal-Satara section."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কগড়-সাতারা অংশের ছয়-লেন প্রকল্পের জন্য চুক্তি প্রদান করল এনএইচএআই (NHAI)",
+    "one_liner": "ন্যাশনাল হাইওয়েজ অথরিটি অফ ইন্ডিয়া (NHAI) মহারাষ্ট্রের এনএইচ-৪৮ (NH-48)-এর কগড়-সাতারা অংশের অবশিষ্টাংশ ছয়-লেনের কাজের জন্য মেসার্স আগরওয়াল ইনফ্রাবিল্ড প্রাইভেট লিমিটেডকে চুক্তি প্রদান করেছে।",
+    "summary": "ন্যাশনাল হাইওয়েজ অথরিটি অফ ইন্ডিয়া (NHAI) মহারাষ্ট্রের এনএইচ-৪৮ (NH-48)-এর ৫৬.২ কিমি দীর্ঘ কগড়-সাতারা অংশের ছয়-লেনের বাকি কাজ শেষ করার জন্য মেসার্স আগরওয়াল ইনফ্রাবিল্ড প্রাইভেট লিমিটেডকে একটি লেটার অফ অ্যাক্সেপ্টেন্স বা গ্রহণযোগ্যতা পত্র জারি করেছে। ইপিসি (EPC) মোডে ৯৪৪.৮২ কোটি টাকা ব্যয়ে নির্মিত এই প্রকল্পের লক্ষ্য হল ট্রাফিকের গতি বৃদ্ধি করা, নিরাপত্তা বাড়ানো এবং দক্ষিণ মহারাষ্ট্র, পুণে ও বেঙ্গালুরুর মধ্যে যোগাযোগ জোরদার করা।",
+    "points": [
+     "প্রকল্পটিতে মহারাষ্ট্রের এনএইচ-৪৮ (NH-48)-এর কগড়-সাতারা অংশের (প্যাকেজ-I) ৫৬.২ কিমি দীর্ঘ ছয়-লেনের কাজ অন্তর্ভুক্ত রয়েছে।",
+     "এটি ইপিসি (EPC) মোডে ৯৪৪.৮২ কোটি টাকা ব্যয়ে মেসার্স আগরওয়াল ইনফ্রাবিল্ড প্রাইভেট লিমিটেডকে প্রদান করা হয়েছে।",
+     "মেসার্স রোডওয়েজ সলিউশন ইন্ডিয়া ইনফ্রা লিমিটেডের সাথে আগের চুক্তিটি চুক্তির শর্ত লঙ্ঘনের কারণে বাতিল করা হয়েছিল।",
+     "এটি কগড়, কোলহাপুর, সাঙ্গলি, করাড়, সাতারা জুড়ে যোগাযোগ ব্যবস্থার উন্নতি করে এবং এনএইচ-১৬৬ (NH-166)-এর সাথে সংযোগ স্থাপন করে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "কগড়-সাতারা অংশের বাকি ছয়-লেনের কাজ সম্পন্ন করার জন্য কোন সংস্থাকে চুক্তি প্রদান করা হয়েছে?",
+      "options": [
+       "মেসার্স আগরওয়াল ইনফ্রাবিল্ড প্রাইভেট লিমিটেড",
+       "মেসার্স রোডওয়েজ সলিউশন ইন্ডিয়া ইনফ্রা লিমিটেড",
+       "লার্সেন অ্যান্ড টুব্রো লিমিটেড",
+       "টাটা প্রজেক্টস লিমিটেড"
+      ],
+      "explanation": "এনএইচ-৪৮ (NH-48)-এর কগড়-সাতারা অংশের বাকি কাজ মেসার্স আগরওয়াল ইনফ্রাবিল্ড প্রাইভেট লিমিটেডকে প্রদান করা হয়েছে।"
+     },
+     {
+      "question": "এই চুক্তির আওতাধীন এনএইচ-৪৮ (NH-48)-এর কগড়-সাতারা অংশের (প্যাকেজ-I) মোট দৈর্ঘ্য কত?",
+      "options": [
+       "৪৫.৫ কিমি",
+       "৫৬.২ কিমি",
+       "৬৫.০ কিমি",
+       "৭২.৪ কিমি"
+      ],
+      "explanation": "এই চুক্তিটি ৫৬.২ কিমি দীর্ঘ কগড়-সাতারা অংশের ছয়-লেনের অবশিষ্ট কাজের জন্য।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NHAI ने कगल-सतारा खंड के छह-लेन के लिए अनुबंध प्रदान किया",
+    "one_liner": "NHAI ने महाराष्ट्र में NH-48 पर कगल-सतारा खंड के शेष छह-लेन कार्य के लिए M/s. Agrawal Infrabuild Private Limited को अनुबंध प्रदान किया है।",
+    "summary": "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) ने महाराष्ट्र में NH-48 के 56.2 किमी लंबे कगल-सतारा खंड के छह-लेन के शेष कार्य को पूरा करने के लिए M/s. Agrawal Infrabuild Private Limited को स्वीकृति पत्र जारी किया है। EPC मोड पर 944.82 करोड़ रुपये की लागत वाली यह परियोजना यातायात प्रवाह में सुधार, सुरक्षा बढ़ाने और दक्षिण महाराष्ट्र, पुणे और बेंगलुरु के बीच कनेक्टिविटी को मजबूत करने के उद्देश्य से शुरू की गई है।",
+    "points": [
+     "परियोजना में महाराष्ट्र में NH-48 के कगल-सतारा खंड (पैकेज-I) का 56.2 किमी लंबा छह-लेन कार्य शामिल है।",
+     "इसे EPC मोड पर 944.82 करोड़ रुपये की लागत पर M/s. Agrawal Infrabuild Private Limited को दिया गया है।",
+     "M/s. Roadways Solution India Infra Ltd के साथ पिछला अनुबंध अनुबंध के उल्लंघन के कारण समाप्त कर दिया गया था।",
+     "यह कगल, कोल्हापुर, सांगली, कराड, सतारा के बीच कनेक्टिविटी को बढ़ाता है और NH-166 से जोड़ता है।"
+    ],
+    "static_gk": "NHAI का मुख्यालय नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "कगल-सतारा खंड के शेष छह-लेन कार्य को पूरा करने के लिए किस कंपनी को अनुबंध प्रदान किया गया है?",
+      "options": [
+       "M/s. Agrawal Infrabuild Private Limited",
+       "M/s. Roadways Solution India Infra Ltd.",
+       "Larsen & Toubro Limited",
+       "Tata Projects Limited"
+      ],
+      "explanation": "NH-48 पर कगल-सतारा खंड का शेष कार्य M/s. Agrawal Infrabuild Private Limited को दिया गया है।"
+     },
+     {
+      "question": "इस अनुबंध के तहत NH-48 के कगल-सतारा खंड (पैकेज-I) की कुल लंबाई कितनी है?",
+      "options": [
+       "45.5 किमी",
+       "56.2 किमी",
+       "65.0 किमी",
+       "72.4 किमी"
+      ],
+      "explanation": "यह अनुबंध कगल-सतारा खंड के 56.2 किमी लंबे छह-लेन के शेष कार्य के लिए है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "कागल-सातारा विभागाच्या सहापदरीकरणासाठी NHAI कडून कंत्राट प्रदान",
+    "one_liner": "भारतीय राष्ट्रीय महामार्ग प्राधिकरणाने (NHAI) महाराष्ट्रातील NH-48 वरील कागल-सातारा विभागाच्या उर्वरित सहापदरीकरणाच्या कामासाठी मे. अग्रवाल इन्फ्राबिल्ड प्रायव्हेट लिमिटेडला कंत्राट प्रदान केले आहे.",
+    "summary": "भारतीय राष्ट्रीय महामार्ग प्राधिकरणाने (National Highways Authority of India - NHAI) महाराष्ट्रातील NH-48 वरील ५६.२ किमी लांबीच्या कागल-सातारा विभागाचे उर्वरित काम पूर्ण करण्यासाठी मे. अग्रवाल इन्फ्राबिल्ड प्रायव्हेट लिमिटेडला मंजुरी पत्र (Letter of Acceptance) जारी केले आहे. EPC पद्धतीने ९४४.८२ कोटी रुपये खर्च करून, या प्रकल्पाचा उद्देश वाहतूक प्रवाह सुधारणे, सुरक्षा वाढवणे आणि दक्षिण महाराष्ट्र, पुणे आणि बंगळुरू यांच्यातील कनेक्टिव्हिटी मजबूत करणे हा आहे.",
+    "points": [
+     "प्रकल्पात महाराष्ट्रातील NH-48 च्या कागल-सातारा विभागाच्या (पॅकेज-I) ५६.२ किमी लांबीच्या सहापदरीकरणाचा समावेश आहे.",
+     "हे कंत्राट EPC पद्धतीने ९४४.८२ कोटी रुपये खर्चाने मे. अग्रवाल इन्फ्राबिल्ड प्रायव्हेट लिमिटेडला देण्यात आले आहे.",
+     "मे. रोडवेझ सोल्युशन इंडिया इन्फ्रा लि. सोबतचे मागील कंत्राट करारातील नियमांचे उल्लंघन केल्यामुळे रद्द करण्यात आले होते.",
+     "यामुळे कागल, कोल्हापूर, सांगली, कराड, सातारा या भागांमधील कनेक्टिव्हिटी वाढते आणि NH-166 शी जोडले जाते."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "कागल-सातara विभागाच्या उर्वरित सहापदरीकरणाचे काम पूर्ण करण्यासाठी कोणत्या कंपनीला कंत्राट देण्यात आले आहे?",
+      "options": [
+       "मे. अग्रवाल इन्फ्राबिल्ड प्रायव्हेट लिमिटेड",
+       "मे. रोडवेझ सोल्युशन इंडिया इन्फ्रा लि.",
+       "लार्सन अँड टुब्रो लिमिटेड",
+       "टाटा प्रोजेक्ट्स लिमिटेड"
+      ],
+      "explanation": "NH-48 वरील कागल-सातारा विभागाचे उर्वरित काम मे. अग्रवाल इन्फ्राबिल्ड प्रायव्हेट लिमिटेडला देण्यात आले आहे."
+     },
+     {
+      "question": "या कंत्राटांतर्गत समाविष्ट केलेल्या NH-48 च्या कागल-सातारा विभागाची (पॅकेज-I) एकूण लांबी किती आहे?",
+      "options": [
+       "४५.५ किमी",
+       "५६.२ किमी",
+       "६५.० किमी",
+       "७२.४ किमी"
+      ],
+      "explanation": "हे कंत्राट ५६.२ किमी लांबीच्या कागल-सातारा विभागाच्या सहापदरीकरणाच्या उर्वरित कामासाठी आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Highways Authority of India",
+    "short": "NHAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Road Transport and Highways",
+    "short": "MoRTH",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "c28e60fad30a",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352379",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Scientists Design Microscopic Traps to Extend Antibiotic Lifespan",
+    "one_liner": "Researchers designed cationic proamyloidogenic peptides that act as antibiotic adjuvants, sensitizing Gram-negative bacteria and extending existing antibiotic effectiveness.",
+    "summary": "A collaborative team led by Prof Anirban Bhunia of the Bose Institute along with international and national institutes has developed rationally designed cationic, 23-amino-acid proamyloidogenic peptides. These peptides do not kill bacteria directly but weaken their outer membrane by targeting lipopolysaccharides and self-assembling into amyloid-like structures. This allows existing antibiotics like tobramycin to enter at reduced doses, helping combat antimicrobial resistance.",
+    "points": [
+     "Developed by researchers from Bose Institute, SERI, NUS, IISc, and Saha Institute of Nuclear Physics.",
+     "Utilizes rationally designed, cationic, 23-amino-acid proamyloidogenic peptides as antibiotic adjuvants.",
+     "Peptides interact with lipopolysaccharides to disrupt the outer membrane of Gram-negative bacteria.",
+     "Combination with half-doses of antibiotics effectively reduced bacterial burden in experimental infection models."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Who led the collaborative research team from the Bose Institute that designed the proamyloidogenic peptides?",
+      "options": [
+       "Prof Anirban Bhunia",
+       "Prof R. Lakshminarayanan",
+       "Dr. Dares Ahamad",
+       "Dr. N. J. Muthukumar"
+      ],
+      "explanation": "The collaborative research team was led by Prof Anirban Bhunia of Bose Institute."
+     },
+     {
+      "question": "What is the main function of the newly designed proamyloidogenic peptides in combating bacteria?",
+      "options": [
+       "Directly killing bacteria through toxin release",
+       "Acting as antibiotic adjuvants to sensitize Gram-negative bacteria by targeting outer membrane components",
+       "Replacing antibiotics entirely with plant-based extracts",
+       "Preventing bacterial reproduction through genetic mutation"
+      ],
+      "explanation": "The peptides function as antibiotic adjuvants, targeting outer membrane components to allow existing antibiotics to work effectively at reduced doses."
+     }
+    ]
+   },
+   "bn": {
+    "title": "অ্যান্টিবায়োটিকের কার্যকারিতা বাড়াতে মাইক্রোস্কোপিক ট্র্যাপ বা অণু-ফাঁদ ডিজাইন করলেন বিজ্ঞানীরা",
+    "one_liner": "গবেষকরা ক্যাটায়ন প্র্যাময়লয়েডোজেনিক পেপটাইড ডিজাইন করেছেন যা অ্যান্টিবায়োটিক সহায়ক হিসেবে কাজ করে, গ্রাম-নেগেটিভ ব্যাকটেরিয়াকে সংবেদনশীল করে তোলে এবং বিদ্যমান অ্যান্টিবায়োটিকের কার্যকারিতা বৃদ্ধি করে।",
+    "summary": "বোস ইনস্টিটিউটের (Bose Institute) অধ্যাপক অনির্বাণ ভুনিয়ার নেতৃত্বে জাতীয় ও আন্তর্জাতিক ইনস্টিটিউটের একটি যৌথ দল যুক্তিযুক্তভাবে ডিজাইন করা ক্যাটায়নযুক্ত, ২৩-অ্যামিনো-অ্যাসিড বিশিষ্ট প্র্যাময়লয়েডোজেনিক পেপটাইড তৈরি করেছে। এই পেপটাইডগুলি সরাসরি ব্যাকটেরিয়া ধ্বংস করে না, বরং লাইপোপলিস্যাকারাইডকে লক্ষ্য করে এবং অ্যামাইলয়েড-সদৃশ গঠনে স্ব-সংগঠিত হয়ে তাদের বাইরের ঝিল্লিকে দুর্বল করে তোলে। এর ফলে টোব্রামাইসিনের মতো বিদ্যমান অ্যান্টিবায়োটিকগুলি কম মাত্রায় প্রবেশ করতে পারে, যা অ্যান্টিমাইক্রোবিয়াল রেজিস্ট্যান্স বা অ্যান্টিবায়োটিক প্রতিরোধ ক্ষমতা দমনে সাহায্য করে।",
+    "points": [
+     "বোস ইনস্টিটিউট (Bose Institute), এসইআরআই (SERI), এনইউএস (NUS), আইআইএসসি (IISc), এবং সাহা ইনস্টিটিউট অফ নিউক্লিয়ার ফিজিক্সের গবেষকদের দ্বারা বিকশিত।",
+     "অ্যান্টিবায়োটিক সহায়ক হিসাবে যুক্তিযুক্তভাবে ডিজাইন করা, ক্যাটায়নযুক্ত, ২৩-অ্যামিনো-অ্যাসিড বিশিষ্ট প্র্যাময়লয়েডোজেনিক পেপটাইড ব্যবহার করে।",
+     "পেপটাইডগুলি গ্রাম-নেগেটিভ ব্যাকটেরিয়ার বাইরের ঝিল্লিকে ব্যাহত করতে লাইপোপলিস্যাকারাইডের সাথে মিথস্ক্রিয়া করে।",
+     "অ্যান্টিবায়োটিকের অর্ধ-মাত্রার সাথে সংমিশ্রণ পরীক্ষামূলক সংক্রমণ মডেলে ব্যাকটেরিয়ার সংখ্যা কার্যকরভাবে হ্রাস করেছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "প্র্যাময়লয়েডোজেনিক পেপটাইড ডিজাইনকারী বোস ইনস্টিটিউটের যৌথ গবেষণা দলের নেতৃত্ব কে দিয়েছেন?",
+      "options": [
+       "অধ্যাপক অনির্বাণ ভুনিয়া",
+       "অধ্যাপক আর. লক্ষ্মীনারায়ণণ",
+       "ড. দারেস আহমেদ",
+       "ড. এন. জে. মুথুকুমার"
+      ],
+      "explanation": "যৌথ গবেষণা দলের নেতৃত্ব দিয়েছেন বোস ইনস্টিটিউটের অধ্যাপক অনির্বাণ ভুনিয়া।"
+     },
+     {
+      "question": "ব্যাকটেরিয়ার বিরুদ্ধে লড়াইয়ে নবনির্মিত প্র্যাময়লয়েডোজেনিক পেপটাইডের প্রধান কাজ কী?",
+      "options": [
+       "বিষাক্ত পদার্থ নির্গমনের মাধ্যমে সরাসরি ব্যাকটেরিয়া ধ্বংস করা",
+       "বাইরের ঝিল্লির উপাদানগুলিকে লক্ষ্য করে গ্রাম-নেগেটিভ ব্যাকটেরিয়াকে সংবেদনশীল করতে অ্যান্টিবায়োটিক সহায়ক হিসেবে কাজ করা",
+       "উদ্ভিদ-ভিত্তিক নির্যাস দিয়ে সম্পূর্ণভাবে অ্যান্টিবায়োটিক প্রতিস্থাপন করা",
+       "জেনেটিক মিউটেশনের মাধ্যমে ব্যাকটেরিয়ার বংশবৃদ্ধি রোধ করা"
+      ],
+      "explanation": "পেপটাইডগুলি অ্যান্টিবায়োটিক সহায়ક হিসাবে কাজ করে, বিদ্যমান অ্যান্টিবায়োটিকগুলিকে কম মাত্রায় কার্যকরভাবে কাজ করতে দেওয়ার জন্য বাইরের ঝিল্লির উপাদানগুলিকে লক্ষ্য করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "वैज्ञानिकों ने एंटीबायोटिक जीवनकाल बढ़ाने के लिए सूक्ष्म जाल तैयार किए",
+    "one_liner": "शोधकर्ताओं ने धनायनित प्रो-एमिलॉयडोजेनिक पेप्टाइड्स तैयार किए हैं जो एंटीबायोटिक सहायक के रूप में कार्य करते हैं, ग्राम-नेगेटिव बैक्टीरिया को संवेदनशील बनाते हैं और मौजूदा एंटीबायोटिक प्रभावशीलता को बढ़ाते हैं।",
+    "summary": "बोस इंस्टीट्यूट (Bose Institute) के प्रोफेसर अनिर्बान भुनिया के नेतृत्व में अंतरराष्ट्रीय और राष्ट्रीय संस्थानों की एक सहयोगी टीम ने तर्कसंगत रूप से डिज़ाइन किए गए धनायनित, 23-अमीनो-एसिड प्रो-एमिलॉयडोजेनिक पेप्टाइड्स विकसित किए हैं। ये पेप्टाइड्स सीधे बैक्टीरिया को नहीं मारते हैं, बल्कि लिपोपॉलीसेकेराइड को लक्षित करके और एमाइलॉयड जैसी संरचनाओं में स्वयं को इकट्ठा करके उनकी बाहरी झिल्ली को कमजोर करते हैं। यह टोब्रामाइसिन जैसे मौजूदा एंटीबायोटिक दवाओं को कम खुराक में प्रवेश करने की अनुमति देता है, जिससे एंटीमाइक्रोबियल प्रतिरोध से लड़ने में मदद मिलती है।",
+    "points": [
+     "बोस इंस्टीट्यूट, SERI, NUS, IISc और साहा इंस्टीट्यूट ऑफ न्यूक्लियर फिजिक्स के शोधकर्ताओं द्वारा विकसित।",
+     "एंटीबायोटिक सहायक के रूप में तर्कसंगत रूप से डिज़ाइन किए गए, धनायनित, 23-अमीनो-एसिड प्रो-एमिलॉयडोजेनिक पेप्टाइड्स का उपयोग करता है।",
+     "पेप्टाइड्स ग्राम-नेगेटिव बैक्टीरिया की बाहरी झिल्ली को बाधित करने के लिए लिपोपॉलीसेकेराइड के साथ बातचीत करते हैं।",
+     "एंटीबायोटिक दवाओं की आधी खुराक के साथ संयोजन ने प्रयोगात्मक संक्रमण मॉडल में बैक्टीरिया के बोझ को प्रभावी ढंग से कम किया।"
+    ],
+    "static_gk": "एंटीमाइक्रोबियल प्रतिरोध (AMR) को अक्सर 'साइलेंट पेंडेमिक' कहा जाता है।",
+    "mcqs": [
+     {
+      "question": "बोस इंस्टीट्यूट की उस सहयोगी शोध टीम का नेतृत्व किसने किया जिसने प्रो-एमिलॉयडोजेनिक पेप्टाइड्स को डिज़ाइन किया?",
+      "options": [
+       "प्रोफेसर अनिर्बान भुनिया",
+       "प्रोफेसर आर. लक्ष्मीनारायणन",
+       "डॉ. डेरेस अहमद",
+       "डॉ. एन. जे. मुथुकुमार"
+      ],
+      "explanation": "सहयोगी शोध टीम का नेतृत्व बोस इंस्टीट्यूट के प्रोफेसर अनिर्बान भुनिया ने किया था।"
+     },
+     {
+      "question": "बैक्टीरिया से लड़ने में नए डिज़ाइन किए गए प्रो-एमिलॉयडोजेनिक पेप्टाइड्स का मुख्य कार्य क्या है?",
+      "options": [
+       "विषाक्त पदार्थों को छोड़कर सीधे बैक्टीरिया को मारना",
+       "बाहरी झिल्ली के घटकों को लक्षित करके ग्राम-नेगेटिव बैक्टीरिया को संवेदनशील बनाने के लिए एंटीबायोटिक सहायक के रूप में कार्य करना",
+       "पौधों के अर्क के साथ एंटीबायोटिक दवाओं को पूरी तरह से बदलना",
+       "आनुवंशिक उत्परिवर्तन के माध्यम से बैक्टीरिया के प्रजनन को रोकना"
+      ],
+      "explanation": "पेप्टाइड्स एंटीबायोटिक सहायक के रूप में कार्य करते हैं, जो बाहरी झिल्ली के घटकों को लक्षित करते हैं ताकि मौजूदा एंटीबायोटिक दवाएं कम खुराक पर प्रभावी ढंग से काम कर सकें।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "शास्त्रज्ञांनी प्रतिजैविकांचे आयुष्य वाढवण्यासाठी सूक्ष्म जाळे डिझाईन केले",
+    "one_liner": "संशोधकांनी कॅटायनिक प्रोअमयलोडोजेनिक पेप्टाइड्स डिझाईन केले आहेत जे प्रतिजैविक ॲडजुव्हंट्स म्हणून काम करतात, ग्रॅम-निगेटिव्ह बॅक्टेरिया संवेदनशील बनवतात आणि विद्यमान प्रतिजैविकांची परिणामकारकक्षमता वाढवतात.",
+    "summary": "बोझ इन्स्टिट्यूटचे प्रा. अनिर्बन भुनिया यांच्या नेतृत्वाखालील सहयोगी पथकाने आंतरराष्ट्रीय आणि राष्ट्रीय संस्थांच्या सहकार्याने तर्कशुद्धपणे डिझाईन केलेले कॅटायनिक, २३-अमीनो-ॲसिड प्रोअमयलोडोजेनिक पेप्टाइड्स विकसित केले आहेत. हे पेप्टाइड्स बॅक्टेरियाला थेट मारत नाहीत परंतु लिपोपोलिसॅकराइड्सना लक्ष्य करून आणि ॲमयलोइडसारख्या रचनांमध्ये स्वतःला एकत्र करून त्यांच्या बाह्य पडद्याला कमकुवत करतात. यामुळे टोब्रामायसिन सारखी विद्यमान प्रतिजैविने कमी डोसमध्ये प्रवेश करू शकतात, ज्यामुळे अँटीमाइक्रोबियल प्रतिकाराशी लढण्यास मदत होते.",
+    "points": [
+     "बोझ इन्स्टिट्यूट, SERI, NUS, IISc आणि साहा इन्स्टिट्यूट ऑफ न्यूक्लिअर फिजिक्सच्या संशोधकांद्वारे विकसित.",
+     "प्रतिजैविक ॲडजुव्हंट्स म्हणून तर्कशुद्धपणे डिझाईन केलेले, कॅटायनिक, २३-अमीनो-ॲसिड प्रोअमयलोडोजेनिक पेप्टाइड्स वापरतात.",
+     "पेप्टाइड्स ग्रॅम-निगेटिव्ह बॅक्टेरियाच्या बाह्य पडद्यामध्ये अडथळा आणण्यासाठी लिपोपोलिसॅकराइड्सशी संवाद साधतात.",
+     "प्रायोगिक संसर्ग मॉडेल्समध्ये प्रतिजैविकांच्या अर्ध्या डोससह जोडल्यामुळे बॅक्टेरियाचा भार प्रभावीपणे कमी झाला."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "प्रोअमयलोडोजेनिक पेप्टाइड्स डिझाईन करणाऱ्या बोझ इन्स्टिट्यूटच्या संयुक्त संशोधन पथकाचे नेतृत्व कोणी केले?",
+      "options": [
+       "प्रा. अनिर्बन भुनिया",
+       "प्रा. आर. लक्ष्मीनारायणन",
+       "डॉ. दारेस अहमद",
+       "डॉ. एन. जे. मुथुकumar"
+      ],
+      "explanation": "संयुक्त संशोधन पथकाचे नेतृत्व बोझ इन्स्टिट्यूटचे प्रा. अनिर्बन भुनिया यांनी केले."
+     },
+     {
+      "question": "बॅक्टेरियाशी लढताना नव्याने डिझाईन केलेल्या प्रोअमयलोडोजेनिक पेप्टाइड्सचे मुख्य कार्य काय आहे?",
+      "options": [
+       "विषारी पदार्थ सोड0न बॅक्टेरियाला थेट मारणे",
+       "बाह्य पडद्याच्या घटकांना लक्ष्य करून ग्रॅम-निगेटिव्ह बॅक्टेरिया संवेदनशील करण्यासाठी प्रतिजैविक ॲडजुव्हंट्स म्हणून काम करणे",
+       "वनस्पती-आधारित अर्कसह प्रतिजैविकांना पूर्णपणे बदलणे",
+       "अनुवांशिक उत्परिवर्तनाद्वारे बॅक्टेरियाच्या पुनरुत्पादनास प्रतिबंध करणे"
+      ],
+      "explanation": "हे पेप्टाइड्स प्रतिजैविक ॲडजुव्हंट्स म्हणून कार्य करतात, विद्यमान प्रतिजैविकांना कमी डोसमध्ये प्रभावीपणे कार्य करण्यासाठी बाह्य पडद्याच्या घटकांना लक्ष्य करतात."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Bose Institute",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Department of Science and Technology",
+    "short": "DST",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Singapore Eye Research Institute",
+    "short": "SERI",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "National University of Singapore",
+    "short": "NUS",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "d56aa7ec2b74",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "sikkim",
+  "category": "environment",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "WBCS"
+  ],
+  "source_name": "PIB Gangtok",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352393",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "BSI Organises Workshop to Protect High-Altitude Wetlands of Sikkim",
+    "one_liner": "The Botanical Survey of India organised a specialized workshop at Tsomgo Lake on conserving high-altitude wetlands in Sikkim.",
+    "summary": "The Botanical Survey of India, Sikkim Himalayan Regional Centre, in partnership with Tsomgo Pokhri Sanrakshan Samiti, organised a workshop titled 'Conservation of High-Altitude Wetlands in Sikkim: Floristic Identification and Protection of Endemic and Threatened Taxa' at Tsomgo Lake, East Sikkim. Supported by the National Mission on Himalayan Studies, the workshop aimed to build local capacity for identifying rare plant species and promoting sustainable alpine conservation practices aligned with Mission LiFE.",
+    "points": [
+     "Organised by Botanical Survey of India (BSI), Sikkim Himalayan Regional Centre at Tsomgo Lake on 20th December 2026.",
+     "Conducted under the project 'Assessment of Floristic Diversity in the Alpine High Altitude Wetland Complexes of Sikkim'.",
+     "Supported under the National Mission on Himalayan Studies (NMHS) by MoEF&CC.",
+     "Focused on floristic identification, protection of endemic taxa, and principles of Mission LiFE."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Where was the specialized workshop on the conservation of high-altitude wetlands in Sikkim held?",
+      "options": [
+       "Gangtok",
+       "Tsomgo Lake",
+       "Kyongnosla",
+       "Pelling"
+      ],
+      "explanation": "The workshop was successfully organized at Tsomgo Lake, East Sikkim."
+     },
+     {
+      "question": "Which ministry supports the project under which the Sikkim wetland workshop was conducted?",
+      "options": [
+       "Ministry of Ayush",
+       "Ministry of Science and Technology",
+       "Ministry of Environment, Forest and Climate Change",
+       "Ministry of Jal Shakti"
+      ],
+      "explanation": "The project is supported under the National Mission on Himalayan Studies by the Ministry of Environment, Forest and Climate Change."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সিকিমের উচ্চ-উচ্চতার জলাভূমি রক্ষায় কর্মশালার আয়োজন করল বিএসআই (BSI)",
+    "one_liner": "বোটানিক্যাল সার্ভে অফ ইন্ডিয়া (BSI) সিকিমের উচ্চ-উচ্চতার জলাভূমি সংরক্ষণের ওপর সোমগো লেকে একটি বিশেষ কর্মশালার আয়োজন করেছে।",
+    "summary": "বোটানিক্যাল সার্ভে অফ ইন্ডিয়া (BSI), সিকিম হিমালয়ান রিজিওনাল সেন্টার, সোমগো পোখরি সংরক্ষণ সমিতির অংশীদারিত্বে পূর্ব সিকিমের সোমগো লেকে 'সিকিমের উচ্চ-উচ্চতার জলাভূমি সংরক্ষণ: স্থানিক এবং বিপন্ন ট্যাক্সার ফ্লোরিস্টিক সনাক্তকরণ এবং সুরক্ষা' শীর্ষক একটি কর্মশালার আয়োজন করেছে। ন্যাশনাল মিশন অন হিমালয়ান স্টাডিজ দ্বারা সমর্থিত, এই কর্মশালার লক্ষ্য ছিল মিশন লাইফ (Mission LiFE)-এর সাথে সামঞ্জস্য রেখে বিরল উদ্ভিদের প্রজাতি চিহ্নিত করার স্থানীয় সক্ষমতা তৈরি করা এবং টেকসই আলপাইন সংরক্ষণ অনুশীলনগুলিকে প্রচার করা।",
+    "points": [
+     "২০২৬ সালের ২০শে ডিসেম্বর সোমগো লেকে বোটানিক্যাল সার্ভে অফ ইন্ডিয়া (BSI), সিকিম হিমালয়ান রিজিওনাল সেন্টার কর্তৃক আয়োজিত।",
+     "'সিকিমের আলপাইন হাই অল্টিটিউড ওয়েটল্যান্ড কমপ্লেক্সে ফ্লোরিস্টিক বৈচিত্র্যের মূল্যায়ন' প্রকল্পের অধীনে পরিচালিত।",
+     "এমওএফসিসি (MoEF&CC) এর ন্যাশনাল মিশন অন হিমালয়ান স্টাডিজ (NMHS) এর অধীনে সমর্থিত।",
+     "উদ্ভিদগত সনাক্তকরণ, স্থানীয় ট্যাক্সার সুরক্ষা এবং মিশন লাইফ (Mission LiFE)-এর নীতিগুলির উপর ফোকাস করা হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "সিকিমের উচ্চ-উচ্চতার জলাভূমি সংরক্ষণের ওপর বিশেষ কর্মশালাটি কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "গ্যাংটক",
+       "সোমগো লেক",
+       "কিয়ংনোসলা",
+       "পেলিং"
+      ],
+      "explanation": "পূর্ব সিকিমের সোমগো লেকে সফলভাবে কর্মশালাটি আয়োজিত হয়েছিল।"
+     },
+     {
+      "question": "যে প্রকল্পের অধীনে সিকিম জলাভূমি কর্মশালাটি পরিচালিত হয়েছিল তা কোন মন্ত্রক সমর্থন করে?",
+      "options": [
+       "আয়ুষ মন্ত্রক",
+       "বিজ্ঞান ও প্রযুক্তি মন্ত্রক",
+       "পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রক",
+       "জল শক্তি মন্ত্রক"
+      ],
+      "explanation": "প্রকল্পটি পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রকের ন্যাশনাল মিশন অন হিমালয়ান স্টাডিজ দ্বারা সমর্থিত।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "BSI ने सिक्किम के उच्च-ऊंचाई वाले आर्द्रभूमि की सुरक्षा के लिए कार्यशाला आयोजित की",
+    "one_liner": "भारतीय वनस्पति सर्वेक्षण (BSI) ने सिक्किम में उच्च-ऊंचाई वाले आर्द्रभूमि के संरक्षण पर त्सोमगो झील में एक विशेष कार्यशाला आयोजित की।",
+    "summary": "भारतीय वनस्पति सर्वेक्षण, सिक्किम हिमालयन रीजनल सेंटर ने त्सोमगो पोखरी संरक्षण समिति के साथ साझेदारी में, त्सोमगो झील, पूर्वी सिक्किम में 'सिक्किम में उच्च-ऊंचाई वाले आर्द्रभूमि का संरक्षण: स्थानिक और खतरे वाली प्रजातियों की पहचान और सुरक्षा' विषय पर एक कार्यशाला आयोजित की। हिमालयन अध्ययन पर राष्ट्रीय मिशन (NMHS) द्वारा समर्थित, इस कार्यशाला का उद्देश्य दुर्लभ पौधों की प्रजातियों की पहचान करने के लिए स्थानीय क्षमता का निर्माण करना और मिशन LiFE के अनुरूप स्थायी अल्पाइन संरक्षण प्रथाओं को बढ़ावा देना था।",
+    "points": [
+     "20 दिसंबर 2026 को त्सोमगो झील में भारतीय वनस्पति सर्वेक्षण (BSI), सिक्किम हिमालयन रीजनल सेंटर द्वारा आयोजित।",
+     "'सिक्किम के अल्पाइन उच्च-ऊंचाई वाले आर्द्रभूमि परिसरों में वनस्पति विविधता का आकलन' परियोजना के तहत आयोजित।",
+     "MoEF&CC द्वारा हिमालयन अध्ययन पर राष्ट्रीय मिशन (NMHS) के तहत समर्थित।",
+     "वनस्पति पहचान, स्थानिक प्रजातियों की सुरक्षा और मिशन LiFE के सिद्धांतों पर केंद्रित।"
+    ],
+    "static_gk": "सिक्किम में स्थित त्सोमगो झील को चांगु झील के नाम से भी जाना जाता है।",
+    "mcqs": [
+     {
+      "question": "सिक्किम में उच्च-ऊंचाई वाले आर्द्रभूमि के संरक्षण पर विशेष कार्यशाला कहाँ आयोजित की गई थी?",
+      "options": [
+       "गंगटोक",
+       "त्सोमगो झील",
+       "क्योंगनोस्ला",
+       "पेलिंग"
+      ],
+      "explanation": "कार्यशाला का आयोजन सफलतापूर्वक पूर्वी सिक्किम की त्सोमगो झील में किया गया था।"
+     },
+     {
+      "question": "सिक्किम आर्द्रभूमि कार्यशाला जिस परियोजना के तहत आयोजित की गई थी, उसे किस मंत्रालय का समर्थन प्राप्त है?",
+      "options": [
+       "आयुष मंत्रालय",
+       "विज्ञान और प्रौद्योगिकी मंत्रालय",
+       "पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय",
+       "जल शक्ति मंत्रालय"
+      ],
+      "explanation": "यह परियोजना पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय द्वारा हिमालयन अध्ययन पर राष्ट्रीय मिशन के तहत समर्थित है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "सिक्कीमच्या उच्च-तुंगता पाणथळ जागांच्या रक्षणासाठी BSI तर्फे कार्यशाळेचे आयोजन",
+    "one_liner": "बोटॅनिकल सर्व्हे ऑफ इंडियाने सिक्कीममधील उच्च-तुंगता पाणथळ जागांच्या संवर्धनावर त्सोमगो तलावावर एका विशेष कार्यशाळेचे आयोजन केले.",
+    "summary": "बोटॅनिकल सर्व्हे ऑफ इंडियाच्या सिक्कीम हिमालयन रिझिओनल सेंटरने, त्सोमगो पोख्री संरक्षण समितीच्या भागीदारीत, पूर्व सिक्कीममधील त्सोमगो तलावावर 'सिक्कीममधील उच्च-तुंगता पाणथळ जागांचे संरक्षण: स्थानिक आणि संकटग्रस्त वर्गीकांची फ्लोरिस्टिक ओळख आणि संरक्षण' या विषयावर कार्यशाळेचे आयोजन केले. नॅशनल मिशन ऑन हिमालयन स्टडीजद्वारे समर्थित, या कार्यशाळेचा उद्देश दुर्मिळ वनस्पती प्रजाती ओळखण्यासाठी स्थानिक क्षमता निर्माण करणे आणि मिशन LiFE शी सुसंगत शाश्वत अल्पाइन संवर्धन पद्धतींना प्रोत्साहन देणे हा होता.",
+    "points": [
+     "बोटॅनिकल सर्व्हे ऑफ इंडिया (BSI), सिक्कीम हिमालयन रिझिओनल सेंटर द्वारे २० डिसेंबर २०२६ रोजी त्सोमगो तलावावर आयोजित.",
+     "'सिक्कीमच्या अल्पाइन उच्च-तुंगता पाणथळ परिसंस्थेतील फ्लोरिस्टिक विविधतेचे मूल्यांकन' या प्रकल्पांतर्गत आयोजित.",
+     "MoEF&CC द्वारे नॅशनल मिशन ऑन हिमालयन स्टडीज (NMHS) अंतर्गत समर्थित.",
+     "फ्लोरिस्टिक ओळख, स्थानिक वर्गीकांचे संरक्षण आणि मिशन LiFE ची तत्त्वे यावर लक्ष केंद्रित केले."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "सिक्कीममधील उच्च-तुंगता पाणथळ जागांच्या संवर्धनावरील विशेष कार्यशाळा कुठे आयोजित करण्यात आली होती?",
+      "options": [
+       "गंगटोक",
+       "त्सोमगो तलाव",
+       "क्योंगनोंस्ला",
+       "पेलिंग"
+      ],
+      "explanation": "पूर्व सिक्कीममधील त्सोमगो तलावावर ही कार्यशाळा यशस्वीपणे आयोजित करण्यात आली होती."
+     },
+     {
+      "question": "सिक्कीम पाणथळ जागा कार्यशाळा ज्या प्रकल्पांतर्गत आयोजित करण्यात आली होती त्याला कोणते मंत्रालय समर्थन देते?",
+      "options": [
+       "आयुष मंत्रालय",
+       "विज्ञान आणि तंत्रज्ञान मंत्रालय",
+       "पर्यावरण, वने आणि हवामान बदल मंत्रालय",
+       "जलशक्ती मंत्रालय"
+      ],
+      "explanation": "हा प्रकल्प पर्यावरण, वने आणि हवामान बदल मंत्रालयांतर्गत नॅशनल मिशन ऑन हिमालयन स्टडीजद्वारे समर्थित आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Botanical Survey of India",
+    "short": "BSI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Environment, Forest and Climate Change",
+    "short": "MoEFCC",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Sikkim",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Sikkim: Gangtok",
+    "bn": "সিকিম-এর রাজধানী: গ্যাংটক",
+    "hi": "सिक्किम की राजधानी: गंगटोक",
+    "mr": "सिक्किम ची राजधानी: गंगटोक"
+   }
+  ]
+ },
+ {
+  "id": "7b08b01f33ca",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "tamil_nadu",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352495",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "10th Siddha Day Celebrated in Chennai with Theme Siddha for One Health",
+    "one_liner": "The 10th Siddha Day was celebrated in Chennai focusing on the theme 'Siddha for One Health' with book releases and MoUs.",
+    "summary": "The 10th Siddha Day was celebrated at Kalaivanar Arangam in Chennai with the theme 'Siddha for One Health'. Graced by Tamil Nadu Governor Shri Rajendra Vishwanath Arlekar, the event emphasized scientific research, clinical validation, and quality assurance in Siddha medicine. The Central Council for Research in Siddha reported major milestones including completed clinical projects and research publications. Ten books were released and three MoUs were exchanged to advance institutional collaboration.",
+    "points": [
+     "Celebrated 10th Siddha Day in Chennai under the theme 'Siddha for One Health'.",
+     "Attended by Tamil Nadu Governor Shri Rajendra Vishwanath Arlekar and Ministry of Ayush Secretary Vaidya Rajesh Kotecha.",
+     "CCRS highlighted milestones including 11 completed projects, 13 ongoing trials, and 998 research articles.",
+     "Three MoUs were exchanged including agreements between CCRS and IIT Madras."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What was the theme of the 10th Siddha Day celebrations held in Chennai?",
+      "options": [
+       "Siddha for Prevention",
+       "Siddha for One Health",
+       "Traditional Medicine for All",
+       "Siddha Heritage to Global Recognition"
+      ],
+      "explanation": "The 10th Siddha Day was celebrated with the theme 'Siddha for One Health'."
+     },
+     {
+      "question": "With which premier technical institute did the Central Council for Research in Siddha (CCRS) exchange an MoU during the event?",
+      "options": [
+       "IIT Delhi",
+       "IIT Bombay",
+       "IIT Madras",
+       "IIT Kharagpur"
+      ],
+      "explanation": "An MoU was signed and exchanged between CCRS and the Indian Institute of Technology Madras (IIT Madras)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "'সিদ্ধা ফর ওয়ান হেলথ' থিমের সাথে চেন্নাইতে ১০ম সিদ্ধা দিবস পালিত হল",
+    "one_liner": "'সিদ্ধা ফর ওয়ান হেলথ' থিমের ওপর ফোকাস করে বই প্রকাশ এবং সমঝোতা স্মারক স্বাক্ষরের মাধ্যমে চেন্নাইতে ১০ম সিদ্ধা দিবস উদযাপিত হয়েছে।",
+    "summary": "চেন্নাইয়ের কালাইভানর আরঙ্গমে 'সিদ্ধা ফর ওয়ান হেলথ' থিম নিয়ে ১০ম সিদ্ধা দিবস উদযাপিত হয়েছে। তামিলনাড়ুর রাজ্যপাল শ্রী রাজেন্দ্র বিশ্বনাথ আরলেকর এই অনুষ্ঠানে উপস্থিত থেকে সিদ্ধা ওষুধের ক্ষেত্রে বৈজ্ঞানিক গবেষণা, ক্লিনিক্যাল বৈধতা এবং গুণমান নিশ্চিতকরণের ওপর জোর দেন। সেন্ট্রাল কাউন্সিল ফর রিসার্চ ইন সিদ্ধা সম্পন্ন ক্লিনিক্যাল প্রকল্প এবং গবেষণা প্রকাশনা সহ প্রধান মাইলফলকগুলির কথা জানিয়েছে। প্রাতিষ্ঠানিক সহযোগিতা এগিয়ে নিতে দশটি বই প্রকাশ করা হয়েছে এবং তিনটি সমঝোতা স্মারক বা এমওইউ (MoU) বিনিময় করা হয়েছে।",
+    "points": [
+     "'সিদ্ধা ফর ওয়ান হেলথ' থিমের অধীনে চেন্নাইতে ১০ম সিদ্ধা দিবস পালিত হয়েছে।",
+     "তামিলনাড়ুর রাজ্যপাল শ্রী রাজেন্দ্র বিশ্বনাথ আরলেকর এবং আয়ুষ মন্ত্রকের সচিব বৈদ্য রাজেশ কোটেচা উপস্থিত ছিলেন।",
+     "সিসিসিআরএস (CCRS) ১১টি সম্পূর্ণ প্রকল্প, ১৩টি চলমান পরীক্ষা এবং ৯৯৮টি গবেষণা নিবন্ধ সহ মাইলফলকগুলি তুলে ধরেছে।",
+     "সিসিসিআরএস (CCRS) এবং আইআইটি মাদ্রাজ (IIT Madras)-এর মধ্যে চুক্তি সহ তিনটি সমঝোতা স্মারক বিনিময় করা হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "চেন্নাইতে অনুষ্ঠিত ১০ম সিদ্ধা দিবস উদযাপনের থিম কী ছিল?",
+      "options": [
+       "সিদ্ধা ফর প্রিভেনশন",
+       "সিদ্ধা ফর ওয়ান হেলথ",
+       "ট্রেডিশনাল মেডিসিন ফর অল",
+       "সিদ্ধা হেরিটেজ টু গ্লোবাল রেকগনিশন"
+      ],
+      "explanation": "'সিদ্ধা ফর ওয়ান হেলথ' থিম নিয়ে ১০ম সিদ্ধা দিবস উদযাপিত হয়েছে।"
+     },
+     {
+      "question": "অনুষ্ঠানের সময় সেন্ট্রাল কাউন্সিল ফর রিসার্চ ইন সিদ্ধা (CCRS) কোন শীর্ষস্থানীয় প্রযুক্তিগত প্রতিষ্ঠানের সাথে একটি সমঝোতা স্মারক (MoU) বিনিময় করেছে?",
+      "options": [
+       "আইআইটি দিল্লি",
+       "আইআইটি বোম্বে",
+       "আইআইটি মাদ্রাজ",
+       "আইআইটি খড়্গপুর"
+      ],
+      "explanation": "সিসিসিআরএস (CCRS) এবং ইন্ডিয়ান ইনস্টিটিউট অফ টেকনোলজি মাদ্রাজ (IIT Madras)-এর মধ্যে একটি সমঝোতা স্মারক স্বাক্ষরিত ও বিনিময় করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "चेन्नई में 'सिद्धा फॉर वन हेल्थ' विषय के साथ 10वां सिद्धा दिवस मनाया गया",
+    "one_liner": "चेन्नई में 10वां सिद्धा दिवस 'सिद्धा फॉर वन हेल्थ' विषय पर मनाया गया, जिसमें पुस्तकों का विमोचन और MoUs का आदान-प्रदान हुआ।",
+    "summary": "चेन्नई के कलाईवनार अरंगम में 'सिद्धा फॉर वन हेल्थ' विषय के साथ 10वां सिद्धा दिवस मनाया गया। तमिलनाडु के राज्यपाल श्री राजेंद्र विश्वनाथ अर्लेकर की उपस्थिति में आयोजित इस कार्यक्रम में सिद्धा चिकित्सा में वैज्ञानिक अनुसंधान, नैदानिक सत्यापन और गुणवत्ता आश्वासन पर जोर दिया गया। सेंट्रल काउंसिल फॉर रिसर्च इन सिद्धा (CCRS) ने पूर्ण नैदानिक परियोजनाओं और शोध प्रकाशनों सहित प्रमुख उपलब्धियों की जानकारी दी। संस्थागत सहयोग को आगे बढ़ाने के लिए दस पुस्तकों का विमोचन किया गया और तीन MoUs का आदान-प्रदान किया गया।",
+    "points": [
+     "'सिद्धा फॉर वन हेल्थ' विषय के तहत चेन्नई में 10वां सिद्धा दिवस मनाया गया।",
+     "तमिलनाडु के राज्यपाल श्री राजेंद्र विश्वनाथ अर्लेकर और आयुष मंत्रालय के सचिव वैद्य राजेश कोटेचा द्वारा भाग लिया गया।",
+     "CCRS ने 11 पूर्ण परियोजनाओं, 13 चल रहे परीक्षणों और 998 शोध लेखों सहित उपलब्धियों पर प्रकाश डाला।",
+     "CCRS और IIT मद्रास के बीच समझौतों सहित तीन MoUs का आदान-प्रदान किया गया।"
+    ],
+    "static_gk": "सेंट्रल काउंसिल फॉर रिसर्च इन सिद्धा (CCRS) आयुष मंत्रालय के तहत एक स्वायत्त निकाय है।",
+    "mcqs": [
+     {
+      "question": "चेन्नई में आयोजित 10वें सिद्धा दिवस समारोह का विषय क्या था?",
+      "options": [
+       "सिद्धा फॉर प्रिवेंशन",
+       "सिद्धा फॉर वन हेल्थ",
+       "ट्रेडिशनल मेडिसिन फॉर ऑल",
+       "सिद्धा हेरिटेज टू ग्लोबल रिकग्निशन"
+      ],
+      "explanation": "10वां सिद्धा दिवस 'सिद्धा फॉर वन हेल्थ' विषय के साथ मनाया गया।"
+     },
+     {
+      "question": "कार्यक्रम के दौरान सेंट्रल काउंसिल फॉर रिसर्च इन सिद्धा (CCRS) ने किस प्रमुख तकनीकी संस्थान के साथ MoU का आदान-प्रदान किया?",
+      "options": [
+       "IIT दिल्ली",
+       "IIT बॉम्बे",
+       "IIT मद्रास",
+       "IIT खड़गपुर"
+      ],
+      "explanation": "CCRS और भारतीय प्रौद्योगिकी संस्थान मद्रास (IIT मद्रास) के बीच एक MoU पर हस्ताक्षर और आदान-प्रदान किया गया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "चेन्नई येथे 'सिद्ध फॉर वन हेल्थ' या थीमसह १० वा सिद्ध दिन साजरा",
+    "one_liner": "चेन्नई येथे 'सिद्ध फॉर वन हेल्थ' या थीमवर लक्ष केंद्रित करून पुस्तकाचे विमोचन आणि सामंजस्य करारांसह १० वा सिद्ध दिन साजरा करण्यात आला.",
+    "summary": "चेन्नई येथील कलैvanar अरंगम येथे 'सिद्ध फॉर वन हेल्थ' या थीमसह १० वा सिद्ध दिन साजरा करण्यात आला. तामिळनाडूचे राज्यपाल श्री राजेंद्र विश्वनाथ आर्लेकर यांच्या उपस्थितीत पार पडलेल्या या कार्यक्रमात सिद्ध औषधशास्त्रातील वैज्ञानिक संशोधन, क्लिनिकल प्रमाणीकरण आणि गुणवत्ता अश्वासनावर भर देण्यात आला. केंद्रीय सिद्ध संशोधन परिषदेने पूर्ण केलेले क्लिनिकल प्रकल्प आणि संशोधन प्रकाशनांसह प्रमुख मैलाचे दगड जाहीर केले. संस्थात्मक सहयोग पुढे नेण्यासाठी दहा पुस्तके प्रकाशित करण्यात आली आणि तीन सामंजस्य करार आदानप्रदान करण्यात आले.",
+    "points": [
+     "'सिद्ध फॉर वन हेल्थ' या थीम अंतर्गत चेन्नई येथे १० वा सिद्ध दिन साजरा केला.",
+     "तामिळनाडूचे राज्यपाल श्री राजेंद्र विश्वनाथ आर्लेकर आणि आयुष मंत्रालयाचे सचिव वैद्य राजेश कोटेचा उपस्थित होते.",
+     "CCRS ने ११ पूर्ण झालेले प्रकल्प, १३ चालू असलेल्या चाचण्या आणि ९९८ संशोधन लेखांसह मैलाचे दगड अधोरेखित केले.",
+     "CCRS आणि IIT मद्रास यांच्यातील करारांसह तीन सामंजस्य करार आदानप्रदान करण्यात आले."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "चेन्नई येथे आयोजित १० व्या सिद्ध दिन सोहळ्याची थीम काय होती?",
+      "options": [
+       "सिद्ध फॉर प्रिव्हेंशन",
+       "सिद्ध फॉर वन हेल्थ",
+       "पारंपरिक औषध सर्वसामान्यांसाठी",
+       "सिद्ध हेरिटेज ते ग्लोबल रिकग्निशन"
+      ],
+      "explanation": "१० वा सिद्ध दिन 'सिद्ध फॉर वन हेल्थ' या थीमसह साजरा करण्यात आला."
+     },
+     {
+      "question": "केंद्रीय सिद्ध संशोधन परिषदेने (CCRS) कार्यक्रमादरम्यान कोणत्या अग्रगण्य तांत्रिक संस्थेशी सामंजस्य करार (MoU) आदानप्रदान केला?",
+      "options": [
+       "आयआयटी दिल्ली",
+       "आयआयटी बॉंबे",
+       "आयआयटी मद्रास",
+       "आयआयटी खरगपूर"
+      ],
+      "explanation": "CCRS आणि भारतीय तंत्रज्ञान संस्था मद्रास (IIT Madras) यांच्यात सामंजस्य करार स्वाक्षरी करून आदानप्रदान करण्यात आला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Ayush",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Central Council for Research in Siddha",
+    "short": "CCRS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Institute of Technology Madras",
+    "short": "IIT Madras",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Tamil Nadu",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Tamil Nadu: Chennai",
+    "bn": "তামিলনাড়ু-এর রাজধানী: চেন্নাই",
+    "hi": "तमिल नाडु की राजधानी: चेन्नई",
+    "mr": "तमिळनाडू ची राजधानी: चेन्नई"
+   }
+  ]
+ },
+ {
+  "id": "9d8e4d552975",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352445",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Index of Core Industries Growth Reaches 4.5% in November 2026",
+    "one_liner": "India's Index of Core Industries grew by 4.5 percent year-on-year in November 2026, with electricity recording the highest sectoral growth.",
+    "summary": "The Index of Core Industries (ICI) grew by 4.5 percent in November 2026 on a year-on-year basis, with the base year remaining 2022-23. Electricity, Iron Ore, Coal, Refinery Products, and Steel recorded positive growth rates of 12.1 percent, 5.3 percent, 5.1 percent, 5.0 percent, and 4.6 percent respectively. Conversely, Natural Gas, Crude Oil, Fertilizers, and Cement witnessed negative growth. The cumulative growth rate during April-November 2026 stood at 5.9 percent.",
+    "points": [
+     "Index of Core Industries grew by 4.5 percent year-on-year in November 2026.",
+     "Base year for the Index of Core Industries is 2022-23.",
+     "Electricity recorded the highest sectoral growth rate at 12.1 percent.",
+     "Cumulative growth rate from April to November 2026 was 5.9 percent."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What was the growth rate of the Index of Core Industries (ICI) in November 2026?",
+      "options": [
+       "3.5 percent",
+       "4.5 percent",
+       "5.9 percent",
+       "11.6 percent"
+      ],
+      "explanation": "The Index of Core Industries grew by 4.5 percent year-on-year in November 2026."
+     },
+     {
+      "question": "Which sector recorded the highest growth rate among core industries in November 2026?",
+      "options": [
+       "Coal",
+       "Steel",
+       "Electricity",
+       "Iron Ore"
+      ],
+      "explanation": "Electricity observed the highest year-on-year growth rate of 12.1 percent in November 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "2026 সালের নভেম্বরে কোর ইন্ডাস্ট্রিজ সূচকের বৃদ্ধি 4.5%-এ পৌঁছেছে",
+    "one_liner": "2026 সালের নভেম্বরে ভারতের কোর ইন্ডাস্ট্রিজ সূচক বার্ষিক ভিত্তিতে 4.5 শতাংশ বৃদ্ধি পেয়েছে, যেখানে বিদ্যুৎ খাতে সর্বোচ্চ প্রবৃদ্ধি রেকর্ড করা হয়েছে।",
+    "summary": "2026 সালের নভেম্বরে বার্ষিক ভিত্তিতে কোর ইন্ডাস্ট্রিজ সূচক (ICI) 4.5 শতাংশ বৃদ্ধি পেয়েছে, যার ভিত্তি বছর 2022-23 রয়েছে। বিদ্যুৎ, আকরিক লোহা, কয়লা, শোধনাগার পণ্য এবং ইস্পাত যথাক্রমে 12.1 শতাংশ, 5.3 শতাংশ, 5.1 শতাংশ, 5.0 শতাংশ এবং 4.6 শতাংশ ইতিবাচক বৃদ্ধির হার রেকর্ড করেছে। অন্যদিকে, প্রাকৃতিক গ্যাস, অপরিশোধিত তেল, সার এবং সিমেন্টে নেতিবাচক প্রবৃদ্ধি দেখা গেছে। 2026 সালের এপ্রিল-নভেম্বর মেয়াদে সামগ্রিক বৃদ্ধির হার দাঁড়িয়েছে 5.9 শতাংশ।",
+    "points": [
+     "2026 সালের নভেম্বরে কোর ইন্ডাস্ট্রিজ সূচক বার্ষিক ভিত্তিতে 4.5 শতাংশ বৃদ্ধি পেয়েছে।",
+     "কোর ইন্ডাস্ট্রিজ সূচকের ভিত্তি বছর হলো 2022-23।",
+     "বিদ্যুৎ খাত সর্বোচ্চ 12.1 শতাংশ বৃদ্ধির হার রেকর্ড করেছে।",
+     "2026 সালের এপ্রিল থেকে নভেম্বর পর্যন্ত সামগ্রিক বৃদ্ধির হার ছিল 5.9 শতাংশ।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "2026 সালের নভেম্বরে কোর ইন্ডাস্ট্রিজ সূচক (ICI)-এর বৃদ্ধির হার কত ছিল?",
+      "options": [
+       "3.5 শতাংশ",
+       "4.5 শতাংশ",
+       "5.9 শতাংশ",
+       "11.6 শতাংশ"
+      ],
+      "explanation": "2026 সালের নভেম্বরে কোর ইন্ডাস্ট্রিজ সূচক বার্ষিক ভিত্তিতে 4.5 শতাংশ বৃদ্ধি পেয়েছে।"
+     },
+     {
+      "question": "2026 সালের নভেম্বরে প্রধান শিল্পগুলির মধ্যে কোন খাতে সর্বোচ্চ বৃদ্ধির হার রেকর্ড করা হয়েছে?",
+      "options": [
+       "কয়লা",
+       "ইস্পাত",
+       "বিদ্যুৎ",
+       "আকরিক লোহা"
+      ],
+      "explanation": "2026 সালের নভেম্বরে বিদ্যুৎ খাতে সর্বোচ্চ 12.1 শতাংশ বার্ষিক বৃদ্ধির হার দেখা গেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "नवंबर 2026 में कोर उद्योगों के सूचकांक की वृद्धि दर 4.5 प्रतिशत पर पहुँची",
+    "one_liner": "भारत के कोर उद्योगों का सूचकांक नवंबर 2026 में साल-दर-साल आधार पर 4.5 प्रतिशत बढ़ा, जिसमें बिजली ने सबसे अधिक क्षेत्रीय वृद्धि दर्ज की।",
+    "summary": "कोर उद्योगों का सूचकांक (ICI) नवंबर 2026 में साल-दर-साल आधार पर 4.5 प्रतिशत बढ़ा, जिसका आधार वर्ष 2022-23 बना हुआ है। बिजली, लौह अयस्क, कोयला, रिफाइनरी उत्पाद और इस्पात ने क्रमशः 12.1 प्रतिशत, 5.3 प्रतिशत, 5.1 प्रतिशत, 5.0 प्रतिशत और 4.6 प्रतिशत की सकारात्मक वृद्धि दर दर्ज की। इसके विपरीत, प्राकृतिक गैस, कच्चा तेल, उर्वरक और सीमेंट में नकारात्मक वृद्धि देखी गई। अप्रैल-नवंबर 2026 के दौरान संचयी वृद्धि दर 5.9 प्रतिशत रही।",
+    "points": [
+     "नवंबर 2026 में कोर उद्योगों का सूचकांक साल-दर-साल 4.5 प्रतिशत बढ़ा।",
+     "कोर उद्योगों के सूचकांक का आधार वर्ष 2022-23 है।",
+     "बिजली ने 12.1 प्रतिशत की दर से सबसे अधिक क्षेत्रीय वृद्धि दर्ज की।",
+     "अप्रैल से नवंबर 2026 तक संचयी वृद्धि दर 5.9 प्रतिशत थी।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नवंबर 2026 में कोर उद्योगों के सूचकांक (ICI) की वृद्धि दर क्या थी?",
+      "options": [
+       "3.5 प्रतिशत",
+       "4.5 प्रतिशत",
+       "5.9 प्रतिशत",
+       "11.6 प्रतिशत"
+      ],
+      "explanation": "नवंबर 2026 में कोर उद्योगों का सूचकांक साल-दर-साल 4.5 प्रतिशत बढ़ा।"
+     },
+     {
+      "question": "नवंबर 2026 में कोर उद्योगों में किस क्षेत्र ने सबसे अधिक वृद्धि दर दर्ज की?",
+      "options": [
+       "कोयला",
+       "इस्पात",
+       "बिजली",
+       "लौह अयस्क"
+      ],
+      "explanation": "नवंबर 2026 में बिजली क्षेत्र ने 12.1 प्रतिशत की सबसे अधिक साल-दर-साल वृद्धि दर दर्ज की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नोव्हेंबर 2026 मध्ये कोअर इंडस्ट्रीज इंडेक्सची वाढ 4.5 टक्क्यांवर",
+    "one_liner": "भारताच्या कोअर इंडस्ट्रीज इंडेक्समध्ये नोव्हेंबर 2026 मध्ये वार्षिक आधारावर 4.5 टक्क्यांची वाढ झाली असून, वीज क्षेत्राने सर्वाधिक वाढ नोंदवली आहे.",
+    "summary": "कोअर इंडस्ट्रीज इंडेक्स (ICI) मध्ये नोव्हेंबर 2026 मध्ये वार्षिक आधारावर 4.5 टक्क्यांची वाढ झाली असून, याचे आधारभूत वर्ष 2022-23 आहे. वीज, लोहखनिज, कोळसा, रिफायनरी उत्पादने आणि पोलाद यांनी अनुक्रमे 12.1 टक्के, 5.3 टक्के, 5.1 टक्के, 5.0 टक्के आणि 4.6 टक्के सकारात्मक वाढ नोंदवली. याउलट, नैसर्गिक वायू, कच्चे तेल, खते आणि सिमेंटमध्ये नकारात्मक वाढ दिसून आली. एप्रिल ते नोव्हेंबर 2026 या कालावधीतील एकत्रित वाढीचा दर 5.9 टक्के होता.",
+    "points": [
+     "नोव्हेंबर 2026 मध्ये कोअर इंडस्ट्रीज इंडेक्समध्ये वार्षिक आधारावर 4.5 टक्क्यांची वाढ झाली.",
+     "कोअर इंडस्ट्रीज इंडेक्ससाठी आधारभूत वर्ष 2022-23 आहे.",
+     "वीज क्षेत्राने 12.1 टक्क्यांसह सर्वाधिक क्षेत्रीय वाढ नोंदवली.",
+     "एप्रिल ते नोव्हेंबर 2026 या कालावधीतील एकत्रित वाढीचा दर 5.9 टक्के होता."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नोव्हेंबर 2026 मध्ये कोअर इंडस्ट्रीज इंडेक्सचा (ICI) वाढीचा दर किती होता?",
+      "options": [
+       "3.5 टक्के",
+       "4.5 टक्के",
+       "5.9 टक्के",
+       "11.6 टक्के"
+      ],
+      "explanation": "नोव्हेंबर 2026 मध्ये कोअर इंडस्ट्रीज इंडेक्समध्ये वार्षिक आधारावर 4.5 टक्क्यांची वाढ झाली."
+     },
+     {
+      "question": "नोव्हेंबर 2026 मध्ये कोअर इंडस्ट्रीजमध्ये कोणत्या क्षेत्राची वाढ सर्वाधिक होती?",
+      "options": [
+       "कोळसा",
+       "पोलाद",
+       "वीज",
+       "लोहखनिज"
+      ],
+      "explanation": "नोव्हेंबर 2026 मध्ये वीज क्षेत्राने 12.1 टक्क्यांची सर्वाधिक वार्षिक वाढ नोंदवली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Commerce and Industry",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "2c5253a5b114",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "goa",
+  "category": "culture",
+  "tags": [
+   "State PSC",
+   "Police Bharti",
+   "SSC"
+  ],
+  "source_name": "PIB Mumbai",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352488",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Goa Marine Diversity Festival Releases Special Cover on Indian Ocean Humpback Dolphin",
+    "one_liner": "The Department of Posts released a Special Cover featuring the Indian Ocean Humpback Dolphin at the Goa Marine Diversity Festival 2026.",
+    "summary": "During the first Goa Marine Diversity Festival 2026 held at Dona Paula, the Department of Posts and the Goa Forest Department jointly released a Special Cover with Special Cancellation featuring the Indian Ocean Humpback Dolphin. The release commemorates the declaration of the dolphin as the State Marine Animal of Goa to promote marine conservation and philately.",
+    "points": [
+     "Special Cover featuring the Indian Ocean Humpback Dolphin released in Goa.",
+     "Released during the first Goa Marine Diversity Festival 2026 at Dona Paula, Panaji.",
+     "Commemorates the declaration of the dolphin as Goa's State Marine Animal.",
+     "Initiative by the Department of Posts in collaboration with the Goa Forest Department."
+    ],
+    "static_gk": "Goa's state marine animal is the Indian Ocean Humpback Dolphin.",
+    "mcqs": [
+     {
+      "question": "Which animal was featured on the Special Cover released at the Goa Marine Diversity Festival 2026?",
+      "options": [
+       "Olive Ridley Turtle",
+       "Indian Ocean Humpback Dolphin",
+       "Blue Whale",
+       "Ganges River Dolphin"
+      ],
+      "explanation": "The Special Cover featured the Indian Ocean Humpback Dolphin commemorating its status as Goa's State Marine Animal."
+     },
+     {
+      "question": "Where was the first Goa Marine Diversity Festival 2026 held?",
+      "options": [
+       "Margao",
+       "Panaji",
+       "Dona Paula",
+       "Canacona"
+      ],
+      "explanation": "The festival was held at the NIO Auditorium in Dona Paula, Goa."
+     }
+    ]
+   },
+   "bn": {
+    "title": "গোয়া সামুদ্রিক জীববৈচিত্র্য উৎসবে ভারত মহাসাগরীয় কুঁজো ডলফিনের ওপর বিশেষ কভার প্রকাশ",
+    "one_liner": "ডাক বিভাগ গোয়া সামুদ্রিক জীববৈচিত্র্য উৎসব 2026-এ ভারত মহাসাগরীয় কুঁজো ডলফিনকে চিত্রিত করে একটি বিশেষ কভার প্রকাশ করেছে।",
+    "summary": "দোনা পাওলায় অনুষ্ঠিত প্রথম গোয়া সামুদ্রিক জীববৈচিত্র্য উৎসব 2026 চলাকালীন, ডাক বিভাগ (Department of Posts) এবং গোয়া বন দফতর (Goa Forest Department) যৌথভাবে ভারত মহাসাগরীয় কুঁজো ডলফিনকে চিত্রিত করে একটি বিশেষ কভার ও বিশেষ সিলমোহর প্রকাশ করেছে। সামুদ্রিক সংরক্ষণ ও ডাকটিকিট সংগ্রহকে উৎসাহিত করতে ডলফিনটিকে গোয়ার রাজ্য সামুদ্রিক প্রাণী হিসেবে ঘোষণার স্মরণে এই প্রকাশনা।",
+    "points": [
+     "গোয়ায় ভারত মহাসাগরীয় কুঁজো ডলফিনকে চিত্রিত করে বিশেষ কভার প্রকাশিত হয়েছে।",
+     "পানাজির দোনা পাওলায় অনুষ্ঠিত প্রথম গোয়া সামুদ্রিক জীববৈচিত্র্য উৎসব 2026 চলাকালীন এটি প্রকাশিত হয়।",
+     "ডলফিনটিকে গোয়ার রাজ্য সামুদ্রিক প্রাণী হিসেবে ঘোষণার স্মরণে এটি করা হয়েছে।",
+     "ডাক বিভাগ এবং গোয়া বন দফতরের যৌথ উদ্যোগে এই পদক্ষেপ নেওয়া হয়েছে।"
+    ],
+    "static_gk": "গোয়ার রাজ্য সামুদ্রিক প্রাণী হলো ভারত মহাসাগরীয় কুঁজো ডলফিন।",
+    "mcqs": [
+     {
+      "question": "গোয়া সামুদ্রিক জীববৈচিত্র্য উৎসব 2026-এ প্রকাশিত বিশেষ কভারে কোন প্রাণীটিকে চিত্রিত করা হয়েছে?",
+      "options": [
+       "অলিভ রিডলে কচ্ছপ",
+       "ভারত মহাসাগরীয় কুঁজো ডলফিন",
+       "নীল তিমি",
+       "গাঙ্গেয় ডলফিন"
+      ],
+      "explanation": "গোয়ার রাজ্য সামুদ্রিক প্রাণী হিসেবে মর্যাদার স্মরণে বিশেষ কভারে ভারত মহাসাগরীয় কুঁজো ডলফিনকে চিত্রিত করা হয়েছে।"
+     },
+     {
+      "question": "প্রথম গোয়া সামুদ্রিক জীববৈচিত্র্য উৎসব 2026 কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "মারগাও",
+       "পানাজি",
+       "দোনা পাওলা",
+       "কানাকোনা"
+      ],
+      "explanation": "উৎসবটি গোয়ার দোনা পাওলার এনআইও (NIO) অডিটোরিয়ামে অনুষ্ঠিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "गोवा मरीन डायवर्सिटी फेस्टिवल में इंडियन ओशन हम्पबैक डॉल्फिन पर स्पेशल कवर जारी किया गया",
+    "one_liner": "डाक विभाग ने गोवा मरीन डायवर्सिटी फेस्टिवल 2026 में इंडियन ओशन हम्पबैक डॉल्फिन को दर्शाने वाला एक स्पेशल कवर जारी किया।",
+    "summary": "डोना पाउला में आयोजित पहले गोवा मरीन डायवर्सिटी फेस्टिवल 2026 के दौरान, डाक विभाग और गोवा वन विभाग ने संयुक्त रूप से इंडियन ओशन हम्पबैक डॉल्फिन को दर्शाते हुए स्पेशल कैंसिलेशन के साथ एक स्पेशल कवर जारी किया। यह विमोचन समुद्री संरक्षण और डाक टिकट संग्रह (फिलाटेली) को बढ़ावा देने के लिए डॉल्फिन को गोवा का राज्य समुद्री पशु घोषित किए जाने की स्मृति में है।",
+    "points": [
+     "गोवा में इंडियन ओशन हम्पबैक डॉल्फिन को दर्शाने वाला स्पेशल कवर जारी किया गया।",
+     "डोना पाउला, पणजी में पहले गोवा मरीन डायवर्सिटी फेस्टिवल 2026 के दौरान जारी किया गया।",
+     "डॉल्फिन को गोवा का राज्य समुद्री पशु घोषित किए जाने की स्मृति में है।",
+     "गोवा वन विभाग के सहयोग से डाक विभाग की एक पहल।"
+    ],
+    "static_gk": "गोवा का राज्य समुद्री पशु इंडियन ओशन हम्पबैक डॉल्फिन है।",
+    "mcqs": [
+     {
+      "question": "गोवा मरीन डायवर्सिटी फेस्टिवल 2026 में जारी स्पेशल कवर पर किस जानवर को चित्रित किया गया था?",
+      "options": [
+       "ऑलिव रिडले कछुआ",
+       "इंडियन ओशन हम्पबैक डॉल्फिन",
+       "ब्लू व्हेल",
+       "गंगा नदी डॉल्फिन"
+      ],
+      "explanation": "गोवा के राज्य समुद्री पशु के रूप में इसकी स्थिति की स्मृति में स्पेशल कवर पर इंडियन ओशन हम्पबैक डॉल्फिन को चित्रित किया गया था।"
+     },
+     {
+      "question": "पहला गोवा मरीन डायवर्सिटी फेस्टिवल 2026 कहाँ आयोजित किया गया था?",
+      "options": [
+       "मडगाँव",
+       "पणजी",
+       "डोना पाउला",
+       "कनाकोना"
+      ],
+      "explanation": "यह महोत्सव डोना पाउला, गोवा में NIO ऑडिटोरियम में आयोजित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "गोवा मरीन डायव्हर्सिटी फेस्टिव्हलमध्ये इंडियन ओशन हंपबॅक डॉल्फिनवर विशेष कव्हर जारी",
+    "one_liner": "टपाल विभागाने गोवा मरीन डायव्हर्सिटी फेस्टिव्हल 2026 मध्ये इंडियन ओशन हंपबॅक डॉल्फिनचे चित्रण असलेले विशेष कव्हर जारी केले.",
+    "summary": "डोना पॉला येथे आयोजित पहिल्या गोवा मरीन डायव्हर्सिटी फेस्टिव्हल 2026 दरम्यान, टपाल विभाग आणि गोवा वन विभागाने संयुक्तपणे इंडियन ओशन हंपबॅक डॉल्फिनचे चित्रण असलेले विशेष कव्हर आणि विशेष कॅन्सलेशन जारी केले. हे प्रकाशन डॉल्फिनला गोव्याचा राज्य सागरी प्राणी म्हणून घोषित केल्याच्या स्मरणार्थ आणि सागरी संवर्धन व टपाल तिकीट संग्रहाच्या (philately) प्रसारासाठी करण्यात आले.",
+    "points": [
+     "गोव्यात इंडियन ओशन हंपबॅक डॉल्फिनचे चित्रण असलेले विशेष कव्हर जारी करण्यात आले.",
+     "हे कव्हर डोना पॉला, पणजी येथे पहिल्या गोवा मरीन डायव्हर्सिटी फेस्टिव्हल 2026 दरम्यान जारी करण्यात आले.",
+     "हे डॉल्फिनला गोव्याचा राज्य सागरी प्राणी म्हणून घोषित केल्याच्या स्मरणार्थ आहे.",
+     "हा उपक्रम टपाल विभाग आणि गोवा वन विभागाच्या सहकार्याने राबवण्यात आला."
+    ],
+    "static_gk": "गोव्याचा राज्य सागरी प्राणी इंडियन ओशन हंपबॅक डॉल्फिन आहे.",
+    "mcqs": [
+     {
+      "question": "गोवा मरीन डायव्हर्सिटी फेस्टिव्हल 2026 मध्ये जारी केलेल्या विशेष कव्हरवर कोणत्या प्राण्याचे चित्रण होते?",
+      "options": [
+       "ऑलिव्ह रिडले कासव",
+       "इंडियन ओशन हंपबॅक डॉल्फिन",
+       "ब्लू व्हेल",
+       "गंगा नदी डॉल्फिन"
+      ],
+      "explanation": "विशेष कव्हरवर इंडियन ओशन हंपबॅक डॉल्फिनचे चित्रण होते, जे गोव्याचा राज्य सागरी प्राणी म्हणून घोषित केल्याच्या स्मरणार्थ होते."
+     },
+     {
+      "question": "पहिला गोवा मरीन डायव्हर्सिटी फेस्टिव्हल 2026 कोठे आयोजित करण्यात आला होता?",
+      "options": [
+       "मडगाव",
+       "पणजी",
+       "डोना पॉला",
+       "काणकोण"
+      ],
+      "explanation": "हा महोत्सव डोना पॉला, गोवा येथील एनआयओ (NIO) सभागृहात आयोजित करण्यात आला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Goa",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Department of Posts",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Capital of Goa: Panaji",
+    "bn": "গোয়া-এর রাজধানী: পানাজি",
+    "hi": "गोवा की राजधानी: पणजी",
+    "mr": "गोवा ची राजधानी: पणजी"
+   },
+   {
+    "en": "Headquarters of India Post: New Delhi",
+    "bn": "ভারতীয় ডাক-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय डाक का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय टपाल सेवा चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "India Post was established in 1854",
+    "bn": "ভারতীয় ডাক প্রতিষ্ঠিত হয় 1854 সালে",
+    "hi": "भारतीय डाक की स्थापना: 1854",
+    "mr": "भारतीय टपाल सेवा ची स्थापना: 1854"
+   }
+  ]
+ },
+ {
+  "id": "d4f32788d802",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "assam",
+  "category": "national",
+  "tags": [
+   "State PSC",
+   "WBCS",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Guwahati",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352496",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "AIIMS Guwahati Crosses 1,000 Interventional Cardiac Procedures Milestone",
+    "one_liner": "AIIMS Guwahati crossed 1,000 interventional cardiac procedures after successfully performing a complex high-risk left main coronary intervention.",
+    "summary": "The Department of Cardiology at AIIMS Guwahati crossed the milestone of 1,000 interventional cardiac procedures by successfully performing a complex high-risk Left Main coronary intervention on a 66-year-old patient. The procedure utilized calcium modification via a scoring balloon and stent implantation under Intravascular Ultrasound guidance, boosting advanced cardiac care capabilities in Northeast India.",
+    "points": [
+     "AIIMS Guwahati crossed 1,000 interventional cardiac procedures.",
+     "Milestone achieved alongside a successful high-risk Left Main coronary intervention.",
+     "Procedure performed on a 66-year-old NSTEMI patient with critical coronary narrowing.",
+     "Led by the Department of Cardiology team including Dr. Rajeev Bharadwaj."
+    ],
+    "static_gk": "AIIMS Guwahati is located in Changsari, Assam, established to bridge regional healthcare gaps in Northeast India.",
+    "mcqs": [
+     {
+      "question": "AIIMS Guwahati recently crossed how many interventional cardiac procedures?",
+      "options": [
+       "500",
+       "1,000",
+       "5,000",
+       "10,000"
+      ],
+      "explanation": "AIIMS Guwahati crossed the milestone of 1,000 interventional cardiac procedures."
+     },
+     {
+      "question": "In which state is AIIMS Guwahati located?",
+      "options": [
+       "Meghalaya",
+       "Tripura",
+       "Assam",
+       "Manipur"
+      ],
+      "explanation": "AIIMS Guwahati is located in Assam, providing advanced cardiac care to Northeast India."
+     }
+    ]
+   },
+   "bn": {
+    "title": "AIIMS গুয়াহাটি 1,000টি ইন্টারভেনশনাল কার্ডিয়াক পদ্ধতির মাইলফলক অতিক্রম করল",
+    "one_liner": "একটি জটিল ও উচ্চ-ঝুঁকিপূর্ণ লেফট মেইন করোনারি ইন্টারভেনশন সফলভাবে সম্পন্ন করে AIIMS গুয়াহাটি 1,000টি ইন্টারভেনশনাল কার্ডিয়াক পদ্ধতি অতিক্রম করেছে।",
+    "summary": "AIIMS গুয়াহাটির কার্ডিওলজি বিভাগ একজন 66 বছর বয়সী রোগীর ওপর সফলভাবে জটিল ও উচ্চ-ঝুঁকিপূর্ণ লেফট মেইন করোনারি ইন্টারভেনশন সম্পাদন করে 1,000টি ইন্টারভেনশনাল কার্ডিয়াক পদ্ধতির মাইলফলক অতিক্রম করেছে। এই পদ্ধতিতে স্করিং বেলুনের মাধ্যমে ক্যালসিয়াম রূপান্তর এবং ইন্ট্রাভাসকুলার আল্ট্রাসাউন্ডের নির্দেশনায় স্টেন্ট প্রতিস্থাপন করা হয়, যা উত্তর-পূর্ব ভারতে উন্নত হৃদরোগ চিকিৎসার সক্ষমতাকে বৃদ্ধি করেছে।",
+    "points": [
+     "AIIMS গুয়াহাটি 1,000টি ইন্টারভেনশনাল কার্ডিয়াক পদ্ধতি অতিক্রম করেছে।",
+     "একটি সফল উচ্চ-ঝুঁকিপূর্ণ লেফট মেইন করোনারি ইন্টারভেনশনের সাথে এই মাইলফলক অর্জিত হয়েছে।",
+     "গুরুতর করোনারি সংকীর্ণতায় আক্রান্ত 66 বছর বয়সী একজন NSTEMI রোগীর ওপর এই পদ্ধতি প্রয়োগ করা হয়।",
+     "ডাঃ রাজীব ভরদ্বাজ সহ কার্ডিওলজি বিভাগের চিকিৎসক দলের নেতৃত্বে এটি পরিচালিত হয়।"
+    ],
+    "static_gk": "উত্তর-পূর্ব ভারতের আঞ্চলিক স্বাস্থ্যসেবার ঘাটতি দূর করার লক্ষ্যে আসামের চংসারিতে AIIMS গুয়াহাটি প্রতিষ্ঠিত হয়েছে।",
+    "mcqs": [
+     {
+      "question": "AIIMS গুয়াহাটি সম্প্রতি কতগুলি ইন্টারভেনশনাল কার্ডিয়াক পদ্ধতি অতিক্রম করেছে?",
+      "options": [
+       "500",
+       "1,000",
+       "5,000",
+       "10,000"
+      ],
+      "explanation": "AIIMS গুয়াহাটি 1,000টি ইন্টারভেনশনাল কার্ডিয়াক পদ্ধতির মাইলফলক অতিক্রম করেছে।"
+     },
+     {
+      "question": "AIIMS গুয়াহাটি কোন রাজ্যে অবস্থিত?",
+      "options": [
+       "মেঘালয়",
+       "ত্রিপুরা",
+       "আসাম",
+       "মণিপুর"
+      ],
+      "explanation": "AIIMS গুয়াহাটি আসামে অবস্থিত, যা উত্তর-পূর্ব ভারতে উন্নত হৃদরোগ চিকিৎসা সেবা প্রদান করছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "AIIMS गुवाहाटी ने 1,000 इंटरवेंशनल कार्डियक प्रक्रियाओं का मील का पत्थर पार किया",
+    "one_liner": "AIIMS गुवाहाटी ने एक जटिल उच्च-जोखिम वाली लेफ्ट मेन कोरोनरी इंटरवेंशन को सफलतापूर्वक पूरा करने के बाद 1,000 इंटरवेंशनल कार्डियक प्रक्रियाओं को पार कर लिया।",
+    "summary": "AIIMS गुवाहाटी के कार्डियोलॉजी विभाग ने 66 वर्षीय रोगी पर एक जटिल उच्च-जोखिम वाली लेफ्ट मेन कोरोनरी इंटरवेंशन को सफलतापूर्वक निष्पादित करके 1,000 इंटरवेंशनल कार्डियक प्रक्रियाओं का मील का पत्थर पार किया। इस प्रक्रिया में स्कोरिंग बैलून के माध्यम से कैल्शियम संशोधन और इंट्रावास्कुलर अल्ट्रासाउंड मार्गदर्शन के तहत स्टेंट प्रत्यारोपण का उपयोग किया गया, जिससे पूर्वोत्तर भारत में उन्नत कार्डियक देखभाल क्षमताओं को बढ़ावा मिला।",
+    "points": [
+     "AIIMS गुवाहाटी ने 1,000 इंटरवेंशनल कार्डियक प्रक्रियाएं पार कीं।",
+     "एक सफल उच्च-जोखिम वाली लेफ्ट मेन कोरोनरी इंटरवेंशन के साथ यह मील का पत्थर हासिल किया गया।",
+     "गंभीर कोरोनरी संकीर्णता वाले 66 वर्षीय NSTEMI रोगी पर प्रक्रिया की गई।",
+     "डॉ. राजीव भारद्वाज सहित कार्डियोलॉजी विभाग की टीम के नेतृत्व में संपन्न।"
+    ],
+    "static_gk": "AIIMS गुवाहाटी चांगसारी, असम में स्थित है, जिसकी स्थापना पूर्वोत्तर भारत में क्षेत्रीय स्वास्थ्य सेवा अंतराल को पाटने के लिए की गई है।",
+    "mcqs": [
+     {
+      "question": "AIIMS गुवाहाटी ने हाल ही में कितनी इंटरवेंशनल कार्डियक प्रक्रियाएं पार की हैं?",
+      "options": [
+       "500",
+       "1,000",
+       "5,000",
+       "10,000"
+      ],
+      "explanation": "AIIMS गुवाहाटी ने 1,000 इंटरवेंशनल कार्डियक प्रक्रियाओं का मील का पत्थर पार कर लिया है।"
+     },
+     {
+      "question": "AIIMS गुवाहाटी किस राज्य में स्थित है?",
+      "options": [
+       "मेघालय",
+       "त्रिपुरा",
+       "असम",
+       "मणिपुर"
+      ],
+      "explanation": "AIIMS गुवाहाटी असम में स्थित है, जो पूर्वोत्तर भारत को उन्नत हृदय देखभाल प्रदान करता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एम्स (AIIMS) गुवाहाटीने 1,000 इंटरव्हेंशनल कार्डियाक प्रक्रियेचा टप्पा ओलांडला",
+    "one_liner": "एम्स गुवाहाटीने एक जटिल उच्च-जोखीम लेफ्ट मेन कोरोनरी इंटरव्हेंशन यशस्वीरित्या पार पाडून 1,000 इंटरव्हेंशनल कार्डियाक प्रक्रियेचा टप्पा ओलांडला.",
+    "summary": "एम्स गुवाहाटीच्या कार्डिओलॉजी विभागाने 66 वर्षीय रुग्णावर जटिल उच्च-जोखीम लेफ्ट मेन कोरोनरी इंटरव्हेंशन यशस्वीरित्या पार पाडून 1,000 इंटरव्हेंशनल कार्डियाक प्रक्रियेचा टप्पा ओलांडला. या प्रक्रियेत इंट्राव्हस्कुलर अल्ट्रासाऊंड मार्गदर्शनाखाली स्कोरिंग बलून आणि स्टेंट इम्प्लांटेशनद्वारे कॅल्शियम मॉडिफिकेशनचा वापर करण्यात आला, ज्यामुळे ईशान्य भारतातील प्रगत हृदयविकार उपचारांच्या क्षमतेत वाढ झाली आहे.",
+    "points": [
+     "एम्स गुवाहाटीने 1,000 इंटरव्हेंशनल कार्डियाक प्रक्रियेचा टप्पा ओलांडला.",
+     "हा टप्पा यशस्वी उच्च-जोखीम लेफ्ट मेन कोरोनरी इंटरव्हेंशनसह गाठला गेला.",
+     "ही प्रक्रिया गंभीर कोरोनरी अरुंद असलेल्या 66 वर्षीय एनएसटीईएमआय (NSTEMI) रुग्णावर करण्यात आली.",
+     "याचे नेतृत्व डॉ. राजीव भारद्वाज यांच्यासह कार्डिओलॉजी विभागाच्या टीमने केले."
+    ],
+    "static_gk": "एम्स गुवाहाटी हे आसाममधील चांगसारी येथे स्थित असून, ईशान्य भारतातील प्रादेशिक आरोग्य सेवांमधील तफावत भरून काढण्यासाठी स्थापन करण्यात आले आहे.",
+    "mcqs": [
+     {
+      "question": "एम्स गुवाहाटीने नुकत्याच किती इंटरव्हेंशनल कार्डियाक प्रक्रिया पूर्ण केल्या आहेत?",
+      "options": [
+       "500",
+       "1,000",
+       "5,000",
+       "10,000"
+      ],
+      "explanation": "एम्स गुवाहाटीने 1,000 इंटरव्हेंशनल कार्डियाक प्रक्रियेचा टप्पा ओलांडला आहे."
+     },
+     {
+      "question": "एम्स गुवाहाटी कोणत्या राज्यात स्थित आहे?",
+      "options": [
+       "मेघालय",
+       "त्रिपुरा",
+       "आसाम",
+       "मणिपूर"
+      ],
+      "explanation": "एम्स गुवाहाटी आसाममध्ये स्थित असून ते ईशान्य भारताला प्रगत हृदयविकार उपचार प्रदान करते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "All India Institute of Medical Sciences Guwahati",
+    "short": "AIIMS Guwahati",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "0d1adabd723e",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Railways",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352536",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "IWAI Reviews Progress of Narmada River Cruise Circuit",
+    "one_liner": "IWAI reviewed the progress of the Narmada River Cruise Circuit connecting the Statue of Oneness with the Statue of Unity.",
+    "summary": "The Inland Waterways Authority of India reviewed infrastructure development for the Narmada River Cruise Circuit between Kukshi in Madhya Pradesh and Mokhadi in Gujarat. The integrated tourism circuit connects the Statue of Oneness in Omkareshwar to the Statue of Unity in Ekta Nagar. IWAI provided floating concrete jetties, and the Gujarat stretch is declared National Waterway-73.",
+    "points": [
+     "The cruise circuit connects Kukshi in Madhya Pradesh to Mokhadi in Gujarat along the Narmada River.",
+     "Intermediate halts are planned at Sakarja and Hafeswar.",
+     "The Gujarat stretch of the river is designated as National Waterway-73 (NW-73).",
+     "IWAI provided two floating concrete jetties in Gujarat and two at Kukshi."
+    ],
+    "static_gk": "The Sardar Sarovar Dam is built on the Narmada River in Gujarat.",
+    "mcqs": [
+     {
+      "question": "Which stretch of the Narmada River has been declared as National Waterway-73?",
+      "options": [
+       "Madhya Pradesh stretch",
+       "Gujarat stretch",
+       "Maharashtra stretch",
+       "Rajasthan stretch"
+      ],
+      "explanation": "The release states that the Gujarat stretch of the river has been declared National Waterway-73 (NW-73)."
+     },
+     {
+      "question": "Who is the Chairman of the Inland Waterways Authority of India who visited Ekta Nagar?",
+      "options": [
+       "Sushil Kumar Lohani",
+       "Bhuvnesh Kumar",
+       "Saurabh Garg",
+       "K. Vinod"
+      ],
+      "explanation": "Sushil Kumar Lohani is the Chairman of the Inland Waterways Authority of India (IWAI)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নর্মদা রিভার ক্রুজ সার্কিটের অগ্রগতি পর্যালোচনা করল IWAI",
+    "one_liner": "IWAI নর্মদা রিভার ক্রুজ সার্কিটের অগ্রগতি পর্যালোচনা করেছে, যা স্ট্যাচু অফ ওনেস এবং স্ট্যাচু অফ ইউনিটিকে সংযুক্ত করে।",
+    "summary": "ইনল্যান্ড ওয়াটারওয়েজ অথরিটি অফ ইন্ডিয়া (IWAI) মধ্যপ্রদেশের কুকশি এবং গুজরাটের মোখাদির মধ্যে নর্মদা রিভার ক্রুজ সার্কিটের পরিকাঠামো উন্নয়নের পর্যালোচনা করেছে। এই সমন্বিত পর্যটন সার্কিটটি ওঙ্কারেশ্বরের স্ট্যাচু অফ ওনেসকে একতা নগরের স্ট্যাচু অফ ইউনিটির সাথে সংযুক্ত করে। IWAI ভাসমান কংক্রিট জেটি সরবরাহ করেছে এবং গুজরাটের অংশটিকে ন্যাশনাল ওয়াটারওয়ে-৭৩ (NW-73) হিসেবে ঘোষণা করা হয়েছে।",
+    "points": [
+     "এই ক্রুজ সার্কিটটি নর্মদা নদী বরাবর মধ্যপ্রদেশের কুকশিকে গুজরাটের মোখাদির সাথে সংযুক্ত করে।",
+     "সাকারজা এবং হাফেশ্বরে মধ্যবর্তী বিরতির পরিকল্পনা করা হয়েছে।",
+     "নদীর গুজরাট অংশটিকে ন্যাশনাল ওয়াটারওয়ে-৭৩ (NW-73) হিসেবে মনোনীত করা হয়েছে।",
+     "IWAI গুজরাটে দুটি এবং কুকশিতে দুটি ভাসমান কংক্রিট জেটি সরবরাহ করেছে।"
+    ],
+    "static_gk": "সর্দার সরোবর বাঁধ গুজরাটের নর্মদা নদীর উপর নির্মিত।",
+    "mcqs": [
+     {
+      "question": "নর্মদা নদীর কোন অংশটিকে ন্যাশনাল ওয়াটারওয়ে-৭৩ হিসেবে ঘোষণা করা হয়েছে?",
+      "options": [
+       "মধ্যপ্রদেশ অংশ",
+       "গুজরাট অংশ",
+       "মহারাষ্ট্র অংশ",
+       "রাজস্থান অংশ"
+      ],
+      "explanation": "বিজ্ঞপ্তিতে বলা হয়েছে যে নদীর গুজরাট অংশটিকে ন্যাশনাল ওয়াটারওয়ে-৭৩ (NW-73) হিসেবে ঘোষণা করা হয়েছে।"
+     },
+     {
+      "question": "ইনল্যান্ড ওয়াটারওয়েজ অথরিটি অফ ইন্ডিয়ার চেয়ারম্যান কে, যিনি একতা নগর পরিদর্শন করেছেন?",
+      "options": [
+       "সুশীল কুমার লোহানি",
+       "ভুবনেশ কুমার",
+       "সৌরভ গর্গ",
+       "কে. বিনোদ"
+      ],
+      "explanation": "সুশীল কুমার লোহানি হলেন ইনল্যান্ড ওয়াটারওয়েজ অথরিটি অফ ইন্ডিয়া (IWAI)-এর চেয়ারম্যান।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "IWAI ने नर्मदा नदी क्रूज सर्किट की प्रगति की समीक्षा की",
+    "one_liner": "IWAI ने स्टैच्यू ऑफ वननेस को स्टैच्यू ऑफ यूनिटी से जोड़ने वाले नर्मदा नदी क्रूज सर्किट की प्रगति की समीक्षा की।",
+    "summary": "भारतीय अंतर्देशीय जलमार्ग प्राधिकरण (Inland Waterways Authority of India - IWAI) ने मध्य प्रदेश में कुक्षी और गुजरात में मोखाड़ी के बीच नर्मदा नदी क्रूज सर्किट के लिए बुनियादी ढांचे के विकास की समीक्षा की। एकीकृत पर्यटन सर्किट ओंकारेश्वर में स्टैच्यू ऑफ वननेस (Statue of Oneness) को एकता नगर में स्टैच्यू ऑफ यूनिटी (Statue of Unity) से जोड़ता है। IWAI ने तैरते हुए कंक्रीट जेट्टी प्रदान किए हैं, और गुजरात के हिस्से को राष्ट्रीय जलमार्ग-73 घोषित किया गया है।",
+    "points": [
+     "क्रूज सर्किट नर्मदा नदी के साथ मध्य प्रदेश के कुक्षी को गुजरात के मोखाड़ी से जोड़ता है।",
+     "सकरजा और हाफेस्वर में मध्यवर्ती पड़ाव योजनाबद्ध हैं।",
+     "नदी के गुजरात खंड को राष्ट्रीय जलमार्ग-73 (NW-73) के रूप में नामित किया गया है।",
+     "IWAI ने गुजरात में दो तैरते कंक्रीट जेट्टी और कुक्षी में दो प्रदान किए हैं।"
+    ],
+    "static_gk": "सरदार सरोवर बांध गुजरात में नर्मदा नदी पर बना है।",
+    "mcqs": [
+     {
+      "question": "नर्मदा नदी के किस हिस्से को राष्ट्रीय जलमार्ग-73 घोषित किया गया है?",
+      "options": [
+       "मध्य प्रदेश खंड",
+       "गुजरात खंड",
+       "महाराष्ट्र खंड",
+       "राजस्थान खंड"
+      ],
+      "explanation": "विज्ञप्ति में कहा गया है कि नदी के गुजरात खंड को राष्ट्रीय जलमार्ग-73 (NW-73) घोषित किया गया है।"
+     },
+     {
+      "question": "भारतीय अंतर्देशीय जलमार्ग प्राधिकरण के अध्यक्ष कौन हैं जिन्होंने एकता नगर का दौरा किया?",
+      "options": [
+       "सुशील कुमार लोहानी",
+       "भुवनेश कुमार",
+       "सौरभ गर्ग",
+       "के. विनोद"
+      ],
+      "explanation": "सुशील कुमार लोहानी भारतीय अंतर्देशीय जलमार्ग प्राधिकरण (IWAI) के अध्यक्ष हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "IWAI ने नर्मदा नदी क्रूझ सर्किटच्या प्रगतीचा आढावा घेतला",
+    "one_liner": "IWAI ने स्टॅच्यू ऑफ वननेसला स्टॅच्यू ऑफ युनिटीशी जोडणाऱ्या नर्मदा नदी क्रूझ सर्किटच्या प्रगतीचा आढावा घेतला.",
+    "summary": "इनलँड वॉटरवेज ऑथॉरिटी ऑफ इंडिया (IWAI) ने मध्य प्रदेशमधील कुक्षी आणि गुजरात मधील मोखाडी दरम्यानच्या नर्मदा नदी क्रूझ सर्किटसाठी पायाभूत सुविधांच्या विकासाचा आढावा घेतला. या एकात्मिक पर्यटन सर्किटमुळे ओमकारेश्वरमधील स्टॅच्यू ऑफ वननेस (Statue of Oneness) आणि एकता नगरमधील स्टॅच्यू ऑफ युनिटी (Statue of Unity) जोडले जातात. IWAI ने तरंगणारे काँक्रीटचे जेट्टिज पुरवले असून गुजरातचा भाग राष्ट्रीय जलमार्ग-७३ म्हणून घोषित करण्यात आला आहे.",
+    "points": [
+     "हे क्रूझ सर्किट नर्मदा नदीच्या काठावर मध्य प्रदेशमधील कुक्षी ते गुजरात मधील मोखाडी यांना जोडते.",
+     "सकरजा आणि हाफेस्वर येथे दरम्यानचे थांबे नियोजित आहेत.",
+     "नदीचा गुजरात मधील भाग राष्ट्रीय जलमार्ग-७३ (NW-73) म्हणून घोषित करण्यात आला आहे.",
+     "IWAI ने गुजरातमध्ये दोन आणि कुक्षी येथे दोन तरंगणारे काँक्रीटचे जेट्टिज पुरवले आहेत."
+    ],
+    "static_gk": "सरदार सरोवर धरण हे गुजरातमध्ये नर्मदा नदीवर बांधले गेले आहे.",
+    "mcqs": [
+     {
+      "question": "नर्मदा नदीचा कोणता पट्टा राष्ट्रीय जलमार्ग-७३ म्हणून घोषित करण्यात आला आहे?",
+      "options": [
+       "मध्य प्रदेशचा पट्टा",
+       "गुजरातचा पट्टा",
+       "महाराष्ट्राचा पट्टा",
+       "राजस्थानचा पट्टा"
+      ],
+      "explanation": "या प्रसिद्धीपत्रकानुसार नदीचा गुजरातचा भाग राष्ट्रीय जलमार्ग-७३ (NW-73) म्हणून घोषित करण्यात आला आहे."
+     },
+     {
+      "question": "एकता नगरला भेट देणारे इनलँड वॉटरवेज ऑथॉरिटी ऑफ इंडियाचे अध्यक्ष कोण आहेत?",
+      "options": [
+       "सुशील कुमार लोहानी",
+       "भुवनेश कुमार",
+       "सौरभ गर्ग",
+       "के. विनोद"
+      ],
+      "explanation": "सुशील कुमार लोहानी हे इनलँड वॉटरवेज ऑथॉरिटी ऑफ इंडिया (IWAI) चे अध्यक्ष आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Inland Waterways Authority of India",
+    "short": "IWAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Madhya Pradesh",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Gujarat",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Madhya Pradesh: Bhopal",
+    "bn": "মধ্যপ্রদেশ-এর রাজধানী: ভোপাল",
+    "hi": "मध्य प्रदेश की राजधानी: भोपाल",
+    "mr": "मध्य प्रदेश ची राजधानी: भोपाळ"
+   },
+   {
+    "en": "Capital of Gujarat: Gandhinagar",
+    "bn": "গুজরাত-এর রাজধানী: গান্ধীনগর",
+    "hi": "गुजरात की राजधानी: गाँधीनगर",
+    "mr": "गुजरात ची राजधानी: गांधीनगर"
+   }
+  ]
+ },
+ {
+  "id": "971cec0c638f",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "national",
+  "category": "reports_indices",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352515",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "MoSPI and J-PAL Sign MoU to Strengthen Data Systems",
+    "one_liner": "MoSPI and J-PAL South Asia signed an MoU in New Delhi to strengthen data systems for evidence-based policymaking.",
+    "summary": "The Ministry of Statistics and Programme Implementation signed a Memorandum of Understanding with Abdul Latif Jameel Poverty Action Lab South Asia in New Delhi on December 21, 2026. The partnership aims to enhance administrative data management, support MoSPI’s national roadmap on data harmonisation, and build capacities across central and state government departments for evidence-based policymaking.",
+    "points": [
+     "MoU signed between MoSPI and J-PAL South Asia in New Delhi on December 21, 2026.",
+     "Aims to strengthen administrative data management, governance, and capacity building.",
+     "Supports MoSPI's national roadmap on data harmonisation in official statistics.",
+     "Utilises CLEAR South Asia to bring technical expertise to central and state departments."
+    ],
+    "static_gk": "The Ministry of Statistics and Programme Implementation releases India's national income statistics.",
+    "mcqs": [
+     {
+      "question": "On which date was the MoU between MoSPI and J-PAL South Asia signed?",
+      "options": [
+       "18 December 2026",
+       "21 December 2026",
+       "15 December 2026",
+       "20 December 2026"
+      ],
+      "explanation": "The MoU was signed in New Delhi on 21st December 2026."
+     },
+     {
+      "question": "Who is the Secretary of MoSPI as per the release?",
+      "options": [
+       "Dr. Saurabh Garg",
+       "Dr. Purnendu Kishore Banerjee",
+       "Shri Bhuvnesh Kumar",
+       "Shushil Kumar Lohani"
+      ],
+      "explanation": "Dr. Saurabh Garg is the Secretary of MoSPI."
+     }
+    ]
+   },
+   "bn": {
+    "title": "তথ্য ব্যবস্থা শক্তিশালী করতে MoSPI এবং J-PAL-এর মধ্যে সমঝোতা স্মারক স্বাক্ষর",
+    "one_liner": "তথ্য-ভিত্তিক নীতি নির্ধারণের জন্য তথ্য ব্যবস্থাকে শক্তিশালী করতে MoSPI এবং J-PAL সাউথ এশিয়া নয়াদিল্লিতে একটি সমঝোতা স্মারক (MoU) স্বাক্ষর করেছে।",
+    "summary": "পরিসংখ্যান ও কর্মসূচি রূপায়ণ মন্ত্রক (MoSPI) ২১ ডিসেম্বর, ২০২৬ তারিখে নয়াদিল্লিতে আব্দুল লতিফ জামিল পভার্টি অ্যাকশন ল্যাব (J-PAL) সাউথ এশিয়ার সাথে একটি সমঝোতা স্মারক স্বাক্ষর করেছে। এই অংশীদারিত্বের লক্ষ্য হলো প্রশাসনিক তথ্য ব্যবস্থাপনা উন্নত করা, তথ্য সমন্বয়ের উপর MoSPI-এর জাতীয় রোডম্যাপকে সমর্থন করা এবং তথ্য-ভিত্তিক নীতি নির্ধারণের জন্য কেন্দ্রীয় ও রাজ্য সরকারি বিভাগগুলিতে সক্ষমতা বৃদ্ধি করা।",
+    "points": [
+     "২১ ডিসেম্বর, ২০২৬ তারিখে নয়াদিল্লিতে MoSPI এবং J-PAL সাউথ এশিয়ার মধ্যে সমঝোতা স্মারক স্বাক্ষরিত হয়েছে।",
+     "এর লক্ষ্য হলো প্রশাসনিক তথ্য ব্যবস্থাপনা, শাসন এবং সক্ষমতা বৃদ্ধিকে শক্তিশালী করা।",
+     "এটি সরকারি পরিসংখ্যানে তথ্য সমন্বয়ের উপর MoSPI-এর জাতীয় রোডম্যাপকে সমর্থন করে।",
+     "কেন্দ্রীয় ও রাজ্য বিভাগগুলিতে প্রযুক্তিগত দক্ষতা আনতে CLEAR সাউথ এশিয়াকে ব্যবহার করা হয়।"
+    ],
+    "static_gk": "পরিসংখ্যান ও কর্মসূচি রূপায়ণ মন্ত্রক ভারতের জাতীয় আয়ের পরিসংখ্যান প্রকাশ করে।",
+    "mcqs": [
+     {
+      "question": "MoSPI এবং J-PAL সাউথ এশিয়ার মধ্যে সমঝোতা স্মারকটি কোন তারিখে স্বাক্ষরিত হয়েছিল?",
+      "options": [
+       "১৮ ডিসেম্বর ২০২৬",
+       "২১ ডিসেম্বর ২০২৬",
+       "১৫ ডিসেম্বর ২০২৬",
+       "২০ ডিসেম্বর ২০২৬"
+      ],
+      "explanation": "সমঝোতা স্মারকটি ২১ ডিসেম্বর ২০২৬ তারিখে নয়াদিল্লিতে স্বাক্ষরিত হয়েছিল।"
+     },
+     {
+      "question": "বিজ্ঞপ্তি অনুযায়ী MoSPI-এর সচিব কে?",
+      "options": [
+       "ডঃ সৌরভ গর্গ",
+       "ডঃ পূর্ণেন্দু কিশোর ব্যানার্জি",
+       "শ্রী ভুবনেশ কুমার",
+       "সুশীল কুমার লোহানি"
+      ],
+      "explanation": "ডঃ সৌরভ গর্গ হলেন MoSPI-এর সচিব।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "MoSPI और J-PAL ने डेटा प्रणालियों को मजबूत करने के लिए समझौता ज्ञापन पर हस्ताक्षर किए",
+    "one_liner": "MoSPI और J-PAL दक्षिण एशिया ने साक्ष्य-आधारित नीति निर्माण के लिए डेटा प्रणालियों को मजबूत करने हेतु नई दिल्ली में एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए।",
+    "summary": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (Ministry of Statistics and Programme Implementation - MoSPI) ने 21 दिसंबर 2026 को नई दिल्ली में अब्दुल लतीफ जमील पावर्टी एक्शन लैब साउथ एशिया (Abdul Latif Jameel Poverty Action Lab South Asia) के साथ एक समझौता ज्ञापन पर हस्ताक्षर किए। इस साझेदारी का उद्देश्य प्रशासनिक डेटा प्रबंधन को बढ़ाना, डेटा मानकीकरण पर MoSPI के राष्ट्रीय रोडमैप का समर्थन करना और साक्ष्य-आधारित नीति निर्माण के लिए केंद्र और राज्य सरकार के विभागों में क्षमताओं का निर्माण करना है।",
+    "points": [
+     "21 दिसंबर 2026 को नई दिल्ली में MoSPI और J-PAL दक्षिण एशिया के बीच समझौता ज्ञापन पर हस्ताक्षर किए गए।",
+     "प्रशासनिक डेटा प्रबंधन, शासन और क्षमता निर्माण को मजबूत करने का लक्ष्य है।",
+     "आधिकारिक सांख्यिकी में डेटा मानकीकरण पर MoSPI के राष्ट्रीय रोडमैप का समर्थन करता है।",
+     "केंद्रीय और राज्य विभागों में तकनीकी विशेषज्ञता लाने के लिए CLEAR दक्षिण एशिया का उपयोग करता है।"
+    ],
+    "static_gk": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय भारत के राष्ट्रीय आय के आंकड़े जारी करता है।",
+    "mcqs": [
+     {
+      "question": "MoSPI और J-PAL दक्षिण एशिया के बीच समझौता ज्ञापन पर किस तारीख को हस्ताक्षर किए गए थे?",
+      "options": [
+       "18 दिसंबर 2026",
+       "21 दिसंबर 2026",
+       "15 दिसंबर 2026",
+       "20 दिसंबर 2026"
+      ],
+      "explanation": "समझौता ज्ञापन पर 21 दिसंबर 2026 को नई दिल्ली में हस्ताक्षर किए गए थे।"
+     },
+     {
+      "question": "विज्ञप्ति के अनुसार MoSPI के सचिव कौन हैं?",
+      "options": [
+       "डॉ. सौरभ गर्ग",
+       "डॉ. पूर्णेंदु किशोर बनर्जी",
+       "श्री भुवनेश्वर कुमार",
+       "सुशील कुमार लोहानी"
+      ],
+      "explanation": "डॉ. सौरभ गर्ग MoSPI के सचिव हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "MoSPI आणि J-PAL यांनी डेटा प्रणाली बळकट करण्यासाठी सामंजस्य करारावर स्वाक्षरी केली",
+    "one_liner": "पुराव्या-आधारित धोरणनिर्मितीसाठी डेटा प्रणाली बळकट करण्याकरिता MoSPI आणि J-PAL साऊथ आशिया यांनी नवी दिल्लीत एका सामंजस्य करारावर स्वाक्षरी केली.",
+    "summary": "सांख्यिकी आणि कार्यक्रम अंमलबजावणी मंत्रालयाने (MoSPI) २१ डिसेंबर २०२६ रोजी नवी दिल्ली येथे अब्दुल लतीफ जमेल पॉव्हर्टी अॅक्शन लॅब साऊथ आशिया (J-PAL South Asia) सोबत एका सामंजस्य करारावर स्वाक्षरी केली. या भागीदारीचा उद्देश प्रशासकीय डेटा व्यवस्थापन सुधारणे, डेटा सुसंवादीकरणावरील MoSPI च्या राष्ट्रीय रोडमॅपला समर्थन देणे आणि पुराव्या-आधारित धोरणनिर्मितीसाठी केंद्र व राज्य सरकारच्या विभागांमध्ये क्षमता निर्माण करणे हा आहे.",
+    "points": [
+     "२१ डिसेंबर २०२६ रोजी नवी दिल्ली येथे MoSPI आणि J-PAL साऊथ आशिया यांच्यात सामंजस्य करार झाला.",
+     "प्रशासकीय डेटा व्यवस्थापन, प्रशासन आणि क्षमता वाढवणे हा उद्देश आहे.",
+     "अधिकृत आकडेवारीतील डेटा सुसंवादीकरणावरील MoSPI च्या राष्ट्रीय रोडमॅपला समर्थन देते.",
+     "केंद्र आणि राज्य विभागांमध्ये तांत्रिक कौशल्य आणण्यासाठी CLEAR साऊथ आशियाचा वापर करते."
+    ],
+    "static_gk": "सांख्यिकी आणि कार्यक्रम अंमलबजावणी मंत्रालय भारताची राष्ट्रीय उत्पन्न आकडेवारी जाहीर करते.",
+    "mcqs": [
+     {
+      "question": "MoSPI आणि J-PAL साऊथ आशिया यांच्यातील सामंजस्य करारावर कोणत्या तारखेला स्वाक्षरी झाली?",
+      "options": [
+       "१८ डिसेंबर २०२६",
+       "२१ डिसेंबर २०२६",
+       "१५ डिसेंबर २०२६",
+       "२० डिसेंबर २०२६"
+      ],
+      "explanation": "या सामंजस्य करारावर २१ डिसेंबर २०२६ रोजी नवी दिल्ली येथे स्वाक्षरी करण्यात आली."
+     },
+     {
+      "question": "वृत्तानुसार MoSPI चे सचिव कोण आहेत?",
+      "options": [
+       "डॉ. सौरभ गर्ग",
+       "डॉ. पूर्णेंदू किशोर बॅनर्जी",
+       "श्री. भुवनेश्वर कुमार",
+       "सुशील कुमार लोहानी"
+      ],
+      "explanation": "डॉ. सौरभ गर्ग हे MoSPI चे सचिव आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Statistics and Programme Implementation",
+    "short": "MoSPI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Abdul Latif Jameel Poverty Action Lab South Asia",
+    "short": "J-PAL",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Abdul Latif Jameel Poverty Action Lab: Cambridge"
+   },
+   {
+    "en": "Abdul Latif Jameel Poverty Action Lab was established in 2003"
+   }
+  ]
+ },
+ {
+  "id": "8044b856184e",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "national",
+  "category": "reports_indices",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Bank",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352566",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Ministry of Tourism Releases Report on AI for Tourism",
+    "one_liner": "Tourism Secretary Bhuvnesh Kumar released a report titled ‘AI for Tourism: Supporting India’s Inbound Travel Economy’ in New Delhi.",
+    "summary": "The Ministry of Tourism released a report prepared by Visa and FTI Consulting titled ‘AI for Tourism: Supporting India’s Inbound Travel Economy’ in New Delhi. The report explores leveraging artificial intelligence, digital infrastructure, and the India Tourism Stack to enhance international tourist experiences and global tourism competitiveness.",
+    "points": [
+     "Report prepared by Visa and FTI Consulting released by Tourism Secretary Bhuvnesh Kumar in New Delhi.",
+     "Focuses on artificial intelligence, digital infrastructure, and seamless payments for inbound travel.",
+     "Over 400 tourism experiences across Delhi, Uttar Pradesh, Karnataka, and Rajasthan are available via APIs.",
+     "Proposes a National Tourism Data Exchange (NTDE) to improve digital accessibility."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which entities prepared the report 'AI for Tourism: Supporting India’s Inbound Travel Economy'?",
+      "options": [
+       "Visa and FTI Consulting",
+       "IWAI and MoSPI",
+       "J-PAL South Asia and CLEAR South Asia",
+       "ASI and Ministry of Tourism"
+      ],
+      "explanation": "The report was prepared by Visa and FTI Consulting."
+     },
+     {
+      "question": "How many monuments of the Archaeological Survey of India are available through APIs according to the report?",
+      "options": [
+       "400",
+       "170",
+       "250",
+       "100"
+      ],
+      "explanation": "The report notes that 170 monuments of the Archaeological Survey of India are available through APIs."
+     }
+    ]
+   },
+   "bn": {
+    "title": "পর্যটন মন্ত্রক পর্যটনের জন্য এআই (AI) সংক্রান্ত প্রতিবেদন প্রকাশ করেছে",
+    "one_liner": "পর্যটন সচিব ভুবনেশ কুমার নয়াদিল্লিতে 'এআই ফর ট্যুরিজম: সাপোর্টিং ইন্ডিয়াস ইনবাউন্ড ট্রাভেল ইকোনমি' শীর্ষক একটি প্রতিবেদন প্রকাশ করেছেন।",
+    "summary": "পর্যটন মন্ত্রক ভিসা (Visa) এবং এফটিআই কনসাল্টিং (FTI Consulting)-এর তৈরি 'এআই ফর ট্যুরিজম: সাপোর্টিং ইন্ডিয়াস ইনবাউন্ড ট্রাভেল ইকোনমি' শীর্ষক একটি প্রতিবেদন নয়াদিল্লিতে প্রকাশ করেছে। প্রতিবেদনটি আন্তর্জাতিক পর্যটকদের অভিজ্ঞতা এবং বিশ্বব্যাপী পর্যটন প্রতিযোগিতা বাড়ানোর জন্য কৃত্রিম বুদ্ধিমত্তা, ডিজিটাল পরিকাঠামো এবং ইন্ডিয়া ট্যুরিজম স্ট্যাকের ব্যবহার অন্বেষণ করে।",
+    "points": [
+     "ভিসা এবং এফটিআই কনসাল্টিং দ্বারা প্রস্তুত প্রতিবেদনটি পর্যটন সচিব ভুবনেশ কুমার নয়াদিল্লিতে প্রকাশ করেছেন।",
+     "এটি ইনবাউন্ড ভ্রমণের জন্য কৃত্রিম বুদ্ধিমত্তা, ডিজিটাল পরিকাঠামো এবং নিরবচ্ছিন্ন পেমেন্টের উপর আলোকপাত করে।",
+     "দিল্লি, উত্তরপ্রদেশ, কর্ণাটক এবং রাজস্থান জুড়ে ৪০০টিরও বেশি পর্যটন অভিজ্ঞতা API-এর মাধ্যমে উপলব্ধ।",
+     "ডিজিটাল অ্যাক্সেসযোগ্যতা উন্নত করার জন্য একটি ন্যাশনাল ট্যুরিজম ডেটা এক্সচেঞ্জ (NTDE) প্রস্তাব করা হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "'এআই ফর ট্যুরিজম: সাপোর্টিং ইন্ডিয়াস ইনবাউন্ড ট্রাভেল ইকোনমি' প্রতিবেদনটি কোন সংস্থাগুলি প্রস্তুত করেছে?",
+      "options": [
+       "ভিসা এবং এফটিআই কনসাল্টিং",
+       "IWAI এবং MoSPI",
+       "J-PAL সাউথ এশিয়া এবং CLEAR সাউথ এশিয়া",
+       "ASI এবং পর্যটন মন্ত্রক"
+      ],
+      "explanation": "প্রতিবেদনটি ভিসা এবং এফটিআই কনসাল্টিং প্রস্তুত করেছে।"
+     },
+     {
+      "question": "প্রতিবেদন অনুযায়ী আর্কিওলজিক্যাল সার্ভে অফ ইন্ডিয়ার কতগুলি স্মৃতিস্তম্ভ API-এর মাধ্যমে উপলব্ধ?",
+      "options": [
+       "৪০০",
+       "১৭০",
+       "২৫০",
+       "১০০"
+      ],
+      "explanation": "প্রতিবেদনে উল্লেখ করা হয়েছে যে আর্কিওলজিক্যাল সার্ভে অফ ইন্ডিয়ার ১৭০টি স্মৃতিস্তম্ভ API-এর মাধ্যমে উপলব্ধ।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "पर्यटन मंत्रालय ने AI for Tourism पर रिपोर्ट जारी की",
+    "one_liner": "पर्यटन सचिव भुवनेश्वर कुमार ने नई दिल्ली में 'AI for Tourism: Supporting India's Inbound Travel Economy' शीर्षक से एक रिपोर्ट जारी की।",
+    "summary": "पर्यटन मंत्रालय ने नई दिल्ली में वीजा (Visa) और एफटीआई कंसल्टिंग (FTI Consulting) द्वारा तैयार की गई 'AI for Tourism: Supporting India's Inbound Travel Economy' नामक रिपोर्ट जारी की। यह रिपोर्ट अंतर्राष्ट्रीय पर्यटक अनुभवों और वैश्विक पर्यटन प्रतिस्पर्धात्मकता को बढ़ाने के लिए कृत्रिम बुद्धिमत्ता (artificial intelligence), डिजिटल बुनियादी ढांचे और भारत पर्यटन स्टैक (India Tourism Stack) का लाभ उठाने का पता लगाती है।",
+    "points": [
+     "वीज़ा और एफटीआई कंसल्टिंग द्वारा तैयार रिपोर्ट पर्यटन सचिव भुवनेश्वर कुमार द्वारा नई दिल्ली में जारी की गई।",
+     "आने वाली यात्रा के लिए कृत्रिम बुद्धिमत्ता, डिजिटल बुनियादी ढांचे और सहज भुगतानों पर ध्यान केंद्रित करता है।",
+     "दिल्ली, उत्तर प्रदेश, कर्नाटक और राजस्थान में 400 से अधिक पर्यटन अनुभव एपीआई (APIs) के माध्यम से उपलब्ध हैं।",
+     "डिजिटल पहुंच में सुधार के लिए राष्ट्रीय पर्यटन डेटा एक्सचेंज (National Tourism Data Exchange - NTDE) का प्रस्ताव करता है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "'AI for Tourism: Supporting India's Inbound Travel Economy' रिपोर्ट किन संस्थाओं ने तैयार की?",
+      "options": [
+       "वीजा और एफटीआई कंसल्टिंग",
+       "IWAI और MoSPI",
+       "J-PAL दक्षिण एशिया और CLEAR दक्षिण एशिया",
+       "ASI और पर्यटन मंत्रालय"
+      ],
+      "explanation": "यह रिपोर्ट वीजा और एफटीआई कंसल्टिंग द्वारा तैयार की गई थी।"
+     },
+     {
+      "question": "रिपोर्ट के अनुसार भारतीय पुरातत्व सर्वेक्षण के कितने स्मारक एपीआई के माध्यम से उपलब्ध हैं?",
+      "options": [
+       "400",
+       "170",
+       "250",
+       "100"
+      ],
+      "explanation": "रिपोर्ट में उल्लेख किया गया है कि भारतीय पुरातत्व सर्वेक्षण के 170 स्मारक एपीआई के माध्यम से उपलब्ध हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पर्यटन मंत्रालयाने पर्यटनासाठी AI वरील अहवाल प्रसिद्ध केला",
+    "one_liner": "पर्यटन सचिव भुवनेश्वर कुमार यांनी नवी दिल्लीत 'AI फॉर टूरिझम: सपोर्टिंग इंडियाज इनबाउंड ट्रॅव्हल इकॉनॉमी' नावाचा अहवाल प्रसिद्ध केला.",
+    "summary": "पर्यटन मंत्रालयाने विसा (Visa) आणि एफटीआय कन्सल्टिंग (FTI Consulting) द्वारे तयार केलेला 'AI फॉर टूरिझम: सपोर्टिंग इंडियाज इनबाउंड ट्रॅव्हल इकॉनॉमी' हा अहवाल नवी दिल्लीत प्रसिद्ध केला. आंतरराष्ट्रीय पर्यटकांचा अनुभव आणि जागतिक पर्यटन स्पर्धात्मकता वाढवण्यासाठी कृत्रिम बुद्धिमत्ता (AI), डिजिटल पायाभूत सुविधा आणि इंडिया टूरिझम स्टॅकचा लाभ घेण्याचे हा अहवाल अन्वेषण करतो.",
+    "points": [
+     "विसा आणि एफटीआय कन्सल्टिंग द्वारे तयार केलेला अहवाल पर्यटन सचिव भुवनेश्वर कुमार यांच्या हस्ते नवी दिल्लीत प्रसिद्ध झाला.",
+     "येणाऱ्या प्रवासासाठी कृत्रिम बुद्धिमत्ता, डिजिटल पायाभूत सुविधा आणि अखंड देयक प्रणालीवर लक्ष केंद्रित केले आहे.",
+     "दिल्ली, उत्तर प्रदेश, कर्नाटक आणि राजस्थानमधील ४०० हून अधिक पर्यटन अनुभव API द्वारे उपलब्ध आहेत.",
+     "डिजिटल सुलभता सुधारण्यासाठी राष्ट्रीय पर्यटन डेटा एक्सचेंज (NTDE) प्रस्तावित करते."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "'AI फॉर टूरिझम: सपोर्टिंग इंडियाज इनबाउंड ट्रॅव्हल इकॉनॉमी' हा अहवाल कोणत्या संस्थांनी तयार केला आहे?",
+      "options": [
+       "विसा आणि एफटीआय कन्सल्टिंग",
+       "IWAI आणि MoSPI",
+       "J-PAL साऊथ आशिया आणि CLEAR साऊथ आशिया",
+       "ASI आणि पर्यटन मंत्रालय"
+      ],
+      "explanation": "हा अहवाल विसा आणि एफटीआय कन्सल्टिंग यांनी तयार केला आहे."
+     },
+     {
+      "question": "अहवालानुसार भारतीय पुरातत्व सर्वेक्षणाची (ASI) किती स्मारके API द्वारे उपलब्ध आहेत?",
+      "options": [
+       "४००",
+       "१७०",
+       "२५०",
+       "१००"
+      ],
+      "explanation": "अहवालात नमूद केले आहे की भारतीय पुरातत्व सर्वेक्षणाची १७० स्मारके API द्वारे उपलब्ध आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Tourism",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Visa",
+    "short": "",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "Archaeological Survey of India",
+    "short": "ASI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Archaeological Survey of India: New Delhi",
+    "bn": "ভারতীয় পুরাতত্ত্ব সর্বেক্ষণ-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय पुरातत्त्व सर्वेक्षण विभाग का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय पुरातत्त्व सर्वेक्षण विभाग चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Archaeological Survey of India was established in 1861",
+    "bn": "ভারতীয় পুরাতত্ত্ব সর্বেক্ষণ প্রতিষ্ঠিত হয় 1861 সালে",
+    "hi": "भारतीय पुरातत्त्व सर्वेक्षण विभाग की स्थापना: 1861",
+    "mr": "भारतीय पुरातत्त्व सर्वेक्षण विभाग ची स्थापना: 1861"
+   }
+  ]
+ },
+ {
+  "id": "5880936140d4",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "tamil_nadu",
+  "category": "schemes",
+  "tags": [
+   "State PSC",
+   "Police Bharti",
+   "SSC"
+  ],
+  "source_name": "PIB Chennai",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352533",
+  "answers": [
+   0,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Tamil Nadu: ICAR-CMFRI Distributes Seaweed Planting Material",
+    "one_liner": "ICAR-CMFRI Mandapam distributed two tonnes of seaweed planting material to 20 fisherwomen in Mangadu village, Tamil Nadu.",
+    "summary": "The Mandapam Regional Centre of ICAR-CMFRI distributed two tonnes of seaweed planting material to 20 fisherwomen of Mangadu village in Ramanathapuram district, Tamil Nadu. The distribution included 1.5 tonnes harvested under the Scheduled Caste Sub Plan and 500 kg developed under the Centre of Excellence programme sanctioned via PMMSY.",
+    "points": [
+     "Two tonnes of seaweed planting material distributed to 20 fisherwomen in Mangadu village, Ramanathapuram district.",
+     "1.5 tonnes harvested under the Scheduled Caste Sub Plan (SCSP) and 500 kg under the Centre of Excellence programme.",
+     "Mandapam Regional Centre is designated as a Centre of Excellence in Seaweed Cultivation by the Department of Fisheries.",
+     "Rs 1.50 crore was sanctioned under the Pradhan Mantri Matsya Sampada Yojana (PMMSY)."
+    ],
+    "static_gk": "ICAR-Central Marine Fisheries Research Institute (CMFRI) is headquartered in Kochi, Kerala.",
+    "mcqs": [
+     {
+      "question": "In which district is Mangadu village located where seaweed planting material was distributed?",
+      "options": [
+       "Ramanathapuram",
+       "Pudukkottai",
+       "Thanjavur",
+       "Madurai"
+      ],
+      "explanation": "The distribution was carried out for fisherwomen of Mangadu village in Ramanathapuram district."
+     },
+     {
+      "question": "How much financial assistance was sanctioned under PMMSY for the Centre of Excellence in Seaweed Cultivation at Mandapam?",
+      "options": [
+       "Rs 1.50 crore",
+       "Rs 2.00 crore",
+       "Rs 50 lakh",
+       "Rs 5.00 crore"
+      ],
+      "explanation": "Rs 1.50 crore was sanctioned under the Pradhan Mantri Matsya Sampada Yojana (PMMSY)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "তামিলনাড়ু: ICAR-CMFRI সামুদ্রিক শৈবাল রোপণের উপকরণ বিতরণ করেছে",
+    "one_liner": "ICAR-CMFRI মন্ডপম তামিলনাড়ুর মঙ্গাড়ু গ্রামের ২০ জন মৎস্যজীবী মহিলাকে দুই টন সামুদ্রিক শৈবাল রোপণের উপকরণ বিতরণ করেছে।",
+    "summary": "ICAR-CMFRI-এর মন্ডপম আঞ্চলিক কেন্দ্র তামিলনাড়ুর রামনাথপুরম জেলার মঙ্গাড়ু গ্রামের ২০ জন মৎস্যজীবী মহিলাকে দুই টন সামুদ্রিক শৈবাল রোপণের উপকরণ বিতরণ করেছে। এই বিতরণের মধ্যে ছিল তফসিলি জাতি উপ-পরিকল্পনার (SCSP) অধীনে সংগৃহীত ১.৫ টন এবং প্রধানমন্ত্রী মৎস্য সম্পদ যোজনা (PMMSY)-এর মাধ্যমে অনুমোদিত সেন্টার অফ এক্সিলেন্স কর্মসূচির অধীনে তৈরি ৫০০ কেজি শৈবাল।",
+    "points": [
+     "রামনাথপুরম জেলার মঙ্গাড়ু গ্রামের ২০ জন মৎস্যজীবী মহিলাকে দুই টন সামুদ্রিক শৈবাল রোপণের উপকরণ বিতরণ করা হয়েছে।",
+     "১.৫ টন তফসিলি জাতি উপ-পরিকল্পনার (SCSP) অধীনে এবং ৫০০ কেজি সেন্টার অফ এক্সিলেন্স কর্মসূচির অধীনে সংগৃহীত হয়েছে।",
+     "মন্ডপম আঞ্চলিক কেন্দ্র মৎস্য বিভাগ দ্বারা সামুদ্রিক শৈবাল চাষের সেন্টার অফ এক্সিলেন্স হিসেবে মনোনীত হয়েছে।",
+     "প্রধানমন্ত্রী মৎস্য সম্পদ যোজনা (PMMSY)-এর অধীনে ১.৫০ কোটি টাকা মঞ্জুর করা হয়েছে।"
+    ],
+    "static_gk": "ICAR-সেন্ট্রাল মেরিন ফিশারিজ রিসার্চ ইনস্টিটিউট (CMFRI)-এর সদর দপ্তর কেরালার কোচিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "মঙ্গাড়ু গ্রামটি কোন জেলায় অবস্থিত যেখানে সামুদ্রিক শৈবাল রোপণের উপকরণ বিতরণ করা হয়েছে?",
+      "options": [
+       "রামনাথপুরম",
+       "পুডুকোট্টাই",
+       "তাঞ্জাভুর",
+       "মাদুরাই"
+      ],
+      "explanation": "রামনাথপুরম জেলার মঙ্গাড়ু গ্রামের মৎস্যজীবী মহিলাদের জন্য এই বিতরণের আয়োজন করা হয়েছিল।"
+     },
+     {
+      "question": "মন্ডপমে সামুদ্রিক শৈবাল চাষের সেন্টার অফ এক্সিলেন্সের জন্য PMMSY-এর অধীনে কত আর্থিক সহায়তা মঞ্জুর করা হয়েছে?",
+      "options": [
+       "১.৫০ কোটি টাকা",
+       "২.০০ কোটি টাকা",
+       "৫০ লক্ষ টাকা",
+       "৫.০০ কোটি টাকা"
+      ],
+      "explanation": "প্রধানমন্ত্রী মৎস্য সম্পদ যোজনা (PMMSY)-এর অধীনে ১.৫০ কোটি টাকা মঞ্জুর করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "तमिलनाडु: ICAR-CMFRI ने समुद्री शैवाल रोपण सामग्री वितरित की",
+    "one_liner": "ICAR-CMFRI मंडपम ने तमिलनाडु के मंगाडु गांव में 20 महिला मछुआरों को दो टन समुद्री शैवाल रोपण सामग्री वितरित की।",
+    "summary": "ICAR-CMFRI के मंडपम क्षेत्रीय केंद्र ने तमिलनाडु के रामनाथपुरम जिले के मंगाडु गांव की 20 महिला मछुआरों को दो टन समुद्री शैवाल रोपण सामग्री वितरित की। वितरण में अनुसूचित जाति उप योजना के तहत 1.5 टन कटाई और PMMSY के माध्यम से स्वीकृत उत्कृष्टता केंद्र कार्यक्रम के तहत विकसित 500 किलोग्राम शामिल थे।",
+    "points": [
+     "रामनाथपुरम जिले के मंगाडु गांव में 20 महिला मछुआरों को दो टन समुद्री शैवाल रोपण सामग्री वितरित की गई।",
+     "अनुसूचित जाति उप योजना (SCSP) के तहत 1.5 टन की कटाई की गई और उत्कृष्टता केंद्र कार्यक्रम के तहत 500 किलोग्राम की कटाई की गई।",
+     "मंडपम क्षेत्रीय केंद्र को मत्स्य पालन विभाग द्वारा समुद्री शैवाल की खेती में उत्कृष्टता केंद्र के रूप में नामित किया गया है।",
+     "प्रधानमंत्री मत्स्य संपदा योजना (PMMSY) के तहत 1.50 करोड़ रुपये मंजूर किए गए।"
+    ],
+    "static_gk": "ICAR-केंद्रीय समुद्री मत्स्य अनुसंधान संस्थान (ICAR-Central Marine Fisheries Research Institute - CMFRI) का मुख्यालय कोच्चि, केरल में है।",
+    "mcqs": [
+     {
+      "question": "मंगाडु गांव किस जिले में स्थित है जहाँ समुद्री शैवाल रोपण सामग्री वितरित की गई थी?",
+      "options": [
+       "रामनाथपुरम",
+       "पुदुकोट्टई",
+       "तंजावुर",
+       "मदुरै"
+      ],
+      "explanation": "यह वितरण रामनाथपुरम जिले के मंगाडु गांव की महिला मछुआरों के लिए किया गया था।"
+     },
+     {
+      "question": "मंडपम में समुद्री शैवाल की खेती में उत्कृष्टता केंद्र के लिए PMMSY के तहत कितनी वित्तीय सहायता स्वीकृत की गई थी?",
+      "options": [
+       "1.50 करोड़ रुपये",
+       "2.00 करोड़ रुपये",
+       "50 लाख रुपये",
+       "5.00 करोड़ रुपये"
+      ],
+      "explanation": "प्रधानमंत्री मत्स्य संपदा योजना (PMMSY) के तहत 1.50 करोड़ रुपये स्वीकृत किए गए थे।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "तामिळनाडू: ICAR-CMFRI कडून सीवीड लागवड साहित्याचे वाटप",
+    "one_liner": "ICAR-CMFRI मंडपमने तामिळनाडूतील मंगाडू गावातील २० महिला मच्छिमारांना दोन टन सीवीड लागवड साहित्य वाटप केले.",
+    "summary": "ICAR-CMFRI च्या मंडपम प्रादेशिक केंद्राने तामिळनाडूच्या रामनाथपुरम जिल्ह्यातील मंगाडू गावातील २० महिला मच्छिमारांना दोन टन सीवीड (Seaweed) लागवड साहित्याचे वाटप केले. या वाटपात अनुसूचित जाती उपयोजनेअंतर्गत (Scheduled Caste Sub Plan) गोळा केलेले १.५ टन आणि PMMSY द्वारे मंजूर सेंटर ऑफ एक्सलन्स कार्यक्रमांतर्गत विकसित केलेले ५०० किलो साहित्य समाविष्ट होते.",
+    "points": [
+     "रामनाथपुरम जिल्ह्यातील मंगाडू गावातील २० महिला मच्छिमारांना दोन टन सीवीड लागवड साहित्य वाटप केले.",
+     "अनुसूचित जाती उपयोजनेअंतर्गत (SCSP) १.५ टन आणि सेंटर ऑफ एक्सलन्स कार्यक्रमांतर्गत ५०० किलोचे वाटप.",
+     "मंडपम प्रादेशिक केंद्राला मत्स्यव्यवसाय विभागाद्वारे सीवीड लागवडीतील सेंटर ऑफ एक्सलन्स म्हणून घोषित केले आहे.",
+     "प्रधानमंत्री मत्स्य संपदा योजना (PMMSY) अंतर्गत १.५० कोटी रुपये मंजूर करण्यात आले."
+    ],
+    "static_gk": "ICAR-केंद्रीय सागरी मत्स्यव्यवसाय संशोधन संस्था (CMFRI) चे मुख्यालय कोची, केरळ येथे आहे.",
+    "mcqs": [
+     {
+      "question": "सीवीड लागवड साहित्य वाटप केलेले मंगाडू गाव कोणत्या जिल्ह्यात आहे?",
+      "options": [
+       "रामनाथपुरम",
+       "पुदुकोट्टाय",
+       "तंजावर",
+       "मदुराई"
+      ],
+      "explanation": "रामनाथपुरम जिल्ह्यातील मंगाडू गावातील महिला मच्छिमारांसाठी हे वाटप करण्यात आले."
+     },
+     {
+      "question": "मंडपम येथील सीवीड कल्टिव्हेशनमधील सेंटर ऑफ एक्सलन्ससाठी PMMSY अंतर्गत किती आर्थिक मदत मंजूर करण्यात आली?",
+      "options": [
+       "१.५० कोटी रुपये",
+       "२.०० कोटी रुपये",
+       "५० लाख रुपये",
+       "५.०० कोटी रुपये"
+      ],
+      "explanation": "प्रधानमंत्री मत्स्य संपदा योजना (PMMSY) अंतर्गत १.५० कोटी रुपये मंजूर करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Mandapam Regional Centre of ICAR-CMFRI",
+    "short": "ICAR-CMFRI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Tamil Nadu",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Tamil Nadu: Chennai",
+    "bn": "তামিলনাড়ু-এর রাজধানী: চেন্নাই",
+    "hi": "तमिल नाडु की राजधानी: चेन्नई",
+    "mr": "तमिळनाडू ची राजधानी: चेन्नई"
+   }
+  ]
+ },
+ {
+  "id": "f8d759e1a11c",
+  "date": "2026-12-21",
+  "time": "2026-12-21T18:53+05:30",
+  "region": "rajasthan",
+  "category": "national",
+  "tags": [
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Jaipur",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352524",
+  "answers": [
+   2,
+   3
+  ],
+  "langs": {
+   "en": {
+    "title": "13 Trauma Centres to Become Operational on Rajasthan National Highways",
+    "one_liner": "NHAI, Rajasthan Government, and NHM are operationalizing 13 trauma centres along major expressways to provide emergency medical care to road accident victims.",
+    "summary": "The National Highways Authority of India (NHAI), in collaboration with the Rajasthan government and the National Health Mission, is launching 13 trauma centres along the Delhi-Vadodara Expressway (NE-4) and the Amritsar-Jamnagar Corridor (NH-754A). These centres, located at Wayside Amenities, aim to provide immediate life-saving medical assistance to accident victims. The initiative covers seven districts, including Alwar, Dausa, Sawai Madhopur, Kota, Bikaner, Phalodi, and Jodhpur, significantly improving emergency healthcare infrastructure on state highways.",
+    "points": [
+     "13 trauma centres are being operationalized on NE-4 and NH-754A.",
+     "The project is a joint effort between NHAI, the Rajasthan government, and the National Health Mission.",
+     "The initiative covers seven districts: Alwar, Dausa, Sawai Madhopur, Kota, Bikaner, Phalodi, and Jodhpur.",
+     "Trauma centres are situated at Wayside Amenities along access-controlled highways."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "How many trauma centres are being made operational on National Highways in Rajasthan under this initiative?",
+      "options": [
+       "7",
+       "10",
+       "13",
+       "15"
+      ],
+      "explanation": "The initiative involves making a total of 13 trauma centres operational on the Delhi-Vadodara Expressway and the Amritsar-Jamnagar Corridor."
+     },
+     {
+      "question": "Which of the following organizations is NOT a partner in the trauma centre initiative in Rajasthan?",
+      "options": [
+       "National Highways Authority of India",
+       "National Health Mission",
+       "Government of Rajasthan",
+       "Indian Railways"
+      ],
+      "explanation": "The initiative is a joint effort between NHAI, the Government of Rajasthan, and the National Health Mission."
+     }
+    ]
+   },
+   "bn": {
+    "title": "রাজস্থানের জাতীয় সড়কগুলিতে ১৩টি ট্রমা সেন্টার চালু হতে চলেছে",
+    "one_liner": "NHAI, রাজস্থান সরকার এবং NHM সড়ক দুর্ঘটনায় আহতদের জরুরি চিকিৎসা প্রদানের জন্য প্রধান এক্সপ্রেসওয়েগুলির পাশে ১৩টি ট্রমা সেন্টার চালু করছে।",
+    "summary": "ন্যাশনাল হাইওয়ে অথরিটি অফ ইন্ডিয়া (NHAI), রাজস্থান সরকার এবং ন্যাশনাল হেলথ মিশন (NHM)-এর সহযোগিতায় দিল্লি-বড়োদরা এক্সপ্রেসওয়ে (NE-4) এবং অমৃতসর-জামনগর করিডোর (NH-754A)-এর পাশে ১৩টি ট্রমা সেন্টার চালু করছে। ওয়েসাইড অ্যামেনিটিজ-এ অবস্থিত এই কেন্দ্রগুলির লক্ষ্য হলো সড়ক দুর্ঘটনায় আহতদের তাৎক্ষণিক জীবনদায়ী চিকিৎসা প্রদান করা। এই উদ্যোগটি আলওয়ার, দৌসা, সওয়াই মাধোপুর, কোটা, বিকানের, ফালোদি এবং যোধপুর সহ সাতটি জেলাকে কভার করে, যা রাজ্যের জাতীয় সড়কগুলিতে জরুরি স্বাস্থ্য পরিকাঠামোকে উল্লেখযোগ্যভাবে উন্নত করবে।",
+    "points": [
+     "NE-4 এবং NH-754A-তে ১৩টি ট্রমা সেন্টার চালু করা হচ্ছে।",
+     "এই প্রকল্পটি NHAI, রাজস্থান সরকার এবং ন্যাশনাল হেলথ মিশনের একটি যৌথ প্রচেষ্টা।",
+     "এই উদ্যোগটি সাতটি জেলাকে কভার করে: আলওয়ার, দৌসা, সওয়াই মাধোপুর, কোটা, বিকানের, ফালোদি এবং যোধপুর।",
+     "ট্রমা সেন্টারগুলি অ্যাক্সেস-কন্ট্রোলড হাইওয়ের পাশে ওয়েসাইড অ্যামেনিটিজ-এ অবস্থিত।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "এই উদ্যোগের অধীনে রাজস্থানের জাতীয় সড়কগুলিতে কতগুলি ট্রমা সেন্টার চালু করা হচ্ছে?",
+      "options": [
+       "৭",
+       "১০",
+       "১৩",
+       "১৫"
+      ],
+      "explanation": "এই উদ্যোগে দিল্লি-বড়োদরা এক্সপ্রেসওয়ে এবং অমৃতসর-জামনগর করিডোরে মোট ১৩টি ট্রমা সেন্টার চালু করা হচ্ছে।"
+     },
+     {
+      "question": "নিচের কোন সংস্থাটি রাজস্থানের ট্রমা সেন্টার উদ্যোগের অংশীদার নয়?",
+      "options": [
+       "ন্যাশনাল হাইওয়ে অথরিটি অফ ইন্ডিয়া",
+       "ন্যাশনাল হেলথ মিশন",
+       "রাজস্থান সরকার",
+       "ইন্ডিয়ান রেলওয়েজ"
+      ],
+      "explanation": "এই উদ্যোগটি NHAI, রাজস্থান সরকার এবং ন্যাশনাল হেলথ মিশনের একটি যৌথ প্রচেষ্টা।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "राजस्थान के राष्ट्रीय राजमार्गों पर 13 ट्रॉमा सेंटर होंगे चालू",
+    "one_liner": "NHAI, राजस्थान सरकार और NHM सड़क दुर्घटना पीड़ितों को आपातकालीन चिकित्सा देखभाल प्रदान करने के लिए प्रमुख एक्सप्रेसवे के साथ 13 ट्रॉमा सेंटर शुरू कर रहे हैं।",
+    "summary": "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI), राजस्थान सरकार और राष्ट्रीय स्वास्थ्य मिशन (NHM) के सहयोग से दिल्ली-वडोदरा एक्सप्रेसवे (NE-4) और अमृतसर-जामनगर कॉरिडोर (NH-754A) के साथ 13 ट्रॉमा सेंटर शुरू कर रहा है। वेसाइड एमेनिटीज पर स्थित इन केंद्रों का उद्देश्य दुर्घटना पीड़ितों को तत्काल जीवन रक्षक चिकित्सा सहायता प्रदान करना है। इस पहल में अलवर, दौसा, सवाई माधोपुर, कोटा, बीकानेर, फलोदी और जोधपुर सहित सात जिले शामिल हैं, जो राज्य के राजमार्गों पर आपातकालीन स्वास्थ्य सेवा के बुनियादी ढांचे में काफी सुधार करते हैं।",
+    "points": [
+     "NE-4 और NH-754A पर 13 ट्रॉमा सेंटर चालू किए जा रहे हैं।",
+     "यह परियोजना NHAI, राजस्थान सरकार और राष्ट्रीय स्वास्थ्य मिशन के बीच एक संयुक्त प्रयास है।",
+     "इस पहल में सात जिले शामिल हैं: अलवर, दौसा, सवाई माधोपुर, कोटा, बीकानेर, फलोदी और जोधपुर।",
+     "ट्रॉमा सेंटर एक्सेस-контроллеड (पहुंच-नियंत्रित) राजमार्गों पर वेसाइड एमेनिटीज (मार्ग सुविधाएं) में स्थित हैं।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "इस पहल के तहत राजस्थान में राष्ट्रीय राजमार्गों पर कितने ट्रॉमा सेंटर चालू किए जा रहे हैं?",
+      "options": [
+       "7",
+       "10",
+       "13",
+       "15"
+      ],
+      "explanation": "इस पहल में दिल्ली-वडोदरा एक्सप्रेसवे और अमृतसर-जामनगर कॉरिडोर पर कुल 13 ट्रॉमा सेंटर चालू करना शामिल है।"
+     },
+     {
+      "question": "निम्नलिखित में से कौन सा संगठन राजस्थान में ट्रॉमा सेंटर पहल में भागीदार नहीं है?",
+      "options": [
+       "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण",
+       "राष्ट्रीय स्वास्थ्य मिशन",
+       "राजस्थान सरकार",
+       "भारतीय रेलवे"
+      ],
+      "explanation": "यह पहल NHAI, राजस्थान सरकार और राष्ट्रीय स्वास्थ्य मिशन के बीच एक संयुक्त प्रयास है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "राजस्थानातील राष्ट्रीय महामार्गांवर १३ ट्रॉमा सेंटर सुरू होणार",
+    "one_liner": "रस्ते अपघातातील मृतांना तातडीची वैद्यकीय मदत देण्यासाठी NHAI, राजस्थान सरकार आणि NHM प्रमुख द्रुतगती मार्गांवर १३ ट्रॉमा सेंटर सुरू करत आहेत.",
+    "summary": "भारतीय राष्ट्रीय महामार्ग प्राधिकरणाने (NHAI) राजस्थान सरकार आणि राष्ट्रीय आरोग्य अभियानाच्या (National Health Mission - NHM) सहकार्याने दिल्ली-वडोदरा द्रुतगती महामार्ग (NE-4) आणि अमृतसर-जामनगर कॉरिडोअर (NH-754A) वर १३ ट्रॉमा सेंटर सुरू करण्याचे ठरवले आहे. वेसाइड अमेनिटीज (Wayside Amenities) येथे स्थित ही केंद्र अपघातातील पीडितांना तात्काळ जीवनരക്ഷक वैद्यकीय मदत देण्याच्या उद्देशाने सुरू केली जात आहेत. या उपक्रमामध्ये अलवर, दौसा, सवाई माधोपुर, कोटा, बिकानेर, फलोदी आणि जोधपूर या सात जिल्ह्यांचा समावेश असून, यामुळे राज्य महामार्गांवरील आणीबाणीच्या आरोग्य सेवेची पायाभूत सुविधा मोठ्या प्रमाणात सुधारणार आहे.",
+    "points": [
+     "NE-4 आणि NH-754A वर १३ ट्रॉमा सेंटर कार्यान्वित केले जात आहेत.",
+     "हा प्रकल्प NHAI, राजस्थान सरकार आणि राष्ट्रीय आरोग्य अभियान (NHM) यांच्या संयुक्त प्रयत्नांचा भाग आहे.",
+     "या उपक्रमात अलवर, दौसा, सवाई माधोपुर, कोटा, बिकानेर, फलोदी आणि जोधपूर या सात जिल्ह्यांचा समावेश आहे.",
+     "प्रवेश-नियंत्रित महामार्गांवरील वेसाइड अमेनिटीज येथे ही ट्रॉमा सेंटर स्थापन करण्यात आली आहेत."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "राजस्थानातील राष्ट्रीय महामार्गांवरील या उपक्रमांतर्गत किती ट्रॉमा सेंटर सुरू करण्यात येत आहेत?",
+      "options": [
+       "7",
+       "10",
+       "13",
+       "15"
+      ],
+      "explanation": "या उपक्रमात दिल्ली-वडोदरा द्रुतगती महामार्ग आणि अमृतसर-जामनगर कॉरिडोअरवर एकूण १३ ट्रॉमा सेंटर कार्यान्वित करणे समाविष्ट आहे."
+     },
+     {
+      "question": "खालीलपैकी कोणती संस्था राजस्थानातील ट्रॉमा सेंटर उपक्रमात भागीदार नाही?",
+      "options": [
+       "भारतीय राष्ट्रीय महामार्ग प्राधिकरण",
+       "राष्ट्रीय आरोग्य अभियान",
+       "राजस्थान सरकार",
+       "भारतीय रेल्वे"
+      ],
+      "explanation": "हा उपक्रम NHAI, राजस्थान सरकार आणि राष्ट्रीय आरोग्य अभियानाचा संयुक्त प्रयत्न आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Highways Authority of India",
+    "short": "NHAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Health Mission",
+    "short": "NHM",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Rajasthan",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Road Transport and Highways",
+    "short": "MoRTH",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Rajasthan: Jaipur",
+    "bn": "রাজস্থান-এর রাজধানী: জয়পুর",
+    "hi": "राजस्थान की राजधानी: जयपुर",
+    "mr": "राजस्थान ची राजधानी: जयपूर"
+   }
+  ]
+ },
+ {
   "id": "622cb5b5de1f",
   "date": "2026-12-21",
   "time": "2026-12-21T14:57+05:30",

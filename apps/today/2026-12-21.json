@@ -2,6 +2,1154 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "bffe1c405dd1",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "science",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352328",
+   "text": {
+    "title": "National Ayurveda AI Challenge Concludes at IIT Bombay",
+    "one_liner": "IIT Bombay hosted the finale of AyushTech Innovate: National Open Ayurveda AI Challenge featuring solutions built on AyurParam.",
+    "summary": "The national finale of AyushTech Innovate: National Open Ayurveda AI Challenge concluded at IIT Bombay. Organized by Techfest, IIT Bombay, alongside the Ministry of Ayush and AIIA-iCAINE, the event brought together 64 interdisciplinary teams comprising Ayurveda and technology students. Thirty-four teams presented prototypes leveraging AyurParam, IIT Bombay's open-source 2.9-billion-parameter Ayurveda Large Language Model. A total prize pool of ₹1.5 lakh was awarded by AIIA to the top three winning teams.",
+    "key_points": [
+     "National finale of AyushTech Innovate held at IIT Bombay from December 15 to 18.",
+     "Participants developed solutions using AyurParam, a 2.9-billion-parameter Ayurveda LLM.",
+     "Teams required at least one Ayurveda student (BAMS, MD, or PhD) collaborating with tech students.",
+     "Total prize pool of ₹1.5 lakh provided by All India Institute of Ayurveda for top three teams."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the parameter size of 'AyurParam', the open-source Ayurveda Large Language Model developed by IIT Bombay?",
+     "options": [
+      "1.5 billion parameters",
+      "2.9 billion parameters",
+      "7.0 billion parameters",
+      "13.0 billion parameters"
+     ],
+     "answer": 1,
+     "explanation": "AyurParam is IIT Bombay's open-source 2.9-billion-parameter Ayurveda Large Language Model used by participants during the challenge."
+    },
+    {
+     "question": "AyushTech Innovate was launched during the foundation day celebration of which incubation centre?",
+     "options": [
+      "AIIA-iCAINE",
+      "SINE IIT Bombay",
+      "Atal Incubation Centre",
+      "C-CAMP"
+     ],
+     "answer": 0,
+     "explanation": "The challenge was launched on October 29, 2026, during the sixth Foundation Day of AIIA-iCAINE, the incubation centre of AIIA."
+    }
+   ],
+   "mcq": {
+    "question": "What is the parameter size of 'AyurParam', the open-source Ayurveda Large Language Model developed by IIT Bombay?",
+    "options": [
+     "1.5 billion parameters",
+     "2.9 billion parameters",
+     "7.0 billion parameters",
+     "13.0 billion parameters"
+    ],
+    "answer": 1,
+    "explanation": "AyurParam is IIT Bombay's open-source 2.9-billion-parameter Ayurveda Large Language Model used by participants during the challenge."
+   },
+   "gk": [],
+   "importance": 6,
+   "en": {
+    "title": "National Ayurveda AI Challenge Concludes at IIT Bombay",
+    "one_liner": "IIT Bombay hosted the finale of AyushTech Innovate: National Open Ayurveda AI Challenge featuring solutions built on AyurParam.",
+    "summary": "The national finale of AyushTech Innovate: National Open Ayurveda AI Challenge concluded at IIT Bombay. Organized by Techfest, IIT Bombay, alongside the Ministry of Ayush and AIIA-iCAINE, the event brought together 64 interdisciplinary teams comprising Ayurveda and technology students. Thirty-four teams presented prototypes leveraging AyurParam, IIT Bombay's open-source 2.9-billion-parameter Ayurveda Large Language Model. A total prize pool of ₹1.5 lakh was awarded by AIIA to the top three winning teams.",
+    "key_points": [
+     "National finale of AyushTech Innovate held at IIT Bombay from December 15 to 18.",
+     "Participants developed solutions using AyurParam, a 2.9-billion-parameter Ayurveda LLM.",
+     "Teams required at least one Ayurveda student (BAMS, MD, or PhD) collaborating with tech students.",
+     "Total prize pool of ₹1.5 lakh provided by All India Institute of Ayurveda for top three teams."
+    ]
+   }
+  },
+  {
+   "id": "dcc6691e9aad",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC",
+    "Bank"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352326",
+   "text": {
+    "title": "Centre Approves Financial Aid under Journalist Welfare Scheme",
+    "one_liner": "Government approved financial aid of ₹1.22 crore across 37 cases in FY 2026-27 under the Journalist Welfare Scheme.",
+    "summary": "The Central Government approved financial assistance for 35 families of deceased journalists and two journalists suffering from severe ailments under the Journalist Welfare Scheme (JWS). During FY 2026-27, 37 cases worth ₹1.22 crore have been cleared. Since FY 2014-15, the JWS has disbursed over ₹20.63 crore across 493 cases. The scheme covers both accredited and non-accredited journalists, offering one-time ex-gratia relief for death, disability, or serious illness.",
+    "key_points": [
+     "Financial aid approved for 35 families of deceased journalists and 2 ailing journalists.",
+     "A total of ₹1.22 crore approved under JWS in FY 2026-27 so far.",
+     "Over ₹20.63 crore provided to 493 journalists and their families since FY 2014-15.",
+     "The JWS Committee is chaired by the Secretary, Ministry of Information and Broadcasting."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Who chairs the Journalist Welfare Scheme (JWS) Committee?",
+     "options": [
+      "Principal Director General of Press Information Bureau",
+      "Secretary, Ministry of Information and Broadcasting",
+      "Union Minister of Information and Broadcasting",
+      "Chairman of the Press Council of India"
+     ],
+     "answer": 1,
+     "explanation": "The JWS Committee is chaired by the Secretary, Ministry of Information and Broadcasting."
+    },
+    {
+     "question": "How much financial assistance has been provided under the Journalist Welfare Scheme since FY 2014-15?",
+     "options": [
+      "Over ₹10.50 crore across 250 cases",
+      "Over ₹50.00 crore across 1,000 cases",
+      "Over ₹20.63 crore across 493 cases",
+      "Over ₹1.22 crore across 37 cases"
+     ],
+     "answer": 2,
+     "explanation": "Since FY 2014-15, the Government has provided over ₹20.63 crore in 493 cases under the Journalist Welfare Scheme."
+    }
+   ],
+   "mcq": {
+    "question": "Who chairs the Journalist Welfare Scheme (JWS) Committee?",
+    "options": [
+     "Principal Director General of Press Information Bureau",
+     "Secretary, Ministry of Information and Broadcasting",
+     "Union Minister of Information and Broadcasting",
+     "Chairman of the Press Council of India"
+    ],
+    "answer": 1,
+    "explanation": "The JWS Committee is chaired by the Secretary, Ministry of Information and Broadcasting."
+   },
+   "gk": [
+    "Headquarters of Ministry of Information and Broadcasting: New Delhi",
+    "Headquarters of Press Information Bureau: National Media Centre, New Delhi",
+    "Press Information Bureau was established in 1919"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "Centre Approves Financial Aid under Journalist Welfare Scheme",
+    "one_liner": "Government approved financial aid of ₹1.22 crore across 37 cases in FY 2026-27 under the Journalist Welfare Scheme.",
+    "summary": "The Central Government approved financial assistance for 35 families of deceased journalists and two journalists suffering from severe ailments under the Journalist Welfare Scheme (JWS). During FY 2026-27, 37 cases worth ₹1.22 crore have been cleared. Since FY 2014-15, the JWS has disbursed over ₹20.63 crore across 493 cases. The scheme covers both accredited and non-accredited journalists, offering one-time ex-gratia relief for death, disability, or serious illness.",
+    "key_points": [
+     "Financial aid approved for 35 families of deceased journalists and 2 ailing journalists.",
+     "A total of ₹1.22 crore approved under JWS in FY 2026-27 so far.",
+     "Over ₹20.63 crore provided to 493 journalists and their families since FY 2014-15.",
+     "The JWS Committee is chaired by the Secretary, Ministry of Information and Broadcasting."
+    ]
+   }
+  },
+  {
+   "id": "4bcbcc4d86e6",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "defence",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352412",
+   "text": {
+    "title": "Indian Coast Guard Commissions Fast Patrol Vessel Aparajit",
+    "one_liner": "Indian Coast Guard commissioned indigenous new-generation Fast Patrol Vessel 'Aparajit' built by Goa Shipyard Limited.",
+    "summary": "The Indian Coast Guard (ICG) commissioned 'Aparajit', a new-generation Fast Patrol Vessel (FPV) designed and built indigenously by Goa Shipyard Limited (GSL). Commissioned on December 21, 2026, by Inspector General Bhisham Sharma, Commander Coast Guard Region (West), the ship will boost maritime surveillance, search and rescue operations, coastal security, and marine environmental protection under the Make-in-India initiative.",
+    "key_points": [
+     "Fast Patrol Vessel (FPV) 'Aparajit' commissioned into the Indian Coast Guard on 21 December 2026.",
+     "Indigenously designed and constructed by Goa Shipyard Limited (GSL).",
+     "Commissioned by Commander, Coast Guard Region (West) Inspector General Bhisham Sharma.",
+     "Vessel will undertake coastal security, law enforcement, search and rescue, and environmental protection."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which shipyard designed and constructed the newly commissioned Fast Patrol Vessel 'Aparajit'?",
+     "options": [
+      "Mazagon Dock Shipbuilders Limited",
+      "Cochin Shipyard Limited",
+      "Goa Shipyard Limited",
+      "Garden Reach Shipbuilders & Engineers"
+     ],
+     "answer": 2,
+     "explanation": "ICGS Aparajit was indigenously designed and built by Goa Shipyard Limited (GSL)."
+    },
+    {
+     "question": "What type of vessel is the newly commissioned ICGS 'Aparajit'?",
+     "options": [
+      "Fast Patrol Vessel",
+      "Offshore Patrol Vessel",
+      "Pollution Control Vessel",
+      "Fleet Replenishment Tanker"
+     ],
+     "answer": 0,
+     "explanation": "ICGS Aparajit is a new-generation Fast Patrol Vessel (FPV) commissioned into the Indian Coast Guard."
+    }
+   ],
+   "mcq": {
+    "question": "Which shipyard designed and constructed the newly commissioned Fast Patrol Vessel 'Aparajit'?",
+    "options": [
+     "Mazagon Dock Shipbuilders Limited",
+     "Cochin Shipyard Limited",
+     "Goa Shipyard Limited",
+     "Garden Reach Shipbuilders & Engineers"
+    ],
+    "answer": 2,
+    "explanation": "ICGS Aparajit was indigenously designed and built by Goa Shipyard Limited (GSL)."
+   },
+   "gk": [
+    "Headquarters of Indian Coast Guard: New Delhi",
+    "Indian Coast Guard was established in 1978",
+    "Headquarters of Goa Shipyard Limited: Goa",
+    "Goa Shipyard Limited was established in 1957"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Indian Coast Guard Commissions Fast Patrol Vessel Aparajit",
+    "one_liner": "Indian Coast Guard commissioned indigenous new-generation Fast Patrol Vessel 'Aparajit' built by Goa Shipyard Limited.",
+    "summary": "The Indian Coast Guard (ICG) commissioned 'Aparajit', a new-generation Fast Patrol Vessel (FPV) designed and built indigenously by Goa Shipyard Limited (GSL). Commissioned on December 21, 2026, by Inspector General Bhisham Sharma, Commander Coast Guard Region (West), the ship will boost maritime surveillance, search and rescue operations, coastal security, and marine environmental protection under the Make-in-India initiative.",
+    "key_points": [
+     "Fast Patrol Vessel (FPV) 'Aparajit' commissioned into the Indian Coast Guard on 21 December 2026.",
+     "Indigenously designed and constructed by Goa Shipyard Limited (GSL).",
+     "Commissioned by Commander, Coast Guard Region (West) Inspector General Bhisham Sharma.",
+     "Vessel will undertake coastal security, law enforcement, search and rescue, and environmental protection."
+    ]
+   }
+  },
+  {
+   "id": "8875dc9d4b34",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "national",
+   "region": "maharashtra",
+   "state": "Maharashtra",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Railways",
+    "State PSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352387",
+   "text": {
+    "title": "NHAI Awards Contract for Six-Laning of Kagal–Satara Section",
+    "one_liner": "NHAI awarded a contract for the balance six-laning work of the Kagal-Satara section on NH-48 in Maharashtra to M/s. Agrawal Infrabuild Private Limited.",
+    "summary": "The National Highways Authority of India has issued a Letter of Acceptance to M/s. Agrawal Infrabuild Private Limited for completing the balance work of the 56.2 km long six-laning of the Kagal-Satara section of NH-48 in Maharashtra. Costing Rs. 944.82 crore on EPC mode, the project aims to improve traffic flow, enhance safety, and strengthen connectivity between southern Maharashtra, Pune, and Bengaluru.",
+    "key_points": [
+     "Project involves 56.2 km long six-laning of Kagal-Satara section (Package-I) of NH-48 in Maharashtra.",
+     "Awarded to M/s. Agrawal Infrabuild Private Limited at a cost of Rs. 944.82 crore on EPC mode.",
+     "Previous contract with M/s. Roadways Solution India Infra Ltd was terminated due to contract defaults.",
+     "Enhances connectivity across Kagal, Kolhapur, Sangli, Karad, Satara, and links to NH-166."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which company has been awarded the contract for completing the remaining six-laning work of the Kagal-Satara section?",
+     "options": [
+      "M/s. Agrawal Infrabuild Private Limited",
+      "M/s. Roadways Solution India Infra Ltd.",
+      "Larsen & Toubro Limited",
+      "Tata Projects Limited"
+     ],
+     "answer": 0,
+     "explanation": "The balance work of the Kagal-Satara section on NH-48 was awarded to M/s. Agrawal Infrabuild Private Limited."
+    },
+    {
+     "question": "What is the total length of the Kagal-Satara section (Package-I) of NH-48 covered under this contract?",
+     "options": [
+      "45.5 km",
+      "56.2 km",
+      "65.0 km",
+      "72.4 km"
+     ],
+     "answer": 1,
+     "explanation": "The contract is for the balance work of the 56.2 km long six-laning of the Kagal-Satara section."
+    }
+   ],
+   "mcq": {
+    "question": "Which company has been awarded the contract for completing the remaining six-laning work of the Kagal-Satara section?",
+    "options": [
+     "M/s. Agrawal Infrabuild Private Limited",
+     "M/s. Roadways Solution India Infra Ltd.",
+     "Larsen & Toubro Limited",
+     "Tata Projects Limited"
+    ],
+    "answer": 0,
+    "explanation": "The balance work of the Kagal-Satara section on NH-48 was awarded to M/s. Agrawal Infrabuild Private Limited."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "NHAI Awards Contract for Six-Laning of Kagal–Satara Section",
+    "one_liner": "NHAI awarded a contract for the balance six-laning work of the Kagal-Satara section on NH-48 in Maharashtra to M/s. Agrawal Infrabuild Private Limited.",
+    "summary": "The National Highways Authority of India has issued a Letter of Acceptance to M/s. Agrawal Infrabuild Private Limited for completing the balance work of the 56.2 km long six-laning of the Kagal-Satara section of NH-48 in Maharashtra. Costing Rs. 944.82 crore on EPC mode, the project aims to improve traffic flow, enhance safety, and strengthen connectivity between southern Maharashtra, Pune, and Bengaluru.",
+    "key_points": [
+     "Project involves 56.2 km long six-laning of Kagal-Satara section (Package-I) of NH-48 in Maharashtra.",
+     "Awarded to M/s. Agrawal Infrabuild Private Limited at a cost of Rs. 944.82 crore on EPC mode.",
+     "Previous contract with M/s. Roadways Solution India Infra Ltd was terminated due to contract defaults.",
+     "Enhances connectivity across Kagal, Kolhapur, Sangli, Karad, Satara, and links to NH-166."
+    ]
+   }
+  },
+  {
+   "id": "c28e60fad30a",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "science",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352379",
+   "text": {
+    "title": "Scientists Design Microscopic Traps to Extend Antibiotic Lifespan",
+    "one_liner": "Researchers designed cationic proamyloidogenic peptides that act as antibiotic adjuvants, sensitizing Gram-negative bacteria and extending existing antibiotic effectiveness.",
+    "summary": "A collaborative team led by Prof Anirban Bhunia of the Bose Institute along with international and national institutes has developed rationally designed cationic, 23-amino-acid proamyloidogenic peptides. These peptides do not kill bacteria directly but weaken their outer membrane by targeting lipopolysaccharides and self-assembling into amyloid-like structures. This allows existing antibiotics like tobramycin to enter at reduced doses, helping combat antimicrobial resistance.",
+    "key_points": [
+     "Developed by researchers from Bose Institute, SERI, NUS, IISc, and Saha Institute of Nuclear Physics.",
+     "Utilizes rationally designed, cationic, 23-amino-acid proamyloidogenic peptides as antibiotic adjuvants.",
+     "Peptides interact with lipopolysaccharides to disrupt the outer membrane of Gram-negative bacteria.",
+     "Combination with half-doses of antibiotics effectively reduced bacterial burden in experimental infection models."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Who led the collaborative research team from the Bose Institute that designed the proamyloidogenic peptides?",
+     "options": [
+      "Prof Anirban Bhunia",
+      "Prof R. Lakshminarayanan",
+      "Dr. Dares Ahamad",
+      "Dr. N. J. Muthukumar"
+     ],
+     "answer": 0,
+     "explanation": "The collaborative research team was led by Prof Anirban Bhunia of Bose Institute."
+    },
+    {
+     "question": "What is the main function of the newly designed proamyloidogenic peptides in combating bacteria?",
+     "options": [
+      "Directly killing bacteria through toxin release",
+      "Acting as antibiotic adjuvants to sensitize Gram-negative bacteria by targeting outer membrane components",
+      "Replacing antibiotics entirely with plant-based extracts",
+      "Preventing bacterial reproduction through genetic mutation"
+     ],
+     "answer": 1,
+     "explanation": "The peptides function as antibiotic adjuvants, targeting outer membrane components to allow existing antibiotics to work effectively at reduced doses."
+    }
+   ],
+   "mcq": {
+    "question": "Who led the collaborative research team from the Bose Institute that designed the proamyloidogenic peptides?",
+    "options": [
+     "Prof Anirban Bhunia",
+     "Prof R. Lakshminarayanan",
+     "Dr. Dares Ahamad",
+     "Dr. N. J. Muthukumar"
+    ],
+    "answer": 0,
+    "explanation": "The collaborative research team was led by Prof Anirban Bhunia of Bose Institute."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "Scientists Design Microscopic Traps to Extend Antibiotic Lifespan",
+    "one_liner": "Researchers designed cationic proamyloidogenic peptides that act as antibiotic adjuvants, sensitizing Gram-negative bacteria and extending existing antibiotic effectiveness.",
+    "summary": "A collaborative team led by Prof Anirban Bhunia of the Bose Institute along with international and national institutes has developed rationally designed cationic, 23-amino-acid proamyloidogenic peptides. These peptides do not kill bacteria directly but weaken their outer membrane by targeting lipopolysaccharides and self-assembling into amyloid-like structures. This allows existing antibiotics like tobramycin to enter at reduced doses, helping combat antimicrobial resistance.",
+    "key_points": [
+     "Developed by researchers from Bose Institute, SERI, NUS, IISc, and Saha Institute of Nuclear Physics.",
+     "Utilizes rationally designed, cationic, 23-amino-acid proamyloidogenic peptides as antibiotic adjuvants.",
+     "Peptides interact with lipopolysaccharides to disrupt the outer membrane of Gram-negative bacteria.",
+     "Combination with half-doses of antibiotics effectively reduced bacterial burden in experimental infection models."
+    ]
+   }
+  },
+  {
+   "id": "d56aa7ec2b74",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "environment",
+   "region": "sikkim",
+   "state": "Sikkim",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "WBCS"
+   ],
+   "source_name": "PIB Gangtok",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352393",
+   "text": {
+    "title": "BSI Organises Workshop to Protect High-Altitude Wetlands of Sikkim",
+    "one_liner": "The Botanical Survey of India organised a specialized workshop at Tsomgo Lake on conserving high-altitude wetlands in Sikkim.",
+    "summary": "The Botanical Survey of India, Sikkim Himalayan Regional Centre, in partnership with Tsomgo Pokhri Sanrakshan Samiti, organised a workshop titled 'Conservation of High-Altitude Wetlands in Sikkim: Floristic Identification and Protection of Endemic and Threatened Taxa' at Tsomgo Lake, East Sikkim. Supported by the National Mission on Himalayan Studies, the workshop aimed to build local capacity for identifying rare plant species and promoting sustainable alpine conservation practices aligned with Mission LiFE.",
+    "key_points": [
+     "Organised by Botanical Survey of India (BSI), Sikkim Himalayan Regional Centre at Tsomgo Lake on 20th December 2026.",
+     "Conducted under the project 'Assessment of Floristic Diversity in the Alpine High Altitude Wetland Complexes of Sikkim'.",
+     "Supported under the National Mission on Himalayan Studies (NMHS) by MoEF&CC.",
+     "Focused on floristic identification, protection of endemic taxa, and principles of Mission LiFE."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where was the specialized workshop on the conservation of high-altitude wetlands in Sikkim held?",
+     "options": [
+      "Gangtok",
+      "Tsomgo Lake",
+      "Kyongnosla",
+      "Pelling"
+     ],
+     "answer": 1,
+     "explanation": "The workshop was successfully organized at Tsomgo Lake, East Sikkim."
+    },
+    {
+     "question": "Which ministry supports the project under which the Sikkim wetland workshop was conducted?",
+     "options": [
+      "Ministry of Ayush",
+      "Ministry of Science and Technology",
+      "Ministry of Environment, Forest and Climate Change",
+      "Ministry of Jal Shakti"
+     ],
+     "answer": 2,
+     "explanation": "The project is supported under the National Mission on Himalayan Studies by the Ministry of Environment, Forest and Climate Change."
+    }
+   ],
+   "mcq": {
+    "question": "Where was the specialized workshop on the conservation of high-altitude wetlands in Sikkim held?",
+    "options": [
+     "Gangtok",
+     "Tsomgo Lake",
+     "Kyongnosla",
+     "Pelling"
+    ],
+    "answer": 1,
+    "explanation": "The workshop was successfully organized at Tsomgo Lake, East Sikkim."
+   },
+   "gk": [
+    "Capital of Sikkim: Gangtok"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "BSI Organises Workshop to Protect High-Altitude Wetlands of Sikkim",
+    "one_liner": "The Botanical Survey of India organised a specialized workshop at Tsomgo Lake on conserving high-altitude wetlands in Sikkim.",
+    "summary": "The Botanical Survey of India, Sikkim Himalayan Regional Centre, in partnership with Tsomgo Pokhri Sanrakshan Samiti, organised a workshop titled 'Conservation of High-Altitude Wetlands in Sikkim: Floristic Identification and Protection of Endemic and Threatened Taxa' at Tsomgo Lake, East Sikkim. Supported by the National Mission on Himalayan Studies, the workshop aimed to build local capacity for identifying rare plant species and promoting sustainable alpine conservation practices aligned with Mission LiFE.",
+    "key_points": [
+     "Organised by Botanical Survey of India (BSI), Sikkim Himalayan Regional Centre at Tsomgo Lake on 20th December 2026.",
+     "Conducted under the project 'Assessment of Floristic Diversity in the Alpine High Altitude Wetland Complexes of Sikkim'.",
+     "Supported under the National Mission on Himalayan Studies (NMHS) by MoEF&CC.",
+     "Focused on floristic identification, protection of endemic taxa, and principles of Mission LiFE."
+    ]
+   }
+  },
+  {
+   "id": "7b08b01f33ca",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "culture",
+   "region": "tamil_nadu",
+   "state": "Tamil Nadu",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352495",
+   "text": {
+    "title": "10th Siddha Day Celebrated in Chennai with Theme Siddha for One Health",
+    "one_liner": "The 10th Siddha Day was celebrated in Chennai focusing on the theme 'Siddha for One Health' with book releases and MoUs.",
+    "summary": "The 10th Siddha Day was celebrated at Kalaivanar Arangam in Chennai with the theme 'Siddha for One Health'. Graced by Tamil Nadu Governor Shri Rajendra Vishwanath Arlekar, the event emphasized scientific research, clinical validation, and quality assurance in Siddha medicine. The Central Council for Research in Siddha reported major milestones including completed clinical projects and research publications. Ten books were released and three MoUs were exchanged to advance institutional collaboration.",
+    "key_points": [
+     "Celebrated 10th Siddha Day in Chennai under the theme 'Siddha for One Health'.",
+     "Attended by Tamil Nadu Governor Shri Rajendra Vishwanath Arlekar and Ministry of Ayush Secretary Vaidya Rajesh Kotecha.",
+     "CCRS highlighted milestones including 11 completed projects, 13 ongoing trials, and 998 research articles.",
+     "Three MoUs were exchanged including agreements between CCRS and IIT Madras."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What was the theme of the 10th Siddha Day celebrations held in Chennai?",
+     "options": [
+      "Siddha for Prevention",
+      "Siddha for One Health",
+      "Traditional Medicine for All",
+      "Siddha Heritage to Global Recognition"
+     ],
+     "answer": 1,
+     "explanation": "The 10th Siddha Day was celebrated with the theme 'Siddha for One Health'."
+    },
+    {
+     "question": "With which premier technical institute did the Central Council for Research in Siddha (CCRS) exchange an MoU during the event?",
+     "options": [
+      "IIT Delhi",
+      "IIT Bombay",
+      "IIT Madras",
+      "IIT Kharagpur"
+     ],
+     "answer": 2,
+     "explanation": "An MoU was signed and exchanged between CCRS and the Indian Institute of Technology Madras (IIT Madras)."
+    }
+   ],
+   "mcq": {
+    "question": "What was the theme of the 10th Siddha Day celebrations held in Chennai?",
+    "options": [
+     "Siddha for Prevention",
+     "Siddha for One Health",
+     "Traditional Medicine for All",
+     "Siddha Heritage to Global Recognition"
+    ],
+    "answer": 1,
+    "explanation": "The 10th Siddha Day was celebrated with the theme 'Siddha for One Health'."
+   },
+   "gk": [
+    "Capital of Tamil Nadu: Chennai"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "10th Siddha Day Celebrated in Chennai with Theme Siddha for One Health",
+    "one_liner": "The 10th Siddha Day was celebrated in Chennai focusing on the theme 'Siddha for One Health' with book releases and MoUs.",
+    "summary": "The 10th Siddha Day was celebrated at Kalaivanar Arangam in Chennai with the theme 'Siddha for One Health'. Graced by Tamil Nadu Governor Shri Rajendra Vishwanath Arlekar, the event emphasized scientific research, clinical validation, and quality assurance in Siddha medicine. The Central Council for Research in Siddha reported major milestones including completed clinical projects and research publications. Ten books were released and three MoUs were exchanged to advance institutional collaboration.",
+    "key_points": [
+     "Celebrated 10th Siddha Day in Chennai under the theme 'Siddha for One Health'.",
+     "Attended by Tamil Nadu Governor Shri Rajendra Vishwanath Arlekar and Ministry of Ayush Secretary Vaidya Rajesh Kotecha.",
+     "CCRS highlighted milestones including 11 completed projects, 13 ongoing trials, and 998 research articles.",
+     "Three MoUs were exchanged including agreements between CCRS and IIT Madras."
+    ]
+   }
+  },
+  {
+   "id": "9d8e4d552975",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352445",
+   "text": {
+    "title": "Index of Core Industries Growth Reaches 4.5% in November 2026",
+    "one_liner": "India's Index of Core Industries grew by 4.5 percent year-on-year in November 2026, with electricity recording the highest sectoral growth.",
+    "summary": "The Index of Core Industries (ICI) grew by 4.5 percent in November 2026 on a year-on-year basis, with the base year remaining 2022-23. Electricity, Iron Ore, Coal, Refinery Products, and Steel recorded positive growth rates of 12.1 percent, 5.3 percent, 5.1 percent, 5.0 percent, and 4.6 percent respectively. Conversely, Natural Gas, Crude Oil, Fertilizers, and Cement witnessed negative growth. The cumulative growth rate during April-November 2026 stood at 5.9 percent.",
+    "key_points": [
+     "Index of Core Industries grew by 4.5 percent year-on-year in November 2026.",
+     "Base year for the Index of Core Industries is 2022-23.",
+     "Electricity recorded the highest sectoral growth rate at 12.1 percent.",
+     "Cumulative growth rate from April to November 2026 was 5.9 percent."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What was the growth rate of the Index of Core Industries (ICI) in November 2026?",
+     "options": [
+      "3.5 percent",
+      "4.5 percent",
+      "5.9 percent",
+      "11.6 percent"
+     ],
+     "answer": 1,
+     "explanation": "The Index of Core Industries grew by 4.5 percent year-on-year in November 2026."
+    },
+    {
+     "question": "Which sector recorded the highest growth rate among core industries in November 2026?",
+     "options": [
+      "Coal",
+      "Steel",
+      "Electricity",
+      "Iron Ore"
+     ],
+     "answer": 2,
+     "explanation": "Electricity observed the highest year-on-year growth rate of 12.1 percent in November 2026."
+    }
+   ],
+   "mcq": {
+    "question": "What was the growth rate of the Index of Core Industries (ICI) in November 2026?",
+    "options": [
+     "3.5 percent",
+     "4.5 percent",
+     "5.9 percent",
+     "11.6 percent"
+    ],
+    "answer": 1,
+    "explanation": "The Index of Core Industries grew by 4.5 percent year-on-year in November 2026."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "Index of Core Industries Growth Reaches 4.5% in November 2026",
+    "one_liner": "India's Index of Core Industries grew by 4.5 percent year-on-year in November 2026, with electricity recording the highest sectoral growth.",
+    "summary": "The Index of Core Industries (ICI) grew by 4.5 percent in November 2026 on a year-on-year basis, with the base year remaining 2022-23. Electricity, Iron Ore, Coal, Refinery Products, and Steel recorded positive growth rates of 12.1 percent, 5.3 percent, 5.1 percent, 5.0 percent, and 4.6 percent respectively. Conversely, Natural Gas, Crude Oil, Fertilizers, and Cement witnessed negative growth. The cumulative growth rate during April-November 2026 stood at 5.9 percent.",
+    "key_points": [
+     "Index of Core Industries grew by 4.5 percent year-on-year in November 2026.",
+     "Base year for the Index of Core Industries is 2022-23.",
+     "Electricity recorded the highest sectoral growth rate at 12.1 percent.",
+     "Cumulative growth rate from April to November 2026 was 5.9 percent."
+    ]
+   }
+  },
+  {
+   "id": "2c5253a5b114",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "culture",
+   "region": "goa",
+   "state": "Goa",
+   "tags": [
+    "State PSC",
+    "Police Bharti",
+    "SSC"
+   ],
+   "source_name": "PIB Mumbai",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352488",
+   "text": {
+    "title": "Goa Marine Diversity Festival Releases Special Cover on Indian Ocean Humpback Dolphin",
+    "one_liner": "The Department of Posts released a Special Cover featuring the Indian Ocean Humpback Dolphin at the Goa Marine Diversity Festival 2026.",
+    "summary": "During the first Goa Marine Diversity Festival 2026 held at Dona Paula, the Department of Posts and the Goa Forest Department jointly released a Special Cover with Special Cancellation featuring the Indian Ocean Humpback Dolphin. The release commemorates the declaration of the dolphin as the State Marine Animal of Goa to promote marine conservation and philately.",
+    "key_points": [
+     "Special Cover featuring the Indian Ocean Humpback Dolphin released in Goa.",
+     "Released during the first Goa Marine Diversity Festival 2026 at Dona Paula, Panaji.",
+     "Commemorates the declaration of the dolphin as Goa's State Marine Animal.",
+     "Initiative by the Department of Posts in collaboration with the Goa Forest Department."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which animal was featured on the Special Cover released at the Goa Marine Diversity Festival 2026?",
+     "options": [
+      "Olive Ridley Turtle",
+      "Indian Ocean Humpback Dolphin",
+      "Blue Whale",
+      "Ganges River Dolphin"
+     ],
+     "answer": 1,
+     "explanation": "The Special Cover featured the Indian Ocean Humpback Dolphin commemorating its status as Goa's State Marine Animal."
+    },
+    {
+     "question": "Where was the first Goa Marine Diversity Festival 2026 held?",
+     "options": [
+      "Margao",
+      "Panaji",
+      "Dona Paula",
+      "Canacona"
+     ],
+     "answer": 2,
+     "explanation": "The festival was held at the NIO Auditorium in Dona Paula, Goa."
+    }
+   ],
+   "mcq": {
+    "question": "Which animal was featured on the Special Cover released at the Goa Marine Diversity Festival 2026?",
+    "options": [
+     "Olive Ridley Turtle",
+     "Indian Ocean Humpback Dolphin",
+     "Blue Whale",
+     "Ganges River Dolphin"
+    ],
+    "answer": 1,
+    "explanation": "The Special Cover featured the Indian Ocean Humpback Dolphin commemorating its status as Goa's State Marine Animal."
+   },
+   "gk": [
+    "Capital of Goa: Panaji",
+    "Headquarters of India Post: New Delhi",
+    "India Post was established in 1854"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "Goa Marine Diversity Festival Releases Special Cover on Indian Ocean Humpback Dolphin",
+    "one_liner": "The Department of Posts released a Special Cover featuring the Indian Ocean Humpback Dolphin at the Goa Marine Diversity Festival 2026.",
+    "summary": "During the first Goa Marine Diversity Festival 2026 held at Dona Paula, the Department of Posts and the Goa Forest Department jointly released a Special Cover with Special Cancellation featuring the Indian Ocean Humpback Dolphin. The release commemorates the declaration of the dolphin as the State Marine Animal of Goa to promote marine conservation and philately.",
+    "key_points": [
+     "Special Cover featuring the Indian Ocean Humpback Dolphin released in Goa.",
+     "Released during the first Goa Marine Diversity Festival 2026 at Dona Paula, Panaji.",
+     "Commemorates the declaration of the dolphin as Goa's State Marine Animal.",
+     "Initiative by the Department of Posts in collaboration with the Goa Forest Department."
+    ]
+   }
+  },
+  {
+   "id": "d4f32788d802",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "national",
+   "region": "assam",
+   "state": "Assam",
+   "tags": [
+    "State PSC",
+    "WBCS",
+    "SSC",
+    "Railways"
+   ],
+   "source_name": "PIB Guwahati",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352496",
+   "text": {
+    "title": "AIIMS Guwahati Crosses 1,000 Interventional Cardiac Procedures Milestone",
+    "one_liner": "AIIMS Guwahati crossed 1,000 interventional cardiac procedures after successfully performing a complex high-risk left main coronary intervention.",
+    "summary": "The Department of Cardiology at AIIMS Guwahati crossed the milestone of 1,000 interventional cardiac procedures by successfully performing a complex high-risk Left Main coronary intervention on a 66-year-old patient. The procedure utilized calcium modification via a scoring balloon and stent implantation under Intravascular Ultrasound guidance, boosting advanced cardiac care capabilities in Northeast India.",
+    "key_points": [
+     "AIIMS Guwahati crossed 1,000 interventional cardiac procedures.",
+     "Milestone achieved alongside a successful high-risk Left Main coronary intervention.",
+     "Procedure performed on a 66-year-old NSTEMI patient with critical coronary narrowing.",
+     "Led by the Department of Cardiology team including Dr. Rajeev Bharadwaj."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "AIIMS Guwahati recently crossed how many interventional cardiac procedures?",
+     "options": [
+      "500",
+      "1,000",
+      "5,000",
+      "10,000"
+     ],
+     "answer": 1,
+     "explanation": "AIIMS Guwahati crossed the milestone of 1,000 interventional cardiac procedures."
+    },
+    {
+     "question": "In which state is AIIMS Guwahati located?",
+     "options": [
+      "Meghalaya",
+      "Tripura",
+      "Assam",
+      "Manipur"
+     ],
+     "answer": 2,
+     "explanation": "AIIMS Guwahati is located in Assam, providing advanced cardiac care to Northeast India."
+    }
+   ],
+   "mcq": {
+    "question": "AIIMS Guwahati recently crossed how many interventional cardiac procedures?",
+    "options": [
+     "500",
+     "1,000",
+     "5,000",
+     "10,000"
+    ],
+    "answer": 1,
+    "explanation": "AIIMS Guwahati crossed the milestone of 1,000 interventional cardiac procedures."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "AIIMS Guwahati Crosses 1,000 Interventional Cardiac Procedures Milestone",
+    "one_liner": "AIIMS Guwahati crossed 1,000 interventional cardiac procedures after successfully performing a complex high-risk left main coronary intervention.",
+    "summary": "The Department of Cardiology at AIIMS Guwahati crossed the milestone of 1,000 interventional cardiac procedures by successfully performing a complex high-risk Left Main coronary intervention on a 66-year-old patient. The procedure utilized calcium modification via a scoring balloon and stent implantation under Intravascular Ultrasound guidance, boosting advanced cardiac care capabilities in Northeast India.",
+    "key_points": [
+     "AIIMS Guwahati crossed 1,000 interventional cardiac procedures.",
+     "Milestone achieved alongside a successful high-risk Left Main coronary intervention.",
+     "Procedure performed on a 66-year-old NSTEMI patient with critical coronary narrowing.",
+     "Led by the Department of Cardiology team including Dr. Rajeev Bharadwaj."
+    ]
+   }
+  },
+  {
+   "id": "0d1adabd723e",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "national",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "Railways",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352536",
+   "text": {
+    "title": "IWAI Reviews Progress of Narmada River Cruise Circuit",
+    "one_liner": "IWAI reviewed the progress of the Narmada River Cruise Circuit connecting the Statue of Oneness with the Statue of Unity.",
+    "summary": "The Inland Waterways Authority of India reviewed infrastructure development for the Narmada River Cruise Circuit between Kukshi in Madhya Pradesh and Mokhadi in Gujarat. The integrated tourism circuit connects the Statue of Oneness in Omkareshwar to the Statue of Unity in Ekta Nagar. IWAI provided floating concrete jetties, and the Gujarat stretch is declared National Waterway-73.",
+    "key_points": [
+     "The cruise circuit connects Kukshi in Madhya Pradesh to Mokhadi in Gujarat along the Narmada River.",
+     "Intermediate halts are planned at Sakarja and Hafeswar.",
+     "The Gujarat stretch of the river is designated as National Waterway-73 (NW-73).",
+     "IWAI provided two floating concrete jetties in Gujarat and two at Kukshi."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which stretch of the Narmada River has been declared as National Waterway-73?",
+     "options": [
+      "Madhya Pradesh stretch",
+      "Gujarat stretch",
+      "Maharashtra stretch",
+      "Rajasthan stretch"
+     ],
+     "answer": 1,
+     "explanation": "The release states that the Gujarat stretch of the river has been declared National Waterway-73 (NW-73)."
+    },
+    {
+     "question": "Who is the Chairman of the Inland Waterways Authority of India who visited Ekta Nagar?",
+     "options": [
+      "Sushil Kumar Lohani",
+      "Bhuvnesh Kumar",
+      "Saurabh Garg",
+      "K. Vinod"
+     ],
+     "answer": 0,
+     "explanation": "Sushil Kumar Lohani is the Chairman of the Inland Waterways Authority of India (IWAI)."
+    }
+   ],
+   "mcq": {
+    "question": "Which stretch of the Narmada River has been declared as National Waterway-73?",
+    "options": [
+     "Madhya Pradesh stretch",
+     "Gujarat stretch",
+     "Maharashtra stretch",
+     "Rajasthan stretch"
+    ],
+    "answer": 1,
+    "explanation": "The release states that the Gujarat stretch of the river has been declared National Waterway-73 (NW-73)."
+   },
+   "gk": [
+    "Capital of Madhya Pradesh: Bhopal",
+    "Capital of Gujarat: Gandhinagar"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "IWAI Reviews Progress of Narmada River Cruise Circuit",
+    "one_liner": "IWAI reviewed the progress of the Narmada River Cruise Circuit connecting the Statue of Oneness with the Statue of Unity.",
+    "summary": "The Inland Waterways Authority of India reviewed infrastructure development for the Narmada River Cruise Circuit between Kukshi in Madhya Pradesh and Mokhadi in Gujarat. The integrated tourism circuit connects the Statue of Oneness in Omkareshwar to the Statue of Unity in Ekta Nagar. IWAI provided floating concrete jetties, and the Gujarat stretch is declared National Waterway-73.",
+    "key_points": [
+     "The cruise circuit connects Kukshi in Madhya Pradesh to Mokhadi in Gujarat along the Narmada River.",
+     "Intermediate halts are planned at Sakarja and Hafeswar.",
+     "The Gujarat stretch of the river is designated as National Waterway-73 (NW-73).",
+     "IWAI provided two floating concrete jetties in Gujarat and two at Kukshi."
+    ]
+   }
+  },
+  {
+   "id": "971cec0c638f",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "reports_indices",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352515",
+   "text": {
+    "title": "MoSPI and J-PAL Sign MoU to Strengthen Data Systems",
+    "one_liner": "MoSPI and J-PAL South Asia signed an MoU in New Delhi to strengthen data systems for evidence-based policymaking.",
+    "summary": "The Ministry of Statistics and Programme Implementation signed a Memorandum of Understanding with Abdul Latif Jameel Poverty Action Lab South Asia in New Delhi on December 21, 2026. The partnership aims to enhance administrative data management, support MoSPI’s national roadmap on data harmonisation, and build capacities across central and state government departments for evidence-based policymaking.",
+    "key_points": [
+     "MoU signed between MoSPI and J-PAL South Asia in New Delhi on December 21, 2026.",
+     "Aims to strengthen administrative data management, governance, and capacity building.",
+     "Supports MoSPI's national roadmap on data harmonisation in official statistics.",
+     "Utilises CLEAR South Asia to bring technical expertise to central and state departments."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "On which date was the MoU between MoSPI and J-PAL South Asia signed?",
+     "options": [
+      "18 December 2026",
+      "21 December 2026",
+      "15 December 2026",
+      "20 December 2026"
+     ],
+     "answer": 1,
+     "explanation": "The MoU was signed in New Delhi on 21st December 2026."
+    },
+    {
+     "question": "Who is the Secretary of MoSPI as per the release?",
+     "options": [
+      "Dr. Saurabh Garg",
+      "Dr. Purnendu Kishore Banerjee",
+      "Shri Bhuvnesh Kumar",
+      "Shushil Kumar Lohani"
+     ],
+     "answer": 0,
+     "explanation": "Dr. Saurabh Garg is the Secretary of MoSPI."
+    }
+   ],
+   "mcq": {
+    "question": "On which date was the MoU between MoSPI and J-PAL South Asia signed?",
+    "options": [
+     "18 December 2026",
+     "21 December 2026",
+     "15 December 2026",
+     "20 December 2026"
+    ],
+    "answer": 1,
+    "explanation": "The MoU was signed in New Delhi on 21st December 2026."
+   },
+   "gk": [
+    "Headquarters of Abdul Latif Jameel Poverty Action Lab: Cambridge",
+    "Abdul Latif Jameel Poverty Action Lab was established in 2003"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "MoSPI and J-PAL Sign MoU to Strengthen Data Systems",
+    "one_liner": "MoSPI and J-PAL South Asia signed an MoU in New Delhi to strengthen data systems for evidence-based policymaking.",
+    "summary": "The Ministry of Statistics and Programme Implementation signed a Memorandum of Understanding with Abdul Latif Jameel Poverty Action Lab South Asia in New Delhi on December 21, 2026. The partnership aims to enhance administrative data management, support MoSPI’s national roadmap on data harmonisation, and build capacities across central and state government departments for evidence-based policymaking.",
+    "key_points": [
+     "MoU signed between MoSPI and J-PAL South Asia in New Delhi on December 21, 2026.",
+     "Aims to strengthen administrative data management, governance, and capacity building.",
+     "Supports MoSPI's national roadmap on data harmonisation in official statistics.",
+     "Utilises CLEAR South Asia to bring technical expertise to central and state departments."
+    ]
+   }
+  },
+  {
+   "id": "8044b856184e",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "reports_indices",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Bank",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352566",
+   "text": {
+    "title": "Ministry of Tourism Releases Report on AI for Tourism",
+    "one_liner": "Tourism Secretary Bhuvnesh Kumar released a report titled ‘AI for Tourism: Supporting India’s Inbound Travel Economy’ in New Delhi.",
+    "summary": "The Ministry of Tourism released a report prepared by Visa and FTI Consulting titled ‘AI for Tourism: Supporting India’s Inbound Travel Economy’ in New Delhi. The report explores leveraging artificial intelligence, digital infrastructure, and the India Tourism Stack to enhance international tourist experiences and global tourism competitiveness.",
+    "key_points": [
+     "Report prepared by Visa and FTI Consulting released by Tourism Secretary Bhuvnesh Kumar in New Delhi.",
+     "Focuses on artificial intelligence, digital infrastructure, and seamless payments for inbound travel.",
+     "Over 400 tourism experiences across Delhi, Uttar Pradesh, Karnataka, and Rajasthan are available via APIs.",
+     "Proposes a National Tourism Data Exchange (NTDE) to improve digital accessibility."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which entities prepared the report 'AI for Tourism: Supporting India’s Inbound Travel Economy'?",
+     "options": [
+      "Visa and FTI Consulting",
+      "IWAI and MoSPI",
+      "J-PAL South Asia and CLEAR South Asia",
+      "ASI and Ministry of Tourism"
+     ],
+     "answer": 0,
+     "explanation": "The report was prepared by Visa and FTI Consulting."
+    },
+    {
+     "question": "How many monuments of the Archaeological Survey of India are available through APIs according to the report?",
+     "options": [
+      "400",
+      "170",
+      "250",
+      "100"
+     ],
+     "answer": 1,
+     "explanation": "The report notes that 170 monuments of the Archaeological Survey of India are available through APIs."
+    }
+   ],
+   "mcq": {
+    "question": "Which entities prepared the report 'AI for Tourism: Supporting India’s Inbound Travel Economy'?",
+    "options": [
+     "Visa and FTI Consulting",
+     "IWAI and MoSPI",
+     "J-PAL South Asia and CLEAR South Asia",
+     "ASI and Ministry of Tourism"
+    ],
+    "answer": 0,
+    "explanation": "The report was prepared by Visa and FTI Consulting."
+   },
+   "gk": [
+    "Headquarters of Archaeological Survey of India: New Delhi",
+    "Archaeological Survey of India was established in 1861"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Ministry of Tourism Releases Report on AI for Tourism",
+    "one_liner": "Tourism Secretary Bhuvnesh Kumar released a report titled ‘AI for Tourism: Supporting India’s Inbound Travel Economy’ in New Delhi.",
+    "summary": "The Ministry of Tourism released a report prepared by Visa and FTI Consulting titled ‘AI for Tourism: Supporting India’s Inbound Travel Economy’ in New Delhi. The report explores leveraging artificial intelligence, digital infrastructure, and the India Tourism Stack to enhance international tourist experiences and global tourism competitiveness.",
+    "key_points": [
+     "Report prepared by Visa and FTI Consulting released by Tourism Secretary Bhuvnesh Kumar in New Delhi.",
+     "Focuses on artificial intelligence, digital infrastructure, and seamless payments for inbound travel.",
+     "Over 400 tourism experiences across Delhi, Uttar Pradesh, Karnataka, and Rajasthan are available via APIs.",
+     "Proposes a National Tourism Data Exchange (NTDE) to improve digital accessibility."
+    ]
+   }
+  },
+  {
+   "id": "5880936140d4",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "schemes",
+   "region": "tamil_nadu",
+   "state": "Tamil Nadu",
+   "tags": [
+    "State PSC",
+    "Police Bharti",
+    "SSC"
+   ],
+   "source_name": "PIB Chennai",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352533",
+   "text": {
+    "title": "Tamil Nadu: ICAR-CMFRI Distributes Seaweed Planting Material",
+    "one_liner": "ICAR-CMFRI Mandapam distributed two tonnes of seaweed planting material to 20 fisherwomen in Mangadu village, Tamil Nadu.",
+    "summary": "The Mandapam Regional Centre of ICAR-CMFRI distributed two tonnes of seaweed planting material to 20 fisherwomen of Mangadu village in Ramanathapuram district, Tamil Nadu. The distribution included 1.5 tonnes harvested under the Scheduled Caste Sub Plan and 500 kg developed under the Centre of Excellence programme sanctioned via PMMSY.",
+    "key_points": [
+     "Two tonnes of seaweed planting material distributed to 20 fisherwomen in Mangadu village, Ramanathapuram district.",
+     "1.5 tonnes harvested under the Scheduled Caste Sub Plan (SCSP) and 500 kg under the Centre of Excellence programme.",
+     "Mandapam Regional Centre is designated as a Centre of Excellence in Seaweed Cultivation by the Department of Fisheries.",
+     "Rs 1.50 crore was sanctioned under the Pradhan Mantri Matsya Sampada Yojana (PMMSY)."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "In which district is Mangadu village located where seaweed planting material was distributed?",
+     "options": [
+      "Ramanathapuram",
+      "Pudukkottai",
+      "Thanjavur",
+      "Madurai"
+     ],
+     "answer": 0,
+     "explanation": "The distribution was carried out for fisherwomen of Mangadu village in Ramanathapuram district."
+    },
+    {
+     "question": "How much financial assistance was sanctioned under PMMSY for the Centre of Excellence in Seaweed Cultivation at Mandapam?",
+     "options": [
+      "Rs 1.50 crore",
+      "Rs 2.00 crore",
+      "Rs 50 lakh",
+      "Rs 5.00 crore"
+     ],
+     "answer": 0,
+     "explanation": "Rs 1.50 crore was sanctioned under the Pradhan Mantri Matsya Sampada Yojana (PMMSY)."
+    }
+   ],
+   "mcq": {
+    "question": "In which district is Mangadu village located where seaweed planting material was distributed?",
+    "options": [
+     "Ramanathapuram",
+     "Pudukkottai",
+     "Thanjavur",
+     "Madurai"
+    ],
+    "answer": 0,
+    "explanation": "The distribution was carried out for fisherwomen of Mangadu village in Ramanathapuram district."
+   },
+   "gk": [
+    "Capital of Tamil Nadu: Chennai"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Tamil Nadu: ICAR-CMFRI Distributes Seaweed Planting Material",
+    "one_liner": "ICAR-CMFRI Mandapam distributed two tonnes of seaweed planting material to 20 fisherwomen in Mangadu village, Tamil Nadu.",
+    "summary": "The Mandapam Regional Centre of ICAR-CMFRI distributed two tonnes of seaweed planting material to 20 fisherwomen of Mangadu village in Ramanathapuram district, Tamil Nadu. The distribution included 1.5 tonnes harvested under the Scheduled Caste Sub Plan and 500 kg developed under the Centre of Excellence programme sanctioned via PMMSY.",
+    "key_points": [
+     "Two tonnes of seaweed planting material distributed to 20 fisherwomen in Mangadu village, Ramanathapuram district.",
+     "1.5 tonnes harvested under the Scheduled Caste Sub Plan (SCSP) and 500 kg under the Centre of Excellence programme.",
+     "Mandapam Regional Centre is designated as a Centre of Excellence in Seaweed Cultivation by the Department of Fisheries.",
+     "Rs 1.50 crore was sanctioned under the Pradhan Mantri Matsya Sampada Yojana (PMMSY)."
+    ]
+   }
+  },
+  {
+   "id": "f8d759e1a11c",
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:53+05:30",
+   "category": "national",
+   "region": "rajasthan",
+   "state": "Rajasthan",
+   "tags": [
+    "State PSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Jaipur",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352524",
+   "text": {
+    "title": "13 Trauma Centres to Become Operational on Rajasthan National Highways",
+    "one_liner": "NHAI, Rajasthan Government, and NHM are operationalizing 13 trauma centres along major expressways to provide emergency medical care to road accident victims.",
+    "summary": "The National Highways Authority of India (NHAI), in collaboration with the Rajasthan government and the National Health Mission, is launching 13 trauma centres along the Delhi-Vadodara Expressway (NE-4) and the Amritsar-Jamnagar Corridor (NH-754A). These centres, located at Wayside Amenities, aim to provide immediate life-saving medical assistance to accident victims. The initiative covers seven districts, including Alwar, Dausa, Sawai Madhopur, Kota, Bikaner, Phalodi, and Jodhpur, significantly improving emergency healthcare infrastructure on state highways.",
+    "key_points": [
+     "13 trauma centres are being operationalized on NE-4 and NH-754A.",
+     "The project is a joint effort between NHAI, the Rajasthan government, and the National Health Mission.",
+     "The initiative covers seven districts: Alwar, Dausa, Sawai Madhopur, Kota, Bikaner, Phalodi, and Jodhpur.",
+     "Trauma centres are situated at Wayside Amenities along access-controlled highways."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many trauma centres are being made operational on National Highways in Rajasthan under this initiative?",
+     "options": [
+      "7",
+      "10",
+      "13",
+      "15"
+     ],
+     "answer": 2,
+     "explanation": "The initiative involves making a total of 13 trauma centres operational on the Delhi-Vadodara Expressway and the Amritsar-Jamnagar Corridor."
+    },
+    {
+     "question": "Which of the following organizations is NOT a partner in the trauma centre initiative in Rajasthan?",
+     "options": [
+      "National Highways Authority of India",
+      "National Health Mission",
+      "Government of Rajasthan",
+      "Indian Railways"
+     ],
+     "answer": 3,
+     "explanation": "The initiative is a joint effort between NHAI, the Government of Rajasthan, and the National Health Mission."
+    }
+   ],
+   "mcq": {
+    "question": "How many trauma centres are being made operational on National Highways in Rajasthan under this initiative?",
+    "options": [
+     "7",
+     "10",
+     "13",
+     "15"
+    ],
+    "answer": 2,
+    "explanation": "The initiative involves making a total of 13 trauma centres operational on the Delhi-Vadodara Expressway and the Amritsar-Jamnagar Corridor."
+   },
+   "gk": [
+    "Capital of Rajasthan: Jaipur"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "13 Trauma Centres to Become Operational on Rajasthan National Highways",
+    "one_liner": "NHAI, Rajasthan Government, and NHM are operationalizing 13 trauma centres along major expressways to provide emergency medical care to road accident victims.",
+    "summary": "The National Highways Authority of India (NHAI), in collaboration with the Rajasthan government and the National Health Mission, is launching 13 trauma centres along the Delhi-Vadodara Expressway (NE-4) and the Amritsar-Jamnagar Corridor (NH-754A). These centres, located at Wayside Amenities, aim to provide immediate life-saving medical assistance to accident victims. The initiative covers seven districts, including Alwar, Dausa, Sawai Madhopur, Kota, Bikaner, Phalodi, and Jodhpur, significantly improving emergency healthcare infrastructure on state highways.",
+    "key_points": [
+     "13 trauma centres are being operationalized on NE-4 and NH-754A.",
+     "The project is a joint effort between NHAI, the Rajasthan government, and the National Health Mission.",
+     "The initiative covers seven districts: Alwar, Dausa, Sawai Madhopur, Kota, Bikaner, Phalodi, and Jodhpur.",
+     "Trauma centres are situated at Wayside Amenities along access-controlled highways."
+    ]
+   }
+  },
+  {
    "id": "622cb5b5de1f",
    "date": "2026-12-21",
    "time": "2026-12-21T14:57+05:30",

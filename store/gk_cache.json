@@ -5080,5 +5080,58 @@
 "mr": "नॅशनल आर्काइव्ह्ज अँड रेकॉर्ड्स अॅडमिनिस्ट्रेशन ची स्थापना: 1934"
 }
 ]
+},
+"organisation:True:indian institute of technology bombay": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:True:press information bureau": {
+"at": "2026-12-21",
+"facts": [
+{
+"en": "Headquarters of Press Information Bureau: National Media Centre, New Delhi",
+"hi": "पत्र सूचना कार्यालय का मुख्यालय: राष्ट्रीय मीडिया केन्द्र"
+},
+{
+"en": "Press Information Bureau was established in 1919",
+"hi": "पत्र सूचना कार्यालय की स्थापना: 1919",
+"mr": "पत्र सूचना कार्यालय ची स्थापना: 1919"
+}
+]
+},
+"organisation:True:bose institute": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:False:singapore eye research institute": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:False:national university of singapore": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:False:abdul latif jameel poverty action lab south asia": {
+"at": "2026-12-21",
+"facts": [
+{
+"en": "Headquarters of Abdul Latif Jameel Poverty Action Lab: Cambridge"
+},
+{
+"en": "Abdul Latif Jameel Poverty Action Lab was established in 2003"
+}
+]
+},
+"organisation:False:visa": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:True:mandapam regional centre of icar-cmfri": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:True:national health mission": {
+"at": "2026-12-21",
+"facts": []
 }
 }
