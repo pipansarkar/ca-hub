@@ -5,6 +5,83 @@
    "date": "2026-12-21",
    "items": [
     {
+     "id": "141550c0aaee",
+     "date": "2026-12-21",
+     "time": "2026-12-21T11:00+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "IRDAI",
+     "source_url": "https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+++Press+release+Order+in+the+matter+of+Ms+Bajaj+General+Insurance.pdf/77c25e87-299b-71d5-d241-0689a2892a8f?version=1.1&t=1797829574522&download=true",
+     "text": {
+      "title": "IRDAI Imposes Penalty of ₹3 Crore on Bajaj General Insurance",
+      "one_liner": "IRDAI penalised Bajaj General Insurance Co. Ltd. by ₹3 crore for regulatory violations including unapproved premium rates and differential pricing.",
+      "summary": "The Insurance Regulatory and Development Authority of India issued an order on December 18, 2026, penalising M/s Bajaj General Insurance Co. Ltd. (formerly Bajaj Allianz General Insurance Co Ltd) with a fine of ₹3 crore under Section 102 of the Insurance Act, 1938. The penalty follows findings from a 2019 inspection revealing unauthorized revision of premium rates, modification of age slabs, unapproved discounts, differential pricing, payment of ₹3.93 crore in subvention charges to Bajaj Finance Limited, and deficiencies in premium collection.",
+      "key_points": [
+       "Date of IRDAI Order: 18th December 2026",
+       "Insurer penalized: M/s Bajaj General Insurance Co. Ltd.",
+       "Penalty amount: ₹3 crore under Section 102 of the Insurance Act, 1938",
+       "Subvention charges paid to group company Bajaj Finance Limited during FY 2018-19: ₹3.93 crore"
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the penalty amount imposed by IRDAI on M/s Bajaj General Insurance Co. Ltd.?",
+       "options": [
+        "₹1 crore",
+        "₹3 crore",
+        "₹3.93 crore",
+        "₹5 crore"
+       ],
+       "answer": 1,
+       "explanation": "IRDAI imposed a penalty of ₹3 crore under Section 102 of the Insurance Act, 1938 on M/s Bajaj General Insurance Co. Ltd."
+      },
+      {
+       "question": "Under which section of the Insurance Act, 1938 was the penalty imposed on the insurer?",
+       "options": [
+        "Section 102",
+        "Section 45",
+        "Section 64",
+        "Section 12"
+       ],
+       "answer": 0,
+       "explanation": "The Authority imposed a penalty of ₹3 crore under Section 102 of the Insurance Act, 1938."
+      }
+     ],
+     "mcq": {
+      "question": "What is the penalty amount imposed by IRDAI on M/s Bajaj General Insurance Co. Ltd.?",
+      "options": [
+       "₹1 crore",
+       "₹3 crore",
+       "₹3.93 crore",
+       "₹5 crore"
+      ],
+      "answer": 1,
+      "explanation": "IRDAI imposed a penalty of ₹3 crore under Section 102 of the Insurance Act, 1938 on M/s Bajaj General Insurance Co. Ltd."
+     },
+     "gk": [
+      "Headquarters of Insurance Regulatory and Development Authority: Hyderabad"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "IRDAI Imposes Penalty of ₹3 Crore on Bajaj General Insurance",
+      "one_liner": "IRDAI penalised Bajaj General Insurance Co. Ltd. by ₹3 crore for regulatory violations including unapproved premium rates and differential pricing.",
+      "summary": "The Insurance Regulatory and Development Authority of India issued an order on December 18, 2026, penalising M/s Bajaj General Insurance Co. Ltd. (formerly Bajaj Allianz General Insurance Co Ltd) with a fine of ₹3 crore under Section 102 of the Insurance Act, 1938. The penalty follows findings from a 2019 inspection revealing unauthorized revision of premium rates, modification of age slabs, unapproved discounts, differential pricing, payment of ₹3.93 crore in subvention charges to Bajaj Finance Limited, and deficiencies in premium collection.",
+      "key_points": [
+       "Date of IRDAI Order: 18th December 2026",
+       "Insurer penalized: M/s Bajaj General Insurance Co. Ltd.",
+       "Penalty amount: ₹3 crore under Section 102 of the Insurance Act, 1938",
+       "Subvention charges paid to group company Bajaj Finance Limited during FY 2018-19: ₹3.93 crore"
+      ]
+     }
+    },
+    {
      "id": "d2e7211b4d65",
      "date": "2026-12-21",
      "time": "2026-12-21T07:03+05:30",
