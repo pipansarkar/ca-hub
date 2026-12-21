@@ -1,5 +1,1869 @@
 [
  {
+  "id": "ac5b8882be00",
+  "date": "2026-12-21",
+  "time": "2026-12-21T22:49+05:30",
+  "region": "delhi",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352605",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Centre Approves ₹244.87 Crore Project for Super Speciality Block at UCMS-GTB Hospital",
+    "one_liner": "The Central and Delhi governments have approved a ₹244.87 crore project for a 250-bedded Super Speciality Block with a dedicated Trauma Centre at UCMS-GTB Hospital.",
+    "summary": "The Government of India has approved a Detailed Project Report for building a 250-bedded Super Speciality Block with a dedicated Trauma Centre at the University College of Medical Sciences–Guru Teg Bahadur Hospital in Delhi under the Pradhan Mantri Swasthya Suraksha Yojana. The total project cost of ₹244.87 crore comprises a Central share of ₹120 crore and a State share of ₹124.87 crore. The facility will span B+G+6 floors and offer advanced healthcare services.",
+    "points": [
+     "Project outlay is ₹244.87 crore with ₹120 crore central share and ₹124.87 crore state share.",
+     "Facility features 250 beds including 75 ICU/HDU beds and 20 triage/trauma beds.",
+     "To be built at UCMS-GTB Hospital, Dilshad Garden, Delhi under PMSSY.",
+     "Execution mode is EPC with an implementation period of 15 months."
+    ],
+    "static_gk": "Pradhan Mantri Swasthya Suraksha Yojana (PMSSY) was launched to correct regional imbalances in the availability of affordable/reliable tertiary healthcare services.",
+    "mcqs": [
+     {
+      "question": "What is the total project cost approved for the Super Speciality Block at UCMS-GTB Hospital, Delhi?",
+      "options": [
+       "₹120.00 crore",
+       "₹244.87 crore",
+       "₹300.50 crore",
+       "₹150.25 crore"
+      ],
+      "explanation": "The total project outlay approved for the 250-bedded Super Speciality Block is ₹244.87 crore."
+     },
+     {
+      "question": "Under which scheme has the Super Speciality Block at UCMS-GTB Hospital been approved?",
+      "options": [
+       "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana",
+       "National Health Mission",
+       "Pradhan Mantri Swasthya Suraksha Yojana",
+       "Atal Mission for Rejuvenation and Urban Transformation"
+      ],
+      "explanation": "The project was approved under the Pradhan Mantri Swasthya Suraksha Yojana (PMSSY)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "UCMS-GTB হাসপাতালে সুপার স্পেশালিটি ব্লকের জন্য ২৪৪.৮৭ কোটি টাকার প্রকল্প অনুমোদন করল কেন্দ্র",
+    "one_liner": "কেন্দ্রীয় এবং দিল্লি সরকার UCMS-GTB হাসপাতালে একটি ডেডিকেটেড ট্রমা সেন্টার সহ ২৫০ শয্যাবিশিষ্ট সুপার স্পেশালিটি ব্লকের জন্য ২৪৪.৮৭ কোটি টাকার প্রকল্প অনুমোদন করেছে।",
+    "summary": "ভারত সরকার প্রধানমন্ত্রী স্বাস্থ্য সুরক্ষা যোজনা (PMSSY)-এর অধীনে দিল্লির ইউনিভার্সিটি কলেজ অফ মেডিকেল সায়েন্সেস–গুরু তেগ বাহাদুর (UCMS-GTB) হাসপাতালে একটি ডেডিকেটেড ট্রমা সেন্টার সহ ২৫০ শয্যাবিশিষ্ট সুপার স্পেশালিটি ব্লক তৈরির জন্য একটি বিস্তারিত প্রকল্প রিপোর্ট অনুমোদন করেছে। ২৪৪.৮৭ কোটি টাকার মোট প্রকল্প ব্যয়ের মধ্যে ১২০ কোটি টাকা কেন্দ্রীয় অংশ এবং ১২৪.৮৭ কোটি টাকা রাজ্য অংশ। এই পরিকাঠামোটি B+G+6 তলা জুড়ে বিস্তৃত হবে এবং উন্নত স্বাস্থ্যসেবা প্রদান করবে।",
+    "points": [
+     "প্রকল্পের মোট ব্যয় ২৪৪.৮৭ কোটি টাকা, যার মধ্যে ১২০ কোটি টাকা কেন্দ্রীয় অংশ এবং ১২৪.৮৭ কোটি টাকা রাজ্য অংশ।",
+     "এই পরিকাঠামোটিতে ৭৫টি আইসিইউ/এইচডিইউ (ICU/HDU) শয্যা এবং ২০টি ট্রায়াজ/ট্রমা শয্যা সহ মোট ২৫০টি শয্যা থাকবে।",
+     "এটি PMSSY-এর অধীনে দিল্লির দিলশাদ গার্ডেনের UCMS-GTB হাসপাতালে তৈরি করা হবে।",
+     "প্রকল্পটি ইপিসি (EPC) মোডে কার্যকর করা হবে এবং এর বাস্তবায়নের সময়কাল ১৫ মাস।"
+    ],
+    "static_gk": "প্রধানমন্ত্রী স্বাস্থ্য সুরক্ষা যোজনা (PMSSY) সাশ্রয়ী/নির্ভরযোগ্য টারশিয়ারি স্বাস্থ্যসেবা পরিষেবার প্রাপ্যতার ক্ষেত্রে আঞ্চলিক ভারসাম্যহীনতা দূর করার জন্য চালু করা হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "দিল্লির UCMS-GTB হাসপাতালে সুপার স্পেশালিটি ব্লকের জন্য অনুমোদিত মোট প্রকল্প ব্যয় কত?",
+      "options": [
+       "১২০.০০ কোটি টাকা",
+       "২৪৪.৮৭ কোটি টাকা",
+       "৩০০.৫০ কোটি টাকা",
+       "১৫০.২৫ কোটি টাকা"
+      ],
+      "explanation": "২৫০ শয্যাবিশিষ্ট সুপার স্পেশালিটি ব্লকের জন্য অনুমোদিত মোট প্রকল্প ব্যয় হলো ২৪৪.৮৭ কোটি টাকা।"
+     },
+     {
+      "question": "কোন যোজনার অধীনে UCMS-GTB হাসপাতালে সুপার স্পেশালিটি ব্লকটি অনুমোদিত হয়েছে?",
+      "options": [
+       "আয়ুষ্মান ভারত প্রধানমন্ত্রী জন আরোগ্য যোজনা",
+       "জাতীয় স্বাস্থ্য মিশন",
+       "প্রধানমন্ত্রী স্বাস্থ্য সুরক্ষা যোজনা",
+       "অটল মিশন ফর রিজুভেনেশন অ্যান্ড আরবান ট্রান্সফরমেশন"
+      ],
+      "explanation": "প্রকল্পটি প্রধানমন্ত্রী স্বাস্থ্য সুরক্ষা যোজনা (PMSSY)-এর অধীনে অনুমোদিত হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्र ने UCMS-GTB अस्पताल में सुपर स्पेशियलिटी ब्लॉक के लिए 244.87 करोड़ रुपये की परियोजना को मंजूरी दी",
+    "one_liner": "केंद्र और दिल्ली सरकारों ने UCMS-GTB अस्पताल में एक समर्पित ट्रॉमा सेंटर के साथ 250 बिस्तरों वाले सुपर स्पेशियलिटी ब्लॉक के लिए 244.87 करोड़ रुपये की परियोजना को मंजूरी दी है।",
+    "summary": "भारत सरकार ने प्रधानमंत्री स्वास्थ्य सुरक्षा योजना (PMSSY) के तहत दिल्ली में यूनिवर्सिटी कॉलेज ऑफ मेडिकल साइंसेज-गुरु तेग बहादुर (UCMS-GTB) अस्पताल में एक समर्पित ट्रॉमा सेंटर के साथ 250 बिस्तरों वाले सुपर स्पेशियलिटी ब्लॉक के निर्माण के लिए विस्तृत परियोजना रिपोर्ट को मंजूरी दी है। 244.87 करोड़ रुपये की कुल परियोजना लागत में 120 करोड़ रुपये का केंद्रीय हिस्सा और 124.87 करोड़ रुपये का राज्य का हिस्सा शामिल है। यह सुविधा B+G+6 मंजिलों में फैली होगी और उन्नत स्वास्थ्य सेवाएं प्रदान करेगी।",
+    "points": [
+     "परियोजना का परिव्यय 244.87 करोड़ रुपये है, जिसमें 120 करोड़ रुपये केंद्रीय हिस्सा और 124.87 करोड़ रुपये राज्य का हिस्सा है।",
+     "इस सुविधा में 75 ICU/HDU बेड और 20 ट्राइएज/ट्रॉमा बेड सहित कुल 250 बेड होंगे।",
+     "इसे PMSSY के तहत दिलशाद गार्डन, दिल्ली स्थित UCMS-GTB अस्पताल में बनाया जाएगा।",
+     "निष्पादन मोड EPC है और कार्यान्वयन अवधि 15 महीने है।"
+    ],
+    "static_gk": "प्रधानमंत्री स्वास्थ्य सुरक्षा योजना (PMSSY) को किफायती/विश्वसनीय तृतीयक स्वास्थ्य सेवाओं की उपलब्धता में क्षेत्रीय असंतुलन को दूर करने के लिए शुरू किया गया था।",
+    "mcqs": [
+     {
+      "question": "UCMS-GTB अस्पताल, दिल्ली में सुपर स्पेशियलिटी ब्लॉक के लिए स्वीकृत कुल परियोजना लागत क्या है?",
+      "options": [
+       "120.00 करोड़ रुपये",
+       "244.87 करोड़ रुपये",
+       "300.50 करोड़ रुपये",
+       "150.25 करोड़ रुपये"
+      ],
+      "explanation": "250 बिस्तरों वाले सुपर स्पेशियलिटी ब्लॉक के लिए स्वीकृत कुल परियोजना परिव्यय 244.87 करोड़ रुपये है।"
+     },
+     {
+      "question": "UCMS-GTB अस्पताल में सुपर स्पेशियलिटी ब्लॉक को किस योजना के तहत मंजूरी दी गई है?",
+      "options": [
+       "आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना",
+       "राष्ट्रीय स्वास्थ्य मिशन",
+       "प्रधानमंत्री स्वास्थ्य सुरक्षा योजना",
+       "अटल नवीकरण और शहरी परिवर्तन मिशन"
+      ],
+      "explanation": "यह परियोजना प्रधानमंत्री स्वास्थ्य सुरक्षा योजना (PMSSY) के तहत स्वीकृत की गई है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्र सरकारकडून UCMS-GTB रुग्णालयातील सुपर स्पेशालिटी ब्लॉकसाठी 244.87 कोटी रुपयांच्या प्रकल्पाला मंजुरी",
+    "one_liner": "केंद्र आणि दिल्ली सरकारने UCMS-GTB रुग्णालयात 250 खाटांच्या सुपर स्पेशालिटी ब्लॉक आणि समर्पित ट्रॉमा सेंटरसाठी 244.87 कोटी रुपयांच्या प्रकल्पाला मंजुरी दिली आहे.",
+    "summary": "भारत सरकारने प्रधानमंत्री स्वास्थ्य सुरक्षा योजनेअंतर्गत (Pradhan Mantri Swasthya Suraksha Yojana - PMSSY) दिल्लीतील युनिव्हर्सिटी कॉलेज ऑफ मेडिकल सायन्सेस-गुरु तेग बहादूर (UCMS-GTB) रुग्णालयात 250 खाटांचा सुपर स्पेशालिटी ब्लॉक आणि समर्पित ट्रॉमा सेंटर उभारण्यासाठी सविस्तर प्रकल्प अहवालाला मंजुरी दिली आहे. 244.87 कोटी रुपयांच्या एकूण प्रकल्प खर्चात 120 कोटी रुपयांचा केंद्रीय वाटा आणि 124.87 कोटी रुपयांचा राज्य वाटा समाविष्ट आहे. ही सुविधा B+G+6 मजल्यांची असेल आणि प्रगत आरोग्य सेवा प्रदान करेल.",
+    "points": [
+     "प्रकल्पाचा एकूण खर्च 244.87 कोटी रुपये असून त्यात 120 कोटी रुपये केंद्र सरकारचा आणि 124.87 कोटी रुपये राज्य सरकारचा वाटा आहे.",
+     "या सुविधेत 75 ICU/HDU खाटा आणि 20 ट्रायज/ट्रॉमा खाटांसह एकूण 250 खाटांची सोय असेल.",
+     "हा प्रकल्प PMSSY अंतर्गत दिल्लीतील दिलशाद गार्डन येथील UCMS-GTB रुग्णालयात उभारला जाणार आहे.",
+     "अंमलबजावणीची पद्धत EPC असून प्रकल्पाचा कालावधी 15 महिने आहे."
+    ],
+    "static_gk": "प्रधानमंत्री स्वास्थ्य सुरक्षा योजना (PMSSY) ही परवडणाऱ्या/विश्वसनीय तृतीयक आरोग्य सेवांच्या उपलब्धतेतील प्रादेशिक असंतुलन दूर करण्यासाठी सुरू करण्यात आली होती.",
+    "mcqs": [
+     {
+      "question": "दिल्लीतील UCMS-GTB रुग्णालयातील सुपर स्पेशालिटी ब्लॉकसाठी मंजूर झालेला एकूण प्रकल्प खर्च किती आहे?",
+      "options": [
+       "120.00 कोटी रुपये",
+       "244.87 कोटी रुपये",
+       "300.50 कोटी रुपये",
+       "150.25 कोटी रुपये"
+      ],
+      "explanation": "250 खाटांच्या सुपर स्पेशालिटी ब्लॉकसाठी मंजूर झालेला एकूण प्रकल्प खर्च 244.87 कोटी रुपये आहे."
+     },
+     {
+      "question": "UCMS-GTB रुग्णालयातील सुपर स्पेशालिटी ब्लॉक कोणत्या योजनेअंतर्गत मंजूर करण्यात आला आहे?",
+      "options": [
+       "आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना",
+       "राष्ट्रीय आरोग्य अभियान",
+       "प्रधानमंत्री स्वास्थ्य सुरक्षा योजना",
+       "अटल मिशन फॉर रिज्युवेनेशन अँड अर्बन ट्रान्सफॉर्मेशन"
+      ],
+      "explanation": "हा प्रकल्प प्रधानमंत्री स्वास्थ्य सुरक्षा योजनेअंतर्गत (PMSSY) मंजूर करण्यात आला आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Health and Family Welfare",
+    "short": "MoHFW",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Guru Teg Bahadur Hospital",
+    "short": "GTBH",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Ministry of Health and Family Welfare was established in 1976",
+    "bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রক (ভারত) প্রতিষ্ঠিত হয় 1976 সালে",
+    "hi": "स्वास्थ्य एवं परिवार कल्याण मन्त्रालय, भारत सरकार की स्थापना: 1976",
+    "mr": "आरोग्य व कुटुंब कल्याण मंत्रालय ची स्थापना: 1976"
+   }
+  ]
+ },
+ {
+  "id": "64b2bb4338e7",
+  "date": "2026-12-21",
+  "time": "2026-12-21T22:49+05:30",
+  "region": "delhi",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352642",
+  "answers": [
+   0,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "NISD Skilling Programme Empowers Transgender Beneficiary in Delhi",
+    "one_liner": "A transgender beneficiary in Delhi achieved financial independence by completing a professional makeup course under the NISD Skilling Programme.",
+    "summary": "Anushka, a member of the transgender community in Delhi, successfully completed a 50-day Professional Makeup Course under the Skilling Programme of the National Institute of Social Defence, Ministry of Social Justice and Empowerment. Facilitated by Tweet Foundation in New Delhi, the training equipped the beneficiary with professional certification. Anushka is now employed as a beauty professional at a Lakmé showroom in New Delhi, earning ₹16,000 per month.",
+    "points": [
+     "Beneficiary trained under the 50-Day Professional Makeup Course of NISD.",
+     "Course facilitated by Tweet Foundation in New Delhi from 18th December 2024 to 22nd February 2025.",
+     "Employed as a beauty professional earning ₹16,000 per month.",
+     "Programme implemented by the Ministry of Social Justice and Empowerment."
+    ],
+    "static_gk": "National Institute of Social Defence (NISD) is an autonomous body under the Ministry of Social Justice and Empowerment.",
+    "mcqs": [
+     {
+      "question": "Which institution conducted the skilling programme for the transgender beneficiary under the Ministry of Social Justice and Empowerment?",
+      "options": [
+       "National Institute of Social Defence",
+       "National Skill Development Corporation",
+       "All India Council for Technical Education",
+       "University Grants Commission"
+      ],
+      "explanation": "The professional training was provided under the Skilling Programme of the National Institute of Social Defence (NISD)."
+     },
+     {
+      "question": "What is the monthly salary earned by the beneficiary after completing the makeup training course?",
+      "options": [
+       "₹10,000",
+       "₹12,000",
+       "₹16,000",
+       "₹20,000"
+      ],
+      "explanation": "The beneficiary is currently employed earning ₹16,000 per month."
+     }
+    ]
+   },
+   "bn": {
+    "title": "NISD স্কিলিং প্রোগ্রাম দিল্লিতে একজন রূপান্তরকামী সুবিধাভোগীকে স্বাবলম্বী করে তুলল",
+    "one_liner": "দিল্লির একজন রূপান্তরকামী সুবিধাভোগী NISD স্কিলিং প্রোগ্রামের অধীনে পেশাদার মেকআপ কোর্স সম্পন্ন করে আর্থিক স্বাধীনতা অর্জন করেছেন।",
+    "summary": "দিল্লির রূপান্তরকামী সম্প্রদায়ের সদস্য অনুষ্কা, সামাজিক ন্যায়বিচার ও ক্ষমতায়ন মন্ত্রকের ন্যাশনাল ইনস্টিটিউট অফ সোশ্যাল ডিফেন্স (NISD)-এর স্কিলিং প্রোগ্রামের অধীনে ৫০ দিনের পেশাদার মেকআপ কোর্স সফলভাবে সম্পন্ন করেছেন। নতুন দিল্লিতে টুইট ফাউন্ডেশন (Tweet Foundation)-এর সহায়তায় এই প্রশিক্ষণটি সুবিধাভোগীকে পেশাদার শংসাপত্র প্রদান করেছে। অনুষ্কা এখন নতুন দিল্লির একটি ল্যাকমে (Lakmé) শোরুমে বিউটি প্রফেশনাল হিসেবে কর্মরত এবং মাসে ১৬,০০০ টাকা আয় করছেন।",
+    "points": [
+     "সুবিধাভোগী NISD-এর ৫০ দিনের পেশাদার মেকআপ কোর্সের অধীনে প্রশিক্ষণপ্রাপ্ত।",
+     "কোর্সটি ১৮ ডিসেম্বর ২০২৪ থেকে ২২ ফেব্রুয়ারি ২০২৫ পর্যন্ত নতুন দিল্লিতে টুইট ফাউন্ডেশন দ্বারা পরিচালিত হয়েছিল।",
+     "বর্তমানে তিনি বিউটি প্রফেশনাল হিসেবে কর্মরত এবং মাসে ১৬,০০০ টাকা আয় করছেন।",
+     "এই কর্মসূচিটি সামাজিক ন্যায়বিচার ও ক্ষমতায়ন মন্ত্রক দ্বারা বাস্তবায়িত।"
+    ],
+    "static_gk": "ন্যাশনাল ইনস্টিটিউট অফ সোশ্যাল ডিফেন্স (NISD) হলো সামাজিক ন্যায়বিচার ও ক্ষমতায়ন মন্ত্রকের অধীন একটি স্বায়ত্তশাসিত সংস্থা।",
+    "mcqs": [
+     {
+      "question": "সামাজিক ন্যায়বিচার ও ক্ষমতায়ন মন্ত্রকের অধীনে কোন প্রতিষ্ঠান রূপান্তরকামী সুবিধাভোগীর জন্য স্কিলিং প্রোগ্রাম পরিচালনা করেছে?",
+      "options": [
+       "ন্যাশনাল ইনস্টিটিউট অফ সোশ্যাল ডিফেন্স",
+       "ন্যাশনাল স্কিল ডেভেলপমেন্ট কর্পোরেশন",
+       "অল ইন্ডিয়া কাউন্সিল ফর টেকনিক্যাল এডুকেশন",
+       "ইউনিভার্সিটি গ্রান্টস কমিশন"
+      ],
+      "explanation": "পেশাদার প্রশিক্ষণটি ন্যাশনাল ইনস্টিটিউট অফ সোশ্যাল ডিফেন্স (NISD)-এর স্কিলিং প্রোগ্রামের অধীনে প্রদান করা হয়েছিল।"
+     },
+     {
+      "question": "মেকআপ প্রশিক্ষণ কোর্স শেষ করার পর সুবিধাভোগী মাসিক কত টাকা বেতন পান?",
+      "options": [
+       "১০,০০০ টাকা",
+       "১২,০০০ টাকা",
+       "১৬,০০০ টাকা",
+       "২০,০০০ টাকা"
+      ],
+      "explanation": "সুবিধাভোগী বর্তমানে কর্মরত এবং মাসে ১৬,০০০ টাকা আয় করছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NISD कौशल कार्यक्रम ने दिल्ली में ट्रांसजेंडर लाभार्थी को सशक्त बनाया",
+    "one_liner": "दिल्ली में एक ट्रांसजेंडर लाभार्थी ने NISD कौशल कार्यक्रम के तहत पेशेवर मेकअप कोर्स पूरा करके वित्तीय स्वतंत्रता हासिल की।",
+    "summary": "दिल्ली में ट्रांसजेंडर समुदाय की सदस्य अनुष्का ने सामाजिक न्याय और अधिकारिता मंत्रालय के राष्ट्रीय सामाजिक रक्षा संस्थान (NISD) के कौशल कार्यक्रम के तहत 50-दिवसीय पेशेवर मेकअप कोर्स सफलतापूर्वक पूरा किया। नई दिल्ली में ट्वीट फाउंडेशन (Tweet Foundation) द्वारा सुगम इस प्रशिक्षण ने लाभार्थी को पेशेवर प्रमाणन से लैस किया। अनुष्का अब नई दिल्ली के एक लैक्मे शोरूम में ब्यूटी प्रोफेशनल के रूप में कार्यरत हैं और प्रति माह 16,000 रुपये कमा रही हैं।",
+    "points": [
+     "लाभार्थी को NISD के 50-दिवसीय पेशेवर मेकअप कोर्स के तहत प्रशिक्षित किया गया।",
+     "कोर्स नई दिल्ली में ट्वीट फाउंडेशन द्वारा 18 दिसंबर 2024 से 22 फरवरी 2025 तक संचालित किया गया।",
+     "लाभार्थी ब्यूटी प्रोफेशनल के रूप में कार्यरत है और प्रति माह 16,000 रुपये कमा रही है।",
+     "कार्यक्रम सामाजिक न्याय और अधिकारिता मंत्रालय द्वारा कार्यान्वित किया जाता है।"
+    ],
+    "static_gk": "राष्ट्रीय सामाजिक रक्षा संस्थान (NISD) सामाजिक न्याय और अधिकारिता मंत्रालय के तहत एक स्वायत्त निकाय है।",
+    "mcqs": [
+     {
+      "question": "सामाजिक न्याय और अधिकारिता मंत्रालय के तहत ट्रांसजेंडर लाभार्थी के लिए कौशल कार्यक्रम किस संस्थान ने संचालित किया?",
+      "options": [
+       "राष्ट्रीय सामाजिक रक्षा संस्थान",
+       "राष्ट्रीय कौशल विकास निगम",
+       "अखिल भारतीय तकनीकी शिक्षा परिषद",
+       "विश्वविद्यालय अनुदान आयोग"
+      ],
+      "explanation": "पेशेवर प्रशिक्षण राष्ट्रीय सामाजिक रक्षा संस्थान (NISD) के कौशल कार्यक्रम के तहत प्रदान किया गया था।"
+     },
+     {
+      "question": "मेकअप प्रशिक्षण कोर्स पूरा करने के बाद लाभार्थी द्वारा अर्जित मासिक वेतन क्या है?",
+      "options": [
+       "10,000 रुपये",
+       "12,000 रुपये",
+       "16,000 रुपये",
+       "20,000 रुपये"
+      ],
+      "explanation": "लाभार्थी वर्तमान में कार्यरत है और प्रति माह 16,000 रुपये कमा रही है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "NISD कौशल्य विकास कार्यक्रमामुळे दिल्लीतील ट्रान्सजेंडर लाभार्थी स्वावलंबी",
+    "one_liner": "दिल्लीतील एका ट्रान्सजेंडर लाभार्थ्याने NISD कौशल्य विकास कार्यक्रमांतर्गत व्यावसायिक मेकअप कोर्स पूर्ण करून आर्थिक स्वातंत्र्य मिळवले आहे.",
+    "summary": "दिल्लीतील ट्रान्सजेंडर समुदायातील अनुष्का हिने सामाजिक न्याय आणि सक्षमीकरण मंत्रालयाच्या नॅशनल इन्स्टिट्यूट ऑफ सोशल डिफेन्सच्या (National Institute of Social Defence - NISD) कौशल्य विकास कार्यक्रमांतर्गत 50 दिवसांचा व्यावसायिक मेकअप कोर्स यशस्वीपणे पूर्ण केला आहे. नवी दिल्लीतील ट्विट फाउंडेशनद्वारे (Tweet Foundation) आयोजित या प्रशिक्षणाने लाभार्थ्याला व्यावसायिक प्रमाणपत्र मिळवून दिले. अनुष्का आता नवी दिल्लीतील लॅक्मे शोरूममध्ये ब्युटी प्रोफेशनल म्हणून काम करत असून दरमहा 16,000 रुपये कमावते.",
+    "points": [
+     "लाभार्थ्याने NISD च्या 50-दिवसीय व्यावसायिक मेकअप कोर्सचे प्रशिक्षण घेतले.",
+     "हा कोर्स 18 डिसेंबर 2024 ते 22 फेब्रुवारी 2025 या कालावधीत नवी दिल्लीत ट्विट फाउंडेशनद्वारे राबवण्यात आला.",
+     "सध्या ती ब्युटी प्रोफेशनल म्हणून कार्यरत असून दरमहा 16,000 रुपये कमावते.",
+     "हा कार्यक्रम सामाजिक न्याय आणि सक्षमीकरण मंत्रालयाद्वारे राबवला जातो."
+    ],
+    "static_gk": "नॅशनल इन्स्टिट्यूट ऑफ सोशल डिफेन्स (NISD) ही सामाजिक न्याय आणि सक्षमीकरण मंत्रालयांतर्गत एक स्वायत्त संस्था आहे.",
+    "mcqs": [
+     {
+      "question": "सामाजिक न्याय आणि सक्षमीकरण मंत्रालयांतर्गत ट्रान्सजेंडर लाभार्थ्यासाठी कौशल्य विकास कार्यक्रम कोणत्या संस्थेने राबवला?",
+      "options": [
+       "नॅशनल इन्स्टिट्यूट ऑफ सोशल डिफेन्स",
+       "नॅशनल स्किल डेव्हलपमेंट कॉर्पोरेशन",
+       "ऑल इंडिया कौन्सिल फॉर टेक्निकल एज्युकेशन",
+       "युनिव्हर्सिटी ग्रँट्स कमिशन"
+      ],
+      "explanation": "व्यावसायिक प्रशिक्षण नॅशनल इन्स्टिट्यूट ऑफ सोशल डिफेन्स (NISD) च्या कौशल्य विकास कार्यक्रमांतर्गत देण्यात आले."
+     },
+     {
+      "question": "मेकअप प्रशिक्षण कोर्स पूर्ण केल्यानंतर लाभार्थी दरमहा किती पगार मिळवते?",
+      "options": [
+       "10,000 रुपये",
+       "12,000 रुपये",
+       "16,000 रुपये",
+       "20,000 रुपये"
+      ],
+      "explanation": "लाभार्थी सध्या कार्यरत असून दरमहा 16,000 रुपये कमावते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Social Justice and Empowerment",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Institute of Social Defence",
+    "short": "NISD",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "a48b643ae52b",
+  "date": "2026-12-21",
+  "time": "2026-12-21T22:49+05:30",
+  "region": "west_bengal",
+  "category": "national",
+  "tags": [
+   "WBCS",
+   "State PSC",
+   "UPSC"
+  ],
+  "source_name": "PIB Kolkata",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352617",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "8th International Conference on Energy, Power and Environment Inaugurated at IIEST Shibpur",
+    "one_liner": "The 8th International Conference on Energy, Power and Environment (ICEPE 2026) was inaugurated at IIEST, Shibpur in West Bengal.",
+    "summary": "The 8th International Conference on Energy, Power and Environment (ICEPE 2026) was inaugurated at the Department of Electrical Engineering, Indian Institute of Engineering Science and Technology, Shibpur. Jointly organised by IIEST Shibpur and NIT Meghalaya, the three-day international forum runs from December 21 to 23, 2026. The event brings together global academicians, researchers, and industry leaders to discuss emerging technologies in energy systems and environmental sustainability.",
+    "points": [
+     "ICEPE 2026 is the 8th edition of the international conference.",
+     "Held from December 21 to 23, 2026 at IIEST, Shibpur.",
+     "Jointly organised by IIEST Shibpur and NIT Meghalaya.",
+     "Inaugurated by Prof. Kalyan Chakrabarti, Minister-in-Charge, Department of Science & Technology, West Bengal."
+    ],
+    "static_gk": "Indian Institute of Engineering Science and Technology (IIEST), Shibpur is located in Howrah district, West Bengal.",
+    "mcqs": [
+     {
+      "question": "Where is the 8th International Conference on Energy, Power and Environment (ICEPE 2026) being held?",
+      "options": [
+       "IIT Kharagpur",
+       "IIEST, Shibpur",
+       "NIT Meghalaya",
+       "Jadavpur University"
+      ],
+      "explanation": "ICEPE 2026 is inaugurated and held at IIEST, Shibpur."
+     },
+     {
+      "question": "ICEPE 2026 is jointly organised by IIEST Shibpur and which other institute?",
+      "options": [
+       "NIT Trichy",
+       "NIT Warangal",
+       "NIT Meghalaya",
+       "NIT Calicut"
+      ],
+      "explanation": "The conference is jointly organised by IIEST, Shibpur and the National Institute of Technology (NIT) Meghalaya."
+     }
+    ]
+   },
+   "bn": {
+    "title": "IIEST শিবপুরে শক্তি, বিদ্যুৎ এবং পরিবেশ বিষয়ক অষ্টম আন্তর্জাতিক সম্মেলন উদ্বোধন",
+    "one_liner": "পশ্চিমবঙ্গের IIEST, শিবপুরে শক্তি, বিদ্যুৎ এবং পরিবেশ বিষয়ক অষ্টম আন্তর্জাতিক সম্মেলন (ICEPE 2026) উদ্বোধন করা হয়েছে।",
+    "summary": "ইন্ডিয়ান ইনস্টিটিউট অফ ইঞ্জিনিয়ারিং সায়েন্স অ্যান্ড টেকনোলজি (IIEST), শিবপুরের ইলেকট্রিক্যাল ইঞ্জিনিয়ারিং বিভাগে শক্তি, বিদ্যুৎ এবং পরিবেশ বিষয়ক অষ্টম আন্তর্জাতিক সম্মেলন (ICEPE 2026) উদ্বোধন করা হয়েছে। IIEST শিবপুর এবং এনআইটি (NIT) মেঘালয়ের যৌথ উদ্যোগে আয়োজিত এই তিন দিনের আন্তর্জাতিক ফোরামটি ২১ থেকে ২৩ ডিসেম্বর, ২০২৬ পর্যন্ত চলছে। এই ইভেন্টটি শক্তি ব্যবস্থা এবং পরিবেশগত স্থায়িত্বের উদীয়মান প্রযুক্তি নিয়ে আলোচনার জন্য বিশ্বব্যাপী শিক্ষাবিদ, গবেষক এবং শিল্প নেতাদের একত্রিত করেছে।",
+    "points": [
+     "ICEPE 2026 হলো এই আন্তর্জাতিক সম্মেলনের অষ্টম সংস্করণ।",
+     "এটি ২১ থেকে ২৩ ডিসেম্বর, ২০২৬ পর্যন্ত IIEST, শিবপুরে অনুষ্ঠিত হয়েছে।",
+     "এটি IIEST শিবপুর এবং এনআইটি মেঘালয়ের যৌথ উদ্যোগে আয়োজিত।",
+     "সম্মেলনটি উদ্বোধন করেছেন পশ্চিমবঙ্গের বিজ্ঞান ও প্রযুক্তি দপ্তরের ভারপ্রাপ্ত মন্ত্রী অধ্যাপক কল্যাণ চক্রবর্তী।"
+    ],
+    "static_gk": "ইন্ডিয়ান ইনস্টিটিউট অফ ইঞ্জিনিয়ারিং সায়েন্স অ্যান্ড টেকনোলজি (IIEST), শিবপুর পশ্চিমবঙ্গের হাওড়া জেলায় অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "শক্তি, বিদ্যুৎ এবং পরিবেশ বিষয়ক অষ্টম আন্তর্জাতিক সম্মেলন (ICEPE 2026) কোথায় অনুষ্ঠিত হচ্ছে?",
+      "options": [
+       "আইআইটি খড়গপুর",
+       "IIEST, শিবপুর",
+       "এনআইটি মেঘালয়",
+       "যাদবপুর বিশ্ববিদ্যালয়"
+      ],
+      "explanation": "ICEPE 2026 উদ্বোধন করা হয়েছে এবং এটি IIEST, শিবপুরে অনুষ্ঠিত হচ্ছে।"
+     },
+     {
+      "question": "ICEPE 2026 যৌথভাবে IIEST শিবপুর এবং অন্য কোন প্রতিষ্ঠানের দ্বারা আয়োজিত?",
+      "options": [
+       "এনআইটি ত্রিচি",
+       "এনআইটি ওয়ারঙ্গল",
+       "এনআইটি মেঘালয়",
+       "এনআইটি কালিকট"
+      ],
+      "explanation": "সম্মেলনটি যৌথভাবে IIEST, শিবপুর এবং ন্যাশনাল ইনস্টিটিউট অফ টেকনোলজি (NIT) মেঘালয় দ্বারা আয়োজিত।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "IIEST शिबपुर में ऊर्जा, शक्ति और पर्यावरण पर 8वां अंतर्राष्ट्रीय सम्मेलन आयोजित",
+    "one_liner": "ऊर्जा, शक्ति और पर्यावरण पर 8वां अंतर्राष्ट्रीय सम्मेलन (ICEPE 2026) पश्चिम बंगाल के IIEST, शिबपुर में आयोजित किया गया।",
+    "summary": "ऊर्जा, शक्ति और पर्यावरण पर 8वां अंतर्राष्ट्रीय सम्मेलन (ICEPE 2026) भारतीय इंजीनियरिंग विज्ञान और प्रौद्योगिकी संस्थान (IIEST), शिबपुर के इलेक्ट्रिकल इंजीनियरिंग विभाग में आयोजित किया गया। IIEST शिबपुर और NIT मेघालय द्वारा संयुक्त रूप से आयोजित, यह तीन दिवसीय अंतर्राष्ट्रीय मंच 21 से 23 दिसंबर, 2026 तक चला। यह कार्यक्रम ऊर्जा प्रणालियों और पर्यावरणीय स्थिरता में उभरती प्रौद्योगिकियों पर चर्चा करने के लिए वैश्विक शिक्षाविदों, शोधकर्ताओं और उद्योग जगत के नेताओं को एक साथ लाता है।",
+    "points": [
+     "ICEPE 2026 अंतर्राष्ट्रीय सम्मेलन का 8वां संस्करण है।",
+     "यह 21 से 23 दिसंबर, 2026 तक IIEST, शिबपुर में आयोजित किया गया।",
+     "इसे IIEST शिबपुर और NIT मेघालय द्वारा संयुक्त रूप से आयोजित किया गया।",
+     "इसका उद्घाटन पश्चिम बंगाल के विज्ञान और प्रौद्योगिकी विभाग के प्रभारी मंत्री प्रो. कल्याण चक्रवर्ती द्वारा किया गया।"
+    ],
+    "static_gk": "भारतीय इंजीनियरिंग विज्ञान और प्रौद्योगिकी संस्थान (IIEST), शिबपुर पश्चिम बंगाल के हावड़ा जिले में स्थित है।",
+    "mcqs": [
+     {
+      "question": "ऊर्जा, शक्ति और पर्यावरण पर 8वां अंतर्राष्ट्रीय सम्मेलन (ICEPE 2026) कहाँ आयोजित किया जा रहा है?",
+      "options": [
+       "IIT खड़गपुर",
+       "IIEST, शिबपुर",
+       "NIT मेघालय",
+       "जादवपुर विश्वविद्यालय"
+      ],
+      "explanation": "ICEPE 2026 का उद्घाटन और आयोजन IIEST, शिबपुर में किया गया है।"
+     },
+     {
+      "question": "ICEPE 2026 को IIEST शिबपुर और किस अन्य संस्थान द्वारा संयुक्त रूप से आयोजित किया गया है?",
+      "options": [
+       "NIT त्रिची",
+       "NIT वारंगल",
+       "NIT मेघालय",
+       "NIT कालीकट"
+      ],
+      "explanation": "यह सम्मेलन IIEST, शिबपुर और राष्ट्रीय प्रौद्योगिकी संस्थान (NIT) मेघालय द्वारा संयुक्त रूप से आयोजित किया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "IIEST शिबपूर येथे ऊर्जा, ऊर्जा आणि पर्यावरण विषयावरील 8 वी आंतरराष्ट्रीय परिषद आयोजित",
+    "one_liner": "ऊर्जा, ऊर्जा आणि पर्यावरण विषयावरील 8 वी आंतरराष्ट्रीय परिषद (ICEPE 2026) पश्चिम बंगालमधील IIEST, शिबपूर येथे आयोजित करण्यात आली आहे.",
+    "summary": "ऊर्जा, ऊर्जा आणि पर्यावरण विषयावरील 8 वी आंतरराष्ट्रीय परिषद (ICEPE 2026) इंडियन इन्स्टिट्यूट ऑफ इंजिनिअरिंग सायन्स अँड टेक्नॉलॉजी (IIEST), शिबपूर येथील इलेक्ट्रिकल इंजिनिअरिंग विभागात आयोजित करण्यात आली आहे. IIEST शिबपूर आणि NIT मेघालय यांच्या संयुक्त विद्यमाने ही तीन दिवसीय आंतरराष्ट्रीय परिषद 21 ते 23 डिसेंबर 2026 या कालावधीत सुरू आहे. या कार्यक्रमात ऊर्जा प्रणाली आणि पर्यावरणीय शाश्वततेमधील उदयोन्मुख तंत्रज्ञानावर चर्चा करण्यासाठी जागतिक शिक्षणतज्ज्ञ, संशोधक आणि उद्योग नेते एकत्र आले आहेत.",
+    "points": [
+     "ICEPE 2026 ही आंतरराष्ट्रीय परिषदेची 8 वी आवृत्ती आहे.",
+     "ही परिषद 21 ते 23 डिसेंबर 2026 या कालावधीत IIEST, शिबपूर येथे आयोजित करण्यात आली आहे.",
+     "या परिषदेचे आयोजन IIEST शिबपूर आणि NIT मेघालय यांनी संयुक्तपणे केले आहे.",
+     "या परिषदेचे उद्घाटन पश्चिम बंगालच्या विज्ञान आणि तंत्रज्ञान विभागाचे मंत्री प्रा. कल्याण चक्रवर्ती यांच्या हस्ते झाले."
+    ],
+    "static_gk": "इंडियन इन्स्टिट्यूट ऑफ इंजिनिअरिंग सायन्स अँड टेक्नॉलॉजी (IIEST), शिबपूर हे पश्चिम बंगालमधील हावडा जिल्ह्यात स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "ऊर्जा, ऊर्जा आणि पर्यावरण विषयावरील 8 वी आंतरराष्ट्रीय परिषद (ICEPE 2026) कोठे आयोजित केली जात आहे?",
+      "options": [
+       "IIT खरगपूर",
+       "IIEST, शिबपूर",
+       "NIT मेघालय",
+       "जादवपूर विद्यापीठ"
+      ],
+      "explanation": "ICEPE 2026 चे उद्घाटन आणि आयोजन IIEST, शिबपूर येथे करण्यात आले आहे."
+     },
+     {
+      "question": "ICEPE 2026 चे आयोजन IIEST शिबपूर आणि इतर कोणत्या संस्थेने संयुक्तपणे केले आहे?",
+      "options": [
+       "NIT त्रिची",
+       "NIT वारंगल",
+       "NIT मेघालय",
+       "NIT कालिकत"
+      ],
+      "explanation": "ही परिषद IIEST, शिबपूर आणि नॅशनल इन्स्टिट्यूट ऑफ टेक्नॉलॉजी (NIT) मेघालय यांनी संयुक्तपणे आयोजित केली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Institute of Engineering Science and Technology, Shibpur",
+    "short": "IIEST Shibpur",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Institute of Technology Meghalaya",
+    "short": "NIT Meghalaya",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": []
+ },
+ {
+  "id": "1d42e0e5a530",
+  "date": "2026-12-21",
+  "time": "2026-12-21T22:49+05:30",
+  "region": "west_bengal",
+  "category": "national",
+  "tags": [
+   "Bank",
+   "WBCS",
+   "State PSC",
+   "UPSC"
+  ],
+  "source_name": "PIB Kolkata",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352603",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "National Jute Board Organises Workshop on Agricultural Mechanisation for Jute",
+    "one_liner": "The National Jute Board organised a workshop on agricultural mechanisation and modern farm machinery for jute cultivation under the Jute-ICARE Scheme.",
+    "summary": "The National Jute Board, under the Ministry of Textiles, organised a half-day workshop on Agricultural Mechanisation and Modern Farm Machinery for Jute Cultivation in Kolkata under the Jute-ICARE Scheme. The event focused on adopting modern technologies, addressing labour shortages, and reducing farming costs. A key highlight was the live demonstration of an Unmanned Ground Vehicle developed by M/s QuillAir in association with NJB for automated line sowing and harvesting.",
+    "points": [
+     "Organised by the National Jute Board under the Jute-ICARE Scheme.",
+     "Focused on modern farm machinery, institutional support, and mechanisation in jute cultivation.",
+     "Featured a live demonstration of an Unmanned Ground Vehicle (UGV) developed by M/s QuillAir and NJB.",
+     "Supported by institutional partners including NABARD and UCO Bank."
+    ],
+    "static_gk": "National Jute Board (NJB) functions under the administrative control of the Ministry of Textiles, Government of India.",
+    "mcqs": [
+     {
+      "question": "Under which scheme was the workshop on agricultural mechanisation for jute cultivation organised by the National Jute Board?",
+      "options": [
+       "Jute-ICARE Scheme",
+       "National Agriculture Market Scheme",
+       "PM-KISAN Scheme",
+       "Sub-Mission on Agricultural Mechanization"
+      ],
+      "explanation": "The workshop was organised under the Jute-ICARE Scheme by the National Jute Board."
+     },
+     {
+      "question": "Which robotic ground vehicle was demonstrated during the NJB workshop for automated line sowing and harvesting in jute farming?",
+      "options": [
+       "AgriBot Pro",
+       "Unmanned Ground Vehicle by M/s QuillAir",
+       "Kisan RoboTech",
+       "JuteMaster Autonomous"
+      ],
+      "explanation": "An Unmanned Ground Vehicle (UGV) developed by M/s QuillAir in association with NJB was demonstrated."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ন্যাশনাল জুট বোর্ড পাটের জন্য কৃষি যান্ত্রিকীকরণ বিষয়ক কর্মশালার আয়োজন করল",
+    "one_liner": "ন্যাশনাল জুট বোর্ড জুট-আইকেয়ার (Jute-ICARE) প্রকল্পের অধীনে পাট চাষের জন্য কৃষি যান্ত্রিকীকরণ এবং আধুনিক কৃষি যন্ত্রপাতি বিষয়ক একটি কর্মশালার আয়োজন করেছে।",
+    "summary": "বস্ত্র মন্ত্রকের অধীন ন্যাশনাল জুট বোর্ড, জুট-আইকেয়ার (Jute-ICARE) প্রকল্পের অধীনে কলকাতায় পাট চাষের জন্য কৃষি যান্ত্রিকীকরণ এবং আধুনিক কৃষি যন্ত্রপাতি বিষয়ক একটি অর্ধ-দিবস কর্মশালার আয়োজন করেছে। ইভেন্টটি আধুনিক প্রযুক্তি গ্রহণ, শ্রমের ঘাটতি মোকাবেলা এবং চাষের খরচ কমানোর উপর আলোকপাত করেছে। একটি মূল আকর্ষণ ছিল স্বয়ংক্রিয় লাইন বপন এবং ফসল কাটার জন্য এনজেবি (NJB)-এর সহযোগিতায় মেসার্স কুইলএয়ার (M/s QuillAir) দ্বারা তৈরি একটি আনম্যানড গ্রাউন্ড ভেহিকল (UGV)-এর সরাসরি প্রদর্শন।",
+    "points": [
+     "ন্যাশনাল জুট বোর্ড দ্বারা জুট-আইকেয়ার প্রকল্পের অধীনে আয়োজিত।",
+     "পাট চাষে আধুনিক কৃষি যন্ত্রপাতি, প্রাতিষ্ঠানিক সহায়তা এবং যান্ত্রিকীকরণের উপর আলোকপাত করা হয়েছে।",
+     "মেসার্স কুইলএয়ার এবং এনজেবি দ্বারা তৈরি একটি আনম্যানড গ্রাউন্ড ভেহিকল (UGV)-এর সরাসরি প্রদর্শন করা হয়েছে।",
+     "নাবার্ড (NABARD) এবং ইউকো ব্যাংক (UCO Bank) সহ প্রাতিষ্ঠানিক অংশীদারদের দ্বারা সমর্থিত।"
+    ],
+    "static_gk": "ন্যাশনাল জুট বোর্ড (NJB) ভারত সরকারের বস্ত্র মন্ত্রকের প্রশাসনিক নিয়ন্ত্রণে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "ন্যাশনাল জুট বোর্ড কোন প্রকল্পের অধীনে পাট চাষের জন্য কৃষি যান্ত্রিকীকরণ বিষয়ক কর্মশালার আয়োজন করেছিল?",
+      "options": [
+       "জুট-আইকেয়ার প্রকল্প",
+       "জাতীয় কৃষি বাজার প্রকল্প",
+       "পিএম-কিসান প্রকল্প",
+       "সাব-মিশন অন এগ্রিকালচারাল মেকানাইজেশন"
+      ],
+      "explanation": "কর্মশালাটি ন্যাশনাল জুট বোর্ড কর্তৃক জুট-আইকেয়ার প্রকল্পের অধীনে আয়োজিত হয়েছিল।"
+     },
+     {
+      "question": "পাট চাষে স্বয়ংক্রিয় লাইন বপন এবং ফসল কাটার জন্য এনজেবি কর্মশালায় কোন রোবোটিক গ্রাউন্ড ভেহিকলটি প্রদর্শন করা হয়েছিল?",
+      "options": [
+       "এগ্রিবট প্রো",
+       "মেসার্স কুইলএয়ার-এর আনম্যানড গ্রাউন্ড ভেহিকল",
+       "কিসান রোবোটেক",
+       "জুটমাস্টার অটোনোমাস"
+      ],
+      "explanation": "এনজেবি-এর সহযোগিতায় মেসার্স কুইলএয়ার দ্বারা তৈরি একটি আনম্যানড গ্রাউন্ড ভেহিকল (UGV) প্রদর্শন করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "राष्ट्रीय जूट बोर्ड ने जूट के लिए कृषि मशीनीकरण पर कार्यशाला आयोजित की",
+    "one_liner": "राष्ट्रीय जूट बोर्ड ने जूट-ICARE योजना के तहत जूट की खेती के लिए कृषि मशीनीकरण और आधुनिक कृषि मशीनरी पर एक कार्यशाला आयोजित की।",
+    "summary": "वस्त्र मंत्रालय के तहत राष्ट्रीय जूट बोर्ड (NJB) ने जूट-ICARE योजना के तहत कोलकाता में जूट की खेती के लिए कृषि मशीनीकरण और आधुनिक कृषि मशीनरी पर एक दिवसीय कार्यशाला आयोजित की। कार्यक्रम का ध्यान आधुनिक तकनीकों को अपनाने, श्रम की कमी को दूर करने और खेती की लागत को कम करने पर था। एक मुख्य आकर्षण NJB के सहयोग से M/s QuillAir द्वारा विकसित स्वचालित लाइन बुवाई और कटाई के लिए मानवरहित ग्राउंड वाहन (Unmanned Ground Vehicle) का लाइव प्रदर्शन था।",
+    "points": [
+     "यह जूट-ICARE योजना के तहत राष्ट्रीय जूट बोर्ड द्वारा आयोजित किया गया था।",
+     "यह जूट की खेती में आधुनिक कृषि मशीनरी, संस्थागत समर्थन और मशीनीकरण पर केंद्रित था।",
+     "इसमें M/s QuillAir और NJB द्वारा विकसित एक मानवरहित ग्राउंड वाहन (UGV) का लाइव प्रदर्शन शामिल था।",
+     "इसे NABARD और UCO बैंक सहित संस्थागत भागीदारों का समर्थन प्राप्त है।"
+    ],
+    "static_gk": "राष्ट्रीय जूट बोर्ड (NJB) भारत सरकार के वस्त्र मंत्रालय के प्रशासनिक नियंत्रण में कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "राष्ट्रीय जूट बोर्ड द्वारा जूट की खेती के लिए कृषि मशीनीकरण पर कार्यशाला किस योजना के तहत आयोजित की गई थी?",
+      "options": [
+       "जूट-ICARE योजना",
+       "राष्ट्रीय कृषि बाजार योजना",
+       "PM-KISAN योजना",
+       "कृषि मशीनीकरण पर उप-मिशन"
+      ],
+      "explanation": "कार्यशाला राष्ट्रीय जूट बोर्ड द्वारा जूट-ICARE योजना के तहत आयोजित की गई थी।"
+     },
+     {
+      "question": "जूट की खेती में स्वचालित लाइन बुवाई और कटाई के लिए NJB कार्यशाला के दौरान किस रोबोटिक ग्राउंड वाहन का प्रदर्शन किया गया था?",
+      "options": [
+       "एग्रीबॉट प्रो",
+       "M/s QuillAir द्वारा मानवरहित ग्राउंड वाहन",
+       "किसान रोबो-टेक",
+       "जूट-मास्टर ऑटोनॉमस"
+      ],
+      "explanation": "M/s QuillAir द्वारा NJB के सहयोग से विकसित एक मानवरहित ग्राउंड वाहन (UGV) का प्रदर्शन किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नॅशनल ज्यूट बोर्डाद्वारे ताग शेतीसाठी कृषी यांत्रिकीकरण कार्यशाळेचे आयोजन",
+    "one_liner": "नॅशनल ज्यूट बोर्डाने ज्यूट-ICARE योजनेअंतर्गत ताग लागवडीसाठी कृषी यांत्रिकीकरण आणि आधुनिक शेती यंत्रसामग्रीवर कार्यशाळा आयोजित केली.",
+    "summary": "वस्त्र मंत्रालयांतर्गत असलेल्या नॅशनल ज्यूट बोर्डाने (National Jute Board - NJB) ज्यूट-ICARE योजनेअंतर्गत कोलकाता येथे ताग लागवडीसाठी कृषी यांत्रिकीकरण आणि आधुनिक शेती यंत्रसामग्रीवर अर्ध्या दिवसाची कार्यशाळा आयोजित केली. या कार्यक्रमात आधुनिक तंत्रज्ञानाचा अवलंब करणे, मजुरांची कमतरता दूर करणे आणि शेतीचा खर्च कमी करणे यावर भर देण्यात आला. NJB च्या सहकार्याने M/s QuillAir ने विकसित केलेल्या मानवरहित ग्राउंड व्हेईकलचे (Unmanned Ground Vehicle - UGV) स्वयंचलित पेरणी आणि कापणीसाठी केलेले थेट प्रात्यक्षिक हे या कार्यशाळेचे मुख्य आकर्षण होते.",
+    "points": [
+     "याचे आयोजन नॅशनल ज्यूट बोर्डाने ज्यूट-ICARE योजनेअंतर्गत केले होते.",
+     "ही कार्यशाळा आधुनिक शेती यंत्रसामग्री, संस्थात्मक पाठबळ आणि ताग लागवडीतील यांत्रिकीकरणावर केंद्रित होती.",
+     "यात M/s QuillAir आणि NJB द्वारे विकसित केलेल्या मानवरहित ग्राउंड व्हेईकलचे (UGV) थेट प्रात्यक्षिक दाखवण्यात आले.",
+     "या उपक्रमाला NABARD आणि UCO बँक यांसारख्या संस्थात्मक भागीदारांचे सहकार्य लाभले आहे."
+    ],
+    "static_gk": "नॅशनल ज्यूट बोर्ड (NJB) भारत सरकारच्या वस्त्र मंत्रालयाच्या प्रशासकीय नियंत्रणाखाली कार्य करते.",
+    "mcqs": [
+     {
+      "question": "नॅशनल ज्यूट बोर्डाने ताग लागवडीसाठी कृषी यांत्रिकीकरण कार्यशाळा कोणत्या योजनेअंतर्गत आयोजित केली होती?",
+      "options": [
+       "ज्यूट-ICARE योजना",
+       "राष्ट्रीय कृषी बाजार योजना",
+       "PM-KISAN योजना",
+       "कृषी यांत्रिकीकरण उप-मिशन"
+      ],
+      "explanation": "ही कार्यशाळा नॅशनल ज्यूट बोर्डाद्वारे ज्यूट-ICARE योजनेअंतर्गत आयोजित करण्यात आली होती."
+     },
+     {
+      "question": "ताग शेतीमध्ये स्वयंचलित पेरणी आणि कापणीसाठी NJB कार्यशाळेत कोणत्या रोबोटिक ग्राउंड व्हेईकलचे प्रात्यक्षिक दाखवण्यात आले?",
+      "options": [
+       "AgriBot Pro",
+       "M/s QuillAir चे मानवरहित ग्राउंड व्हेईकल",
+       "किसान रोबोटेक",
+       "ज्यूटमास्टर ऑटोनॉमस"
+      ],
+      "explanation": "M/s QuillAir ने NJB च्या सहकार्याने विकसित केलेल्या मानवरहित ग्राउंड व्हेईकलचे (UGV) प्रात्यक्षिक दाखवण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Jute Board",
+    "short": "NJB",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Bank for Agriculture and Rural Development",
+    "short": "NABARD",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "UCO Bank",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Textiles",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of National Bank for Agriculture and Rural Development: Mumbai",
+    "bn": "ন্যাশনাল ব্যাংক ফর এগ্রিকালচার অ্যান্ড রুরাল ডেভেলপমেন্ট-এর সদর দপ্তর: মুম্বই",
+    "hi": "राष्ट्रीय कृषि और ग्रामीण विकास बैंक का मुख्यालय: मुम्बई",
+    "mr": "राष्ट्रीय शेती व ग्रामीण विकास बँक चे मुख्यालय: मुंबई"
+   }
+  ]
+ },
+ {
+  "id": "6d41a24ee23d",
+  "date": "2026-12-21",
+  "time": "2026-12-21T22:49+05:30",
+  "region": "chhattisgarh",
+  "category": "culture",
+  "tags": [
+   "State PSC",
+   "SSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Raipur",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352608",
+  "answers": [
+   0,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "AIIMS Raipur Marks 10th Siddha Day",
+    "one_liner": "AIIMS Raipur celebrated the 10th Siddha Day under the theme 'Siddha for One Health' to integrate traditional medicine with modern healthcare.",
+    "summary": "AIIMS Raipur celebrated the 10th Siddha Day on December 21 under the theme 'Siddha for One Health'. Organised by the Department of Siddha in association with the Central Council for Research in Siddha, the event featured a medical camp benefiting over 125 people, awareness walkathons, cooking and photography competitions, and a medicinal plant plantation drive. Chief Guest Lt Gen Ashok Jindal highlighted the need for evidence-based scientific research in Siddha medicine.",
+    "points": [
+     "Event: 10th Siddha Day celebrated on December 21.",
+     "Venue: AIIMS Raipur, Chhattisgarh.",
+     "Theme: Siddha for One Health.",
+     "Beneficiaries: Over 125 people benefited from the free medical camp."
+    ],
+    "static_gk": "Siddha medicine is considered one of the oldest traditional medical systems originating in South India, attributed to the sage Agathiyar.",
+    "mcqs": [
+     {
+      "question": "What was the theme of the 10th Siddha Day celebrated at AIIMS Raipur?",
+      "options": [
+       "Siddha for One Health",
+       "Traditional Medicine for All",
+       "Food is Medicine",
+       "Ayush and Wellness"
+      ],
+      "explanation": "The 10th Siddha Day was celebrated under the theme 'Siddha for One Health'."
+     },
+     {
+      "question": "Who is revered as the Father of Siddha Medicine?",
+      "options": [
+       "Shri Agathiyar Munivar",
+       "Charaka",
+       "Sushruta",
+       "Dhanwantari"
+      ],
+      "explanation": "Shri Agathiyar Munivar is revered as the Father of Siddha Medicine."
+     }
+    ]
+   },
+   "bn": {
+    "title": "AIIMS রায়পুরে ১০ম সিদ্ধ দিবস পালিত",
+    "one_liner": "AIIMS রায়পুর 'সিদ্ধ ফর ওয়ান হেলথ' (Siddha for One Health) প্রতিপাদ্য নিয়ে ১০ম সিদ্ধ দিবস উদযাপন করেছে, যার লক্ষ্য আধুনিক স্বাস্থ্যসেবার সাথে ঐতিহ্যবাহী চিকিৎসা পদ্ধতির সমন্বয় ঘটানো।",
+    "summary": "AIIMS রায়পুর ২১ ডিসেম্বর 'সিদ্ধ ফর ওয়ান হেলথ' প্রতিপাদ্য নিয়ে ১০ম সিদ্ধ দিবস উদযাপন করেছে। সেন্ট্রাল কাউন্সিল ফর রিসার্চ ইন সিদ্ধা (CCRS)-এর সহযোগিতায় সিদ্ধা বিভাগ কর্তৃক আয়োজিত এই অনুষ্ঠানে একটি মেডিকেল ক্যাম্পের মাধ্যমে ১২৫ জনেরও বেশি মানুষ উপকৃত হয়েছেন। এছাড়াও সচেতনতামূলক ওয়াকথন, রান্না ও ফটোগ্রাফি প্রতিযোগিতা এবং ঔষধি গাছ রোপণ কর্মসূচির আয়োজন করা হয়েছিল। প্রধান অতিথি লেফটেন্যান্ট জেনারেল অশোক জিন্দাল সিদ্ধা চিকিৎসায় প্রমাণ-ভিত্তিক বৈজ্ঞানিক গবেষণার প্রয়োজনীয়তার ওপর জোর দেন।",
+    "points": [
+     "অনুষ্ঠান: ২১ ডিসেম্বর ১০ম সিদ্ধ দিবস পালিত হয়েছে।",
+     "স্থান: AIIMS রায়পুর, ছত্তিশগড়।",
+     "প্রতিপাদ্য: সিদ্ধ ফর ওয়ান হেলথ।",
+     "উপভোক্তা: বিনামূল্যে মেডিকেল ক্যাম্প থেকে ১২৫ জনেরও বেশি মানুষ উপকৃত হয়েছেন।"
+    ],
+    "static_gk": "সিদ্ধা চিকিৎসা দক্ষিণ ভারতে উদ্ভূত প্রাচীনতম ঐতিহ্যবাহী চিকিৎসা পদ্ধতিগুলোর মধ্যে একটি, যা ঋষি অগস্ত্যর (Agathiyar)-এর অবদান বলে মনে করা হয়।",
+    "mcqs": [
+     {
+      "question": "AIIMS রায়পুরে পালিত ১০ম সিদ্ধ দিবসের প্রতিপাদ্য কী ছিল?",
+      "options": [
+       "সিদ্ধ ফর ওয়ান হেলথ",
+       "ট্র্যাডিশনাল মেডিসিন ফর অল",
+       "ফুড ইজ মেডিসিন",
+       "আয়ুষ অ্যান্ড ওয়েলনেস"
+      ],
+      "explanation": "১০ম সিদ্ধ দিবসটি 'সিদ্ধ ফর ওয়ান হেলথ' প্রতিপাদ্য নিয়ে পালিত হয়েছিল।"
+     },
+     {
+      "question": "কাকে সিদ্ধা চিকিৎসার জনক হিসেবে গণ্য করা হয়?",
+      "options": [
+       "শ্রী অগস্ত্যর মুনিবর",
+       "চরক",
+       "সুশ্রুত",
+       "ধন্বন্তরি"
+      ],
+      "explanation": "শ্রী অগস্ত্যর মুনিবরকে সিদ্ধা চিকিৎসার জনক হিসেবে গণ্য করা হয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "AIIMS रायपुर ने 10वां सिद्ध दिवस मनाया",
+    "one_liner": "AIIMS रायपुर ने पारंपरिक चिकित्सा को आधुनिक स्वास्थ्य सेवा के साथ एकीकृत करने के लिए 'सिद्ध फॉर वन हेल्थ' विषय के तहत 10वां सिद्ध दिवस मनाया।",
+    "summary": "AIIMS रायपुर ने 21 दिसंबर को 'सिद्ध फॉर वन हेल्थ' विषय के तहत 10वां सिद्ध दिवस मनाया। सेंट्रल काउंसिल फॉर रिसर्च इन सिद्ध (CCRS) के सहयोग से सिद्ध विभाग द्वारा आयोजित इस कार्यक्रम में एक चिकित्सा शिविर का आयोजन किया गया, जिससे 125 से अधिक लोगों को लाभ मिला। इसके अलावा जागरूकता वॉकथॉन, खाना पकाने और फोटोग्राफी प्रतियोगिताओं तथा औषधीय पौधा रोपण अभियान का आयोजन किया गया। मुख्य अतिथि लेफ्टिनेंट जनरल अशोक जिंदल ने सिद्ध चिकित्सा में साक्ष्य-आधारित वैज्ञानिक अनुसंधान की आवश्यकता पर प्रकाश डाला।",
+    "points": [
+     "कार्यक्रम: 21 दिसंबर को 10वां सिद्ध दिवस मनाया गया।",
+     "स्थान: AIIMS रायपुर, छत्तीसगढ़।",
+     "विषय: सिद्ध फॉर वन हेल्थ।",
+     "लाभार्थी: मुफ्त चिकित्सा शिविर से 125 से अधिक लोगों को लाभ मिला।"
+    ],
+    "static_gk": "सिद्ध चिकित्सा को दक्षिण भारत में उत्पन्न सबसे पुरानी पारंपरिक चिकित्सा प्रणालियों में से एक माना जाता है, जिसका श्रेय ऋषि अगस्त्य को दिया जाता है।",
+    "mcqs": [
+     {
+      "question": "AIIMS रायपुर में मनाए गए 10वें सिद्ध दिवस का विषय क्या था?",
+      "options": [
+       "सिद्ध फॉर वन हेल्थ",
+       "सभी के लिए पारंपरिक चिकित्सा",
+       "भोजन ही दवा है",
+       "आयुष और कल्याण"
+      ],
+      "explanation": "10वां सिद्ध दिवस 'सिद्ध फॉर वन हेल्थ' विषय के तहत मनाया गया था।"
+     },
+     {
+      "question": "किन्हें सिद्ध चिकित्सा का जनक माना जाता है?",
+      "options": [
+       "श्री अगस्त्य मुनिवर",
+       "चरक",
+       "सुश्रुत",
+       "धन्वंतरि"
+      ],
+      "explanation": "श्री अगस्त्य मुनिवर को सिद्ध चिकित्सा का जनक माना जाता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "AIIMS रायपूर येथे १० व्या सिद्ध दिनाचे आयोजन",
+    "one_liner": "पारंपारिक वैद्यकशास्त्राला आधुनिक आरोग्यसेवेमध्ये समाविष्ट करण्यासाठी AIIMS रायपूरने 'एक आरोग्यासाठी सिद्ध' (Siddha for One Health) या थीम अंतर्गत १० वा सिद्ध दिन साजरा केला.",
+    "summary": "AIIMS रायपूरने २१ डिसेंबर रोजी 'एक आरोग्यासाठी सिद्ध' (Siddha for One Health) या थीम अंतर्गत १० वा सिद्ध दिन साजरा केला. सेंट्रल कौन्सिल फॉर रिसर्च इन सिद्ध (Central Council for Research in Siddha) यांच्या सहकार्याने सिद्ध विभागाद्वारे आयोजित केलेल्या या कार्यक्रमात १२५ हून अधिक लोकांना फायदा पोहोचवणारे वैद्यकीय शिबिर, जनजागृती वॉकॅथॉन, पाककला आणि छायाचित्रण स्पर्धा आणि औषधी वनस्पती लागवड मोहीम यांचा समावेश होता. प्रमुख पाहुणे लेफ्टनंट जनरल अशोक जिंदाल यांनी सिद्ध वैद्यकशास्त्रात पुरावा-आधारित वैज्ञानिक संशोधनाच्या गरजेवर भर दिला.",
+    "points": [
+     "कार्यक्रम: १० वा सिद्ध दिन २१ डिसेंबर रोजी साजरा करण्यात आला.",
+     "ठिकाण: AIIMS रायपूर, छत्तीसगड.",
+     "थीम: एक आरोग्यासाठी सिद्ध (Siddha for One Health).",
+     "लाभार्थी: मोफत वैद्यकीय शिबिराचा १२५ हून अधिक लोकांना फायदा झाला."
+    ],
+    "static_gk": "सिद्ध वैद्यकशास्त्र हे दक्षिण भारतात उगम पावलेले सर्वात जुने पारंपारिक वैद्यकीय प्रणालींपैकी एक मानले जाते, ज्याचे श्रेय ऋषी अगस्तियार यांना दिले जाते.",
+    "mcqs": [
+     {
+      "question": "AIIMS रायपूर येथे साजरा करण्यात आलेल्या १० व्या सिद्ध दिनाची थीम काय होती?",
+      "options": [
+       "एक आरोग्यासाठी सिद्ध (Siddha for One Health)",
+       "सर्वांसाठी पारंपारिक वैद्यकशास्त्र (Traditional Medicine for All)",
+       "अन्न हेच औषध (Food is Medicine)",
+       "आयुष आणि कल्याण (Ayush and Wellness)"
+      ],
+      "explanation": "१० वा सिद्ध दिन 'एक आरोग्यासाठी सिद्ध' (Siddha for One Health) या थीम अंतर्गत साजरा करण्यात आला."
+     },
+     {
+      "question": "सिद्ध वैद्यकशास्त्राचे जनक म्हणून कोणाला मानले जाते?",
+      "options": [
+       "श्री अगस्तियार मुनिवर (Shri Agathiyar Munivar)",
+       "चरक",
+       "सुश्रुत",
+       "धन्वंतरी"
+      ],
+      "explanation": "श्री अगस्तियार मुनिवर यांना सिद्ध वैद्यकशास्त्राचे जनक म्हणून मानले जाते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "All India Institute of Medical Sciences Raipur",
+    "short": "AIIMS Raipur",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Central Council for Research in Siddha",
+    "short": "CCRS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of AYUSH",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": []
+ },
+ {
+  "id": "43eb69836af7",
+  "date": "2026-12-21",
+  "time": "2026-12-21T22:49+05:30",
+  "region": "telangana",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352667",
+  "answers": [
+   0,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "President Inaugurates Udyan Utsav 2027 at Rashtrapati Nilayam",
+    "one_liner": "President Droupadi Murmu inaugurated the third edition of Udyan Utsav 2027 at Rashtrapati Nilayam, open to visitors from January 2 to January 10, 2027.",
+    "summary": "President of India Smt Droupadi Murmu inaugurated the third edition of Udyan Utsav 2027 at Rashtrapati Nilayam on December 21, 2026. The event is organised in collaboration with the Department of Agriculture, Government of Telangana. During the inauguration, the first copy of the book 'The Eternal Canvas: The Geological Heritage of Rashtrapati Nilayam' was presented. The Utsav will remain open to the public from January 2 to January 10, 2027.",
+    "points": [
+     "Event: Third edition of Udyan Utsav 2027 inaugurated.",
+     "Inaugurated by: President Smt Droupadi Murmu.",
+     "Dates for public visit: January 2 to January 10, 2027.",
+     "Book released: The Eternal Canvas: The Geological Heritage of Rashtrapati Nilayam."
+    ],
+    "static_gk": "Rashtrapati Nilayam is the official presidential retreat located in Bolarum, Secunderabad, Telangana.",
+    "mcqs": [
+     {
+      "question": "When will Udyan Utsav 2027 at Rashtrapati Nilayam be open to visitors?",
+      "options": [
+       "January 2 to January 10, 2027",
+       "December 21 to December 31, 2026",
+       "January 1 to January 15, 2027",
+       "January 10 to January 20, 2027"
+      ],
+      "explanation": "The Udyan Utsav will be open to visitors from January 2 to January 10, 2027."
+     },
+     {
+      "question": "Which state's Department of Agriculture collaborated for the third edition of Udyan Utsav 2027?",
+      "options": [
+       "Telangana",
+       "Andhra Pradesh",
+       "Karnataka",
+       "Maharashtra"
+      ],
+      "explanation": "The event is organised in collaboration with the Department of Agriculture, Government of Telangana."
+     }
+    ]
+   },
+   "bn": {
+    "title": "রাষ্ট্রপতি নিলয়মে উদ্যান উৎসব ২০২৭-এর উদ্বোধন করলেন রাষ্ট্রপতি",
+    "one_liner": "রাষ্ট্রপতি দ্রৌপদী মুর্মু রাষ্ট্রপতি নিলয়মে উদ্যান উৎসব ২০২৭-এর তৃতীয় সংস্করণের উদ্বোধন করেছেন, যা ২ জানুয়ারি থেকে ১০ জানুয়ারি ২০২৭ পর্যন্ত দর্শকদের জন্য উন্মুক্ত থাকবে।",
+    "summary": "ভারতের রাষ্ট্রপতি শ্রীমতি দ্রৌপদী মুর্মু ২১ ডিসেম্বর ২০২৬ তারিখে রাষ্ট্রপতি নিলয়মে উদ্যান উৎসব ২০২৭-এর তৃতীয় সংস্করণের উদ্বোধন করেন। এই অনুষ্ঠানটি তেলেঙ্গানা সরকারের কৃষি বিভাগের সহযোগিতায় আয়োজিত হয়েছে। উদ্বোধনের সময় 'দ্য ইটারনাল ক্যানভাস: দ্য জিওলজিক্যাল হেরিটেজ অফ রাষ্ট্রপতি নিলয়ম' বইটির প্রথম কপি প্রদান করা হয়। উৎসবটি ২ জানুয়ারি থেকে ১০ জানুয়ারি ২০২৭ পর্যন্ত জনসাধারণের জন্য খোলা থাকবে।",
+    "points": [
+     "অনুষ্ঠান: উদ্যান উৎসব ২০২৭-এর তৃতীয় সংস্করণ উদ্বোধন করা হয়েছে।",
+     "উদ্বোধক: রাষ্ট্রপতি শ্রীমতি দ্রৌপদী মুর্মু।",
+     "জনসাধারণের পরিদর্শনের তারিখ: ২ জানুয়ারি থেকে ১০ জানুয়ারি ২০২৭।",
+     "প্রকাশিত বই: দ্য ইটারনাল ক্যানভাস: দ্য জিওলজিক্যাল হেরিটেজ অফ রাষ্ট্রপতি নিলয়ম।"
+    ],
+    "static_gk": "রাষ্ট্রপতি নিলয়ম হলো তেলেঙ্গানার সেকেন্দ্রাবাদের বলরাম-এ অবস্থিত রাষ্ট্রপতির সরকারি অবকাশকালীন আবাসস্থল।",
+    "mcqs": [
+     {
+      "question": "রাষ্ট্রপতি নিলয়মে উদ্যান উৎসব ২০২৭ দর্শকদের জন্য কবে খোলা থাকবে?",
+      "options": [
+       "২ জানুয়ারি থেকে ১০ জানুয়ারি ২০২৭",
+       "২১ ডিসেম্বর থেকে ৩১ ডিসেম্বর ২০২৬",
+       "১ জানুয়ারি থেকে ১৫ জানুয়ারি ২০২৭",
+       "১০ জানুয়ারি থেকে ২০ জানুয়ারি ২০২৭"
+      ],
+      "explanation": "উদ্যান উৎসবটি ২ জানুয়ারি থেকে ১০ জানুয়ারি ২০২৭ পর্যন্ত দর্শকদের জন্য খোলা থাকবে।"
+     },
+     {
+      "question": "উদ্যান উৎসব ২০২৭-এর তৃতীয় সংস্করণের জন্য কোন রাজ্যের কৃষি বিভাগ সহযোগিতা করেছে?",
+      "options": [
+       "তেলেঙ্গানা",
+       "অন্ধ্রপ্রদেশ",
+       "কর্ণাটক",
+       "মহারাষ্ট্র"
+      ],
+      "explanation": "এই অনুষ্ঠানটি তেলেঙ্গানা সরকারের কৃষি বিভাগের সহযোগিতায় আয়োজিত হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "राष्ट्रपति ने राष्ट्रपति निलयम में उद्यान उत्सव 2027 का उद्घाटन किया",
+    "one_liner": "राष्ट्रपति द्रौपदी मुर्मू ने राष्ट्रपति निलयम में उद्यान उत्सव 2027 के तीसरे संस्करण का उद्घाटन किया, जो 2 जनवरी से 10 जनवरी 2027 तक आगंतुकों के लिए खुला रहेगा।",
+    "summary": "भारत की राष्ट्रपति श्रीमती द्रौपदी मुर्मू ने 21 दिसंबर 2026 को राष्ट्रपति निलयम में उद्यान उत्सव 2027 के तीसरे संस्करण का उद्घाटन किया। यह कार्यक्रम तेलंगाना सरकार के कृषि विभाग के सहयोग से आयोजित किया गया है। उद्घाटन के दौरान, 'द इटरनल कैनवास: द जियोलॉजिकल हेरिटेज ऑफ राष्ट्रपति निलयम' पुस्तक की पहली प्रति भेंट की गई। यह उत्सव 2 जनवरी से 10 जनवरी 2027 तक जनता के लिए खुला रहेगा।",
+    "points": [
+     "कार्यक्रम: उद्यान उत्सव 2027 के तीसरे संस्करण का उद्घाटन।",
+     "उद्घाटनकर्ता: राष्ट्रपति श्रीमती द्रौपदी मुर्मू।",
+     "जनता के लिए यात्रा की तिथियां: 2 जनवरी से 10 जनवरी 2027।",
+     "जारी की गई पुस्तक: द इटरनल कैनवास: द जियोलॉजिकल हेरिटेज ऑफ राष्ट्रपति निलयम।"
+    ],
+    "static_gk": "राष्ट्रपति निलयम, बोलारम, सिकंदराबाद, तेलंगाना में स्थित आधिकारिक राष्ट्रपति विश्राम स्थल है।",
+    "mcqs": [
+     {
+      "question": "राष्ट्रपति निलयम में उद्यान उत्सव 2027 आगंतुकों के लिए कब खुला रहेगा?",
+      "options": [
+       "2 जनवरी से 10 जनवरी 2027",
+       "21 दिसंबर से 31 दिसंबर 2026",
+       "1 जनवरी से 15 जनवरी 2027",
+       "10 जनवरी से 20 जनवरी 2027"
+      ],
+      "explanation": "उद्यान उत्सव 2 जनवरी से 10 जनवरी 2027 तक आगंतुकों के लिए खुला रहेगा।"
+     },
+     {
+      "question": "उद्यान उत्सव 2027 के तीसरे संस्करण के लिए किस राज्य के कृषि विभाग ने सहयोग किया?",
+      "options": [
+       "तेलंगाना",
+       "आंध्र प्रदेश",
+       "कर्नाटक",
+       "महाराष्ट्र"
+      ],
+      "explanation": "यह कार्यक्रम तेलंगाना सरकार के कृषि विभाग के सहयोग से आयोजित किया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "राष्ट्रपतींनी राष्ट्रपती निलयम येथे उद्यान उत्सव २०२७ चे उद्घाटन केले",
+    "one_liner": "राष्ट्रपती द्रौपदी मुर्मू यांनी राष्ट्रपती निलयम येथे उद्यान उत्सव २०२७ च्या तिसऱ्या आवृत्तीचे उद्घाटन केले, जी २ जानेवारी ते १० जानेवारी २०२७ दरम्यान अभ्यागतांसाठी खुली असेल.",
+    "summary": "भारताच्या राष्ट्रपती श्रीमती द्रौपदी मुर्मू यांनी २१ डिसेंबर २०२६ रोजी राष्ट्रपती निलयम येथे उद्यान उत्सव २०२७ च्या तिसऱ्या आवृत्तीचे उद्घाटन केले. हा कार्यक्रम तेलंगणा सरकारच्या कृषी विभागाच्या सहकार्याने आयोजित करण्यात आला आहे. उद्घाटनादरम्यान, 'द इटरनल कॅनव्हास: द जिऑलॉजिकल हेरिटेज ऑफ राष्ट्रपती निलयम' (The Eternal Canvas: The Geological Heritage of Rashtrapati Nilayam) या पुस्तकाची पहिली प्रत भेट देण्यात आली. हा उत्सव २ जानेवारी ते १० जानेवारी २०२७ पर्यंत लोकांसाठी खुला राहील.",
+    "points": [
+     "कार्यक्रम: उद्यान उत्सव २०२७ च्या तिसऱ्या आवृत्तीचे उद्घाटन.",
+     "उद्घाटनकर्त्या: राष्ट्रपती श्रीमती द्रौपदी मुर्मू.",
+     "सार्वजनिक भेटीच्या तारखा: २ जानेवारी ते १० जानेवारी २०२७.",
+     "प्रकाশিত पुस्तक: द इटरनल कॅनव्हास: द जिऑलॉजिकल हेरिटेज ऑफ राष्ट्रपती निलयम (The Eternal Canvas: The Geological Heritage of Rashtrapati Nilayam)."
+    ],
+    "static_gk": "राष्ट्रपती निलयम हे तेलंगणातील सिकंदराबाद येथील बोलारुम येथे स्थित अधिकृत राष्ट्रपती विश्रामगृह आहे.",
+    "mcqs": [
+     {
+      "question": "राष्ट्रपती निलयम येथील उद्यान उत्सव २०२७ अभ्यागतांसाठी कधी खुला असेल?",
+      "options": [
+       "२ जानेवारी ते १० जानेवारी २०२७",
+       "२१ डिसेंबर ते ३१ डिसेंबर २०२६",
+       "१ जानेवारी ते १५ जानेवारी २०२७",
+       "१० जानेवारी ते २० जानेवारी २०२७"
+      ],
+      "explanation": "उद्यान उत्सव २ जानेवारी ते १० जानेवारी २०२७ पर्यंत अभ्यागतांसाठी खुला असेल."
+     },
+     {
+      "question": "उद्यान उत्सव २०२७ च्या तिसऱ्या आवृत्तीसाठी कोणत्या राज्याच्या कृषी विभागाने सहकार्य केले आहे?",
+      "options": [
+       "तेलंगणा",
+       "आंध्र प्रदेश",
+       "कर्नाटक",
+       "महाराष्ट्र"
+      ],
+      "explanation": "हा कार्यक्रम तेलंगणा सरकारच्या कृषी विभागाच्या सहकार्याने आयोजित करण्यात आला आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Rashtrapati Nilayam",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   },
+   {
+    "name": "Government of Telangana",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "90845c946ea3",
+  "date": "2026-12-21",
+  "time": "2026-12-21T22:49+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "Railways",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352669",
+  "answers": [
+   0,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "India and Egypt Hold Bilateral Defence Talks in New Delhi",
+    "one_liner": "Raksha Mantri Rajnath Singh and Egypt's Defence Minister Lt Gen Ashraf Salem Zaher held bilateral talks in New Delhi to bolster defence cooperation.",
+    "summary": "Raksha Mantri Shri Rajnath Singh held bilateral discussions with Egypt's Minister of Defense and Military Production, Lieutenant General Ashraf Salem Zaher, in New Delhi on December 21, 2026. Both sides reviewed defence cooperation, exchanged Implementing Arrangements on Hydrography, and explored co-production and supply chain integration under the Aatmanirbhar Bharat initiative. Discussions also covered expanding military engagement into cyber and military medicine domains.",
+    "points": [
+     "Date: December 21, 2026.",
+     "Venue: New Delhi.",
+     "Key Figures: Raksha Mantri Shri Rajnath Singh and Egyptian Defence Minister Lt Gen Ashraf Salem Zaher.",
+     "Key Outcome: Exchange of Implementing Arrangements on Hydrography between the two navies."
+    ],
+    "static_gk": "Egypt's capital is Cairo and its currency is the Egyptian Pound.",
+    "mcqs": [
+     {
+      "question": "Who is the Minister of Defense & Military Production of Egypt who visited India in December 2026?",
+      "options": [
+       "Lieutenant General Ashraf Salem Zaher",
+       "Abdel Fattah el-Sisi",
+       "Mostafa Madbouly",
+       "Mohamed Zaki"
+      ],
+      "explanation": "Lieutenant General Ashraf Salem Zaher is Egypt's Minister of Defense & Military Production."
+     },
+     {
+      "question": "Which agreement was exchanged between the navies of India and Egypt during the bilateral talks?",
+      "options": [
+       "Implementing Arrangements on Hydrography",
+       "Maritime Logistics Pact",
+       "Joint Submarine Operations Accord",
+       "Naval Base Sharing Agreement"
+      ],
+      "explanation": "The two navies exchanged Implementing Arrangements on Hydrography."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নয়াদিল্লিতে ভারত ও মিশরের দ্বিপাক্ষিক প্রতিরক্ষা আলোচনা",
+    "one_liner": "প্রতিরক্ষামন্ত্রী রাজনাথ সিং এবং মিশরের প্রতিরক্ষামন্ত্রী লেফটেন্যান্ট জেনারেল আশরাফ সালেম জাহের নয়াদিল্লিতে প্রতিরক্ষা সহযোগিতা জোরদার করার লক্ষ্যে দ্বিপাক্ষিক আলোচনা করেছেন।",
+    "summary": "প্রতিরক্ষামন্ত্রী শ্রী রাজনাথ সিং ২১ ডিসেম্বর ২০২৬ তারিখে নয়াদিল্লিতে মিশরের প্রতিরক্ষা ও সামরিক উৎপাদন মন্ত্রী লেফটেন্যান্ট জেনারেল আশরাফ সালেম জাহেরের সাথে দ্বিপাক্ষিক আলোচনা করেছেন। উভয় পক্ষ প্রতিরক্ষা সহযোগিতা পর্যালোচনা করেছে, হাইড্রোগ্রাফি সংক্রান্ত বাস্তবায়ন চুক্তি বিনিময় করেছে এবং আত্মনির্ভর ভারত উদ্যোগের অধীনে সহ-উৎপাদন ও সাপ্লাই চেইন ইন্টিগ্রেশনের সম্ভাবনা অন্বেষণ করেছে। আলোচনায় সাইবার এবং সামরিক চিকিৎসা ক্ষেত্রে সামরিক সম্পৃক্ততা বাড়ানোর বিষয়টিও অন্তর্ভুক্ত ছিল।",
+    "points": [
+     "তারিখ: ২১ ডিসেম্বর ২০২৬।",
+     "স্থান: নয়াদিল্লি।",
+     "মূল ব্যক্তিবর্গ: প্রতিরক্ষামন্ত্রী শ্রী রাজনাথ সিং এবং মিশরের প্রতিরক্ষামন্ত্রী লেফটেন্যান্ট জেনারেল আশরাফ সালেম জাহের।",
+     "মূল ফলাফল: দুই নৌবাহিনীর মধ্যে হাইড্রোগ্রাফি সংক্রান্ত বাস্তবায়ন চুক্তি বিনিময়।"
+    ],
+    "static_gk": "মিশরের রাজধানী কায়রো এবং এর মুদ্রা হলো মিশরীয় পাউন্ড।",
+    "mcqs": [
+     {
+      "question": "ডিসেম্বর ২০২৬-এ ভারত সফরকারী মিশরের প্রতিরক্ষা ও সামরিক উৎপাদন মন্ত্রী কে?",
+      "options": [
+       "লেফটেন্যান্ট জেনারেল আশরাফ সালেম জাহের",
+       "আব্দেল ফাত্তাহ এল-সিসি",
+       "মোস্তফা মাদবৌলি",
+       "মোহাম্মদ জাকি"
+      ],
+      "explanation": "লেফটেন্যান্ট জেনারেল আশরাফ সালেম জাহের হলেন মিশরের প্রতিরক্ষা ও সামরিক উৎপাদন মন্ত্রী।"
+     },
+     {
+      "question": "দ্বিপাক্ষিক আলোচনার সময় ভারত ও মিশরের নৌবাহিনীর মধ্যে কোন চুক্তি বিনিময় হয়েছিল?",
+      "options": [
+       "হাইড্রোগ্রাফি সংক্রান্ত বাস্তবায়ন চুক্তি",
+       "মেরিটাইম লজিস্টিকস প্যাক্ট",
+       "জয়েন্ট সাবমেরিন অপারেশনস অ্যাকর্ড",
+       "নভাল বেস শেয়ারিং এগ্রিমেন্ট"
+      ],
+      "explanation": "দুই নৌবাহিনী হাইড্রোগ্রাফি সংক্রান্ত বাস্তবায়ন চুক্তি বিনিময় করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत और मिस्र ने नई दिल्ली में द्विपक्षीय रक्षा वार्ता की",
+    "one_liner": "रक्षा मंत्री राजनाथ सिंह और मिस्र के रक्षा मंत्री लेफ्टिनेंट जनरल अशरफ सलेम ज़हेर ने रक्षा सहयोग को मजबूत करने के लिए नई दिल्ली में द्विपक्षीय वार्ता की।",
+    "summary": "रक्षा मंत्री श्री राजनाथ सिंह ने 21 दिसंबर 2026 को नई दिल्ली में मिस्र के रक्षा और सैन्य उत्पादन मंत्री, लेफ्टिनेंट जनरल अशरफ सलेम ज़हेर के साथ द्विपक्षीय चर्चा की। दोनों पक्षों ने रक्षा सहयोग की समीक्षा की, हाइड्रोग्राफी पर कार्यान्वयन व्यवस्थाओं का आदान-प्रदान किया और आत्मनिर्भर भारत पहल के तहत सह-उत्पादन और आपूर्ति श्रृंखला एकीकरण का पता लगाया। चर्चाओं में साइबर और सैन्य चिकित्सा क्षेत्रों में सैन्य जुड़ाव का विस्तार करना भी शामिल था।",
+    "points": [
+     "तिथि: 21 दिसंबर 2026।",
+     "स्थान: नई दिल्ली।",
+     "प्रमुख व्यक्ति: रक्षा मंत्री श्री राजनाथ सिंह और मिस्र के रक्षा मंत्री लेफ्टिनेंट जनरल अशरफ सलेम ज़हेर।",
+     "प्रमुख परिणाम: दोनों नौसेनाओं के बीच हाइड्रोग्राफी पर कार्यान्वयन व्यवस्थाओं का आदान-प्रदान।"
+    ],
+    "static_gk": "मिस्र की राजधानी काहिरा है और इसकी मुद्रा मिस्र पाउंड है।",
+    "mcqs": [
+     {
+      "question": "दिसंबर 2026 में भारत का दौरा करने वाले मिस्र के रक्षा और सैन्य उत्पादन मंत्री कौन हैं?",
+      "options": [
+       "लेफ्टिनेंट जनरल अशरफ सलेम ज़हेर",
+       "अब्देल फतह अल-सिसी",
+       "मुस्तफा मदबौली",
+       "मोहम्मद ज़की"
+      ],
+      "explanation": "लेफ्टिनेंट जनरल अशरफ सलेम ज़हेर मिस्र के रक्षा और सैन्य उत्पादन मंत्री हैं।"
+     },
+     {
+      "question": "द्विपक्षीय वार्ता के दौरान भारत और मिस्र की नौसेनाओं के बीच कौन सा समझौता हुआ?",
+      "options": [
+       "हाइड्रोग्राफी पर कार्यान्वयन व्यवस्था",
+       "समुद्री रसद समझौता",
+       "संयुक्त पनडुब्बी संचालन समझौता",
+       "नौसैनिक अड्डा साझाकरण समझौता"
+      ],
+      "explanation": "दोनों नौसेनाओं ने हाइड्रोग्राफी पर कार्यान्वयन व्यवस्थाओं का आदान-प्रदान किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारत आणि इजिप्त यांच्यात नवी दिल्ली येथे द्विपक्षीय संरक्षण वार्ता पार पडली",
+    "one_liner": "संरक्षण मंत्री राजनाथ सिंह आणि इजिप्तचे संरक्षण मंत्री लेफ्टनंट जनरल अश्रफ सालेम झाहेर यांनी संरक्षण सहकार्य बळकट करण्यासाठी नवी दिल्ली येथे द्विपक्षीय चर्चा केली.",
+    "summary": "संरक्षण मंत्री श्री राजनाथ सिंह यांनी २१ डिसेंबर २०२६ रोजी नवी दिल्ली येथे इजिप्तचे संरक्षण आणि लष्करी उत्पादन मंत्री लेफ्टनंट जनरल अश्रफ सालेम झाहेर यांच्याशी द्विपक्षीय चर्चा केली. दोन्ही बाजूंनी संरक्षण सहकार्याचा आढावा घेतला, हायड्रोग्राफीवरील अंमलबजावणी करारांची (Implementing Arrangements on Hydrography) अदलाबदल केली आणि 'आत्मनिर्भर भारत' उपक्रमांतर्गत सह-उत्पादन आणि पुरवठा साखळी एकात्मतेचा शोध घेतला. चर्चेत सायबर आणि लष्करी वैद्यकशास्त्र क्षेत्रामध्ये लष्करी सहभाग विस्तारण्यावरही चर्चा झाली.",
+    "points": [
+     "दिनांक: २१ डिसेंबर २०२६.",
+     "ठिकाण: नवी दिल्ली.",
+     "प्रमुख व्यक्ती: संरक्षण मंत्री श्री राजनाथ सिंह आणि इजिप्तचे संरक्षण मंत्री लेफ्टनंट जनरल अश्रफ सालेम झाहेर.",
+     "महत्त्वाचा निकाल: दोन्ही नौदलांमध्ये हायड्रोग्राफीवरील अंमलबजावणी करारांची अदलाबदल."
+    ],
+    "static_gk": "इजिप्तची राजधानी कैरो आहे आणि त्यांची चलन इजिप्शियन पाउंड आहे.",
+    "mcqs": [
+     {
+      "question": "डिसेंबर २०२६ मध्ये भारताला भेट देणारे इजिप्तचे संरक्षण आणि लष्करी उत्पादन मंत्री कोण आहेत?",
+      "options": [
+       "लेफ्टनंट जनरल अश्रफ सालेम झाहेर",
+       "अब्देल फत्ताह अल-सिसी",
+       "मोस्तफा मदबूल्य",
+       "मोहम्मद झकी"
+      ],
+      "explanation": "लेफ्टनंट जनरल अश्रफ सालेम झाहेर हे इजिप्तचे संरक्षण आणि लष्करी उत्पादन मंत्री आहेत."
+     },
+     {
+      "question": "द्विपक्षीय चर्चेदरम्यान भारत आणि इजिप्तच्या नौदलांमध्ये कोणता करार आदान-प्रदान करण्यात आला?",
+      "options": [
+       "हायड्रोग्राफीवरील अंमलबजावणी करार (Implementing Arrangements on Hydrography)",
+       "सामरिक लॉजिस्टिक्स करार (Maritime Logistics Pact)",
+       "संयुक्त पाणबुडी ऑपरेशन करार (Joint Submarine Operations Accord)",
+       "नवल बेस सामायिकरण करार (Naval Base Sharing Agreement)"
+      ],
+      "explanation": "दोन्ही नौदलांनी हायड्रोग्राफीवरील अंमलबजावणी करारांची अदलाबदल केली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Egypt",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   },
+   {
+    "name": "Ministry of Defence",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National War Memorial",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Egypt: Cairo",
+    "bn": "মিশর-এর রাজধানী: কায়রো",
+    "hi": "मिस्र की राजधानी: क़ाहिरा",
+    "mr": "इजिप्त ची राजधानी: कैरो"
+   },
+   {
+    "en": "Currency of Egypt: Egyptian pound",
+    "bn": "মিশর-এর মুদ্রা: মিশরীয় পাউন্ড",
+    "hi": "मिस्र की मुद्रा: लीबिया पाउंड",
+    "mr": "इजिप्त चे चलन: इजिप्शियन पाऊंड"
+   },
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   }
+  ]
+ },
+ {
+  "id": "7b0904801b96",
+  "date": "2026-12-21",
+  "time": "2026-12-21T22:49+05:30",
+  "region": "sikkim",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352652",
+  "answers": [
+   0,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "NAMASTE Scheme Empowers Sanitation Worker's Family in Sikkim",
+    "one_liner": "The NAMASTE Scheme provided healthcare coverage and financial security to a sanitation worker's family in Sikkim through Ayushman Bharat PM-JAY.",
+    "summary": "The National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme has successfully transformed the life of Rajesh Prasad, a 49-year-old sanitation worker in Sikkim. Facing financial uncertainty due to a family medical emergency, he received an Ayushman Bharat PM-JAY health card on July 16, 2024, enabling cashless hospitalisation for his daughter. Furthermore, his contractual service was regularised, ensuring long-term financial stability and security for his family.",
+    "points": [
+     "Beneficiary: Rajesh Prasad, a sanitation worker from Sikkim.",
+     "Scheme: NAMASTE Scheme and Ayushman Bharat PM-JAY.",
+     "Health Card issue date: July 16, 2024.",
+     "Benefit: Cashless medical treatment for daughter and regularisation of contractual job."
+    ],
+    "static_gk": "The NAMASTE scheme is a joint initiative of the Ministry of Social Justice and Empowerment and the Ministry of Housing and Urban Affairs.",
+    "mcqs": [
+     {
+      "question": "Under which scheme did sanitation worker Rajesh Prasad from Sikkim receive healthcare protection?",
+      "options": [
+       "NAMASTE Scheme",
+       "Swachh Bharat Mission",
+       "PM Garib Kalyan Yojana",
+       "Atal Pension Yojana"
+      ],
+      "explanation": "Rajesh Prasad received healthcare protection through the NAMASTE Scheme via Ayushman Bharat PM-JAY."
+     },
+     {
+      "question": "When was the Ayushman Bharat PM-JAY health card provided to Rajesh Prasad under the NAMASTE Scheme?",
+      "options": [
+       "16th July 2024",
+       "21st December 2026",
+       "15th August 2023",
+       "26th January 2025"
+      ],
+      "explanation": "He received the health card on 16th July 2024."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সিকিমে নামাস্তে (NAMASTE) প্রকল্পের মাধ্যমে পরিচ্ছন্নতা কর্মীর পরিবারের ক্ষমতায়ন",
+    "one_liner": "নামাস্তে (NAMASTE) প্রকল্প আয়ুষ্মান ভারত পিএম-জেএওয়াই (PM-JAY)-এর মাধ্যমে সিকিমের এক পরিচ্ছন্নতা কর্মীর পরিবারকে স্বাস্থ্য কভারেজ এবং আর্থিক নিরাপত্তা প্রদান করেছে।",
+    "summary": "ন্যাশনাল অ্যাকশন ফর মেকানাইজড স্যানিটেশন ইকোসিস্টেম (NAMASTE) প্রকল্পটি সিকিমের ৪৯ বছর বয়সী পরিচ্ছন্নতা কর্মী রাজেশ প্রসাদের জীবন সফলভাবে বদলে দিয়েছে। পারিবারিক চিকিৎসা জরুরি অবস্থার কারণে আর্থিক অনিশ্চয়তার সম্মুখীন হয়ে তিনি ১৬ জুলাই ২০২৪ তারিখে একটি আয়ুষ্মান ভারত পিএম-জেএওয়াই স্বাস্থ্য কার্ড পান, যা তার মেয়ের ক্যাশলেস হাসপাতালে ভর্তির সুযোগ করে দেয়। উপরন্তু, তার চুক্তিভিত্তিক চাকরি স্থায়ী করা হয়েছে, যা তার পরিবারের জন্য দীর্ঘমেয়াদী আর্থিক স্থিতিশীলতা ও নিরাপত্তা নিশ্চিত করেছে।",
+    "points": [
+     "উপভোক্তা: রাজেশ প্রসাদ, সিকিমের একজন পরিচ্ছন্নতা কর্মী।",
+     "প্রকল্প: নামাস্তে প্রকল্প এবং আয়ুষ্মান ভারত পিএম-জেএওয়াই।",
+     "স্বাস্থ্য কার্ড ইস্যুর তারিখ: ১৬ জুলাই ২০২৪।",
+     "সুবিধা: মেয়ের জন্য ক্যাশলেস চিকিৎসা এবং চুক্তিভিত্তিক চাকরি স্থায়ী করা।"
+    ],
+    "static_gk": "নামাস্তে প্রকল্পটি সামাজিক ন্যায়বিচার ও ক্ষমতায়ন মন্ত্রণালয় এবং আবাসন ও নগর বিষয়ক মন্ত্রণালয়ের একটি যৌথ উদ্যোগ।",
+    "mcqs": [
+     {
+      "question": "সিকিমের পরিচ্ছন্নতা কর্মী রাজেশ প্রসাদ কোন প্রকল্পের অধীনে স্বাস্থ্য সুরক্ষা পেয়েছেন?",
+      "options": [
+       "নামাস্তে প্রকল্প",
+       "স্বচ্ছ ভারত মিশন",
+       "পিএম গরিব কল্যাণ যোজনা",
+       "অটল পেনশন যোজনা"
+      ],
+      "explanation": "রাজেশ প্রসাদ আয়ুষ্মান ভারত পিএম-জেএওয়াই-এর মাধ্যমে নামাস্তে প্রকল্পের অধীনে স্বাস্থ্য সুরক্ষা পেয়েছেন।"
+     },
+     {
+      "question": "নামাস্তে প্রকল্পের অধীনে রাজেশ প্রসাদকে কবে আয়ুষ্মান ভারত পিএম-জেএওয়াই স্বাস্থ্য কার্ড প্রদান করা হয়েছিল?",
+      "options": [
+       "১৬ জুলাই ২০২৪",
+       "২১ ডিসেম্বর ২০২৬",
+       "১৫ আগস্ট ২০২৩",
+       "২৬ জানুয়ারি ২০২৫"
+      ],
+      "explanation": "তিনি ১৬ জুলাই ২০২৪ তারিখে স্বাস্থ্য কার্ডটি পেয়েছিলেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NAMASTE योजना ने सिक्किम में स्वच्छता कर्मचारी के परिवार को सशक्त बनाया",
+    "one_liner": "NAMASTE योजना ने आयुष्मान भारत PM-JAY के माध्यम से सिक्किम में एक स्वच्छता कर्मचारी के परिवार को स्वास्थ्य कवरेज और वित्तीय सुरक्षा प्रदान की।",
+    "summary": "नेशनल एक्शन फॉर मैकेनाइज्ड सैनिटेशन इकोसिस्टम (NAMASTE) योजना ने सिक्किम के 49 वर्षीय स्वच्छता कर्मचारी राजेश प्रसाद के जीवन को सफलतापूर्वक बदल दिया है। पारिवारिक चिकित्सा आपात स्थिति के कारण वित्तीय अनिश्चितता का सामना करते हुए, उन्हें 16 जुलाई 2024 को आयुष्मान भारत PM-JAY स्वास्थ्य कार्ड मिला, जिससे उनकी बेटी के लिए कैशलेस अस्पताल में भर्ती होना संभव हो गया। इसके अलावा, उनकी संविदात्मक सेवा को नियमित कर दिया गया, जिससे उनके परिवार के लिए दीर्घकालिक वित्तीय स्थिरता और सुरक्षा सुनिश्चित हुई।",
+    "points": [
+     "लाभार्थी: राजेश प्रसाद, सिक्किम के एक स्वच्छता कर्मचारी।",
+     "योजना: NAMASTE योजना और आयुष्मान भारत PM-JAY।",
+     "स्वास्थ्य कार्ड जारी होने की तिथि: 16 जुलाई 2024।",
+     "लाभ: बेटी के लिए कैशलेस चिकित्सा उपचार और संविदात्मक नौकरी का नियमितीकरण।"
+    ],
+    "static_gk": "NAMASTE योजना सामाजिक न्याय और अधिकारिता मंत्रालय तथा आवास और शहरी मामलों के मंत्रालय की एक संयुक्त पहल है।",
+    "mcqs": [
+     {
+      "question": "सिक्किम के स्वच्छता कर्मचारी राजेश प्रसाद को किस योजना के तहत स्वास्थ्य सुरक्षा प्राप्त हुई?",
+      "options": [
+       "NAMASTE योजना",
+       "स्वच्छ भारत मिशन",
+       "PM गरीब कल्याण योजना",
+       "अटल पेंशन योजना"
+      ],
+      "explanation": "राजेश प्रसाद को आयुष्मान भारत PM-JAY के माध्यम से NAMASTE योजना के तहत स्वास्थ्य सुरक्षा प्राप्त हुई।"
+     },
+     {
+      "question": "NAMASTE योजना के तहत राजेश प्रसाद को आयुष्मान भारत PM-JAY स्वास्थ्य कार्ड कब प्रदान किया गया?",
+      "options": [
+       "16 जुलाई 2024",
+       "21 दिसंबर 2026",
+       "15 अगस्त 2023",
+       "26 जनवरी 2025"
+      ],
+      "explanation": "उन्हें 16 जुलाई 2024 को स्वास्थ्य कार्ड प्रदान किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "NAMASTE योजनेमुळे सिक्कीममधील स्वच्छता कामगाराच्या कुटुंबाचे सक्षमीकरण",
+    "one_liner": "NAMASTE योजनेने आयुष्मान भारत PM-JAY द्वारे सिक्कीममधील स्वच्छता कामगाराच्या कुटुंबाला आरोग्य सेवा संरक्षण आणि आर्थिक सुरक्षा प्रदान केली.",
+    "summary": "नॅशनल अॅक्शन फॉर मेकॅनाइज्ड सॅनिटेशन इकोसिस्टम (NAMASTE) योजनेने सिक्कीममधील ४९ वर्षीय स्वच्छता कामगार राजेश प्रसाद यांचे जीवन यशस्वीपणे बदलले आहे. कौटुंबिक वैद्यकीय आणीबाणीमुळे आर्थिक अनिश्चिततेचा सामना करत असताना, त्यांना १६ जुलै २०२४ रोजी आयुष्मान भारत PM-JAY हेल्थ कार्ड मिळाले, ज्यामुळे त्यांच्या मुलीवर कॅशलेस हॉस्पिटलमध्ये उपचार करणे शक्य झाले. शिवाय, त्यांची कंत्राटी सेवा नियमित करण्यात आली, ज्यामुळे त्यांच्या कुटुंबाला दीर्घकालीन आर्थिक स्थिरता आणि सुरक्षा मिळाली.",
+    "points": [
+     "लाभार्थी: राजेश प्रसाद, सिक्कीममधील स्वच्छता कामगार.",
+     "योजना: NAMASTE योजना आणि आयुष्मान भारत PM-JAY.",
+     "हेल्थ कार्ड जारी करण्याची तारीख: १६ जुलै २०२४.",
+     "फायदा: मुलीसाठी कॅशलेस वैद्यकीय उपचार आणि कंत्राटी नोकरी नियमित करणे."
+    ],
+    "static_gk": "NAMASTE योजना ही सामाजिक न्याय आणि अधिकारिता मंत्रालय आणि आवास आणि शहरी व्यवहार मंत्रालयाचा संयुक्त उपक्रम आहे.",
+    "mcqs": [
+     {
+      "question": "सिक्कीममधील स्वच्छता कामगार राजेश प्रसाद यांना कोणत्या योजनेअंतर्गत आरोग्य संरक्षण मिळाले?",
+      "options": [
+       "NAMASTE योजना",
+       "स्वच्छ भारत अभियान",
+       "PM गरीब कल्याण योजना",
+       "अटल पेन्शन योजना"
+      ],
+      "explanation": "राजेश प्रसाद यांना आयुष्मान भारत PM-JAY द्वारे NAMASTE योजनेतून आरोग्य संरक्षण मिळाले."
+     },
+     {
+      "question": "NAMASTE योजनेअंतर्गत राजेश प्रसाद यांना आयुष्मान भारत PM-JAY हेल्थ कार्ड कधी प्रदान करण्यात आले?",
+      "options": [
+       "१६ जुलै २०२४",
+       "२१ डिसेंबर २०२६",
+       "१५ ऑगस्ट २०२३",
+       "२६ जानेवारी २०२५"
+      ],
+      "explanation": "त्यांना १६ जुलै २०२४ रोजी हेल्थ कार्ड मिळाले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Social Justice and Empowerment",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "fb27f895d7dd",
+  "date": "2026-12-21",
+  "time": "2026-12-21T22:49+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "RBI",
+  "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "34th Meeting of the FSDC Sub-Committee Held in Mumbai",
+    "one_liner": "The 34th meeting of the FSDC Sub-Committee was held at the Reserve Bank of India in Mumbai under Governor Shri Sanjay Malhotra.",
+    "summary": "The 34th meeting of the Financial Stability and Development Council Sub-Committee (FSDC-SC) took place at the Reserve Bank of India in Mumbai, chaired by RBI Governor Shri Sanjay Malhotra. The sub-committee reviewed domestic and global macroeconomic trends, financial sector developments, emerging stability risks, and inter-regulatory matters including KYC process simplification and investment recommendations. Members highlighted the importance of monitoring weather uncertainty and geopolitical tensions while expanding financial access.",
+    "points": [
+     "The 34th FSDC-SC meeting was held at the Reserve Bank of India in Mumbai.",
+     "The meeting was chaired by RBI Governor Shri Sanjay Malhotra.",
+     "Discussions covered macroeconomic trends, financial stability risks, and simplifying KYC processes.",
+     "Participants emphasized monitoring weather-related uncertainty and geopolitical tensions."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Who chaired the 34th meeting of the FSDC Sub-Committee?",
+      "options": [
+       "Shri Ajay Seth",
+       "Shri Sanjay Malhotra",
+       "Shri Tuhin Kanta Pandey",
+       "Dr. V. Anantha Nageswaran"
+      ],
+      "explanation": "The 34th meeting of the FSDC Sub-Committee was chaired by Shri Sanjay Malhotra, Governor, Reserve Bank of India."
+     },
+     {
+      "question": "Where was the 34th meeting of the FSDC Sub-Committee held?",
+      "options": [
+       "New Delhi",
+       "Bengaluru",
+       "Mumbai",
+       "Kolkata"
+      ],
+      "explanation": "The meeting was held at the Reserve Bank of India, Mumbai."
+     }
+    ]
+   },
+   "bn": {
+    "title": "FSDC সাব-কমিতির ৩৪তম বৈঠক মুম্বাইতে অনুষ্ঠিত হয়েছে",
+    "one_liner": "গভর্নর শ্রী সঞ্জয় মালহোত্রার নেতৃত্বে মুম্বাইতে রিজার্ভ ব্যাঙ্ক অফ ইন্ডিয়াতে FSDC সাব-কমিতির ৩৪তম বৈঠক অনুষ্ঠিত হয়েছে।",
+    "summary": "ফিনান্সিয়াল স্টেবিলিটি অ্যান্ড ডেভেলপমেন্ট কাউন্সিল সাব-কমিতি (FSDC-SC)-র ৩৪তম বৈঠক রিজার্ভ ব্যাঙ্ক অফ ইন্ডিয়া, মুম্বাইতে অনুষ্ঠিত হয়, যার সভাপতিত্ব করেন RBI-এর গভর্নর শ্রী সঞ্জয় মালহোত্রা। সাব-কমিতিটি দেশীয় ও বৈশ্বিক সামষ্টিক অর্থনৈতিক প্রবণতা, আর্থিক খাতের উন্নয়ন, উদীয়মান স্থিতিশীলতার ঝুঁকি এবং KYC প্রক্রিয়া সরলীকরণ ও বিনিয়োগের সুপারিশসহ আন্তঃনিয়ন্ত্রক বিষয়গুলি পর্যালোচনা করে। সদস্যরা আর্থিক সুযোগ প্রসারিত করার সাথে সাথে আবহাওয়া অনিশ্চয়তা এবং ভূ-রাজনৈতিক উত্তেজনা পর্যবেক্ষণের গুরুত্ব তুলে ধরেন।",
+    "points": [
+     "৩৪তম FSDC-SC বৈঠক রিজার্ভ ব্যাঙ্ক অফ ইন্ডিয়া, মুম্বাইতে অনুষ্ঠিত হয়েছে।",
+     "বৈঠকে সভাপতিত্ব করেন RBI-এর গভর্নর শ্রী সঞ্জয় মালহোত্রা।",
+     "আলোচনায় সামষ্টিক অর্থনৈতিক প্রবণতা, আর্থিক স্থিতিশীলতার ঝুঁকি এবং KYC প্রক্রিয়া সরলীকরণ অন্তর্ভুক্ত ছিল।",
+     "অংশগ্রহণকারীরা আবহাওয়া সংক্রান্ত অনিশ্চয়তা এবং ভূ-রাজনৈতিক উত্তেজনা পর্যবেক্ষণের ওপর জোর দেন।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "FSDC সাব-কমিতির ৩৪তম বৈঠকে কে সভাপতিত্ব করেন?",
+      "options": [
+       "শ্রী অজয় ​​সেঠ",
+       "শ্রী সঞ্জয় মালহোত্রা",
+       "শ্রী তুহিন কান্ত পান্ডে",
+       "ডঃ ভি. অনন্ত নাগেশ্বরন"
+      ],
+      "explanation": "FSDC সাব-কমিতির ৩৪তম বৈঠকে সভাপতিত্ব করেন রিজার্ভ ব্যাঙ্ক অফ ইন্ডিয়ার গভর্নর শ্রী সঞ্জয় মালহোত্রা।"
+     },
+     {
+      "question": "FSDC সাব-কমিতির ৩৪তম বৈঠক কোথায় অনুষ্ঠিত হয়েছে?",
+      "options": [
+       "নয়াদিল্লি",
+       "বেঙ্গালুরু",
+       "মুম্বাই",
+       "কলকাতা"
+      ],
+      "explanation": "বৈঠকটি মুম্বাইয়ের রিজার্ভ ব্যাঙ্ক অফ ইন্ডিয়াতে অনুষ্ঠিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "FSDC उप-समिति की 34वीं बैठक मुंबई में आयोजित",
+    "one_liner": "FSDC उप-समिति की 34वीं बैठक गवर्नर श्री संजय Malhotra के नेतृत्व में भारतीय रिजर्व बैंक, मुंबई में आयोजित की गई।",
+    "summary": "वित्तीय स्थिरता और विकास परिषद उप-समिति (Financial Stability and Development Council Sub-Committee - FSDC-SC) की 34वीं बैठक भारतीय रिजर्व बैंक, मुंबई में हुई, जिसकी अध्यक्षता RBI गवर्नर श्री संजय Malhotra ने की। उप-समिति ने घरेलू और वैश्विक व्यापक आर्थिक प्रवृत्तियों, वित्तीय क्षेत्र के विकास, उभरते स्थिरता जोखिमों और KYC प्रक्रिया के सरलीकरण तथा निवेश सिफारिशों सहित अंतर-नियामक मामलों की समीक्षा की। सदस्यों ने वित्तीय पहुंच का विस्तार करते हुए मौसम अनिश्चितता और भू-राजनीतिक तनावों की निगरानी करने के महत्व पर प्रकाश डाला।",
+    "points": [
+     "34वीं FSDC-SC बैठक भारतीय रिजर्व बैंक, मुंबई में आयोजित की गई थी।",
+     "बैठक की अध्यक्षता RBI गवर्नर श्री संजय Malhotra ने की।",
+     "चर्चा में व्यापक आर्थिक प्रवृत्तियों, वित्तीय स्थिरता जोखिमों और KYC प्रक्रियाओं को सरल बनाने के विषयों को शामिल किया गया।",
+     "प्रतिभागियों ने मौसम संबंधी अनिश्चितता और भू-राजनीतिक तनावों की निगरानी करने पर जोर दिया।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "FSDC उप-समिति की 34वीं बैठक की अध्यक्षता किसने की?",
+      "options": [
+       "श्री Ajay Seth",
+       "श्री Sanjay Malhotra",
+       "श्री Tuhin Kanta Pandey",
+       "डॉ. V. Anantha Nageswaran"
+      ],
+      "explanation": "FSDC उप-समिति की 34वीं बैठक की अध्यक्षता भारतीय रिजर्व बैंक के गवर्नर श्री संजय Malhotra ने की।"
+     },
+     {
+      "question": "FSDC उप-समिति की 34वीं बैठक कहाँ आयोजित की गई थी?",
+      "options": [
+       "नई दिल्ली",
+       "बेंगलुरु",
+       "मुंबई",
+       "कोलकाता"
+      ],
+      "explanation": "यह बैठक भारतीय रिजर्व बैंक, मुंबई में आयोजित की गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "FSDC उप-समितीची ३४वी बैठक मुंबईत पार पडली",
+    "one_liner": "FSDC उप-समितीची ३४वी बैठक गव्हर्नर श्री. संजय मल्होत्रा यांच्या अध्यक्षतेखाली मुंबईतील रिझर्व्ह बँक ऑफ इंडिया (Reserve Bank of India) येथे पार पडली.",
+    "summary": "फायनान्शियल स्टॅबिलिटी अँड डेव्हलपमेंट कौन्सिल उप-समितीची (FSDC-SC) ३४वी बैठक RBI चे गव्हर्नर श्री. संजय मल्होत्रा यांच्या अध्यक्षतेखाली रिझर्व्ह बँक ऑफ इंडिया, मुंबई येथे झाली. उप-समितीने देशांतर्गत आणि जागतिक स्थूल-आर्थिक घडामोडी (macroeconomic trends), वित्तीय क्षेत्रातील घडामोडी, उदयोन्मुख स्थिरता धोके आणि केवायसी (KYC) प्रक्रिया सुलभ करणे व गुंतवणुकीच्या शिफारसी यांसारख्या आंतर-नियामक बाबींचा आढावा घेतला. सदस्यांनी हवामानातील अनिश्चितता आणि भू-राजकीय तणावांवर लक्ष ठेवण्यासोबतच वित्तीय प्रवेश वाढवण्याच्या महत्त्वावर भर दिला.",
+    "points": [
+     "३४वी FSDC-SC बैठक मुंबईतील रिझर्व्ह बँक ऑफ इंडिया येथे पार पडली.",
+     "या बैठकीचे अध्यक्षस्थान RBI चे गव्हर्नर श्री. संजय मल्होत्रा यांनी भूषवले.",
+     "चर्चेमध्ये स्थूल-आर्थिक घडामोडी, वित्तीय स्थैर्य धोके आणि केवायसी (KYC) प्रक्रिया सुलभ करणे यांचा समावेश होता.",
+     "सहभागींनी हवामान-संबंधित अनिश्चितता आणि भू-राजकीय तणावावर लक्ष ठेवण्यावर भर दिला."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "FSDC उप-समितीच्या ३४व्या बैठकीचे अध्यक्षस्थान कोणी भूषवले?",
+      "options": [
+       "श्री. अजय सेठ",
+       "श्री. संजय मल्होत्रा",
+       "श्री. तुहिन कांत पांडे",
+       "डॉ. व्ही. अनंत नागेश्वरन"
+      ],
+      "explanation": "FSDC उप-समितीची ३४वी बैठक रिझर्व्ह बँक ऑफ इंडियाचे गव्हर्नर श्री. संजय मल्होत्रा यांच्या अध्यक्षतेखाली पार पडली."
+     },
+     {
+      "question": "FSDC उप-समितीची ३४वी बैठक कुठे आयोजित करण्यात आली होती?",
+      "options": [
+       "नवी दिल्ली",
+       "बेंगळुरू",
+       "मुंबई",
+       "कोलकाता"
+      ],
+      "explanation": "ही बैठक रिझर्व्ह बँक ऑफ इंडिया, मुंबई येथे आयोजित करण्यात आली होती."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Reserve Bank of India",
+    "short": "RBI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Securities and Exchange Board of India",
+    "short": "SEBI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Insurance Regulatory and Development Authority of India",
+    "short": "IRDAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Pension Fund Regulatory and Development Authority",
+    "short": "PFRDA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Reserve Bank of India: Mumbai",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক-এর সদর দপ্তর: মুম্বই",
+    "hi": "भारतीय रिज़र्व बैंक का मुख्यालय: मुम्बई",
+    "mr": "भारतीय रिझर्व्ह बँक चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Reserve Bank of India was established in 1935",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক প্রতিষ্ঠিত হয় 1935 সালে",
+    "hi": "भारतीय रिज़र्व बैंक की स्थापना: 1935",
+    "mr": "भारतीय रिझर्व्ह बँक ची स्थापना: 1935"
+   },
+   {
+    "en": "Headquarters of Securities and Exchange Board of India: Mumbai",
+    "bn": "সিকিউরিটি অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া-এর সদর দপ্তর: মুম্বই",
+    "hi": "भारतीय प्रतिभूति और विनिमय बोर्ड का मुख्यालय: मुम्बई",
+    "mr": "सिक्‍युरिटीज अँड एक्‍स्चेंज बोर्ड ऑफ इंडिया चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Securities and Exchange Board of India was established in 1992",
+    "bn": "সিকিউরিটি অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া প্রতিষ্ঠিত হয় 1992 সালে",
+    "hi": "भारतीय प्रतिभूति और विनिमय बोर्ड की स्थापना: 1992",
+    "mr": "सिक्‍युरिटीज अँड एक्‍स्चेंज बोर्ड ऑफ इंडिया ची स्थापना: 1992"
+   },
+   {
+    "en": "Headquarters of Insurance Regulatory and Development Authority: Hyderabad",
+    "hi": "बीमा विनियामक और विकास प्राधिकरण का मुख्यालय: हैदराबाद",
+    "mr": "विमा नियामक आणि विकास प्राधिकरण चे मुख्यालय: हैदराबाद"
+   },
+   {
+    "en": "Headquarters of Pension Fund Regulatory and Development Authority: New Delhi",
+    "hi": "पेंशन फंड रेगुलेटरी एंड डेवलपमेंट अथॉरिटी का मुख्यालय: नई दिल्ली"
+   }
+  ]
+ },
+ {
+  "id": "e3b923564a5a",
+  "date": "2026-12-21",
+  "time": "2026-12-21T22:49+05:30",
+  "region": "maharashtra",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Mumbai",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352692",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Pune to Host the 12th India International Science Festival 2026",
+    "one_liner": "The 12th edition of the India International Science Festival (IISF) 2026 is scheduled to be held in Pune from 11 to 14 January 2027.",
+    "summary": "The 12th edition of the India International Science Festival (IISF) 2026 will be held in Pune from 11 January to 14 January 2027. Coordinated by the Department of Biotechnology with BRIC-NCCS as the nodal office, the event marks the first time the festival is hosted in Maharashtra. Centered around the theme “Bharat ka Vigyan, Vishwa ka Bhavishya”, the festival features 24 thematic programmes across multiple institutions to showcase India's scientific excellence.",
+    "points": [
+     "IISF 2026 is scheduled to be held in Pune from 11 to 14 January 2027.",
+     "The theme of the festival is “Bharat ka Vigyan, Vishwa ka Bhavishya”.",
+     "The Department of Biotechnology is coordinating the event with BRIC-NCCS as the nodal office.",
+     "This is the first time the festival is being organized in Maharashtra."
+    ],
+    "static_gk": "Pune is widely known as the cultural capital of Maharashtra and houses premier research institutions like NCL and IISER.",
+    "mcqs": [
+     {
+      "question": "What is the theme of IISF 2026?",
+      "options": [
+       "Vigyan aur Vikas",
+       "Bharat ka Vigyan, Vishwa ka Bhavishya",
+       "Science for Global Well-being",
+       "Future of Indian Science"
+      ],
+      "explanation": "The festival is themed “Bharat ka Vigyan, Vishwa ka Bhavishya”."
+     },
+     {
+      "question": "Which city is hosting the 12th edition of IISF 2026?",
+      "options": [
+       "New Delhi",
+       "Bengaluru",
+       "Pune",
+       "Hyderabad"
+      ],
+      "explanation": "The 12th edition of IISF 2026 is scheduled to be held in Pune from 11 to 14 January 2027."
+     }
+    ]
+   },
+   "bn": {
+    "title": "পুনে দ্বাদশ ভারত আন্তর্জাতিক বিজ্ঞান উৎসব ২০২৬-এর আয়োজন করবে",
+    "one_liner": "ভারত আন্তর্জাতিক বিজ্ঞান উৎসব (IISF) ২০২৬-এর দ্বাদশ সংস্করণ ২০২৭ সালের ১১ থেকে ১৪ জানুয়ারি পুনেতে অনুষ্ঠিত হওয়ার কথা রয়েছে।",
+    "summary": "ভারত আন্তর্জাতিক বিজ্ঞান উৎসব (IISF) ২০২৬-এর দ্বাদশ সংস্করণ পুনেতে ২০২৭ সালের ১১ জানুয়ারি থেকে ১৪ জানুয়ারি পর্যন্ত অনুষ্ঠিত হবে। ডিপার্টমেন্ট অফ বায়োটেকনোলজি-র সমন্বয়ে এবং নোডাল অফিস হিসাবে BRIC-NCCS-এর পরিচালনায় এই অনুষ্ঠানটি হচ্ছে, যা মহারাষ্ট্রে প্রথমবার এই উৎসব আয়োজিত হওয়ার নির্দেশ করে। “ভারত কা বিজ্ঞান, বিশ্ব কা ভবিষ্যৎ” থিমকে সামনে রেখে আয়োজিত এই উৎসবে ভারতের বৈজ্ঞানিক উৎকর্ষ প্রদর্শনের জন্য একাধিক প্রতিষ্ঠানের সহযোগিতায় ২৪টি থিমেটিক প্রোগ্রাম রয়েছে।",
+    "points": [
+     "IISF ২০২৬ পুনেতে ২০২৭ সালের ১১ থেকে ১৪ জানুয়ারি অনুষ্ঠিত হওয়ার কথা রয়েছে।",
+     "উৎসবের থিম হলো “ভারত কা বিজ্ঞান, বিশ্ব কা ভবিষ্যৎ”।",
+     "ডিপার্টমেন্ট অফ বায়োটেকনোলজি নোডাল অফিস হিসাবে BRIC-NCCS-এর সাথে ইভেন্টটির সমন্বয় সাধন করছে।",
+     "এই প্রথম মহারাষ্ট্রে উৎসবটি আয়োজিত হচ্ছে।"
+    ],
+    "static_gk": "পুনে মহারাষ্ট্রের সাংস্কৃতিক রাজধানী হিসেবে ব্যাপকভাবে পরিচিত এবং এখানে NCL এবং IISER-এর মতো প্রধান গবেষণা প্রতিষ্ঠান রয়েছে।",
+    "mcqs": [
+     {
+      "question": "IISF ২০২৬-এর থিম কী?",
+      "options": [
+       "বিজ্ঞান ঔর বিকাশ",
+       "ভারত কা বিজ্ঞান, বিশ্ব কা ভবিষ্যৎ",
+       "সায়েন্স ফর গ্লোবাল ওয়েল-বিং",
+       "ফিউচার অফ ইন্ডিয়ান সায়েন্স"
+      ],
+      "explanation": "উৎসবটির থিম হলো “ভারত কা বিজ্ঞান, বিশ্ব কা ভবিষ্যৎ”।"
+     },
+     {
+      "question": "কোন শহর IISF ২০২৬-এর দ্বাদশ সংস্করণের আয়োজন করছে?",
+      "options": [
+       "নয়াদিল্লি",
+       "বেঙ্গালুরু",
+       "পুনে",
+       "হায়দ্রাবাদ"
+      ],
+      "explanation": "IISF ২০২৬-এর দ্বাদশ সংস্করণ ২০২৭ সালের ১১ থেকে ১৪ জানুয়ারি পুনেতে অনুষ্ঠিত হওয়ার কথা রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "पुणे 12वें भारत अंतर्राष्ट्रीय विज्ञान महोत्सव 2026 की मेजबानी करेगा",
+    "one_liner": "भारत अंतर्राष्ट्रीय विज्ञान महोत्सव (India International Science Festival - IISF) 2026 का 12वां संस्करण 11 से 14 जनवरी 2027 तक पुणे में आयोजित होने वाला है।",
+    "summary": "भारत अंतर्राष्ट्रीय विज्ञान महोत्सव (IISF) 2026 का 12वां संस्करण 11 जनवरी से 14 जनवरी 2027 तक पुणे में आयोजित किया जाएगा। जैव प्रौद्योगिकी विभाग (Department of Biotechnology) द्वारा BRIC-NCCS को नोडल कार्यालय के रूप में रखते हुए समन्वित यह कार्यक्रम ऐसा पहला अवसर है जब यह महोत्सव महाराष्ट्र में आयोजित किया जा रहा है। “भारत का विज्ञान, विश्व का भविष्य” विषय के इर्द-गिर्द केंद्रित यह महोत्सव भारत की वैज्ञानिक उत्कृष्टता को प्रदर्शित करने के लिए कई संस्थानों में 24 विषयगत कार्यक्रमों को प्रदर्शित करता है।",
+    "points": [
+     "IISF 2026 का आयोजन 11 से 14 जनवरी 2027 तक पुणे में होना तय है।",
+     "महोत्सव का विषय “भारत का विज्ञान, विश्व का भविष्य” है।",
+     "जैव प्रौद्योगिकी विभाग BRIC-NCCS को नोडल कार्यालय के रूप में इस कार्यक्रम का समन्वय कर रहा है।",
+     "यह पहली बार है जब यह महोत्सव महाराष्ट्र में आयोजित किया जा रहा है।"
+    ],
+    "static_gk": "पुणे को व्यापक रूप से महाराष्ट्र की सांस्कृतिक राजधानी के रूप में जाना जाता है और यहाँ NCL तथा IISER जैसे प्रमुख अनुसंधान संस्थान स्थित हैं।",
+    "mcqs": [
+     {
+      "question": "IISF 2026 का विषय क्या है?",
+      "options": [
+       "विज्ञान और विकास",
+       "भारत का विज्ञान, विश्व का भविष्य",
+       "वैश्विक भलाई के लिए विज्ञान",
+       "भारतीय विज्ञान का भविष्य"
+      ],
+      "explanation": "इस महोत्सव का विषय “भारत का विज्ञान, विश्व का भविष्य” है।"
+     },
+     {
+      "question": "कौन सा शहर IISF 2026 के 12वें संस्करण की मेजबानी कर रहा है?",
+      "options": [
+       "नई दिल्ली",
+       "बेंगलुरु",
+       "पुणे",
+       "हैदराबाद"
+      ],
+      "explanation": "IISF 2026 का 12वां संस्करण 11 से 14 जनवरी 2027 तक पुणे में आयोजित होने वाला है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पुणे १२ व्या भारत आंतरराष्ट्रीय विज्ञान महोत्सवाचे (IISF) २०२६ आयोजन करणार",
+    "one_liner": "भारत आंतरराष्ट्रीय विज्ञान महोत्सव (IISF) २०२६ ची १२ वी आवृत्ती ११ ते १४ जानेवारी २०२७ दरम्यान पुणे येथे आयोजित करण्याचे निश्चित करण्यात आले आहे.",
+    "summary": "भारत आंतरराष्ट्रीय विज्ञान महोत्सवाची (IISF) २०२६ ची १२ वी आवृत्ती ११ जानेवारी ते १४ जानेवारी २०२७ या कालावधीत पुणे येथे होईल. जैवतंत्रज्ञान विभाग (Department of Biotechnology) BRIC-NCCS ला नोडल कार्यालय म्हणून सोबत घेऊन या कार्यक्रमाचे समन्वय साधत आहे. महाराष्ट्रात हा महोत्सव आयोजित करण्याची ही पहिलीच वेळ आहे. “भारत का Vigyan, Vishwa ka Bhavishya” या थीमवर आधारित, हा महोत्सव भारताच्या वैज्ञानिक उत्कृष्टतेचे प्रदर्शन करण्यासाठी विविध संस्थांमध्ये २४ विषयाधारित कार्यक्रम सादर करतो.",
+    "points": [
+     "IISF २०२६ चे आयोजन ११ ते १४ जानेवारी २०२७ दरम्यान पुणे येथे ठरवण्यात आले आहे.",
+     "या महोत्सवाची थीम “Bharat ka Vigyan, Vishwa ka Bhavishya” ही आहे.",
+     "जैवतंत्रज्ञान विभाग BRIC-NCCS ला नोडल कार्यालय म्हणून ठेवून या कार्यक्रमाचे समन्वय साधत आहे.",
+     "महाराष्ट्रात हा महोत्सव आयोजित होण्याची ही पहिलीच वेळ आहे."
+    ],
+    "static_gk": "पुणे हे महाराष्ट्राची सांस्कृतिक राजधानी म्हणून ओळखले जाते आणि येथे NCL आणि IISER सारख्या प्रमुख संशोधन संस्था आहेत.",
+    "mcqs": [
+     {
+      "question": "IISF २०२६ ची थीम काय आहे?",
+      "options": [
+       "विज्ञान और विकास",
+       "Bharat ka Vigyan, Vishwa ka Bhavishya",
+       "Science for Global Well-being",
+       "Future of Indian Science"
+      ],
+      "explanation": "या महोत्सवाची थीम “Bharat ka Vigyan, Vishwa ka Bhavishya” ही आहे."
+     },
+     {
+      "question": "कोणते शहर IISF २०२६ च्या १२ व्या आवृत्तीचे यजमानपद भूषवत आहे?",
+      "options": [
+       "नवी दिल्ली",
+       "बेंगळुरू",
+       "पुणे",
+       "हैदराबाद"
+      ],
+      "explanation": "IISF २०२६ ची १२ वी आवृत्ती ११ ते १४ जानेवारी २०२७ दरम्यान पुणे येथे आयोजित करण्याचे निश्चित केले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Science and Technology",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian National Science Academy",
+    "short": "INSA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "BRIC-National Centre for Cell Science",
+    "short": "NCCS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Maharashtra",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Science and Technology: New Delhi",
+    "bn": "বিজ্ঞান ও প্রযুক্তি মন্ত্রণালয় (ভারত)-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "विज्ञान एवं प्रौद्योगिकी मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+    "mr": "विज्ञान आणि तंत्रज्ञान मंत्रालय चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Ministry of Science and Technology was established in 1971",
+    "bn": "বিজ্ঞান ও প্রযুক্তি মন্ত্রণালয় (ভারত) প্রতিষ্ঠিত হয় 1971 সালে",
+    "hi": "विज्ञान एवं प्रौद्योगिकी मंत्रालय, भारत सरकार की स्थापना: 1971",
+    "mr": "विज्ञान आणि तंत्रज्ञान मंत्रालय ची स्थापना: 1971"
+   },
+   {
+    "en": "Headquarters of Indian National Science Academy: New Delhi",
+    "bn": "ভারতীয় জাতীয় বিজ্ঞান একাডেমী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय राष्ट्रीय विज्ञान अकादमी का मुख्यालय: नई दिल्ली"
+   },
+   {
+    "en": "Indian National Science Academy was established in 1935",
+    "bn": "ভারতীয় জাতীয় বিজ্ঞান একাডেমী প্রতিষ্ঠিত হয় 1935 সালে",
+    "hi": "भारतीय राष्ट्रीय विज्ञान अकादमी की स्थापना: 1935"
+   },
+   {
+    "en": "Capital of Maharashtra: Mumbai",
+    "bn": "মহারাষ্ট্র-এর রাজধানী: মুম্বই",
+    "hi": "महाराष्ट्र की राजधानी: मुम्बई",
+    "mr": "महाराष्ट्र ची राजधानी: मुंबई"
+   }
+  ]
+ },
+ {
   "id": "bffe1c405dd1",
   "date": "2026-12-21",
   "time": "2026-12-21T18:53+05:30",

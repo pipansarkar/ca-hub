@@ -5133,5 +5133,60 @@
 "organisation:True:national health mission": {
 "at": "2026-12-21",
 "facts": []
+},
+"organisation:True:guru teg bahadur hospital": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:True:indian institute of engineering science and technology, shibpur": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:True:national institute of technology meghalaya": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:True:national jute board": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:True:uco bank": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:True:all india institute of medical sciences raipur": {
+"at": "2026-12-21",
+"facts": []
+},
+"place:True:rashtrapati nilayam": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:True:government of telangana": {
+"at": "2026-12-21",
+"facts": []
+},
+"place:True:national war memorial": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:True:indian national science academy": {
+"at": "2026-12-21",
+"facts": [
+{
+"en": "Headquarters of Indian National Science Academy: New Delhi",
+"bn": "ভারতীয় জাতীয় বিজ্ঞান একাডেমী-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "भारतीय राष्ट्रीय विज्ञान अकादमी का मुख्यालय: नई दिल्ली"
+},
+{
+"en": "Indian National Science Academy was established in 1935",
+"bn": "ভারতীয় জাতীয় বিজ্ঞান একাডেমী প্রতিষ্ঠিত হয় 1935 সালে",
+"hi": "भारतीय राष्ट्रीय विज्ञान अकादमी की स्थापना: 1935"
+}
+]
+},
+"organisation:True:bric-national centre for cell science": {
+"at": "2026-12-21",
+"facts": []
 }
 }
