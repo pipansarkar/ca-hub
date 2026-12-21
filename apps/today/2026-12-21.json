@@ -2,6 +2,835 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "622cb5b5de1f",
+   "date": "2026-12-21",
+   "time": "2026-12-21T14:57+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352234",
+   "text": {
+    "title": "Ministry of Power Year End Review 2026",
+    "one_liner": "India's power sector achieved record demand of 271 GW and reduced energy shortages to 0.2% in FY 2026-27.",
+    "summary": "The Ministry of Power's 2026 review highlights a peak power demand of 271 GW and a reduction in national energy shortages to 0.2%. Total installed capacity reached 563.113 GW by October 2026. Significant approvals include the Kalai-II (1,200 MW) and Kamala (1,720 MW) hydro projects in Arunachal Pradesh. Per capita electricity consumption rose to 1,488 kWh. The government also notified new energy standards for passenger cars and strengthened the captive power framework and cyber security regulations.",
+    "key_points": [
+     "Peak power demand met: 271 GW.",
+     "National energy shortage reduced to 0.2%.",
+     "Total installed capacity: 563.113 GW.",
+     "Kalai-II and Kamala hydro projects approved in Arunachal Pradesh."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What was the peak power demand successfully met by India in FY 2026-27 up to October 2026?",
+     "options": [
+      "250 GW",
+      "271 GW",
+      "300 GW",
+      "220 GW"
+     ],
+     "answer": 1,
+     "explanation": "India met a peak power demand of around 271 GW during FY 2026-27."
+    },
+    {
+     "question": "Which state is the site for the newly approved Kalai-II and Kamala Hydro Electric Projects?",
+     "options": [
+      "Himachal Pradesh",
+      "Uttarakhand",
+      "Arunachal Pradesh",
+      "Sikkim"
+     ],
+     "answer": 2,
+     "explanation": "Both Kalai-II and Kamala Hydro Electric Projects are located in Arunachal Pradesh."
+    }
+   ],
+   "mcq": {
+    "question": "What was the peak power demand successfully met by India in FY 2026-27 up to October 2026?",
+    "options": [
+     "250 GW",
+     "271 GW",
+     "300 GW",
+     "220 GW"
+    ],
+    "answer": 1,
+    "explanation": "India met a peak power demand of around 271 GW during FY 2026-27."
+   },
+   "gk": [
+    "Capital of Arunachal Pradesh: Itanagar"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Ministry of Power Year End Review 2026",
+    "one_liner": "India's power sector achieved record demand of 271 GW and reduced energy shortages to 0.2% in FY 2026-27.",
+    "summary": "The Ministry of Power's 2026 review highlights a peak power demand of 271 GW and a reduction in national energy shortages to 0.2%. Total installed capacity reached 563.113 GW by October 2026. Significant approvals include the Kalai-II (1,200 MW) and Kamala (1,720 MW) hydro projects in Arunachal Pradesh. Per capita electricity consumption rose to 1,488 kWh. The government also notified new energy standards for passenger cars and strengthened the captive power framework and cyber security regulations.",
+    "key_points": [
+     "Peak power demand met: 271 GW.",
+     "National energy shortage reduced to 0.2%.",
+     "Total installed capacity: 563.113 GW.",
+     "Kalai-II and Kamala hydro projects approved in Arunachal Pradesh."
+    ]
+   }
+  },
+  {
+   "id": "437ede38fc2b",
+   "date": "2026-12-21",
+   "time": "2026-12-21T14:57+05:30",
+   "category": "national",
+   "region": "madhya_pradesh",
+   "state": "Madhya Pradesh",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Bhopal",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352250",
+   "text": {
+    "title": "BHASHINI Wins Best Stall Award at Rewa Exhibition",
+    "one_liner": "Digital India BHASHINI Division won the Best Stall Award at the Yashasvi Bharat exhibition in Rewa, Madhya Pradesh.",
+    "summary": "The Digital India BHASHINI Division under MeitY received the Best Stall Award at the Yashasvi Bharat exhibition held in Rewa, Madhya Pradesh, from 17 to 19 December 2026. The stall engaged over 900 visitors, including students and dignitaries, showcasing AI-powered multilingual language technologies such as Machine Translation, ASR, and TTS through live demonstrations and the BHASHINI Mobile App.",
+    "key_points": [
+     "Event: Yashasvi Bharat exhibition held in Rewa, Madhya Pradesh, from 17 to 19 December 2026.",
+     "Award: Digital India BHASHINI Division won the Best Stall Award.",
+     "Engagement: Over 900 visitors, primarily school and college students, engaged with the exhibit.",
+     "Technology: Showcased AI-powered tools including Machine Translation, ASR, TTS, and the BHASHINI Mobile App."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which division won the Best Stall Award at the Yashasvi Bharat exhibition in Rewa?",
+     "options": [
+      "Digital India BHASHINI Division",
+      "Unique Identification Authority of India",
+      "Centre for Development of Advanced Computing",
+      "National Informatics Centre"
+     ],
+     "answer": 0,
+     "explanation": "The Digital India BHASHINI Division won the Best Stall Award at the Yashasvi Bharat exhibition held in Rewa."
+    },
+    {
+     "question": "In which state was the Yashasvi Bharat exhibition featuring BHASHINI held?",
+     "options": [
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Bihar",
+      "Rajasthan"
+     ],
+     "answer": 1,
+     "explanation": "The exhibition took place in Rewa, Madhya Pradesh."
+    }
+   ],
+   "mcq": {
+    "question": "Which division won the Best Stall Award at the Yashasvi Bharat exhibition in Rewa?",
+    "options": [
+     "Digital India BHASHINI Division",
+     "Unique Identification Authority of India",
+     "Centre for Development of Advanced Computing",
+     "National Informatics Centre"
+    ],
+    "answer": 0,
+    "explanation": "The Digital India BHASHINI Division won the Best Stall Award at the Yashasvi Bharat exhibition held in Rewa."
+   },
+   "gk": [
+    "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "Ministry of Electronics and Information Technology was established in 2016"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "BHASHINI Wins Best Stall Award at Rewa Exhibition",
+    "one_liner": "Digital India BHASHINI Division won the Best Stall Award at the Yashasvi Bharat exhibition in Rewa, Madhya Pradesh.",
+    "summary": "The Digital India BHASHINI Division under MeitY received the Best Stall Award at the Yashasvi Bharat exhibition held in Rewa, Madhya Pradesh, from 17 to 19 December 2026. The stall engaged over 900 visitors, including students and dignitaries, showcasing AI-powered multilingual language technologies such as Machine Translation, ASR, and TTS through live demonstrations and the BHASHINI Mobile App.",
+    "key_points": [
+     "Event: Yashasvi Bharat exhibition held in Rewa, Madhya Pradesh, from 17 to 19 December 2026.",
+     "Award: Digital India BHASHINI Division won the Best Stall Award.",
+     "Engagement: Over 900 visitors, primarily school and college students, engaged with the exhibit.",
+     "Technology: Showcased AI-powered tools including Machine Translation, ASR, TTS, and the BHASHINI Mobile App."
+    ]
+   }
+  },
+  {
+   "id": "4340b840b7f4",
+   "date": "2026-12-21",
+   "time": "2026-12-21T14:57+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352290",
+   "text": {
+    "title": "Implementation of MSME Budget Announcements and Schemes",
+    "one_liner": "Government details implementation updates on MSME budget announcements, including credit guarantee enhancements and Udyam registration growth.",
+    "summary": "The Ministry of MSME provided updates on budget announcements, noting that the CGS guarantee ceiling for MSEs was enhanced to Rs 10 crore from Rs 5 crore w.e.f. 01.04.2025. Credit Cards for Micro Enterprises were launched on 25.05.2026. Udyam registrations grew to 10.26 crore by 30.11.2026, and MSME credit outstanding reached Rs 42.89 lakh crore by 30.09.2026.",
+    "key_points": [
+     "Guarantee Ceiling: Enhanced under CGS for MSEs from Rs 5 crore to Rs 10 crore w.e.f. 01.04.2025.",
+     "Credit Cards Scheme: Credit Cards for Micro Enterprises Scheme launched on 25.05.2026.",
+     "Udyam Growth: Registrations on URP and UAP grew from 6.19 crore to 10.26 crore by 30.11.2026.",
+     "Credit Outstanding: Rose from Rs 31.09 lakh crore on 31.03.2025 to Rs 42.89 lakh crore on 30.09.2026."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What was the enhanced guarantee ceiling under the Credit Guarantee Scheme for MSEs w.e.f. 01.04.2025?",
+     "options": [
+      "Rs 5 crore",
+      "Rs 10 crore",
+      "Rs 15 crore",
+      "Rs 20 crore"
+     ],
+     "answer": 1,
+     "explanation": "The guarantee ceiling under the Credit Guarantee Scheme for MSEs was enhanced from Rs 5 crore to Rs 10 crore."
+    },
+    {
+     "question": "When was the Credit Cards for Micro Enterprises Scheme launched?",
+     "options": [
+      "01.04.2025",
+      "18.03.2025",
+      "25.05.2026",
+      "30.06.2026"
+     ],
+     "answer": 2,
+     "explanation": "The Credit Cards for Micro Enterprises Scheme was launched on 25.05.2026."
+    }
+   ],
+   "mcq": {
+    "question": "What was the enhanced guarantee ceiling under the Credit Guarantee Scheme for MSEs w.e.f. 01.04.2025?",
+    "options": [
+     "Rs 5 crore",
+     "Rs 10 crore",
+     "Rs 15 crore",
+     "Rs 20 crore"
+    ],
+    "answer": 1,
+    "explanation": "The guarantee ceiling under the Credit Guarantee Scheme for MSEs was enhanced from Rs 5 crore to Rs 10 crore."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "Implementation of MSME Budget Announcements and Schemes",
+    "one_liner": "Government details implementation updates on MSME budget announcements, including credit guarantee enhancements and Udyam registration growth.",
+    "summary": "The Ministry of MSME provided updates on budget announcements, noting that the CGS guarantee ceiling for MSEs was enhanced to Rs 10 crore from Rs 5 crore w.e.f. 01.04.2025. Credit Cards for Micro Enterprises were launched on 25.05.2026. Udyam registrations grew to 10.26 crore by 30.11.2026, and MSME credit outstanding reached Rs 42.89 lakh crore by 30.09.2026.",
+    "key_points": [
+     "Guarantee Ceiling: Enhanced under CGS for MSEs from Rs 5 crore to Rs 10 crore w.e.f. 01.04.2025.",
+     "Credit Cards Scheme: Credit Cards for Micro Enterprises Scheme launched on 25.05.2026.",
+     "Udyam Growth: Registrations on URP and UAP grew from 6.19 crore to 10.26 crore by 30.11.2026.",
+     "Credit Outstanding: Rose from Rs 31.09 lakh crore on 31.03.2025 to Rs 42.89 lakh crore on 30.09.2026."
+    ]
+   }
+  },
+  {
+   "id": "c3a55af317a8",
+   "date": "2026-12-21",
+   "time": "2026-12-21T14:57+05:30",
+   "category": "national",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352266",
+   "text": {
+    "title": "Samriddh Gaon – Viksit Bharat National Dialogue Held in Delhi",
+    "one_liner": "Ministry of Rural Development and Gates Foundation organized Samriddh Gaon – Viksit Bharat National Dialogue in New Delhi.",
+    "summary": "The Ministry of Rural Development, in collaboration with the Gates Foundation, organized the Samriddh Gaon – Viksit Bharat National Dialogue at Bharat Mandapam, New Delhi, on 18 December 2026. The event focused on Vision 2047, shifting from poverty alleviation to sustainable rural prosperity, enterprise-led growth, women's economic empowerment, and leveraging emerging technologies.",
+    "key_points": [
+     "Event: Samriddh Gaon – Viksit Bharat National Dialogue held on 18 December 2026 at Bharat Mandapam, New Delhi.",
+     "Organizers: Ministry of Rural Development and Gates Foundation.",
+     "Participation: Over 700 participants from across States/UTs and more than 200 organizations.",
+     "Context: Highlighted a decline in extreme poverty and outlined Vision 2047 for rural self-reliance and enterprise."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where was the Samriddh Gaon – Viksit Bharat National Dialogue held?",
+     "options": [
+      "Vigyan Bhawan, New Delhi",
+      "Bharat Mandapam, New Delhi",
+      "Pravasi Bharatiya Kendra, New Delhi",
+      "Manekshaw Centre, New Delhi"
+     ],
+     "answer": 1,
+     "explanation": "The dialogue was held at Bharat Mandapam, New Delhi on 18 December 2026."
+    },
+    {
+     "question": "Which foundation co-organized the Samriddh Gaon – Viksit Bharat National Dialogue?",
+     "options": [
+      "Gates Foundation",
+      "Ford Foundation",
+      "Rockefeller Foundation",
+      "Azim Premji Foundation"
+     ],
+     "answer": 0,
+     "explanation": "The dialogue was organized in collaboration with the Gates Foundation."
+    }
+   ],
+   "mcq": {
+    "question": "Where was the Samriddh Gaon – Viksit Bharat National Dialogue held?",
+    "options": [
+     "Vigyan Bhawan, New Delhi",
+     "Bharat Mandapam, New Delhi",
+     "Pravasi Bharatiya Kendra, New Delhi",
+     "Manekshaw Centre, New Delhi"
+    ],
+    "answer": 1,
+    "explanation": "The dialogue was held at Bharat Mandapam, New Delhi on 18 December 2026."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "Samriddh Gaon – Viksit Bharat National Dialogue Held in Delhi",
+    "one_liner": "Ministry of Rural Development and Gates Foundation organized Samriddh Gaon – Viksit Bharat National Dialogue in New Delhi.",
+    "summary": "The Ministry of Rural Development, in collaboration with the Gates Foundation, organized the Samriddh Gaon – Viksit Bharat National Dialogue at Bharat Mandapam, New Delhi, on 18 December 2026. The event focused on Vision 2047, shifting from poverty alleviation to sustainable rural prosperity, enterprise-led growth, women's economic empowerment, and leveraging emerging technologies.",
+    "key_points": [
+     "Event: Samriddh Gaon – Viksit Bharat National Dialogue held on 18 December 2026 at Bharat Mandapam, New Delhi.",
+     "Organizers: Ministry of Rural Development and Gates Foundation.",
+     "Participation: Over 700 participants from across States/UTs and more than 200 organizations.",
+     "Context: Highlighted a decline in extreme poverty and outlined Vision 2047 for rural self-reliance and enterprise."
+    ]
+   }
+  },
+  {
+   "id": "e1d80dd5c188",
+   "date": "2026-12-21",
+   "time": "2026-12-21T14:57+05:30",
+   "category": "reports_indices",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Bank",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352279",
+   "text": {
+    "title": "Cabinet Approves VISTAR Scheme for Statistical Transformation",
+    "one_liner": "Union Cabinet approved the VISTAR Scheme with an outlay of Rs 4,371.10 crore for FY 2026-27 to FY 2030-31.",
+    "summary": "The Union Cabinet approved the Viksit Bharat Initiative for Statistical Transformation, Analytics & Research (VISTAR) Scheme for FY 2026-27 to FY 2030-31 with a financial outlay of Rs 4,371.10 crore. Designed to upgrade India's official statistical architecture, the scheme encompasses 59 surveys, support for statistical strengthening, and the Economic Census in collaboration with States and UTs.",
+    "key_points": [
+     "Outlay: Rs 4,371.10 crore approved for the period FY 2026-27 to FY 2030-31.",
+     "Components: Comprehensive Statistical Operations, Support for Statistical Strengthening (SSS), and Economic Census (EC).",
+     "Scope: Envisions 59 surveys during the 2026-31 cycle.",
+     "Initiatives: Includes monthly Headline Index of Services Production and student internship programs."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the total financial outlay approved for the VISTAR Scheme?",
+     "options": [
+      "Rs 2,371.10 crore",
+      "Rs 3,371.10 crore",
+      "Rs 4,371.10 crore",
+      "Rs 5,371.10 crore"
+     ],
+     "answer": 2,
+     "explanation": "The VISTAR Scheme was approved with an outlay of Rs 4,371.10 crore."
+    },
+    {
+     "question": "How many surveys are envisaged under the VISTAR scheme during the 2026-31 cycle?",
+     "options": [
+      "43",
+      "59",
+      "65",
+      "72"
+     ],
+     "answer": 1,
+     "explanation": "The scheme envisages 59 surveys during the 2026-31 cycle."
+    }
+   ],
+   "mcq": {
+    "question": "What is the total financial outlay approved for the VISTAR Scheme?",
+    "options": [
+     "Rs 2,371.10 crore",
+     "Rs 3,371.10 crore",
+     "Rs 4,371.10 crore",
+     "Rs 5,371.10 crore"
+    ],
+    "answer": 2,
+    "explanation": "The VISTAR Scheme was approved with an outlay of Rs 4,371.10 crore."
+   },
+   "gk": [
+    "Headquarters of Indian Statistical Institute: Baranagar",
+    "Indian Statistical Institute was established in 1931"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Cabinet Approves VISTAR Scheme for Statistical Transformation",
+    "one_liner": "Union Cabinet approved the VISTAR Scheme with an outlay of Rs 4,371.10 crore for FY 2026-27 to FY 2030-31.",
+    "summary": "The Union Cabinet approved the Viksit Bharat Initiative for Statistical Transformation, Analytics & Research (VISTAR) Scheme for FY 2026-27 to FY 2030-31 with a financial outlay of Rs 4,371.10 crore. Designed to upgrade India's official statistical architecture, the scheme encompasses 59 surveys, support for statistical strengthening, and the Economic Census in collaboration with States and UTs.",
+    "key_points": [
+     "Outlay: Rs 4,371.10 crore approved for the period FY 2026-27 to FY 2030-31.",
+     "Components: Comprehensive Statistical Operations, Support for Statistical Strengthening (SSS), and Economic Census (EC).",
+     "Scope: Envisions 59 surveys during the 2026-31 cycle.",
+     "Initiatives: Includes monthly Headline Index of Services Production and student internship programs."
+    ]
+   }
+  },
+  {
+   "id": "322a819b4139",
+   "date": "2026-12-21",
+   "time": "2026-12-21T14:57+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352267",
+   "text": {
+    "title": "Implementation Review of Tourism Projects under Swadesh Darshan 2.0",
+    "one_liner": "The Ministry of Tourism reviews Swadesh Darshan 2.0 projects, emphasizing sustainability, digital monitoring, and institutional frameworks for destination management.",
+    "summary": "The Ministry of Tourism has established a national framework for Swadesh Darshan 2.0, involving a Central Sanctioning and Monitoring Committee and Mission Directorate. States/UTs must form Destination Management Committees to oversee projects. The scheme utilizes a Program Management Information System (PMIS) for digital tracking and reporting. It encourages public-private partnerships and Tourism Experience Development and Management Agencies (TEDMAs) for operation and maintenance, ensuring long-term sustainability and effective destination master planning.",
+    "key_points": [
+     "Swadesh Darshan 2.0 provides a national framework for project implementation and monitoring.",
+     "States/UTs are required to establish institutional frameworks including Destination Management Committees.",
+     "A Program Management Information System (PMIS) serves as the unified digital platform for project reporting.",
+     "Tourism Experience Development and Management Agencies (TEDMAs) are introduced for asset maintenance."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the primary purpose of the Program Management Information System (PMIS) under Swadesh Darshan 2.0?",
+     "options": [
+      "To provide direct financial loans to tourists",
+      "To serve as a unified digital platform for sharing information and reporting on projects",
+      "To conduct independent evaluation of private hotels",
+      "To manage the recruitment of government tourism guides"
+     ],
+     "answer": 1,
+     "explanation": "The PMIS is a unified digital platform used by the Ministry and State/UT implementing agencies for sharing information and reporting on projects."
+    },
+    {
+     "question": "Which agencies were introduced under Swadesh Darshan 2.0 for the operation and maintenance of created assets?",
+     "options": [
+      "Tourism Experience Development and Management Agencies (TEDMAs)",
+      "State Tourism Development Corporations",
+      "Central Public Works Department",
+      "National Heritage Conservation Boards"
+     ],
+     "answer": 0,
+     "explanation": "The Ministry has introduced Tourism Experience Development and Management Agencies (TEDMAs) for the operation and maintenance of assets created under the scheme."
+    }
+   ],
+   "mcq": {
+    "question": "What is the primary purpose of the Program Management Information System (PMIS) under Swadesh Darshan 2.0?",
+    "options": [
+     "To provide direct financial loans to tourists",
+     "To serve as a unified digital platform for sharing information and reporting on projects",
+     "To conduct independent evaluation of private hotels",
+     "To manage the recruitment of government tourism guides"
+    ],
+    "answer": 1,
+    "explanation": "The PMIS is a unified digital platform used by the Ministry and State/UT implementing agencies for sharing information and reporting on projects."
+   },
+   "gk": [],
+   "importance": 6,
+   "en": {
+    "title": "Implementation Review of Tourism Projects under Swadesh Darshan 2.0",
+    "one_liner": "The Ministry of Tourism reviews Swadesh Darshan 2.0 projects, emphasizing sustainability, digital monitoring, and institutional frameworks for destination management.",
+    "summary": "The Ministry of Tourism has established a national framework for Swadesh Darshan 2.0, involving a Central Sanctioning and Monitoring Committee and Mission Directorate. States/UTs must form Destination Management Committees to oversee projects. The scheme utilizes a Program Management Information System (PMIS) for digital tracking and reporting. It encourages public-private partnerships and Tourism Experience Development and Management Agencies (TEDMAs) for operation and maintenance, ensuring long-term sustainability and effective destination master planning.",
+    "key_points": [
+     "Swadesh Darshan 2.0 provides a national framework for project implementation and monitoring.",
+     "States/UTs are required to establish institutional frameworks including Destination Management Committees.",
+     "A Program Management Information System (PMIS) serves as the unified digital platform for project reporting.",
+     "Tourism Experience Development and Management Agencies (TEDMAs) are introduced for asset maintenance."
+    ]
+   }
+  },
+  {
+   "id": "e07ee38551a2",
+   "date": "2026-12-21",
+   "time": "2026-12-21T14:57+05:30",
+   "category": "schemes",
+   "region": "madhya_pradesh",
+   "state": "Madhya Pradesh",
+   "tags": [
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Vijayawada",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352278",
+   "text": {
+    "title": "NIMI Organises Capacity Building Programme for PM e-Vidya Channels",
+    "one_liner": "NIMI conducted a three-day capacity building programme in Indore to enhance digital content development for PM e-Vidya Skill Development DTH channels.",
+    "summary": "The National Instructional Media Institute (NIMI) organized the 2nd Capacity Building Programme for PM e-Vidya Channels from 14th to 16th December 2026 at NSTI (Women), Indore. The initiative aimed to train coordinators and content developers in creating high-quality digital instructional material for six dedicated skill development DTH channels. The programme focused on scripting, video production, and adherence to CIET-NCERT guidelines to promote inclusive, accessible vocational education across India.",
+    "key_points": [
+     "The programme was held at NSTI (Women), Indore, Madhya Pradesh.",
+     "It focused on six dedicated PM e-Vidya Skill Development DTH channels (Channels 22–27).",
+     "NIMI is an autonomous institution under the Directorate General of Training (DGT).",
+     "Training covered scripting, recording, editing, and hands-on video production."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where was the 2nd Capacity Building Programme of PM e-Vidya Channels organized?",
+     "options": [
+      "NIMI, Chennai",
+      "NSTI (Women), Indore",
+      "NCERT, New Delhi",
+      "DGT, Mumbai"
+     ],
+     "answer": 1,
+     "explanation": "The programme was organized from 14th to 16th December 2026 at NSTI (Women), Indore, Madhya Pradesh."
+    },
+    {
+     "question": "Which ministry oversees the National Instructional Media Institute (NIMI)?",
+     "options": [
+      "Ministry of Education",
+      "Ministry of Electronics and Information Technology",
+      "Ministry of Skill Development and Entrepreneurship",
+      "Ministry of Culture"
+     ],
+     "answer": 2,
+     "explanation": "NIMI is an autonomous institution under the Directorate General of Training (DGT), Ministry of Skill Development and Entrepreneurship."
+    }
+   ],
+   "mcq": {
+    "question": "Where was the 2nd Capacity Building Programme of PM e-Vidya Channels organized?",
+    "options": [
+     "NIMI, Chennai",
+     "NSTI (Women), Indore",
+     "NCERT, New Delhi",
+     "DGT, Mumbai"
+    ],
+    "answer": 1,
+    "explanation": "The programme was organized from 14th to 16th December 2026 at NSTI (Women), Indore, Madhya Pradesh."
+   },
+   "gk": [],
+   "importance": 5,
+   "en": {
+    "title": "NIMI Organises Capacity Building Programme for PM e-Vidya Channels",
+    "one_liner": "NIMI conducted a three-day capacity building programme in Indore to enhance digital content development for PM e-Vidya Skill Development DTH channels.",
+    "summary": "The National Instructional Media Institute (NIMI) organized the 2nd Capacity Building Programme for PM e-Vidya Channels from 14th to 16th December 2026 at NSTI (Women), Indore. The initiative aimed to train coordinators and content developers in creating high-quality digital instructional material for six dedicated skill development DTH channels. The programme focused on scripting, video production, and adherence to CIET-NCERT guidelines to promote inclusive, accessible vocational education across India.",
+    "key_points": [
+     "The programme was held at NSTI (Women), Indore, Madhya Pradesh.",
+     "It focused on six dedicated PM e-Vidya Skill Development DTH channels (Channels 22–27).",
+     "NIMI is an autonomous institution under the Directorate General of Training (DGT).",
+     "Training covered scripting, recording, editing, and hands-on video production."
+    ]
+   }
+  },
+  {
+   "id": "9051f01a8102",
+   "date": "2026-12-21",
+   "time": "2026-12-21T14:57+05:30",
+   "category": "national",
+   "region": "uttar_pradesh",
+   "state": "Uttar Pradesh",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352319",
+   "text": {
+    "title": "Prime Minister to Visit Varanasi for Development and Welfare Initiatives",
+    "one_liner": "Prime Minister Narendra Modi will inaugurate the Sadguru Netra Chikitsalaya and launch welfare schemes in Varanasi on 22 December 2026.",
+    "summary": "Prime Minister Shri Narendra Modi is scheduled to visit Varanasi on 22 December 2026. He will inaugurate the 100-bed Sadguru Netra Chikitsalaya, which provides comprehensive eye care. During the Nari Samman Karyakram, he will transfer the first instalment of ₹10,000 under the CM Kamal Yojana to support women's entrepreneurship and distribute scooties to 2,500 meritorious female students under the Rani Laxmibai Scooty Yojana. Additionally, he will transfer a bonus to over 4 lakh milk producers of Banas Dairy.",
+    "key_points": [
+     "The Sadguru Netra Chikitsalaya is a 100-bed hospital for specialized eye care.",
+     "CM Kamal Yojana provides grant assistance of up to ₹20,000 in two instalments.",
+     "Rani Laxmibai Scooty Yojana aims to support the mobility of meritorious girl students.",
+     "A bonus of ₹105 crore will be transferred to over 4 lakh Banas Dairy milk producers."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the total grant assistance provided to eligible women under the CM Kamal Yojana?",
+     "options": [
+      "₹10,000",
+      "₹15,000",
+      "₹20,000",
+      "₹25,000"
+     ],
+     "answer": 2,
+     "explanation": "Under the CM Kamal Yojana, eligible women receive government grant assistance of up to ₹20,000 in two instalments of ₹10,000 each."
+    },
+    {
+     "question": "How many beds does the newly inaugurated Sadguru Netra Chikitsalaya in Varanasi have?",
+     "options": [
+      "50",
+      "100",
+      "200",
+      "500"
+     ],
+     "answer": 1,
+     "explanation": "The Prime Minister will inaugurate the Sadguru Netra Chikitsalaya, which is a 100-bed hospital dedicated to eye care."
+    }
+   ],
+   "mcq": {
+    "question": "What is the total grant assistance provided to eligible women under the CM Kamal Yojana?",
+    "options": [
+     "₹10,000",
+     "₹15,000",
+     "₹20,000",
+     "₹25,000"
+    ],
+    "answer": 2,
+    "explanation": "Under the CM Kamal Yojana, eligible women receive government grant assistance of up to ₹20,000 in two instalments of ₹10,000 each."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "Prime Minister to Visit Varanasi for Development and Welfare Initiatives",
+    "one_liner": "Prime Minister Narendra Modi will inaugurate the Sadguru Netra Chikitsalaya and launch welfare schemes in Varanasi on 22 December 2026.",
+    "summary": "Prime Minister Shri Narendra Modi is scheduled to visit Varanasi on 22 December 2026. He will inaugurate the 100-bed Sadguru Netra Chikitsalaya, which provides comprehensive eye care. During the Nari Samman Karyakram, he will transfer the first instalment of ₹10,000 under the CM Kamal Yojana to support women's entrepreneurship and distribute scooties to 2,500 meritorious female students under the Rani Laxmibai Scooty Yojana. Additionally, he will transfer a bonus to over 4 lakh milk producers of Banas Dairy.",
+    "key_points": [
+     "The Sadguru Netra Chikitsalaya is a 100-bed hospital for specialized eye care.",
+     "CM Kamal Yojana provides grant assistance of up to ₹20,000 in two instalments.",
+     "Rani Laxmibai Scooty Yojana aims to support the mobility of meritorious girl students.",
+     "A bonus of ₹105 crore will be transferred to over 4 lakh Banas Dairy milk producers."
+    ]
+   }
+  },
+  {
+   "id": "9571d85dd092",
+   "date": "2026-12-21",
+   "time": "2026-12-21T14:57+05:30",
+   "category": "economy",
+   "region": "uttar_pradesh",
+   "state": "Uttar Pradesh",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352317",
+   "text": {
+    "title": "MeitY Startup Hub Launches GENESIS Investor Connect Series in Lucknow",
+    "one_liner": "MeitY Startup Hub debuted the GENESIS Investor Connect Series in Lucknow, connecting 50+ startups with 20+ investors to foster innovation in Tier-II/III cities.",
+    "summary": "The Ministry of Electronics and Information Technology (MeitY) organized the first GENESIS Investor Connect Series in Lucknow on 15 December 2026. This initiative aims to bridge the gap between startups in Tier-II and Tier-III cities and investors. The event featured masterclasses, panel discussions, and one-on-one meetings. Officials highlighted the ADAMYA initiative, which provides up to ₹7.5 crore in funding for deep-tech startups to solve nationally significant challenges through collaborative efforts between government, academia, and industry.",
+    "key_points": [
+     "The event was powered by the Associated Chambers of Commerce and Industry of India (ASSOCHAM).",
+     "ADAMYA initiative offers funding support of up to ₹7.5 crore for deep-tech startups.",
+     "The series focuses on unlocking capital and growth opportunities for startups beyond metropolitan cities.",
+     "The Lucknow edition facilitated structured one-on-one meetings between 50+ startups and 20+ investors."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the maximum funding support available for startups under the ADAMYA initiative?",
+     "options": [
+      "₹1 crore",
+      "₹5 crore",
+      "₹7.5 crore",
+      "₹10 crore"
+     ],
+     "answer": 2,
+     "explanation": "Under the ADAMYA initiative, startups working on nationally significant challenges will receive funding support of up to ₹7.5 crore."
+    },
+    {
+     "question": "Which organization powered the GENESIS Investor Connect Series in Lucknow?",
+     "options": [
+      "NITI Aayog",
+      "ASSOCHAM",
+      "FICCI",
+      "CII"
+     ],
+     "answer": 1,
+     "explanation": "The GENESIS Investor Connect Series was powered by the Associated Chambers of Commerce and Industry of India (ASSOCHAM)."
+    }
+   ],
+   "mcq": {
+    "question": "What is the maximum funding support available for startups under the ADAMYA initiative?",
+    "options": [
+     "₹1 crore",
+     "₹5 crore",
+     "₹7.5 crore",
+     "₹10 crore"
+    ],
+    "answer": 2,
+    "explanation": "Under the ADAMYA initiative, startups working on nationally significant challenges will receive funding support of up to ₹7.5 crore."
+   },
+   "gk": [
+    "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "Ministry of Electronics and Information Technology was established in 2016"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "MeitY Startup Hub Launches GENESIS Investor Connect Series in Lucknow",
+    "one_liner": "MeitY Startup Hub debuted the GENESIS Investor Connect Series in Lucknow, connecting 50+ startups with 20+ investors to foster innovation in Tier-II/III cities.",
+    "summary": "The Ministry of Electronics and Information Technology (MeitY) organized the first GENESIS Investor Connect Series in Lucknow on 15 December 2026. This initiative aims to bridge the gap between startups in Tier-II and Tier-III cities and investors. The event featured masterclasses, panel discussions, and one-on-one meetings. Officials highlighted the ADAMYA initiative, which provides up to ₹7.5 crore in funding for deep-tech startups to solve nationally significant challenges through collaborative efforts between government, academia, and industry.",
+    "key_points": [
+     "The event was powered by the Associated Chambers of Commerce and Industry of India (ASSOCHAM).",
+     "ADAMYA initiative offers funding support of up to ₹7.5 crore for deep-tech startups.",
+     "The series focuses on unlocking capital and growth opportunities for startups beyond metropolitan cities.",
+     "The Lucknow edition facilitated structured one-on-one meetings between 50+ startups and 20+ investors."
+    ]
+   }
+  },
+  {
+   "id": "5e0c969f1643",
+   "date": "2026-12-21",
+   "time": "2026-12-21T14:57+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352321",
+   "text": {
+    "title": "MSDE Seeks Industry Participation in ₹60,000 Crore PM-SETU Scheme",
+    "one_liner": "The MSDE is engaging industry leaders to upgrade 1,000 Government ITIs through the ₹60,000 crore PM-SETU scheme to enhance workforce employability.",
+    "summary": "The Ministry of Skill Development and Entrepreneurship (MSDE) held a CHRO roundtable to promote the Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU) scheme. With an outlay of ₹60,000 crore, the initiative aims to modernize 1,000 Government ITIs using an industry-led hub-and-spoke model. The scheme focuses on aligning curricula with industry needs, improving infrastructure, and fostering partnerships to create a job-ready workforce, supporting the vision of Viksit Bharat.",
+    "key_points": [
+     "Scheme name: Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU).",
+     "Total financial outlay: ₹60,000 crore.",
+     "Objective: Upgradation of 1,000 Government ITIs.",
+     "Implementation model: Industry-led hub-and-spoke model."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the total financial outlay for the PM-SETU scheme?",
+     "options": [
+      "₹40,000 crore",
+      "₹50,000 crore",
+      "₹60,000 crore",
+      "₹70,000 crore"
+     ],
+     "answer": 2,
+     "explanation": "The PM-SETU scheme has a total outlay of ₹60,000 crore as stated in the release."
+    },
+    {
+     "question": "How many Government ITIs are planned to be upgraded under the PM-SETU scheme?",
+     "options": [
+      "500",
+      "1,000",
+      "1,500",
+      "2,000"
+     ],
+     "answer": 1,
+     "explanation": "The scheme envisages the upgradation of 1,000 Government Industrial Training Institutes (ITIs)."
+    }
+   ],
+   "mcq": {
+    "question": "What is the total financial outlay for the PM-SETU scheme?",
+    "options": [
+     "₹40,000 crore",
+     "₹50,000 crore",
+     "₹60,000 crore",
+     "₹70,000 crore"
+    ],
+    "answer": 2,
+    "explanation": "The PM-SETU scheme has a total outlay of ₹60,000 crore as stated in the release."
+   },
+   "gk": [],
+   "importance": 9,
+   "en": {
+    "title": "MSDE Seeks Industry Participation in ₹60,000 Crore PM-SETU Scheme",
+    "one_liner": "The MSDE is engaging industry leaders to upgrade 1,000 Government ITIs through the ₹60,000 crore PM-SETU scheme to enhance workforce employability.",
+    "summary": "The Ministry of Skill Development and Entrepreneurship (MSDE) held a CHRO roundtable to promote the Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU) scheme. With an outlay of ₹60,000 crore, the initiative aims to modernize 1,000 Government ITIs using an industry-led hub-and-spoke model. The scheme focuses on aligning curricula with industry needs, improving infrastructure, and fostering partnerships to create a job-ready workforce, supporting the vision of Viksit Bharat.",
+    "key_points": [
+     "Scheme name: Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU).",
+     "Total financial outlay: ₹60,000 crore.",
+     "Objective: Upgradation of 1,000 Government ITIs.",
+     "Implementation model: Industry-led hub-and-spoke model."
+    ]
+   }
+  },
+  {
+   "id": "4724b44697dd",
+   "date": "2026-12-21",
+   "time": "2026-12-21T14:57+05:30",
+   "category": "international",
+   "region": "goa",
+   "state": "Goa",
+   "tags": [
+    "UPSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Mumbai",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352304",
+   "text": {
+    "title": "CSIR-NIO Conducts Marine Science Training for Sri Lankan Officials",
+    "one_liner": "CSIR-NIO, Goa, hosted a 10-day training program for 10 scientific officials from Sri Lanka's NARA to enhance marine research capabilities.",
+    "summary": "The CSIR-National Institute of Oceanography (CSIR-NIO) in Goa organized a 10-day training program for 10 scientists from Sri Lanka's National Aquatic Resources Research and Development Agency (NARA). Funded by the Ministry of External Affairs, the program focused on marine biotechnology, coastal ecosystem management, and oceanographic research. This initiative is part of a broader commitment to train 700 Sri Lankan professionals, aimed at fostering scientific collaboration and sustainable ocean governance in the Indian Ocean region.",
+    "key_points": [
+     "Training duration: 10 days (7th-16th December 2026).",
+     "Participating agency: NARA, Sri Lanka.",
+     "Host institution: CSIR-NIO, Goa.",
+     "Funding source: Ministry of External Affairs, Government of India."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which Indian institution hosted the training program for NARA officials?",
+     "options": [
+      "Indian National Centre for Ocean Information Services",
+      "CSIR-National Institute of Oceanography",
+      "National Institute of Ocean Technology",
+      "Indian Institute of Science"
+     ],
+     "answer": 1,
+     "explanation": "The CSIR-National Institute of Oceanography (CSIR-NIO), Goa, organized the training program."
+    },
+    {
+     "question": "The training program for Sri Lankan officials was funded by which ministry?",
+     "options": [
+      "Ministry of Science and Technology",
+      "Ministry of Earth Sciences",
+      "Ministry of External Affairs",
+      "Ministry of Fisheries"
+     ],
+     "answer": 2,
+     "explanation": "The program was funded by the Ministry of External Affairs, Government of India."
+    }
+   ],
+   "mcq": {
+    "question": "Which Indian institution hosted the training program for NARA officials?",
+    "options": [
+     "Indian National Centre for Ocean Information Services",
+     "CSIR-National Institute of Oceanography",
+     "National Institute of Ocean Technology",
+     "Indian Institute of Science"
+    ],
+    "answer": 1,
+    "explanation": "The CSIR-National Institute of Oceanography (CSIR-NIO), Goa, organized the training program."
+   },
+   "gk": [
+    "Headquarters of National Archives and Records Administration: Washington, D.C.",
+    "National Archives and Records Administration was established in 1934",
+    "Capital of Goa: Panaji"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "CSIR-NIO Conducts Marine Science Training for Sri Lankan Officials",
+    "one_liner": "CSIR-NIO, Goa, hosted a 10-day training program for 10 scientific officials from Sri Lanka's NARA to enhance marine research capabilities.",
+    "summary": "The CSIR-National Institute of Oceanography (CSIR-NIO) in Goa organized a 10-day training program for 10 scientists from Sri Lanka's National Aquatic Resources Research and Development Agency (NARA). Funded by the Ministry of External Affairs, the program focused on marine biotechnology, coastal ecosystem management, and oceanographic research. This initiative is part of a broader commitment to train 700 Sri Lankan professionals, aimed at fostering scientific collaboration and sustainable ocean governance in the Indian Ocean region.",
+    "key_points": [
+     "Training duration: 10 days (7th-16th December 2026).",
+     "Participating agency: NARA, Sri Lanka.",
+     "Host institution: CSIR-NIO, Goa.",
+     "Funding source: Ministry of External Affairs, Government of India."
+    ]
+   }
+  },
+  {
    "id": "141550c0aaee",
    "date": "2026-12-21",
    "time": "2026-12-21T11:00+05:30",

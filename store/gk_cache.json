@@ -5039,5 +5039,46 @@
 "organisation:True:bajaj finance limited": {
 "at": "2026-12-21",
 "facts": []
+},
+"organisation:True:government e-marketplace": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:False:gates foundation": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:True:indian statistical institute": {
+"at": "2026-12-21",
+"facts": [
+{
+"en": "Headquarters of Indian Statistical Institute: Baranagar",
+"bn": "ভারতীয় রাশিবিজ্ঞান সংস্থা-এর সদর দপ্তর: বরাহনগর",
+"hi": "भारतीय सांख्यिकी संस्थान का मुख्यालय: बरानगर"
+},
+{
+"en": "Indian Statistical Institute was established in 1931",
+"bn": "ভারতীয় রাশিবিজ্ঞান সংস্থা প্রতিষ্ঠিত হয় 1931 সালে",
+"hi": "भारतीय सांख्यिकी संस्थान की स्थापना: 1931",
+"mr": "भारतीय सांख्यिकी संस्था ची स्थापना: 1931"
+}
+]
+},
+"organisation:True:national instructional media institute": {
+"at": "2026-12-21",
+"facts": []
+},
+"organisation:False:national aquatic resources research and development agency": {
+"at": "2026-12-21",
+"facts": [
+{
+"en": "Headquarters of National Archives and Records Administration: Washington, D.C.",
+"mr": "नॅशनल आर्काइव्ह्ज अँड रेकॉर्ड्स अॅडमिनिस्ट्रेशन चे मुख्यालय: वॉशिंग्टन"
+},
+{
+"en": "National Archives and Records Administration was established in 1934",
+"mr": "नॅशनल आर्काइव्ह्ज अँड रेकॉर्ड्स अॅडमिनिस्ट्रेशन ची स्थापना: 1934"
+}
+]
 }
 }
