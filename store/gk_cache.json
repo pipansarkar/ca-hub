@@ -5326,5 +5326,43 @@
 "organisation:True:bls international services ltd": {
 "at": "2026-12-22",
 "facts": []
+},
+"organisation:True:export credit guarantee corporation of india": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:indian institute of millets research": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:international advanced research centre for powder metallurgy and new materials": {
+"at": "2026-12-22",
+"facts": []
+},
+"state:True:uttar_pradesh": {
+"at": "2026-12-22",
+"facts": [
+{
+"en": "Capital of Uttar Pradesh: Lucknow",
+"bn": "উত্তরপ্রদেশ-এর রাজধানী: লক্ষ্ণৌ",
+"hi": "उत्तर प्रदेश की राजधानी: लखनऊ",
+"mr": "उत्तर प्रदेश ची राजधानी: लखनौ"
+}
+]
+},
+"organisation:False:drents museum": {
+"at": "2026-12-22",
+"facts": [
+{
+"en": "Headquarters of Drents Museum: Assen"
+},
+{
+"en": "Drents Museum was established in 1854"
+}
+]
+},
+"country:False:netherlands": {
+"at": "2026-12-22",
+"facts": []
 }
 }

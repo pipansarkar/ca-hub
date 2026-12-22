@@ -2,6 +2,386 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "a5037a49804e",
+   "date": "2026-12-22",
+   "time": "2026-12-22T22:27+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353275",
+   "text": {
+    "title": "RELIEF Intervention Supports 1,383 Exporters with Insurance Cover",
+    "one_liner": "The RELIEF intervention under the Export Promotion Mission has supported 1,383 exporters with enhanced export credit insurance cover.",
+    "summary": "The Resilience and Logistics Intervention for Export Facilitation (RELIEF), launched under the Export Promotion Mission on 19.03.2026, assists exporters affected by logistics disruptions in West Asia. Component II provides compensation for war and political risks by reimbursing ECGC amounts. A total of 1,383 exporters across various states have availed this insurance, covering shipments valued at ₹318.81 crore, which includes 762 MSME exporters.",
+    "key_points": [
+     "RELIEF was launched on 19.03.2026 under the Export Promotion Mission.",
+     "Component II provides coverage for war-related and political risks through ECGC.",
+     "A total of 1,383 exporters have availed insurance covering shipments valued at ₹318.81 crore.",
+     "The scheme has supported 762 Micro, Small and Medium Enterprise exporters."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "When was the RELIEF intervention launched under the Export Promotion Mission?",
+     "options": [
+      "19.03.2026",
+      "19.03.2025",
+      "22.12.2026",
+      "01.01.2026"
+     ],
+     "answer": 0,
+     "explanation": "The RELIEF intervention was launched under the Export Promotion Mission on 19.03.2026."
+    },
+    {
+     "question": "What is the total value of shipments covered under Component II of RELIEF?",
+     "options": [
+      "₹543.40 crore",
+      "₹318.81 crore",
+      "₹500.81 crore",
+      "₹488.53 crore"
+     ],
+     "answer": 1,
+     "explanation": "The value of shipments covered under Component II of RELIEF is ₹318.81 crore."
+    }
+   ],
+   "mcq": {
+    "question": "When was the RELIEF intervention launched under the Export Promotion Mission?",
+    "options": [
+     "19.03.2026",
+     "19.03.2025",
+     "22.12.2026",
+     "01.01.2026"
+    ],
+    "answer": 0,
+    "explanation": "The RELIEF intervention was launched under the Export Promotion Mission on 19.03.2026."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "RELIEF Intervention Supports 1,383 Exporters with Insurance Cover",
+    "one_liner": "The RELIEF intervention under the Export Promotion Mission has supported 1,383 exporters with enhanced export credit insurance cover.",
+    "summary": "The Resilience and Logistics Intervention for Export Facilitation (RELIEF), launched under the Export Promotion Mission on 19.03.2026, assists exporters affected by logistics disruptions in West Asia. Component II provides compensation for war and political risks by reimbursing ECGC amounts. A total of 1,383 exporters across various states have availed this insurance, covering shipments valued at ₹318.81 crore, which includes 762 MSME exporters.",
+    "key_points": [
+     "RELIEF was launched on 19.03.2026 under the Export Promotion Mission.",
+     "Component II provides coverage for war-related and political risks through ECGC.",
+     "A total of 1,383 exporters have availed insurance covering shipments valued at ₹318.81 crore.",
+     "The scheme has supported 762 Micro, Small and Medium Enterprise exporters."
+    ]
+   }
+  },
+  {
+   "id": "868b6e851edf",
+   "date": "2026-12-22",
+   "time": "2026-12-22T22:27+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "State PSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353272",
+   "text": {
+    "title": "India's Millet Exports Rise to US$ 61.57 Million in 2025-26",
+    "one_liner": "India's millet exports reached US$ 61.57 million in 2025-26, supplying over 100 countries globally.",
+    "summary": "India's millet exports increased to US$ 61.57 million (Rs. 543.40 crore) in 2025-26, up from US$ 58.94 million in 2023-24, with total exported quantity reaching 138.69 thousand MT. Millets were exported to over 100 countries, with the UAE, Saudi Arabia, Nepal, the USA, and Morocco accounting for 53.4% of the total export value. Financial and promotional support is provided by APEDA under the Bharat Krishi Niryat Yojana.",
+    "key_points": [
+     "India's millet exports increased to US$ 61.57 million in 2025-26.",
+     "Total exported quantity of millets in 2025-26 was 138.69 thousand MT.",
+     "The UAE, Saudi Arabia, Nepal, USA, and Morocco are the major export destinations.",
+     "IIMR Hyderabad is the Global Centre of Excellence for millets."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What was the total value of India's millet exports in 2025-26?",
+     "options": [
+      "US$ 58.94 Million",
+      "US$ 59.23 Million",
+      "US$ 61.57 Million",
+      "US$ 75.20 Million"
+     ],
+     "answer": 2,
+     "explanation": "India's millet exports increased to US$ 61.57 Million in 2025-26."
+    },
+    {
+     "question": "Which country was the top destination for India's millet exports by value share in 2025-26?",
+     "options": [
+      "Saudi Arabia",
+      "USA",
+      "Nepal",
+      "UAE"
+     ],
+     "answer": 3,
+     "explanation": "The UAE accounted for the highest share at 22.40% of the total millet export value in 2025-26."
+    }
+   ],
+   "mcq": {
+    "question": "What was the total value of India's millet exports in 2025-26?",
+    "options": [
+     "US$ 58.94 Million",
+     "US$ 59.23 Million",
+     "US$ 61.57 Million",
+     "US$ 75.20 Million"
+    ],
+    "answer": 2,
+    "explanation": "India's millet exports increased to US$ 61.57 Million in 2025-26."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "India's Millet Exports Rise to US$ 61.57 Million in 2025-26",
+    "one_liner": "India's millet exports reached US$ 61.57 million in 2025-26, supplying over 100 countries globally.",
+    "summary": "India's millet exports increased to US$ 61.57 million (Rs. 543.40 crore) in 2025-26, up from US$ 58.94 million in 2023-24, with total exported quantity reaching 138.69 thousand MT. Millets were exported to over 100 countries, with the UAE, Saudi Arabia, Nepal, the USA, and Morocco accounting for 53.4% of the total export value. Financial and promotional support is provided by APEDA under the Bharat Krishi Niryat Yojana.",
+    "key_points": [
+     "India's millet exports increased to US$ 61.57 million in 2025-26.",
+     "Total exported quantity of millets in 2025-26 was 138.69 thousand MT.",
+     "The UAE, Saudi Arabia, Nepal, USA, and Morocco are the major export destinations.",
+     "IIMR Hyderabad is the Global Centre of Excellence for millets."
+    ]
+   }
+  },
+  {
+   "id": "1b6d8523ae03",
+   "date": "2026-12-22",
+   "time": "2026-12-22T22:27+05:30",
+   "category": "science",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353309",
+   "text": {
+    "title": "ARCI Develops Breakthrough Spark Plasma Sintering for Lithium-Ion Batteries",
+    "one_liner": "Researchers at ARCI Hyderabad used Spark Plasma Sintering to enhance the energy density of Lithium-Ion battery cathodes.",
+    "summary": "Researchers at the International Advanced Research Centre for Powder Metallurgy and New Materials (ARCI), Hyderabad, have demonstrated Spark Plasma Sintering (SPS) to fabricate lithium iron phosphate (LFP) cathode materials. The new technique reduced processing time from 17 hours to 1 hour and improved tap density to 1.60 g/cm³, significantly cutting energy consumption and boosting battery storage efficiency for electric vehicles.",
+    "key_points": [
+     "Research conducted at ARCI, Hyderabad, an institute under the Department of Science and Technology.",
+     "Technique used is Spark Plasma Sintering (SPS) applied to LFP cathode materials.",
+     "SPS reduced processing time by 92.8% and energy consumption by 36.4%.",
+     "Achieved a high tap density of 1.60 g/cm³ compared to 0.83 g/cm³ for conventional methods."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which institute developed the advanced Spark Plasma Sintering approach for LFP cathodes?",
+     "options": [
+      "ISRO, Bengaluru",
+      "ARCI, Hyderabad",
+      "IIT, Madras",
+      "DRDO, New Delhi"
+     ],
+     "answer": 1,
+     "explanation": "Researchers at ARCI, Hyderabad demonstrated the Spark Plasma Sintering approach for LFP cathode materials."
+    },
+    {
+     "question": "What was the tap density of the carbon-coated LFP produced using the Spark Plasma Sintering process?",
+     "options": [
+      "0.83 g/cm³",
+      "1.20 g/cm³",
+      "1.60 g/cm³",
+      "2.00 g/cm³"
+     ],
+     "answer": 2,
+     "explanation": "The SPS process produced carbon-coated LFP with a tap density of 1.60 g/cm³."
+    }
+   ],
+   "mcq": {
+    "question": "Which institute developed the advanced Spark Plasma Sintering approach for LFP cathodes?",
+    "options": [
+     "ISRO, Bengaluru",
+     "ARCI, Hyderabad",
+     "IIT, Madras",
+     "DRDO, New Delhi"
+    ],
+    "answer": 1,
+    "explanation": "Researchers at ARCI, Hyderabad demonstrated the Spark Plasma Sintering approach for LFP cathode materials."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "ARCI Develops Breakthrough Spark Plasma Sintering for Lithium-Ion Batteries",
+    "one_liner": "Researchers at ARCI Hyderabad used Spark Plasma Sintering to enhance the energy density of Lithium-Ion battery cathodes.",
+    "summary": "Researchers at the International Advanced Research Centre for Powder Metallurgy and New Materials (ARCI), Hyderabad, have demonstrated Spark Plasma Sintering (SPS) to fabricate lithium iron phosphate (LFP) cathode materials. The new technique reduced processing time from 17 hours to 1 hour and improved tap density to 1.60 g/cm³, significantly cutting energy consumption and boosting battery storage efficiency for electric vehicles.",
+    "key_points": [
+     "Research conducted at ARCI, Hyderabad, an institute under the Department of Science and Technology.",
+     "Technique used is Spark Plasma Sintering (SPS) applied to LFP cathode materials.",
+     "SPS reduced processing time by 92.8% and energy consumption by 36.4%.",
+     "Achieved a high tap density of 1.60 g/cm³ compared to 0.83 g/cm³ for conventional methods."
+    ]
+   }
+  },
+  {
+   "id": "7c3431fa7be6",
+   "date": "2026-12-22",
+   "time": "2026-12-22T22:27+05:30",
+   "category": "schemes",
+   "region": "uttar_pradesh",
+   "state": "Uttar Pradesh",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353371",
+   "text": {
+    "title": "Uttar Pradesh: PM Modi Launches CM Kamal Yojana in Varanasi",
+    "one_liner": "Prime Minister Narendra Modi launched the CM Kamal Yojana in Varanasi, benefiting nearly three crore women in Uttar Pradesh.",
+    "summary": "Prime Minister Narendra Modi participated in the Nari Samman Karyakram in Varanasi, where he launched the Uttar Pradesh government's CM Kamal Yojana and released the first installment of ₹10,000, out of a total ₹20,000 benefit per beneficiary for nearly 3 crore women. He also distributed scooties under the Rani Lakshmibai Scooty Yojana, highlighted achievements under the Lakhpati Didi scheme, and noted upcoming women's reservation in legislatures.",
+    "key_points": [
+     "Event held during the Nari Samman Karyakram in Varanasi, Uttar Pradesh.",
+     "Launched the CM Kamal Yojana aiming to benefit nearly 3 crore women with ₹20,000 each.",
+     "First installment of ₹10,000 was released during the event.",
+     "Over 34 lakh women have become Lakhpati Didis in Uttar Pradesh."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the total financial benefit allocated per beneficiary under the newly launched CM Kamal Yojana?",
+     "options": [
+      "₹10,000",
+      "₹20,000",
+      "₹34,000",
+      "₹50,000"
+     ],
+     "answer": 1,
+     "explanation": "Each beneficiary under the CM Kamal Yojana is set to receive ₹20,000, with the first installment of ₹10,000 released."
+    },
+    {
+     "question": "Which scheme provided scooties to meritorious girl students during the event in Varanasi?",
+     "options": [
+      "CM Kamal Yojana",
+      "Lakhpati Didi Scheme",
+      "Rani Lakshmibai Scooty Yojana",
+      "Ujjwala Yojana"
+     ],
+     "answer": 2,
+     "explanation": "Scooties were distributed to meritorious girl students under the Rani Lakshmibai Scooty Yojana."
+    }
+   ],
+   "mcq": {
+    "question": "What is the total financial benefit allocated per beneficiary under the newly launched CM Kamal Yojana?",
+    "options": [
+     "₹10,000",
+     "₹20,000",
+     "₹34,000",
+     "₹50,000"
+    ],
+    "answer": 1,
+    "explanation": "Each beneficiary under the CM Kamal Yojana is set to receive ₹20,000, with the first installment of ₹10,000 released."
+   },
+   "gk": [
+    "Capital of Uttar Pradesh: Lucknow"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "Uttar Pradesh: PM Modi Launches CM Kamal Yojana in Varanasi",
+    "one_liner": "Prime Minister Narendra Modi launched the CM Kamal Yojana in Varanasi, benefiting nearly three crore women in Uttar Pradesh.",
+    "summary": "Prime Minister Narendra Modi participated in the Nari Samman Karyakram in Varanasi, where he launched the Uttar Pradesh government's CM Kamal Yojana and released the first installment of ₹10,000, out of a total ₹20,000 benefit per beneficiary for nearly 3 crore women. He also distributed scooties under the Rani Lakshmibai Scooty Yojana, highlighted achievements under the Lakhpati Didi scheme, and noted upcoming women's reservation in legislatures.",
+    "key_points": [
+     "Event held during the Nari Samman Karyakram in Varanasi, Uttar Pradesh.",
+     "Launched the CM Kamal Yojana aiming to benefit nearly 3 crore women with ₹20,000 each.",
+     "First installment of ₹10,000 was released during the event.",
+     "Over 34 lakh women have become Lakhpati Didis in Uttar Pradesh."
+    ]
+   }
+  },
+  {
+   "id": "edf8f2d3659b",
+   "date": "2026-12-22",
+   "time": "2026-12-22T22:27+05:30",
+   "category": "culture",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353414",
+   "text": {
+    "title": "Van Gogh and Dutch Masters Exhibition Inaugurated at NGMA New Delhi",
+    "one_liner": "Culture Ministry Secretary Vivek Aggarwal inaugurated the Van Gogh and Dutch Masters exhibition at NGMA, New Delhi.",
+    "summary": "Shri Vivek Aggarwal, Secretary of the Ministry of Culture, inaugurated the ‘Van Gogh and Dutch Masters: Visions of Clouds and Trees’ exhibition at the National Gallery of Modern Art (NGMA) in New Delhi. The exhibition showcases over 60 masterpieces from the Drents Museum in Assen, Netherlands. Running from 23 December 2026 to 4 April 2027, the event forms a key component of The India Biennale '26, further deepening cultural ties between India and the Netherlands.",
+    "key_points": [
+     "Inaugurated by Shri Vivek Aggarwal, Secretary, Ministry of Culture, at NGMA, New Delhi.",
+     "Features over 60 masterpieces from the Drents Museum, Assen, the Netherlands.",
+     "Exhibition dates are from 23 December 2026 to 4 April 2027.",
+     "Includes works by legendary artists such as Vincent van Gogh, Piet Mondrian, and Max Liebermann."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where is the ‘Van Gogh and Dutch Masters: Visions of Clouds and Trees’ exhibition being held?",
+     "options": [
+      "National Gallery of Modern Art, New Delhi",
+      "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya, Mumbai",
+      "Indian Museum, Kolkata",
+      "Salar Jung Museum, Hyderabad"
+     ],
+     "answer": 0,
+     "explanation": "The exhibition is hosted at the National Gallery of Modern Art (NGMA) in New Delhi."
+    },
+    {
+     "question": "The masterpieces showcased in the exhibition belong to which museum in the Netherlands?",
+     "options": [
+      "Van Gogh Museum",
+      "Rijksmuseum",
+      "Drents Museum",
+      "Stedelijk Museum"
+     ],
+     "answer": 2,
+     "explanation": "The paintings come from the prestigious collection of the Drents Museum, Assen, the Netherlands."
+    }
+   ],
+   "mcq": {
+    "question": "Where is the ‘Van Gogh and Dutch Masters: Visions of Clouds and Trees’ exhibition being held?",
+    "options": [
+     "National Gallery of Modern Art, New Delhi",
+     "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya, Mumbai",
+     "Indian Museum, Kolkata",
+     "Salar Jung Museum, Hyderabad"
+    ],
+    "answer": 0,
+    "explanation": "The exhibition is hosted at the National Gallery of Modern Art (NGMA) in New Delhi."
+   },
+   "gk": [
+    "Headquarters of Drents Museum: Assen",
+    "Drents Museum was established in 1854"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Van Gogh and Dutch Masters Exhibition Inaugurated at NGMA New Delhi",
+    "one_liner": "Culture Ministry Secretary Vivek Aggarwal inaugurated the Van Gogh and Dutch Masters exhibition at NGMA, New Delhi.",
+    "summary": "Shri Vivek Aggarwal, Secretary of the Ministry of Culture, inaugurated the ‘Van Gogh and Dutch Masters: Visions of Clouds and Trees’ exhibition at the National Gallery of Modern Art (NGMA) in New Delhi. The exhibition showcases over 60 masterpieces from the Drents Museum in Assen, Netherlands. Running from 23 December 2026 to 4 April 2027, the event forms a key component of The India Biennale '26, further deepening cultural ties between India and the Netherlands.",
+    "key_points": [
+     "Inaugurated by Shri Vivek Aggarwal, Secretary, Ministry of Culture, at NGMA, New Delhi.",
+     "Features over 60 masterpieces from the Drents Museum, Assen, the Netherlands.",
+     "Exhibition dates are from 23 December 2026 to 4 April 2027.",
+     "Includes works by legendary artists such as Vincent van Gogh, Piet Mondrian, and Max Liebermann."
+    ]
+   }
+  },
+  {
    "id": "d29582476da3",
    "date": "2026-12-22",
    "time": "2026-12-22T18:31+05:30",
