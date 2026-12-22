@@ -5188,5 +5188,67 @@
 "organisation:True:bric-national centre for cell science": {
 "at": "2026-12-21",
 "facts": []
+},
+"organisation:True:directorate general of health services": {
+"at": "2026-12-22",
+"facts": [
+{
+"en": "Headquarters of Directorate General of Health Services: New Delhi"
+}
+]
+},
+"organisation:False:un tourism": {
+"at": "2026-12-22",
+"facts": [
+{
+"en": "Headquarters of United Nations World Tourism Organization: Madrid",
+"bn": "বিশ্ব পর্যটন সংস্থা-এর সদর দপ্তর: মাদ্রিদ",
+"hi": "विश्व पर्यटन संगठन का मुख्यालय: मद्रिद"
+},
+{
+"en": "United Nations World Tourism Organization was established in 1975",
+"bn": "বিশ্ব পর্যটন সংস্থা প্রতিষ্ঠিত হয় 1975 সালে",
+"hi": "विश्व पर्यटन संगठन की स्थापना: 1975"
+}
+]
+},
+"organisation:True:department for promotion of industry and internal trade": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:False:clay mathematics institute": {
+"at": "2026-12-22",
+"facts": [
+{
+"en": "Headquarters of Clay Mathematics Institute: Providence"
+},
+{
+"en": "Clay Mathematics Institute was established in 1998"
+}
+]
+},
+"organisation:False:openai": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:jawaharlal nehru port authority": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:central silk board": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:handloom export promotion council": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:department of youth affairs": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:all india institutes of medical sciences": {
+"at": "2026-12-22",
+"facts": []
 }
 }
