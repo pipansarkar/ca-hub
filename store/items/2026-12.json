@@ -1,5 +1,369 @@
 [
  {
+  "id": "8cd66de3c48f",
+  "date": "2026-12-23",
+  "time": "2026-12-23T02:22+05:30",
+  "region": "national",
+  "category": "appointments",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "MEA",
+  "source_url": "https://www.mea.gov.in/press-releases?dtl/42100/Shri_Amit_Kumar_appointed_as_the_next_AmbassadorPermanent_Representative_of_India_to_the_United_Nations_and_other_International_Organizations_in_Geneva",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Shri Amit Kumar Appointed as India's Representative to Geneva UN",
+    "one_liner": "Shri Amit Kumar has been appointed as the next Ambassador and Permanent Representative of India to the United Nations in Geneva.",
+    "summary": "Shri Amit Kumar, an Indian Foreign Service officer of the 1995 batch and currently serving as Chief Coordinator for Summits in the Ministry of External Affairs, has been appointed as the next Ambassador and Permanent Representative of India to the United Nations and other International Organizations in Geneva.",
+    "points": [
+     "Appointee: Shri Amit Kumar (IFS: 1995)",
+     "New Role: Ambassador/Permanent Representative of India to the UN and other International Organizations in Geneva",
+     "Previous Role: Chief Coordinator (Summits) in the Ministry of External Affairs",
+     "Date of Announcement: 22 December, 2026"
+    ],
+    "static_gk": "The United Nations Office at Geneva is one of the main offices of the United Nations, located at the Palais des Nations in Switzerland.",
+    "mcqs": [
+     {
+      "question": "Who was appointed as India's Permanent Representative to the United Nations and other International Organizations in Geneva on 22 December 2026?",
+      "options": [
+       "Shri Arindam Bagchi",
+       "Shri Amit Kumar",
+       "Shri S. Jaishankar",
+       "Shri Vinay Kwatra"
+      ],
+      "explanation": "Shri Amit Kumar (IFS:1995) was appointed as the Ambassador/Permanent Representative of India to the UN in Geneva."
+     },
+     {
+      "question": "Prior to his appointment in Geneva, what role was Shri Amit Kumar holding in the Ministry of External Affairs?",
+      "options": [
+       "Foreign Secretary",
+       "Joint Secretary",
+       "Chief Coordinator (Summits)",
+       "Ambassador to Sri Lanka"
+      ],
+      "explanation": "Shri Amit Kumar was serving as Chief Coordinator (Summits) in the Ministry of External Affairs."
+     }
+    ]
+   },
+   "bn": {
+    "title": "শ্রী অমিত কুমার জেনেভায় জাতিসংঘের ভারতের প্রতিনিধি হিসেবে নিযুক্ত হলেন",
+    "one_liner": "শ্রী অমিত কুমার জেনেভায় জাতিসংঘের পরবর্তী রাষ্ট্রদূত এবং স্থায়ী প্রতিনিধি হিসেবে নিযুক্ত হয়েছেন।",
+    "summary": "শ্রী অমিত কুমার, ১৯৯৫ ব্যাচের ভারতীয় বিদেশ পরিষেবার (IFS) অফিসার এবং বর্তমানে বিদেশ মন্ত্রকের সামিটগুলির প্রধান সমন্বয়কারী হিসেবে কর্মরত, তাঁকে জেনেভায় জাতিসংঘ এবং অন্যান্য আন্তর্জাতিক সংস্থায় ভারতের পরবর্তী রাষ্ট্রদূত এবং স্থায়ী প্রতিনিধি হিসেবে নিযুক্ত করা হয়েছে।",
+    "points": [
+     "নিযুক্ত ব্যক্তি: শ্রী অমিত কুমার (IFS: ১৯৯৫)",
+     "নতুন দায়িত্ব: জেনেভায় জাতিসংঘ ও অন্যান্য আন্তর্জাতিক সংস্থায় ভারতের রাষ্ট্রদূত/স্থায়ী প্রতিনিধি",
+     "পূর্ববর্তী দায়িত্ব: বিদেশ মন্ত্রকের প্রধান সমন্বয়কারী (সামিট)",
+     "ঘোষণার তারিখ: ২২ ডিসেম্বর, ২০২৬"
+    ],
+    "static_gk": "জেনেভায় জাতিসংঘের কার্যালয়টি জাতিসংঘের প্রধান কার্যালয়গুলির মধ্যে একটি, যা সুইজারল্যান্ডের প্যালেস অফ নেশনস-এ অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "২২ ডিসেম্বর ২০২৬-এ জেনেভায় জাতিসংঘ এবং অন্যান্য আন্তর্জাতিক সংস্থায় ভারতের স্থায়ী প্রতিনিধি হিসেবে কে নিযুক্ত হয়েছেন?",
+      "options": [
+       "শ্রী অরিিন্দম বাগচী",
+       "শ্রী অমিত কুমার",
+       "শ্রী এস জয়শঙ্কর",
+       "শ্রী বিনয় কোয়াত্রা"
+      ],
+      "explanation": "শ্রী অমিত কুমারকে (IFS: ১৯৯৫) জেনেভায় জাতিসংঘের ভারতের রাষ্ট্রদূত/স্থায়ী প্রতিনিধি হিসেবে নিযুক্ত করা হয়েছে।"
+     },
+     {
+      "question": "জেনেভায় নিয়োগের আগে, শ্রী অমিত কুমার বিদেশ মন্ত্রকে কোন পদে দায়িত্ব পালন করছিলেন?",
+      "options": [
+       "বিদেশ সচিব",
+       "যুগ্ম সচিব",
+       "প্রধান সমন্বয়কারী (সামিট)",
+       "শ্রীলঙ্কায় রাষ্ট্রদূত"
+      ],
+      "explanation": "শ্রী অমিত কুমার বিদেশ মন্ত্রকে প্রধান সমন্বয়কারী (সামিট) হিসেবে দায়িত্ব পালন করছিলেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "श्री अमित कुमार जिनेवा संयुक्त राष्ट्र में भारत के प्रतिनिधि नियुक्त",
+    "one_liner": "श्री अमित कुमार को जिनेवा में संयुक्त राष्ट्र में भारत का अगला राजदूत और स्थायी प्रतिनिधि नियुक्त किया गया है।",
+    "summary": "श्री अमित कुमार, 1995 बैच के भारतीय विदेश सेवा (IFS) के अधिकारी और वर्तमान में विदेश मंत्रालय में शिखर सम्मेलनों (Summits) के मुख्य समन्वयक के रूप में कार्यरत हैं, को जिनेवा में संयुक्त राष्ट्र और अन्य अंतरराष्ट्रीय संगठनों में भारत का अगला राजदूत और स्थायी प्रतिनिधि नियुक्त किया गया है।",
+    "points": [
+     "नियुक्त व्यक्ति: श्री अमित कुमार (IFS: 1995)",
+     "नई भूमिका: जिनेवा में संयुक्त राष्ट्र और अन्य अंतरराष्ट्रीय संगठनों में भारत के राजदूत/स्थायी प्रतिनिधि",
+     "पिछली भूमिका: विदेश मंत्रालय में मुख्य समन्वयक (शिखर सम्मेलन)",
+     "घोषणा की तिथि: 22 दिसंबर, 2026"
+    ],
+    "static_gk": "जिनेवा में संयुक्त राष्ट्र कार्यालय संयुक्त राष्ट्र के मुख्य कार्यालयों में से एक है, जो स्विट्जरलैंड में पैलेस ऑफ नेशंस में स्थित है।",
+    "mcqs": [
+     {
+      "question": "22 दिसंबर 2026 को जिनेवा में संयुक्त राष्ट्र और अन्य अंतरराष्ट्रीय संगठनों में भारत के स्थायी प्रतिनिधि के रूप में किसे नियुक्त किया गया?",
+      "options": [
+       "श्री अरिंदम बागची",
+       "श्री अमित कुमार",
+       "श्री एस. जयशंकर",
+       "श्री विनय क्वात्रा"
+      ],
+      "explanation": "श्री अमित कुमार (IFS: 1995) को जिनेवा में संयुक्त राष्ट्र में भारत का राजदूत/स्थायी प्रतिनिधि नियुक्त किया गया था।"
+     },
+     {
+      "question": "जिनेवा में अपनी नियुक्ति से पहले, श्री अमित कुमार विदेश मंत्रालय में कौन सा पद संभाल रहे थे?",
+      "options": [
+       "विदेश सचिव",
+       "संयुक्त सचिव",
+       "मुख्य समन्वयक (शिखर सम्मेलन)",
+       "श्रीलंका में राजदूत"
+      ],
+      "explanation": "श्री अमित कुमार विदेश मंत्रालय में मुख्य समन्वयक (शिखर सम्मेलन) के रूप में कार्यरत थे।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "श्री अमित कुमार यांची जिनेव्हा येथील संयुक्त राष्ट्रांमध्ये भारताचे प्रतिनिधी म्हणून नियुक्ती",
+    "one_liner": "श्री अमित कुमार यांची जिनेव्हा येथील संयुक्त राष्ट्रांमध्ये भारताचे पुढील राजदूत आणि स्थायी प्रतिनिधी म्हणून नियुक्ती करण्यात आली आहे.",
+    "summary": "परराष्ट्र मंत्रालयात सध्या शिखर परिषदांचे मुख्य समन्वयक म्हणून कार्यरत असलेले भारतीय परराष्ट्र सेवेतील (IFS) 1995 च्या बॅचचे अधिकारी श्री अमित कुमार यांची जिनेव्हा येथील संयुक्त राष्ट्रे (United Nations) आणि इतर आंतरराष्ट्रीय संघटनांमध्ये भारताचे पुढील राजदूत आणि स्थायी प्रतिनिधी म्हणून नियुक्ती करण्यात आली आहे.",
+    "points": [
+     "नियुक्त व्यक्ती: श्री अमित कुमार (IFS: 1995)",
+     "नवीन भूमिका: जिनेव्हा येथील संयुक्त राष्ट्रे आणि इतर आंतरराष्ट्रीय संघटनांमध्ये भारताचे राजदूत/स्थायी प्रतिनिधी",
+     "मागील भूमिका: परराष्ट्र मंत्रालयात मुख्य समन्वयक (शिखर परिषदा)",
+     "घोषणेची तारीख: 22 डिसेंबर, 2026"
+    ],
+    "static_gk": "जिनेव्हा येथील संयुक्त राष्ट्रांचे कार्यालय (United Nations Office at Geneva) हे संयुक्त राष्ट्रांच्या प्रमुख कार्यालयांपैकी एक असून ते स्वित्झर्लंडमधील पॅलेस देस नेशन्स (Palais des Nations) येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "22 डिसेंबर 2026 रोजी जिनेव्हा येथील संयुक्त राष्ट्रे आणि इतर आंतरराष्ट्रीय संघटनांमध्ये भारताचे स्थायी प्रतिनिधी म्हणून कोणाची नियुक्ती करण्यात आली?",
+      "options": [
+       "श्री अरिंदम बागची",
+       "श्री अमित कुमार",
+       "श्री एस. जयशंकर",
+       "श्री विनय क्वात्रा"
+      ],
+      "explanation": "श्री अमित कुमार (IFS: 1995) यांची जिनेव्हा येथील संयुक्त राष्ट्रांमध्ये भारताचे राजदूत/स्थायी प्रतिनिधी म्हणून नियुक्ती करण्यात आली."
+     },
+     {
+      "question": "जिनेव्हा येथे नियुक्ती होण्यापूर्वी श्री अमित कुमार परराष्ट्र मंत्रालयात कोणती जबाबदारी सांभाळत होते?",
+      "options": [
+       "परराष्ट्र सचिव",
+       "संयुक्त सचिव",
+       "मुख्य समन्वयक (शिखर परिषदा)",
+       "श्रीलंकेतील राजदूत"
+      ],
+      "explanation": "श्री अमित कुमार परराष्ट्र मंत्रालयात मुख्य समन्वयक (शिखर परिषदा) म्हणून कार्यरत होते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of External Affairs",
+    "short": "MEA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "United Nations",
+    "short": "UN",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Ministry of External Affairs was established in 1946",
+    "bn": "বিদেশ মন্ত্রক প্রতিষ্ঠিত হয় 1946 সালে",
+    "hi": "विदेश मन्त्रालय की स्थापना: 1946",
+    "mr": "परराष्ट्र मंत्रालय (भारत) ची स्थापना: 1946"
+   },
+   {
+    "en": "Headquarters of United Nations: New York City",
+    "bn": "জাতিসংঘ-এর সদর দপ্তর: নিউ ইয়র্ক সিটি",
+    "hi": "संयुक्त राष्ट्र का मुख्यालय: न्यूयॉर्क नगर",
+    "mr": "संयुक्त राष्ट्रे चे मुख्यालय: न्यू यॉर्क शहर"
+   },
+   {
+    "en": "United Nations was established in 1945",
+    "bn": "জাতিসংঘ প্রতিষ্ঠিত হয় 1945 সালে",
+    "hi": "संयुक्त राष्ट्र की स्थापना: 1945",
+    "mr": "संयुक्त राष्ट्रे ची स्थापना: 1945"
+   }
+  ]
+ },
+ {
+  "id": "0903595c3eec",
+  "date": "2026-12-23",
+  "time": "2026-12-23T02:22+05:30",
+  "region": "national",
+  "category": "appointments",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "MEA",
+  "source_url": "https://www.mea.gov.in/press-releases?dtl/42099/Shri_Arindam_Bagchi_appointed_as_the_next_High_Commissioner_of_India_to_Sri_Lanka",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Shri Arindam Bagchi Appointed High Commissioner to Sri Lanka",
+    "one_liner": "Shri Arindam Bagchi has been appointed as the next High Commissioner of India to Sri Lanka.",
+    "summary": "Shri Arindam Bagchi, an Indian Foreign Service officer of the 1995 batch and previously serving as India's Ambassador and Permanent Representative to the United Nations in Geneva, has been appointed as the next High Commissioner of India to Sri Lanka.",
+    "points": [
+     "Appointee: Shri Arindam Bagchi (IFS: 1995)",
+     "New Role: High Commissioner of India to Sri Lanka",
+     "Previous Role: Ambassador/Permanent Representative of India to the UN and other International Organizations in Geneva",
+     "Date of Announcement: 22 December, 2026"
+    ],
+    "static_gk": "Sri Lanka is an island nation separated from India by the Palk Strait and shares maritime borders.",
+    "mcqs": [
+     {
+      "question": "Who has been appointed as the next High Commissioner of India to Sri Lanka on 22 December 2026?",
+      "options": [
+       "Shri Amit Kumar",
+       "Shri Arindam Bagchi",
+       "Shri Subrahmanyam Jaishankar",
+       "Shri Harsh Vardhan Shringla"
+      ],
+      "explanation": "Shri Arindam Bagchi (IFS: 1995) was appointed as the next High Commissioner of India to Sri Lanka."
+     },
+     {
+      "question": "What batch Indian Foreign Service officer is Shri Arindam Bagchi?",
+      "options": [
+       "1992",
+       "1994",
+       "1995",
+       "1998"
+      ],
+      "explanation": "Shri Arindam Bagchi belongs to the 1995 batch of the Indian Foreign Service (IFS)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "শ্রী অরিিন্দম বাগচী শ্রীলঙ্কায় হাই কমিশনার হিসেবে নিযুক্ত হলেন",
+    "one_liner": "শ্রী অরিিন্দম বাগচী শ্রীলঙ্কায় ভারতের পরবর্তী হাই কমিশনার হিসেবে নিযুক্ত হয়েছেন।",
+    "summary": "শ্রী অরিিন্দম বাগচী, ১৯৯৫ ব্যাচের ভারতীয় বিদেশ পরিষেবার (IFS) অফিসার এবং পূর্বে জেনেভায় জাতিসংঘে ভারতের রাষ্ট্রদূত ও স্থায়ী প্রতিনিধি হিসেবে কর্মরত, তাঁকে শ্রীলঙ্কায় ভারতের পরবর্তী হাই কমিশনার হিসেবে নিযুক্ত করা হয়েছে।",
+    "points": [
+     "নিযুক্ত ব্যক্তি: শ্রী অরিিন্দম বাগচী (IFS: ১৯৯৫)",
+     "নতুন দায়িত্ব: শ্রীলঙ্কায় ভারতের হাই কমিশনার",
+     "পূর্ববর্তী দায়িত্ব: জেনেভায় জাতিসংঘ ও অন্যান্য আন্তর্জাতিক সংস্থায় ভারতের রাষ্ট্রদূত/স্থায়ী প্রতিনিধি",
+     "ঘোষণার তারিখ: ২২ ডিসেম্বর, ২০২৬"
+    ],
+    "static_gk": "শ্রীলঙ্কা একটি দ্বীপ রাষ্ট্র যা পলক প্রণালী দ্বারা ভারত থেকে পৃথক হয়েছে এবং সমুদ্র সীমান্ত ভাগ করে নিয়েছে।",
+    "mcqs": [
+     {
+      "question": "২২ ডিসেম্বর ২০২৬-এ শ্রীলঙ্কায় ভারতের পরবর্তী হাই কমিশনার হিসেবে কে নিযুক্ত হয়েছেন?",
+      "options": [
+       "শ্রী অমিত কুমার",
+       "শ্রী অরিিন্দম বাগচী",
+       "শ্রী সুব্রহ্মণ্যম জয়শঙ্কর",
+       "শ্রী হর্ষ বর্ধন শ্রিংলা"
+      ],
+      "explanation": "শ্রী অরিিন্দম বাগচীকে (IFS: ১৯৯৫) শ্রীলঙ্কায় ভারতের পরবর্তী হাই কমিশনার হিসেবে নিযুক্ত করা হয়েছে।"
+     },
+     {
+      "question": "শ্রী অরিিন্দম বাগচী কত ব্যাচের ভারতীয় বিদেশ পরিষেবার অফিসার?",
+      "options": [
+       "১৯৯২",
+       "১৯৯৪",
+       "১৯৯৫",
+       "১৯৯৮"
+      ],
+      "explanation": "শ্রী অরিিন্দম বাগচী ভারতীয় বিদেশ পরিষেবার (IFS) ১৯৯৫ ব্যাচের অন্তর্গত।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "श्री अरिंदम बागची श्रीलंका में उच्च आयुक्त नियुक्त",
+    "one_liner": "श्री अरिंदम बागची को श्रीलंका में भारत का अगला उच्च आयुक्त नियुक्त किया गया है।",
+    "summary": "श्री अरिंदम बागची, 1995 बैच के भारतीय विदेश सेवा (IFS) के अधिकारी और पहले जिनेवा में संयुक्त राष्ट्र में भारत के राजदूत और स्थायी प्रतिनिधि के रूप में कार्यरत रहे, को श्रीलंका में भारत का अगला उच्च आयुक्त नियुक्त किया गया है।",
+    "points": [
+     "नियुक्त व्यक्ति: श्री अरिंदम बागची (IFS: 1995)",
+     "नई भूमिका: श्रीलंका में भारत के उच्च आयुक्त",
+     "पिछली भूमिका: जिनेवा में संयुक्त राष्ट्र और अन्य अंतरराष्ट्रीय संगठनों में भारत के राजदूत/स्थायी प्रतिनिधि",
+     "घोषणा की तिथि: 22 दिसंबर, 2026"
+    ],
+    "static_gk": "श्रीलंका एक द्वीपीय राष्ट्र है जो पाक जलडमरूमध्य द्वारा भारत से अलग होता है और समुद्री सीमा साझा करता है।",
+    "mcqs": [
+     {
+      "question": "22 दिसंबर 2026 को श्रीलंका में भारत का अगला उच्च आयुक्त किसे नियुक्त किया गया है?",
+      "options": [
+       "श्री अमित कुमार",
+       "श्री अरिंदम बागची",
+       "श्री सुब्रह्मण्यम जयशंकर",
+       "श्री हर्षवर्धन शृंगला"
+      ],
+      "explanation": "श्री अरिंदम बागची (IFS: 1995) को श्रीलंका में भारत का अगला उच्च आयुक्त नियुक्त किया गया है।"
+     },
+     {
+      "question": "श्री अरिंदम बागची भारतीय विदेश सेवा के किस बैच के अधिकारी हैं?",
+      "options": [
+       "1992",
+       "1994",
+       "1995",
+       "1998"
+      ],
+      "explanation": "श्री अरिंदम बागची भारतीय विदेश सेवा (IFS) के 1995 बैच से संबंधित हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "श्री अरिंदम बागची यांची श्रीलंकेतील उच्चायुक्तपदी नियुक्ती",
+    "one_liner": "श्री अरिंदम बागची यांची श्रीलंकेतील भारताचे पुढील उच्चायुक्त म्हणून नियुक्ती करण्यात आली आहे.",
+    "summary": "भारतीय परराष्ट्र सेवेतील 1995 च्या बॅचचे अधिकारी आणि पूर्वी जिनेव्हा येथील संयुक्त राष्ट्रांमध्ये भारताचे राजदूत व स्थायी प्रतिनिधी म्हणून कार्यरत असलेले श्री अरिंदम बागची यांची श्रीलंकेतील भारताचे पुढील उच्चायुक्त म्हणून नियुक्ती करण्यात आली आहे.",
+    "points": [
+     "नियुक्त व्यक्ती: श्री अरिंदम बागची (IFS: 1995)",
+     "नवीन भूमिका: श्रीलंकेतील भारताचे उच्चायुक्त",
+     "मागील भूमिका: जिनेव्हा येथील संयुक्त राष्ट्रे आणि इतर आंतरराष्ट्रीय संघटनांमध्ये भारताचे राजदूत/स्थायी प्रतिनिधी",
+     "घोषणेची तारीख: 22 डिसेंबर, 2026"
+    ],
+    "static_gk": "श्रीलंका हा पाल्कच्या सामुद्रधुनीने (Palk Strait) भारतापासून वेगळा झालेला एक बेट देश असून तो भारतासोबत सागरी सीमा सामायिक करतो.",
+    "mcqs": [
+     {
+      "question": "22 डिसेंबर 2026 रोजी श्रीलंकेतील भारताचे पुढील उच्चायुक्त म्हणून कोणाची नियुक्ती करण्यात आली आहे?",
+      "options": [
+       "श्री अमित कुमार",
+       "श्री अरिंदम बागची",
+       "श्री सुब्रह्मण्यम जयशंकर",
+       "श्री हर्षवर्धन शृंगला"
+      ],
+      "explanation": "श्री अरिंदम बागची (IFS: 1995) यांची श्रीलंकेतील भारताचे पुढील उच्चायुक्त म्हणून नियुक्ती करण्यात आली."
+     },
+     {
+      "question": "श्री अरिंदम बागची हे भारतीय परराष्ट्र सेवेच्या कोणत्या बॅचचे अधिकारी आहेत?",
+      "options": [
+       "1992",
+       "1994",
+       "1995",
+       "1998"
+      ],
+      "explanation": "श्री अरिंदम बागची हे भारतीय परराष्ट्र सेवेच्या (IFS) 1995 च्या बॅचचे अधिकारी आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of External Affairs",
+    "short": "MEA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Ministry of External Affairs was established in 1946",
+    "bn": "বিদেশ মন্ত্রক প্রতিষ্ঠিত হয় 1946 সালে",
+    "hi": "विदेश मन्त्रालय की स्थापना: 1946",
+    "mr": "परराष्ट्र मंत्रालय (भारत) ची स्थापना: 1946"
+   }
+  ]
+ },
+ {
   "id": "a5037a49804e",
   "date": "2026-12-22",
   "time": "2026-12-22T22:27+05:30",
