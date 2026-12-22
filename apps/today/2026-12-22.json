@@ -2,6 +2,1383 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "d29582476da3",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "national",
+   "region": "uttar_pradesh",
+   "state": "Uttar Pradesh",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC",
+    "WBCS"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352980",
+   "text": {
+    "title": "Prime Minister inaugurates Sadguru Netra Chikitsalaya in Varanasi",
+    "one_liner": "Prime Minister Narendra Modi inaugurated Sadguru Netra Chikitsalaya in Varanasi, strengthening eye-care services and healthcare infrastructure in Uttar Pradesh.",
+    "summary": "Prime Minister Narendra Modi inaugurated the Sadguru Netra Chikitsalaya in Varanasi, Uttar Pradesh, aimed at enhancing access to eye-care services for the people of Varanasi and Purvanchal. He highlighted government healthcare initiatives, including Ayushman Bharat which provides free treatment up to Rs. 5 lakh, and noted that medical colleges in Uttar Pradesh increased from 36 in 2017 to 94, with medical college seats nearly tripling over the past decade.",
+    "key_points": [
+     "Inaugurated by Prime Minister Narendra Modi on 22 December 2026.",
+     "Located in Varanasi, Uttar Pradesh.",
+     "Established by the Sadguru Seva Sangh Trust to provide eye-care facilities.",
+     "Ayushman Bharat provides free treatment up to Rs. 5 lakh with over 6 crore people having cards in Uttar Pradesh."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "In which city was the Sadguru Netra Chikitsalaya inaugurated by the Prime Minister in December 2026?",
+     "options": [
+      "Lucknow",
+      "Varanasi",
+      "Kanpur",
+      "Prayagraj"
+     ],
+     "answer": 1,
+     "explanation": "Prime Minister Narendra Modi inaugurated Sadguru Netra Chikitsalaya in Varanasi."
+    },
+    {
+     "question": "Under the Ayushman Bharat scheme, free treatment up to what amount is guaranteed for poor families?",
+     "options": [
+      "Rs. 2 lakh",
+      "Rs. 3 lakh",
+      "Rs. 5 lakh",
+      "Rs. 10 lakh"
+     ],
+     "answer": 2,
+     "explanation": "Ayushman Bharat has provided a guarantee of free treatment up to Rs. 5 lakh."
+    }
+   ],
+   "mcq": {
+    "question": "In which city was the Sadguru Netra Chikitsalaya inaugurated by the Prime Minister in December 2026?",
+    "options": [
+     "Lucknow",
+     "Varanasi",
+     "Kanpur",
+     "Prayagraj"
+    ],
+    "answer": 1,
+    "explanation": "Prime Minister Narendra Modi inaugurated Sadguru Netra Chikitsalaya in Varanasi."
+   },
+   "gk": [
+    "Headquarters of Banaras Hindu University: Varanasi",
+    "Banaras Hindu University was established in 1916"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Prime Minister inaugurates Sadguru Netra Chikitsalaya in Varanasi",
+    "one_liner": "Prime Minister Narendra Modi inaugurated Sadguru Netra Chikitsalaya in Varanasi, strengthening eye-care services and healthcare infrastructure in Uttar Pradesh.",
+    "summary": "Prime Minister Narendra Modi inaugurated the Sadguru Netra Chikitsalaya in Varanasi, Uttar Pradesh, aimed at enhancing access to eye-care services for the people of Varanasi and Purvanchal. He highlighted government healthcare initiatives, including Ayushman Bharat which provides free treatment up to Rs. 5 lakh, and noted that medical colleges in Uttar Pradesh increased from 36 in 2017 to 94, with medical college seats nearly tripling over the past decade.",
+    "key_points": [
+     "Inaugurated by Prime Minister Narendra Modi on 22 December 2026.",
+     "Located in Varanasi, Uttar Pradesh.",
+     "Established by the Sadguru Seva Sangh Trust to provide eye-care facilities.",
+     "Ayushman Bharat provides free treatment up to Rs. 5 lakh with over 6 crore people having cards in Uttar Pradesh."
+    ]
+   }
+  },
+  {
+   "id": "8cecc463e4dc",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "defence",
+   "region": "tamil_nadu",
+   "state": "Tamil Nadu",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Railways",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353100",
+   "text": {
+    "title": "Indian Air Force inducts indigenous HTT-40 Ankur basic trainer",
+    "one_liner": "The Indian Air Force formally inducted the indigenous HTT-40 Basic Trainer Aircraft named 'Ankur' at Air Force Station Tambaram.",
+    "summary": "The Indian Air Force formally inducted the indigenous HTT-40 Basic Trainer Aircraft, named 'Ankur', at Air Force Station Tambaram on 22 December 2026. Designed and developed by Hindustan Aeronautics Limited, the aircraft is equipped with a modern glass cockpit and advanced avionics. Chief of the Air Staff Air Chief Marshal Ashutosh Dixit and Air Marshal S Shrinivas participated in the induction ceremony, which featured an aerial display and flight formations.",
+    "key_points": [
+     "Inducted on 22 December 2026 at Air Force Station Tambaram.",
+     "Aircraft named 'Ankur' and designed by Hindustan Aeronautics Limited.",
+     "Equipped with a modern glass cockpit and advanced avionics.",
+     "Next Qualified Flying Instructors Course on HTT-40 scheduled from April 2027."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the name given by the Indian Air Force to the newly inducted indigenous HTT-40 Basic Trainer?",
+     "options": [
+      "Tejas",
+      "Ankur",
+      "Dhruv",
+      "Cheetah"
+     ],
+     "answer": 1,
+     "explanation": "The indigenous HTT-40 Basic Trainer Aircraft was named as 'Ankur' by the IAF."
+    },
+    {
+     "question": "Which organisation designed and developed the HTT-40 Ankur trainer aircraft?",
+     "options": [
+      "DRDO",
+      "Hindustan Aeronautics Limited",
+      "Bharat Electronics Limited",
+      "Mazagon Dock Shipbuilders"
+     ],
+     "answer": 1,
+     "explanation": "Ankur is indigenously designed and developed by Hindustan Aeronautics Limited (HAL)."
+    }
+   ],
+   "mcq": {
+    "question": "What is the name given by the Indian Air Force to the newly inducted indigenous HTT-40 Basic Trainer?",
+    "options": [
+     "Tejas",
+     "Ankur",
+     "Dhruv",
+     "Cheetah"
+    ],
+    "answer": 1,
+    "explanation": "The indigenous HTT-40 Basic Trainer Aircraft was named as 'Ankur' by the IAF."
+   },
+   "gk": [
+    "Headquarters of Indian Air Force: New Delhi",
+    "Indian Air Force was established in 1932",
+    "Headquarters of Hindustan Aeronautics Limited: Bengaluru",
+    "Hindustan Aeronautics Limited was established in 1940"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "Indian Air Force inducts indigenous HTT-40 Ankur basic trainer",
+    "one_liner": "The Indian Air Force formally inducted the indigenous HTT-40 Basic Trainer Aircraft named 'Ankur' at Air Force Station Tambaram.",
+    "summary": "The Indian Air Force formally inducted the indigenous HTT-40 Basic Trainer Aircraft, named 'Ankur', at Air Force Station Tambaram on 22 December 2026. Designed and developed by Hindustan Aeronautics Limited, the aircraft is equipped with a modern glass cockpit and advanced avionics. Chief of the Air Staff Air Chief Marshal Ashutosh Dixit and Air Marshal S Shrinivas participated in the induction ceremony, which featured an aerial display and flight formations.",
+    "key_points": [
+     "Inducted on 22 December 2026 at Air Force Station Tambaram.",
+     "Aircraft named 'Ankur' and designed by Hindustan Aeronautics Limited.",
+     "Equipped with a modern glass cockpit and advanced avionics.",
+     "Next Qualified Flying Instructors Course on HTT-40 scheduled from April 2027."
+    ]
+   }
+  },
+  {
+   "id": "0ad9eda7a3e1",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "defence",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353124",
+   "text": {
+    "title": "MoD inks Rs 440 crore contract with BEL for Shakti EW systems",
+    "one_liner": "The Ministry of Defence signed a Rs 440 crore contract with BEL for two Shakti Electronic Warfare systems for the Indian Navy.",
+    "summary": "The Ministry of Defence signed a contract with Bharat Electronics Limited, Hyderabad, for procuring two Shakti Electronic Warfare systems for the Indian Navy at an approximate cost of Rs 440 crore on December 22, 2026. The project will enhance the combat capability of naval ships in electronic warfare, generate 3,200 manhours of employment, and involve 75 MSMEs in alignment with Aatmanirbhar Bharat.",
+    "key_points": [
+     "Contract signed on December 22, 2026 in New Delhi.",
+     "Value of the contract is approximately Rs 440 crore.",
+     "Procurement includes two Shakti Electronic Warfare systems for the Indian Navy.",
+     "Executed by Bharat Electronics Limited, Hyderabad."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the approximate cost of the contract signed between MoD and BEL for Shakti Electronic Warfare systems?",
+     "options": [
+      "Rs 220 crore",
+      "Rs 440 crore",
+      "Rs 660 crore",
+      "Rs 880 crore"
+     ],
+     "answer": 1,
+     "explanation": "The contract was signed at a total cost of approximately Rs 440 crore."
+    },
+    {
+     "question": "The Shakti Electronic Warfare systems are procured for which branch of the Indian Armed Forces?",
+     "options": [
+      "Indian Army",
+      "Indian Air Force",
+      "Indian Navy",
+      "Indian Coast Guard"
+     ],
+     "answer": 2,
+     "explanation": "The Shakti Electronic Warfare systems are procured for the Indian Navy."
+    }
+   ],
+   "mcq": {
+    "question": "What is the approximate cost of the contract signed between MoD and BEL for Shakti Electronic Warfare systems?",
+    "options": [
+     "Rs 220 crore",
+     "Rs 440 crore",
+     "Rs 660 crore",
+     "Rs 880 crore"
+    ],
+    "answer": 1,
+    "explanation": "The contract was signed at a total cost of approximately Rs 440 crore."
+   },
+   "gk": [
+    "Ministry of Defence was established in 1776",
+    "Headquarters of Bharat Electronics: Bengaluru",
+    "Bharat Electronics was established in 1954",
+    "Headquarters of Indian Navy: New Delhi",
+    "Indian Navy was established in 1612"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "MoD inks Rs 440 crore contract with BEL for Shakti EW systems",
+    "one_liner": "The Ministry of Defence signed a Rs 440 crore contract with BEL for two Shakti Electronic Warfare systems for the Indian Navy.",
+    "summary": "The Ministry of Defence signed a contract with Bharat Electronics Limited, Hyderabad, for procuring two Shakti Electronic Warfare systems for the Indian Navy at an approximate cost of Rs 440 crore on December 22, 2026. The project will enhance the combat capability of naval ships in electronic warfare, generate 3,200 manhours of employment, and involve 75 MSMEs in alignment with Aatmanirbhar Bharat.",
+    "key_points": [
+     "Contract signed on December 22, 2026 in New Delhi.",
+     "Value of the contract is approximately Rs 440 crore.",
+     "Procurement includes two Shakti Electronic Warfare systems for the Indian Navy.",
+     "Executed by Bharat Electronics Limited, Hyderabad."
+    ]
+   }
+  },
+  {
+   "id": "88592d071a74",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "culture",
+   "region": "rajasthan",
+   "state": "Rajasthan",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC",
+    "Bank"
+   ],
+   "source_name": "PIB Jaipur",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353134",
+   "text": {
+    "title": "Nagauri Paan Methi receives prestigious GI Tag",
+    "one_liner": "Nagauri Paan Methi from Rajasthan has been granted the Geographical Indication Tag, becoming the state's first agricultural spice commodity to receive it.",
+    "summary": "Nagauri Paan Methi, also known as Kasuri Methi, has been granted the Geographical Indication Tag on 21 December 2026, originating from Nagaur district. It is Rajasthan's first agricultural commodity under the spices category to receive GI registration and the 25th GI-recognised product from the state. NABARD provided financial support to the College of Agriculture, Nagaur, to facilitate this registration.",
+    "key_points": [
+     "GI Tag granted on 21 December 2026.",
+     "Originates from Nagaur district, Rajasthan.",
+     "First agricultural commodity under the spices category from Rajasthan to receive GI registration.",
+     "NABARD provided financial support through the College of Agriculture, Nagaur."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which product recently became Rajasthan's first agricultural commodity under the spices category to receive a GI Tag?",
+     "options": [
+      "Mathaniya Mirchi",
+      "Nagauri Paan Methi",
+      "Bundi Rice",
+      "Rajasthani Lehriya"
+     ],
+     "answer": 1,
+     "explanation": "Nagauri Paan Methi received the GI Tag, becoming Rajasthan's first agricultural commodity under the spices category to do so."
+    },
+    {
+     "question": "In which district of Rajasthan does Nagauri Paan Methi traditionally originate?",
+     "options": [
+      "Jaipur",
+      "Jodhpur",
+      "Nagaur",
+      "Udaipur"
+     ],
+     "answer": 2,
+     "explanation": "Nagauri Paan Methi is a traditional agricultural product originating from Nagaur district."
+    }
+   ],
+   "mcq": {
+    "question": "Which product recently became Rajasthan's first agricultural commodity under the spices category to receive a GI Tag?",
+    "options": [
+     "Mathaniya Mirchi",
+     "Nagauri Paan Methi",
+     "Bundi Rice",
+     "Rajasthani Lehriya"
+    ],
+    "answer": 1,
+    "explanation": "Nagauri Paan Methi received the GI Tag, becoming Rajasthan's first agricultural commodity under the spices category to do so."
+   },
+   "gk": [
+    "Headquarters of National Bank for Agriculture and Rural Development: Mumbai"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Nagauri Paan Methi receives prestigious GI Tag",
+    "one_liner": "Nagauri Paan Methi from Rajasthan has been granted the Geographical Indication Tag, becoming the state's first agricultural spice commodity to receive it.",
+    "summary": "Nagauri Paan Methi, also known as Kasuri Methi, has been granted the Geographical Indication Tag on 21 December 2026, originating from Nagaur district. It is Rajasthan's first agricultural commodity under the spices category to receive GI registration and the 25th GI-recognised product from the state. NABARD provided financial support to the College of Agriculture, Nagaur, to facilitate this registration.",
+    "key_points": [
+     "GI Tag granted on 21 December 2026.",
+     "Originates from Nagaur district, Rajasthan.",
+     "First agricultural commodity under the spices category from Rajasthan to receive GI registration.",
+     "NABARD provided financial support through the College of Agriculture, Nagaur."
+    ]
+   }
+  },
+  {
+   "id": "0837ed94dc0a",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "schemes",
+   "region": "sikkim",
+   "state": "Sikkim",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Gangtok",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353222",
+   "text": {
+    "title": "ITBP and Denzong Society Sign MoU for Border Villages",
+    "one_liner": "ITBP signed an MoU with Denzong Agriculture Co-operative Society to supply local produce to troops deployed in Sikkim.",
+    "summary": "An MoU was signed between Sector Headquarters (Gangtok) of the Indo-Tibetan Border Police and Denzong Agriculture Co-operative Society Ltd. in Sikkim under the Vibrant Villages Programme. The pact ensures the supply of locally produced trout fish, live broiler chicken, and eggs to ITBP troops stationed in border areas. The initiative aims to stimulate local agricultural activities, generate livelihood opportunities for border residents, boost the local economy through reliable market linkages, and provide fresh food to troops.",
+    "key_points": [
+     "Signed between ITBP Sector Headquarters (Gangtok) and Denzong Agriculture Co-operative Society Ltd.",
+     "Facilitates supply of local trout fish, live chicken, and eggs to ITBP troops in Sikkim.",
+     "Initiative falls under the Vibrant Villages Programme to promote border area economic prosperity.",
+     "Aims to generate livelihood opportunities and strengthen local market linkages."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which organization signed an MoU with ITBP in Gangtok for supplying local food items to troops?",
+     "options": [
+      "Sikkim Dairy Co-operative Federation",
+      "Denzong Agriculture Co-operative Society Ltd.",
+      "North-Eastern Development Finance Corporation",
+      "Sikkim Organic Farming Association"
+     ],
+     "answer": 1,
+     "explanation": "Denzong Agriculture Co-operative Society Ltd. signed the MoU with ITBP for supplying trout fish, chicken, and eggs."
+    },
+    {
+     "question": "The MoU between ITBP and Denzong Agriculture Co-operative Society was signed under which programme?",
+     "options": [
+      "Vibrant Villages Programme",
+      "Border Area Development Programme",
+      "Pradhan Mantri Krishi Sinchayee Yojana",
+      "Mission Organic Value Chain Development"
+     ],
+     "answer": 0,
+     "explanation": "The initiative is a significant step under the Vibrant Villages Programme to support border village economies."
+    }
+   ],
+   "mcq": {
+    "question": "Which organization signed an MoU with ITBP in Gangtok for supplying local food items to troops?",
+    "options": [
+     "Sikkim Dairy Co-operative Federation",
+     "Denzong Agriculture Co-operative Society Ltd.",
+     "North-Eastern Development Finance Corporation",
+     "Sikkim Organic Farming Association"
+    ],
+    "answer": 1,
+    "explanation": "Denzong Agriculture Co-operative Society Ltd. signed the MoU with ITBP for supplying trout fish, chicken, and eggs."
+   },
+   "gk": [
+    "Capital of Sikkim: Gangtok"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "ITBP and Denzong Society Sign MoU for Border Villages",
+    "one_liner": "ITBP signed an MoU with Denzong Agriculture Co-operative Society to supply local produce to troops deployed in Sikkim.",
+    "summary": "An MoU was signed between Sector Headquarters (Gangtok) of the Indo-Tibetan Border Police and Denzong Agriculture Co-operative Society Ltd. in Sikkim under the Vibrant Villages Programme. The pact ensures the supply of locally produced trout fish, live broiler chicken, and eggs to ITBP troops stationed in border areas. The initiative aims to stimulate local agricultural activities, generate livelihood opportunities for border residents, boost the local economy through reliable market linkages, and provide fresh food to troops.",
+    "key_points": [
+     "Signed between ITBP Sector Headquarters (Gangtok) and Denzong Agriculture Co-operative Society Ltd.",
+     "Facilitates supply of local trout fish, live chicken, and eggs to ITBP troops in Sikkim.",
+     "Initiative falls under the Vibrant Villages Programme to promote border area economic prosperity.",
+     "Aims to generate livelihood opportunities and strengthen local market linkages."
+    ]
+   }
+  },
+  {
+   "id": "771f9d957eb2",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353005",
+   "text": {
+    "title": "Coir Vikas Yojana Approved for Continuation Until 2031",
+    "one_liner": "Coir Vikas Yojana has been approved for continuation up to 2031 with a financial outlay of ₹459.03 crore.",
+    "summary": "The Coir Vikas Yojana administered by the Ministry of MSME and implemented by the Coir Board has secured approval for continuation during the 16th Finance Commission Cycle from 2026-27 to 2030-31. It has a total financial outlay of ₹459.03 crore. The Central Sector Scheme aims at sustainable development of the Indian coir industry via research, skill upgradation, market promotion, export development, digital governance, and welfare measures for workers.",
+    "key_points": [
+     "Approved for continuation during the 16th Finance Commission Cycle (2026-27 to 2030-31).",
+     "Total financial outlay stands at ₹459.03 crore.",
+     "Implemented by the Coir Board under the Ministry of MSME.",
+     "Encompasses six components covering research, skill development, market promotion, digitalisation, infrastructure, and welfare measures."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the total financial outlay approved for the Coir Vikas Yojana for the 16th Finance Commission Cycle?",
+     "options": [
+      "₹350.00 crore",
+      "₹459.03 crore",
+      "₹5000.00 crore",
+      "₹6614.40 crore"
+     ],
+     "answer": 1,
+     "explanation": "The Coir Vikas Yojana was approved with a financial outlay of ₹459.03 crore for the period up to 2031."
+    },
+    {
+     "question": "Which ministry administers the Coir Vikas Yojana scheme?",
+     "options": [
+      "Ministry of Commerce and Industry",
+      "Ministry of Rural Development",
+      "Ministry of Micro, Small and Medium Enterprises",
+      "Ministry of Textiles"
+     ],
+     "answer": 2,
+     "explanation": "The Coir Vikas Yojana is administered by the Ministry of MSME and implemented through the Coir Board."
+    }
+   ],
+   "mcq": {
+    "question": "What is the total financial outlay approved for the Coir Vikas Yojana for the 16th Finance Commission Cycle?",
+    "options": [
+     "₹350.00 crore",
+     "₹459.03 crore",
+     "₹5000.00 crore",
+     "₹6614.40 crore"
+    ],
+    "answer": 1,
+    "explanation": "The Coir Vikas Yojana was approved with a financial outlay of ₹459.03 crore for the period up to 2031."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "Coir Vikas Yojana Approved for Continuation Until 2031",
+    "one_liner": "Coir Vikas Yojana has been approved for continuation up to 2031 with a financial outlay of ₹459.03 crore.",
+    "summary": "The Coir Vikas Yojana administered by the Ministry of MSME and implemented by the Coir Board has secured approval for continuation during the 16th Finance Commission Cycle from 2026-27 to 2030-31. It has a total financial outlay of ₹459.03 crore. The Central Sector Scheme aims at sustainable development of the Indian coir industry via research, skill upgradation, market promotion, export development, digital governance, and welfare measures for workers.",
+    "key_points": [
+     "Approved for continuation during the 16th Finance Commission Cycle (2026-27 to 2030-31).",
+     "Total financial outlay stands at ₹459.03 crore.",
+     "Implemented by the Coir Board under the Ministry of MSME.",
+     "Encompasses six components covering research, skill development, market promotion, digitalisation, infrastructure, and welfare measures."
+    ]
+   }
+  },
+  {
+   "id": "d914615b1bd0",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353046",
+   "text": {
+    "title": "BioPharma SHAKTI Under Policy Formulation; PRIP Scheme Ongoing",
+    "one_liner": "BioPharma SHAKTI is under policy formulation, while the ₹5,000 crore PRIP scheme promotes pharmaceutical research and innovation.",
+    "summary": "The BioPharma SHAKTI Scheme is currently at the policy formulation stage, and no projects have been sanctioned under it yet. Meanwhile, the Department of Pharmaceuticals is implementing the Scheme for Promotion of Research and Innovation in Pharma-MedTech Sector (PRIP) with an approved outlay of ₹5000 crore up to the financial year 2029-30 to strengthen research, innovation, and domestic manufacturing across the sector.",
+    "key_points": [
+     "BioPharma SHAKTI Scheme is currently under the policy formulation stage.",
+     "PRIP Scheme has an approved financial outlay of ₹5000 crore.",
+     "PRIP Scheme duration extends up to the financial year 2029-30.",
+     "Assistance is provided for R&D projects covering new chemical entities, biologicals, complex generics, and medical devices."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the approved financial outlay for the PRIP scheme in the pharmaceutical sector?",
+     "options": [
+      "₹1,000 crore",
+      "₹5,000 crore",
+      "₹10,000 crore",
+      "₹459.03 crore"
+     ],
+     "answer": 1,
+     "explanation": "The PRIP scheme has an approved outlay of ₹5,000 crore."
+    },
+    {
+     "question": "Up to which financial year is the PRIP scheme duration approved?",
+     "options": [
+      "2026-27",
+      "2028-29",
+      "2029-30",
+      "2030-31"
+     ],
+     "answer": 2,
+     "explanation": "The PRIP scheme has a duration of up to the financial year 2029-30."
+    }
+   ],
+   "mcq": {
+    "question": "What is the approved financial outlay for the PRIP scheme in the pharmaceutical sector?",
+    "options": [
+     "₹1,000 crore",
+     "₹5,000 crore",
+     "₹10,000 crore",
+     "₹459.03 crore"
+    ],
+    "answer": 1,
+    "explanation": "The PRIP scheme has an approved outlay of ₹5,000 crore."
+   },
+   "gk": [
+    "Headquarters of Department of Pharmaceuticals: New Delhi",
+    "Department of Pharmaceuticals was established in 2008"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "BioPharma SHAKTI Under Policy Formulation; PRIP Scheme Ongoing",
+    "one_liner": "BioPharma SHAKTI is under policy formulation, while the ₹5,000 crore PRIP scheme promotes pharmaceutical research and innovation.",
+    "summary": "The BioPharma SHAKTI Scheme is currently at the policy formulation stage, and no projects have been sanctioned under it yet. Meanwhile, the Department of Pharmaceuticals is implementing the Scheme for Promotion of Research and Innovation in Pharma-MedTech Sector (PRIP) with an approved outlay of ₹5000 crore up to the financial year 2029-30 to strengthen research, innovation, and domestic manufacturing across the sector.",
+    "key_points": [
+     "BioPharma SHAKTI Scheme is currently under the policy formulation stage.",
+     "PRIP Scheme has an approved financial outlay of ₹5000 crore.",
+     "PRIP Scheme duration extends up to the financial year 2029-30.",
+     "Assistance is provided for R&D projects covering new chemical entities, biologicals, complex generics, and medical devices."
+    ]
+   }
+  },
+  {
+   "id": "df8ced911bf4",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353043",
+   "text": {
+    "title": "NPPA Permits Price Increases for Carboplatin and Cisplatin Injections",
+    "one_liner": "NPPA permitted ceiling price increases for Carboplatin and Cisplatin cancer injections to address shortages and ensure availability.",
+    "summary": "The National Pharmaceutical Pricing Authority permitted an increase in ceiling prices for Carboplatin Injection 10 mg/ml and Cisplatin Injection 1 mg/ml under paragraph 19 of the Drugs (Prices Control) Order, 2013. The intervention follows reports of shortages and supply disruptions caused by rising Active Pharmaceutical Ingredient costs, which threatened manufacturing economic viability. The government also caps trade margins on non-scheduled anti-cancer drugs at 30 percent and exempts customs duty on numerous life-saving medications.",
+    "key_points": [
+     "NPPA increased ceiling prices of Carboplatin and Cisplatin injections under paragraph 19 of DPCO, 2013.",
+     "Action taken to tackle supply shortages and rising Active Pharmaceutical Ingredient costs.",
+     "Trade margins for 137 identified non-scheduled anti-cancer drugs capped at 30 percent of MRP.",
+     "Customs duty exempted or reduced on a total of 56 life-saving drugs across 2024, 2025, and 2026 budgets."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which cancer medication injection ceiling prices were permitted to increase by the NPPA?",
+     "options": [
+      "Carboplatin and Cisplatin",
+      "Paclitaxel and Docetaxel",
+      "Imatinib and Trastuzumab",
+      "Gemcitabine and Oxaliplatin"
+     ],
+     "answer": 0,
+     "explanation": "NPPA permitted an increase in ceiling prices of Carboplatin and Cisplatin injections to ensure their availability."
+    },
+    {
+     "question": "Under which provision of DPCO, 2013 did NPPA permit the price revisions for essential cancer medications?",
+     "options": [
+      "Paragraph 9",
+      "Paragraph 14",
+      "Paragraph 19",
+      "Paragraph 25"
+     ],
+     "answer": 2,
+     "explanation": "The price revision was permitted under paragraph 19 of the Drugs (Prices Control) Order, 2013."
+    }
+   ],
+   "mcq": {
+    "question": "Which cancer medication injection ceiling prices were permitted to increase by the NPPA?",
+    "options": [
+     "Carboplatin and Cisplatin",
+     "Paclitaxel and Docetaxel",
+     "Imatinib and Trastuzumab",
+     "Gemcitabine and Oxaliplatin"
+    ],
+    "answer": 0,
+    "explanation": "NPPA permitted an increase in ceiling prices of Carboplatin and Cisplatin injections to ensure their availability."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "NPPA Permits Price Increases for Carboplatin and Cisplatin Injections",
+    "one_liner": "NPPA permitted ceiling price increases for Carboplatin and Cisplatin cancer injections to address shortages and ensure availability.",
+    "summary": "The National Pharmaceutical Pricing Authority permitted an increase in ceiling prices for Carboplatin Injection 10 mg/ml and Cisplatin Injection 1 mg/ml under paragraph 19 of the Drugs (Prices Control) Order, 2013. The intervention follows reports of shortages and supply disruptions caused by rising Active Pharmaceutical Ingredient costs, which threatened manufacturing economic viability. The government also caps trade margins on non-scheduled anti-cancer drugs at 30 percent and exempts customs duty on numerous life-saving medications.",
+    "key_points": [
+     "NPPA increased ceiling prices of Carboplatin and Cisplatin injections under paragraph 19 of DPCO, 2013.",
+     "Action taken to tackle supply shortages and rising Active Pharmaceutical Ingredient costs.",
+     "Trade margins for 137 identified non-scheduled anti-cancer drugs capped at 30 percent of MRP.",
+     "Customs duty exempted or reduced on a total of 56 life-saving drugs across 2024, 2025, and 2026 budgets."
+    ]
+   }
+  },
+  {
+   "id": "20cf86c72b75",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "science",
+   "region": "punjab",
+   "state": "Punjab",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Chandigarh",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353026",
+   "text": {
+    "title": "NIPER SAS Nagar Licenses Sea Buckthorn Technology",
+    "one_liner": "NIPER SAS Nagar has licensed its Sea buckthorn phytosome technology to Wellwith India Pvt. Ltd. for commercial and research applications.",
+    "summary": "The National Institute of Pharmaceutical Education and Research (NIPER) in S.A.S. Nagar signed a technology licensing agreement with Wellwith India Pvt. Ltd. for phytosomes derived from Sea buckthorn fruit and soybean lecithin. Developed under a Department of Biotechnology funded project and part of Dr. Dattatraya Gore's PhD thesis, the technology uses macroporous resin column chromatography and complexation with phospholipids to improve bioavailability. It has been validated at laboratory scale with patent application number 202311020107.",
+    "key_points": [
+     "Agreement signed between NIPER SAS Nagar and Wellwith India Pvt. Ltd. on 22.12.2026.",
+     "Technology focuses on phytosomes of polyphenol-enriched Hippophae rhamnoides L. fruit extract and soybean lecithin.",
+     "Project funded by the Department of Biotechnology, Government of India.",
+     "Indian Patent Office application number is 202311020107."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which institution licensed the Sea buckthorn phytosome technology to Wellwith India Pvt. Ltd.?",
+     "options": [
+      "CSIR-IMTECH",
+      "NIPER SAS Nagar",
+      "NIT Rourkela",
+      "IIT Delhi"
+     ],
+     "answer": 1,
+     "explanation": "NIPER SAS Nagar signed the Technology Licensing Agreement for Sea buckthorn phytosome technology with Wellwith India Pvt. Ltd."
+    },
+    {
+     "question": "What is the patent application number filed with the Indian Patent Office for the Sea buckthorn technology?",
+     "options": [
+      "202311020107",
+      "202211050209",
+      "202411030405",
+      "202111010806"
+     ],
+     "answer": 0,
+     "explanation": "A patent application has been filed with the Indian Patent Office under Application No. 202311020107."
+    }
+   ],
+   "mcq": {
+    "question": "Which institution licensed the Sea buckthorn phytosome technology to Wellwith India Pvt. Ltd.?",
+    "options": [
+     "CSIR-IMTECH",
+     "NIPER SAS Nagar",
+     "NIT Rourkela",
+     "IIT Delhi"
+    ],
+    "answer": 1,
+    "explanation": "NIPER SAS Nagar signed the Technology Licensing Agreement for Sea buckthorn phytosome technology with Wellwith India Pvt. Ltd."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "NIPER SAS Nagar Licenses Sea Buckthorn Technology",
+    "one_liner": "NIPER SAS Nagar has licensed its Sea buckthorn phytosome technology to Wellwith India Pvt. Ltd. for commercial and research applications.",
+    "summary": "The National Institute of Pharmaceutical Education and Research (NIPER) in S.A.S. Nagar signed a technology licensing agreement with Wellwith India Pvt. Ltd. for phytosomes derived from Sea buckthorn fruit and soybean lecithin. Developed under a Department of Biotechnology funded project and part of Dr. Dattatraya Gore's PhD thesis, the technology uses macroporous resin column chromatography and complexation with phospholipids to improve bioavailability. It has been validated at laboratory scale with patent application number 202311020107.",
+    "key_points": [
+     "Agreement signed between NIPER SAS Nagar and Wellwith India Pvt. Ltd. on 22.12.2026.",
+     "Technology focuses on phytosomes of polyphenol-enriched Hippophae rhamnoides L. fruit extract and soybean lecithin.",
+     "Project funded by the Department of Biotechnology, Government of India.",
+     "Indian Patent Office application number is 202311020107."
+    ]
+   }
+  },
+  {
+   "id": "520410da5511",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "science",
+   "region": "punjab",
+   "state": "Punjab",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Chandigarh",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353016",
+   "text": {
+    "title": "IMTECH and NASA Analyse Extremotolerant Microbes",
+    "one_liner": "CSIR-IMTECH scientists collaborated with NASA's JPL to analyze radiation and heat-resistant extremotolerant microbes from Mars mission cleanrooms.",
+    "summary": "CSIR-Institute of Microbial Technology (IMTECH) collaborated with the Biotechnology and Planetary Protection Group at NASA's Jet Propulsion Laboratory to analyze novel radiation and heat-resistant extremotolerant microbes. Isolated from cleanrooms of NASA's Mars mission, these microbes were characterized using whole-genome sequencing. The study revealed marker genes linked to stress resilience and metabolic pathways, offering potential applications in industrial, biomedical, and food sectors.",
+    "key_points": [
+     "Collaboration involved CSIR-IMTECH and NASA's Jet Propulsion Laboratory.",
+     "Microbial isolates were obtained from NASA's Mars mission cleanrooms.",
+     "Whole-genome sequencing was used to map complete genetic blueprints.",
+     "Microbial Type Culture Collection (MTCC) was established in 1986."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which Indian institute collaborated with NASA's JPL to analyse extremotolerant microbes?",
+     "options": [
+      "CSIR-IMTECH",
+      "IISc Bangalore",
+      "IIT Bombay",
+      "NIPER SAS Nagar"
+     ],
+     "answer": 0,
+     "explanation": "CSIR-Institute of Microbial Technology (IMTECH) collaborated with NASA's JPL to analyze the microbes."
+    },
+    {
+     "question": "In which year was the Microbial Type Culture Collection (MTCC) established?",
+     "options": [
+      "1984",
+      "1986",
+      "1990",
+      "2002"
+     ],
+     "answer": 1,
+     "explanation": "MTCC was established in 1986 as a national facility and houses patent deposits."
+    }
+   ],
+   "mcq": {
+    "question": "Which Indian institute collaborated with NASA's JPL to analyse extremotolerant microbes?",
+    "options": [
+     "CSIR-IMTECH",
+     "IISc Bangalore",
+     "IIT Bombay",
+     "NIPER SAS Nagar"
+    ],
+    "answer": 0,
+    "explanation": "CSIR-Institute of Microbial Technology (IMTECH) collaborated with NASA's JPL to analyze the microbes."
+   },
+   "gk": [
+    "Headquarters of National Aeronautics and Space Administration: Washington, D.C.",
+    "National Aeronautics and Space Administration was established in 1958",
+    "Headquarters of Jewish Public Library: Montreal",
+    "Jewish Public Library was established in 1914"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "IMTECH and NASA Analyse Extremotolerant Microbes",
+    "one_liner": "CSIR-IMTECH scientists collaborated with NASA's JPL to analyze radiation and heat-resistant extremotolerant microbes from Mars mission cleanrooms.",
+    "summary": "CSIR-Institute of Microbial Technology (IMTECH) collaborated with the Biotechnology and Planetary Protection Group at NASA's Jet Propulsion Laboratory to analyze novel radiation and heat-resistant extremotolerant microbes. Isolated from cleanrooms of NASA's Mars mission, these microbes were characterized using whole-genome sequencing. The study revealed marker genes linked to stress resilience and metabolic pathways, offering potential applications in industrial, biomedical, and food sectors.",
+    "key_points": [
+     "Collaboration involved CSIR-IMTECH and NASA's Jet Propulsion Laboratory.",
+     "Microbial isolates were obtained from NASA's Mars mission cleanrooms.",
+     "Whole-genome sequencing was used to map complete genetic blueprints.",
+     "Microbial Type Culture Collection (MTCC) was established in 1986."
+    ]
+   }
+  },
+  {
+   "id": "891f98f48d98",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "science",
+   "region": "odisha",
+   "state": "Odisha",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Bhubaneswar",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353069",
+   "text": {
+    "title": "NIT Rourkela Develops Patented Sit-to-Stand Assistive Device",
+    "one_liner": "NIT Rourkela researchers developed and patented an automated assistive device supporting sit-to-stand movement and independent walking for elderly and patients.",
+    "summary": "Researchers at the National Institute of Technology (NIT) Rourkela have developed an automated, mobile assistive device that assists elderly individuals or patients in transitioning from sitting to standing and supports them during walking. Led by Prof. Mohammed Rajik Khan from the Department of Industrial Design, along with students, the team secured Indian Patent Grant No. 611719. The prototype combines pantograph mechanisms, electric actuators, and a caster-wheeled mobile base.",
+    "key_points": [
+     "Developed by researchers at NIT Rourkela under Prof. Mohammed Rajik Khan.",
+     "Secured Indian Patent Grant No. 611719.",
+     "Combines pantograph mechanisms, four linear electric actuators, and a caster-wheeled mobile base.",
+     "Designed to assist older adults and patients with mobility limitations."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which institution developed the patented automated sit-to-stand and walking assistive device?",
+     "options": [
+      "NIT Rourkela",
+      "IIT Kharagpur",
+      "NIT Trichy",
+      "IIT Madras"
+     ],
+     "answer": 0,
+     "explanation": "Researchers at National Institute of Technology (NIT) Rourkela developed and patented the assistive device."
+    },
+    {
+     "question": "What is the Indian Patent Grant Number secured by the NIT Rourkela team for the device?",
+     "options": [
+      "511719",
+      "611719",
+      "711719",
+      "811719"
+     ],
+     "answer": 1,
+     "explanation": "The research team secured Indian Patent Grant No. 611719 for the technology."
+    }
+   ],
+   "mcq": {
+    "question": "Which institution developed the patented automated sit-to-stand and walking assistive device?",
+    "options": [
+     "NIT Rourkela",
+     "IIT Kharagpur",
+     "NIT Trichy",
+     "IIT Madras"
+    ],
+    "answer": 0,
+    "explanation": "Researchers at National Institute of Technology (NIT) Rourkela developed and patented the assistive device."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "NIT Rourkela Develops Patented Sit-to-Stand Assistive Device",
+    "one_liner": "NIT Rourkela researchers developed and patented an automated assistive device supporting sit-to-stand movement and independent walking for elderly and patients.",
+    "summary": "Researchers at the National Institute of Technology (NIT) Rourkela have developed an automated, mobile assistive device that assists elderly individuals or patients in transitioning from sitting to standing and supports them during walking. Led by Prof. Mohammed Rajik Khan from the Department of Industrial Design, along with students, the team secured Indian Patent Grant No. 611719. The prototype combines pantograph mechanisms, electric actuators, and a caster-wheeled mobile base.",
+    "key_points": [
+     "Developed by researchers at NIT Rourkela under Prof. Mohammed Rajik Khan.",
+     "Secured Indian Patent Grant No. 611719.",
+     "Combines pantograph mechanisms, four linear electric actuators, and a caster-wheeled mobile base.",
+     "Designed to assist older adults and patients with mobility limitations."
+    ]
+   }
+  },
+  {
+   "id": "eb58eaff2750",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "schemes",
+   "region": "kerala",
+   "state": "Kerala",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Thiruvananthapuram",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353073",
+   "text": {
+    "title": "CDB Invites Applications for Kera Suraksha Insurance Scheme",
+    "one_liner": "The Coconut Development Board invited applications for the Kera Suraksha Insurance Scheme, offering up to ₹7 lakh coverage for coconut workers.",
+    "summary": "The Coconut Development Board under the Ministry of Agriculture and Farmers Welfare, in collaboration with New India Assurance Company, has invited applications for the Kera Suraksha Insurance Scheme. Targeted at coconut sector workers aged 18 to 65 years, the scheme provides accident insurance coverage of up to ₹7 lakh at a subsidised annual premium of ₹313. It includes financial assistance for accidental death, disabilities, hospitalization, ambulance charges, and funeral expenses.",
+    "key_points": [
+     "Offered by Coconut Development Board in collaboration with New India Assurance Company.",
+     "Eligible age group for workers is 18 to 65 years.",
+     "Subsidised annual premium is ₹313 for insurance coverage of up to ₹7 lakh.",
+     "Incidents must be reported to the Board within 72 hours of an accident."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the subsidised annual premium for the Kera Suraksha Insurance Scheme?",
+     "options": [
+      "₹213",
+      "₹313",
+      "₹500",
+      "₹713"
+     ],
+     "answer": 1,
+     "explanation": "The scheme offers insurance coverage of up to ₹7 lakh at a subsidised annual premium of ₹313."
+    },
+    {
+     "question": "What is the age eligibility criteria for workers to enrol in the Kera Suraksha Insurance Scheme?",
+     "options": [
+      "18 to 55 years",
+      "21 to 60 years",
+      "18 to 65 years",
+      "21 to 65 years"
+     ],
+     "answer": 2,
+     "explanation": "Workers aged 18 to 65 years engaged in coconut harvesting and processing are eligible to enrol."
+    }
+   ],
+   "mcq": {
+    "question": "What is the subsidised annual premium for the Kera Suraksha Insurance Scheme?",
+    "options": [
+     "₹213",
+     "₹313",
+     "₹500",
+     "₹713"
+    ],
+    "answer": 1,
+    "explanation": "The scheme offers insurance coverage of up to ₹7 lakh at a subsidised annual premium of ₹313."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "CDB Invites Applications for Kera Suraksha Insurance Scheme",
+    "one_liner": "The Coconut Development Board invited applications for the Kera Suraksha Insurance Scheme, offering up to ₹7 lakh coverage for coconut workers.",
+    "summary": "The Coconut Development Board under the Ministry of Agriculture and Farmers Welfare, in collaboration with New India Assurance Company, has invited applications for the Kera Suraksha Insurance Scheme. Targeted at coconut sector workers aged 18 to 65 years, the scheme provides accident insurance coverage of up to ₹7 lakh at a subsidised annual premium of ₹313. It includes financial assistance for accidental death, disabilities, hospitalization, ambulance charges, and funeral expenses.",
+    "key_points": [
+     "Offered by Coconut Development Board in collaboration with New India Assurance Company.",
+     "Eligible age group for workers is 18 to 65 years.",
+     "Subsidised annual premium is ₹313 for insurance coverage of up to ₹7 lakh.",
+     "Incidents must be reported to the Board within 72 hours of an accident."
+    ]
+   }
+  },
+  {
+   "id": "b654f4dcf86f",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "science",
+   "region": "odisha",
+   "state": "Odisha",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "WBCS",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Bhubaneswar",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353118",
+   "text": {
+    "title": "AIIMS Bhubaneswar Performs Advanced Lung Cryobiopsy in 3-Year-Old",
+    "one_liner": "AIIMS Bhubaneswar became the first government hospital in Odisha and the second in India to perform lung cryobiopsy on a 3-year-old child.",
+    "summary": "AIIMS Bhubaneswar successfully performed an advanced lung cryobiopsy on a 3-year-old girl from Angul district presenting with a lung tumour. Using a specialised cryoprobe at temperatures between -35°C and -50°C, the multidisciplinary medical team obtained an adequate tissue sample for pathological diagnosis. This marks the first such procedure in Odisha and makes AIIMS Bhubaneswar the second government hospital in India after AIIMS New Delhi to achieve this feat.",
+    "key_points": [
+     "Procedure: Lung cryobiopsy performed on a 3-year-old girl.",
+     "Location: AIIMS Bhubaneswar, Odisha.",
+     "Significance: First government hospital in Odisha and second in India after AIIMS New Delhi to perform this in such a young child.",
+     "Medical Team: Led by Dr. Rashmi Ranjan Das and Dr. Manoj Kumar Panigrahi."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which government hospital in Odisha became the first in the state to perform lung cryobiopsy on a 3-year-old child?",
+     "options": [
+      "SCB Medical College",
+      "AIIMS Bhubaneswar",
+      "MKCG Medical College",
+      "IMS and SUM Hospital"
+     ],
+     "answer": 1,
+     "explanation": "AIIMS Bhubaneswar successfully performed the advanced lung cryobiopsy on a 3-year-old child, becoming the first government hospital in Odisha to do so."
+    },
+    {
+     "question": "AIIMS Bhubaneswar is the ___ government hospital in the country to achieve this feat after AIIMS New Delhi.",
+     "options": [
+      "first",
+      "second",
+      "third",
+      "fourth"
+     ],
+     "answer": 1,
+     "explanation": "AIIMS Bhubaneswar is the second government hospital in the country to perform this procedure after AIIMS New Delhi."
+    }
+   ],
+   "mcq": {
+    "question": "Which government hospital in Odisha became the first in the state to perform lung cryobiopsy on a 3-year-old child?",
+    "options": [
+     "SCB Medical College",
+     "AIIMS Bhubaneswar",
+     "MKCG Medical College",
+     "IMS and SUM Hospital"
+    ],
+    "answer": 1,
+    "explanation": "AIIMS Bhubaneswar successfully performed the advanced lung cryobiopsy on a 3-year-old child, becoming the first government hospital in Odisha to do so."
+   },
+   "gk": [
+    "Ministry of Health and Family Welfare was established in 1976"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "AIIMS Bhubaneswar Performs Advanced Lung Cryobiopsy in 3-Year-Old",
+    "one_liner": "AIIMS Bhubaneswar became the first government hospital in Odisha and the second in India to perform lung cryobiopsy on a 3-year-old child.",
+    "summary": "AIIMS Bhubaneswar successfully performed an advanced lung cryobiopsy on a 3-year-old girl from Angul district presenting with a lung tumour. Using a specialised cryoprobe at temperatures between -35°C and -50°C, the multidisciplinary medical team obtained an adequate tissue sample for pathological diagnosis. This marks the first such procedure in Odisha and makes AIIMS Bhubaneswar the second government hospital in India after AIIMS New Delhi to achieve this feat.",
+    "key_points": [
+     "Procedure: Lung cryobiopsy performed on a 3-year-old girl.",
+     "Location: AIIMS Bhubaneswar, Odisha.",
+     "Significance: First government hospital in Odisha and second in India after AIIMS New Delhi to perform this in such a young child.",
+     "Medical Team: Led by Dr. Rashmi Ranjan Das and Dr. Manoj Kumar Panigrahi."
+    ]
+   }
+  },
+  {
+   "id": "421510350688",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "national",
+   "region": "gujarat",
+   "state": "Gujarat",
+   "tags": [
+    "SSC",
+    "Bank",
+    "Railways",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Ahmedabad",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353116",
+   "text": {
+    "title": "UIDAI Opens New Aadhaar Seva Kendra in Panchmahal, Gujarat",
+    "one_liner": "UIDAI inaugurated a new Aadhaar Seva Kendra in Panchmahal, Gujarat, offering 7-day-a-week citizen-centric digital identity services.",
+    "summary": "The Unique Identification Authority of India (UIDAI) Regional Office Mumbai inaugurated a new Aadhaar Seva Kendra (ASK) in Panchmahal, Gujarat on December 22, 2026. The centre operates 7 days a week, providing enrolments, free biometric updates for children aged 5 to 17, demographic corrections, and grievance redressal. It features modern facilities including wheelchair access and is operated directly by UIDAI through its service partner M/s BLS International Services Ltd.",
+    "key_points": [
+     "Location: Panchmahal, Gujarat.",
+     "Inauguration Date: December 22, 2026.",
+     "Services: Enrolment, free biometric updates for children aged 5-17, demographic corrections, and grievance redressal 7 days a week.",
+     "Service Partner: M/s BLS International Services Ltd."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "In which district of Gujarat was the new Aadhaar Seva Kendra inaugurated on December 22, 2026?",
+     "options": [
+      "Ahmedabad",
+      "Surat",
+      "Panchmahal",
+      "Vadodara"
+     ],
+     "answer": 2,
+     "explanation": "UIDAI inaugurated a new Aadhaar Seva Kendra in Panchmahal, Gujarat on December 22, 2026."
+    },
+    {
+     "question": "What is the age bracket for free mandatory biometric updates offered at the Aadhaar Seva Kendra?",
+     "options": [
+      "0 to 5 years",
+      "5 to 17 years",
+      "18 to 25 years",
+      "Above 60 years"
+     ],
+     "answer": 1,
+     "explanation": "The Aadhaar Seva Kendra offers free biometric updates for children aged 5-17 years."
+    }
+   ],
+   "mcq": {
+    "question": "In which district of Gujarat was the new Aadhaar Seva Kendra inaugurated on December 22, 2026?",
+    "options": [
+     "Ahmedabad",
+     "Surat",
+     "Panchmahal",
+     "Vadodara"
+    ],
+    "answer": 2,
+    "explanation": "UIDAI inaugurated a new Aadhaar Seva Kendra in Panchmahal, Gujarat on December 22, 2026."
+   },
+   "gk": [],
+   "importance": 6,
+   "en": {
+    "title": "UIDAI Opens New Aadhaar Seva Kendra in Panchmahal, Gujarat",
+    "one_liner": "UIDAI inaugurated a new Aadhaar Seva Kendra in Panchmahal, Gujarat, offering 7-day-a-week citizen-centric digital identity services.",
+    "summary": "The Unique Identification Authority of India (UIDAI) Regional Office Mumbai inaugurated a new Aadhaar Seva Kendra (ASK) in Panchmahal, Gujarat on December 22, 2026. The centre operates 7 days a week, providing enrolments, free biometric updates for children aged 5 to 17, demographic corrections, and grievance redressal. It features modern facilities including wheelchair access and is operated directly by UIDAI through its service partner M/s BLS International Services Ltd.",
+    "key_points": [
+     "Location: Panchmahal, Gujarat.",
+     "Inauguration Date: December 22, 2026.",
+     "Services: Enrolment, free biometric updates for children aged 5-17, demographic corrections, and grievance redressal 7 days a week.",
+     "Service Partner: M/s BLS International Services Ltd."
+    ]
+   }
+  },
+  {
+   "id": "a86d39c09566",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "culture",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Railways",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353121",
+   "text": {
+    "title": "Union Minister Jyotiraditya Scindia Presents Yuva Bharat Postal Quiz Awards",
+    "one_liner": "Union Minister Jyotiraditya M. Scindia presented awards at the Yuva Bharat Postal Quiz National Finale and released a stamp on Jataka Tales.",
+    "summary": "Union Minister for Communications Shri Jyotiraditya M. Scindia presided over the National Finale of the Yuva Bharat Postal Quiz in New Delhi on December 22, 2026. Participants from West Bengal emerged as winners, followed by Tamil Nadu as first runners-up and Gujarat as second runners-up. The Minister announced that the quiz will be held annually and released a commemorative postage stamp on Jataka Tales. He also noted that the Post Office Savings Bank has over 41 crore accounts.",
+    "key_points": [
+     "Event: Yuva Bharat Postal Quiz National Finale in New Delhi.",
+     "Winners: Aditya Jaiswal and Kinshuk Halder from West Bengal.",
+     "Key Release: Commemorative Postage Stamp on Jataka Tales.",
+     "Key Milestone: Post Office Savings Bank crossed 41 crore accounts."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which state's participants emerged as winners of the Yuva Bharat Postal Quiz National Finale?",
+     "options": [
+      "Tamil Nadu",
+      "Gujarat",
+      "West Bengal",
+      "Maharashtra"
+     ],
+     "answer": 2,
+     "explanation": "Aditya Jaiswal and Kinshuk Halder from West Bengal emerged as the winners of the National Finale."
+    },
+    {
+     "question": "Which commemorative postage stamp was released by the Minister during the event?",
+     "options": [
+      "Panchatantra Tales",
+      "Jataka Tales",
+      "Akbar-Birbal Stories",
+      "Hitopadesha Tales"
+     ],
+     "answer": 1,
+     "explanation": "The Union Minister released a Commemorative Postage Stamp on Jataka Tales during the event."
+    }
+   ],
+   "mcq": {
+    "question": "Which state's participants emerged as winners of the Yuva Bharat Postal Quiz National Finale?",
+    "options": [
+     "Tamil Nadu",
+     "Gujarat",
+     "West Bengal",
+     "Maharashtra"
+    ],
+    "answer": 2,
+    "explanation": "Aditya Jaiswal and Kinshuk Halder from West Bengal emerged as the winners of the National Finale."
+   },
+   "gk": [
+    "Headquarters of India Post: New Delhi",
+    "India Post was established in 1854",
+    "Headquarters of Ministry of Communications: New Delhi"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Union Minister Jyotiraditya Scindia Presents Yuva Bharat Postal Quiz Awards",
+    "one_liner": "Union Minister Jyotiraditya M. Scindia presented awards at the Yuva Bharat Postal Quiz National Finale and released a stamp on Jataka Tales.",
+    "summary": "Union Minister for Communications Shri Jyotiraditya M. Scindia presided over the National Finale of the Yuva Bharat Postal Quiz in New Delhi on December 22, 2026. Participants from West Bengal emerged as winners, followed by Tamil Nadu as first runners-up and Gujarat as second runners-up. The Minister announced that the quiz will be held annually and released a commemorative postage stamp on Jataka Tales. He also noted that the Post Office Savings Bank has over 41 crore accounts.",
+    "key_points": [
+     "Event: Yuva Bharat Postal Quiz National Finale in New Delhi.",
+     "Winners: Aditya Jaiswal and Kinshuk Halder from West Bengal.",
+     "Key Release: Commemorative Postage Stamp on Jataka Tales.",
+     "Key Milestone: Post Office Savings Bank crossed 41 crore accounts."
+    ]
+   }
+  },
+  {
+   "id": "d7ee6dd54c48",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353130",
+   "text": {
+    "title": "Union Cabinet Approved Container Manufacturing Promotion Scheme with ₹10,000 Crore Outlay",
+    "one_liner": "The Union Cabinet approved the Container Manufacturing Promotion Scheme with an outlay of ₹10,000 crore up to FY 2039-40.",
+    "summary": "The Union Cabinet approved the Container Manufacturing Promotion Scheme (CMPS) with a total budgetary outlay of ₹10,000 crore up to FY 2039-40. The scheme aims to establish a globally competitive container manufacturing ecosystem, reduce import dependence, and expand domestic capacity to 7.5 lakh TEUs. It includes ₹859 crore for interest subvention, ₹8,891 crore for operational expenditure assistance, and ₹150 crore for testing and certification. The scheme mandates a domestic content requirement starting at 70 percent up to FY 2031-32.",
+    "key_points": [
+     "Total Outlay: ₹10,000 crore up to FY 2039-40.",
+     "Target Capacity: Indicative annual capacity level of 7.5 lakh TEUs.",
+     "Financial Components: ₹859 crore interest subvention, ₹8,891 crore operational expenditure assistance, ₹150 crore testing and certification.",
+     "Domestic Content Requirement: 70% up to FY 2031-32, increasing to 90% from FY 2032-33."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the total budgetary outlay of the Container Manufacturing Promotion Scheme (CMPS)?",
+     "options": [
+      "₹5,000 crore",
+      "₹10,000 crore",
+      "₹15,000 crore",
+      "₹20,000 crore"
+     ],
+     "answer": 1,
+     "explanation": "The Container Manufacturing Promotion Scheme was approved with a total budgetary outlay of ₹10,000 crore."
+    },
+    {
+     "question": "What is the minimum domestic content requirement under the scheme up to FY 2031-32?",
+     "options": [
+      "50%",
+      "60%",
+      "70%",
+      "90%"
+     ],
+     "answer": 2,
+     "explanation": "The scheme provides for minimum domestic content requirements of 70% up to FY 2031-32."
+    }
+   ],
+   "mcq": {
+    "question": "What is the total budgetary outlay of the Container Manufacturing Promotion Scheme (CMPS)?",
+    "options": [
+     "₹5,000 crore",
+     "₹10,000 crore",
+     "₹15,000 crore",
+     "₹20,000 crore"
+    ],
+    "answer": 1,
+    "explanation": "The Container Manufacturing Promotion Scheme was approved with a total budgetary outlay of ₹10,000 crore."
+   },
+   "gk": [],
+   "importance": 9,
+   "en": {
+    "title": "Union Cabinet Approved Container Manufacturing Promotion Scheme with ₹10,000 Crore Outlay",
+    "one_liner": "The Union Cabinet approved the Container Manufacturing Promotion Scheme with an outlay of ₹10,000 crore up to FY 2039-40.",
+    "summary": "The Union Cabinet approved the Container Manufacturing Promotion Scheme (CMPS) with a total budgetary outlay of ₹10,000 crore up to FY 2039-40. The scheme aims to establish a globally competitive container manufacturing ecosystem, reduce import dependence, and expand domestic capacity to 7.5 lakh TEUs. It includes ₹859 crore for interest subvention, ₹8,891 crore for operational expenditure assistance, and ₹150 crore for testing and certification. The scheme mandates a domestic content requirement starting at 70 percent up to FY 2031-32.",
+    "key_points": [
+     "Total Outlay: ₹10,000 crore up to FY 2039-40.",
+     "Target Capacity: Indicative annual capacity level of 7.5 lakh TEUs.",
+     "Financial Components: ₹859 crore interest subvention, ₹8,891 crore operational expenditure assistance, ₹150 crore testing and certification.",
+     "Domestic Content Requirement: 70% up to FY 2031-32, increasing to 90% from FY 2032-33."
+    ]
+   }
+  },
+  {
+   "id": "84d38236f3eb",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353221",
+   "text": {
+    "title": "New Risks Covered Under Pradhan Mantri Fasal Bima Yojana",
+    "one_liner": "States can now include wild animal attacks as an add-on cover under the Pradhan Mantri Fasal Bima Yojana at their own cost.",
+    "summary": "The Pradhan Mantri Fasal Bima Yojana (PMFBY) has been updated to allow states to notify crop losses caused by wild animals as an add-on cover, provided they bear the cost. Previously, these losses were excluded as they were considered preventable. Additionally, the scheme provides coverage for inundation for all notified crops, with specific exceptions for hydrophilic crops like paddy and sugarcane in localized claim scenarios. A committee has also established SOPs for these risks.",
+    "key_points": [
+     "PMFBY was introduced in the 2016-17 crop year.",
+     "Wild animal attack coverage is an add-on at the state's expense.",
+     "Inundation is a covered risk for all notified crops under the scheme.",
+     "A committee was formed to define modalities for wild animal attacks and inundation."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Who bears the cost for the add-on cover of crop losses due to wild animal attacks under PMFBY?",
+     "options": [
+      "Central Government",
+      "Farmers",
+      "Insurance Companies",
+      "State Government"
+     ],
+     "answer": 3,
+     "explanation": "The release states that wild animal attack losses are covered as an add-on at the cost of the State Government."
+    },
+    {
+     "question": "In which year was the Pradhan Mantri Fasal Bima Yojana (PMFBY) introduced?",
+     "options": [
+      "2014-15",
+      "2015-16",
+      "2016-17",
+      "2017-18"
+     ],
+     "answer": 2,
+     "explanation": "The PMFBY was introduced in the country from 2016-17."
+    }
+   ],
+   "mcq": {
+    "question": "Who bears the cost for the add-on cover of crop losses due to wild animal attacks under PMFBY?",
+    "options": [
+     "Central Government",
+     "Farmers",
+     "Insurance Companies",
+     "State Government"
+    ],
+    "answer": 3,
+    "explanation": "The release states that wild animal attack losses are covered as an add-on at the cost of the State Government."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "New Risks Covered Under Pradhan Mantri Fasal Bima Yojana",
+    "one_liner": "States can now include wild animal attacks as an add-on cover under the Pradhan Mantri Fasal Bima Yojana at their own cost.",
+    "summary": "The Pradhan Mantri Fasal Bima Yojana (PMFBY) has been updated to allow states to notify crop losses caused by wild animals as an add-on cover, provided they bear the cost. Previously, these losses were excluded as they were considered preventable. Additionally, the scheme provides coverage for inundation for all notified crops, with specific exceptions for hydrophilic crops like paddy and sugarcane in localized claim scenarios. A committee has also established SOPs for these risks.",
+    "key_points": [
+     "PMFBY was introduced in the 2016-17 crop year.",
+     "Wild animal attack coverage is an add-on at the state's expense.",
+     "Inundation is a covered risk for all notified crops under the scheme.",
+     "A committee was formed to define modalities for wild animal attacks and inundation."
+    ]
+   }
+  },
+  {
+   "id": "63e319c4b039",
+   "date": "2026-12-22",
+   "time": "2026-12-22T18:31+05:30",
+   "category": "banking",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "Bank",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "RBI",
+   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237",
+   "text": {
+    "title": "RBI Conducts Yield and Price Based Auction of State Government Securities",
+    "one_liner": "The Reserve Bank of India announced the results of the yield and price-based auction of State Government Securities for various Indian states.",
+    "summary": "The Reserve Bank of India (RBI) conducted an auction for State Government Securities (SGS) to raise funds for multiple states. The total amount intended to be raised was ₹36,550 crore, with a total accepted amount of ₹35,619.356 crore. Several states, including Assam, Bihar, Chhattisgarh, Gujarat, Haryana, Jammu and Kashmir, Karnataka, Kerala, Odisha, Sikkim, Tamil Nadu, Uttar Pradesh, and Uttarakhand, participated in the re-issue of various securities with differing tenors and yields.",
+    "key_points": [
+     "Total amount intended to be raised was ₹36,550 crore.",
+     "Total amount accepted by the states was ₹35,619.356 crore.",
+     "Jharkhand did not accept any amount in the auction for its securities.",
+     "The auction involved re-issue of various State Government Securities with different tenors."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What was the total amount accepted by states in the recent RBI auction of State Government Securities?",
+     "options": [
+      "₹36,550 crore",
+      "₹35,619.356 crore",
+      "₹35,500 crore",
+      "₹36,000 crore"
+     ],
+     "answer": 1,
+     "explanation": "The RBI press release states that the total amount accepted was ₹35,619.356 crore against the intended ₹36,550 crore."
+    },
+    {
+     "question": "Which state did not accept any amount in the recent auction of State Government Securities?",
+     "options": [
+      "Assam",
+      "Uttarakhand",
+      "Jharkhand",
+      "Chhattisgarh"
+     ],
+     "answer": 2,
+     "explanation": "According to the release, Jharkhand did not accept any amount in the re-issue of its specified securities."
+    }
+   ],
+   "mcq": {
+    "question": "What was the total amount accepted by states in the recent RBI auction of State Government Securities?",
+    "options": [
+     "₹36,550 crore",
+     "₹35,619.356 crore",
+     "₹35,500 crore",
+     "₹36,000 crore"
+    ],
+    "answer": 1,
+    "explanation": "The RBI press release states that the total amount accepted was ₹35,619.356 crore against the intended ₹36,550 crore."
+   },
+   "gk": [
+    "Headquarters of Reserve Bank of India: Mumbai",
+    "Reserve Bank of India was established in 1935"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "RBI Conducts Yield and Price Based Auction of State Government Securities",
+    "one_liner": "The Reserve Bank of India announced the results of the yield and price-based auction of State Government Securities for various Indian states.",
+    "summary": "The Reserve Bank of India (RBI) conducted an auction for State Government Securities (SGS) to raise funds for multiple states. The total amount intended to be raised was ₹36,550 crore, with a total accepted amount of ₹35,619.356 crore. Several states, including Assam, Bihar, Chhattisgarh, Gujarat, Haryana, Jammu and Kashmir, Karnataka, Kerala, Odisha, Sikkim, Tamil Nadu, Uttar Pradesh, and Uttarakhand, participated in the re-issue of various securities with differing tenors and yields.",
+    "key_points": [
+     "Total amount intended to be raised was ₹36,550 crore.",
+     "Total amount accepted by the states was ₹35,619.356 crore.",
+     "Jharkhand did not accept any amount in the auction for its securities.",
+     "The auction involved re-issue of various State Government Securities with different tenors."
+    ]
+   }
+  },
+  {
    "id": "9949c1859e37",
    "date": "2026-12-22",
    "time": "2026-12-22T14:34+05:30",

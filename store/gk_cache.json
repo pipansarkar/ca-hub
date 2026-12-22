@@ -5250,5 +5250,81 @@
 "organisation:True:all india institutes of medical sciences": {
 "at": "2026-12-22",
 "facts": []
+},
+"organisation:True:sadguru seva sangh trust": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:bharat electronics limited": {
+"at": "2026-12-22",
+"facts": [
+{
+"en": "Headquarters of Bharat Electronics: Bengaluru",
+"bn": "ভারত ইলেকট্রনিক্স-এর সদর দপ্তর: বেঙ্গালুরু",
+"hi": "भारत इलैक्ट्रॉनिक्स लिमिटेड का मुख्यालय: बेंगलुरु",
+"mr": "भारत इलेक्ट्रॉनिक्स चे मुख्यालय: बंगळूर"
+},
+{
+"en": "Bharat Electronics was established in 1954",
+"bn": "ভারত ইলেকট্রনিক্স প্রতিষ্ঠিত হয় 1954 সালে",
+"hi": "भारत इलैक्ट्रॉनिक्स लिमिटेड की स्थापना: 1954",
+"mr": "भारत इलेक्ट्रॉनिक्स ची स्थापना: 1954"
+}
+]
+},
+"organisation:True:agriculture university, jodhpur": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:indo-tibetan border police": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:denzong agriculture co-operative society ltd.": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:national pharmaceutical pricing authority": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:national institute of pharmaceutical education and research, s.a.s. nagar": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:wellwith india pvt. ltd.": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:department of biotechnology": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:csir-institute of microbial technology": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:False:jet propulsion laboratory": {
+"at": "2026-12-22",
+"facts": [
+{
+"en": "Headquarters of Jewish Public Library: Montreal"
+},
+{
+"en": "Jewish Public Library was established in 1914"
+}
+]
+},
+"organisation:True:coconut development board": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:new india assurance company": {
+"at": "2026-12-22",
+"facts": []
+},
+"organisation:True:bls international services ltd": {
+"at": "2026-12-22",
+"facts": []
 }
 }
