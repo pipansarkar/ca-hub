@@ -2,6 +2,307 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "9696d97dca7d",
+   "date": "2026-12-23",
+   "time": "2026-12-23T23:03+05:30",
+   "category": "science",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354311",
+   "text": {
+    "title": "India Deploys 43 Indigenous Supercomputers Under National Supercomputing Mission",
+    "one_liner": "Under the National Supercomputing Mission, India has deployed 43 indigenous supercomputers with a total computing capacity of 100 Petaflops.",
+    "summary": "The National Supercomputing Mission (NSM), launched in 2015 with a Rs. 4,500 crore budget, has successfully deployed 43 indigenous supercomputers across India, achieving a total capacity of 100 Petaflops. Implemented by MeitY and DST through C-DAC and IISc, the mission has fostered self-reliance by developing critical components like the Rudra server board, high-speed networks, and cooling technologies. These systems support 19,000+ researchers and numerous startups, with seven additional supercomputers currently under deployment to exceed 125 Petaflops.",
+    "key_points": [
+     "NSM initiated in April 2015 with a budget of Rs. 4,500 crore.",
+     "43 supercomputers deployed with a total capacity of 100 Petaflops.",
+     "PARAM PRAGYA, an AI-powered supercomputer, launched at IIT Delhi in August 2026.",
+     "Indigenous technologies include Rudra server boards and 200 Gbps inter-communication networks."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the total computing capacity of the 43 supercomputers deployed under the NSM?",
+     "options": [
+      "125 Petaflops",
+      "100 Petaflops",
+      "250 Petaflops",
+      "50 Petaflops"
+     ],
+     "answer": 1,
+     "explanation": "The release states that 43 supercomputers with a total computing power of approx. 100 Petaflops have been deployed."
+    },
+    {
+     "question": "Which institutions are primarily responsible for implementing the National Supercomputing Mission?",
+     "options": [
+      "MeitY and DST through C-DAC and IISc",
+      "ISRO and DRDO through IIT Delhi",
+      "Ministry of Education and NITI Aayog",
+      "MeitY and Ministry of Finance"
+     ],
+     "answer": 0,
+     "explanation": "The NSM is jointly implemented by MeitY and DST through C-DAC, Pune and IISc, Bengaluru."
+    }
+   ],
+   "mcq": {
+    "question": "What is the total computing capacity of the 43 supercomputers deployed under the NSM?",
+    "options": [
+     "125 Petaflops",
+     "100 Petaflops",
+     "250 Petaflops",
+     "50 Petaflops"
+    ],
+    "answer": 1,
+    "explanation": "The release states that 43 supercomputers with a total computing power of approx. 100 Petaflops have been deployed."
+   },
+   "gk": [
+    "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "Ministry of Electronics and Information Technology was established in 2016",
+    "Headquarters of Indian Institute of Science, Bengaluru: Bengaluru",
+    "Indian Institute of Science, Bengaluru was established in 1909"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "India Deploys 43 Indigenous Supercomputers Under National Supercomputing Mission",
+    "one_liner": "Under the National Supercomputing Mission, India has deployed 43 indigenous supercomputers with a total computing capacity of 100 Petaflops.",
+    "summary": "The National Supercomputing Mission (NSM), launched in 2015 with a Rs. 4,500 crore budget, has successfully deployed 43 indigenous supercomputers across India, achieving a total capacity of 100 Petaflops. Implemented by MeitY and DST through C-DAC and IISc, the mission has fostered self-reliance by developing critical components like the Rudra server board, high-speed networks, and cooling technologies. These systems support 19,000+ researchers and numerous startups, with seven additional supercomputers currently under deployment to exceed 125 Petaflops.",
+    "key_points": [
+     "NSM initiated in April 2015 with a budget of Rs. 4,500 crore.",
+     "43 supercomputers deployed with a total capacity of 100 Petaflops.",
+     "PARAM PRAGYA, an AI-powered supercomputer, launched at IIT Delhi in August 2026.",
+     "Indigenous technologies include Rudra server boards and 200 Gbps inter-communication networks."
+    ]
+   }
+  },
+  {
+   "id": "4d59f1ff10ca",
+   "date": "2026-12-23",
+   "time": "2026-12-23T23:03+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354162",
+   "text": {
+    "title": "MoSJE Strengthens SC Entrepreneurship via Venture Capital Fund",
+    "one_liner": "The Venture Capital Fund for Scheduled Castes has disbursed Rs. 474.71 crore to 143 beneficiaries to promote entrepreneurship among SC communities.",
+    "summary": "The Ministry of Social Justice and Empowerment's Venture Capital Fund for Scheduled Castes (VCF-SC) has supported 143 entrepreneurs with Rs. 474.71 crore between FY 2014-15 and FY 2026-27. Additionally, the Ambedkar Social Innovation and Incubation Mission (ASIIM) has funded 108 companies. The scheme is sector-agnostic, excluding trading, and covers areas like IT, healthcare, and agriculture. Maharashtra leads in ASIIM incubation funding, while Andhra Pradesh received Rs. 59.98 crore for 12 beneficiaries.",
+    "key_points": [
+     "Rs. 474.71 crore disbursed to 143 SC beneficiaries since FY 2014-15.",
+     "108 companies selected for incubation under ASIIM since FY 2020-21.",
+     "Maharashtra recorded the highest number of ASIIM-funded companies (52).",
+     "The scheme is sector-agnostic, excluding trading activities."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which activity is explicitly excluded from the Venture Capital Fund for Scheduled Castes?",
+     "options": [
+      "Information Technology",
+      "Trading",
+      "Healthcare",
+      "Agriculture"
+     ],
+     "answer": 1,
+     "explanation": "The scheme is sector-agnostic and supports various sectors except for trading."
+    },
+    {
+     "question": "Which state recorded the highest number of companies selected for incubation under ASIIM?",
+     "options": [
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Maharashtra",
+      "Uttar Pradesh"
+     ],
+     "answer": 2,
+     "explanation": "Maharashtra recorded the highest number of companies selected for incubation funding under ASIIM with 52 companies."
+    }
+   ],
+   "mcq": {
+    "question": "Which activity is explicitly excluded from the Venture Capital Fund for Scheduled Castes?",
+    "options": [
+     "Information Technology",
+     "Trading",
+     "Healthcare",
+     "Agriculture"
+    ],
+    "answer": 1,
+    "explanation": "The scheme is sector-agnostic and supports various sectors except for trading."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "MoSJE Strengthens SC Entrepreneurship via Venture Capital Fund",
+    "one_liner": "The Venture Capital Fund for Scheduled Castes has disbursed Rs. 474.71 crore to 143 beneficiaries to promote entrepreneurship among SC communities.",
+    "summary": "The Ministry of Social Justice and Empowerment's Venture Capital Fund for Scheduled Castes (VCF-SC) has supported 143 entrepreneurs with Rs. 474.71 crore between FY 2014-15 and FY 2026-27. Additionally, the Ambedkar Social Innovation and Incubation Mission (ASIIM) has funded 108 companies. The scheme is sector-agnostic, excluding trading, and covers areas like IT, healthcare, and agriculture. Maharashtra leads in ASIIM incubation funding, while Andhra Pradesh received Rs. 59.98 crore for 12 beneficiaries.",
+    "key_points": [
+     "Rs. 474.71 crore disbursed to 143 SC beneficiaries since FY 2014-15.",
+     "108 companies selected for incubation under ASIIM since FY 2020-21.",
+     "Maharashtra recorded the highest number of ASIIM-funded companies (52).",
+     "The scheme is sector-agnostic, excluding trading activities."
+    ]
+   }
+  },
+  {
+   "id": "f0913ddf644b",
+   "date": "2026-12-23",
+   "time": "2026-12-23T23:03+05:30",
+   "category": "national",
+   "region": "karnataka",
+   "state": "Karnataka",
+   "tags": [
+    "Police Bharti",
+    "SSC"
+   ],
+   "source_name": "PIB Bengaluru",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354293",
+   "text": {
+    "title": "CISF Holds All India CASOs Conference 2026 in Bengaluru",
+    "one_liner": "The CISF hosted the All India CASOs Conference 2026 in Bengaluru, focusing on airport security, service quality, and inter-agency coordination.",
+    "summary": "The Central Industrial Security Force (CISF) conducted the All India CASOs Conference 2026 in Bengaluru to discuss aviation security challenges. The Director General launched three digital platforms: APS website, e-Sanchay, and e-Samiksha to streamline reporting and audits. Key themes included balancing passenger convenience with security, addressing hoax threats, and integrating AI and anti-drone technology. The conference emphasized the 'Security, Service and Trust' (SST) approach and the necessity of seamless coordination among aviation stakeholders.",
+    "key_points": [
+     "Conference held in Bengaluru for Chief Airport Security Officers.",
+     "Three digital platforms launched: APS website, e-Sanchay, and e-Samiksha.",
+     "Focus on 'Security, Service and Trust' (SST) as the foundational approach.",
+     "Discussions covered AI, anti-drone systems, and managing hoax bomb threats."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What are the three digital platforms launched by the CISF Airport Sector?",
+     "options": [
+      "APS website, e-Sanchay, e-Samiksha",
+      "e-Security, e-Audit, e-Portal",
+      "Airport-Connect, e-Report, e-Track",
+      "CISF-Net, e-Sanchay, e-Audit"
+     ],
+     "answer": 0,
+     "explanation": "The Director General launched the APS website, e-Sanchay for reports, and e-Samiksha for audit tracking."
+    },
+    {
+     "question": "What is the foundational approach of the CISF at airports as mentioned by the Director General?",
+     "options": [
+      "Surveillance, Speed and Technology",
+      "Security, Service and Trust",
+      "Safety, Security and Surveillance",
+      "Service, Technology and Trust"
+     ],
+     "answer": 1,
+     "explanation": "The Director General stated that Security, Service and Trust (SST) remains the foundational approach of CISF at airports."
+    }
+   ],
+   "mcq": {
+    "question": "What are the three digital platforms launched by the CISF Airport Sector?",
+    "options": [
+     "APS website, e-Sanchay, e-Samiksha",
+     "e-Security, e-Audit, e-Portal",
+     "Airport-Connect, e-Report, e-Track",
+     "CISF-Net, e-Sanchay, e-Audit"
+    ],
+    "answer": 0,
+    "explanation": "The Director General launched the APS website, e-Sanchay for reports, and e-Samiksha for audit tracking."
+   },
+   "gk": [],
+   "importance": 6,
+   "en": {
+    "title": "CISF Holds All India CASOs Conference 2026 in Bengaluru",
+    "one_liner": "The CISF hosted the All India CASOs Conference 2026 in Bengaluru, focusing on airport security, service quality, and inter-agency coordination.",
+    "summary": "The Central Industrial Security Force (CISF) conducted the All India CASOs Conference 2026 in Bengaluru to discuss aviation security challenges. The Director General launched three digital platforms: APS website, e-Sanchay, and e-Samiksha to streamline reporting and audits. Key themes included balancing passenger convenience with security, addressing hoax threats, and integrating AI and anti-drone technology. The conference emphasized the 'Security, Service and Trust' (SST) approach and the necessity of seamless coordination among aviation stakeholders.",
+    "key_points": [
+     "Conference held in Bengaluru for Chief Airport Security Officers.",
+     "Three digital platforms launched: APS website, e-Sanchay, and e-Samiksha.",
+     "Focus on 'Security, Service and Trust' (SST) as the foundational approach.",
+     "Discussions covered AI, anti-drone systems, and managing hoax bomb threats."
+    ]
+   }
+  },
+  {
+   "id": "209ae26b28b0",
+   "date": "2026-12-23",
+   "time": "2026-12-23T23:03+05:30",
+   "category": "science",
+   "region": "kerala",
+   "state": "Kerala",
+   "tags": [
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Thiruvananthapuram",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354226",
+   "text": {
+    "title": "ICAR-CTCRI Celebrates Kisan Diwas with Focus on Tribal Farmer Empowerment",
+    "one_liner": "ICAR-CTCRI organized Kisan Diwas in Thiruvananthapuram to promote advanced tuber crop technologies and sustainable agricultural practices among tribal farming communities.",
+    "summary": "On Kisan Diwas, the ICAR-Central Tuber Crops Research Institute (ICAR-CTCRI) in Thiruvananthapuram hosted a program to empower tribal farmers. The event focused on leveraging advanced tuber crop technologies—such as cassava, sweet potato, and yams—to enhance nutritional security and climate resilience. Around 100 tribal farmers from Nedumangad participated in technical sessions and interactions with scientists, aimed at bridging the gap between research and grassroots agricultural application to ensure sustainable livelihoods and environmental health.",
+    "key_points": [
+     "Kisan Diwas was celebrated at ICAR-CTCRI, Thiruvananthapuram on 23 December 2026.",
+     "The event focused on empowering tribal farmers through advanced tuber crop technologies.",
+     "Approximately 100 tribal farmers from Nedumangad participated in the program.",
+     "Key tuber crops discussed included cassava, sweet potato, yams, taro, and elephant foot yam."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where is the headquarters of the ICAR-Central Tuber Crops Research Institute (ICAR-CTCRI) located?",
+     "options": [
+      "New Delhi",
+      "Thiruvananthapuram",
+      "Hyderabad",
+      "Bengaluru"
+     ],
+     "answer": 1,
+     "explanation": "The ICAR-CTCRI is located in Thiruvananthapuram, Kerala."
+    },
+    {
+     "question": "Which of the following is NOT a tropical tuber crop mentioned in the ICAR-CTCRI program?",
+     "options": [
+      "Cassava",
+      "Sweet potato",
+      "Wheat",
+      "Elephant foot yam"
+     ],
+     "answer": 2,
+     "explanation": "Wheat is a cereal crop, not a tropical tuber crop."
+    }
+   ],
+   "mcq": {
+    "question": "Where is the headquarters of the ICAR-Central Tuber Crops Research Institute (ICAR-CTCRI) located?",
+    "options": [
+     "New Delhi",
+     "Thiruvananthapuram",
+     "Hyderabad",
+     "Bengaluru"
+    ],
+    "answer": 1,
+    "explanation": "The ICAR-CTCRI is located in Thiruvananthapuram, Kerala."
+   },
+   "gk": [
+    "Capital of Kerala: Thiruvananthapuram"
+   ],
+   "importance": 5,
+   "en": {
+    "title": "ICAR-CTCRI Celebrates Kisan Diwas with Focus on Tribal Farmer Empowerment",
+    "one_liner": "ICAR-CTCRI organized Kisan Diwas in Thiruvananthapuram to promote advanced tuber crop technologies and sustainable agricultural practices among tribal farming communities.",
+    "summary": "On Kisan Diwas, the ICAR-Central Tuber Crops Research Institute (ICAR-CTCRI) in Thiruvananthapuram hosted a program to empower tribal farmers. The event focused on leveraging advanced tuber crop technologies—such as cassava, sweet potato, and yams—to enhance nutritional security and climate resilience. Around 100 tribal farmers from Nedumangad participated in technical sessions and interactions with scientists, aimed at bridging the gap between research and grassroots agricultural application to ensure sustainable livelihoods and environmental health.",
+    "key_points": [
+     "Kisan Diwas was celebrated at ICAR-CTCRI, Thiruvananthapuram on 23 December 2026.",
+     "The event focused on empowering tribal farmers through advanced tuber crop technologies.",
+     "Approximately 100 tribal farmers from Nedumangad participated in the program.",
+     "Key tuber crops discussed included cassava, sweet potato, yams, taro, and elephant foot yam."
+    ]
+   }
+  },
+  {
    "id": "d0f3de12d277",
    "date": "2026-12-23",
    "time": "2026-12-23T19:56+05:30",

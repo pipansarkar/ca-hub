@@ -5510,5 +5510,26 @@
 "organisation:True:ministry of personnel, public grievances & pensions": {
 "at": "2026-12-23",
 "facts": []
+},
+"organisation:True:indian institute of science": {
+"at": "2026-12-23",
+"facts": [
+{
+"en": "Headquarters of Indian Institute of Science, Bengaluru: Bengaluru",
+"bn": "ভারতীয় বিজ্ঞান সংস্থা-এর সদর দপ্তর: বেঙ্গালুরু",
+"hi": "भारतीय विज्ञान संस्थान, बेंगलूरु का मुख्यालय: बेंगलुरु",
+"mr": "भारतीय विज्ञान संस्था चे मुख्यालय: बंगळूर"
+},
+{
+"en": "Indian Institute of Science, Bengaluru was established in 1909",
+"bn": "ভারতীয় বিজ্ঞান সংস্থা প্রতিষ্ঠিত হয় 1909 সালে",
+"hi": "भारतीय विज्ञान संस्थान, बेंगलूरु की स्थापना: 1909",
+"mr": "भारतीय विज्ञान संस्था ची स्थापना: 1909"
+}
+]
+},
+"organisation:True:central industrial security force": {
+"at": "2026-12-23",
+"facts": []
 }
 }

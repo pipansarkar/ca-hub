@@ -1,5 +1,720 @@
 [
  {
+  "id": "9696d97dca7d",
+  "date": "2026-12-23",
+  "time": "2026-12-23T23:03+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354311",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "India Deploys 43 Indigenous Supercomputers Under National Supercomputing Mission",
+    "one_liner": "Under the National Supercomputing Mission, India has deployed 43 indigenous supercomputers with a total computing capacity of 100 Petaflops.",
+    "summary": "The National Supercomputing Mission (NSM), launched in 2015 with a Rs. 4,500 crore budget, has successfully deployed 43 indigenous supercomputers across India, achieving a total capacity of 100 Petaflops. Implemented by MeitY and DST through C-DAC and IISc, the mission has fostered self-reliance by developing critical components like the Rudra server board, high-speed networks, and cooling technologies. These systems support 19,000+ researchers and numerous startups, with seven additional supercomputers currently under deployment to exceed 125 Petaflops.",
+    "points": [
+     "NSM initiated in April 2015 with a budget of Rs. 4,500 crore.",
+     "43 supercomputers deployed with a total capacity of 100 Petaflops.",
+     "PARAM PRAGYA, an AI-powered supercomputer, launched at IIT Delhi in August 2026.",
+     "Indigenous technologies include Rudra server boards and 200 Gbps inter-communication networks."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the total computing capacity of the 43 supercomputers deployed under the NSM?",
+      "options": [
+       "125 Petaflops",
+       "100 Petaflops",
+       "250 Petaflops",
+       "50 Petaflops"
+      ],
+      "explanation": "The release states that 43 supercomputers with a total computing power of approx. 100 Petaflops have been deployed."
+     },
+     {
+      "question": "Which institutions are primarily responsible for implementing the National Supercomputing Mission?",
+      "options": [
+       "MeitY and DST through C-DAC and IISc",
+       "ISRO and DRDO through IIT Delhi",
+       "Ministry of Education and NITI Aayog",
+       "MeitY and Ministry of Finance"
+      ],
+      "explanation": "The NSM is jointly implemented by MeitY and DST through C-DAC, Pune and IISc, Bengaluru."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ন্যাশনাল সুপারকম্পিউটিং মিশন (National Supercomputing Mission - NSM)-এর অধীনে ৪৩টি দেশীয় সুপারকম্পিউটার মোতায়েন করেছে ভারত",
+    "one_liner": "ন্যাশনাল সুপারকম্পিউটিং মিশনের অধীনে ভারত ১০০ পেটাফ্লপসের মোট কম্পিউটিং ক্ষমতা সম্পন্ন ৪৩টি দেশীয় সুপারকম্পিউটার মোতায়েন করেছে।",
+    "summary": "২০১৫ সালে ৪,৫০০ কোটি টাকা বাজেটে চালু হওয়া ন্যাশনাল সুপারকম্পিউটিং মিশন (NSM), ভারতজুড়ে ৪৩টি দেশীয় সুপারকম্পিউটার সফলভাবে মোতায়েন করেছে, যা মোট ১০০ পেটাফ্লপসের ক্ষমতা অর্জন করেছে। MeitY এবং DST কর্তৃক C-DAC এবং IISc-এর মাধ্যমে বাস্তবায়িত এই মিশনটি রুদ্র (Rudra) সার্ভার বোর্ড, উচ্চগতির নেটওয়ার্ক এবং কুলিং প্রযুক্তির মতো গুরুত্বপূর্ণ উপাদান বিকাশের মাধ্যমে স্বনির্ভরতা বৃদ্ধি করেছে। এই ব্যবস্থাগুলি ১৯,০০০+ গবেষক এবং অসংখ্য স্টার্টআপকে সাহায্য করে, এবং ১২৫ পেটাফ্লপস অতিক্রম করার জন্য বর্তমানে আরও সাতটি সুপারকম্পিউটার মোতায়েনের অধীনে রয়েছে।",
+    "points": [
+     "২০১৫ সালের এপ্রিলে ৪,৫০০ কোটি টাকা বাজেটে NSM শুরু হয়েছিল।",
+     "মোট ১০০ পেটাফ্লপস ক্ষমতাসম্পন্ন ৪৩টি সুপারকম্পিউটার মোতায়েন করা হয়েছে।",
+     "২০২৬ সালের আগস্টে IIT দিল্লি-তে এআই (AI) চালিত সুপারকম্পিউটার পরম প্রজ্ঞা (PARAM PRAGYA) চালু করা হয়েছে।",
+     "দেশীয় প্রযুক্তির মধ্যে রয়েছে রুদ্র সার্ভার বোর্ড এবং ২০০ Gbps ইন্টার-কমিউনিকেশন নেটওয়ার্ক।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "NSM-এর অধীনে মোতায়েন করা ৪৩টি সুপারকম্পিউটারের মোট কম্পিউটিং ক্ষমতা কত?",
+      "options": [
+       "১২৫ পেটাফ্লপস",
+       "১০০ পেটাফ্লপস",
+       "২৫০ পেটাফ্লপস",
+       "৫০ পেটাফ্লপস"
+      ],
+      "explanation": "বিজ্ঞপ্তিতে বলা হয়েছে যে প্রায় ১০০ পেটাফ্লপসের মোট কম্পিউটিং ক্ষমতা সম্পন্ন ৪৩টি সুপারকম্পিউটার মোতায়েন করা হয়েছে।"
+     },
+     {
+      "question": "ন্যাশনাল সুপারকম্পিউটিং মিশন বাস্তবায়নের জন্য মূল দায়িত্বে কোন কোন প্রতিষ্ঠান রয়েছে?",
+      "options": [
+       "C-DAC এবং IISc-এর মাধ্যমে MeitY এবং DST",
+       "IIT দিল্লির মাধ্যমে ISRO এবং DRDO",
+       "শিক্ষা মন্ত্রক এবং নীতি আয়োগ (NITI Aayog)",
+       "MeitY এবং অর্থ মন্ত্রক"
+      ],
+      "explanation": "NSM যৌথভাবে C-DAC, পুনে এবং IISc, বেঙ্গালুরুর মাধ্যমে MeitY এবং DST দ্বারা বাস্তবায়িত হয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत ने राष्ट्रीय सुपरकंप्यूटिंग मिशन (NSM) के तहत 43 स्वदेशी सुपरकंप्यूटर तैनात किए",
+    "one_liner": "राष्ट्रीय सुपरकंप्यूटिंग मिशन के तहत, भारत ने 100 पेटाफ्लॉप्स की कुल कंप्यूटिंग क्षमता वाले 43 स्वदेशी सुपरकंप्यूटर तैनात किए हैं।",
+    "summary": "राष्ट्रीय सुपरकंप्यूटिंग मिशन (NSM), जिसे 2015 में 4,500 करोड़ रुपये के बजट के साथ शुरू किया गया था, ने सफलतापूर्वक पूरे भारत में 43 स्वदेशी सुपरकंप्यूटर तैनात किए हैं, जिससे 100 पेटाफ्लॉप्स की कुल क्षमता हासिल हुई है। MeitY और DST द्वारा C-DAC और IISc के माध्यम से कार्यान्वित, इस मिशन ने रुद्र (Rudra) सर्वर बोर्ड, हाई-स्पीड नेटवर्क और कूलिंग तकनीकों जैसे महत्वपूर्ण घटकों को विकसित करके आत्मनिर्भरता को बढ़ावा दिया है। ये सिस्टम 19,000 से अधिक शोधकर्ताओं और कई स्टार्टअप्स का समर्थन करते हैं, और 125 पेटाफ्लॉप्स से अधिक क्षमता तक पहुँचने के लिए सात अतिरिक्त सुपरकंप्यूटर वर्तमान में तैनाती के चरण में हैं।",
+    "points": [
+     "NSM की शुरुआत अप्रैल 2015 में 4,500 करोड़ रुपये के बजट के साथ हुई थी।",
+     "100 पेटाफ्लॉप्स की कुल क्षमता के साथ 43 सुपरकंप्यूटर तैनात किए गए।",
+     "अगस्त 2026 में IIT दिल्ली में AI-संचालित सुपरकंप्यूटर 'PARAM PRAGYA' लॉन्च किया गया।",
+     "स्वदेशी तकनीकों में रुद्र (Rudra) सर्वर बोर्ड और 200 Gbps इंटर-कम्युनिकेशन नेटवर्क शामिल हैं।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "NSM के तहत तैनात 43 सुपरकंप्यूटरों की कुल कंप्यूटिंग क्षमता कितनी है?",
+      "options": [
+       "125 पेटाफ्लॉप्स",
+       "100 पेटाफ्लॉप्स",
+       "250 पेटाफ्लॉप्स",
+       "50 पेटाफ्लॉप्स"
+      ],
+      "explanation": "रिलीज में कहा गया है कि लगभग 100 पेटाफ्लॉप्स की कुल कंप्यूटिंग शक्ति वाले 43 सुपरकंप्यूटर तैनात किए गए हैं।"
+     },
+     {
+      "question": "राष्ट्रीय सुपरकंप्यूटिंग मिशन को लागू करने के लिए मुख्य रूप से कौन से संस्थान जिम्मेदार हैं?",
+      "options": [
+       "MeitY और DST, C-DAC और IISc के माध्यम से",
+       "ISRO और DRDO, IIT दिल्ली के माध्यम से",
+       "शिक्षा मंत्रालय और NITI Aayog",
+       "MeitY और वित्त मंत्रालय"
+      ],
+      "explanation": "NSM को संयुक्त रूप से MeitY और DST द्वारा C-DAC, पुणे और IISc, बेंगलुरु के माध्यम से कार्यान्वित किया जाता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नशनल सुपरकंप्युटिंग मिशन अंतर्गत भारताकडून ४३ स्वदेशी सुपरकंप्युटर तैनात",
+    "one_liner": "नशनल सुपरकंप्युटिंग मिशन (National Supercomputing Mission - NSM) अंतर्गत भारताने १०० पेटफ्लॉप्स (Petaflops) एकूण संगणकीय क्षमतेसह ४३ स्वदेशी सुपरकंप्युटर तैनात केले आहेत.",
+    "summary": "२०१५ मध्ये ४,५०० कोटी रुपयांच्या बजेटसह सुरू करण्यात आलेल्या नशनल सुपरकंप्युटिंग मिशनने (NSM) संपूर्ण भारतात ४३ स्वदेशी सुपरकंप्युटर यशस्वीपणे तैनात केले आहेत, ज्यामुळे १०० पेटफ्लॉप्सची एकूण क्षमता साध्य झाली आहे. सी-डॅक (C-DAC) आणि आयआयएससी (IISc) द्वारे मीटीवाय (MeitY) आणि डीएसटी (DST) मार्फत राबविण्यात आलेल्या या मिशनने रुद्रा (Rudra) सर्व्हर बोर्ड, हाय-स्पीड नेटवर्क आणि कुलिंग तंत्रज्ञान यांसारखे महत्त्वाचे घटक विकसित करून स्वावलंबनाला प्रोत्साहन दिले आहे. हे सिस्टम्स १९,००० हून अधिक संशोधकांना आणि अनेक स्टार्टअप्सना मदत करतात, तर १२५ पेटफ्लॉप्स ओलांडण्यासाठी सध्या आणखी सात सुपरकंप्युटर तैनात करण्याचे काम सुरू आहे.",
+    "points": [
+     "एप्रिल २०१५ मध्ये ४,५०० कोटी रुपयांच्या बजेटसह एनएमएम (NSM) सुरू करण्यात आले.",
+     "१०० पेटफ्लॉप्सच्या एकूण क्षमतेसह ४३ सुपरकंप्युटर तैनात करण्यात आले.",
+     "ऑगस्ट २०२६ मध्ये आयआयटी (IIT) दिल्ली येथे 'परम प्रज्ञा' (PARAM PRAGYA) हा एआय-प्रणित (AI-powered) सुपरकंप्युटर लाँच करण्यात आला.",
+     "स्वदेशी तंत्रज्ञानामध्ये रुद्रा सर्व्हर बोर्ड आणि २०० जीबीपीएस (Gbps) इंटर-कम्युनिकेशन नेटवर्कचा समावेश आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "एनएमएम (NSM) अंतर्गत तैनात केलेल्या ४३ सुपरकंप्युटरची एकूण संगणकीय क्षमता किती आहे?",
+      "options": [
+       "१२५ पेटफ्लॉप्स",
+       "१०० पेटफ्लॉप्स",
+       "२५० पेटफ्लॉप्स",
+       "५० पेटफ्लॉप्स"
+      ],
+      "explanation": "अहवालानुसार अंदाजे १०० पेटफ्लॉप्सची एकूण संगणकीय शक्ती असलेले ४३ सुपरकंप्युटर तैनात करण्यात आले आहेत."
+     },
+     {
+      "question": "नशनल सुपरकंप्युटिंग मिशन राबवण्यासाठी प्रामुख्याने कोणती संस्था जबाबदार आहेत?",
+      "options": [
+       "सी-डॅक (C-DAC) आणि आयआयएससी (IISc) मार्फत मीटीवाय (MeitY) आणि डीएसटी (DST)",
+       "आयआयटी (IIT) दिल्ली मार्फत इस्रो (ISRO) आणि डीआरडीओ (DRDO)",
+       "शिक्षण मंत्रालय आणि निती आयोग (NITI Aayog)",
+       "मीटीवाय (MeitY) आणि वित्त मंत्रालय"
+      ],
+      "explanation": "एनएमएम (NSM) हे पुणे येथील सी-डॅक (C-DAC) आणि बेंगळुरु येथील आयआयएससी (IISc) द्वारे मीटीवाय (MeitY) आणि डीएसटी (DST) द्वारे संयुक्तपणे राबवले जाते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Centre for Development of Advanced Computing",
+    "short": "C-DAC",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Institute of Science",
+    "short": "IISc",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   },
+   {
+    "en": "Headquarters of Indian Institute of Science, Bengaluru: Bengaluru",
+    "bn": "ভারতীয় বিজ্ঞান সংস্থা-এর সদর দপ্তর: বেঙ্গালুরু",
+    "hi": "भारतीय विज्ञान संस्थान, बेंगलूरु का मुख्यालय: बेंगलुरु",
+    "mr": "भारतीय विज्ञान संस्था चे मुख्यालय: बंगळूर"
+   },
+   {
+    "en": "Indian Institute of Science, Bengaluru was established in 1909",
+    "bn": "ভারতীয় বিজ্ঞান সংস্থা প্রতিষ্ঠিত হয় 1909 সালে",
+    "hi": "भारतीय विज्ञान संस्थान, बेंगलूरु की स्थापना: 1909",
+    "mr": "भारतीय विज्ञान संस्था ची स्थापना: 1909"
+   }
+  ]
+ },
+ {
+  "id": "4d59f1ff10ca",
+  "date": "2026-12-23",
+  "time": "2026-12-23T23:03+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354162",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "MoSJE Strengthens SC Entrepreneurship via Venture Capital Fund",
+    "one_liner": "The Venture Capital Fund for Scheduled Castes has disbursed Rs. 474.71 crore to 143 beneficiaries to promote entrepreneurship among SC communities.",
+    "summary": "The Ministry of Social Justice and Empowerment's Venture Capital Fund for Scheduled Castes (VCF-SC) has supported 143 entrepreneurs with Rs. 474.71 crore between FY 2014-15 and FY 2026-27. Additionally, the Ambedkar Social Innovation and Incubation Mission (ASIIM) has funded 108 companies. The scheme is sector-agnostic, excluding trading, and covers areas like IT, healthcare, and agriculture. Maharashtra leads in ASIIM incubation funding, while Andhra Pradesh received Rs. 59.98 crore for 12 beneficiaries.",
+    "points": [
+     "Rs. 474.71 crore disbursed to 143 SC beneficiaries since FY 2014-15.",
+     "108 companies selected for incubation under ASIIM since FY 2020-21.",
+     "Maharashtra recorded the highest number of ASIIM-funded companies (52).",
+     "The scheme is sector-agnostic, excluding trading activities."
+    ],
+    "static_gk": "The Venture Capital Fund for Scheduled Castes was launched to promote entrepreneurship among the SC population.",
+    "mcqs": [
+     {
+      "question": "Which activity is explicitly excluded from the Venture Capital Fund for Scheduled Castes?",
+      "options": [
+       "Information Technology",
+       "Trading",
+       "Healthcare",
+       "Agriculture"
+      ],
+      "explanation": "The scheme is sector-agnostic and supports various sectors except for trading."
+     },
+     {
+      "question": "Which state recorded the highest number of companies selected for incubation under ASIIM?",
+      "options": [
+       "Andhra Pradesh",
+       "Tamil Nadu",
+       "Maharashtra",
+       "Uttar Pradesh"
+      ],
+      "explanation": "Maharashtra recorded the highest number of companies selected for incubation funding under ASIIM with 52 companies."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভেনচার ক্যাপিটাল ফান্ডের মাধ্যমে তফসিলি জাতি (SC) উদ্যোক্তাদের শক্তিশালী করছে MoSJE",
+    "one_liner": "তফসিলি জাতি সম্প্রদায়ের মধ্যে উদ্যোক্তা মনোভাব প্রচার করতে ভেনচার ক্যাপিটাল ফান্ড ফর শিডিউলড কাস্টস ১৪৩ জন সুবিধোভোগীকে ৪৭৪.৭১ কোটি টাকা বিতরণ করেছে।",
+    "summary": "সামাজিক ন্যায়বিচার ও ক্ষমতায়ন মন্ত্রকের (Ministry of Social Justice and Empowerment - MoSJE) ভেনচার ক্যাপিটাল ফান্ড ফর শিডিউলড কাস্টস (VCF-SC) অর্থবর্ষ ২০১৪-১৫ থেকে অর্থবর্ষ ২০২৬-২৭-এর মধ্যে ১৪৩ জন উদ্যোক্তাকে ৪৭৪.৭১ কোটি টাকা দিয়ে সহায়তা করেছে। এছাড়া, আম্বেদকর সোশ্যাল ইনোভেশন অ্যান্ড ইনকিউবেশন মিশন (ASIIM) ১০৮টি সংস্থাকে অর্থায়ন করেছে। ট্রেডিং বা ব্যবসা বাদে এই প্রকল্পটি আইটি, স্বাস্থ্যসেবা এবং কৃষির মতো ক্ষেত্রগুলিকে অন্তর্ভুক্ত করে যে কোনও খাতের জন্য উন্মুক্ত। মহারাষ্ট্র ASIIM ইনকিউবেশন অর্থায়নে শীর্ষে রয়েছে, আর অন্ধ্রপ্রদেশ ১২ জন সুবিধোভোগীর জন্য ৫৯.৯৮ কোটি টাকা পেয়েছে।",
+    "points": [
+     "অর্থবর্ষ ২০১৪-১৫ থেকে ১৪৩ জন SC সুবিধোভোগীকে ৪৭৪.৭১ কোটি টাকা বিতরণ করা হয়েছে।",
+     "অর্থবর্ষ ২০২০-২১ থেকে ASIIM-এর অধীনে ইনকিউবেশনের জন্য ১০৮টি সংস্থা নির্বাচিত হয়েছে।",
+     "মহারাষ্ট্রে ASIIM-অর্থায়নপ্রাপ্ত সংস্থার সংখ্যা সর্বাধিক (৫২টি)।",
+     "ট্রেডিং বা বাণিজ্য সংক্রান্ত কার্যক্রম বাদ দিয়ে প্রকল্পটি সকল খাতের জন্য প্রযোজ্য (sector-agnostic)।"
+    ],
+    "static_gk": "তফসিলি জাতি (SC) জনসংখ্যার মধ্যে উদ্যোক্তা মনোভাবের বিকাশের জন্য ভেনচার ক্যাপিটাল ফান্ড ফর শিডিউলড কাস্টস চালু করা হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "ভেনচার ক্যাপিটাল ফান্ড ফর শিডিউলড কাস্টস থেকে কোন কার্যক্রমটি সুনির্দিষ্টভাবে বাদ দেওয়া হয়েছে?",
+      "options": [
+       "তথ্যপ্রযুক্তি (Information Technology)",
+       "ট্রেডিং (বাণিজ্য)",
+       "স্বাস্থ্যসেবা (Healthcare)",
+       "কৃষি (Agriculture)"
+      ],
+      "explanation": "এই প্রকল্পটি সকল খাতের জন্য উন্মুক্ত এবং ট্রেডিং বা বাণিজ্য ছাড়া বিভিন্ন ক্ষেত্রকে সহায়তা করে।"
+     },
+     {
+      "question": "ASIIM-এর অধীনে ইনকিউবেশনের জন্য নির্বাচিত সর্বাধিক সংখ্যক সংস্থা কোন রাজ্যে নথিভুক্ত হয়েছে?",
+      "options": [
+       "অন্ধ্রপ্রদেশ",
+       "তামিলনাড়ু",
+       "মহারাষ্ট্র",
+       "উত্তরপ্রদেশ"
+      ],
+      "explanation": "মহারাষ্ট্রে ASIIM-এর অধীনে ইনকিউবেশন অর্থায়নের জন্য সর্বাধিকভাবে ৫২টি সংস্থা নির্বাচিত হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सामाजिक न्याय और अधिकारिता मंत्रालय (MoSJE) ने वेंचर कैपिटल फंड के माध्यम से SC उद्यमिता को मजबूत किया",
+    "one_liner": "अनुसूचित जातियों के लिए वेंचर कैपिटल फंड ने SC समुदायों के बीच उद्यमिता को बढ़ावा देने के लिए 143 लाभार्थियों को 474.71 करोड़ रुपये वितरित किए हैं।",
+    "summary": "सामाजिक न्याय और अधिकारिता मंत्रालय के अनुसूचित जातियों के लिए वेंचर कैपिटल फंड (VCF-SC) ने वित्त वर्ष 2014-15 से वित्त वर्ष 2026-27 के बीच 143 उद्यमियों को 474.71 करोड़ रुपये का समर्थन दिया है। इसके अतिरिक्त, अंबेडकर सोशल इनोवेशन एंड इनक्यूबेशन मिशन (ASIIM) ने 108 कंपनियों को वित्तपोषित किया है। यह योजना क्षेत्र-अज्ञेयवादी (sector-agnostic) है, जिसमें ट्रेडिंग को छोड़कर IT, स्वास्थ्य सेवा और कृषि जैसे क्षेत्र शामिल हैं। ASIIM इनक्यूबेशन फंडिंग में महाराष्ट्र सबसे आगे है, जबकि आंध्र प्रदेश को 12 लाभार्थियों के लिए 59.98 करोड़ रुपये मिले हैं।",
+    "points": [
+     "वित्त वर्ष 2014-15 से 143 SC लाभार्थियों को 474.71 करोड़ रुपये वितरित किए गए।",
+     "वित्त वर्ष 2020-21 से ASIIM के तहत इनक्यूबेशन के लिए 108 कंपनियों का चयन किया गया।",
+     "महाराष्ट्र में ASIIM-वित्तपोषित कंपनियों की संख्या सबसे अधिक (52) दर्ज की गई।",
+     "यह योजना क्षेत्र-अज्ञेयवादी है, जिसमें ट्रेडिंग गतिविधियों को शामिल नहीं किया गया है।"
+    ],
+    "static_gk": "अनुसूचित जातियों के लिए वेंचर कैपिटल फंड की शुरुआत SC आबादी के बीच उद्यमिता को बढ़ावा देने के लिए की गई थी।",
+    "mcqs": [
+     {
+      "question": "अनुसूचित जातियों के लिए वेंचर कैपिटल फंड से किस गतिविधि को स्पष्ट रूप से बाहर रखा गया है?",
+      "options": [
+       "सूचना प्रौद्योगिकी",
+       "ट्रेडिंग",
+       "स्वास्थ्य सेवा",
+       "कृषि"
+      ],
+      "explanation": "यह योजना क्षेत्र-अज्ञेयवादी है और ट्रेडिंग को छोड़कर विभिन्न क्षेत्रों का समर्थन करती है।"
+     },
+     {
+      "question": "ASIIM के तहत इनक्यूबेशन के लिए चुनी गई कंपनियों की सबसे अधिक संख्या किस राज्य में दर्ज की गई?",
+      "options": [
+       "आंध्र प्रदेश",
+       "तमिलनाडु",
+       "महाराष्ट्र",
+       "उत्तर प्रदेश"
+      ],
+      "explanation": "महाराष्ट्र में ASIIM के तहत इनक्यूबेशन फंडिंग के लिए चुनी गई कंपनियों की संख्या सबसे अधिक 52 है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "सामाजिक न्याय आणि अधिकारिता मंत्रालयाकडून (MoSJE) व्हेंचर कॅपिटल फंडद्वारे एससी उद्योजकतेला बळ",
+    "one_liner": "अनुसूचित जाती समुदायांमध्ये उद्योजकतेला प्रोत्साहन देण्यासाठी 'अनुसूचित जातींसाठी व्हेंचर कॅपिटल फंड' ने १४३ लाभार्थ्यांना ४७४.७१ कोटी रुपये वितरित केले आहेत.",
+    "summary": "सामाजिक न्याय आणि अधिकारिता मंत्रालयाच्या (Ministry of Social Justice and Empowerment) 'व्हेंचर कॅपिटल फंड फॉर शेड्युल कास्ट्स' (VCF-SC) ने आर्थिक वर्ष २०१४-१५ ते २०२६-२७ दरम्यान १४३ उद्योजकांना ४७४.७१ कोटी रुपयांची मदत केली आहे. याशिवाय, 'आंबेडकर सोशल इनोव्हेशन अँड इनक्युबेशन मिशन' (ASIIM) ने १०८ कंपन्यांना निधी दिला आहे. ही योजना क्षेत्र-अज्ञेयवादी (sector-agnostic) आहे, ज्यामध्ये व्यापाराचा (trading) समावेश नाही आणि यामध्ये आयटी (IT), आरोग्यसेवा आणि कृषी यांसारख्या क्षेत्रांचा समावेश होतो. ASIIM इनक्युबेशन निधीमध्ये महाराष्ट्र आघाडीवर आहे, तर आंध्र प्रदेशला १२ लाभार्थ्यांसाठी ५९.९८ कोटी रुपये मिळाले आहेत.",
+    "points": [
+     "आर्थिक वर्ष २०१४-१५ पासून १४३ एससी लाभार्थ्यांना ४७४.७१ कोटी रुपये वितरित.",
+     "आर्थिक वर्ष २०२०-२१ पासून ASIIM अंतर्गत इनक्युबेशनसाठी १०८ कंपन्यांची निवड.",
+     "ASIIM द्वारे सर्वाधिक निधी मिळालेल्या कंपन्या महाराष्ट्र राज्यात आहेत (५२).",
+     "ही योजना व्यापार क्रियाकलाप वगळून क्षेत्र-अज्ञेयवादी (sector-agnostic) आहे."
+    ],
+    "static_gk": "एससी लोकसंख्येमध्ये उद्योजकतेला प्रोत्साहन देण्यासाठी 'अनुसूचित जातींसाठी व्हेंचर कॅपिटल फंड' सुरू करण्यात आला.",
+    "mcqs": [
+     {
+      "question": "अनुसूचित जातींसाठी व्हेंचर कॅपिटल फंडमधून कोणती क्रिया स्पष्टपणे वगळण्यात आली आहे?",
+      "options": [
+       "माहिती तंत्रज्ञान (Information Technology)",
+       "व्यापार (Trading)",
+       "आरोग्यसेवा (Healthcare)",
+       "कृषी (Agriculture)"
+      ],
+      "explanation": "ही योजना क्षेत्र-अज्ञेयवादी आहे आणि व्यापार वगळता विविध क्षेत्रांना समर्थन देते."
+     },
+     {
+      "question": "ASIIM अंतर्गत इनक्युबेशनसाठी निवडलेल्या कंपन्यांची सर्वाधिक संख्या कोणत्या राज्याने नोंदवली?",
+      "options": [
+       "आंध्र प्रदेश",
+       "तमिळनाडू",
+       "महाराष्ट्र",
+       "उत्तर प्रदेश"
+      ],
+      "explanation": "महाराष्ट्र राज्यात ASIIM अंतर्गत इनक्युबेशन निधीसाठी निवडलेल्या कंपन्यांची सर्वाधिक ५२ संख्या नोंदवली गेली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Social Justice and Empowerment",
+    "short": "MoSJE",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "f0913ddf644b",
+  "date": "2026-12-23",
+  "time": "2026-12-23T23:03+05:30",
+  "region": "karnataka",
+  "category": "national",
+  "tags": [
+   "Police Bharti",
+   "SSC"
+  ],
+  "source_name": "PIB Bengaluru",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354293",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "CISF Holds All India CASOs Conference 2026 in Bengaluru",
+    "one_liner": "The CISF hosted the All India CASOs Conference 2026 in Bengaluru, focusing on airport security, service quality, and inter-agency coordination.",
+    "summary": "The Central Industrial Security Force (CISF) conducted the All India CASOs Conference 2026 in Bengaluru to discuss aviation security challenges. The Director General launched three digital platforms: APS website, e-Sanchay, and e-Samiksha to streamline reporting and audits. Key themes included balancing passenger convenience with security, addressing hoax threats, and integrating AI and anti-drone technology. The conference emphasized the 'Security, Service and Trust' (SST) approach and the necessity of seamless coordination among aviation stakeholders.",
+    "points": [
+     "Conference held in Bengaluru for Chief Airport Security Officers.",
+     "Three digital platforms launched: APS website, e-Sanchay, and e-Samiksha.",
+     "Focus on 'Security, Service and Trust' (SST) as the foundational approach.",
+     "Discussions covered AI, anti-drone systems, and managing hoax bomb threats."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What are the three digital platforms launched by the CISF Airport Sector?",
+      "options": [
+       "APS website, e-Sanchay, e-Samiksha",
+       "e-Security, e-Audit, e-Portal",
+       "Airport-Connect, e-Report, e-Track",
+       "CISF-Net, e-Sanchay, e-Audit"
+      ],
+      "explanation": "The Director General launched the APS website, e-Sanchay for reports, and e-Samiksha for audit tracking."
+     },
+     {
+      "question": "What is the foundational approach of the CISF at airports as mentioned by the Director General?",
+      "options": [
+       "Surveillance, Speed and Technology",
+       "Security, Service and Trust",
+       "Safety, Security and Surveillance",
+       "Service, Technology and Trust"
+      ],
+      "explanation": "The Director General stated that Security, Service and Trust (SST) remains the foundational approach of CISF at airports."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বেঙ্গালুরুতে অল ইন্ডিয়া সিএএসও (CASO) কনফারেন্স ২০২৬ আয়োজন করল CISF",
+    "one_liner": "সিআইএসএফ (CISF) বেঙ্গালুরুতে অল ইন্ডিয়া সিএএসও কনফারেন্স ২০২৬ (All India CASOs Conference 2026) আয়োজন করেছে, যার মূল লক্ষ্য ছিল বিমানবন্দর সুরক্ষা, পরিষেবার মান এবং বিভিন্ন সংস্থার মধ্যে সমন্বয় সাধন।",
+    "summary": "সেন্ট্রাল ইন্ডাস্ট্রিয়াল সিকিউরিটি ফোর্স (CISF) বিমান সুরক্ষা সম্পর্কিত চ্যালেঞ্জগুলি নিয়ে আলোচনা করতে বেঙ্গালুরুতে অল ইন্ডিয়া সিএএসও কনফারেন্স ২০২৬ পরিচালনা করেছে। রিপোর্টিং এবং অডিট প্রক্রিয়াকে সহজতর করতে ডিরেক্টর জেনারেল তিনটি ডিজিটাল প্ল্যাটফর্ম চালু করেছেন: APS ওয়েবসাইট, ই-সঞ্চয় (e-Sanchay) এবং ই-সমীক্ষা (e-Samiksha)। মূল বিষয়বস্তুর মধ্যে ছিল নিরাপত্তার সাথে যাত্রীদের সুবিধার ভারসাম্য বজায় রাখা, ভুয়ো বোমা হুমকির মোকাবিলা করা এবং এআই (AI) ও অ্যান্টি-ড্রোন প্রযুক্তির সমন্বয় ঘটানো। এই সম্মেলনে 'নিরাপত্তা, সেবা এবং বিশ্বাস' (SST) দৃষ্টিভঙ্গি এবং বিমান চালনা সংক্রান্ত অংশীদারদের মধ্যে নির্বিঘ্ন সমন্বয়ের প্রয়োজনীয়তার উপর জোর দেওয়া হয়।",
+    "points": [
+     "চিফ বিমানবন্দর সুরক্ষা আধিকারিকদের (CASO) জন্য বেঙ্গালুরুতে সম্মেলনটি অনুষ্ঠিত হয়েছিল।",
+     "তিনটি ডিজিটাল প্ল্যাটফর্ম চালু হয়েছে: APS ওয়েবসাইট, ই-সঞ্চয় এবং ই-সমীক্ষা।",
+     "মূল দৃষ্টিভঙ্গি হিসেবে 'সুরক্ষা, সেবা এবং বিশ্বাস' (SST)-এর উপর জোর দেওয়া হয়েছে।",
+     "আলোচনার মধ্যে ছিল AI, অ্যান্টি-ড্রোন সিস্টেম এবং ভুয়ো বোমা হুমকি পরিচালনা।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "সিআইএসএফ বিমানবন্দর সেক্টর কর্তৃক চালু করা তিনটি ডিজিটাল প্ল্যাটফর্ম কী কী?",
+      "options": [
+       "APS ওয়েবসাইট, ই-সঞ্চয়, ই-সমীক্ষা",
+       "ই-সিকিউরিটি, ই-অডিট, ই-পোর্টাল",
+       "এয়ারপোর্ট-কানেক্ট, ই-রিপোর্ট, ই-ট্র্যাক",
+       "CISF-নেট, ই-সঞ্চয়, ই-অডিট"
+      ],
+      "explanation": "ডিরেক্টর জেনারেল APS ওয়েবসাইট, রিপোর্টের জন্য ই-সঞ্চয় এবং অডিট ট্র্যাকিংয়ের জন্য ই-সমীক্ষা চালু করেছিলেন।"
+     },
+     {
+      "question": "ডিরেক্টর জেনারেলের উল্লিখিত বিমানবন্দরে CISF-এর মৌলিক দৃষ্টিভঙ্গি কী?",
+      "options": [
+       "নজরদারি, গতি এবং প্রযুক্তি (Surveillance, Speed and Technology)",
+       "সুরক্ষা, সেবা এবং বিশ্বাস (Security, Service and Trust)",
+       "নিরাপত্তা, সুরক্ষা এবং নজরদারি (Safety, Security and Surveillance)",
+       "সেবা, প্রযুক্তি এবং বিশ্বাস (Service, Technology and Trust)"
+      ],
+      "explanation": "ডিরেক্টর জেনারেল উল্লেখ করেছেন যে বিমানবন্দরে CISF-এর মৌলিক দৃষ্টিভঙ্গি হলো সুরক্ষা, সেবা এবং বিশ্বাস (SST)।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "CISF ने बेंगलुरु में अखिल भारतीय CASOs सम्मेलन 2026 आयोजित किया",
+    "one_liner": "CISF ने बेंगलुरु में अखिल भारतीय CASOs सम्मेलन 2026 की मेजबानी की, जिसमें हवाई अड्डा सुरक्षा, सेवा गुणवत्ता और अंतर-एजेंसी समन्वय पर ध्यान केंद्रित किया गया।",
+    "summary": "केंद्रीय औद्योगिक सुरक्षा बल (CISF) ने विमानन सुरक्षा चुनौतियों पर चर्चा करने के लिए बेंगलुरु में अखिल भारतीय CASOs सम्मेलन 2026 का आयोजन किया। महानिदेशक ने रिपोर्टिंग और ऑडिट को सुव्यवस्थित करने के लिए तीन डिजिटल प्लेटफॉर्म लॉन्च किए: APS वेबसाइट, e-Sanchay और e-Samiksha। मुख्य विषयों में यात्री सुविधा और सुरक्षा के बीच संतुलन बनाना, फर्जी धमकियों (hoax threats) को संबोधित करना और AI तथा एंटी-ड्रोन तकनीक को एकीकृत करना शामिल था। सम्मेलन ने 'सुरक्षा, सेवा और विश्वास' (SST) दृष्टिकोण और विमानन हितधारकों के बीच निर्बाध समन्वय की आवश्यकता पर जोर दिया।",
+    "points": [
+     "मुख्य हवाई अड्डा सुरक्षा अधिकारियों (CASOs) के लिए बेंगलुरु में सम्मेलन आयोजित किया गया।",
+     "तीन डिजिटल प्लेटफॉर्म लॉन्च किए गए: APS वेबसाइट, e-Sanchay और e-Samiksha।",
+     "आधारभूत दृष्टिकोण के रूप में 'सुरक्षा, सेवा और विश्वास' (SST) पर ध्यान केंद्रित किया गया।",
+     "चर्चाओं में AI, एंटी-ड्रोन सिस्टम और फर्जी बम धमकियों के प्रबंधन को शामिल किया गया।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "CISF एयरपोर्ट सेक्टर द्वारा लॉन्च किए गए तीन डिजिटल प्लेटफॉर्म कौन से हैं?",
+      "options": [
+       "APS वेबसाइट, e-Sanchay, e-Samiksha",
+       "e-Security, e-Audit, e-Portal",
+       "Airport-Connect, e-Report, e-Track",
+       "CISF-Net, e-Sanchay, e-Audit"
+      ],
+      "explanation": "महानिदेशक ने APS वेबसाइट, रिपोर्ट के लिए e-Sanchay और ऑडिट ट्रैकिंग के लिए e-Samiksha लॉन्च किया।"
+     },
+     {
+      "question": "महानिदेशक द्वारा उल्लेखित हवाई अड्डों पर CISF का आधारभूत दृष्टिकोण क्या है?",
+      "options": [
+       "निगरानी, गति और प्रौद्योगिकी",
+       "सुरक्षा, सेवा और विश्वास",
+       "सुरक्षा, संरक्षा और निगरानी",
+       "सेवा, प्रौद्योगिकी और विश्वास"
+      ],
+      "explanation": "महानिदेशक ने कहा कि सुरक्षा, सेवा और विश्वास (SST) हवाई अड्डों पर CISF का आधारभूत दृष्टिकोण बना हुआ है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "CISF कडून बेंगळुरु येथे ऑल इंडिया CASOs परिषद २०२६ आयोजित",
+    "one_liner": "CISF ने बेंगळुरु येथे विमानतळ सुरक्षा, सेवा गुणवत्ता आणि आंतर-संस्थात्मक समन्वयावर लक्ष केंद्रित करून ऑल इंडिया CASOs परिषद २०२६ चे आयोजन केले.",
+    "summary": "केंद्रीय औद्योगिक सुरक्षा दल (Central Industrial Security Force - CISF) ने विमानतळ सुरक्षेच्या आव्हानांवर चर्चा करण्यासाठी बेंगळुरु येथे ऑल इंडिया CASOs परिषद २०२६ आयोजित केली. महासंचालकांनी अहवाल आणि लेखापरीक्षण (audits) सुलभ करण्यासाठी APS वेबसाइट, ई-संचय (e-Sanchay) आणि ई-समीक्षा (e-Samiksha) हे तीन डिजिटल प्लॅटफॉर्म लाँच केले. प्रवाशांच्या सोयी आणि सुरक्षेमध्ये समतोल साधणे, खोट्या धमक्यांना (hoax threats) तोंड देणे आणि एआय (AI) व अँटी-ड्रोन तंत्रज्ञानाचा एकात्मिक वापर करणे या मुख्य थीम होत्या. परिषदेने 'सुरक्षा, सेवा आणि विश्वास' (Security, Service and Trust - SST) दृष्टिकोनावर आणि विमान वाहतूक भागधारकांमध्ये अखंड समन्वयाच्या आवश्यकतेवर भर दिला.",
+    "points": [
+     "मुख्य विमानतळ सुरक्षा अधिकाऱ्यांसाठी (Chief Airport Security Officers) बेंगळुरु येथे परिषद आयोजित.",
+     "तीन डिजिटल प्लॅटफॉर्म लाँच केले: APS वेबसाइट, ई-संचय आणि ई-समीक्षा.",
+     "'सुरक्षा, सेवा आणि विश्वास' (SST) हा मूलभूत दृष्टिकोन म्हणून स्वीकारण्यावर भर.",
+     "चर्चेमध्ये एआय (AI), अँटी-ड्रोन सिस्टीम आणि खोट्या बॉम्ब धमक्यांचे व्यवस्थापन यांचा समावेश होता."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "CISF विमानतळ क्षेत्राने (Airport Sector) लाँच केलेले तीन डिजिटल प्लॅटफॉर्म कोणते आहेत?",
+      "options": [
+       "APS वेबसाइट, ई-संचय, ई-समीक्षा",
+       "ई-सिक्युरिटी, ई-ऑডিট, ई-पोर्टल",
+       "एअरपोर्ट-कनेक्ट, ई-रिपोर्ट, ई-ट्रॅक",
+       "CISF-Net, ई-संचय, ई-ऑডিট"
+      ],
+      "explanation": "महासंचालकांनी APS वेबसाइट, अहवालांसाठी ई-संचय आणि ऑডিট ट्रॅकिंगसाठी ई-समीक्षा लाँच केली."
+     },
+     {
+      "question": "महासंचालकांनी उल्लेख केल्याप्रमाणे विमानतळांवर CISF चा मूलभूत दृष्टिकोन कोणता आहे?",
+      "options": [
+       "निरीक्षण, वेग आणि तंत्रज्ञान (Surveillance, Speed and Technology)",
+       "सुरक्षा, सेवा आणि विश्वास (Security, Service and Trust)",
+       "सुरक्षितता, सुरक्षा आणि निरीक्षण (Safety, Security and Surveillance)",
+       "सेवा, तंत्रज्ञान आणि विश्वास (Service, Technology and Trust)"
+      ],
+      "explanation": "सुरक्षा, सेवा आणि विश्वास (SST) हा विमानतळांवर CISF चा मूलभूत दृष्टिकोन असल्याचे महासंचालकांनी सांगितले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Central Industrial Security Force",
+    "short": "CISF",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": []
+ },
+ {
+  "id": "209ae26b28b0",
+  "date": "2026-12-23",
+  "time": "2026-12-23T23:03+05:30",
+  "region": "kerala",
+  "category": "science",
+  "tags": [
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Thiruvananthapuram",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354226",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "ICAR-CTCRI Celebrates Kisan Diwas with Focus on Tribal Farmer Empowerment",
+    "one_liner": "ICAR-CTCRI organized Kisan Diwas in Thiruvananthapuram to promote advanced tuber crop technologies and sustainable agricultural practices among tribal farming communities.",
+    "summary": "On Kisan Diwas, the ICAR-Central Tuber Crops Research Institute (ICAR-CTCRI) in Thiruvananthapuram hosted a program to empower tribal farmers. The event focused on leveraging advanced tuber crop technologies—such as cassava, sweet potato, and yams—to enhance nutritional security and climate resilience. Around 100 tribal farmers from Nedumangad participated in technical sessions and interactions with scientists, aimed at bridging the gap between research and grassroots agricultural application to ensure sustainable livelihoods and environmental health.",
+    "points": [
+     "Kisan Diwas was celebrated at ICAR-CTCRI, Thiruvananthapuram on 23 December 2026.",
+     "The event focused on empowering tribal farmers through advanced tuber crop technologies.",
+     "Approximately 100 tribal farmers from Nedumangad participated in the program.",
+     "Key tuber crops discussed included cassava, sweet potato, yams, taro, and elephant foot yam."
+    ],
+    "static_gk": "ICAR-CTCRI is the only research organization in the world dedicated solely to tropical tuber crops.",
+    "mcqs": [
+     {
+      "question": "Where is the headquarters of the ICAR-Central Tuber Crops Research Institute (ICAR-CTCRI) located?",
+      "options": [
+       "New Delhi",
+       "Thiruvananthapuram",
+       "Hyderabad",
+       "Bengaluru"
+      ],
+      "explanation": "The ICAR-CTCRI is located in Thiruvananthapuram, Kerala."
+     },
+     {
+      "question": "Which of the following is NOT a tropical tuber crop mentioned in the ICAR-CTCRI program?",
+      "options": [
+       "Cassava",
+       "Sweet potato",
+       "Wheat",
+       "Elephant foot yam"
+      ],
+      "explanation": "Wheat is a cereal crop, not a tropical tuber crop."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইসিএআর-সিটিসিসিআরআই (ICAR-CTCRI) উপজাতি কৃষকদের ক্ষমতায়নের উপর ফোকাস করে কিষাণ দিবস উদযাপন করেছে",
+    "one_liner": "উপজাতি কৃষকদের মধ্যে উন্নত কন্দ শস্য প্রযুক্তি এবং টেকসই কৃষি অনুশীলন প্রচলনের জন্য আইসিএআর-সিটিসিসিআরআই (ICAR-CTCRI) তিরুবনন্তপুরমে কিষাণ দিবস আয়োজন করেছে।",
+    "summary": "কিষাণ দিবসে, তিরুবনন্তপুরমের আইসিএআর-সেন্ট্রাল টিউবার ক্রপস রিসার্চ ইনস্টিটিউট (ICAR-CTCRI) উপজাতি কৃষকদের ক্ষমতায়নের জন্য একটি প্রোগ্রামের আয়োজন করে। এই অনুষ্ঠানটি পুষ্টির নিরাপত্তা এবং জলবায়ু সহনশীলতা বাড়াতে কাসাভা, মিষ্টি আলু এবং আলুর মতো উন্নত কন্দ শস্য প্রযুক্তি ব্যবহারের উপর ফোকাস করে। নেদুমঙ্গাদের প্রায় ১০০ জন উপজাতি কৃষক কারিগরি সেশনে এবং বিজ্ঞানীদের সাথে মতবিনিময় অংশগ্রহণ করেছিলেন, যার লক্ষ্য টেকসই জীবিকা এবং পরিবেশগত স্বাস্থ্য নিশ্চিত করতে গবেষণা এবং তৃণমূল স্তরের কৃষি প্রয়োগের মধ্যে ব্যবধান দূর করা।",
+    "points": [
+     "২৩ ডিসেম্বর ২০২৬ তারিখে তিরুবনন্তপুরমের আইসিএআর-সিটিসিসিআরআই (ICAR-CTCRI)-তে কিষাণ দিবস উদযাপিত হয়েছিল।",
+     "অনুষ্ঠানটি উন্নত কন্দ শস্য প্রযুক্তির মাধ্যমে উপজাতি কৃষকদের ক্ষমতায়নের উপর ফোকাস করে।",
+     "নেদুমঙ্গাদ থেকে প্রায় ১০০ জন উপজাতি কৃষক এই প্রোগ্রামে অংশগ্রহণ করেছিলেন।",
+     "আলোচনা করা প্রধান কন্দ শস্যগুলির মধ্যে রয়েছে কাসাভা, মিষ্টি আলু, আলু, কচু এবং ওল।"
+    ],
+    "static_gk": "আইসিএআর-সিটিসিসিআরআই (ICAR-CTCRI) হল বিশ্বের একমাত্র গবেষণা প্রতিষ্ঠান যা শুধুমাত্র গ্রীষ্মমন্ডলীয় কন্দ শস্যের জন্য নিবেদিত।",
+    "mcqs": [
+     {
+      "question": "আইসিএআর-সেন্ট্রাল টিউবার ক্রপস রিসার্চ ইনস্টিটিউট (ICAR-CTCRI)-এর সদর দপ্তর কোথায় অবস্থিত?",
+      "options": [
+       "নয়াদিল্লি",
+       "তিরুবনন্তপুরম",
+       "হায়দ্রাবাদ",
+       "বেঙ্গালুরু"
+      ],
+      "explanation": "আইসিএআর-সিটিসিসিআরআই (ICAR-CTCRI) কেরালার তিরুবনন্তপুরমে অবস্থিত।"
+     },
+     {
+      "question": "আইসিএআর-সিটিসিসিআরআই (ICAR-CTCRI) প্রোগ্রামে উল্লেখিত গ্রীষ্মমন্ডলীয় কন্দ শস্য কোনটি নয়?",
+      "options": [
+       "কাসাভা",
+       "মিষ্টি আলু",
+       "গম",
+       "ওল"
+      ],
+      "explanation": "গম একটি শস্য, গ্রীষ্মমন্ডলীয় কন্দ শস্য নয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आईसीएआर-सीटीसीआरआई (ICAR-CTCRI) ने जनजातीय किसान सशक्तिकरण पर ध्यान केंद्रित करते हुए किसान दिवस मनाया",
+    "one_liner": "आईसीएआर-सीटीसीआरआई (ICAR-CTCRI) ने जनजातीय खेती करने वाले समुदायों के बीच उन्नत कंद फसल तकनीकों और टिकाऊ कृषि प्रथाओं को बढ़ावा देने के लिए तिरुवनंतपुरम में किसान दिवस आयोजित किया।",
+    "summary": "किसान दिवस के अवसर पर, तिरुवनंतपुरम स्थित आईसीएआर-केंद्रीय कंद फसल अनुसंधान संस्थान (ICAR-Central Tuber Crops Research Institute - ICAR-CTCRI) ने जनजातीय किसानों को सशक्त बनाने के लिए एक कार्यक्रम की मेजबानी की। यह कार्यक्रम पोषण सुरक्षा और जलवायु लचीलेपन को बढ़ाने के लिए कसावा, शकरकंद और रतालू जैसी उन्नत कंद फसल तकनीकों का लाभ उठाने पर केंद्रित था। नेदुमंगद के लगभग 100 जनजातीय किसानों ने तकनीकी सत्रों और वैज्ञानिकों के साथ बातचीत में भाग लिया, जिसका उद्देश्य टिकाऊ आजीविका और पर्यावरणीय स्वास्थ्य सुनिश्चित करने के लिए अनुसंधान और जमीनी स्तर के कृषि अनुप्रयोग के बीच की खाई को पाटना था।",
+    "points": [
+     "किसान दिवस 23 दिसंबर 2026 को आईसीएआर-सीटीसीआरआई (ICAR-CTCRI), तिरुवनंतपुरम में मनाया गया।",
+     "यह कार्यक्रम उन्नत कंद फसल तकनीकों के माध्यम से जनजातीय किसानों को सशक्त बनाने पर केंद्रित था।",
+     "नेदुमंगद के लगभग 100 जनजातीय किसानों ने कार्यक्रम में भाग लिया।",
+     "चर्चा की गई प्रमुख कंद फसलों में कसावा, शकरकंद, रतालू, अरबी और जिमीकंद शामिल थे।"
+    ],
+    "static_gk": "आईसीएआर-सीटीसीआरआई (ICAR-CTCRI) दुनिया का एकमात्र ऐसा अनुसंधान संगठन है जो पूरी तरह से उष्णकटिबंधीय कंद फसलों को समर्पित है।",
+    "mcqs": [
+     {
+      "question": "आईसीएआर-केंद्रीय कंद फसल अनुसंधान संस्थान (ICAR-CTCRI) का मुख्यालय कहाँ स्थित है?",
+      "options": [
+       "नई दिल्ली",
+       "तिरुवनंतपुरम",
+       "हैदराबाद",
+       "बेंगलुरु"
+      ],
+      "explanation": "आईसीएआर-सीटीसीआरआई (ICAR-CTCRI) तिरुवनंतपुरम, केरल में स्थित है।"
+     },
+     {
+      "question": "निम्नलिखित में से कौन सी उष्णकटिबंधीय कंद फसल आईसीएआर-सीटीसीआरआई (ICAR-CTCRI) कार्यक्रम में उल्लिखित नहीं है?",
+      "options": [
+       "कसावा",
+       "शकरकंद",
+       "गेहूं",
+       "जिमीकंद"
+      ],
+      "explanation": "गेहूं एक अनाज की फसल है, उष्णकटिबंधीय कंद फसल नहीं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "ICAR-CTCRI ने आदिवासी शेतकरी सक्षमीकरणावर लक्ष केंद्रित करून किसान दिवस साजरा केला",
+    "one_liner": "ICAR-CTCRI ने तिरुवनंतपुरममध्ये आदिवासी शेतकरी समुदायांमध्ये प्रगत कंद पिकांचे तंत्रज्ञान आणि शाश्वत शेती पद्धतींना प्रोत्साहन देण्यासाठी किसान दिवसाचे आयोजन केले.",
+    "summary": "किसान दिनानिमित्त, तिरुवनंतपुरम येथील ICAR-सेंट्रल ट्यूबर क्रॉप्स रिसर्च इन्स्टिट्यूट (ICAR-CTCRI) ने आदिवासी शेतकऱ्यांना सक्षम करण्यासाठी एका कार्यक्रमाचे आयोजन केले. या कार्यक्रमात पोषण सुरक्षा आणि हवामान लवचिकता वाढवण्यासाठी कसावा, रताळे आणि सुरण यांसारख्या प्रगत कंद पिकांच्या तंत्रज्ञानाचा वापर करण्यावर भर देण्यात आला. नेदुमंगड येथील सुमारे 100 आदिवासी शेतकऱ्यांनी तांत्रिक सत्रांमध्ये आणि शास्त्रज्ञांशी संवाद साधला, ज्याचा उद्देश शाश्वत उपजीविका आणि पर्यावरणीय आरोग्य सुनिश्चित करण्यासाठी संशोधन आणि तळागाळातील कृषी उपयोजन यांच्यातील दरी कमी करणे हा होता.",
+    "points": [
+     "किसान दिवस 23 डिसेंबर 2026 रोजी ICAR-CTCRI, तिरुवनंतपुरम येथे साजरा करण्यात आला.",
+     "हा कार्यक्रम प्रगत कंद पीक तंत्रज्ञानाद्वारे आदिवासी शेतकऱ्यांना सक्षम करण्यावर केंद्रित होता.",
+     "नेदुमंगड येथील सुमारे 100 आदिवासी शेतकऱ्यांनी या कार्यक्रमात सहभाग घेतला.",
+     "चर्चा केलेल्या प्रमुख कंद पिकांमध्ये कसावा, रताळे, सुरण, अळू आणि जिमीकंद यांचा समावेश होता."
+    ],
+    "static_gk": "ICAR-CTCRI ही जगातील एकमेव संशोधन संस्था आहे जी केवळ उष्णकटिबंधीय कंद पिकांसाठी समर्पित आहे.",
+    "mcqs": [
+     {
+      "question": "ICAR-सेंट्रल ट्यूबर क्रॉप्स रिसर्च इन्स्टिट्यूट (ICAR-CTCRI) चे मुख्यालय कोठे आहे?",
+      "options": [
+       "नवी दिल्ली",
+       "तिरुवनंतपुरम",
+       "हैदराबाद",
+       "बेंगळुरू"
+      ],
+      "explanation": "ICAR-CTCRI तिरुवनंतपुरम, केरळ येथे स्थित आहे."
+     },
+     {
+      "question": "खालीलपैकी कोणते पीक ICAR-CTCRI कार्यक्रमात नमूद केलेले उष्णकटिबंधीय कंद पीक नाही?",
+      "options": [
+       "कसावा",
+       "रताळे",
+       "गहू",
+       "जिमीकंद"
+      ],
+      "explanation": "गहू हे तृणधान्य पीक आहे, उष्णकटिबंधीय कंद पीक नाही."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "ICAR-Central Tuber Crops Research Institute",
+    "short": "ICAR-CTCRI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Council of Agricultural Research",
+    "short": "ICAR",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Kerala",
+    "short": "KL",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": [
+   {
+    "en": "Capital of Kerala: Thiruvananthapuram",
+    "bn": "কেরল-এর রাজধানী: তিরুবনন্তপুরম",
+    "hi": "केरल की राजधानी: तिरुवनन्तपुरम",
+    "mr": "केरळ ची राजधानी: तिरुवनंतपुरम"
+   }
+  ]
+ },
+ {
   "id": "d0f3de12d277",
   "date": "2026-12-23",
   "time": "2026-12-23T19:56+05:30",
