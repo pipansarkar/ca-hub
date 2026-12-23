@@ -2,6 +2,914 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "dec50c781443",
+   "date": "2026-12-23",
+   "time": "2026-12-23T16:11+05:30",
+   "category": "national",
+   "region": "gujarat",
+   "state": "Gujarat",
+   "tags": [
+    "SSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Ahmedabad",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353650",
+   "text": {
+    "title": "CBI Extradites Absconding Accused Rishi Levi from Philippines",
+    "one_liner": "The CBI successfully brought back Australian citizen Rishi Levi, wanted in a 2006 bank fraud case, from the Philippines to India.",
+    "summary": "The Central Bureau of Investigation (CBI) has extradited Rishi Levi, an Australian citizen of Indian origin, from the Philippines to New Delhi. Levi was wanted for his involvement in a 2006 bank fraud case against NAFED, involving Rs. 239.39 crore. He had been absconding since 2010. The operation was facilitated by a Red Notice issued through INTERPOL, leading to his apprehension in the Philippines in 2026 after being geo-located.",
+    "key_points": [
+     "Rishi Levi was wanted for a Rs. 239.39 crore fraud against NAFED.",
+     "The accused had been absconding and evading law since 2010.",
+     "CBI coordinated the extradition via INTERPOL channels after his April 2026 geo-location.",
+     "Over 310 wanted persons have been brought back to India through INTERPOL since 2019."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Rishi Levi, recently extradited by the CBI, was wanted in a fraud case involving which organization?",
+     "options": [
+      "NAFED",
+      "RBI",
+      "SBI",
+      "NABARD"
+     ],
+     "answer": 0,
+     "explanation": "The CBI registered a case against Earthtech Enterprises Ltd. for defrauding the National Agricultural Cooperative Marketing Federation of India Ltd. (NAFED)."
+    },
+    {
+     "question": "From which country was the absconding accused Rishi Levi brought back to India?",
+     "options": [
+      "Australia",
+      "Cyprus",
+      "Philippines",
+      "Singapore"
+     ],
+     "answer": 2,
+     "explanation": "The CBI brought back Rishi Levi from the Philippines after he was apprehended there."
+    }
+   ],
+   "mcq": {
+    "question": "Rishi Levi, recently extradited by the CBI, was wanted in a fraud case involving which organization?",
+    "options": [
+     "NAFED",
+     "RBI",
+     "SBI",
+     "NABARD"
+    ],
+    "answer": 0,
+    "explanation": "The CBI registered a case against Earthtech Enterprises Ltd. for defrauding the National Agricultural Cooperative Marketing Federation of India Ltd. (NAFED)."
+   },
+   "gk": [
+    "Headquarters of Central Bureau of Investigation: New Delhi",
+    "Central Bureau of Investigation was established in 1963",
+    "Headquarters of Interpol: Lyon",
+    "Interpol was established in 1923"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "CBI Extradites Absconding Accused Rishi Levi from Philippines",
+    "one_liner": "The CBI successfully brought back Australian citizen Rishi Levi, wanted in a 2006 bank fraud case, from the Philippines to India.",
+    "summary": "The Central Bureau of Investigation (CBI) has extradited Rishi Levi, an Australian citizen of Indian origin, from the Philippines to New Delhi. Levi was wanted for his involvement in a 2006 bank fraud case against NAFED, involving Rs. 239.39 crore. He had been absconding since 2010. The operation was facilitated by a Red Notice issued through INTERPOL, leading to his apprehension in the Philippines in 2026 after being geo-located.",
+    "key_points": [
+     "Rishi Levi was wanted for a Rs. 239.39 crore fraud against NAFED.",
+     "The accused had been absconding and evading law since 2010.",
+     "CBI coordinated the extradition via INTERPOL channels after his April 2026 geo-location.",
+     "Over 310 wanted persons have been brought back to India through INTERPOL since 2019."
+    ]
+   }
+  },
+  {
+   "id": "66dbb119629c",
+   "date": "2026-12-23",
+   "time": "2026-12-23T16:11+05:30",
+   "category": "culture",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353678",
+   "text": {
+    "title": "India's Cultural and Tourism Milestones in 2026",
+    "one_liner": "In 2026, Sarnath became India's 45th UNESCO World Heritage Site, while the government repatriated 207 antiquities.",
+    "summary": "The year 2026 saw significant progress in India's cultural and tourism sectors under the vision of 'Virasat bhi, Vikas bhi'. Sarnath was inscribed as India's 45th UNESCO World Heritage Site. India successfully repatriated 207 antiquities during the year. Furthermore, the government launched initiatives like the National Digital Tourism Stack and 'Dekho Apna Desh 2.0' to boost tourism. The Union Budget 2026-27 also introduced the DESH scheme to develop 15 archaeological sites as experiential cultural destinations.",
+    "key_points": [
+     "Sarnath was declared a UNESCO World Heritage Site on 25 July 2026.",
+     "India's total tally of intangible cultural heritage elements reached 17.",
+     "207 antiquities were repatriated to India in 2026.",
+     "The DESH scheme aims to develop 15 archaeological sites including Lothal and Dholavira."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which site became India's 45th UNESCO World Heritage Site in 2026?",
+     "options": [
+      "Lothal",
+      "Rakhigarhi",
+      "Sarnath",
+      "Hastinapur"
+     ],
+     "answer": 2,
+     "explanation": "The Ancient Buddhist Site of Sarnath was inscribed as India's 45th World Heritage Site on 25 July 2026."
+    },
+    {
+     "question": "How many antiquities were repatriated to India in the year 2026?",
+     "options": [
+      "862",
+      "207",
+      "17",
+      "15"
+     ],
+     "answer": 1,
+     "explanation": "The release states that 207 antiquities were repatriated in 2026 out of a total of 862 as of 9 December 2026."
+    }
+   ],
+   "mcq": {
+    "question": "Which site became India's 45th UNESCO World Heritage Site in 2026?",
+    "options": [
+     "Lothal",
+     "Rakhigarhi",
+     "Sarnath",
+     "Hastinapur"
+    ],
+    "answer": 2,
+    "explanation": "The Ancient Buddhist Site of Sarnath was inscribed as India's 45th World Heritage Site on 25 July 2026."
+   },
+   "gk": [
+    "Headquarters of UNESCO: Paris",
+    "UNESCO was established in 1945",
+    "Headquarters of Archaeological Survey of India: New Delhi",
+    "Archaeological Survey of India was established in 1861"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "India's Cultural and Tourism Milestones in 2026",
+    "one_liner": "In 2026, Sarnath became India's 45th UNESCO World Heritage Site, while the government repatriated 207 antiquities.",
+    "summary": "The year 2026 saw significant progress in India's cultural and tourism sectors under the vision of 'Virasat bhi, Vikas bhi'. Sarnath was inscribed as India's 45th UNESCO World Heritage Site. India successfully repatriated 207 antiquities during the year. Furthermore, the government launched initiatives like the National Digital Tourism Stack and 'Dekho Apna Desh 2.0' to boost tourism. The Union Budget 2026-27 also introduced the DESH scheme to develop 15 archaeological sites as experiential cultural destinations.",
+    "key_points": [
+     "Sarnath was declared a UNESCO World Heritage Site on 25 July 2026.",
+     "India's total tally of intangible cultural heritage elements reached 17.",
+     "207 antiquities were repatriated to India in 2026.",
+     "The DESH scheme aims to develop 15 archaeological sites including Lothal and Dholavira."
+    ]
+   }
+  },
+  {
+   "id": "9fb4c511fbcb",
+   "date": "2026-12-23",
+   "time": "2026-12-23T16:11+05:30",
+   "category": "science",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353727",
+   "text": {
+    "title": "Bharat Small Reactors for Captive Industrial Power",
+    "one_liner": "Bharat Small Reactors (BSRs) are being promoted for captive use by hard-to-abate industries to support decarbonization.",
+    "summary": "The government is promoting Bharat Small Reactors (BSRs) as an upgraded, commercially mature version of existing 220 MWe PHWR plants. These reactors are intended for captive use by industries like steel, aluminum, and chemicals to help them decarbonize and remain competitive against global carbon border taxes. NPCIL provides end-to-end support, including site selection and construction, while the AERB ensures safety compliance based on international IAEA standards.",
+    "key_points": [
+     "BSRs are based on the design of 220 MWe PHWR plants at Kaiga and Rawatbhata.",
+     "Hindalco Industries Ltd. has submitted a proposal for setting up BSRs.",
+     "BSRs aim to help industries decarbonize and mitigate carbon border tax impacts.",
+     "AERB oversees the safety and licensing of these nuclear power plants."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which industries are primarily targeted for the adoption of Bharat Small Reactors (BSRs)?",
+     "options": [
+      "Textiles and Agriculture",
+      "Steel, Aluminum, and Chemicals",
+      "IT and Telecommunications",
+      "Retail and E-commerce"
+     ],
+     "answer": 1,
+     "explanation": "BSRs are intended for hard-to-abate industries such as steel, aluminum, and chemicals to enable decarbonization."
+    },
+    {
+     "question": "Which organization is responsible for the safety review and licensing of nuclear power plants in India?",
+     "options": [
+      "NPCIL",
+      "DAE",
+      "AERB",
+      "IAEA"
+     ],
+     "answer": 2,
+     "explanation": "The Atomic Energy Regulatory Board (AERB) has established processes for safety review, assessment, and licensing of nuclear power plants."
+    }
+   ],
+   "mcq": {
+    "question": "Which industries are primarily targeted for the adoption of Bharat Small Reactors (BSRs)?",
+    "options": [
+     "Textiles and Agriculture",
+     "Steel, Aluminum, and Chemicals",
+     "IT and Telecommunications",
+     "Retail and E-commerce"
+    ],
+    "answer": 1,
+    "explanation": "BSRs are intended for hard-to-abate industries such as steel, aluminum, and chemicals to enable decarbonization."
+   },
+   "gk": [
+    "Headquarters of Atomic Energy Regulatory Board: Mumbai",
+    "Atomic Energy Regulatory Board was established in 1983",
+    "Headquarters of International Atomic Energy Agency: Vienna",
+    "International Atomic Energy Agency was established in 1957"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Bharat Small Reactors for Captive Industrial Power",
+    "one_liner": "Bharat Small Reactors (BSRs) are being promoted for captive use by hard-to-abate industries to support decarbonization.",
+    "summary": "The government is promoting Bharat Small Reactors (BSRs) as an upgraded, commercially mature version of existing 220 MWe PHWR plants. These reactors are intended for captive use by industries like steel, aluminum, and chemicals to help them decarbonize and remain competitive against global carbon border taxes. NPCIL provides end-to-end support, including site selection and construction, while the AERB ensures safety compliance based on international IAEA standards.",
+    "key_points": [
+     "BSRs are based on the design of 220 MWe PHWR plants at Kaiga and Rawatbhata.",
+     "Hindalco Industries Ltd. has submitted a proposal for setting up BSRs.",
+     "BSRs aim to help industries decarbonize and mitigate carbon border tax impacts.",
+     "AERB oversees the safety and licensing of these nuclear power plants."
+    ]
+   }
+  },
+  {
+   "id": "86224881b3be",
+   "date": "2026-12-23",
+   "time": "2026-12-23T16:11+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "SSC",
+    "Bank"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353709",
+   "text": {
+    "title": "Media & Entertainment Sector Employment Projections for FY 2027",
+    "one_liner": "The Indian Media & Entertainment sector is projected to generate 29.5 lakh direct employment opportunities in FY 2027.",
+    "summary": "The Indian Media & Entertainment (M&E) sector is witnessing steady growth, with a projected 29.5 lakh direct jobs in FY 2027. The government is fostering this growth through the 'Create in India Challenge' under the WAVES initiative. Additionally, the Ministry of Information & Broadcasting has issued strict advisories against the promotion of online betting and gambling, aligning with the Promotion and Regulation of Online Gaming Act, 2025, to protect consumers.",
+    "key_points": [
+     "The M&E sector turnover reached ₹2,785 billion in 2025.",
+     "Digital media is a major growth segment in the M&E sector.",
+     "The Create in India Challenge promotes skilling and mentorship for young creators.",
+     "Advertisements for online money games are prohibited under the 2025 Act."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the projected direct employment for the Media & Entertainment sector in FY 2027?",
+     "options": [
+      "10 lakh",
+      "29.5 lakh",
+      "15.5 lakh",
+      "40 lakh"
+     ],
+     "answer": 1,
+     "explanation": "The Ministry of Information & Broadcasting projects 29.5 lakh direct employment opportunities for FY 2027."
+    },
+    {
+     "question": "Which initiative aims to promote young talent in the creative economy through skilling and mentorship?",
+     "options": [
+      "Dekho Apna Desh",
+      "Create in India Challenge",
+      "Digital India",
+      "Skill India"
+     ],
+     "answer": 1,
+     "explanation": "The Create in India Challenge (CIC) under WAVES is an industry-driven initiative for talent identification and skilling."
+    }
+   ],
+   "mcq": {
+    "question": "What is the projected direct employment for the Media & Entertainment sector in FY 2027?",
+    "options": [
+     "10 lakh",
+     "29.5 lakh",
+     "15.5 lakh",
+     "40 lakh"
+    ],
+    "answer": 1,
+    "explanation": "The Ministry of Information & Broadcasting projects 29.5 lakh direct employment opportunities for FY 2027."
+   },
+   "gk": [
+    "Headquarters of Ministry of Information and Broadcasting: New Delhi"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "Media & Entertainment Sector Employment Projections for FY 2027",
+    "one_liner": "The Indian Media & Entertainment sector is projected to generate 29.5 lakh direct employment opportunities in FY 2027.",
+    "summary": "The Indian Media & Entertainment (M&E) sector is witnessing steady growth, with a projected 29.5 lakh direct jobs in FY 2027. The government is fostering this growth through the 'Create in India Challenge' under the WAVES initiative. Additionally, the Ministry of Information & Broadcasting has issued strict advisories against the promotion of online betting and gambling, aligning with the Promotion and Regulation of Online Gaming Act, 2025, to protect consumers.",
+    "key_points": [
+     "The M&E sector turnover reached ₹2,785 billion in 2025.",
+     "Digital media is a major growth segment in the M&E sector.",
+     "The Create in India Challenge promotes skilling and mentorship for young creators.",
+     "Advertisements for online money games are prohibited under the 2025 Act."
+    ]
+   }
+  },
+  {
+   "id": "156c1f45f01c",
+   "date": "2026-12-23",
+   "time": "2026-12-23T16:11+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "Bank"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353703",
+   "text": {
+    "title": "Pradhan Mantri Viksit Gram Swaraj Yojana Launched",
+    "one_liner": "The Pradhan Mantri Viksit Gram Swaraj Yojana is a Centrally Sponsored Scheme (2026-31) aimed at strengthening Panchayati Raj Institutions with a Rs 7,395.55 crore outlay.",
+    "summary": "Approved on 28th October 2026, the Pradhan Mantri Viksit Gram Swaraj Yojana (PM-VGSY) is a Centrally Sponsored Scheme running from 2026-27 to 2030-31. It has a total financial outlay of Rs 7,395.55 crore, with the Centre contributing Rs 4,869.48 crore and States Rs 2,526.07 crore. The scheme focuses on training elected representatives and officials, providing technical support, and enhancing the institutional capacity of Panchayati Raj Institutions across all States and Union Territories.",
+    "key_points": [
+     "Scheme period: 2026-27 to 2030-31.",
+     "Total financial outlay: Rs 7,395.55 crore.",
+     "Covers all States and Union Territories.",
+     "Focuses on training representatives and institutional support."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the total financial outlay for the Pradhan Mantri Viksit Gram Swaraj Yojana?",
+     "options": [
+      "Rs 4,869.48 crore",
+      "Rs 2,526.07 crore",
+      "Rs 7,395.55 crore",
+      "Rs 610.86 crore"
+     ],
+     "answer": 2,
+     "explanation": "The total financial outlay for the scheme is Rs 7,395.55 crore."
+    },
+    {
+     "question": "Which of the following is a key objective of the PM-VGSY?",
+     "options": [
+      "Creation of permanent government posts",
+      "Training of elected representatives and Panchayat officials",
+      "Direct funding to individual villagers",
+      "Construction of national highways"
+     ],
+     "answer": 1,
+     "explanation": "The scheme focuses on training elected representatives and Panchayat officials and providing institutional support."
+    }
+   ],
+   "mcq": {
+    "question": "What is the total financial outlay for the Pradhan Mantri Viksit Gram Swaraj Yojana?",
+    "options": [
+     "Rs 4,869.48 crore",
+     "Rs 2,526.07 crore",
+     "Rs 7,395.55 crore",
+     "Rs 610.86 crore"
+    ],
+    "answer": 2,
+    "explanation": "The total financial outlay for the scheme is Rs 7,395.55 crore."
+   },
+   "gk": [
+    "Headquarters of Ministry of Panchayati Raj: New Delhi"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "Pradhan Mantri Viksit Gram Swaraj Yojana Launched",
+    "one_liner": "The Pradhan Mantri Viksit Gram Swaraj Yojana is a Centrally Sponsored Scheme (2026-31) aimed at strengthening Panchayati Raj Institutions with a Rs 7,395.55 crore outlay.",
+    "summary": "Approved on 28th October 2026, the Pradhan Mantri Viksit Gram Swaraj Yojana (PM-VGSY) is a Centrally Sponsored Scheme running from 2026-27 to 2030-31. It has a total financial outlay of Rs 7,395.55 crore, with the Centre contributing Rs 4,869.48 crore and States Rs 2,526.07 crore. The scheme focuses on training elected representatives and officials, providing technical support, and enhancing the institutional capacity of Panchayati Raj Institutions across all States and Union Territories.",
+    "key_points": [
+     "Scheme period: 2026-27 to 2030-31.",
+     "Total financial outlay: Rs 7,395.55 crore.",
+     "Covers all States and Union Territories.",
+     "Focuses on training representatives and institutional support."
+    ]
+   }
+  },
+  {
+   "id": "3d556c1987b1",
+   "date": "2026-12-23",
+   "time": "2026-12-23T16:11+05:30",
+   "category": "national",
+   "region": "karnataka",
+   "state": "Karnataka",
+   "tags": [
+    "SSC",
+    "Railways",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353720",
+   "text": {
+    "title": "NHAI to Improve Accident Blackspots on NH-75 in Karnataka",
+    "one_liner": "NHAI will undertake a Rs 741.82 crore project to improve 9 accident blackspots on NH-75 in Karnataka to enhance road safety and connectivity.",
+    "summary": "The National Highways Authority of India (NHAI) is set to improve 9 critical accident blackspots along a 16 km stretch of NH-75 in Karnataka. The project, costing Rs 741.82 crore, involves constructing flyovers, underpasses, and overpasses to eliminate traffic conflicts. This initiative aims to enhance road safety, reduce congestion, and improve regional connectivity between Bengaluru, Hoskote, Kolar, and Andhra Pradesh, while also supporting agricultural and industrial logistics in the region.",
+    "key_points": [
+     "Project location: NH-75, Karnataka (16 km corridor).",
+     "Total capital cost: Rs 741.82 crore.",
+     "Includes 2 flyovers, 3 VUPs, 2 VOPs, 2 LVUPs, and 1 PUP.",
+     "Expected completion time: 3 years."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the total capital cost of the NH-75 blackspot improvement project?",
+     "options": [
+      "Rs 610.86 crore",
+      "Rs 741.82 crore",
+      "Rs 7,395.55 crore",
+      "Rs 1,56,122 crore"
+     ],
+     "answer": 1,
+     "explanation": "The project is being implemented at a total capital cost of around Rs 741.82 crore."
+    },
+    {
+     "question": "The NH-75 improvement project is located in which state?",
+     "options": [
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Karnataka",
+      "Telangana"
+     ],
+     "answer": 2,
+     "explanation": "The project is being undertaken on NH-75 in the state of Karnataka."
+    }
+   ],
+   "mcq": {
+    "question": "What is the total capital cost of the NH-75 blackspot improvement project?",
+    "options": [
+     "Rs 610.86 crore",
+     "Rs 741.82 crore",
+     "Rs 7,395.55 crore",
+     "Rs 1,56,122 crore"
+    ],
+    "answer": 1,
+    "explanation": "The project is being implemented at a total capital cost of around Rs 741.82 crore."
+   },
+   "gk": [
+    "Capital of Karnataka: Bengaluru"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "NHAI to Improve Accident Blackspots on NH-75 in Karnataka",
+    "one_liner": "NHAI will undertake a Rs 741.82 crore project to improve 9 accident blackspots on NH-75 in Karnataka to enhance road safety and connectivity.",
+    "summary": "The National Highways Authority of India (NHAI) is set to improve 9 critical accident blackspots along a 16 km stretch of NH-75 in Karnataka. The project, costing Rs 741.82 crore, involves constructing flyovers, underpasses, and overpasses to eliminate traffic conflicts. This initiative aims to enhance road safety, reduce congestion, and improve regional connectivity between Bengaluru, Hoskote, Kolar, and Andhra Pradesh, while also supporting agricultural and industrial logistics in the region.",
+    "key_points": [
+     "Project location: NH-75, Karnataka (16 km corridor).",
+     "Total capital cost: Rs 741.82 crore.",
+     "Includes 2 flyovers, 3 VUPs, 2 VOPs, 2 LVUPs, and 1 PUP.",
+     "Expected completion time: 3 years."
+    ]
+   }
+  },
+  {
+   "id": "b39a8cce356a",
+   "date": "2026-12-23",
+   "time": "2026-12-23T16:11+05:30",
+   "category": "environment",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353781",
+   "text": {
+    "title": "47th Meeting of Central Zoo Authority Held in New Delhi",
+    "one_liner": "The 47th Central Zoo Authority meeting focused on strengthening zoo management, wildlife conservation breeding, and establishing national wildlife healthcare networks.",
+    "summary": "Union Minister of State for Environment, Forest and Climate Change, Shri Kirti Vardhan Singh, chaired the 47th meeting of the Central Zoo Authority (CZA). Key discussions included the development of transit treatment facilities for rescued animals, capacity building for zoo personnel, and the progress of the National Referral Centre for Wildlife in Junagadh, Gujarat. The Authority also reviewed conservation breeding programmes for 74 identified species and discussed establishing a national network of animal biobanks.",
+    "key_points": [
+     "Meeting chaired by Shri Kirti Vardhan Singh.",
+     "National Referral Centre for Wildlife (Junagadh) expected by June 2027.",
+     "74 species identified for conservation breeding programmes.",
+     "Focus on SOPs for zoo veterinarians and animal handlers."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where is the National Referral Centre for Wildlife (NRC-W) being developed?",
+     "options": [
+      "Pinjore, Haryana",
+      "New Delhi",
+      "Junagadh, Gujarat",
+      "Bengaluru, Karnataka"
+     ],
+     "answer": 2,
+     "explanation": "The National Referral Centre for Wildlife is being developed in Junagadh, Gujarat."
+    },
+    {
+     "question": "How many species have been identified for the conservation breeding programme discussed by the CZA?",
+     "options": [
+      "26",
+      "47",
+      "74",
+      "100"
+     ],
+     "answer": 2,
+     "explanation": "The Authority identified 74 species for the conservation breeding programme."
+    }
+   ],
+   "mcq": {
+    "question": "Where is the National Referral Centre for Wildlife (NRC-W) being developed?",
+    "options": [
+     "Pinjore, Haryana",
+     "New Delhi",
+     "Junagadh, Gujarat",
+     "Bengaluru, Karnataka"
+    ],
+    "answer": 2,
+    "explanation": "The National Referral Centre for Wildlife is being developed in Junagadh, Gujarat."
+   },
+   "gk": [
+    "Capital of Gujarat: Gandhinagar"
+   ],
+   "importance": 5,
+   "en": {
+    "title": "47th Meeting of Central Zoo Authority Held in New Delhi",
+    "one_liner": "The 47th Central Zoo Authority meeting focused on strengthening zoo management, wildlife conservation breeding, and establishing national wildlife healthcare networks.",
+    "summary": "Union Minister of State for Environment, Forest and Climate Change, Shri Kirti Vardhan Singh, chaired the 47th meeting of the Central Zoo Authority (CZA). Key discussions included the development of transit treatment facilities for rescued animals, capacity building for zoo personnel, and the progress of the National Referral Centre for Wildlife in Junagadh, Gujarat. The Authority also reviewed conservation breeding programmes for 74 identified species and discussed establishing a national network of animal biobanks.",
+    "key_points": [
+     "Meeting chaired by Shri Kirti Vardhan Singh.",
+     "National Referral Centre for Wildlife (Junagadh) expected by June 2027.",
+     "74 species identified for conservation breeding programmes.",
+     "Focus on SOPs for zoo veterinarians and animal handlers."
+    ]
+   }
+  },
+  {
+   "id": "a893bc551392",
+   "date": "2026-12-23",
+   "time": "2026-12-23T16:11+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353736",
+   "text": {
+    "title": "MoHUA Approves Reform Framework for Urban Local Bodies under Urban Challenge Fund",
+    "one_liner": "The Ministry of Housing and Urban Affairs has approved a comprehensive reform framework to enhance the financial and operational capacities of Urban Local Bodies.",
+    "summary": "The Ministry of Housing and Urban Affairs (MoHUA) has launched a reform framework under the Urban Challenge Fund (UCF) to strengthen Urban Local Bodies (ULBs). The reforms focus on four key areas: market and financial improvements, governance and digital transformation, urban planning, and operational capacity building. Participating ULBs must create a time-bound implementation roadmap within three months. Progress will be monitored via a dedicated UCF portal to ensure transparency and facilitate cross-learning among states.",
+    "key_points": [
+     "Framework covers four categories: Market/Financial, Governance/Digital, Urban Planning, and Operational/Capacity.",
+     "ULBs must prepare a time-bound reform implementation roadmap within three months.",
+     "Reform progress will be monitored quarterly through the official UCF portal.",
+     "Key reforms include municipal asset monetisation and GIS-based mapping of utilities."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which ministry approved the Reform Framework under the Urban Challenge Fund?",
+     "options": [
+      "Ministry of Finance",
+      "Ministry of Housing and Urban Affairs",
+      "Ministry of Rural Development",
+      "Ministry of Panchayati Raj"
+     ],
+     "answer": 1,
+     "explanation": "The Ministry of Housing and Urban Affairs (MoHUA) approved the reform framework for Urban Local Bodies."
+    },
+    {
+     "question": "What is the timeline for ULBs to prepare a roadmap for reform implementation?",
+     "options": [
+      "Within one month",
+      "Within six months",
+      "Within three months",
+      "Within one year"
+     ],
+     "answer": 2,
+     "explanation": "Participating ULBs are required to prepare a time-bound roadmap for reform implementation within three months of the framework's issuance."
+    }
+   ],
+   "mcq": {
+    "question": "Which ministry approved the Reform Framework under the Urban Challenge Fund?",
+    "options": [
+     "Ministry of Finance",
+     "Ministry of Housing and Urban Affairs",
+     "Ministry of Rural Development",
+     "Ministry of Panchayati Raj"
+    ],
+    "answer": 1,
+    "explanation": "The Ministry of Housing and Urban Affairs (MoHUA) approved the reform framework for Urban Local Bodies."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "MoHUA Approves Reform Framework for Urban Local Bodies under Urban Challenge Fund",
+    "one_liner": "The Ministry of Housing and Urban Affairs has approved a comprehensive reform framework to enhance the financial and operational capacities of Urban Local Bodies.",
+    "summary": "The Ministry of Housing and Urban Affairs (MoHUA) has launched a reform framework under the Urban Challenge Fund (UCF) to strengthen Urban Local Bodies (ULBs). The reforms focus on four key areas: market and financial improvements, governance and digital transformation, urban planning, and operational capacity building. Participating ULBs must create a time-bound implementation roadmap within three months. Progress will be monitored via a dedicated UCF portal to ensure transparency and facilitate cross-learning among states.",
+    "key_points": [
+     "Framework covers four categories: Market/Financial, Governance/Digital, Urban Planning, and Operational/Capacity.",
+     "ULBs must prepare a time-bound reform implementation roadmap within three months.",
+     "Reform progress will be monitored quarterly through the official UCF portal.",
+     "Key reforms include municipal asset monetisation and GIS-based mapping of utilities."
+    ]
+   }
+  },
+  {
+   "id": "e30f8d8ed23d",
+   "date": "2026-12-23",
+   "time": "2026-12-23T16:11+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353789",
+   "text": {
+    "title": "India Achieves Significant Domestic Renewable Energy Manufacturing Capacity",
+    "one_liner": "India has reached a solar module manufacturing capacity of 231 GW and a solar cell capacity of 49 GW as of November 2026.",
+    "summary": "India has significantly bolstered its domestic renewable energy manufacturing. As of November 2026, the country's solar PV module capacity stands at 231 GW, with 49 GW for solar cells. The wind sector has achieved 70-80% indigenization, with an annual production capacity of 24,000 MW. Additionally, the government is promoting green hydrogen through the SIGHT programme and has established the National Critical Mineral Mission to secure supply chains for strategic industries.",
+    "key_points": [
+     "Solar PV module manufacturing capacity is 231 GW; solar cell capacity is 49 GW.",
+     "Wind turbine annual production capacity is 24,000 MW.",
+     "Electrolyser manufacturing capacity reached 3,375 MW per annum.",
+     "The Capex Support Scheme for Critical Mineral Processing has an outlay of ₹2,814 crore."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the current annual production capacity of wind turbines in India?",
+     "options": [
+      "15,000 MW",
+      "24,000 MW",
+      "36,000 MW",
+      "49,000 MW"
+     ],
+     "answer": 1,
+     "explanation": "The current annual production capacity of wind turbines in India is around 24,000 MW."
+    },
+    {
+     "question": "Which mission was approved by the Union Cabinet on 29 January 2025 to secure critical mineral supply?",
+     "options": [
+      "National Solar Mission",
+      "National Green Hydrogen Mission",
+      "National Critical Mineral Mission",
+      "National Wind Energy Mission"
+     ],
+     "answer": 2,
+     "explanation": "The Union Cabinet approved the National Critical Mineral Mission (NCMM) on 29 January 2025."
+    }
+   ],
+   "mcq": {
+    "question": "What is the current annual production capacity of wind turbines in India?",
+    "options": [
+     "15,000 MW",
+     "24,000 MW",
+     "36,000 MW",
+     "49,000 MW"
+    ],
+    "answer": 1,
+    "explanation": "The current annual production capacity of wind turbines in India is around 24,000 MW."
+   },
+   "gk": [],
+   "importance": 9,
+   "en": {
+    "title": "India Achieves Significant Domestic Renewable Energy Manufacturing Capacity",
+    "one_liner": "India has reached a solar module manufacturing capacity of 231 GW and a solar cell capacity of 49 GW as of November 2026.",
+    "summary": "India has significantly bolstered its domestic renewable energy manufacturing. As of November 2026, the country's solar PV module capacity stands at 231 GW, with 49 GW for solar cells. The wind sector has achieved 70-80% indigenization, with an annual production capacity of 24,000 MW. Additionally, the government is promoting green hydrogen through the SIGHT programme and has established the National Critical Mineral Mission to secure supply chains for strategic industries.",
+    "key_points": [
+     "Solar PV module manufacturing capacity is 231 GW; solar cell capacity is 49 GW.",
+     "Wind turbine annual production capacity is 24,000 MW.",
+     "Electrolyser manufacturing capacity reached 3,375 MW per annum.",
+     "The Capex Support Scheme for Critical Mineral Processing has an outlay of ₹2,814 crore."
+    ]
+   }
+  },
+  {
+   "id": "ec2df83d8954",
+   "date": "2026-12-23",
+   "time": "2026-12-23T16:11+05:30",
+   "category": "sports",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353735",
+   "text": {
+    "title": "India Secures 10th Position at WorldSkills Competition 2026 in Shanghai",
+    "one_liner": "India achieved its best-ever performance at the 48th WorldSkills Competition in Shanghai, securing 10th place with 26 total medals.",
+    "summary": "India demonstrated a strong performance at the 48th WorldSkills Competition held in Shanghai, China, from September 22-27, 2026. With a contingent of 70 competitors, India ranked 10th globally, winning 6 Silver Medals and 20 Medals for Excellence. This marks a significant improvement from its 39th rank in 2011. The selection process involved over 3.65 lakh registrations via the Skill India Digital Hub, followed by district, state, regional, and national-level competitions.",
+    "key_points": [
+     "India ranked 10th at the 48th WorldSkills Competition in Shanghai.",
+     "The Indian contingent won 6 Silver Medals and 20 Medals for Excellence.",
+     "Over 3.65 lakh candidates registered through the Skill India Digital Hub (SIDH).",
+     "India's ranking improved from 13th in Lyon 2024 to 10th in Shanghai 2026."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where was the 48th WorldSkills Competition held in 2026?",
+     "options": [
+      "London",
+      "Lyon",
+      "Shanghai",
+      "Abu Dhabi"
+     ],
+     "answer": 2,
+     "explanation": "The 48th WorldSkills Competition was held in Shanghai, China, from September 22-27, 2026."
+    },
+    {
+     "question": "How many medals did India win at the Shanghai WorldSkills Competition 2026?",
+     "options": [
+      "16",
+      "19",
+      "26",
+      "11"
+     ],
+     "answer": 2,
+     "explanation": "India won a total of 26 medals (6 Silver and 20 Medals for Excellence) at the Shanghai 2026 competition."
+    }
+   ],
+   "mcq": {
+    "question": "Where was the 48th WorldSkills Competition held in 2026?",
+    "options": [
+     "London",
+     "Lyon",
+     "Shanghai",
+     "Abu Dhabi"
+    ],
+    "answer": 2,
+    "explanation": "The 48th WorldSkills Competition was held in Shanghai, China, from September 22-27, 2026."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "India Secures 10th Position at WorldSkills Competition 2026 in Shanghai",
+    "one_liner": "India achieved its best-ever performance at the 48th WorldSkills Competition in Shanghai, securing 10th place with 26 total medals.",
+    "summary": "India demonstrated a strong performance at the 48th WorldSkills Competition held in Shanghai, China, from September 22-27, 2026. With a contingent of 70 competitors, India ranked 10th globally, winning 6 Silver Medals and 20 Medals for Excellence. This marks a significant improvement from its 39th rank in 2011. The selection process involved over 3.65 lakh registrations via the Skill India Digital Hub, followed by district, state, regional, and national-level competitions.",
+    "key_points": [
+     "India ranked 10th at the 48th WorldSkills Competition in Shanghai.",
+     "The Indian contingent won 6 Silver Medals and 20 Medals for Excellence.",
+     "Over 3.65 lakh candidates registered through the Skill India Digital Hub (SIDH).",
+     "India's ranking improved from 13th in Lyon 2024 to 10th in Shanghai 2026."
+    ]
+   }
+  },
+  {
+   "id": "2995d4e840ba",
+   "date": "2026-12-23",
+   "time": "2026-12-23T16:11+05:30",
+   "category": "culture",
+   "region": "karnataka",
+   "state": "Karnataka",
+   "tags": [
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Bengaluru",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353761",
+   "text": {
+    "title": "Tribes Art Fest 2026 Inaugurated at NGMA Bengaluru",
+    "one_liner": "The Tribes Art Fest 2026 is being held at NGMA Bengaluru from December 22 to 31 to showcase India's indigenous tribal art forms.",
+    "summary": "The Tribes Art Fest (TAF) 2026 was inaugurated at the National Gallery of Modern Art (NGMA), Bengaluru, on December 22, 2026. Organized by TRIFED in collaboration with NGMA, the event features 25 stalls displaying diverse tribal art, including Warli, Gond, Bhil, and Dhokra metal works. The festival aims to promote tribal artists and sustainable livelihoods through exhibitions, live demonstrations, interactive workshops, and panel discussions. It remains open to the public until December 31, 2026.",
+    "key_points": [
+     "The festival is held from December 22 to 31, 2026, at NGMA, Bengaluru.",
+     "It features 25 stalls showcasing art forms like Warli, Gond, Bhil, and Dhokra.",
+     "The event is organized by TRIFED in collaboration with the Ministry of Culture's NGMA.",
+     "Activities include live demonstrations, workshops, and panel discussions on tribal art."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "In which city is the Tribes Art Fest (TAF) 2026 being organized?",
+     "options": [
+      "New Delhi",
+      "Mumbai",
+      "Bengaluru",
+      "Bhopal"
+     ],
+     "answer": 2,
+     "explanation": "The Tribes Art Fest 2026 is being held at the National Gallery of Modern Art (NGMA) in Bengaluru."
+    },
+    {
+     "question": "Which organization is the primary organizer of the Tribes Art Fest 2026?",
+     "options": [
+      "TRIFED",
+      "Ministry of Tourism",
+      "Archaeological Survey of India",
+      "Sangeet Natak Akademi"
+     ],
+     "answer": 0,
+     "explanation": "The Tribes Art Fest 2026 is organized by TRIFED in collaboration with the National Gallery of Modern Art (NGMA)."
+    }
+   ],
+   "mcq": {
+    "question": "In which city is the Tribes Art Fest (TAF) 2026 being organized?",
+    "options": [
+     "New Delhi",
+     "Mumbai",
+     "Bengaluru",
+     "Bhopal"
+    ],
+    "answer": 2,
+    "explanation": "The Tribes Art Fest 2026 is being held at the National Gallery of Modern Art (NGMA) in Bengaluru."
+   },
+   "gk": [],
+   "importance": 5,
+   "en": {
+    "title": "Tribes Art Fest 2026 Inaugurated at NGMA Bengaluru",
+    "one_liner": "The Tribes Art Fest 2026 is being held at NGMA Bengaluru from December 22 to 31 to showcase India's indigenous tribal art forms.",
+    "summary": "The Tribes Art Fest (TAF) 2026 was inaugurated at the National Gallery of Modern Art (NGMA), Bengaluru, on December 22, 2026. Organized by TRIFED in collaboration with NGMA, the event features 25 stalls displaying diverse tribal art, including Warli, Gond, Bhil, and Dhokra metal works. The festival aims to promote tribal artists and sustainable livelihoods through exhibitions, live demonstrations, interactive workshops, and panel discussions. It remains open to the public until December 31, 2026.",
+    "key_points": [
+     "The festival is held from December 22 to 31, 2026, at NGMA, Bengaluru.",
+     "It features 25 stalls showcasing art forms like Warli, Gond, Bhil, and Dhokra.",
+     "The event is organized by TRIFED in collaboration with the Ministry of Culture's NGMA.",
+     "Activities include live demonstrations, workshops, and panel discussions on tribal art."
+    ]
+   }
+  },
+  {
+   "id": "51abb22ff34d",
+   "date": "2026-12-23",
+   "time": "2026-12-23T16:11+05:30",
+   "category": "national",
+   "region": "kerala",
+   "state": "Kerala",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC",
+    "Railways"
+   ],
+   "source_name": "PIB Thiruvananthapuram",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353764",
+   "text": {
+    "title": "Kerala India Post and KSRTC Partner for Logistics Services",
+    "one_liner": "India Post and Kerala State Road Transport Corporation partnered to enhance postal, parcel, courier, and logistics services across the state.",
+    "summary": "India Post and the Kerala State Road Transport Corporation have joined hands to utilise KSRTC bus networks for transporting postal parcels and consignments. The collaboration will establish India Post Public Service Centres at all KSRTC bus stations in Kerala, offering postal, parcel, and Aadhaar-based services. An MoU for this partnership was signed in the presence of Chief Minister Shri V. D. Satheesan and India Post Chief Postmaster General Shri Amitabh Singh.",
+    "key_points": [
+     "India Post and KSRTC signed an MoU on 23 DEC 2026 to enhance postal and logistics services.",
+     "KSRTC bus network will transport postal parcels and consignments.",
+     "India Post Public Service Centres will be established at all KSRTC bus stations across Kerala.",
+     "The initiative aims to improve public service accessibility and boost KSRTC non-ticket revenue."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which state's transport corporation partnered with India Post for parcel and logistics services?",
+     "options": [
+      "Karnataka",
+      "Kerala",
+      "Tamil Nadu",
+      "Maharashtra"
+     ],
+     "answer": 1,
+     "explanation": "India Post and the Kerala State Road Transport Corporation (KSRTC) joined hands to enhance postal, parcel, courier, and logistics services."
+    },
+    {
+     "question": "Who received the MoU handed over on behalf of India Post during the partnership event?",
+     "options": [
+      "Chief Postmaster General Shri Amitabh Singh",
+      "Transport Minister Shri C. P. John",
+      "Chief Minister Shri V. D. Satheesan",
+      "Industries Minister Shri P. K. Kunhalikutty"
+     ],
+     "answer": 0,
+     "explanation": "The MoU was handed over to India Post Chief Postmaster General Shri Amitabh Singh."
+    }
+   ],
+   "mcq": {
+    "question": "Which state's transport corporation partnered with India Post for parcel and logistics services?",
+    "options": [
+     "Karnataka",
+     "Kerala",
+     "Tamil Nadu",
+     "Maharashtra"
+    ],
+    "answer": 1,
+    "explanation": "India Post and the Kerala State Road Transport Corporation (KSRTC) joined hands to enhance postal, parcel, courier, and logistics services."
+   },
+   "gk": [
+    "Capital of Kerala: Thiruvananthapuram",
+    "Headquarters of Karnataka State Road Transport Corporation: Bengaluru",
+    "Karnataka State Road Transport Corporation was established in 1961"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Kerala India Post and KSRTC Partner for Logistics Services",
+    "one_liner": "India Post and Kerala State Road Transport Corporation partnered to enhance postal, parcel, courier, and logistics services across the state.",
+    "summary": "India Post and the Kerala State Road Transport Corporation have joined hands to utilise KSRTC bus networks for transporting postal parcels and consignments. The collaboration will establish India Post Public Service Centres at all KSRTC bus stations in Kerala, offering postal, parcel, and Aadhaar-based services. An MoU for this partnership was signed in the presence of Chief Minister Shri V. D. Satheesan and India Post Chief Postmaster General Shri Amitabh Singh.",
+    "key_points": [
+     "India Post and KSRTC signed an MoU on 23 DEC 2026 to enhance postal and logistics services.",
+     "KSRTC bus network will transport postal parcels and consignments.",
+     "India Post Public Service Centres will be established at all KSRTC bus stations across Kerala.",
+     "The initiative aims to improve public service accessibility and boost KSRTC non-ticket revenue."
+    ]
+   }
+  },
+  {
    "id": "c4d31d1c7913",
    "date": "2026-12-23",
    "time": "2026-12-23T12:44+05:30",

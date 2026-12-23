@@ -5384,5 +5384,111 @@
 "mr": "युगांडा चे चलन: युगांडन शिलिंग"
 }
 ]
+},
+"organisation:True:central bureau of investigation": {
+"at": "2026-12-23",
+"facts": [
+{
+"en": "Headquarters of Central Bureau of Investigation: New Delhi",
+"bn": "সেন্ট্রাল ব্যুরো অফ ইনভেস্টিগেশন-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "केन्द्रीय अन्वेषण ब्यूरो का मुख्यालय: नई दिल्ली",
+"mr": "केंद्रीय अन्वेषण विभाग चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Central Bureau of Investigation was established in 1963",
+"bn": "সেন্ট্রাল ব্যুরো অফ ইনভেস্টিগেশন প্রতিষ্ঠিত হয় 1963 সালে",
+"hi": "केन्द्रीय अन्वेषण ब्यूरो की स्थापना: 1963",
+"mr": "केंद्रीय अन्वेषण विभाग ची स्थापना: 1963"
+}
+]
+},
+"organisation:False:international criminal police organization": {
+"at": "2026-12-23",
+"facts": [
+{
+"en": "Headquarters of Interpol: Lyon",
+"bn": "ইন্টারপোল-এর সদর দপ্তর: লিওঁ",
+"hi": "इण्टरपोल का मुख्यालय: ल्यों",
+"mr": "इंटरपोल चे मुख्यालय: ल्यों"
+},
+{
+"en": "Interpol was established in 1923",
+"bn": "ইন্টারপোল প্রতিষ্ঠিত হয় 1923 সালে",
+"hi": "इण्टरपोल की स्थापना: 1923",
+"mr": "इंटरपोल ची स्थापना: 1923"
+}
+]
+},
+"organisation:False:united nations educational, scientific and cultural organization": {
+"at": "2026-12-23",
+"facts": [
+{
+"en": "Headquarters of UNESCO: Paris",
+"bn": "জাতিসংঘ শিক্ষা, বিজ্ঞান ও সংস্কৃতি সংস্থা-এর সদর দপ্তর: প্যারিস",
+"hi": "संयुक्त राष्ट्र शैक्षिक, वैज्ञानिक और सांस्कृतिक संगठन का मुख्यालय: पेरिस",
+"mr": "युनेस्को चे मुख्यालय: पॅरिस"
+},
+{
+"en": "UNESCO was established in 1945",
+"bn": "জাতিসংঘ শিক্ষা, বিজ্ঞান ও সংস্কৃতি সংস্থা প্রতিষ্ঠিত হয় 1945 সালে",
+"hi": "संयुक्त राष्ट्र शैक्षिक, वैज्ञानिक और सांस्कृतिक संगठन की स्थापना: 1945",
+"mr": "युनेस्को ची स्थापना: 1945"
+}
+]
+},
+"organisation:True:atomic energy regulatory board": {
+"at": "2026-12-23",
+"facts": [
+{
+"en": "Headquarters of Atomic Energy Regulatory Board: Mumbai",
+"hi": "परमाणु ऊर्जा नियामक बोर्ड का मुख्यालय: मुम्बई"
+},
+{
+"en": "Atomic Energy Regulatory Board was established in 1983",
+"hi": "परमाणु ऊर्जा नियामक बोर्ड की स्थापना: 1983"
+}
+]
+},
+"organisation:False:international atomic energy agency": {
+"at": "2026-12-23",
+"facts": [
+{
+"en": "Headquarters of International Atomic Energy Agency: Vienna",
+"bn": "আন্তর্জাতিক পরমাণু শক্তি সংস্থা-এর সদর দপ্তর: ভিয়েনা",
+"hi": "अन्तर्राष्ट्रीय परमाणु ऊर्जा अभिकरण का मुख्यालय: वियना",
+"mr": "आंतरराष्ट्रीय अणुऊर्जा संस्था चे मुख्यालय: व्हियेना"
+},
+{
+"en": "International Atomic Energy Agency was established in 1957",
+"bn": "আন্তর্জাতিক পরমাণু শক্তি সংস্থা প্রতিষ্ঠিত হয় 1957 সালে",
+"hi": "अन्तर्राष्ट्रीय परमाणु ऊर्जा अभिकरण की स्थापना: 1957",
+"mr": "आंतरराष्ट्रीय अणुऊर्जा संस्था ची स्थापना: 1957"
+}
+]
+},
+"organisation:True:central consumer protection authority": {
+"at": "2026-12-23",
+"facts": []
+},
+"organisation:True:central zoo authority": {
+"at": "2026-12-23",
+"facts": []
+},
+"organisation:True:national green hydrogen mission": {
+"at": "2026-12-23",
+"facts": []
+},
+"organisation:True:kerala state road transport corporation": {
+"at": "2026-12-23",
+"facts": [
+{
+"en": "Headquarters of Karnataka State Road Transport Corporation: Bengaluru",
+"hi": "कर्नाटक राज्य सड़क परिवहन निगम का मुख्यालय: बेंगलुरु"
+},
+{
+"en": "Karnataka State Road Transport Corporation was established in 1961",
+"hi": "कर्नाटक राज्य सड़क परिवहन निगम की स्थापना: 1961"
+}
+]
 }
 }

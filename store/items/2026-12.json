@@ -1,5 +1,2169 @@
 [
  {
+  "id": "dec50c781443",
+  "date": "2026-12-23",
+  "time": "2026-12-23T16:11+05:30",
+  "region": "gujarat",
+  "category": "national",
+  "tags": [
+   "SSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Ahmedabad",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353650",
+  "answers": [
+   0,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "CBI Extradites Absconding Accused Rishi Levi from Philippines",
+    "one_liner": "The CBI successfully brought back Australian citizen Rishi Levi, wanted in a 2006 bank fraud case, from the Philippines to India.",
+    "summary": "The Central Bureau of Investigation (CBI) has extradited Rishi Levi, an Australian citizen of Indian origin, from the Philippines to New Delhi. Levi was wanted for his involvement in a 2006 bank fraud case against NAFED, involving Rs. 239.39 crore. He had been absconding since 2010. The operation was facilitated by a Red Notice issued through INTERPOL, leading to his apprehension in the Philippines in 2026 after being geo-located.",
+    "points": [
+     "Rishi Levi was wanted for a Rs. 239.39 crore fraud against NAFED.",
+     "The accused had been absconding and evading law since 2010.",
+     "CBI coordinated the extradition via INTERPOL channels after his April 2026 geo-location.",
+     "Over 310 wanted persons have been brought back to India through INTERPOL since 2019."
+    ],
+    "static_gk": "The CBI is the National Central Bureau for INTERPOL in India.",
+    "mcqs": [
+     {
+      "question": "Rishi Levi, recently extradited by the CBI, was wanted in a fraud case involving which organization?",
+      "options": [
+       "NAFED",
+       "RBI",
+       "SBI",
+       "NABARD"
+      ],
+      "explanation": "The CBI registered a case against Earthtech Enterprises Ltd. for defrauding the National Agricultural Cooperative Marketing Federation of India Ltd. (NAFED)."
+     },
+     {
+      "question": "From which country was the absconding accused Rishi Levi brought back to India?",
+      "options": [
+       "Australia",
+       "Cyprus",
+       "Philippines",
+       "Singapore"
+      ],
+      "explanation": "The CBI brought back Rishi Levi from the Philippines after he was apprehended there."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ফিলিপাইন থেকে পলাতক অভিযুক্ত ঋষি লেভিকে প্রত্যর্পণ করাল CBI",
+    "one_liner": "২০০৬ সালের একটি ব্যাংক প্রতারণা মামলায় ওয়ান্টেড অস্ট্রেলীয় নাগরিক ঋষি লেভিকে ফিলিপাইন থেকে ভারতে সফলভাবে ফিরিয়ে এনেছে CBI।",
+    "summary": "সেন্ট্রাল ব্যুরো অব ইনভেস্টিগেশন (CBI) ভারতীয় বংশোদ্ভূত অস্ট্রেলীয় নাগরিক ঋষি লেভিকে ফিলিপাইন থেকে নতুন দিল্লিতে প্রত্যর্পণ করেছে। ২০০৬ সালে নাফেড (NAFED)-এর বিরুদ্ধে ২৩৯.৩৯ কোটি টাকার ব্যাংক জালিয়াতির মামলায় যুক্ত থাকার জন্য লেভি ওয়ান্টেড ছিলেন। ২০১০ সাল থেকে তিনি পলাতক ছিলেন। INTERPOL-এর মাধ্যমে জারি করা একটি রেড নোটিশের সাহায্যে এই অভিযানটি সফল হয়, যার মাধ্যমে ২০২৬ সালে অবস্থান শনাক্ত হওয়ার পর ফিলিপাইনে তাঁকে গ্রেপ্তার করা হয়।",
+    "points": [
+     "নাফেড (NAFED)-এর বিরুদ্ধে ২৩৯.৩৯ কোটি টাকার জালিয়াতির জন্য ঋষি লেভি ওয়ান্টেড ছিলেন।",
+     "অভিযুক্ত ব্যক্তি ২০১০ সাল থেকে পলাতক ছিলেন এবং আইন এড়িয়ে চলছিলেন।",
+     "২০২৬ সালের এপ্রিলে তাঁর অবস্থান শনাক্ত হওয়ার পর CBI ইন্টারপোল (INTERPOL) চ্যানেলের মাধ্যমে এই প্রত্যর্পণের সমন্বয় করে।",
+     "২০১৯ সাল থেকে INTERPOL-এর মাধ্যমে ৩১০ জনেরও বেশি ওয়ান্টেড ব্যক্তিকে ভারতে ফিরিয়ে আনা হয়েছে।"
+    ],
+    "static_gk": "ভারতে INTERPOL-এর ন্যাশনাল সেন্ট্রাল ব্যুরো হলো CBI।",
+    "mcqs": [
+     {
+      "question": "সম্প্রতি CBI দ্বারা প্রত্যর্পিত ঋষি লেভি কোন সংস্থার সাথে জড়িত জালিয়াতি মামলায় ওয়ান্টেড ছিলেন?",
+      "options": [
+       "NAFED",
+       "RBI",
+       "SBI",
+       "NABARD"
+      ],
+      "explanation": "ন্যাশনাল এগ্রিকালচারাল কোঅপারেটিভ মার্কেটিং ফেডারেশন অব ইন্ডিয়া লিমিটেড (NAFED)-এর সাথে প্রতারণা করার জন্য আর্থটেক এন্টারপ্রাইজেস লিমিটেডের বিরুদ্ধে মামলা দায়ের করেছিল CBI।"
+     },
+     {
+      "question": "পলাতক অভিযুক্ত ঋষি লেভিকে কোন দেশ থেকে ভারতে ফিরিয়ে আনা হয়েছে?",
+      "options": [
+       "অস্ট্রেলিয়া",
+       "সাইপ্রাস",
+       "ফিলিপাইন",
+       "সিঙ্গাপুর"
+      ],
+      "explanation": "ফিলিপাইনে আটক হওয়ার পর CBI সেখান থেকে ঋষি লেভিকে ভারতে ফিরিয়ে আনে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सीबीआई ने फिलीपींस से फरार आरोपी ऋषि लेवी को प्रत्यर्पित किया",
+    "one_liner": "सीबीआई (CBI) 2006 के बैंक धोखाधड़ी मामले में वांछित ऑस्ट्रेलियाई नागरिक ऋषि लेवी को फिलीपींस से सफलतापूर्वक भारत वापस लाई।",
+    "summary": "केंद्रीय अन्वेषण ब्यूरो (Central Bureau of Investigation - CBI) ने भारतीय मूल के ऑस्ट्रेलियाई नागरिक ऋषि लेवी को फिलीपींस से नई दिल्ली प्रत्यर्पित किया है। लेवी 2006 में नेफेड (NAFED) के साथ हुए ₹239.39 करोड़ के बैंक धोखाधड़ी मामले में संलिप्तता के लिए वांछित था। वह 2010 से फरार चल रहा था। यह कार्रवाई इंटरपोल (INTERPOL) के माध्यम से जारी रेड नोटिस द्वारा संभव हुई, जिसके तहत जियो-लोकेशन का पता चलने के बाद उसे 2026 में फिलीपींस में गिरफ्तार किया गया।",
+    "points": [
+     "ऋषि लेवी नेफेड (NAFED) के खिलाफ ₹239.39 करोड़ की धोखाधड़ी के मामले में वांछित था।",
+     "यह आरोपी 2010 से फरार था और कानून से बच रहा था।",
+     "सीबीआई (CBI) ने अप्रैल 2026 में उसकी जियो-लोकेशन मिलने के बाद इंटरपोल (INTERPOL) चैनलों के माध्यम से प्रत्यर्पण का समन्वय किया।",
+     "2019 से अब तक इंटरपोल (INTERPOL) के माध्यम से 310 से अधिक वांछित व्यक्तियों को भारत वापस लाया जा चुका है।"
+    ],
+    "static_gk": "सीबीआई (CBI) भारत में इंटरपोल (INTERPOL) के लिए राष्ट्रीय केंद्रीय ब्यूरो (National Central Bureau) के रूप में कार्य करती है।",
+    "mcqs": [
+     {
+      "question": "हाल ही में सीबीआई (CBI) द्वारा प्रत्यर्पित किया गया ऋषि लेवी किस संगठन से जुड़े धोखाधड़ी मामले में वांछित था?",
+      "options": [
+       "NAFED",
+       "RBI",
+       "SBI",
+       "NABARD"
+      ],
+      "explanation": "सीबीआई ने भारतीय राष्ट्रीय कृषि सहकारी विपणन संघ (NAFED) के साथ धोखाधड़ी करने के आरोप में अर्थटेक एंटरप्राइजेज लिमिटेड के खिलाफ मामला दर्ज किया था।"
+     },
+     {
+      "question": "फरार आरोपी ऋषि लेवी को किस देश से भारत वापस लाया गया?",
+      "options": [
+       "ऑस्ट्रेलिया",
+       "साइप्रस",
+       "फिलीपींस",
+       "सिंगापुर"
+      ],
+      "explanation": "सीबीआई (CBI) ऋषि लेवी को फिलीपींस में पकड़े जाने के बाद वहां से भारत वापस लाई।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "CBI ने फिलीपिन्स मधून फरार आरोपी ऋषी लेवी याचे प्रत्यार्पण केले",
+    "one_liner": "CBI ने २००६ च्या बँक फसवणूक प्रकरणात हवा असलेला ऑस्ट्रेलियन नागरिक ऋषी लेवी याला फिलीपिन्स मधून यशस्वीरित्या भारतात आणले.",
+    "summary": "केंद्रीय अन्वेषण विभागाने (CBI) भारतीय वंशाचा ऑस्ट्रेलियन नागरिक ऋषी लेवी याचे फिलीपिन्स मधून नवी दिल्ली येथे प्रत्यार्पण केले आहे. लेवी हा NAFED विरुद्धच्या २३९.३९ कोटी रुपयांच्या २००६ च्या बँक फसवणूक प्रकरणात हवा होता. तो २०१० पासून फरार होता. INTERPOL द्वारे जारी केलेल्या रेड नोटीसमुळे ही कारवाई सुलभ झाली, ज्यामुळे २०२६ मध्ये त्याचे स्थान निश्चित झाल्यानंतर त्याला फिलीपिन्स मध्ये अटक करण्यात आली.",
+    "points": [
+     "ऋषी लेवी हा NAFED विरुद्धच्या २३९.३९ कोटी रुपयांच्या फसवणूक प्रकरणात हवा होता.",
+     "आरोपी २०१० पासून फरार होता आणि कायद्यापासून वाचत होता.",
+     "एप्रिल २०२६ मध्ये त्याचे स्थान निश्चित झाल्यानंतर CBI ने INTERPOL च्या माध्यमातून प्रत्यार्पणाचा समन्वय साधला.",
+     "२०१९ पासून INTERPOL च्या माध्यमातून ३१० हून अधिक वॉन्टेड व्यक्तींना भारतात परत आणले आहे."
+    ],
+    "static_gk": "CBI ही भारतातील INTERPOL साठी नॅशनल सेंट्रल ब्युरो आहे.",
+    "mcqs": [
+     {
+      "question": "CBI द्वारे नुकताच प्रत्यार्पित केलेला ऋषी लेवी कोणत्या संस्थेच्या फसवणूक प्रकरणात हवा होता?",
+      "options": [
+       "NAFED",
+       "RBI",
+       "SBI",
+       "NABARD"
+      ],
+      "explanation": "CBI ने नॅशनल ॲग्रिकल्चरल को-ऑपरेटिव्ह मार्केटिंग फेडरेशन ऑफ इंडिया लि. (NAFED) ची फसवणूक केल्याबद्दल अर्थटेक एंटरप्रायझेस लि. विरुद्ध गुन्हा दाखल केला होता."
+     },
+     {
+      "question": "फरार आरोपी ऋषी लेवी याला कोणत्या देशातून भारतात आणले गेले?",
+      "options": [
+       "ऑस्ट्रेलिया",
+       "सायप्रस",
+       "फिलीपिन्स",
+       "सिंगापूर"
+      ],
+      "explanation": "CBI ने ऋषी लेवीला फिलीपिन्स मध्ये अटक केल्यानंतर तिथून भारतात आणले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Central Bureau of Investigation",
+    "short": "CBI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Agricultural Cooperative Marketing Federation of India Ltd.",
+    "short": "NAFED",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "International Criminal Police Organization",
+    "short": "INTERPOL",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Central Bureau of Investigation: New Delhi",
+    "bn": "সেন্ট্রাল ব্যুরো অফ ইনভেস্টিগেশন-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "केन्द्रीय अन्वेषण ब्यूरो का मुख्यालय: नई दिल्ली",
+    "mr": "केंद्रीय अन्वेषण विभाग चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Central Bureau of Investigation was established in 1963",
+    "bn": "সেন্ট্রাল ব্যুরো অফ ইনভেস্টিগেশন প্রতিষ্ঠিত হয় 1963 সালে",
+    "hi": "केन्द्रीय अन्वेषण ब्यूरो की स्थापना: 1963",
+    "mr": "केंद्रीय अन्वेषण विभाग ची स्थापना: 1963"
+   },
+   {
+    "en": "Headquarters of Interpol: Lyon",
+    "bn": "ইন্টারপোল-এর সদর দপ্তর: লিওঁ",
+    "hi": "इण्टरपोल का मुख्यालय: ल्यों",
+    "mr": "इंटरपोल चे मुख्यालय: ल्यों"
+   },
+   {
+    "en": "Interpol was established in 1923",
+    "bn": "ইন্টারপোল প্রতিষ্ঠিত হয় 1923 সালে",
+    "hi": "इण्टरपोल की स्थापना: 1923",
+    "mr": "इंटरपोल ची स्थापना: 1923"
+   }
+  ]
+ },
+ {
+  "id": "66dbb119629c",
+  "date": "2026-12-23",
+  "time": "2026-12-23T16:11+05:30",
+  "region": "national",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353678",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "India's Cultural and Tourism Milestones in 2026",
+    "one_liner": "In 2026, Sarnath became India's 45th UNESCO World Heritage Site, while the government repatriated 207 antiquities.",
+    "summary": "The year 2026 saw significant progress in India's cultural and tourism sectors under the vision of 'Virasat bhi, Vikas bhi'. Sarnath was inscribed as India's 45th UNESCO World Heritage Site. India successfully repatriated 207 antiquities during the year. Furthermore, the government launched initiatives like the National Digital Tourism Stack and 'Dekho Apna Desh 2.0' to boost tourism. The Union Budget 2026-27 also introduced the DESH scheme to develop 15 archaeological sites as experiential cultural destinations.",
+    "points": [
+     "Sarnath was declared a UNESCO World Heritage Site on 25 July 2026.",
+     "India's total tally of intangible cultural heritage elements reached 17.",
+     "207 antiquities were repatriated to India in 2026.",
+     "The DESH scheme aims to develop 15 archaeological sites including Lothal and Dholavira."
+    ],
+    "static_gk": "Sarnath is famous for the Ashoka Pillar and as the site of Buddha's first sermon.",
+    "mcqs": [
+     {
+      "question": "Which site became India's 45th UNESCO World Heritage Site in 2026?",
+      "options": [
+       "Lothal",
+       "Rakhigarhi",
+       "Sarnath",
+       "Hastinapur"
+      ],
+      "explanation": "The Ancient Buddhist Site of Sarnath was inscribed as India's 45th World Heritage Site on 25 July 2026."
+     },
+     {
+      "question": "How many antiquities were repatriated to India in the year 2026?",
+      "options": [
+       "862",
+       "207",
+       "17",
+       "15"
+      ],
+      "explanation": "The release states that 207 antiquities were repatriated in 2026 out of a total of 862 as of 9 December 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "২০২৬ সালে ভারতের সাংস্কৃতিক ও পর্যটন ক্ষেত্রে উল্লেখযোগ্য মাইলফলক",
+    "one_liner": "২০২৬ সালে সারনাথ ভারতের ৪৫তম ইউনেস্কো ওয়ার্ল্ড হেরিটেজ সাইট হয়েছে এবং সরকার ২০৭টি প্রত্নবস্তু দেশে ফিরিয়ে এনেছে।",
+    "summary": "'বিরাসত ভি, বিকাশ ভি' (Virasat bhi, Vikas bhi) দৃষ্টিভঙ্গির অধীনে ২০২৬ সালে ভারতের সংস্কৃতি ও পর্যটন ক্ষেত্রে উল্লেখযোগ্য অগ্রগতি দেখা গেছে। সারনাথ ভারতের ৪৫তম ইউনেস্কো (UNESCO) ওয়ার্ল্ড হেরিটেজ সাইট হিসেবে স্বীকৃতি পেয়েছে। এই বছরে ভারত সফলভাবে ২০৭টি প্রত্নবস্তু দেশে ফিরিয়ে এনেছে। পর্যটনকে চাঙ্গা করতে সরকার ন্যাশনাল ডিজিটাল ট্যুরিজম স্ট্যাক এবং 'দেখো আপনা দেশ ২.০'-র মতো উদ্যোগও চালু করেছে। এছাড়া কেন্দ্রীয় বাজেট ২০২৬-২৭-এ ১৫টি প্রত্নতাত্ত্বিক স্থানকে অভিজ্ঞতামূলক সাংস্কৃতিক গন্তব্য হিসেবে গড়ে তোলার লক্ষ্যে দেশ (DESH) প্রকল্পের সূচনা করা হয়েছে।",
+    "points": [
+     "২০২৬ সালের ২৫ জুলাই সারনাথকে ইউনেস্কো ওয়ার্ল্ড হেরিটেজ সাইট হিসেবে ঘোষণা করা হয়।",
+     "ভারতের মোট অমূর্ত সাংস্কৃতিক ঐতিহ্যের তালিকার সংখ্যা বেড়ে ১৭-এ পৌঁছেছে।",
+     "২০২৬ সালে ২০৭টি প্রত্নবস্তু ভারতে ফিরিয়ে আনা হয়েছে।",
+     "দেশ (DESH) প্রকল্পের লক্ষ্য লোথাল এবং ধোলাভিরা সহ ১৫টি প্রত্নতাত্ত্বিক স্থানকে পর্যটন কেন্দ্র হিসেবে গড়ে তোলা।"
+    ],
+    "static_gk": "সারনাথ অশোক স্তম্ভ এবং বুদ্ধদেবের প্রথম ধর্মোপদেশের স্থান হিসেবে বিখ্যাত।",
+    "mcqs": [
+     {
+      "question": "২০২৬ সালে কোন স্থানটি ভারতের ৪৫তম ইউনেস্কো ওয়ার্ল্ড হেরিটেজ সাইট হয়েছে?",
+      "options": [
+       "লোথাল",
+       "রাখিগড়ি",
+       "সারনাথ",
+       "হস্তিনাপুর"
+      ],
+      "explanation": "২০২৬ সালের ২৫ জুলাই প্রাচীন বৌদ্ধ কেন্দ্র সারনাথ ভারতের ৪৫তম ওয়ার্ল্ড হেরিটেজ সাইট হিসেবে তালিকাভুক্ত হয়।"
+     },
+     {
+      "question": "২০২৬ সালে কতগুলি প্রত্নবস্তু ভারতে ফিরিয়ে আনা হয়েছে?",
+      "options": [
+       "৮৬২",
+       "২০৭",
+       "১৭",
+       "১৫"
+      ],
+      "explanation": "সরকারি বিজ্ঞপ্তিতে জানানো হয়েছে যে ৯ ডিসেম্বর ২০২৬ পর্যন্ত মোট ৮৬২টির মধ্যে ২০২৬ সালেই ২০৭টি প্রত্নবস্তু ফেরত আনা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "2026 में भारत की सांस्कृतिक और पर्यटन उपलब्धियां",
+    "one_liner": "2026 में, सारनाथ भारत का 45वां यूनेस्को (UNESCO) विश्व धरोहर स्थल बना, जबकि सरकार ने 207 पुरावशेषों को वापस स्वदेश लाया।",
+    "summary": "वर्ष 2026 में 'विरासत भी, विकास भी' की परिकल्पना के तहत भारत के सांस्कृतिक और पर्यटन क्षेत्रों में उल्लेखनीय प्रगति दर्ज की गई। सारनाथ को भारत के 45वें यूनेस्को (UNESCO) विश्व धरोहर स्थल के रूप में शामिल किया गया। भारत ने इस वर्ष के दौरान 207 पुरावशेषों को सफलतापूर्वक वापस प्राप्त किया। इसके अलावा, सरकार ने पर्यटन को बढ़ावा देने के लिए नेशनल डिजिटल टूरिज्म स्टैक (National Digital Tourism Stack) और 'देखो अपना देश 2.0' (Dekho Apna Desh 2.0) जैसी पहलें शुरू कीं। केंद्रीय बजट 2026-27 में 15 पुरातात्विक स्थलों को अनुभवात्मक सांस्कृतिक स्थलों के रूप में विकसित करने के लिए देश (DESH) योजना भी शुरू की गई।",
+    "points": [
+     "सारनाथ को 25 जुलाई 2026 को यूनेस्को (UNESCO) विश्व धरोहर स्थल घोषित किया गया।",
+     "भारत के अमूर्त सांस्कृतिक विरासत तत्वों की कुल संख्या 17 तक पहुंच गई।",
+     "वर्ष 2026 में 207 पुरावशेषों को भारत वापस लाया गया।",
+     "देश (DESH) योजना का उद्देश्य लोथल और धोलावीरा सहित 15 पुरातात्विक स्थलों का विकास करना है।"
+    ],
+    "static_gk": "सारनाथ अशोक स्तंभ और भगवान बुद्ध के प्रथम उपदेश स्थल के रूप में प्रसिद्ध है।",
+    "mcqs": [
+     {
+      "question": "वर्ष 2026 में कौन सा स्थल भारत का 45वां यूनेस्को (UNESCO) विश्व धरोहर स्थल बना?",
+      "options": [
+       "लोथल",
+       "राखीगढ़ी",
+       "सारनाथ",
+       "हस्तिनापुर"
+      ],
+      "explanation": "सारनाथ के प्राचीन बौद्ध स्थल को 25 जुलाई 2026 को भारत के 45वें विश्व धरोहर स्थल के रूप में अंकित किया गया।"
+     },
+     {
+      "question": "वर्ष 2026 में कितने पुरावशेषों को भारत वापस लाया गया?",
+      "options": [
+       "862",
+       "207",
+       "17",
+       "15"
+      ],
+      "explanation": "विज्ञप्ति के अनुसार, 9 दिसंबर 2026 तक कुल 862 पुरावशेषों में से 207 पुरावशेषों को 2026 में वापस लाया गया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारताचे २०२६ मधील सांस्कृतिक आणि पर्यटन टप्पे",
+    "one_liner": "२०२६ मध्ये सारनाथ हे भारताचे ४५ वे UNESCO जागतिक वारसा स्थळ बनले, तर सरकारने २०७ पुरातन वस्तू परत मिळवल्या.",
+    "summary": "२०२६ या वर्षात 'विरासत भी, विकास भी' या दृष्टीकोनातून भारताच्या सांस्कृतिक आणि पर्यटन क्षेत्रात लक्षणीय प्रगती झाली. सारनाथची भारताचे ४५ वे UNESCO जागतिक वारसा स्थळ म्हणून नोंद झाली. भारताने या वर्षात २०७ पुरातन वस्तू यशस्वीरित्या परत मिळवल्या. याव्यतिरिक्त, सरकारने पर्यटनाला चालना देण्यासाठी नॅशनल डिजिटल टुरिझम स्टॅक आणि 'देखो अपना देश २.०' सारखे उपक्रम सुरू केले. केंद्रीय अर्थसंकल्प २०२६-२७ मध्ये १५ पुरातत्व स्थळांना अनुभवात्मक सांस्कृतिक गंतव्ये म्हणून विकसित करण्यासाठी DESH योजना देखील सादर करण्यात आली.",
+    "points": [
+     "सारनाथला २५ जुलै २०२६ रोजी UNESCO जागतिक वारसा स्थळ म्हणून घोषित करण्यात आले.",
+     "भारताच्या अमूर्त सांस्कृतिक वारसा घटकांची एकूण संख्या १७ वर पोहोचली आहे.",
+     "२०२६ मध्ये २०७ पुरातन वस्तू भारतात परत आणल्या गेल्या.",
+     "DESH योजनेचे उद्दिष्ट लोथल आणि धोलावीरासह १५ पुरातत्व स्थळांचा विकास करणे आहे."
+    ],
+    "static_gk": "सारनाथ हे अशोक स्तंभासाठी आणि बुद्धांच्या पहिल्या प्रवचनाचे ठिकाण म्हणून प्रसिद्ध आहे.",
+    "mcqs": [
+     {
+      "question": "२०२६ मध्ये कोणते स्थळ भारताचे ४५ वे UNESCO जागतिक वारसा स्थळ बनले?",
+      "options": [
+       "लोथल",
+       "राखीगढी",
+       "सारनाथ",
+       "हस्तिनापूर"
+      ],
+      "explanation": "सारनाथच्या प्राचीन बौद्ध स्थळाची २५ जुलै २०२६ रोजी भारताचे ४५ वे जागतिक वारसा स्थळ म्हणून नोंद झाली."
+     },
+     {
+      "question": "२०२६ या वर्षात किती पुरातन वस्तू भारतात परत आणल्या गेल्या?",
+      "options": [
+       "८६२",
+       "२०७",
+       "१७",
+       "१५"
+      ],
+      "explanation": "निवेदनानुसार, ९ डिसेंबर २०२६ पर्यंत एकूण ८६२ पैकी २०७ पुरातन वस्तू २०२६ मध्ये परत आणल्या गेल्या."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "United Nations Educational, Scientific and Cultural Organization",
+    "short": "UNESCO",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "Archaeological Survey of India",
+    "short": "ASI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of UNESCO: Paris",
+    "bn": "জাতিসংঘ শিক্ষা, বিজ্ঞান ও সংস্কৃতি সংস্থা-এর সদর দপ্তর: প্যারিস",
+    "hi": "संयुक्त राष्ट्र शैक्षिक, वैज्ञानिक और सांस्कृतिक संगठन का मुख्यालय: पेरिस",
+    "mr": "युनेस्को चे मुख्यालय: पॅरिस"
+   },
+   {
+    "en": "UNESCO was established in 1945",
+    "bn": "জাতিসংঘ শিক্ষা, বিজ্ঞান ও সংস্কৃতি সংস্থা প্রতিষ্ঠিত হয় 1945 সালে",
+    "hi": "संयुक्त राष्ट्र शैक्षिक, वैज्ञानिक और सांस्कृतिक संगठन की स्थापना: 1945",
+    "mr": "युनेस्को ची स्थापना: 1945"
+   },
+   {
+    "en": "Headquarters of Archaeological Survey of India: New Delhi",
+    "bn": "ভারতীয় পুরাতত্ত্ব সর্বেক্ষণ-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय पुरातत्त्व सर्वेक्षण विभाग का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय पुरातत्त्व सर्वेक्षण विभाग चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Archaeological Survey of India was established in 1861",
+    "bn": "ভারতীয় পুরাতত্ত্ব সর্বেক্ষণ প্রতিষ্ঠিত হয় 1861 সালে",
+    "hi": "भारतीय पुरातत्त्व सर्वेक्षण विभाग की स्थापना: 1861",
+    "mr": "भारतीय पुरातत्त्व सर्वेक्षण विभाग ची स्थापना: 1861"
+   }
+  ]
+ },
+ {
+  "id": "9fb4c511fbcb",
+  "date": "2026-12-23",
+  "time": "2026-12-23T16:11+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353727",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Bharat Small Reactors for Captive Industrial Power",
+    "one_liner": "Bharat Small Reactors (BSRs) are being promoted for captive use by hard-to-abate industries to support decarbonization.",
+    "summary": "The government is promoting Bharat Small Reactors (BSRs) as an upgraded, commercially mature version of existing 220 MWe PHWR plants. These reactors are intended for captive use by industries like steel, aluminum, and chemicals to help them decarbonize and remain competitive against global carbon border taxes. NPCIL provides end-to-end support, including site selection and construction, while the AERB ensures safety compliance based on international IAEA standards.",
+    "points": [
+     "BSRs are based on the design of 220 MWe PHWR plants at Kaiga and Rawatbhata.",
+     "Hindalco Industries Ltd. has submitted a proposal for setting up BSRs.",
+     "BSRs aim to help industries decarbonize and mitigate carbon border tax impacts.",
+     "AERB oversees the safety and licensing of these nuclear power plants."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which industries are primarily targeted for the adoption of Bharat Small Reactors (BSRs)?",
+      "options": [
+       "Textiles and Agriculture",
+       "Steel, Aluminum, and Chemicals",
+       "IT and Telecommunications",
+       "Retail and E-commerce"
+      ],
+      "explanation": "BSRs are intended for hard-to-abate industries such as steel, aluminum, and chemicals to enable decarbonization."
+     },
+     {
+      "question": "Which organization is responsible for the safety review and licensing of nuclear power plants in India?",
+      "options": [
+       "NPCIL",
+       "DAE",
+       "AERB",
+       "IAEA"
+      ],
+      "explanation": "The Atomic Energy Regulatory Board (AERB) has established processes for safety review, assessment, and licensing of nuclear power plants."
+     }
+    ]
+   },
+   "bn": {
+    "title": "শিল্পের নিজস্ব বিদ্যুতের জন্য ভারত স্মল রিঅ্যাক্টর",
+    "one_liner": "কার্বন নির্গমন কমানোর ক্ষেত্রে যেসব শিল্পে কঠিন চ্যালেঞ্জ রয়েছে, সেগুলির নিজস্ব ব্যবহারের জন্য ভারত স্মল রিঅ্যাক্টর (BSR)-কে উৎসাহিত করা হচ্ছে।",
+    "summary": "সরকার বিদ্যমান ২২০ মেগাওয়াট ক্ষমতার পিএইচডব্লিউআর (PHWR) প্ল্যান্টের একটি উন্নত ও বাণিজ্যিকভাবে কার্যকর সংস্করণ হিসেবে ভারত স্মল রিঅ্যাক্টর (BSR)-কে উৎসাহিত করছে। ইস্পাত, অ্যালুমিনিয়াম এবং রাসায়নিকের মতো ভারী শিল্পগুলিতে নিজস্ব ব্যবহারের জন্য এই চুল্লিগুলি তৈরি করা হচ্ছে, যাতে কার্বন নির্গমন হ্রাস পায় এবং বৈশ্বিক কার্বন বর্ডার ট্যাক্সের মুখে প্রতিযোগিতায় টিকে থাকা যায়। NPCIL স্থান নির্বাচন এবং নির্মাণ সহ সার্বিক সহায়তা প্রদান করে, অন্যদিকে AERB আন্তর্জাতিক IAEA মানদণ্ডের ভিত্তিতে নিরাপত্তা নিশ্চিত করে।",
+    "points": [
+     "BSR-গুলি কাইগা এবং রাওয়াতভাটায় অবস্থিত ২২০ মেগাওয়াট ক্ষমতার PHWR প্ল্যান্টের নকশার ওপর ভিত্তি করে তৈরি।",
+     "হিন্দালকো ইন্ডাস্ট্রিজ লিমিটেড (Hindalco Industries Ltd.) BSR স্থাপনের জন্য একটি প্রস্তাব জমা দিয়েছে।",
+     "BSR-এর লক্ষ্য হলো শিল্পগুলির কার্বন নির্গমন কমাতে সাহায্য করা এবং কার্বন বর্ডার ট্যাক্সের প্রভাব প্রশমিত করা।",
+     "AERB এই পারমাণবিক বিদ্যুৎ কেন্দ্রগুলির নিরাপত্তা ও লাইসেন্সিং পর্যবেক্ষণ করে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ভারত স্মল রিঅ্যাক্টর (BSR) গ্রহণের জন্য মূলত কোন শিল্পগুলিকে লক্ষ্য করা হয়েছে?",
+      "options": [
+       "বস্ত্র ও কৃষি",
+       "ইস্পাত, অ্যালুমিনিয়াম এবং রাসায়নিক",
+       "আইটি এবং টেলিযোগাযোগ",
+       "খুচরা বিক্রি ও ই-কমার্স"
+      ],
+      "explanation": "কার্বন নির্গমন কমাতে ইস্পাত, অ্যালুমিনিয়াম এবং রাসায়নিকের মতো ভারী শিল্পগুলির ব্যবহারের জন্য BSR তৈরি করা হয়েছে।"
+     },
+     {
+      "question": "ভারতে পারমাণবিক বিদ্যুৎ কেন্দ্রের নিরাপত্তা পর্যালোচনা এবং লাইসেন্স দেওয়ার জন্য কোন সংস্থাটি দায়িত্বপ্রাপ্ত?",
+      "options": [
+       "NPCIL",
+       "DAE",
+       "AERB",
+       "IAEA"
+      ],
+      "explanation": "অ্যাটমিক এনার্জি রেগুলেটরি বোর্ড (AERB) পারমাণবিক বিদ্যুৎ কেন্দ্রের নিরাপত্তা পর্যালোচনা, মূল্যায়ন ও লাইসেন্স প্রদানের কাজ পরিচালনা করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "कैप्टिव औद्योगिक ऊर्जा के लिए भारत स्मॉल रिएक्टर्स",
+    "one_liner": "डीकार्बोनाइजेशन का समर्थन करने के लिए हार्ड-टू-एबेट उद्योगों द्वारा कैप्टिव उपयोग हेतु भारत स्मॉल रिएक्टर्स (BSRs) को बढ़ावा दिया जा रहा है।",
+    "summary": "सरकार मौजूदा 220 MWe PHWR संयंत्रों के उन्नत और व्यावसायिक रूप से परिपक्व संस्करण के रूप में भारत स्मॉल रिएक्टर्स (Bharat Small Reactors - BSRs) को बढ़ावा दे रही है। इन रिएक्टरों का उद्देश्य इस्पात, एल्युमीनियम और रसायन जैसे उद्योगों द्वारा कैप्टिव उपयोग के लिए है ताकि उन्हें डीकार्बोनाइज करने और वैश्विक कार्बन बॉर्डर टैक्स के मुकाबले प्रतिस्पर्धी बने रहने में सहायता मिल सके। एनपीसीआईएल (NPCIL) स्थल चयन और निर्माण सहित शुरू से अंत तक सहायता प्रदान करता है, जबकि एईआरबी (AERB) अंतर्राष्ट्रीय आईएईए (IAEA) मानकों के आधार पर सुरक्षा अनुपालन सुनिश्चित करता है।",
+    "points": [
+     "BSRs कैगा और रावतभाटा में 220 MWe PHWR संयंत्रों के डिजाइन पर आधारित हैं।",
+     "हिंडाल्को इंडस्ट्रीज लिमिटेड ने BSRs स्थापित करने के लिए एक प्रस्ताव प्रस्तुत किया है।",
+     "BSRs का उद्देश्य उद्योगों को डीकार्बोनाइज करने और कार्बन बॉर्डर टैक्स के प्रभावों को कम करने में मदद करना है।",
+     "एईआरबी (AERB) इन परमाणु ऊर्जा संयंत्रों की सुरक्षा समीक्षा और लाइसेंसिंग की निगरानी करता है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "भारत स्मॉल रिएक्टर्स (BSRs) को अपनाने के लिए मुख्य रूप से किन उद्योगों को लक्षित किया गया है?",
+      "options": [
+       "कपड़ा और कृषि",
+       "इस्पात, एल्युमीनियम और रसायन",
+       "आईटी और दूरसंचार",
+       "खुदरा और ई-कॉमर्स"
+      ],
+      "explanation": "BSRs का उद्देश्य इस्पात, एल्युमीनियम और रसायन जैसे हार्ड-टू-एबेट (कठिन उत्सर्जन वाले) उद्योगों में डीकार्बोनाइजेशन को सक्षम बनाना है।"
+     },
+     {
+      "question": "भारत में परमाणु ऊर्जा संयंत्रों की सुरक्षा समीक्षा और लाइसेंसिंग के लिए कौन सा संगठन जिम्मेदार है?",
+      "options": [
+       "NPCIL",
+       "DAE",
+       "AERB",
+       "IAEA"
+      ],
+      "explanation": "परमाणु ऊर्जा नियामक बोर्ड (Atomic Energy Regulatory Board - AERB) के पास परमाणु ऊर्जा संयंत्रों की सुरक्षा समीक्षा, मूल्यांकन और लाइसेंसिंग के लिए स्थापित प्रक्रियाएं हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "औद्योगिक वापरासाठी भारत स्मॉल रिॲक्टर्स (Bharat Small Reactors - BSRs)",
+    "one_liner": "भारत स्मॉल रिॲक्टर्स (BSRs) हे कार्बन उत्सर्जन कमी करण्यासाठी कठीण असलेल्या उद्योगांच्या वापरासाठी प्रोत्साहन दिले जात आहेत.",
+    "summary": "सरकार भारत स्मॉल रिॲक्टर्स (BSRs) ला विद्यमान 220 MWe PHWR प्रकल्पांची प्रगत आणि व्यावसायिकदृष्ट्या परिपक्व आवृत्ती म्हणून प्रोत्साहन देत आहे. हे रिॲक्टर्स पोलाद, ॲल्युमिनियम आणि रसायने यांसारख्या उद्योगांच्या वापरासाठी आहेत, जेणेकरून त्यांना कार्बन उत्सर्जन कमी करण्यास आणि जागतिक कार्बन बॉर्डर टॅक्सच्या विरोधात स्पर्धात्मक राहण्यास मदत होईल. NPCIL जागा निवडण्यापासून ते बांधकामापर्यंत सर्व प्रकारची मदत पुरवते, तर AERB आंतरराष्ट्रीय IAEA मानकांवर आधारित सुरक्षिततेचे पालन सुनिश्चित करते.",
+    "points": [
+     "BSRs हे कैगा आणि रावतभाटा येथील 220 MWe PHWR प्रकल्पांच्या डिझाइनवर आधारित आहेत.",
+     "हिंदाल्को इंडस्ट्रीज लिमिटेड (Hindalco Industries Ltd.) ने BSRs उभारण्यासाठी प्रस्ताव सादर केला आहे.",
+     "BSRs चा उद्देश उद्योगांना कार्बन उत्सर्जन कमी करण्यास आणि कार्बन बॉर्डर टॅक्सचा प्रभाव कमी करण्यास मदत करणे हा आहे.",
+     "AERB या अणुऊर्जा प्रकल्पांच्या सुरक्षिततेवर आणि परवाना प्रक्रियेवर देखरेख ठेवते."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "भारत स्मॉल रिॲक्टर्स (BSRs) चा अवलंब करण्यासाठी प्रामुख्याने कोणते उद्योग लक्ष्यित आहेत?",
+      "options": [
+       "कापड आणि कृषी",
+       "पोलाद, ॲल्युमिनियम आणि रसायने",
+       "आयटी आणि दूरसंचार",
+       "किरकोळ आणि ई-कॉमर्स"
+      ],
+      "explanation": "BSRs हे पोलाद, ॲल्युमिनियम आणि रसायने यांसारख्या कार्बन उत्सर्जन कमी करणे कठीण असलेल्या उद्योगांसाठी आहेत, जेणेकरून ते कार्बनमुक्त होऊ शकतील."
+     },
+     {
+      "question": "भारतातील अणुऊर्जा प्रकल्पांच्या सुरक्षा पुनरावलोकन आणि परवाना प्रक्रियेसाठी कोणती संस्था जबाबदार आहे?",
+      "options": [
+       "NPCIL",
+       "DAE",
+       "AERB",
+       "IAEA"
+      ],
+      "explanation": "अणुऊर्जा नियामक मंडळाने (AERB) अणुऊर्जा प्रकल्पांच्या सुरक्षा पुनरावलोकन, मूल्यांकन आणि परवाना प्रक्रियेसाठी कार्यपद्धती निश्चित केली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Nuclear Power Corporation of India Limited",
+    "short": "NPCIL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Atomic Energy Regulatory Board",
+    "short": "AERB",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "International Atomic Energy Agency",
+    "short": "IAEA",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Atomic Energy Regulatory Board: Mumbai",
+    "hi": "परमाणु ऊर्जा नियामक बोर्ड का मुख्यालय: मुम्बई"
+   },
+   {
+    "en": "Atomic Energy Regulatory Board was established in 1983",
+    "hi": "परमाणु ऊर्जा नियामक बोर्ड की स्थापना: 1983"
+   },
+   {
+    "en": "Headquarters of International Atomic Energy Agency: Vienna",
+    "bn": "আন্তর্জাতিক পরমাণু শক্তি সংস্থা-এর সদর দপ্তর: ভিয়েনা",
+    "hi": "अन्तर्राष्ट्रीय परमाणु ऊर्जा अभिकरण का मुख्यालय: वियना",
+    "mr": "आंतरराष्ट्रीय अणुऊर्जा संस्था चे मुख्यालय: व्हियेना"
+   },
+   {
+    "en": "International Atomic Energy Agency was established in 1957",
+    "bn": "আন্তর্জাতিক পরমাণু শক্তি সংস্থা প্রতিষ্ঠিত হয় 1957 সালে",
+    "hi": "अन्तर्राष्ट्रीय परमाणु ऊर्जा अभिकरण की स्थापना: 1957",
+    "mr": "आंतरराष्ट्रीय अणुऊर्जा संस्था ची स्थापना: 1957"
+   }
+  ]
+ },
+ {
+  "id": "86224881b3be",
+  "date": "2026-12-23",
+  "time": "2026-12-23T16:11+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "SSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353709",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Media & Entertainment Sector Employment Projections for FY 2027",
+    "one_liner": "The Indian Media & Entertainment sector is projected to generate 29.5 lakh direct employment opportunities in FY 2027.",
+    "summary": "The Indian Media & Entertainment (M&E) sector is witnessing steady growth, with a projected 29.5 lakh direct jobs in FY 2027. The government is fostering this growth through the 'Create in India Challenge' under the WAVES initiative. Additionally, the Ministry of Information & Broadcasting has issued strict advisories against the promotion of online betting and gambling, aligning with the Promotion and Regulation of Online Gaming Act, 2025, to protect consumers.",
+    "points": [
+     "The M&E sector turnover reached ₹2,785 billion in 2025.",
+     "Digital media is a major growth segment in the M&E sector.",
+     "The Create in India Challenge promotes skilling and mentorship for young creators.",
+     "Advertisements for online money games are prohibited under the 2025 Act."
+    ],
+    "static_gk": "The Film and Television Institute of India (FTII) is located in Pune.",
+    "mcqs": [
+     {
+      "question": "What is the projected direct employment for the Media & Entertainment sector in FY 2027?",
+      "options": [
+       "10 lakh",
+       "29.5 lakh",
+       "15.5 lakh",
+       "40 lakh"
+      ],
+      "explanation": "The Ministry of Information & Broadcasting projects 29.5 lakh direct employment opportunities for FY 2027."
+     },
+     {
+      "question": "Which initiative aims to promote young talent in the creative economy through skilling and mentorship?",
+      "options": [
+       "Dekho Apna Desh",
+       "Create in India Challenge",
+       "Digital India",
+       "Skill India"
+      ],
+      "explanation": "The Create in India Challenge (CIC) under WAVES is an industry-driven initiative for talent identification and skilling."
+     }
+    ]
+   },
+   "bn": {
+    "title": "২০২৭ অর্থবর্ষে মিডিয়া ও বিনোদন ক্ষেত্রে কর্মসংস্থানের পূর্বাভাস",
+    "one_liner": "২০২৭ অর্থবর্ষে ভারতীয় মিডিয়া ও বিনোদন ক্ষেত্রে ২৯.৫ লাখ প্রত্যক্ষ কর্মসংস্থানের সুযোগ সৃষ্টি হবে বলে পূর্বাভাস দেওয়া হয়েছে।",
+    "summary": "ভারতীয় মিডিয়া ও বিনোদন (M&E) ক্ষেত্রে ধারাবাহিক প্রবৃদ্ধি লক্ষ্য করা যাচ্ছে এবং ২০২৭ অর্থবর্ষে এতে ২৯.৫ লাখ প্রত্যক্ষ কর্মসংস্থানের পূর্বাভাস রয়েছে। সরকার ওয়েভস (WAVES) উদ্যোগের অধীনে 'ক্রিয়েট ইন ইন্ডিয়া চ্যালেঞ্জ'-এর মাধ্যমে এই প্রবৃদ্ধিকে উৎসাহিত করছে। এছাড়া, গ্রাহকদের সুরক্ষার স্বার্থে তথ্য ও সম্প্রচার মন্ত্রক 'প্রমোশন অ্যান্ড রেগুলেশন অব অনলাইন গেমিং অ্যাক্ট, ২০২৫'-এর সাথে সামঞ্জস্য রেখে অনলাইন বাজি এবং জুয়ার প্রচারের বিরুদ্ধে কঠোর নির্দেশিকা জারি করেছে।",
+    "points": [
+     "২০২৫ সালে M&E ক্ষেত্রের মোট আয় ₹২,৭৮৫ বিলিয়নে পৌঁছেছে।",
+     "ডিজিটাল মিডিয়া হলো M&E ক্ষেত্রে প্রবৃদ্ধির একটি প্রধান চালিকাশক্তি।",
+     "ক্রিয়েট ইন ইন্ডিয়া চ্যালেঞ্জ তরুণ নির্মাতাদের দক্ষতা বৃদ্ধি এবং মেন্টরশিপকে উৎসাহিত করে।",
+     "২০২৫ সালের আইনের অধীনে অনলাইন অর্থের খেলা বা বাজির বিজ্ঞাপন সম্পূর্ণ নিষিদ্ধ।"
+    ],
+    "static_gk": "ফিল্ম অ্যান্ড টেলিভিশন ইনস্টিটিউট অব ইন্ডিয়া (FTII) পুনেতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "২০২৭ অর্থবর্ষে মিডিয়া ও বিনোদন ক্ষেত্রে প্রত্যক্ষ কর্মসংস্থানের পূর্বাভাস কত?",
+      "options": [
+       "১০ লাখ",
+       "২৯.৫ লাখ",
+       "১৫.৫ লাখ",
+       "৪০ লাখ"
+      ],
+      "explanation": "তথ্য ও সম্প্রচার মন্ত্রকের পূর্বাভাস অনুযায়ী ২০২৭ অর্থবর্ষে ২৯.৫ লাখ প্রত্যক্ষ কর্মসংস্থানের সুযোগ তৈরি হবে।"
+     },
+     {
+      "question": "দক্ষতা বৃদ্ধি ও মেন্টরশিপের মাধ্যমে সৃজনশীল অর্থনীতিতে তরুণ প্রতিভাদের উৎসাহিত করার লক্ষ্য কোন উদ্যোগের?",
+      "options": [
+       "দেখো আপনা দেশ",
+       "ক্রিয়েট ইন ইন্ডিয়া চ্যালেঞ্জ",
+       "ডিজিটাল ইন্ডিয়া",
+       "স্কিল ইন্ডিয়া"
+      ],
+      "explanation": "WAVES-এর অধীনে ক্রিয়েট ইন ইন্ডিয়া চ্যালেঞ্জ (CIC) হলো প্রতিভা চিহ্নিতকরণ এবং দক্ষতা বৃদ্ধির জন্য একটি শিল্প-চালিত উদ্যোগ।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "वित्त वर्ष 2027 के लिए मीडिया एवं मनोरंजन क्षेत्र के रोजगार अनुमान",
+    "one_liner": "भारतीय मीडिया एवं मनोरंजन क्षेत्र द्वारा वित्त वर्ष 2027 में 29.5 लाख प्रत्यक्ष रोजगार अवसर सृजित करने का अनुमान है।",
+    "summary": "भारतीय मीडिया एवं मनोरंजन (Media & Entertainment - M&E) क्षेत्र में निरंतर वृद्धि देखी जा रही है, जिसके तहत वित्त वर्ष 2027 में 29.5 लाख प्रत्यक्ष नौकरियों का अनुमान लगाया गया है। सरकार वेव्स (WAVES) पहल के तहत 'क्रिएट इन इंडिया चैलेंज' (Create in India Challenge) के माध्यम से इस विकास को बढ़ावा दे रही है। इसके अतिरिक्त, सूचना एवं प्रसारण मंत्रालय ने उपभोक्ताओं की सुरक्षा के लिए ऑनलाइन गेमिंग संवर्धन और विनियमन अधिनियम, 2025 (Promotion and Regulation of Online Gaming Act, 2025) के तहत ऑनलाइन सट्टेबाजी और जुए के प्रचार के खिलाफ सख्त परामर्श जारी किए हैं।",
+    "points": [
+     "M&E क्षेत्र का कारोबार 2025 में ₹2,785 बिलियन तक पहुंच गया।",
+     "डिजिटल मीडिया M&E क्षेत्र में सबसे तेजी से बढ़ता खंड है।",
+     "'क्रिएट इन इंडिया चैलेंज' युवा रचनाकारों के कौशल विकास और मेंटरशिप को बढ़ावा देता है।",
+     "2025 के अधिनियम के तहत ऑनलाइन मनी गेम्स के विज्ञापनों पर प्रतिबंध लगाया गया है।"
+    ],
+    "static_gk": "भारतीय फिल्म और टेलीविजन संस्थान (Film and Television Institute of India - FTII) पुणे में स्थित है।",
+    "mcqs": [
+     {
+      "question": "वित्त वर्ष 2027 के लिए मीडिया एवं मनोरंजन क्षेत्र में अनुमानित प्रत्यक्ष रोजगार कितना है?",
+      "options": [
+       "10 लाख",
+       "29.5 लाख",
+       "15.5 लाख",
+       "40 लाख"
+      ],
+      "explanation": "सूचना एवं प्रसारण मंत्रालय ने वित्त वर्ष 2027 के लिए 29.5 लाख प्रत्यक्ष रोजगार अवसरों का अनुमान लगाया है।"
+     },
+     {
+      "question": "किस पहल का उद्देश्य कौशल विकास और मेंटरशिप के माध्यम से रचनात्मक अर्थव्यवस्था में युवा प्रतिभाओं को बढ़ावा देना है?",
+      "options": [
+       "देखो अपना देश",
+       "क्रिएट इन इंडिया चैलेंज",
+       "डिजिटल इंडिया",
+       "स्किल इंडिया"
+      ],
+      "explanation": "WAVES के तहत 'क्रिएट इन इंडिया चैलेंज' (CIC) प्रतिभा की पहचान और कौशल विकास के लिए एक उद्योग-संचालित पहल है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "FY २०२७ साठी मीडिया आणि मनोरंजन क्षेत्रातील रोजगाराचा अंदाज",
+    "one_liner": "भारतीय मीडिया आणि मनोरंजन क्षेत्र FY २०२७ मध्ये २९.५ लाख थेट रोजगाराच्या संधी निर्माण करेल असा अंदाज आहे.",
+    "summary": "भारतीय मीडिया आणि मनोरंजन (M&E) क्षेत्र स्थिर वाढ अनुभवत आहे, ज्यामध्ये FY २०२७ मध्ये २९.५ लाख थेट नोकऱ्यांचा अंदाज आहे. सरकार WAVES उपक्रमांतर्गत 'क्रिएट इन इंडिया चॅलेंज' द्वारे या वाढीला प्रोत्साहन देत आहे. याव्यतिरिक्त, माहिती आणि प्रसारण मंत्रालयाने ग्राहकांचे संरक्षण करण्यासाठी ऑनलाइन गेमिंग कायदा, २०२५ च्या प्रमोशन आणि रेग्युलेशनशी सुसंगत राहून ऑनलाइन सट्टेबाजी आणि जुगाराच्या जाहिरातींविरुद्ध कडक सल्लागार जारी केले आहेत.",
+    "points": [
+     "M&E क्षेत्राची उलाढाल २०२५ मध्ये २,७८५ अब्ज रुपयांपर्यंत पोहोचली.",
+     "डिजिटल मीडिया हा M&E क्षेत्रातील वाढीचा एक प्रमुख विभाग आहे.",
+     "क्रिएट इन इंडिया चॅलेंज तरुण निर्मात्यांसाठी कौशल्य आणि मार्गदर्शनाला प्रोत्साहन देते.",
+     "ऑनलाइन मनी गेम्सच्या जाहिराती २०२५ च्या कायद्यांतर्गत प्रतिबंधित आहेत."
+    ],
+    "static_gk": "फिल्म अँड टेलिव्हिजन इन्स्टिट्यूट ऑफ इंडिया (FTII) पुण्यात स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "FY २०२७ मध्ये मीडिया आणि मनोरंजन क्षेत्रासाठी अंदाजित थेट रोजगार किती आहे?",
+      "options": [
+       "१० लाख",
+       "२९.५ लाख",
+       "१५.५ लाख",
+       "४० लाख"
+      ],
+      "explanation": "माहिती आणि प्रसारण मंत्रालय FY २०२७ साठी २९.५ लाख थेट रोजगाराच्या संधींचा अंदाज वर्तवते."
+     },
+     {
+      "question": "कोणता उपक्रम कौशल्य आणि मार्गदर्शनाद्वारे सर्जनशील अर्थव्यवस्थेतील तरुण प्रतिभेला प्रोत्साहन देण्याचे उद्दिष्ट ठेवतो?",
+      "options": [
+       "देखो अपना देश",
+       "क्रिएट इन इंडिया चॅलेंज",
+       "डिजिटल इंडिया",
+       "स्किल इंडिया"
+      ],
+      "explanation": "WAVES अंतर्गत क्रिएट इन इंडिया चॅलेंज (CIC) हा प्रतिभा ओळख आणि कौशल्य विकासासाठी उद्योग-आधारित उपक्रम आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Information and Broadcasting",
+    "short": "MIB",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Central Consumer Protection Authority",
+    "short": "CCPA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Information and Broadcasting: New Delhi",
+    "bn": "তথ্য ও সম্প্রচার মন্ত্রণালয় (ভারত)-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "सूचना एवं प्रसारण मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+    "mr": "माहिती व प्रसारण मंत्रालय, भारत चे मुख्यालय: नवी दिल्ली"
+   }
+  ]
+ },
+ {
+  "id": "156c1f45f01c",
+  "date": "2026-12-23",
+  "time": "2026-12-23T16:11+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353703",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Pradhan Mantri Viksit Gram Swaraj Yojana Launched",
+    "one_liner": "The Pradhan Mantri Viksit Gram Swaraj Yojana is a Centrally Sponsored Scheme (2026-31) aimed at strengthening Panchayati Raj Institutions with a Rs 7,395.55 crore outlay.",
+    "summary": "Approved on 28th October 2026, the Pradhan Mantri Viksit Gram Swaraj Yojana (PM-VGSY) is a Centrally Sponsored Scheme running from 2026-27 to 2030-31. It has a total financial outlay of Rs 7,395.55 crore, with the Centre contributing Rs 4,869.48 crore and States Rs 2,526.07 crore. The scheme focuses on training elected representatives and officials, providing technical support, and enhancing the institutional capacity of Panchayati Raj Institutions across all States and Union Territories.",
+    "points": [
+     "Scheme period: 2026-27 to 2030-31.",
+     "Total financial outlay: Rs 7,395.55 crore.",
+     "Covers all States and Union Territories.",
+     "Focuses on training representatives and institutional support."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the total financial outlay for the Pradhan Mantri Viksit Gram Swaraj Yojana?",
+      "options": [
+       "Rs 4,869.48 crore",
+       "Rs 2,526.07 crore",
+       "Rs 7,395.55 crore",
+       "Rs 610.86 crore"
+      ],
+      "explanation": "The total financial outlay for the scheme is Rs 7,395.55 crore."
+     },
+     {
+      "question": "Which of the following is a key objective of the PM-VGSY?",
+      "options": [
+       "Creation of permanent government posts",
+       "Training of elected representatives and Panchayat officials",
+       "Direct funding to individual villagers",
+       "Construction of national highways"
+      ],
+      "explanation": "The scheme focuses on training elected representatives and Panchayat officials and providing institutional support."
+     }
+    ]
+   },
+   "bn": {
+    "title": "প্রধানমন্ত্রী বিকশিত গ্রাম স্বরাজ যোজনা (PM-VGSY) চালু",
+    "one_liner": "প্রধানমন্ত্রী বিকশিত গ্রাম স্বরাজ যোজনা হলো একটি কেন্দ্রীয়ভাবে স্পনসরড প্রকল্প (২০২৬-৩১), যার লক্ষ্য হলো ৭,৩৯৫.৫৫ কোটি টাকা ব্যয়ে পঞ্চায়েতি রাজ প্রতিষ্ঠানগুলিকে শক্তিশালী করা।",
+    "summary": "২৮ অক্টোবর ২০২৬ তারিখে অনুমোদিত প্রধানমন্ত্রী বিকশিত গ্রাম স্বরাজ যোজনা (PM-VGSY) হলো একটি কেন্দ্রীয়ভাবে স্পনসরড প্রকল্প যা ২০২৬-২৭ থেকে ২০৩০-৩১ সাল পর্যন্ত কার্যকর থাকবে। এর মোট আর্থিক বরাদ্দ ৭,৩৯৫.৫৫ কোটি টাকা, যার মধ্যে কেন্দ্র ৪,৮৬৯.৪৮ কোটি টাকা এবং রাজ্যগুলি ২,৫২৬.০৭ কোটি টাকা প্রদান করবে। এই প্রকল্পটি নির্বাচিত জনপ্রতিনিধি ও কর্মকর্তাদের প্রশিক্ষণ, প্রযুক্তিগত সহায়তা প্রদান এবং সমস্ত রাজ্য ও কেন্দ্রশাসিত অঞ্চলে পঞ্চায়েতি রাজ প্রতিষ্ঠানগুলির প্রাতিষ্ঠানিক সক্ষমতা বৃদ্ধির উপর আলোকপাত করে।",
+    "points": [
+     "প্রকল্পের সময়কাল: ২০২৬-২৭ থেকে ২০৩০-৩১।",
+     "মোট আর্থিক বরাদ্দ: ৭,৩৯৫.৫৫ কোটি টাকা।",
+     "সমস্ত রাজ্য এবং কেন্দ্রশাসিত অঞ্চল এর অন্তর্ভুক্ত।",
+     "জনপ্রতিনিধিদের প্রশিক্ষণ এবং প্রাতিষ্ঠানিক সহায়তার উপর গুরুত্ব।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "প্রধানমন্ত্রী বিকশিত গ্রাম স্বরাজ যোজনার মোট আর্থিক বরাদ্দ কত?",
+      "options": [
+       "৪,৮৬৯.৪৮ কোটি টাকা",
+       "২,৫২৬.০৭ কোটি টাকা",
+       "৭,৩৯৫.৫৫ কোটি টাকা",
+       "৬১০.৮৬ কোটি টাকা"
+      ],
+      "explanation": "এই প্রকল্পের মোট আর্থিক বরাদ্দ হলো ৭,৩৯৫.৫৫ কোটি টাকা।"
+     },
+     {
+      "question": "নিচের কোনটি PM-VGSY-এর একটি মূল উদ্দেশ্য?",
+      "options": [
+       "স্থায়ী সরকারি পদ সৃষ্টি",
+       "নির্বাচিত জনপ্রতিনিধি এবং পঞ্চায়েত কর্মকর্তাদের প্রশিক্ষণ",
+       "ব্যক্তিগত গ্রামবাসীদের সরাসরি অর্থ প্রদান",
+       "জাতীয় মহাসড়ক নির্মাণ"
+      ],
+      "explanation": "এই প্রকল্পটি নির্বাচিত জনপ্রতিনিধি ও পঞ্চায়েত কর্মকর্তাদের প্রশিক্ষণ এবং প্রাতিষ্ঠানিক সহায়তা প্রদানের উপর আলোকপাত করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "प्रधान मंत्री विकसित ग्राम स्वराज योजना शुरू",
+    "one_liner": "प्रधान मंत्री विकसित ग्राम स्वराज योजना (Pradhan Mantri Viksit Gram Swaraj Yojana) एक केंद्रीय प्रायोजित योजना है (2026-31), जिसका उद्देश्य 7,395.55 करोड़ रुपये के परिव्यय के साथ पंचायती राज संस्थाओं को मजबूत करना है।",
+    "summary": "28 अक्टूबर 2026 को अनुमोदित, प्रधान मंत्री विकसित ग्राम स्वराज योजना (PM-VGSY) एक केंद्रीय प्रायोजित योजना है जो 2026-27 से 2030-31 तक चलेगी। इसका कुल वित्तीय परिव्यय 7,395.55 करोड़ रुपये है, जिसमें केंद्र का योगदान 4,869.48 करोड़ रुपये और राज्यों का योगदान 2,526.07 करोड़ रुपये है। यह योजना सभी राज्यों और केंद्र शासित प्रदेशों में चुने हुए प्रतिनिधियों और अधिकारियों को प्रशिक्षण देने, तकनीकी सहायता प्रदान करने और पंचायती राज संस्थाओं की संस्थागत क्षमता को बढ़ाने पर केंद्रित है।",
+    "points": [
+     "योजना की अवधि: 2026-27 से 2030-31।",
+     "कुल वित्तीय परिव्यय: 7,395.55 करोड़ रुपये।",
+     "सभी राज्यों और केंद्र शासित प्रदेशों को कवर करती है।",
+     "प्रतिनिधियों के प्रशिक्षण और संस्थागत सहायता पर केंद्रित।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "प्रधान मंत्री विकसित ग्राम स्वराज योजना के लिए कुल वित्तीय परिव्यय कितना है?",
+      "options": [
+       "4,869.48 करोड़ रुपये",
+       "2,526.07 करोड़ रुपये",
+       "7,395.55 करोड़ रुपये",
+       "610.86 करोड़ रुपये"
+      ],
+      "explanation": "इस योजना के लिए कुल वित्तीय परिव्यय 7,395.55 करोड़ रुपये है।"
+     },
+     {
+      "question": "निम्नलिखित में से कौन सा PM-VGSY का एक प्रमुख उद्देश्य है?",
+      "options": [
+       "स्थायी सरकारी पदों का सृजन",
+       "चुने हुए प्रतिनिधियों और पंचायत अधिकारियों का प्रशिक्षण",
+       "व्यक्तिगत ग्रामीणों को प्रत्यक्ष वित्तपोषण",
+       "राष्ट्रीय राजमार्गों का निर्माण"
+      ],
+      "explanation": "यह योजना चुने हुए प्रतिनिधियों और पंचायत अधिकारियों के प्रशिक्षण तथा संस्थागत सहायता प्रदान करने पर केंद्रित है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "प्रधानमंत्री विकसित ग्राम स्वराज्य योजना सुरू",
+    "one_liner": "प्रधानमंत्री विकसित ग्राम स्वराज्य योजना ही एक केंद्र पुरस्कृत योजना (2026-31) असून, ती पंचायती राज संस्थांना बळकट करण्यासाठी 7,395.55 कोटी रुपयांच्या तरतुदीसह सुरू करण्यात आली आहे.",
+    "summary": "28 ऑक्टोबर 2026 रोजी मंजूर झालेली प्रधानमंत्री विकसित ग्राम स्वराज्य योजना (PM-VGSY) ही 2026-27 ते 2030-31 या कालावधीसाठी राबवली जाणारी केंद्र पुरस्कृत योजना आहे. या योजनेसाठी एकूण 7,395.55 कोटी रुपयांची आर्थिक तरतूद करण्यात आली आहे, ज्यामध्ये केंद्राचा वाटा 4,869.48 कोटी रुपये आणि राज्यांचा वाटा 2,526.07 कोटी रुपये आहे. ही योजना निवडून आलेले प्रतिनिधी आणि अधिकारी यांना प्रशिक्षण देणे, तांत्रिक सहाय्य पुरवणे आणि सर्व राज्ये व केंद्रशासित प्रदेशांमधील पंचायती राज संस्थांची संस्थात्मक क्षमता वाढवण्यावर लक्ष केंद्रित करते.",
+    "points": [
+     "योजनेचा कालावधी: 2026-27 ते 2030-31.",
+     "एकूण आर्थिक तरतूद: 7,395.55 कोटी रुपये.",
+     "सर्व राज्ये आणि केंद्रशासित प्रदेशांचा समावेश.",
+     "प्रतिनिधींचे प्रशिक्षण आणि संस्थात्मक समर्थनावर भर."
+    ],
+    "static_gk": "लागू नाही",
+    "mcqs": [
+     {
+      "question": "प्रधानमंत्री विकसित ग्राम स्वराज्य योजनेसाठी एकूण आर्थिक तरतूद किती आहे?",
+      "options": [
+       "4,869.48 कोटी रुपये",
+       "2,526.07 कोटी रुपये",
+       "7,395.55 कोटी रुपये",
+       "610.86 कोटी रुपये"
+      ],
+      "explanation": "या योजनेसाठी एकूण आर्थिक तरतूद 7,395.55 कोटी रुपये आहे."
+     },
+     {
+      "question": "खालीलपैकी कोणते PM-VGSY चे मुख्य उद्दिष्ट आहे?",
+      "options": [
+       "कायमस्वरूपी सरकारी पदे निर्माण करणे",
+       "निवडून आलेले प्रतिनिधी आणि पंचायत अधिकाऱ्यांना प्रशिक्षण देणे",
+       "वैयक्तिक गावकऱ्यांना थेट निधी देणे",
+       "राष्ट्रीय महामार्गांचे बांधकाम करणे"
+      ],
+      "explanation": "ही योजना निवडून आलेले प्रतिनिधी आणि पंचायत अधिकाऱ्यांना प्रशिक्षण देणे आणि संस्थात्मक सहाय्य पुरवण्यावर लक्ष केंद्रित करते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Panchayati Raj",
+    "short": "MoPR",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Panchayati Raj: New Delhi",
+    "hi": "ग्रामीण विकास एवं पंचायती राज मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+    "mr": "पंचायत राज मंत्रालय चे मुख्यालय: नवी दिल्ली"
+   }
+  ]
+ },
+ {
+  "id": "3d556c1987b1",
+  "date": "2026-12-23",
+  "time": "2026-12-23T16:11+05:30",
+  "region": "karnataka",
+  "category": "national",
+  "tags": [
+   "SSC",
+   "Railways",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353720",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "NHAI to Improve Accident Blackspots on NH-75 in Karnataka",
+    "one_liner": "NHAI will undertake a Rs 741.82 crore project to improve 9 accident blackspots on NH-75 in Karnataka to enhance road safety and connectivity.",
+    "summary": "The National Highways Authority of India (NHAI) is set to improve 9 critical accident blackspots along a 16 km stretch of NH-75 in Karnataka. The project, costing Rs 741.82 crore, involves constructing flyovers, underpasses, and overpasses to eliminate traffic conflicts. This initiative aims to enhance road safety, reduce congestion, and improve regional connectivity between Bengaluru, Hoskote, Kolar, and Andhra Pradesh, while also supporting agricultural and industrial logistics in the region.",
+    "points": [
+     "Project location: NH-75, Karnataka (16 km corridor).",
+     "Total capital cost: Rs 741.82 crore.",
+     "Includes 2 flyovers, 3 VUPs, 2 VOPs, 2 LVUPs, and 1 PUP.",
+     "Expected completion time: 3 years."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the total capital cost of the NH-75 blackspot improvement project?",
+      "options": [
+       "Rs 610.86 crore",
+       "Rs 741.82 crore",
+       "Rs 7,395.55 crore",
+       "Rs 1,56,122 crore"
+      ],
+      "explanation": "The project is being implemented at a total capital cost of around Rs 741.82 crore."
+     },
+     {
+      "question": "The NH-75 improvement project is located in which state?",
+      "options": [
+       "Andhra Pradesh",
+       "Tamil Nadu",
+       "Karnataka",
+       "Telangana"
+      ],
+      "explanation": "The project is being undertaken on NH-75 in the state of Karnataka."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কর্ণাটকের NH-75-এ দুর্ঘটনাপ্রবণ এলাকা (Blackspots) উন্নত করবে NHAI",
+    "one_liner": "NHAI কর্ণাটকের NH-75-এর ৯টি দুর্ঘটনাপ্রবণ এলাকা উন্নত করার জন্য ৭৪১.৮২ কোটি টাকার একটি প্রকল্প হাতে নেবে, যাতে সড়ক নিরাপত্তা ও যোগাযোগ ব্যবস্থা উন্নত হয়।",
+    "summary": "ন্যাশনাল হাইওয়ে অথরিটি অফ ইন্ডিয়া (NHAI) কর্ণাটকের NH-75-এর ১৬ কিমি দীর্ঘ অংশে ৯টি গুরুত্বপূর্ণ দুর্ঘটনাপ্রবণ এলাকা উন্নত করতে চলেছে। ৭৪১.৮২ কোটি টাকা ব্যয়ের এই প্রকল্পে ট্র্যাফিক সমস্যা দূর করার জন্য ফ্লাইওভার, আন্ডারপাস এবং ওভারপাস নির্মাণ অন্তর্ভুক্ত রয়েছে। এই উদ্যোগের লক্ষ্য হলো সড়ক নিরাপত্তা বৃদ্ধি করা, যানজট কমানো এবং বেঙ্গালুরু, হোসকোটে, কোলার এবং অন্ধ্রপ্রদেশের মধ্যে আঞ্চলিক যোগাযোগ উন্নত করা, পাশাপাশি এই অঞ্চলের কৃষি ও শিল্প লজিস্টিকসকে সহায়তা করা।",
+    "points": [
+     "প্রকল্পের অবস্থান: NH-75, কর্ণাটক (১৬ কিমি করিডোর)।",
+     "মোট মূলধনী ব্যয়: ৭৪১.৮২ কোটি টাকা।",
+     "এর মধ্যে ২টি ফ্লাইওভার, ৩টি VUP, ২টি VOP, ২টি LVUP এবং ১টি PUP অন্তর্ভুক্ত।",
+     "প্রত্যাশিত সমাপ্তির সময়: ৩ বছর।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "NH-75 ব্ল্যাকস্পট উন্নয়ন প্রকল্পের মোট মূলধনী ব্যয় কত?",
+      "options": [
+       "৬১০.৮৬ কোটি টাকা",
+       "৭৪১.৮২ কোটি টাকা",
+       "৭,৩৯৫.৫৫ কোটি টাকা",
+       "১,৫৬,১২২ কোটি টাকা"
+      ],
+      "explanation": "প্রকল্পটি প্রায় ৭৪১.৮২ কোটি টাকার মোট মূলধনী ব্যয়ে বাস্তবায়িত হচ্ছে।"
+     },
+     {
+      "question": "NH-75 উন্নয়ন প্রকল্পটি কোন রাজ্যে অবস্থিত?",
+      "options": [
+       "অন্ধ্রপ্রদেশ",
+       "তামিলনাড়ু",
+       "কর্ণাটক",
+       "তেলেঙ্গানা"
+      ],
+      "explanation": "প্রকল্পটি কর্ণাটক রাজ্যের NH-75-এ হাতে নেওয়া হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NHAI कर्नाटक में NH-75 पर दुर्घटना ब्लैकस्पॉट में सुधार करेगा",
+    "one_liner": "NHAI (National Highways Authority of India) सड़क सुरक्षा और कनेक्टिविटी को बढ़ाने के लिए कर्नाटक में NH-75 पर 9 दुर्घटना ब्लैकस्पॉट में सुधार हेतु 741.82 करोड़ रुपये की परियोजना शुरू करेगा।",
+    "summary": "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) कर्नाटक में NH-75 के 16 किलोमीटर के हिस्से के साथ 9 महत्वपूर्ण दुर्घटना ब्लैकस्पॉट में सुधार करने के लिए तैयार है। 741.82 करोड़ रुपये की लागत वाली इस परियोजना में यातायात बाधाओं को दूर करने के लिए फ्लाईओवर, अंडरपास और ओवरपास का निर्माण शामिल है। इस पहल का उद्देश्य सड़क सुरक्षा को बढ़ाना, भीड़भाड़ को कम करना और बेंगलुरु, होसकोटे, कोलार और आंध्र प्रदेश के बीच क्षेत्रीय कनेक्टिविटी में सुधार करना है, साथ ही क्षेत्र में कृषि और औद्योगिक लॉजिस्टिक्स का समर्थन करना है।",
+    "points": [
+     "परियोजना का स्थान: NH-75, कर्नाटक (16 किमी गलियारा)।",
+     "कुल पूंजीगत लागत: 741.82 करोड़ रुपये।",
+     "इसमें 2 फ्लाईओवर, 3 VUP, 2 VOP, 2 LVUP और 1 PUP शामिल हैं।",
+     "अपेक्षित पूर्णता समय: 3 वर्ष।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "NH-75 ब्लैकस्पॉट सुधार परियोजना की कुल पूंजीगत लागत क्या है?",
+      "options": [
+       "610.86 करोड़ रुपये",
+       "741.82 करोड़ रुपये",
+       "7,395.55 करोड़ रुपये",
+       "1,56,122 करोड़ रुपये"
+      ],
+      "explanation": "यह परियोजना लगभग 741.82 करोड़ रुपये की कुल पूंजीगत लागत पर कार्यान्वित की जा रही है।"
+     },
+     {
+      "question": "NH-75 सुधार परियोजना किस राज्य में स्थित है?",
+      "options": [
+       "आंध्र प्रदेश",
+       "तमिलनाडु",
+       "कर्नाटक",
+       "तेलंगाना"
+      ],
+      "explanation": "यह परियोजना कर्नाटक राज्य में NH-75 पर की जा रही है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "NHAI द्वारे कर्नाटकातील NH-75 वरील अपघात प्रवण क्षेत्रांमध्ये सुधारणा",
+    "one_liner": "NHAI कर्नाटकातील NH-75 वरील 9 अपघात प्रवण क्षेत्रांमध्ये सुधारणा करण्यासाठी 741.82 कोटी रुपयांचा प्रकल्प हाती घेणार आहे, ज्यामुळे रस्ते सुरक्षा आणि कनेक्टिव्हिटी वाढेल.",
+    "summary": "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) कर्नाटकातील NH-75 वरील 16 किमी अंतरावरील 9 गंभीर अपघात प्रवण क्षेत्रांमध्ये (Blackspots) सुधारणा करणार आहे. 741.82 कोटी रुपये खर्चाच्या या प्रकल्पामध्ये वाहतुकीचा संघर्ष टाळण्यासाठी उड्डाणपूल (Flyovers), अंडरपास आणि ओव्हरपास बांधण्याचा समावेश आहे. या उपक्रमाचा उद्देश रस्ते सुरक्षा वाढवणे, वाहतूक कोंडी कमी करणे आणि बेंगळुरू, होसकोटे, कोलार आणि आंध्र प्रदेश यांच्यातील प्रादेशिक कनेक्टिव्हिटी सुधारणे हा आहे, तसेच यामुळे क्षेत्रातील कृषी आणि औद्योगिक लॉजिस्टिकलाही मदत होईल.",
+    "points": [
+     "प्रकल्पाचे ठिकाण: NH-75, कर्नाटक (16 किमी कॉरिडॉर).",
+     "एकूण भांडवली खर्च: 741.82 कोटी रुपये.",
+     "यात 2 उड्डाणपूल, 3 VUPs, 2 VOPs, 2 LVUPs आणि 1 PUP चा समावेश आहे.",
+     "अपेक्षित पूर्ण होण्याचा कालावधी: 3 वर्षे."
+    ],
+    "static_gk": "लागू नाही",
+    "mcqs": [
+     {
+      "question": "NH-75 अपघात प्रवण क्षेत्र सुधारणा प्रकल्पाचा एकूण भांडवली खर्च किती आहे?",
+      "options": [
+       "610.86 कोटी रुपये",
+       "741.82 कोटी रुपये",
+       "7,395.55 कोटी रुपये",
+       "1,56,122 कोटी रुपये"
+      ],
+      "explanation": "हा प्रकल्प सुमारे 741.82 कोटी रुपयांच्या एकूण भांडवली खर्चाने राबवला जात आहे."
+     },
+     {
+      "question": "NH-75 सुधारणा प्रकल्प कोणत्या राज्यात आहे?",
+      "options": [
+       "आंध्र प्रदेश",
+       "तमिळनाडू",
+       "कर्नाटक",
+       "तेलंगणा"
+      ],
+      "explanation": "हा प्रकल्प कर्नाटक राज्यातील NH-75 वर हाती घेण्यात आला आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Highways Authority of India",
+    "short": "NHAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Karnataka",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Capital of Karnataka: Bengaluru",
+    "bn": "কর্ণাটক-এর রাজধানী: বেঙ্গালুরু",
+    "hi": "कर्नाटक की राजधानी: बेंगलुरु",
+    "mr": "कर्नाटक ची राजधानी: बंगळूर"
+   }
+  ]
+ },
+ {
+  "id": "b39a8cce356a",
+  "date": "2026-12-23",
+  "time": "2026-12-23T16:11+05:30",
+  "region": "national",
+  "category": "environment",
+  "tags": [
+   "UPSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353781",
+  "answers": [
+   2,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "47th Meeting of Central Zoo Authority Held in New Delhi",
+    "one_liner": "The 47th Central Zoo Authority meeting focused on strengthening zoo management, wildlife conservation breeding, and establishing national wildlife healthcare networks.",
+    "summary": "Union Minister of State for Environment, Forest and Climate Change, Shri Kirti Vardhan Singh, chaired the 47th meeting of the Central Zoo Authority (CZA). Key discussions included the development of transit treatment facilities for rescued animals, capacity building for zoo personnel, and the progress of the National Referral Centre for Wildlife in Junagadh, Gujarat. The Authority also reviewed conservation breeding programmes for 74 identified species and discussed establishing a national network of animal biobanks.",
+    "points": [
+     "Meeting chaired by Shri Kirti Vardhan Singh.",
+     "National Referral Centre for Wildlife (Junagadh) expected by June 2027.",
+     "74 species identified for conservation breeding programmes.",
+     "Focus on SOPs for zoo veterinarians and animal handlers."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Where is the National Referral Centre for Wildlife (NRC-W) being developed?",
+      "options": [
+       "Pinjore, Haryana",
+       "New Delhi",
+       "Junagadh, Gujarat",
+       "Bengaluru, Karnataka"
+      ],
+      "explanation": "The National Referral Centre for Wildlife is being developed in Junagadh, Gujarat."
+     },
+     {
+      "question": "How many species have been identified for the conservation breeding programme discussed by the CZA?",
+      "options": [
+       "26",
+       "47",
+       "74",
+       "100"
+      ],
+      "explanation": "The Authority identified 74 species for the conservation breeding programme."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নয়াদিল্লিতে সেন্ট্রাল জু অথরিটি (CZA)-এর ৪৭তম বৈঠক অনুষ্ঠিত",
+    "one_liner": "সেন্ট্রাল জু অথরিটির ৪৭তম বৈঠকে চিড়িয়াখানা ব্যবস্থাপনা, বন্যপ্রাণী সংরক্ষণ প্রজনন এবং জাতীয় বন্যপ্রাণী স্বাস্থ্যসেবা নেটওয়ার্ক প্রতিষ্ঠার উপর জোর দেওয়া হয়েছে।",
+    "summary": "পরিবেশ, বন ও জলবায়ু পরিবর্তন বিষয়ক কেন্দ্রীয় প্রতিমন্ত্রী শ্রী কীর্তি বর্ধন সিং সেন্ট্রাল জু অথরিটি (CZA)-এর ৪৭তম বৈঠকে সভাপতিত্ব করেন। আলোচনার মূল বিষয়গুলির মধ্যে ছিল উদ্ধারকৃত প্রাণীদের জন্য ট্রানজিট চিকিৎসা সুবিধা তৈরি, চিড়িয়াখানার কর্মীদের সক্ষমতা বৃদ্ধি এবং গুজরাটের জুনাগড়ে ন্যাশনাল রেফারেল সেন্টার ফর ওয়াইল্ডলাইফ-এর অগ্রগতি। কর্তৃপক্ষ ৭৪টি চিহ্নিত প্রজাতির জন্য সংরক্ষণ প্রজনন কর্মসূচি পর্যালোচনা করেছে এবং প্রাণী বায়োব্যাংকের একটি জাতীয় নেটওয়ার্ক প্রতিষ্ঠার বিষয়ে আলোচনা করেছে।",
+    "points": [
+     "শ্রী কীর্তি বর্ধন সিং-এর সভাপতিত্বে বৈঠক অনুষ্ঠিত।",
+     "ন্যাশনাল রেফারেল সেন্টার ফর ওয়াইল্ডলাইফ (জুনাগড়) ২০২৭ সালের জুনের মধ্যে প্রত্যাশিত।",
+     "সংরক্ষণ প্রজনন কর্মসূচির জন্য ৭৪টি প্রজাতি চিহ্নিত করা হয়েছে।",
+     "চিড়িয়াখানার পশুচিকিৎসক এবং প্রাণী পরিচালকদের জন্য SOP-এর উপর গুরুত্ব।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ন্যাশনাল রেফারেল সেন্টার ফর ওয়াইল্ডলাইফ (NRC-W) কোথায় তৈরি করা হচ্ছে?",
+      "options": [
+       "পিঞ্জোর, হরিয়ানা",
+       "নয়াদিল্লি",
+       "জুনাগড়, গুজরাট",
+       "বেঙ্গালুরু, কর্ণাটক"
+      ],
+      "explanation": "ন্যাশনাল রেফারেল সেন্টার ফর ওয়াইল্ডলাইফ গুজরাটের জুনাগড়ে তৈরি করা হচ্ছে।"
+     },
+     {
+      "question": "CZA দ্বারা আলোচিত সংরক্ষণ প্রজনন কর্মসূচির জন্য কতগুলি প্রজাতি চিহ্নিত করা হয়েছে?",
+      "options": [
+       "২৬",
+       "৪৭",
+       "৭৪",
+       "১০০"
+      ],
+      "explanation": "কর্তৃপক্ষ সংরক্ষণ প্রজনন কর্মসূচির জন্য ৭৪টি প্রজাতি চিহ্নিত করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "नई दिल्ली में केंद्रीय चिड़ियाघर प्राधिकरण की 47वीं बैठक आयोजित",
+    "one_liner": "केंद्रीय चिड़ियाघर प्राधिकरण की 47वीं बैठक चिड़ियाघर प्रबंधन को मजबूत करने, वन्यजीव संरक्षण प्रजनन और राष्ट्रीय वन्यजीव स्वास्थ्य देखभाल नेटवर्क स्थापित करने पर केंद्रित थी।",
+    "summary": "पर्यावरण, वन और जलवायु परिवर्तन राज्य मंत्री श्री कीर्ति वर्धन सिंह ने केंद्रीय चिड़ियाघर प्राधिकरण (CZA) की 47वीं बैठक की अध्यक्षता की। प्रमुख चर्चाओं में बचाए गए जानवरों के लिए ट्रांजिट ट्रीटमेंट सुविधाओं का विकास, चिड़ियाघर के कर्मचारियों के लिए क्षमता निर्माण और जूनागढ़, गुजरात में वन्यजीवों के लिए राष्ट्रीय रेफरल केंद्र की प्रगति शामिल थी। प्राधिकरण ने 74 पहचाने गए प्रजातियों के लिए संरक्षण प्रजनन कार्यक्रमों की भी समीक्षा की और पशु जैव बैंकों का एक राष्ट्रीय नेटवर्क स्थापित करने पर चर्चा की।",
+    "points": [
+     "श्री कीर्ति वर्धन सिंह द्वारा बैठक की अध्यक्षता की गई।",
+     "वन्यजीवों के लिए राष्ट्रीय रेफरल केंद्र (जूनागढ़) जून 2027 तक अपेक्षित है।",
+     "संरक्षण प्रजनन कार्यक्रमों के लिए 74 प्रजातियों की पहचान की गई।",
+     "चिड़ियाघर के पशु चिकित्सकों और पशु चालकों के लिए SOP पर ध्यान।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "वन्यजीवों के लिए राष्ट्रीय रेफरल केंद्र (NRC-W) कहाँ विकसित किया जा रहा है?",
+      "options": [
+       "पिंजौर, हरियाणा",
+       "नई दिल्ली",
+       "जूनागढ़, गुजरात",
+       "बेंगलुरु, कर्नाटक"
+      ],
+      "explanation": "वन्यजीवों के लिए राष्ट्रीय रेफरल केंद्र जूनागढ़, गुजरात में विकसित किया जा रहा है।"
+     },
+     {
+      "question": "CZA द्वारा चर्चा किए गए संरक्षण प्रजनन कार्यक्रम के लिए कितनी प्रजातियों की पहचान की गई है?",
+      "options": [
+       "26",
+       "47",
+       "74",
+       "100"
+      ],
+      "explanation": "प्राधिकरण ने संरक्षण प्रजनन कार्यक्रम के लिए 74 प्रजातियों की पहचान की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्रीय प्राणीसंग्रहालय प्राधिकरणाची 47 वी बैठक नवी दिल्लीत संपन्न",
+    "one_liner": "केंद्रीय प्राणीसंग्रहालय प्राधिकरणाच्या (Central Zoo Authority - CZA) 47 व्या बैठकीत प्राणीसंग्रहालय व्यवस्थापन, वन्यजीव संवर्धन प्रजनन आणि राष्ट्रीय वन्यजीव आरोग्य सेवा नेटवर्क स्थापन करण्यावर भर देण्यात आला.",
+    "summary": "पर्यावरण, वन आणि हवामान बदल राज्यमंत्री श्री कीर्ती वर्धन सिंह यांच्या अध्यक्षतेखाली केंद्रीय प्राणीसंग्रहालय प्राधिकरणाची (CZA) 47 वी बैठक पार पडली. यामध्ये जखमी प्राण्यांसाठी ट्रान्झिट ट्रीटमेंट सुविधांचा विकास, प्राणीसंग्रहालय कर्मचाऱ्यांची क्षमता बांधणी आणि जुनागड, गुजरात येथील नॅशनल रेफरल सेंटर फॉर वाईल्डलाईफ (NRC-W) च्या प्रगतीवर चर्चा करण्यात आली. प्राधिकरणाने 74 चिन्हांकित प्रजातींसाठी संवर्धन प्रजनन कार्यक्रमांचा आढावा घेतला आणि प्राण्यांच्या बायोबँक्सचे राष्ट्रीय नेटवर्क स्थापन करण्यावर चर्चा केली.",
+    "points": [
+     "बैठकीचे अध्यक्षपद श्री कीर्ती वर्धन सिंह यांनी भूषवले.",
+     "नॅशनल रेफरल सेंटर फॉर वाईल्डलाईफ (जुनागड) जून 2027 पर्यंत अपेक्षित.",
+     "संवर्धन प्रजनन कार्यक्रमांसाठी 74 प्रजातींची निवड.",
+     "प्राणीसंग्रहालय पशुवैद्य आणि प्राणी हाताळणाऱ्यांसाठी SOPs वर भर."
+    ],
+    "static_gk": "लागू नाही",
+    "mcqs": [
+     {
+      "question": "नॅशनल रेफरल सेंटर फॉर वाईल्डलाईफ (NRC-W) कोठे विकसित केले जात आहे?",
+      "options": [
+       "पिंजोर, हरियाणा",
+       "नवी दिल्ली",
+       "जुनागड, गुजरात",
+       "बेंगळुरू, कर्नाटक"
+      ],
+      "explanation": "नॅशनल रेफरल सेंटर फॉर वाईल्डलाईफ जुनागड, गुजरात येथे विकसित केले जात आहे."
+     },
+     {
+      "question": "CZA द्वारे चर्चा केलेल्या संवर्धन प्रजनन कार्यक्रमासाठी किती प्रजातींची ओळख पटवण्यात आली आहे?",
+      "options": [
+       "26",
+       "47",
+       "74",
+       "100"
+      ],
+      "explanation": "प्राधिकरणाने संवर्धन प्रजनन कार्यक्रमासाठी 74 प्रजातींची ओळख पटवली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Central Zoo Authority",
+    "short": "CZA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Gujarat",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": [
+   {
+    "en": "Capital of Gujarat: Gandhinagar",
+    "bn": "গুজরাত-এর রাজধানী: গান্ধীনগর",
+    "hi": "गुजरात की राजधानी: गाँधीनगर",
+    "mr": "गुजरात ची राजधानी: गांधीनगर"
+   }
+  ]
+ },
+ {
+  "id": "a893bc551392",
+  "date": "2026-12-23",
+  "time": "2026-12-23T16:11+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353736",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "MoHUA Approves Reform Framework for Urban Local Bodies under Urban Challenge Fund",
+    "one_liner": "The Ministry of Housing and Urban Affairs has approved a comprehensive reform framework to enhance the financial and operational capacities of Urban Local Bodies.",
+    "summary": "The Ministry of Housing and Urban Affairs (MoHUA) has launched a reform framework under the Urban Challenge Fund (UCF) to strengthen Urban Local Bodies (ULBs). The reforms focus on four key areas: market and financial improvements, governance and digital transformation, urban planning, and operational capacity building. Participating ULBs must create a time-bound implementation roadmap within three months. Progress will be monitored via a dedicated UCF portal to ensure transparency and facilitate cross-learning among states.",
+    "points": [
+     "Framework covers four categories: Market/Financial, Governance/Digital, Urban Planning, and Operational/Capacity.",
+     "ULBs must prepare a time-bound reform implementation roadmap within three months.",
+     "Reform progress will be monitored quarterly through the official UCF portal.",
+     "Key reforms include municipal asset monetisation and GIS-based mapping of utilities."
+    ],
+    "static_gk": "The Ministry of Housing and Urban Affairs is responsible for the formulation and administration of the rules and regulations and laws relating to the housing and urban development in India.",
+    "mcqs": [
+     {
+      "question": "Which ministry approved the Reform Framework under the Urban Challenge Fund?",
+      "options": [
+       "Ministry of Finance",
+       "Ministry of Housing and Urban Affairs",
+       "Ministry of Rural Development",
+       "Ministry of Panchayati Raj"
+      ],
+      "explanation": "The Ministry of Housing and Urban Affairs (MoHUA) approved the reform framework for Urban Local Bodies."
+     },
+     {
+      "question": "What is the timeline for ULBs to prepare a roadmap for reform implementation?",
+      "options": [
+       "Within one month",
+       "Within six months",
+       "Within three months",
+       "Within one year"
+      ],
+      "explanation": "Participating ULBs are required to prepare a time-bound roadmap for reform implementation within three months of the framework's issuance."
+     }
+    ]
+   },
+   "bn": {
+    "title": "শহুরে স্থানীয় সংস্থাগুলির জন্য আরবান চ্যালেঞ্জ ফান্ডের (UCF) অধীনে সংস্কার কাঠামো অনুমোদন করেছে MoHUA",
+    "one_liner": "আবাসন ও নগর বিষয়ক মন্ত্রক শহুরে স্থানীয় সংস্থাগুলির আর্থিক ও কর্মক্ষম সক্ষমতা বৃদ্ধির জন্য একটি ব্যাপক সংস্কার কাঠামো অনুমোদন করেছে।",
+    "summary": "আবাসন ও নগর বিষয়ক মন্ত্রক (MoHUA) শহুরে স্থানীয় সংস্থাগুলিকে (ULBs) শক্তিশালী করার জন্য আরবান চ্যালেঞ্জ ফান্ডের (UCF) অধীনে একটি সংস্কার কাঠামো চালু করেছে। সংস্কারগুলি চারটি মূল ক্ষেত্রের উপর দৃষ্টি নিবদ্ধ করে: বাজার ও আর্থিক উন্নতি, শাসন ও ডিজিটাল রূপান্তর, নগর পরিকল্পনা এবং কর্মক্ষম সক্ষমতা বৃদ্ধি। অংশগ্রহণকারী ULB-গুলিকে তিন মাসের মধ্যে একটি সময়সীমা-ভিত্তিক বাস্তবায়ন রোডম্যাপ তৈরি করতে হবে। স্বচ্ছতা নিশ্চিত করতে এবং রাজ্যগুলির মধ্যে পারস্পরিক শিক্ষা সহজতর করার জন্য একটি নিবেদিত UCF পোর্টালের মাধ্যমে অগ্রগতি পর্যবেক্ষণ করা হবে।",
+    "points": [
+     "কাঠামোটি চারটি বিভাগ কভার করে: বাজার/আর্থিক, শাসন/ডিজিটাল, নগর পরিকল্পনা এবং কর্মক্ষম/সক্ষমতা।",
+     "ULB-গুলিকে তিন মাসের মধ্যে একটি সময়সীমা-ভিত্তিক সংস্কার বাস্তবায়ন রোডম্যাপ প্রস্তুত করতে হবে।",
+     "সংস্কারের অগ্রগতি অফিসিয়াল UCF পোর্টালের মাধ্যমে ত্রৈমাসিকভাবে পর্যবেক্ষণ করা হবে।",
+     "মূল সংস্কারগুলির মধ্যে রয়েছে মিউনিসিপ্যাল অ্যাসেট মনিটাইজেশন এবং ইউটিলিটিগুলির GIS-ভিত্তিক ম্যাপিং।"
+    ],
+    "static_gk": "আবাসন ও নগর বিষয়ক মন্ত্রক ভারতে আবাসন এবং নগর উন্নয়নের সাথে সম্পর্কিত নিয়ম, প্রবিধান এবং আইন প্রণয়ন ও প্রশাসনের জন্য দায়ী।",
+    "mcqs": [
+     {
+      "question": "কোন মন্ত্রক আরবান চ্যালেঞ্জ ফান্ডের অধীনে সংস্কার কাঠামো অনুমোদন করেছে?",
+      "options": [
+       "অর্থ মন্ত্রক",
+       "আবাসন ও নগর বিষয়ক মন্ত্রক",
+       "গ্রামীণ উন্নয়ন মন্ত্রক",
+       "পঞ্চায়েতি রাজ মন্ত্রক"
+      ],
+      "explanation": "আবাসন ও নগর বিষয়ক মন্ত্রক (MoHUA) শহুরে স্থানীয় সংস্থাগুলির জন্য সংস্কার কাঠামো অনুমোদন করেছে।"
+     },
+     {
+      "question": "সংস্কার বাস্তবায়নের জন্য রোডম্যাপ প্রস্তুত করতে ULB-গুলির জন্য সময়সীমা কত?",
+      "options": [
+       "এক মাসের মধ্যে",
+       "ছয় মাসের মধ্যে",
+       "তিন মাসের মধ্যে",
+       "এক বছরের মধ্যে"
+      ],
+      "explanation": "অংশগ্রহণকারী ULB-গুলিকে কাঠামো প্রকাশের তিন মাসের মধ্যে সংস্কার বাস্তবায়নের জন্য একটি সময়সীমা-ভিত্তিক রোডম্যাপ প্রস্তুত করতে হবে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "MoHUA ने अर्बन चैलेंज फंड के तहत शहरी स्थानीय निकायों के लिए सुधार फ्रेमवर्क को मंजूरी दी",
+    "one_liner": "आवास और शहरी मामलों के मंत्रालय (MoHUA) ने शहरी स्थानीय निकायों की वित्तीय और परिचालन क्षमताओं को बढ़ाने के लिए एक व्यापक सुधार फ्रेमवर्क को मंजूरी दे दी है।",
+    "summary": "आवास और शहरी मामलों के मंत्रालय (MoHUA) ने शहरी स्थानीय निकायों (ULBs) को मजबूत करने के लिए अर्बन चैलेंज फंड (UCF) के तहत एक सुधार फ्रेमवर्क लॉन्च किया है। सुधार चार प्रमुख क्षेत्रों पर केंद्रित हैं: बाजार और वित्तीय सुधार, शासन और डिजिटल परिवर्तन, शहरी योजना, और परिचालन क्षमता निर्माण। भाग लेने वाले ULBs को तीन महीने के भीतर एक समयबद्ध कार्यान्वयन रोडमैप बनाना होगा। पारदर्शिता सुनिश्चित करने और राज्यों के बीच आपसी सीख को सुविधाजनक बनाने के लिए एक समर्पित UCF पोर्टल के माध्यम से प्रगति की निगरानी की जाएगी।",
+    "points": [
+     "फ्रेमवर्क चार श्रेणियों को कवर करता है: बाजार/वित्तीय, शासन/डिजिटल, शहरी योजना, और परिचालन/क्षमता।",
+     "ULBs को तीन महीने के भीतर सुधार कार्यान्वयन के लिए एक समयबद्ध रोडमैप तैयार करना होगा।",
+     "सुधार की प्रगति की निगरानी आधिकारिक UCF पोर्टल के माध्यम से त्रैमासिक रूप से की जाएगी।",
+     "प्रमुख सुधारों में नगरपालिका संपत्ति का मुद्रीकरण और उपयोगिताओं की GIS-आधारित मैपिंग शामिल है।"
+    ],
+    "static_gk": "आवास और शहरी मामलों का मंत्रालय भारत में आवास और शहरी विकास से संबंधित नियमों, विनियमों और कानूनों के निर्माण और प्रशासन के लिए जिम्मेदार है।",
+    "mcqs": [
+     {
+      "question": "किस मंत्रालय ने अर्बन चैलेंज फंड के तहत सुधार फ्रेमवर्क को मंजूरी दी?",
+      "options": [
+       "वित्त मंत्रालय",
+       "आवास और शहरी मामलों का मंत्रालय",
+       "ग्रामीण विकास मंत्रालय",
+       "पंचायती राज मंत्रालय"
+      ],
+      "explanation": "आवास और शहरी मामलों के मंत्रालय (MoHUA) ने शहरी स्थानीय निकायों के लिए सुधार फ्रेमवर्क को मंजूरी दी।"
+     },
+     {
+      "question": "ULBs के लिए सुधार कार्यान्वयन का रोडमैप तैयार करने की समय सीमा क्या है?",
+      "options": [
+       "एक महीने के भीतर",
+       "छह महीने के भीतर",
+       "तीन महीने के भीतर",
+       "एक वर्ष के भीतर"
+      ],
+      "explanation": "भाग लेने वाले ULBs को फ्रेमवर्क जारी होने के तीन महीने के भीतर सुधार कार्यान्वयन के लिए एक समयबद्ध रोडमैप तैयार करना आवश्यक है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "MoHUA ने अर्बन चॅलेंज फंड (Urban Challenge Fund - UCF) अंतर्गत नागरी स्थानिक स्वराज्य संस्थांसाठी सुधारणा आराखडा मंजूर केला",
+    "one_liner": "गृहनिर्माण आणि शहरी व्यवहार मंत्रालयाने (MoHUA) नागरी स्थानिक स्वराज्य संस्थांची (ULBs) आर्थिक आणि कार्यात्मक क्षमता वाढवण्यासाठी एक सर्वसमावेशक सुधारणा आराखडा मंजूर केला आहे.",
+    "summary": "गृहनिर्माण आणि शहरी व्यवहार मंत्रालयाने (MoHUA) नागरी स्थानिक स्वराज्य संस्थांना (ULBs) बळकट करण्यासाठी अर्बन चॅलेंज फंड (UCF) अंतर्गत एक सुधारणा आराखडा सुरू केला आहे. या सुधारणा चार प्रमुख क्षेत्रांवर लक्ष केंद्रित करतात: बाजार आणि आर्थिक सुधारणा, प्रशासन आणि डिजिटल परिवर्तन, शहरी नियोजन आणि कार्यात्मक क्षमता बांधणी. सहभागी ULBs ना तीन महिन्यांच्या आत कालबद्ध अंमलबजावणी आराखडा तयार करणे आवश्यक आहे. पारदर्शकता सुनिश्चित करण्यासाठी आणि राज्यांमधील परस्पर शिक्षणाला चालना देण्यासाठी प्रगतीचे निरीक्षण एका समर्पित UCF पोर्टलद्वारे केले जाईल.",
+    "points": [
+     "आराखड्यात चार श्रेणींचा समावेश आहे: बाजार/आर्थिक, प्रशासन/डिजिटल, शहरी नियोजन आणि कार्यात्मक/क्षमता.",
+     "ULBs ना तीन महिन्यांच्या आत कालबद्ध सुधारणा अंमलबजावणी आराखडा तयार करणे आवश्यक आहे.",
+     "सुधारणेच्या प्रगतीचे निरीक्षण अधिकृत UCF पोर्टलद्वारे त्रैमासिक केले जाईल.",
+     "प्रमुख सुधारणांमध्ये महानगरपालिका मालमत्ता मुद्रीकरण आणि उपयुक्ततांचे GIS-आधारित मॅपिंग यांचा समावेश आहे."
+    ],
+    "static_gk": "गृहनिर्माण आणि शहरी व्यवहार मंत्रालय (MoHUA) हे भारतातील गृहनिर्माण आणि शहरी विकासाशी संबंधित नियम, कायदे आणि धोरणे तयार करण्यासाठी आणि प्रशासनासाठी जबाबदार आहे.",
+    "mcqs": [
+     {
+      "question": "अर्बन चॅलेंज फंड अंतर्गत सुधारणा आराखडा कोणत्या मंत्रालयाने मंजूर केला?",
+      "options": [
+       "वित्त मंत्रालय",
+       "गृहनिर्माण आणि शहरी व्यवहार मंत्रालय",
+       "ग्रामीण विकास मंत्रालय",
+       "पंचायती राज मंत्रालय"
+      ],
+      "explanation": "गृहनिर्माण आणि शहरी व्यवहार मंत्रालयाने (MoHUA) नागरी स्थानिक स्वराज्य संस्थांसाठी सुधारणा आराखडा मंजूर केला आहे."
+     },
+     {
+      "question": "ULBs ना सुधारणा अंमलबजावणीसाठी आराखडा तयार करण्यासाठी किती कालावधी दिला आहे?",
+      "options": [
+       "एक महिन्याच्या आत",
+       "सहा महिन्यांच्या आत",
+       "तीन महिन्यांच्या आत",
+       "एक वर्षाच्या आत"
+      ],
+      "explanation": "सहभागी ULBs ना आराखडा जारी झाल्यापासून तीन महिन्यांच्या आत सुधारणा अंमलबजावणीसाठी कालबद्ध आराखडा तयार करणे आवश्यक आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Housing and Urban Affairs",
+    "short": "MoHUA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "e30f8d8ed23d",
+  "date": "2026-12-23",
+  "time": "2026-12-23T16:11+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353789",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "India Achieves Significant Domestic Renewable Energy Manufacturing Capacity",
+    "one_liner": "India has reached a solar module manufacturing capacity of 231 GW and a solar cell capacity of 49 GW as of November 2026.",
+    "summary": "India has significantly bolstered its domestic renewable energy manufacturing. As of November 2026, the country's solar PV module capacity stands at 231 GW, with 49 GW for solar cells. The wind sector has achieved 70-80% indigenization, with an annual production capacity of 24,000 MW. Additionally, the government is promoting green hydrogen through the SIGHT programme and has established the National Critical Mineral Mission to secure supply chains for strategic industries.",
+    "points": [
+     "Solar PV module manufacturing capacity is 231 GW; solar cell capacity is 49 GW.",
+     "Wind turbine annual production capacity is 24,000 MW.",
+     "Electrolyser manufacturing capacity reached 3,375 MW per annum.",
+     "The Capex Support Scheme for Critical Mineral Processing has an outlay of ₹2,814 crore."
+    ],
+    "static_gk": "The National Green Hydrogen Mission was launched to make India a global hub for the production, usage, and export of Green Hydrogen.",
+    "mcqs": [
+     {
+      "question": "What is the current annual production capacity of wind turbines in India?",
+      "options": [
+       "15,000 MW",
+       "24,000 MW",
+       "36,000 MW",
+       "49,000 MW"
+      ],
+      "explanation": "The current annual production capacity of wind turbines in India is around 24,000 MW."
+     },
+     {
+      "question": "Which mission was approved by the Union Cabinet on 29 January 2025 to secure critical mineral supply?",
+      "options": [
+       "National Solar Mission",
+       "National Green Hydrogen Mission",
+       "National Critical Mineral Mission",
+       "National Wind Energy Mission"
+      ],
+      "explanation": "The Union Cabinet approved the National Critical Mineral Mission (NCMM) on 29 January 2025."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারত অভ্যন্তরীণ নবায়নযোগ্য শক্তি উৎপাদন সক্ষমতায় উল্লেখযোগ্য সাফল্য অর্জন করেছে",
+    "one_liner": "২০২৬ সালের নভেম্বর পর্যন্ত ভারত ২৩১ GW সৌর মডিউল উৎপাদন সক্ষমতা এবং ৪৯ GW সৌর কোষ সক্ষমতায় পৌঁছেছে।",
+    "summary": "ভারত তার অভ্যন্তরীণ নবায়নযোগ্য শক্তি উৎপাদনকে উল্লেখযোগ্যভাবে শক্তিশালী করেছে। ২০২৬ সালের নভেম্বর পর্যন্ত, দেশের সোলার পিভি (PV) মডিউল সক্ষমতা ২৩১ GW এবং সৌর কোষের জন্য ৪৯ GW দাঁড়িয়েছে। বায়ু শক্তি খাত ৭০-৮০% দেশীয়করণ অর্জন করেছে, যার বার্ষিক উৎপাদন ক্ষমতা ২৪,০০০ MW। উপরন্তু, সরকার SIGHT প্রোগ্রামের মাধ্যমে গ্রিন হাইড্রোজেনকে প্রচার করছে এবং কৌশলগত শিল্পের জন্য সরবরাহ শৃঙ্খল সুরক্ষিত করতে ন্যাশনাল ক্রিটিক্যাল মিনারেল মিশন প্রতিষ্ঠা করেছে।",
+    "points": [
+     "সোলার পিভি মডিউল উৎপাদন সক্ষমতা ২৩১ GW; সৌর কোষ সক্ষমতা ৪৯ GW।",
+     "বায়ু টারবাইনের বার্ষিক উৎপাদন ক্ষমতা ২৪,০০০ MW।",
+     "ইলেক্ট্রোলাইজার উৎপাদন সক্ষমতা প্রতি বছর ৩,৩৭৫ MW-এ পৌঁছেছে।",
+     "ক্রিটিক্যাল মিনারেল প্রসেসিংয়ের জন্য কেপেক্স সাপোর্ট স্কিমের বরাদ্দ ২,৮১৪ কোটি টাকা।"
+    ],
+    "static_gk": "ন্যাশনাল গ্রিন হাইড্রোজেন মিশন চালু করা হয়েছিল ভারতকে গ্রিন হাইড্রোজেনের উৎপাদন, ব্যবহার এবং রপ্তানির একটি বিশ্বব্যাপী কেন্দ্রে পরিণত করার জন্য।",
+    "mcqs": [
+     {
+      "question": "ভারতে বায়ু টারবাইনের বর্তমান বার্ষিক উৎপাদন ক্ষমতা কত?",
+      "options": [
+       "১৫,০০০ MW",
+       "২৪,০০০ MW",
+       "৩৬,০০০ MW",
+       "৪৯,০০০ MW"
+      ],
+      "explanation": "ভারতে বায়ু টারবাইনের বর্তমান বার্ষিক উৎপাদন ক্ষমতা প্রায় ২৪,০০০ MW।"
+     },
+     {
+      "question": "ক্রিটিক্যাল মিনারেল সরবরাহ সুরক্ষিত করার জন্য ২৯ জানুয়ারি ২০২৫-এ কেন্দ্রীয় মন্ত্রিসভা কোন মিশন অনুমোদন করেছে?",
+      "options": [
+       "ন্যাশনাল সোলার মিশন",
+       "ন্যাশনাল গ্রিন হাইড্রোজেন মিশন",
+       "ন্যাশনাল ক্রিটিক্যাল মিনারেল মিশন",
+       "ন্যাশনাল উইন্ড এনার্জি মিশন"
+      ],
+      "explanation": "কেন্দ্রীয় মন্ত্রিসভা ২৯ জানুয়ারি ২০২৫-এ ন্যাশনাল ক্রিটিক্যাল মিনারেল মিশন (NCMM) অনুমোদন করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत ने महत्वपूर्ण घरेलू नवीकरणीय ऊर्जा विनिर्माण क्षमता हासिल की",
+    "one_liner": "भारत ने नवंबर 2026 तक 231 GW की सौर मॉड्यूल विनिर्माण क्षमता और 49 GW की सौर सेल क्षमता हासिल कर ली है।",
+    "summary": "भारत ने अपने घरेलू नवीकरणीय ऊर्जा विनिर्माण को महत्वपूर्ण रूप से मजबूत किया है। नवंबर 2026 तक, देश की सौर PV मॉड्यूल क्षमता 231 GW है, जिसमें सौर सेल के लिए 49 GW शामिल है। पवन क्षेत्र ने 24,000 MW की वार्षिक उत्पादन क्षमता के साथ 70-80% स्वदेशीकरण हासिल कर लिया है। इसके अतिरिक्त, सरकार SIGHT कार्यक्रम के माध्यम से हरित हाइड्रोजन को बढ़ावा दे रही है और रणनीतिक उद्योगों के लिए आपूर्ति श्रृंखलाओं को सुरक्षित करने के लिए राष्ट्रीय महत्वपूर्ण खनिज मिशन (National Critical Mineral Mission) की स्थापना की है।",
+    "points": [
+     "सौर PV मॉड्यूल विनिर्माण क्षमता 231 GW है; सौर सेल क्षमता 49 GW है।",
+     "पवन टरबाइन की वार्षिक उत्पादन क्षमता 24,000 MW है।",
+     "इलेक्ट्रोलाइज़र विनिर्माण क्षमता प्रति वर्ष 3,375 MW तक पहुंच गई।",
+     "क्रिटिकल मिनरल प्रोसेसिंग के लिए केपेक्स सपोर्ट स्कीम का परिव्यय 2,814 करोड़ रुपये है।"
+    ],
+    "static_gk": "भारत को हरित हाइड्रोजन के उत्पादन, उपयोग और निर्यात के लिए एक वैश्विक केंद्र बनाने के लिए राष्ट्रीय हरित हाइड्रोजन मिशन (National Green Hydrogen Mission) शुरू किया गया था।",
+    "mcqs": [
+     {
+      "question": "भारत में पवन टरबाइन की वर्तमान वार्षिक उत्पादन क्षमता कितनी है?",
+      "options": [
+       "15,000 MW",
+       "24,000 MW",
+       "36,000 MW",
+       "49,000 MW"
+      ],
+      "explanation": "भारत में पवन टरबाइन की वर्तमान वार्षिक उत्पादन क्षमता लगभग 24,000 MW है।"
+     },
+     {
+      "question": "महत्वपूर्ण खनिज आपूर्ति को सुरक्षित करने के लिए 29 जनवरी 2025 को केंद्रीय मंत्रिमंडल द्वारा किस मिशन को मंजूरी दी गई थी?",
+      "options": [
+       "राष्ट्रीय सौर मिशन",
+       "राष्ट्रीय हरित हाइड्रोजन मिशन",
+       "राष्ट्रीय महत्वपूर्ण खनिज मिशन (National Critical Mineral Mission)",
+       "राष्ट्रीय पवन ऊर्जा मिशन"
+      ],
+      "explanation": "केंद्रीय मंत्रिमंडल ने 29 जनवरी 2025 को राष्ट्रीय महत्वपूर्ण खनिज मिशन (NCMM) को मंजूरी दी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारताची देशांतर्गत अक्षय ऊर्जा उत्पादन क्षमता लक्षणीयरीत्या वाढली",
+    "one_liner": "नोव्हेंबर 2026 पर्यंत भारताने 231 GW सौर मॉड्यूल उत्पादन क्षमता आणि 49 GW सौर सेल क्षमता गाठली आहे.",
+    "summary": "भारताने आपली देशांतर्गत अक्षय ऊर्जा उत्पादन क्षमता लक्षणीयरीत्या वाढवली आहे. नोव्हेंबर 2026 पर्यंत, देशाची सौर PV मॉड्यूल क्षमता 231 GW आहे, तर सौर सेलसाठी 49 GW आहे. पवन ऊर्जा क्षेत्राने 70-80% स्वदेशीकरण साध्य केले असून, वार्षिक उत्पादन क्षमता 24,000 MW आहे. याव्यतिरिक्त, सरकार SIGHT कार्यक्रमाद्वारे ग्रीन हायड्रोजनला प्रोत्साहन देत आहे आणि धोरणात्मक उद्योगांसाठी पुरवठा साखळी सुरक्षित करण्यासाठी 'नॅशनल क्रिटिकल मिनरल मिशन' (National Critical Mineral Mission) स्थापन केले आहे.",
+    "points": [
+     "सौर PV मॉड्यूल उत्पादन क्षमता 231 GW आहे; सौर सेल क्षमता 49 GW आहे.",
+     "पवन टर्बाइनची वार्षिक उत्पादन क्षमता 24,000 MW आहे.",
+     "इलेक्ट्रोलायझर उत्पादन क्षमता प्रति वर्ष 3,375 MW पर्यंत पोहोचली आहे.",
+     "क्रिटिकल मिनरल प्रोसेसिंगसाठी 'केपेक्स सपोर्ट स्कीम' (Capex Support Scheme) चा खर्च ₹2,814 कोटी आहे."
+    ],
+    "static_gk": "नॅशनल ग्रीन हायड्रोजन मिशन (National Green Hydrogen Mission) हे भारताला ग्रीन हायड्रोजनचे उत्पादन, वापर आणि निर्यातीचे जागतिक केंद्र बनवण्यासाठी सुरू करण्यात आले आहे.",
+    "mcqs": [
+     {
+      "question": "भारतातील पवन टर्बाइनची सध्याची वार्षिक उत्पादन क्षमता किती आहे?",
+      "options": [
+       "15,000 MW",
+       "24,000 MW",
+       "36,000 MW",
+       "49,000 MW"
+      ],
+      "explanation": "भारतातील पवन टर्बाइनची सध्याची वार्षिक उत्पादन क्षमता सुमारे 24,000 MW आहे."
+     },
+     {
+      "question": "महत्त्वाची खनिजे (Critical Minerals) सुरक्षित करण्यासाठी 29 जानेवारी 2025 रोजी केंद्रीय मंत्रिमंडळाने कोणते मिशन मंजूर केले?",
+      "options": [
+       "नॅशनल सोलर मिशन",
+       "नॅशनल ग्रीन हायड्रोजन मिशन",
+       "नॅशनल क्रिटिकल मिनरल मिशन",
+       "नॅशनल विंड एनर्जी मिशन"
+      ],
+      "explanation": "केंद्रीय मंत्रिमंडळाने 29 जानेवारी 2025 रोजी नॅशनल क्रिटिकल मिनरल मिशन (NCMM) मंजूर केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of New and Renewable Energy",
+    "short": "MNRE",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Green Hydrogen Mission",
+    "short": "NGHM",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "ec2df83d8954",
+  "date": "2026-12-23",
+  "time": "2026-12-23T16:11+05:30",
+  "region": "national",
+  "category": "sports",
+  "tags": [
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353735",
+  "answers": [
+   2,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "India Secures 10th Position at WorldSkills Competition 2026 in Shanghai",
+    "one_liner": "India achieved its best-ever performance at the 48th WorldSkills Competition in Shanghai, securing 10th place with 26 total medals.",
+    "summary": "India demonstrated a strong performance at the 48th WorldSkills Competition held in Shanghai, China, from September 22-27, 2026. With a contingent of 70 competitors, India ranked 10th globally, winning 6 Silver Medals and 20 Medals for Excellence. This marks a significant improvement from its 39th rank in 2011. The selection process involved over 3.65 lakh registrations via the Skill India Digital Hub, followed by district, state, regional, and national-level competitions.",
+    "points": [
+     "India ranked 10th at the 48th WorldSkills Competition in Shanghai.",
+     "The Indian contingent won 6 Silver Medals and 20 Medals for Excellence.",
+     "Over 3.65 lakh candidates registered through the Skill India Digital Hub (SIDH).",
+     "India's ranking improved from 13th in Lyon 2024 to 10th in Shanghai 2026."
+    ],
+    "static_gk": "WorldSkills International is a global organization that promotes vocational training and skills excellence.",
+    "mcqs": [
+     {
+      "question": "Where was the 48th WorldSkills Competition held in 2026?",
+      "options": [
+       "London",
+       "Lyon",
+       "Shanghai",
+       "Abu Dhabi"
+      ],
+      "explanation": "The 48th WorldSkills Competition was held in Shanghai, China, from September 22-27, 2026."
+     },
+     {
+      "question": "How many medals did India win at the Shanghai WorldSkills Competition 2026?",
+      "options": [
+       "16",
+       "19",
+       "26",
+       "11"
+      ],
+      "explanation": "India won a total of 26 medals (6 Silver and 20 Medals for Excellence) at the Shanghai 2026 competition."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সাংহাইতে ওয়ার্ল্ডস্কিলস কম্পিটিশন ২০২৬-এ ভারত ১০ম স্থান অর্জন করেছে",
+    "one_liner": "ভারত সাংহাইতে ৪৮তম ওয়ার্ল্ডস্কিলস কম্পিটিশনে তার সর্বকালের সেরা পারফরম্যান্স প্রদর্শন করে ২৬টি পদক নিয়ে ১০ম স্থান অর্জন করেছে।",
+    "summary": "ভারত ২২-২৭ সেপ্টেম্বর, ২০২৬ পর্যন্ত চীনের সাংহাইতে অনুষ্ঠিত ৪৮তম ওয়ার্ল্ডস্কিলস কম্পিটিশনে শক্তিশালী পারফরম্যান্স প্রদর্শন করেছে। ৭০ জন প্রতিযোগীর দল নিয়ে, ভারত বিশ্বব্যাপী ১০ম স্থানে রয়েছে, ৬টি রৌপ্য পদক এবং ২০টি মেডেল ফর এক্সিলেন্স জিতেছে। এটি ২০১১ সালের ৩৯তম র‍্যাঙ্ক থেকে একটি উল্লেখযোগ্য উন্নতি। নির্বাচন প্রক্রিয়ায় স্কিল ইন্ডিয়া ডিজিটাল হাব (SIDH)-এর মাধ্যমে ৩.৬৫ লক্ষেরও বেশি নিবন্ধন অন্তর্ভুক্ত ছিল, যার পরে জেলা, রাজ্য, আঞ্চলিক এবং জাতীয় স্তরের প্রতিযোগিতা অনুষ্ঠিত হয়।",
+    "points": [
+     "ভারত সাংহাইতে ৪৮তম ওয়ার্ল্ডস্কিলস কম্পিটিশনে ১০ম স্থান অর্জন করেছে।",
+     "ভারতীয় দল ৬টি রৌপ্য পদক এবং ২০টি মেডেল ফর এক্সিলেন্স জিতেছে।",
+     "স্কিল ইন্ডিয়া ডিজিটাল হাব (SIDH)-এর মাধ্যমে ৩.৬৫ লক্ষেরও বেশি প্রার্থী নিবন্ধন করেছেন।",
+     "ভারতের র‍্যাঙ্কিং ২০২৪ সালের লিওঁ (Lyon) থেকে ২০২৬ সালের সাংহাইতে ১৩তম থেকে ১০ম স্থানে উন্নীত হয়েছে।"
+    ],
+    "static_gk": "ওয়ার্ল্ডস্কিলস ইন্টারন্যাশনাল একটি বিশ্বব্যাপী সংস্থা যা বৃত্তিমূলক প্রশিক্ষণ এবং দক্ষতার উৎকর্ষতাকে প্রচার করে।",
+    "mcqs": [
+     {
+      "question": "২০২৬ সালে ৪৮তম ওয়ার্ল্ডস্কিলস কম্পিটিশন কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "লন্ডন",
+       "লিওঁ",
+       "সাংহাই",
+       "আবু ধাবি"
+      ],
+      "explanation": "৪৮তম ওয়ার্ল্ডস্কিলস কম্পিটিশন ২২-২৭ সেপ্টেম্বর, ২০২৬ পর্যন্ত চীনের সাংহাইতে অনুষ্ঠিত হয়েছিল।"
+     },
+     {
+      "question": "সাংহাই ওয়ার্ল্ডস্কিলস কম্পিটিশন ২০২৬-এ ভারত কতগুলি পদক জিতেছে?",
+      "options": [
+       "১৬",
+       "১৯",
+       "২৬",
+       "১১"
+      ],
+      "explanation": "ভারত সাংহাই ২০২৬ প্রতিযোগিতায় মোট ২৬টি পদক (৬টি রৌপ্য এবং ২০টি মেডেল ফর এক্সিলেন্স) জিতেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत ने शंघाई में विश्व कौशल प्रतियोगिता 2026 में 10वां स्थान हासिल किया",
+    "one_liner": "भारत ने शंघाई में 48वीं विश्व कौशल प्रतियोगिता में कुल 26 पदकों के साथ 10वां स्थान हासिल करके अपना अब तक का सर्वश्रेष्ठ प्रदर्शन किया है।",
+    "summary": "भारत ने 22-27 सितंबर, 2026 तक शंघाई, चीन में आयोजित 48वीं विश्व कौशल प्रतियोगिता में मजबूत प्रदर्शन किया। 70 प्रतियोगियों के दल के साथ, भारत ने वैश्विक स्तर पर 10वां स्थान हासिल किया, जिसमें 6 रजत पदक और 20 उत्कृष्टता पदक (Medals for Excellence) जीते। यह 2011 में अपने 39वें रैंक से एक महत्वपूर्ण सुधार है। चयन प्रक्रिया में स्किल इंडिया डिजिटल हब के माध्यम से 3.65 लाख से अधिक पंजीकरण शामिल थे, जिसके बाद जिला, राज्य, क्षेत्रीय और राष्ट्रीय स्तर की प्रतियोगिताएं हुईं।",
+    "points": [
+     "भारत ने शंघाई में 48वीं विश्व कौशल प्रतियोगिता में 10वां स्थान प्राप्त किया।",
+     "भारतीय दल ने 6 रजत पदक और 20 उत्कृष्टता पदक जीते।",
+     "स्किल इंडिया डिजिटल हब (SIDH) के माध्यम से 3.65 लाख से अधिक उम्मीदवारों ने पंजीकरण कराया।",
+     "ल्योन 2024 में 13वें स्थान से सुधरकर भारत की रैंकिंग शंघाई 2026 में 10वें स्थान पर पहुंच गई।"
+    ],
+    "static_gk": "वर्ल्डस्किल्स इंटरनेशनल एक वैश्विक संगठन है जो व्यावसायिक प्रशिक्षण और कौशल उत्कृष्टता को बढ़ावा देता है।",
+    "mcqs": [
+     {
+      "question": "2026 में 48वीं विश्व कौशल प्रतियोगिता कहाँ आयोजित की गई थी?",
+      "options": [
+       "लंदन",
+       "ल्योन",
+       "शंघाई",
+       "अबू धाबी"
+      ],
+      "explanation": "48वीं विश्व कौशल प्रतियोगिता 22-27 सितंबर, 2026 तक शंghाई, चीन में आयोजित की गई थी।"
+     },
+     {
+      "question": "भारत ने शंघाई विश्व कौशल प्रतियोगिता 2026 में कुल कितने पदक जीते?",
+      "options": [
+       "16",
+       "19",
+       "26",
+       "11"
+      ],
+      "explanation": "भारत ने शंघाई 2026 प्रतियोगिता में कुल 26 पदक (6 रजत और 20 उत्कृष्टता पदक) जीते।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "शांघाय येथे झालेल्या वर्ल्डस्किल्स स्पर्धा 2026 मध्ये भारताने 10 वा क्रमांक मिळवला",
+    "one_liner": "शांघाय येथे झालेल्या 48 व्या वर्ल्डस्किल्स स्पर्धेत भारताने एकूण 26 पदके जिंकून 10 वा क्रमांक मिळवत आतापर्यंतची सर्वोत्तम कामगिरी केली आहे.",
+    "summary": "भारताने 22-27 सप्टेंबर 2026 दरम्यान शांघाय, चीन येथे आयोजित 48 व्या वर्ल्डस्किल्स (WorldSkills) स्पर्धेत दमदार कामगिरी केली. 70 स्पर्धकांच्या तुकडीसह, भारताने जागतिक स्तरावर 10 वा क्रमांक मिळवला, ज्यामध्ये 6 रौप्य पदके आणि 20 पदके 'एक्सेलन्स'साठी (Medals for Excellence) जिंकली. 2011 मधील 39 व्या क्रमांकावरून ही एक मोठी सुधारणा आहे. निवड प्रक्रियेत 'स्किल इंडिया डिजिटल हब' (Skill India Digital Hub) द्वारे 3.65 लाखांहून अधिक नोंदणी झाली, त्यानंतर जिल्हा, राज्य, प्रादेशिक आणि राष्ट्रीय स्तरावरील स्पर्धा घेण्यात आल्या.",
+    "points": [
+     "शांघाय येथील 48 व्या वर्ल्डस्किल्स स्पर्धेत भारताने 10 वा क्रमांक मिळवला.",
+     "भारतीय तुकडीने 6 रौप्य पदके आणि 20 पदके 'एक्सेलन्स'साठी जिंकली.",
+     "स्किल इंडिया डिजिटल हब (SIDH) द्वारे 3.65 लाखांहून अधिक उमेदवारांनी नोंदणी केली.",
+     "भारताचा क्रमांक ल्योन 2024 मधील 13 व्या स्थानावरून शांघाय 2026 मध्ये 10 व्या स्थानावर सुधारला आहे."
+    ],
+    "static_gk": "वर्ल्डस्किल्स इंटरनॅशनल (WorldSkills International) ही एक जागतिक संस्था आहे जी व्यावसायिक प्रशिक्षण आणि कौशल्य उत्कृष्टतेला प्रोत्साहन देते.",
+    "mcqs": [
+     {
+      "question": "2026 मध्ये 48 वी वर्ल्डस्किल्स स्पर्धा कोठे आयोजित करण्यात आली होती?",
+      "options": [
+       "लंडन",
+       "ल्योन",
+       "शांघाय",
+       "अबू धाबी"
+      ],
+      "explanation": "48 वी वर्ल्डस्किल्स स्पर्धा 22-27 सप्टेंबर 2026 दरम्यान शांघाय, चीन येथे आयोजित करण्यात आली होती."
+     },
+     {
+      "question": "शांघाय वर्ल्डस्किल्स स्पर्धा 2026 मध्ये भारताने किती पदके जिंकली?",
+      "options": [
+       "16",
+       "19",
+       "26",
+       "11"
+      ],
+      "explanation": "शांघाय 2026 स्पर्धेत भारताने एकूण 26 पदके (6 रौप्य आणि 20 पदके 'एक्सेलन्स'साठी) जिंकली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Skill Development and Entrepreneurship",
+    "short": "MSDE",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "2995d4e840ba",
+  "date": "2026-12-23",
+  "time": "2026-12-23T16:11+05:30",
+  "region": "karnataka",
+  "category": "culture",
+  "tags": [
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Bengaluru",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353761",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Tribes Art Fest 2026 Inaugurated at NGMA Bengaluru",
+    "one_liner": "The Tribes Art Fest 2026 is being held at NGMA Bengaluru from December 22 to 31 to showcase India's indigenous tribal art forms.",
+    "summary": "The Tribes Art Fest (TAF) 2026 was inaugurated at the National Gallery of Modern Art (NGMA), Bengaluru, on December 22, 2026. Organized by TRIFED in collaboration with NGMA, the event features 25 stalls displaying diverse tribal art, including Warli, Gond, Bhil, and Dhokra metal works. The festival aims to promote tribal artists and sustainable livelihoods through exhibitions, live demonstrations, interactive workshops, and panel discussions. It remains open to the public until December 31, 2026.",
+    "points": [
+     "The festival is held from December 22 to 31, 2026, at NGMA, Bengaluru.",
+     "It features 25 stalls showcasing art forms like Warli, Gond, Bhil, and Dhokra.",
+     "The event is organized by TRIFED in collaboration with the Ministry of Culture's NGMA.",
+     "Activities include live demonstrations, workshops, and panel discussions on tribal art."
+    ],
+    "static_gk": "The National Gallery of Modern Art (NGMA) is the premier art museum under the Ministry of Culture, Government of India.",
+    "mcqs": [
+     {
+      "question": "In which city is the Tribes Art Fest (TAF) 2026 being organized?",
+      "options": [
+       "New Delhi",
+       "Mumbai",
+       "Bengaluru",
+       "Bhopal"
+      ],
+      "explanation": "The Tribes Art Fest 2026 is being held at the National Gallery of Modern Art (NGMA) in Bengaluru."
+     },
+     {
+      "question": "Which organization is the primary organizer of the Tribes Art Fest 2026?",
+      "options": [
+       "TRIFED",
+       "Ministry of Tourism",
+       "Archaeological Survey of India",
+       "Sangeet Natak Akademi"
+      ],
+      "explanation": "The Tribes Art Fest 2026 is organized by TRIFED in collaboration with the National Gallery of Modern Art (NGMA)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "NGMA বেঙ্গালুরুতে ট্রাইবস আর্ট ফেস্ট ২০২৬ উদ্বোধন করা হয়েছে",
+    "one_liner": "ভারতের আদিবাসী শিল্পকলা প্রদর্শনের জন্য ২২ থেকে ৩১ ডিসেম্বর পর্যন্ত NGMA বেঙ্গালুরুতে ট্রাইবস আর্ট ফেস্ট ২০২৬ অনুষ্ঠিত হচ্ছে।",
+    "summary": "ট্রাইবস আর্ট ফেস্ট (TAF) ২০২৬, ২২ ডিসেম্বর, ২০২৬-এ ন্যাশনাল গ্যালারি অফ মডার্ন আর্ট (NGMA), বেঙ্গালুরুতে উদ্বোধন করা হয়েছে। NGMA-এর সহযোগিতায় TRIFED দ্বারা আয়োজিত এই ইভেন্টে ওয়ারলি, গন্ড, ভিল এবং ধোকরা মেটাল ওয়ার্কস সহ বিভিন্ন আদিবাসী শিল্পকলা প্রদর্শনকারী ২৫টি স্টল রয়েছে। উৎসবটির লক্ষ্য প্রদর্শনী, সরাসরি প্রদর্শন, ইন্টারেক্টিভ কর্মশালা এবং প্যানেল আলোচনার মাধ্যমে আদিবাসী শিল্পী এবং টেকসই জীবিকাকে প্রচার করা। এটি ৩১ ডিসেম্বর, ২০২৬ পর্যন্ত জনসাধারণের জন্য উন্মুক্ত থাকবে।",
+    "points": [
+     "উৎসবটি ২২ থেকে ৩১ ডিসেম্বর, ২০২৬ পর্যন্ত NGMA, বেঙ্গালুরুতে অনুষ্ঠিত হচ্ছে।",
+     "এতে ওয়ারলি, গন্ড, ভিল এবং ধোকরার মতো শিল্পকলা প্রদর্শনকারী ২৫টি স্টল রয়েছে।",
+     "ইভেন্টটি সংস্কৃতি মন্ত্রকের NGMA-এর সহযোগিতায় TRIFED দ্বারা আয়োজিত।",
+     "কার্যকলাপের মধ্যে রয়েছে সরাসরি প্রদর্শন, কর্মশালা এবং আদিবাসী শিল্পের উপর প্যানেল আলোচনা।"
+    ],
+    "static_gk": "ন্যাশনাল গ্যালারি অফ মডার্ন আর্ট (NGMA) হল ভারত সরকারের সংস্কৃতি মন্ত্রকের অধীনে প্রধান শিল্প জাদুঘর।",
+    "mcqs": [
+     {
+      "question": "ট্রাইবস আর্ট ফেস্ট (TAF) ২০২৬ কোন শহরে আয়োজন করা হচ্ছে?",
+      "options": [
+       "নয়াদিল্লি",
+       "মুম্বাই",
+       "বেঙ্গালুরু",
+       "ভোপাল"
+      ],
+      "explanation": "ট্রাইবস আর্ট ফেস্ট ২০২৬ বেঙ্গালুরুর ন্যাশনাল গ্যালারি অফ মডার্ন আর্ট (NGMA)-তে অনুষ্ঠিত হচ্ছে।"
+     },
+     {
+      "question": "কোন সংস্থা ট্রাইবস আর্ট ফেস্ট ২০২৬-এর প্রাথমিক আয়োজক?",
+      "options": [
+       "TRIFED",
+       "পর্যটন মন্ত্রক",
+       "আর্কিওলজিক্যাল সার্ভে অফ ইন্ডিয়া",
+       "সঙ্গীত নাটক একাডেমি"
+      ],
+      "explanation": "ট্রাইবস আর্ট ফেস্ট ২০২৬ ন্যাশনাল গ্যালারি অফ মডার্ন আর্ট (NGMA)-এর সহযোগিতায় TRIFED দ্বারা আয়োজিত।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NGMA बेंगलुरु में ट्राइब्स आर्ट फेस्ट 2026 का उद्घाटन किया गया",
+    "one_liner": "भारत की स्वदेशी आदिवासी कला शैलियों को प्रदर्शित करने के लिए ट्राइब्स आर्ट फेस्ट 2026 का आयोजन 22 से 31 दिसंबर तक NGMA बेंगलुरु में किया जा रहा है।",
+    "summary": "ट्राइब्स आर्ट फेस्ट (TAF) 2026 का उद्घाटन 22 दिसंबर, 2026 को राष्ट्रीय आधुनिक कला गैलरी (NGMA), बेंगलुरु में किया गया। TRIFED द्वारा NGMA के सहयोग से आयोजित इस कार्यक्रम में वारली, गोंड, भील और ढोकरा धातु शिल्प सहित विविध आदिवासी कला को प्रदर्शित करने वाले 25 स्टॉल शामिल हैं। इस महोत्सव का उद्देश्य प्रदर्शनियों, लाइव प्रदर्शनों, इंटरैक्टिव कार्यशालाओं और पैनल चर्चाओं के माध्यम से आदिवासी कलाकारों और स्थायी आजीविका को बढ़ावा देना है। यह 31 दिसंबर, 2026 तक जनता के लिए खुला रहेगा।",
+    "points": [
+     "यह महोत्सव 22 से 31 दिसंबर, 2026 तक NGMA, बेंगलुरु में आयोजित किया जा रहा है।",
+     "इसमें वारली, गोंड, भील और ढोकरा जैसी कला शैलियों को प्रदर्शित करने वाले 25 स्टॉल शामिल हैं।",
+     "इस कार्यक्रम का आयोजन संस्कृति मंत्रालय के NGMA के सहयोग से TRIFED द्वारा किया गया है।",
+     "गतिविधियों में लाइव प्रदर्शन, कार्यशालाएं और आदिवासी कला पर पैनल चर्चाएं शामिल हैं।"
+    ],
+    "static_gk": "राष्ट्रीय आधुनिक कला गैलरी (NGMA) भारत सरकार के संस्कृति मंत्रालय के तहत प्रमुख कला संग्रहालय है।",
+    "mcqs": [
+     {
+      "question": "ट्राइब्स आर्ट फेस्ट (TAF) 2026 किस शहर में आयोजित किया जा रहा है?",
+      "options": [
+       "नई दिल्ली",
+       "मुंबई",
+       "बेंगलुरु",
+       "भोपाल"
+      ],
+      "explanation": "ट्राइब्स आर्ट फेस्ट 2026 का आयोजन बेंगलुरु में राष्ट्रीय आधुनिक कला गैलरी (NGMA) में किया जा रहा है।"
+     },
+     {
+      "question": "ट्राइब्स आर्ट फेस्ट 2026 का प्राथमिक आयोजक कौन सा संगठन है?",
+      "options": [
+       "TRIFED",
+       "पर्यटन मंत्रालय",
+       "भारतीय पुरातत्व सर्वेक्षण",
+       "संगीत नाटक अकादमी"
+      ],
+      "explanation": "ट्राइब्स आर्ट फेस्ट 2026 का आयोजन राष्ट्रीय आधुनिक कला गैलरी (NGMA) के सहयोग से TRIFED द्वारा किया जाता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "NGMA बेंगळुरू येथे 'ट्राइब्स आर्ट फेस्ट 2026' चे उद्घाटन",
+    "one_liner": "भारताच्या स्वदेशी आदिवासी कला प्रकारांचे प्रदर्शन करण्यासाठी 22 ते 31 डिसेंबर दरम्यान NGMA बेंगळुरू येथे 'ट्राइब्स आर्ट फेस्ट 2026' आयोजित केला जात आहे.",
+    "summary": "ट्राइब्स आर्ट फेस्ट (TAF) 2026 चे उद्घाटन 22 डिसेंबर 2026 रोजी नॅशनल गॅलरी ऑफ मॉडर्न आर्ट (NGMA), बेंगळुरू येथे झाले. TRIFED ने NGMA च्या सहकार्याने आयोजित केलेल्या या कार्यक्रमात वारली, गोंड, भिल्ल आणि ढोकरा धातू कामासह विविध आदिवासी कला प्रदर्शित करणारे 25 स्टॉल्स आहेत. या महोत्सवाचा उद्देश प्रदर्शने, थेट प्रात्यक्षिके, परस्परसंवादी कार्यशाळा आणि पॅनेल चर्चांद्वारे आदिवासी कलाकारांना आणि शाश्वत उपजीविकेला प्रोत्साहन देणे आहे. हा महोत्सव 31 डिसेंबर 2026 पर्यंत लोकांसाठी खुला राहील.",
+    "points": [
+     "हा महोत्सव 22 ते 31 डिसेंबर 2026 या कालावधीत NGMA, बेंगळुरू येथे आयोजित केला आहे.",
+     "यात वारली, गोंड, भिल्ल आणि ढोकरा यांसारख्या कला प्रकारांचे प्रदर्शन करणारे 25 स्टॉल्स आहेत.",
+     "हा कार्यक्रम TRIFED द्वारे संस्कृती मंत्रालयाच्या NGMA च्या सहकार्याने आयोजित केला आहे.",
+     "उपक्रमांमध्ये थेट प्रात्यक्षिके, कार्यशाळा आणि आदिवासी कलेवर पॅनेल चर्चा यांचा समावेश आहे."
+    ],
+    "static_gk": "नॅशनल गॅलरी ऑफ मॉडर्न आर्ट (NGMA) ही भारत सरकारच्या संस्कृती मंत्रालयांतर्गत असलेली प्रमुख कला संग्रहालय संस्था आहे.",
+    "mcqs": [
+     {
+      "question": "ट्राइब्स आर्ट फेस्ट (TAF) 2026 कोणत्या शहरात आयोजित केला जात आहे?",
+      "options": [
+       "नवी दिल्ली",
+       "मुंबई",
+       "बेंगळुरू",
+       "भोपाळ"
+      ],
+      "explanation": "ट्राइब्स आर्ट फेस्ट 2026 बेंगळुरू येथील नॅशनल गॅलरी ऑफ मॉडर्न आर्ट (NGMA) येथे आयोजित केला जात आहे."
+     },
+     {
+      "question": "ट्राइब्स आर्ट फेस्ट 2026 चा मुख्य आयोजक कोणती संस्था आहे?",
+      "options": [
+       "TRIFED",
+       "पर्यटन मंत्रालय",
+       "भारतीय पुरातत्व सर्वेक्षण",
+       "संगीत नाटक अकादमी"
+      ],
+      "explanation": "ट्राइब्स आर्ट फेस्ट 2026 चे आयोजन TRIFED ने नॅशनल गॅलरी ऑफ मॉडर्न आर्ट (NGMA) च्या सहकार्याने केले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Gallery of Modern Art",
+    "short": "NGMA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Tribal Cooperative Marketing Development Federation of India",
+    "short": "TRIFED",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": []
+ },
+ {
+  "id": "51abb22ff34d",
+  "date": "2026-12-23",
+  "time": "2026-12-23T16:11+05:30",
+  "region": "kerala",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Thiruvananthapuram",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353764",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Kerala India Post and KSRTC Partner for Logistics Services",
+    "one_liner": "India Post and Kerala State Road Transport Corporation partnered to enhance postal, parcel, courier, and logistics services across the state.",
+    "summary": "India Post and the Kerala State Road Transport Corporation have joined hands to utilise KSRTC bus networks for transporting postal parcels and consignments. The collaboration will establish India Post Public Service Centres at all KSRTC bus stations in Kerala, offering postal, parcel, and Aadhaar-based services. An MoU for this partnership was signed in the presence of Chief Minister Shri V. D. Satheesan and India Post Chief Postmaster General Shri Amitabh Singh.",
+    "points": [
+     "India Post and KSRTC signed an MoU on 23 DEC 2026 to enhance postal and logistics services.",
+     "KSRTC bus network will transport postal parcels and consignments.",
+     "India Post Public Service Centres will be established at all KSRTC bus stations across Kerala.",
+     "The initiative aims to improve public service accessibility and boost KSRTC non-ticket revenue."
+    ],
+    "static_gk": "Kerala State Road Transport Corporation operates under the transport department of the Government of Kerala.",
+    "mcqs": [
+     {
+      "question": "Which state's transport corporation partnered with India Post for parcel and logistics services?",
+      "options": [
+       "Karnataka",
+       "Kerala",
+       "Tamil Nadu",
+       "Maharashtra"
+      ],
+      "explanation": "India Post and the Kerala State Road Transport Corporation (KSRTC) joined hands to enhance postal, parcel, courier, and logistics services."
+     },
+     {
+      "question": "Who received the MoU handed over on behalf of India Post during the partnership event?",
+      "options": [
+       "Chief Postmaster General Shri Amitabh Singh",
+       "Transport Minister Shri C. P. John",
+       "Chief Minister Shri V. D. Satheesan",
+       "Industries Minister Shri P. K. Kunhalikutty"
+      ],
+      "explanation": "The MoU was handed over to India Post Chief Postmaster General Shri Amitabh Singh."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কেরালা ইন্ডিয়া পোস্ট এবং কেএসআরটিসি (KSRTC)-এর লজিস্টিক পরিষেবার জন্য অংশীদারিত্ব",
+    "one_liner": "ইন্ডিয়া পোস্ট এবং কেরালা স্টেট রোড ট্রান্সপোর্ট কর্পোরেশন (KSRTC) রাজ্যজুড়ে ডাক, পার্সেল, কুরিয়ার এবং লজিস্টিক পরিষেবা উন্নত করার জন্য অংশীদার হয়েছে।",
+    "summary": "ইন্ডিয়া পোস্ট এবং কেরালা স্টেট রোড ট্রান্সপোর্ট কর্পোরেশন (KSRTC) ডাক পার্সেল এবং পণ্য পরিবহনের জন্য কেএসআরটিসি (KSRTC) বাস নেটওয়ার্ক ব্যবহার করার জন্য হাত মিলিয়েছে। এই সহযোগিতার মাধ্যমে কেরালার সমস্ত কেএসআরটিসি (KSRTC) বাস স্টেশনে ইন্ডিয়া পোস্ট পাবলিক সার্ভিস সেন্টার স্থাপন করা হবে, যা ডাক, পার্সেল এবং আধার-ভিত্তিক পরিষেবা প্রদান করবে। এই অংশীদারিত্বের জন্য একটি সমঝোতা স্মারক (MoU) মুখ্যমন্ত্রী শ্রী ভি. ডি. সতীশন এবং ইন্ডিয়া পোস্টের চিফ পোস্টমাস্টার জেনারেল শ্রী অমিতাভ সিং-এর উপস্থিতিতে স্বাক্ষরিত হয়েছে।",
+    "points": [
+     "ডাক ও লজিস্টিক পরিষেবা উন্নত করার জন্য ২৩ ডিসেম্বর ২০২৬ তারিখে ইন্ডিয়া পোস্ট এবং কেএসআরটিসি (KSRTC) একটি সমঝোতা স্মারক (MoU) স্বাক্ষর করেছে।",
+     "কেএসআরটিসি (KSRTC) বাস নেটওয়ার্ক ডাক পার্সেল এবং পণ্য পরিবহন করবে।",
+     "কেরালার সমস্ত কেএসআরটিসি (KSRTC) বাস স্টেশনে ইন্ডিয়া পোস্ট পাবলিক সার্ভিস সেন্টার স্থাপন করা হবে।",
+     "এই উদ্যোগের লক্ষ্য হলো জনসেবার সহজলভ্যতা বৃদ্ধি করা এবং কেএসআরটিসি (KSRTC)-এর টিকিট বহির্ভূত আয় বাড়ানো।"
+    ],
+    "static_gk": "কেরালা স্টেট রোড ট্রান্সপোর্ট কর্পোরেশন (KSRTC) কেরালা সরকারের পরিবহন বিভাগের অধীনে পরিচালিত হয়।",
+    "mcqs": [
+     {
+      "question": "কোন রাজ্যের পরিবহন কর্পোরেশন পার্সেল এবং লজিস্টিক পরিষেবার জন্য ইন্ডিয়া পোস্টের সাথে অংশীদারিত্ব করেছে?",
+      "options": [
+       "কর্ণাটক",
+       "কেরালা",
+       "তামিলনাড়ু",
+       "মহারাষ্ট্র"
+      ],
+      "explanation": "ইন্ডিয়া পোস্ট এবং কেরালা স্টেট রোড ট্রান্সপোর্ট কর্পোরেশন (KSRTC) ডাক, পার্সেল, কুরিয়ার এবং লজিস্টিক পরিষেবা উন্নত করার জন্য হাত মিলিয়েছে।"
+     },
+     {
+      "question": "অংশীদারিত্বের অনুষ্ঠানে ইন্ডিয়া পোস্টের পক্ষে কে সমঝোতা স্মারক (MoU) গ্রহণ করেছেন?",
+      "options": [
+       "চিফ পোস্টমাস্টার জেনারেল শ্রী অমিতাভ সিং",
+       "পরিবহন মন্ত্রী শ্রী সি. পি. জন",
+       "মুখ্যমন্ত্রী শ্রী ভি. ডি. সতীশন",
+       "শিল্পমন্ত্রী শ্রী পি. কে. কুনহালিকুট্টি"
+      ],
+      "explanation": "এই সমঝোতা স্মারকটি ইন্ডিয়া পোস্টের চিফ পোস্টমাস্টার জেনারেল শ্রী অমিতাভ সিং-এর কাছে হস্তান্তর করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केरल इंडिया पोस्ट और KSRTC ने लॉजिस्टिक्स सेवाओं के लिए साझेदारी की",
+    "one_liner": "इंडिया पोस्ट (India Post) और केरल राज्य सड़क परिवहन निगम ने पूरे राज्य में डाक, पार्सल, कूरियर और लॉजिस्टिक्स सेवाओं को बेहतर बनाने के लिए साझेदारी की।",
+    "summary": "इंडिया पोस्ट (India Post) और केरल राज्य सड़क परिवहन निगम (KSRTC) ने डाक पार्सल और खेप के परिवहन के लिए KSRTC बस नेटवर्क का उपयोग करने के लिए हाथ मिलाया है। इस सहयोग से केरल के सभी KSRTC बस स्टेशनों पर इंडिया पोस्ट पब्लिक सर्विस सेंटर स्थापित किए जाएंगे, जो डाक, पार्सल और आधार-आधारित सेवाएं प्रदान करेंगे। इस साझेदारी के लिए एक समझौता ज्ञापन (MoU) मुख्यमंत्री श्री वी. डी. सतीसन और इंडिया पोस्ट के मुख्य पोस्टमास्टर जनरल श्री अमिताभ सिंह की उपस्थिति में हस्ताक्षरित किया गया।",
+    "points": [
+     "इंडिया पोस्ट (India Post) और KSRTC ने डाक और लॉजिस्टिक्स सेवाओं को बेहतर बनाने के लिए 23 DEC 2026 को एक समझौता ज्ञापन पर हस्ताक्षर किए।",
+     "KSRTC बस नेटवर्क डाक पार्सल और खेप का परिवहन करेगा।",
+     "पूरे केरल में सभी KSRTC बस स्टेशनों पर इंडिया पोस्ट पब्लिक सर्विस सेंटर स्थापित किए जाएंगे।",
+     "इस पहल का उद्देश्य सार्वजनिक सेवा की पहुंच में सुधार करना और KSRTC के गैर-टिकट राजस्व को बढ़ाना है।"
+    ],
+    "static_gk": "केरल राज्य सड़क परिवहन निगम केरल सरकार के परिवहन विभाग के अंतर्गत संचालित होता है।",
+    "mcqs": [
+     {
+      "question": "पार्सल और लॉजिस्टिक्स सेवाओं के लिए किस राज्य के परिवहन निगम ने इंडिया पोस्ट (India Post) के साथ साझेदारी की?",
+      "options": [
+       "कर्नाटक",
+       "केरल",
+       "तमिलनाडु",
+       "महाराष्ट्र"
+      ],
+      "explanation": "इंडिया पोस्ट (India Post) और केरल राज्य सड़क परिवहन निगम (KSRTC) ने डाक, पार्सल, कूरियर और लॉजिस्टिक्स सेवाओं को बेहतर बनाने के लिए हाथ मिलाया।"
+     },
+     {
+      "question": "साझेदारी कार्यक्रम के दौरान इंडिया पोस्ट की ओर से समझौता ज्ञापन किसने प्राप्त किया?",
+      "options": [
+       "मुख्य पोस्टमास्टर जनरल श्री अमिताभ सिंह",
+       "परिवहन मंत्री श्री सी. पी. जॉन",
+       "मुख्यमंत्री श्री वी. डी. सतीसन",
+       "उद्योग मंत्री श्री पी. के. कुंजुइकुट्टी"
+      ],
+      "explanation": "यह समझौता ज्ञापन (MoU) इंडिया पोस्ट के मुख्य पोस्टमास्टर जनरल श्री अमिताभ सिंह को सौंपा गया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केरळ इंडिया पोस्ट आणि KSRTC लॉजिस्टिक सेवांसाठी एकत्र",
+    "one_liner": "राज्यभरात टपाल, पार्सल, कुरिअर आणि लॉजिस्टिक सेवा वाढवण्यासाठी इंडिया पोस्ट आणि केरळ राज्य मार्ग परिवहन महामंडळाने भागीदारी केली.",
+    "summary": "टपाल पार्सल आणि मालवाहतूक करण्यासाठी KSRTC बस नेटवर्कचा वापर करण्यासाठी इंडिया पोस्ट आणि केरळ राज्य मार्ग परिवहन महामंडळ एकत्र आले आहेत. या सहकार्यामुळे केरळातील सर्व KSRTC बस स्थानकांवर इंडिया पोस्ट सार्वजनिक सेवा केंद्र सुरू होतील, जी टपाल, पार्सल आणि आधार-आधारित सेवा देतील. मुख्यमंत्री श्री. व्ही. डी. सतीशेन आणि इंडिया पोस्टचे मुख्य पोस्टमास्टर जनरल श्री. अमिताभ सिंग यांच्या उपस्थितीत या भागीदारीसाठी सामंजस्य करार (MoU) स्वाक्षरीत करण्यात आला.",
+    "points": [
+     "टपाल आणि लॉजिस्टिक सेवा वाढवण्यासाठी इंडिया पोस्ट आणि KSRTC ने 23 DEC 2026 रोजी सामंजस्य करारावर स्वाक्षरी केली.",
+     "KSRTC बस नेटवर्कद्वारे टपाल पार्सल आणि मालाची वाहतूक केली जाईल.",
+     "केरळमधील सर्व KSRTC बस स्थानकांवर इंडिया पोस्ट सार्वजनिक सेवा केंद्र स्थापन केली जातील.",
+     "या उपक्रमाचा उद्देश सार्वजनिक सेवा सुलभता सुधारणे आणि KSRTC चे तिकिटेतर उत्पन्न वाढवणे हा आहे."
+    ],
+    "static_gk": "केरळ राज्य मार्ग परिवहन महामंडळ हे केरळ सरकारच्या परिवहन विभागांतर्गत कार्य करते.",
+    "mcqs": [
+     {
+      "question": "पार्सल आणि लॉजिस्टिक सेवांसाठी कोणत्या राज्याच्या परिवहन महामंडळाने इंडिया पोस्टशी भागीदारी केली?",
+      "options": [
+       "कर्नाटक",
+       "केरळ",
+       "तमिळनाडू",
+       "महाराष्ट्र"
+      ],
+      "explanation": "टपाल, पार्सल, कुरिअर आणि लॉजिस्टिक सेवा वाढवण्यासाठी इंडिया पोस्ट आणि केरळ राज्य मार्ग परिवहन महामंडळ (KSRTC) एकत्र आले."
+     },
+     {
+      "question": "भागीदारी कार्यक्रमादरम्यान इंडिया पोस्टच्या वतीने सोपवण्यात आलेला सामंजस्य करार कोणी स्वीकारला?",
+      "options": [
+       "मुख्य पोस्टमास्टर जनरल श्री. अमिताभ सिंग",
+       "परिवहन मंत्री श्री. सी. पी. जॉन",
+       "मुख्यमंत्री श्री. व्ही. डी. सतीशेन",
+       "उद्योग मंत्री श्री. पी. के. कुन्हालीकुट्टी"
+      ],
+      "explanation": "इंडिया पोस्टचे मुख्य पोस्टमास्टर जनरल श्री. अमिताभ सिंग यांच्याकडे सामंजस्य करार सुपूर्द करण्यात आला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Kerala",
+    "short": "kerala",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Kerala State Road Transport Corporation",
+    "short": "KSRTC",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Kerala: Thiruvananthapuram",
+    "bn": "কেরল-এর রাজধানী: তিরুবনন্তপুরম",
+    "hi": "केरल की राजधानी: तिरुवनन्तपुरम",
+    "mr": "केरळ ची राजधानी: तिरुवनंतपुरम"
+   },
+   {
+    "en": "Headquarters of Karnataka State Road Transport Corporation: Bengaluru",
+    "hi": "कर्नाटक राज्य सड़क परिवहन निगम का मुख्यालय: बेंगलुरु"
+   },
+   {
+    "en": "Karnataka State Road Transport Corporation was established in 1961",
+    "hi": "कर्नाटक राज्य सड़क परिवहन निगम की स्थापना: 1961"
+   }
+  ]
+ },
+ {
   "id": "c4d31d1c7913",
   "date": "2026-12-23",
   "time": "2026-12-23T12:44+05:30",
@@ -3037,6 +5201,40 @@
        "বস্ত্র মন্ত্রক"
       ],
       "explanation": "কোয়ার বিকাশ যোজনা (Coir Vikas Yojana) সূক্ষ্ম, ক্ষুদ্র ও মাঝারি উদ্যোগ মন্ত্রক (Ministry of MSME) দ্বারা পরিচালিত হয় এবং কোয়ার বোর্ড (Coir Board)-এর মাধ্যমে বাস্তবায়িত হয়।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "कोयर विकास योजना (Coir Vikas Yojana) २०२६-३१ पर्यंत सुरू ठेवण्यास मंजुरी",
+    "one_liner": "कोयर विकास योजना ४५९.०३ कोटी रुपयांच्या आर्थिक तरतुदीसह २०२६-३१ पर्यंत सुरू ठेवण्यास मंजुरी देण्यात आली आहे.",
+    "summary": "सूक्ष्म, लघु आणि मध्यम उद्योग मंत्रालयाद्वारे (Ministry of MSME) प्रशासित आणि कोयर बोर्डाद्वारे (Coir Board) राबवली जाणारी कोयर विकास योजना १६ व्या वित्त आयोगाच्या कालावधीत, म्हणजेच २०२६-२७ ते २०३०-३१ पर्यंत सुरू ठेवण्यास मंजुरी मिळाली आहे. यासाठी एकूण ४५९.०३ कोटी रुपयांची आर्थिक तरतूद करण्यात आली आहे. ही केंद्रीय क्षेत्रातील योजना संशोधन, कौशल्य विकास, बाजारपेठ प्रोत्साहन, निर्यात विकास, डिजिटल प्रशासन आणि कामगारांसाठी कल्याणकारी उपाययोजनांद्वारे भारतीय कोयर उद्योगाच्या शाश्वत विकासासाठी काम करते.",
+    "points": [
+     "१६ व्या वित्त आयोगाच्या कालावधीत (२०२६-२७ ते २०३०-३१) सुरू ठेवण्यास मंजुरी.",
+     "एकूण आर्थिक तरतूद ४५९.०३ कोटी रुपये आहे.",
+     "सूक्ष्म, लघु आणि मध्यम उद्योग मंत्रालयाच्या (Ministry of MSME) अंतर्गत कोयर बोर्डाद्वारे राबवली जाते.",
+     "संशोधन, कौशल्य विकास, बाजारपेठ प्रोत्साहन, डिजिटलायझेशन, पायाभूत सुविधा आणि कल्याणकारी उपाययोजना अशा सहा घटकांचा समावेश आहे."
+    ],
+    "static_gk": "कोयर बोर्डाचे मुख्यालय कोची (केरळ) येथे आहे.",
+    "mcqs": [
+     {
+      "question": "१६ व्या वित्त आयोगाच्या कालावधीसाठी कोयर विकास योजनेला किती आर्थिक तरतूद मंजूर करण्यात आली आहे?",
+      "options": [
+       "३५०.०० कोटी रुपये",
+       "४५९.०३ कोटी रुपये",
+       "५०००.०० कोटी रुपये",
+       "६६१४.४० कोटी रुपये"
+      ],
+      "explanation": "कोयर विकास योजनेला २०२६-३१ या कालावधीसाठी ४५९.०३ कोटी रुपयांच्या आर्थिक तरतुदीसह मंजुरी देण्यात आली आहे."
+     },
+     {
+      "question": "कोयर विकास योजना कोणत्या मंत्रालयाद्वारे प्रशासित केली जाते?",
+      "options": [
+       "वाणिज्य आणि उद्योग मंत्रालय",
+       "ग्रामीण विकास मंत्रालय",
+       "सूक्ष्म, लघु आणि मध्यम उद्योग मंत्रालय",
+       "वस्त्रोद्योग मंत्रालय"
+      ],
+      "explanation": "कोयर विकास योजना सूक्ष्म, लघु आणि मध्यम उद्योग मंत्रालयाद्वारे (Ministry of MSME) प्रशासित केली जाते आणि कोयर बोर्डाद्वारे राबवली जाते."
      }
     ]
    }
