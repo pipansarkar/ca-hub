@@ -5364,5 +5364,25 @@
 "country:False:netherlands": {
 "at": "2026-12-22",
 "facts": []
+},
+"organisation:True:pandit deendayal upadhyaya national academy of social security": {
+"at": "2026-12-23",
+"facts": []
+},
+"country:False:uganda": {
+"at": "2026-12-23",
+"facts": [
+{
+"en": "Capital of Uganda: Kampala",
+"bn": "উগান্ডা-এর রাজধানী: কাম্পালা",
+"hi": "युगाण्डा की राजधानी: कम्पाला",
+"mr": "युगांडा ची राजधानी: कंपाला"
+},
+{
+"en": "Currency of Uganda: Ugandan shilling",
+"hi": "युगाण्डा की मुद्रा: युगांडाई शिलिंग",
+"mr": "युगांडा चे चलन: युगांडन शिलिंग"
+}
+]
 }
 }

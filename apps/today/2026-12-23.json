@@ -2,6 +2,307 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "c4d31d1c7913",
+   "date": "2026-12-23",
+   "time": "2026-12-23T12:44+05:30",
+   "category": "polity",
+   "region": "uttar_pradesh",
+   "state": "Uttar Pradesh",
+   "tags": [
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353598",
+   "text": {
+    "title": "Shram Samvad programme held in Ghaziabad on Labour Codes",
+    "one_liner": "The Ministry of Labour & Employment organized a 'Shram Samvad' in Ghaziabad to raise awareness about the four Labour Codes and social security schemes.",
+    "summary": "The Ministry of Labour & Employment, in collaboration with the Uttar Pradesh government and Indian Industries Association, hosted a 'Shram Samvad' in Ghaziabad on 22 December 2026. The event aimed to educate employers and industry stakeholders on the four Labour Codes, which became effective on 21 November 2025, and Central Rules notified on 8 May 2026. Technical sessions covered compliance requirements, employer obligations, and social security initiatives like PMVBRY and PM-SYM, facilitating better understanding of the new labour law framework.",
+    "key_points": [
+     "Event held on 22 December 2026 in Ghaziabad, Uttar Pradesh.",
+     "Focus on four Labour Codes effective since 21 November 2025.",
+     "Approximately 120 participants attended from diverse industry sectors.",
+     "Sessions covered PMVBRY and PM-SYM social security schemes."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "When did the four Labour Codes come into force?",
+     "options": [
+      "21 November 2025",
+      "8 May 2026",
+      "22 December 2026",
+      "23 September 2021"
+     ],
+     "answer": 0,
+     "explanation": "The Labour Codes came into force with effect from 21 November 2025."
+    },
+    {
+     "question": "Which schemes were discussed during the third and fourth sessions of the Shram Samvad?",
+     "options": [
+      "PM-SYM and PLI-Auto",
+      "PMVBRY and PM-SYM",
+      "SAUBHAGYA and DDUGJY",
+      "PMVBRY and RDSS"
+     ],
+     "answer": 1,
+     "explanation": "The third session focused on PMVBRY and the fourth session covered the PM-SYM Yojana."
+    }
+   ],
+   "mcq": {
+    "question": "When did the four Labour Codes come into force?",
+    "options": [
+     "21 November 2025",
+     "8 May 2026",
+     "22 December 2026",
+     "23 September 2021"
+    ],
+    "answer": 0,
+    "explanation": "The Labour Codes came into force with effect from 21 November 2025."
+   },
+   "gk": [
+    "Capital of Uttar Pradesh: Lucknow"
+   ],
+   "importance": 5,
+   "en": {
+    "title": "Shram Samvad programme held in Ghaziabad on Labour Codes",
+    "one_liner": "The Ministry of Labour & Employment organized a 'Shram Samvad' in Ghaziabad to raise awareness about the four Labour Codes and social security schemes.",
+    "summary": "The Ministry of Labour & Employment, in collaboration with the Uttar Pradesh government and Indian Industries Association, hosted a 'Shram Samvad' in Ghaziabad on 22 December 2026. The event aimed to educate employers and industry stakeholders on the four Labour Codes, which became effective on 21 November 2025, and Central Rules notified on 8 May 2026. Technical sessions covered compliance requirements, employer obligations, and social security initiatives like PMVBRY and PM-SYM, facilitating better understanding of the new labour law framework.",
+    "key_points": [
+     "Event held on 22 December 2026 in Ghaziabad, Uttar Pradesh.",
+     "Focus on four Labour Codes effective since 21 November 2025.",
+     "Approximately 120 participants attended from diverse industry sectors.",
+     "Sessions covered PMVBRY and PM-SYM social security schemes."
+    ]
+   }
+  },
+  {
+   "id": "a1f48b540df9",
+   "date": "2026-12-23",
+   "time": "2026-12-23T12:44+05:30",
+   "category": "banking",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "Bank",
+    "UPSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353596",
+   "text": {
+    "title": "EPFO hosts knowledge exchange for Uganda's NSSF delegation",
+    "one_liner": "EPFO's training academy, PDUNASS, conducted a benchmarking programme for a delegation from Uganda's National Social Security Fund to share social security best practices.",
+    "summary": "The Pandit Deendayal Upadhyaya National Academy of Social Security (PDUNASS) organized a five-day knowledge exchange programme for a delegation from Uganda's National Social Security Fund (NSSF) in New Delhi. The programme focused on EPFO's legislative framework, digital transformation, contribution collection, and grievance redressal. It aimed to strengthen institutional cooperation between India and Uganda by sharing operational experiences and technological innovations in social security administration, including the use of data analytics and AI-enabled systems for compliance.",
+    "key_points": [
+     "Programme held from 14 to 18 December 2026 at EPFO Headquarters.",
+     "Delegation represented the National Social Security Fund (NSSF) of Uganda.",
+     "Sessions covered the Code on Social Security 2020 and digital initiatives.",
+     "PDUNASS is the apex training institute of the EPFO."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which institution organized the benchmarking programme for the NSSF Uganda delegation?",
+     "options": [
+      "Ministry of Finance",
+      "PDUNASS",
+      "NITI Aayog",
+      "Reserve Bank of India"
+     ],
+     "answer": 1,
+     "explanation": "PDUNASS, the training institute of EPFO, organized the programme."
+    },
+    {
+     "question": "What was the primary objective of the knowledge exchange programme?",
+     "options": [
+      "To sign a trade agreement",
+      "To discuss border security",
+      "To exchange social security administration practices",
+      "To provide financial aid to Uganda"
+     ],
+     "answer": 2,
+     "explanation": "The programme aimed to facilitate institutional exchange and provide insights into EPFO's social security administration and digital systems."
+    }
+   ],
+   "mcq": {
+    "question": "Which institution organized the benchmarking programme for the NSSF Uganda delegation?",
+    "options": [
+     "Ministry of Finance",
+     "PDUNASS",
+     "NITI Aayog",
+     "Reserve Bank of India"
+    ],
+    "answer": 1,
+    "explanation": "PDUNASS, the training institute of EPFO, organized the programme."
+   },
+   "gk": [
+    "Capital of Uganda: Kampala",
+    "Currency of Uganda: Ugandan shilling"
+   ],
+   "importance": 4,
+   "en": {
+    "title": "EPFO hosts knowledge exchange for Uganda's NSSF delegation",
+    "one_liner": "EPFO's training academy, PDUNASS, conducted a benchmarking programme for a delegation from Uganda's National Social Security Fund to share social security best practices.",
+    "summary": "The Pandit Deendayal Upadhyaya National Academy of Social Security (PDUNASS) organized a five-day knowledge exchange programme for a delegation from Uganda's National Social Security Fund (NSSF) in New Delhi. The programme focused on EPFO's legislative framework, digital transformation, contribution collection, and grievance redressal. It aimed to strengthen institutional cooperation between India and Uganda by sharing operational experiences and technological innovations in social security administration, including the use of data analytics and AI-enabled systems for compliance.",
+    "key_points": [
+     "Programme held from 14 to 18 December 2026 at EPFO Headquarters.",
+     "Delegation represented the National Social Security Fund (NSSF) of Uganda.",
+     "Sessions covered the Code on Social Security 2020 and digital initiatives.",
+     "PDUNASS is the apex training institute of the EPFO."
+    ]
+   }
+  },
+  {
+   "id": "7944be9ca3cc",
+   "date": "2026-12-23",
+   "time": "2026-12-23T12:44+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Bank"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353605",
+   "text": {
+    "title": "Overview of Scheme to Promote Manufacturing of Electric Passenger Cars",
+    "one_liner": "The Ministry of Heavy Industries notified the SPMEPCI scheme to attract global investment in electric passenger car manufacturing in India.",
+    "summary": "The Ministry of Heavy Industries notified the Scheme to Promote Manufacturing of Electric Passenger Cars in India (SPMEPCI) on 15 March 2024. It requires a minimum investment of ₹4,150 crore within three years and mandates domestic value addition of 25% by the third year and 50% by the fifth year. While the scheme offers import duty concessions, no applications were received during the window. Separately, the PLI-Auto scheme has seen significant investment and employment generation.",
+    "key_points": [
+     "SPMEPCI requires a minimum investment of ₹4,150 crore.",
+     "Scheme mandates 50% Domestic Value Addition (DVA) by the fifth year.",
+     "PLI-Auto scheme has achieved a cumulative investment of ₹52,806 crore.",
+     "No applications were received for the SPMEPCI scheme."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the minimum investment required under the SPMEPCI scheme?",
+     "options": [
+      "₹25,938 crore",
+      "₹52,806 crore",
+      "₹4,150 crore",
+      "₹10,000 crore"
+     ],
+     "answer": 2,
+     "explanation": "The SPMEPCI scheme requires a minimum investment of ₹4,150 crore."
+    },
+    {
+     "question": "What is the required Domestic Value Addition (DVA) by the fifth year under SPMEPCI?",
+     "options": [
+      "25%",
+      "50%",
+      "15%",
+      "18%"
+     ],
+     "answer": 1,
+     "explanation": "The scheme mandates a minimum DVA of 50% by the fifth year."
+    }
+   ],
+   "mcq": {
+    "question": "What is the minimum investment required under the SPMEPCI scheme?",
+    "options": [
+     "₹25,938 crore",
+     "₹52,806 crore",
+     "₹4,150 crore",
+     "₹10,000 crore"
+    ],
+    "answer": 2,
+    "explanation": "The SPMEPCI scheme requires a minimum investment of ₹4,150 crore."
+   },
+   "gk": [],
+   "importance": 6,
+   "en": {
+    "title": "Overview of Scheme to Promote Manufacturing of Electric Passenger Cars",
+    "one_liner": "The Ministry of Heavy Industries notified the SPMEPCI scheme to attract global investment in electric passenger car manufacturing in India.",
+    "summary": "The Ministry of Heavy Industries notified the Scheme to Promote Manufacturing of Electric Passenger Cars in India (SPMEPCI) on 15 March 2024. It requires a minimum investment of ₹4,150 crore within three years and mandates domestic value addition of 25% by the third year and 50% by the fifth year. While the scheme offers import duty concessions, no applications were received during the window. Separately, the PLI-Auto scheme has seen significant investment and employment generation.",
+    "key_points": [
+     "SPMEPCI requires a minimum investment of ₹4,150 crore.",
+     "Scheme mandates 50% Domestic Value Addition (DVA) by the fifth year.",
+     "PLI-Auto scheme has achieved a cumulative investment of ₹52,806 crore.",
+     "No applications were received for the SPMEPCI scheme."
+    ]
+   }
+  },
+  {
+   "id": "4f242269d6bb",
+   "date": "2026-12-23",
+   "time": "2026-12-23T12:44+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353602",
+   "text": {
+    "title": "Urja Se Utkarsh Tak Utsav celebrates household electrification achievements",
+    "one_liner": "Union Minister Shri Manohar Lal hosted beneficiaries of electrification schemes at the 'Urja Se Utkarsh Tak' Utsav, marking significant poverty reduction in India.",
+    "summary": "The Ministry of Power hosted the 'Urja Se Utkarsh Tak' Utsav in New Delhi to celebrate the impact of household electrification schemes. The event highlighted India's poverty reduction, with 49.6 crore people moving out of poverty between 2011 and 2023. Beneficiaries from 13 states shared how electricity improved their livelihoods and education. The event recognized the success of schemes like SAUBHAGYA, DDUGJY, and the recent DA-JGUA, which have significantly increased rural electricity access and supply hours.",
+    "key_points": [
+     "49.6 crore people moved out of poverty between 2011 and 2023.",
+     "168 beneficiaries from 13 states attended the Utsav.",
+     "SAUBHAGYA scheme provided 2.86 crore household connections.",
+     "Rural electricity supply increased from 12.5 hours in 2013-14 to 22.6 hours in 2025-26."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "According to the World Bank, how many people moved out of poverty in India between 2011 and 2023?",
+     "options": [
+      "18,374",
+      "2.86 crore",
+      "49.6 crore",
+      "98,000"
+     ],
+     "answer": 2,
+     "explanation": "The World Bank report records that about 49.6 crore people moved out of poverty between 2011 and 2023."
+    },
+    {
+     "question": "Which scheme was mentioned for providing 2.86 crore household connections?",
+     "options": [
+      "SAUBHAGYA",
+      "DDUGJY",
+      "RDSS",
+      "PM-JANMAN"
+     ],
+     "answer": 0,
+     "explanation": "Under the SAUBHAGYA scheme, 2.86 crore households received electricity connections."
+    }
+   ],
+   "mcq": {
+    "question": "According to the World Bank, how many people moved out of poverty in India between 2011 and 2023?",
+    "options": [
+     "18,374",
+     "2.86 crore",
+     "49.6 crore",
+     "98,000"
+    ],
+    "answer": 2,
+    "explanation": "The World Bank report records that about 49.6 crore people moved out of poverty between 2011 and 2023."
+   },
+   "gk": [
+    "World Bank was established in 1945"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Urja Se Utkarsh Tak Utsav celebrates household electrification achievements",
+    "one_liner": "Union Minister Shri Manohar Lal hosted beneficiaries of electrification schemes at the 'Urja Se Utkarsh Tak' Utsav, marking significant poverty reduction in India.",
+    "summary": "The Ministry of Power hosted the 'Urja Se Utkarsh Tak' Utsav in New Delhi to celebrate the impact of household electrification schemes. The event highlighted India's poverty reduction, with 49.6 crore people moving out of poverty between 2011 and 2023. Beneficiaries from 13 states shared how electricity improved their livelihoods and education. The event recognized the success of schemes like SAUBHAGYA, DDUGJY, and the recent DA-JGUA, which have significantly increased rural electricity access and supply hours.",
+    "key_points": [
+     "49.6 crore people moved out of poverty between 2011 and 2023.",
+     "168 beneficiaries from 13 states attended the Utsav.",
+     "SAUBHAGYA scheme provided 2.86 crore household connections.",
+     "Rural electricity supply increased from 12.5 hours in 2013-14 to 22.6 hours in 2025-26."
+    ]
+   }
+  },
+  {
    "id": "8cd66de3c48f",
    "date": "2026-12-23",
    "time": "2026-12-23T02:22+05:30",
