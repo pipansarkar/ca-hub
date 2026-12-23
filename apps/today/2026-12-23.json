@@ -2,6 +2,923 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "d0f3de12d277",
+   "date": "2026-12-23",
+   "time": "2026-12-23T19:56+05:30",
+   "category": "science",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353829",
+   "text": {
+    "title": "India's First Human Space Mission Gaganyaan Scheduled for 2028",
+    "one_liner": "Union Minister Dr. Jitendra Singh announced in Lok Sabha that India's first human space mission, Gaganyaan, is scheduled for 2028.",
+    "summary": "India's first human space mission, Gaganyaan, is scheduled for 2028, preceded by an uncrewed experimental mission G1 targeted for the first quarter of 2027 and two subsequent uncrewed missions G2 and G3. Over 8,000 qualification tests have been completed, and all stages of the Human Rated Launch Vehicle Mark-3 are ready. Additionally, development for the first Bharatiya Antariksh Station module BAS-01 is actively progressing.",
+    "key_points": [
+     "First crewed human space mission Gaganyaan is scheduled for 2028.",
+     "First uncrewed experimental mission G1 is targeted for Q1 of 2027.",
+     "Over 8,000 qualification tests have been completed under the Gaganyaan Programme.",
+     "All stages of the Human Rated Launch Vehicle Mark-3 (HLVM3) are ready."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "When is India's first human space mission 'Gaganyaan' scheduled to take place?",
+     "options": [
+      "2026",
+      "2027",
+      "2028",
+      "2030"
+     ],
+     "answer": 2,
+     "explanation": "Union Minister Dr. Jitendra Singh informed the Lok Sabha that the Gaganyaan mission is scheduled for 2028."
+    },
+    {
+     "question": "What is the target period for the first uncrewed experimental mission G1?",
+     "options": [
+      "First quarter of 2027",
+      "Fourth quarter of 2026",
+      "Second quarter of 2028",
+      "First quarter of 2029"
+     ],
+     "answer": 0,
+     "explanation": "The first uncrewed experimental mission G1 is targeted for the first quarter of 2027."
+    }
+   ],
+   "mcq": {
+    "question": "When is India's first human space mission 'Gaganyaan' scheduled to take place?",
+    "options": [
+     "2026",
+     "2027",
+     "2028",
+     "2030"
+    ],
+    "answer": 2,
+    "explanation": "Union Minister Dr. Jitendra Singh informed the Lok Sabha that the Gaganyaan mission is scheduled for 2028."
+   },
+   "gk": [],
+   "importance": 9,
+   "en": {
+    "title": "India's First Human Space Mission Gaganyaan Scheduled for 2028",
+    "one_liner": "Union Minister Dr. Jitendra Singh announced in Lok Sabha that India's first human space mission, Gaganyaan, is scheduled for 2028.",
+    "summary": "India's first human space mission, Gaganyaan, is scheduled for 2028, preceded by an uncrewed experimental mission G1 targeted for the first quarter of 2027 and two subsequent uncrewed missions G2 and G3. Over 8,000 qualification tests have been completed, and all stages of the Human Rated Launch Vehicle Mark-3 are ready. Additionally, development for the first Bharatiya Antariksh Station module BAS-01 is actively progressing.",
+    "key_points": [
+     "First crewed human space mission Gaganyaan is scheduled for 2028.",
+     "First uncrewed experimental mission G1 is targeted for Q1 of 2027.",
+     "Over 8,000 qualification tests have been completed under the Gaganyaan Programme.",
+     "All stages of the Human Rated Launch Vehicle Mark-3 (HLVM3) are ready."
+    ]
+   }
+  },
+  {
+   "id": "22ee3ef15da8",
+   "date": "2026-12-23",
+   "time": "2026-12-23T19:56+05:30",
+   "category": "economy",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353840",
+   "text": {
+    "title": "India Targets 100 GW Nuclear Power Capacity by 2047",
+    "one_liner": "India aims to reach 100 GW of nuclear power capacity by 2047 under the Nuclear Energy Mission.",
+    "summary": "India is targeting an ambitious nuclear power capacity of 100 GW by 2047 under the Nuclear Energy Mission. The current installed capacity of 8.78 GW is expected to increase to 22 GW by 2031-32. NPCIL will contribute 54 GW by 2047, while the remaining 46 GW will be achieved through public sector enterprises, state governments, the private sector, and joint ventures.",
+    "key_points": [
+     "Target of 100 GW nuclear power capacity set for 2047.",
+     "Present nuclear capacity of 8.78 GW to increase to 22 GW by 2031-32.",
+     "NPCIL to contribute 54 GW by 2047.",
+     "Unit 7 of RAPP-7&8 in Rawatbhata commenced commercial operation on April 15, 2026."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is India's target nuclear power capacity by the year 2047?",
+     "options": [
+      "50 GW",
+      "75 GW",
+      "100 GW",
+      "120 GW"
+     ],
+     "answer": 2,
+     "explanation": "India is targeting an ambitious nuclear power capacity of 100 GW by 2047 under the Nuclear Energy Mission."
+    },
+    {
+     "question": "What is the expected nuclear power capacity by 2031-32?",
+     "options": [
+      "15 GW",
+      "22 GW",
+      "35 GW",
+      "54 GW"
+     ],
+     "answer": 1,
+     "explanation": "The present nuclear capacity of 8.78 GW is expected to increase to 22 GW by 2031-32."
+    }
+   ],
+   "mcq": {
+    "question": "What is India's target nuclear power capacity by the year 2047?",
+    "options": [
+     "50 GW",
+     "75 GW",
+     "100 GW",
+     "120 GW"
+    ],
+    "answer": 2,
+    "explanation": "India is targeting an ambitious nuclear power capacity of 100 GW by 2047 under the Nuclear Energy Mission."
+   },
+   "gk": [
+    "Headquarters of Atomic Energy Regulatory Board: Mumbai",
+    "Atomic Energy Regulatory Board was established in 1983"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "India Targets 100 GW Nuclear Power Capacity by 2047",
+    "one_liner": "India aims to reach 100 GW of nuclear power capacity by 2047 under the Nuclear Energy Mission.",
+    "summary": "India is targeting an ambitious nuclear power capacity of 100 GW by 2047 under the Nuclear Energy Mission. The current installed capacity of 8.78 GW is expected to increase to 22 GW by 2031-32. NPCIL will contribute 54 GW by 2047, while the remaining 46 GW will be achieved through public sector enterprises, state governments, the private sector, and joint ventures.",
+    "key_points": [
+     "Target of 100 GW nuclear power capacity set for 2047.",
+     "Present nuclear capacity of 8.78 GW to increase to 22 GW by 2031-32.",
+     "NPCIL to contribute 54 GW by 2047.",
+     "Unit 7 of RAPP-7&8 in Rawatbhata commenced commercial operation on April 15, 2026."
+    ]
+   }
+  },
+  {
+   "id": "5fc9b2ee34e9",
+   "date": "2026-12-23",
+   "time": "2026-12-23T19:56+05:30",
+   "category": "culture",
+   "region": "uttar_pradesh",
+   "state": "Uttar Pradesh",
+   "tags": [
+    "State PSC",
+    "SSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353873",
+   "text": {
+    "title": "Uttar Pradesh: Amit Shah Inaugurates Hutatma Smarak in Ayodhya",
+    "one_liner": "Union Home Minister Amit Shah inaugurated the 'Hutatma Smarak' in Ayodhya in memory of Karsevaks.",
+    "summary": "Union Home Minister and Minister of Cooperation, Shri Amit Shah, offered prayers at the Shri Ram Janmabhoomi Temple in Ayodhya and inaugurated the 'Hutatma Smarak'. Built in memory of Karsevaks who dedicated their lives to the Shri Ram Janmabhoomi movement, the memorial serves as a pillar of valour to inspire future generations.",
+    "key_points": [
+     "Inaugurated 'Hutatma Smarak' in Ayodhya.",
+     "Memorial built in memory of Karsevaks who dedicated their lives to the Shri Ram Janmabhoomi movement.",
+     "Inaugurated by Union Home Minister and Minister of Cooperation Shri Amit Shah."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Who inaugurated the 'Hutatma Smarak' in Ayodhya?",
+     "options": [
+      "Narendra Modi",
+      "Amit Shah",
+      "Yogi Adityanath",
+      "Arjun Ram Meghwal"
+     ],
+     "answer": 1,
+     "explanation": "Union Home Minister Shri Amit Shah inaugurated the 'Hutatma Smarak' in Ayodhya."
+    },
+    {
+     "question": "The 'Hutatma Smarak' in Ayodhya is built in memory of whom?",
+     "options": [
+      "Freedom fighters of 1857",
+      "Karsevaks of the Shri Ram Janmabhoomi movement",
+      "Soldiers of the Kargil War",
+      "Pioneers of the Green Revolution"
+     ],
+     "answer": 1,
+     "explanation": "The Hutatma Smarak was built in memory of Karsevaks who dedicated their lives to the Shri Ram Janmabhoomi movement."
+    }
+   ],
+   "mcq": {
+    "question": "Who inaugurated the 'Hutatma Smarak' in Ayodhya?",
+    "options": [
+     "Narendra Modi",
+     "Amit Shah",
+     "Yogi Adityanath",
+     "Arjun Ram Meghwal"
+    ],
+    "answer": 1,
+    "explanation": "Union Home Minister Shri Amit Shah inaugurated the 'Hutatma Smarak' in Ayodhya."
+   },
+   "gk": [
+    "Capital of Uttar Pradesh: Lucknow"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Uttar Pradesh: Amit Shah Inaugurates Hutatma Smarak in Ayodhya",
+    "one_liner": "Union Home Minister Amit Shah inaugurated the 'Hutatma Smarak' in Ayodhya in memory of Karsevaks.",
+    "summary": "Union Home Minister and Minister of Cooperation, Shri Amit Shah, offered prayers at the Shri Ram Janmabhoomi Temple in Ayodhya and inaugurated the 'Hutatma Smarak'. Built in memory of Karsevaks who dedicated their lives to the Shri Ram Janmabhoomi movement, the memorial serves as a pillar of valour to inspire future generations.",
+    "key_points": [
+     "Inaugurated 'Hutatma Smarak' in Ayodhya.",
+     "Memorial built in memory of Karsevaks who dedicated their lives to the Shri Ram Janmabhoomi movement.",
+     "Inaugurated by Union Home Minister and Minister of Cooperation Shri Amit Shah."
+    ]
+   }
+  },
+  {
+   "id": "d546642785f8",
+   "date": "2026-12-23",
+   "time": "2026-12-23T19:56+05:30",
+   "category": "polity",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353824",
+   "text": {
+    "title": "21 State and UT Legislatures Transformed into Digital Houses",
+    "one_liner": "Minister Arjun Ram Meghwal informed Lok Sabha that 21 State/UT legislatures have become digital houses via the NeVA project.",
+    "summary": "The National e-Vidhan Application (NeVA) Project, implemented by the Government of India, has transformed 21 out of 37 State and UT Legislatures into Digital Houses. Additionally, the Consultative Committee Management System (CCMS) has been developed by the Ministry of Parliamentary Affairs to manage consultative committee meetings and share related electronic documents.",
+    "key_points": [
+     "21 State/UT legislatures transformed into 'Digital Houses'.",
+     "Project implemented under the National e-Vidhan Application (NeVA).",
+     "Total country legislatures stand at 37 State/UT Legislatures.",
+     "Information shared by Minister of State for Parliamentary Affairs Shri Arjun Ram Meghwal in Lok Sabha."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many State/UT Legislatures have been transformed into Digital Houses under the NeVA project?",
+     "options": [
+      "15",
+      "21",
+      "28",
+      "37"
+     ],
+     "answer": 1,
+     "explanation": "The National e-Vidhan Application (NeVA) Project transformed 21 Houses into Digital Houses out of 37."
+    },
+    {
+     "question": "Which ministry developed the Consultative Committee Management System (CCMS)?",
+     "options": [
+      "Ministry of Home Affairs",
+      "Ministry of Law and Justice",
+      "Ministry of Parliamentary Affairs",
+      "Ministry of Electronics and Information Technology"
+     ],
+     "answer": 2,
+     "explanation": "The Consultative Committee Management System (CCMS) has been developed by the Ministry of Parliamentary Affairs."
+    }
+   ],
+   "mcq": {
+    "question": "How many State/UT Legislatures have been transformed into Digital Houses under the NeVA project?",
+    "options": [
+     "15",
+     "21",
+     "28",
+     "37"
+    ],
+    "answer": 1,
+    "explanation": "The National e-Vidhan Application (NeVA) Project transformed 21 Houses into Digital Houses out of 37."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "21 State and UT Legislatures Transformed into Digital Houses",
+    "one_liner": "Minister Arjun Ram Meghwal informed Lok Sabha that 21 State/UT legislatures have become digital houses via the NeVA project.",
+    "summary": "The National e-Vidhan Application (NeVA) Project, implemented by the Government of India, has transformed 21 out of 37 State and UT Legislatures into Digital Houses. Additionally, the Consultative Committee Management System (CCMS) has been developed by the Ministry of Parliamentary Affairs to manage consultative committee meetings and share related electronic documents.",
+    "key_points": [
+     "21 State/UT legislatures transformed into 'Digital Houses'.",
+     "Project implemented under the National e-Vidhan Application (NeVA).",
+     "Total country legislatures stand at 37 State/UT Legislatures.",
+     "Information shared by Minister of State for Parliamentary Affairs Shri Arjun Ram Meghwal in Lok Sabha."
+    ]
+   }
+  },
+  {
+   "id": "4f0e0ba8c2b9",
+   "date": "2026-12-23",
+   "time": "2026-12-23T19:56+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353837",
+   "text": {
+    "title": "No Manual Scavengers Found in Fresh Nationwide Survey 2024–25",
+    "one_liner": "A fresh nationwide survey conducted during 2024–25 found no manual scavengers across all districts under the 2013 Act.",
+    "summary": "The Ministry of Social Justice and Empowerment reported that a fresh nationwide survey during 2024–25 found no manual scavengers across the country's districts under the Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013. Union Minister Dr. Virendra Kumar stated in the Rajya Sabha that 58,098 manual scavengers identified in earlier 2013 and 2018 surveys received a one-time cash assistance of ₹40,000 each. Skill training was given to 27,926 individuals with a monthly stipend of ₹3,000, and capital subsidies were extended to 2,960 persons. During 2023–2025, 180 deaths occurred during hazardous cleaning, with ₹3,398.50 lakh compensation paid across 156 cases.",
+    "key_points": [
+     "Survey year: 2024–25 found no manual scavengers nationwide.",
+     "Cash assistance: 58,098 identified manual scavengers received ₹40,000 each.",
+     "Skill development: 27,926 manual scavengers and dependents trained with ₹3,000 monthly stipend.",
+     "Compensation: ₹3,398.50 lakh paid in 156 cases of deaths during hazardous cleaning from 2023 to 2025."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How much one-time cash assistance was provided to each identified manual scavenger?",
+     "options": [
+      "₹20,000",
+      "₹30,000",
+      "₹40,000",
+      "₹50,000"
+     ],
+     "answer": 2,
+     "explanation": "All 58,098 identified manual scavengers were provided a one-time cash assistance of ₹40,000 each."
+    },
+    {
+     "question": "What was the monthly stipend provided during the skill development training for manual scavengers and their dependents?",
+     "options": [
+      "₹1,000",
+      "₹2,000",
+      "₹3,000",
+      "₹5,000"
+     ],
+     "answer": 2,
+     "explanation": "A monthly stipend of ₹3,000 was provided during the training period."
+    }
+   ],
+   "mcq": {
+    "question": "How much one-time cash assistance was provided to each identified manual scavenger?",
+    "options": [
+     "₹20,000",
+     "₹30,000",
+     "₹40,000",
+     "₹50,000"
+    ],
+    "answer": 2,
+    "explanation": "All 58,098 identified manual scavengers were provided a one-time cash assistance of ₹40,000 each."
+   },
+   "gk": [],
+   "importance": 9,
+   "en": {
+    "title": "No Manual Scavengers Found in Fresh Nationwide Survey 2024–25",
+    "one_liner": "A fresh nationwide survey conducted during 2024–25 found no manual scavengers across all districts under the 2013 Act.",
+    "summary": "The Ministry of Social Justice and Empowerment reported that a fresh nationwide survey during 2024–25 found no manual scavengers across the country's districts under the Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013. Union Minister Dr. Virendra Kumar stated in the Rajya Sabha that 58,098 manual scavengers identified in earlier 2013 and 2018 surveys received a one-time cash assistance of ₹40,000 each. Skill training was given to 27,926 individuals with a monthly stipend of ₹3,000, and capital subsidies were extended to 2,960 persons. During 2023–2025, 180 deaths occurred during hazardous cleaning, with ₹3,398.50 lakh compensation paid across 156 cases.",
+    "key_points": [
+     "Survey year: 2024–25 found no manual scavengers nationwide.",
+     "Cash assistance: 58,098 identified manual scavengers received ₹40,000 each.",
+     "Skill development: 27,926 manual scavengers and dependents trained with ₹3,000 monthly stipend.",
+     "Compensation: ₹3,398.50 lakh paid in 156 cases of deaths during hazardous cleaning from 2023 to 2025."
+    ]
+   }
+  },
+  {
+   "id": "7a1bc74865f3",
+   "date": "2026-12-23",
+   "time": "2026-12-23T19:56+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "Railways",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353984",
+   "text": {
+    "title": "PM Surya Ghar Yojana Crosses 75 Lakh Beneficiary Households",
+    "one_liner": "PM Surya Ghar: Muft Bijli Yojana achieved the milestone of 75 lakh beneficiary households with around 22 GW rooftop solar capacity.",
+    "summary": "PM Surya Ghar: Muft Bijli Yojana crossed 75 lakh beneficiary households, enabling the commissioning of approximately 22 GW of rooftop solar capacity as of 22nd December 2026. Launched with an outlay of ₹75,021 crore, the scheme has accelerated rapidly, with over 41 lakh households benefiting in the first nine months of FY 2026–27 alone. Nearly 34 lakh households reported zero electricity bills, and roughly 23 lakh households earned ₹695 crore through surplus electricity export in FY 2025–26. The programme has engaged 40,806 registered vendors and trained over 2.7 lakh skilled personnel.",
+    "key_points": [
+     "Milestone: Reached 75.13 lakh beneficiary households by 22nd December 2026.",
+     "Capacity: Around 22 GW of rooftop solar capacity commissioned.",
+     "Financial outlay: Launched with an outlay of ₹75,021 crore.",
+     "Skilled workforce: Over 2.7 lakh persons trained and 40,806 registered vendors onboarded."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the total financial outlay for the PM Surya Ghar: Muft Bijli Yojana?",
+     "options": [
+      "₹50,000 crore",
+      "₹75,021 crore",
+      "₹1,00,000 crore",
+      "₹60,500 crore"
+     ],
+     "answer": 1,
+     "explanation": "The flagship scheme was launched with an outlay of ₹75,021 crore."
+    },
+    {
+     "question": "How many beneficiary households did the PM Surya Ghar scheme cross as of December 2026?",
+     "options": [
+      "50 lakh",
+      "60 lakh",
+      "75 lakh",
+      "1 crore"
+     ],
+     "answer": 2,
+     "explanation": "The scheme crossed 75 lakh beneficiary households as of 22nd December 2026."
+    }
+   ],
+   "mcq": {
+    "question": "What is the total financial outlay for the PM Surya Ghar: Muft Bijli Yojana?",
+    "options": [
+     "₹50,000 crore",
+     "₹75,021 crore",
+     "₹1,00,000 crore",
+     "₹60,500 crore"
+    ],
+    "answer": 1,
+    "explanation": "The flagship scheme was launched with an outlay of ₹75,021 crore."
+   },
+   "gk": [],
+   "importance": 10,
+   "en": {
+    "title": "PM Surya Ghar Yojana Crosses 75 Lakh Beneficiary Households",
+    "one_liner": "PM Surya Ghar: Muft Bijli Yojana achieved the milestone of 75 lakh beneficiary households with around 22 GW rooftop solar capacity.",
+    "summary": "PM Surya Ghar: Muft Bijli Yojana crossed 75 lakh beneficiary households, enabling the commissioning of approximately 22 GW of rooftop solar capacity as of 22nd December 2026. Launched with an outlay of ₹75,021 crore, the scheme has accelerated rapidly, with over 41 lakh households benefiting in the first nine months of FY 2026–27 alone. Nearly 34 lakh households reported zero electricity bills, and roughly 23 lakh households earned ₹695 crore through surplus electricity export in FY 2025–26. The programme has engaged 40,806 registered vendors and trained over 2.7 lakh skilled personnel.",
+    "key_points": [
+     "Milestone: Reached 75.13 lakh beneficiary households by 22nd December 2026.",
+     "Capacity: Around 22 GW of rooftop solar capacity commissioned.",
+     "Financial outlay: Launched with an outlay of ₹75,021 crore.",
+     "Skilled workforce: Over 2.7 lakh persons trained and 40,806 registered vendors onboarded."
+    ]
+   }
+  },
+  {
+   "id": "01d14f7ba38f",
+   "date": "2026-12-23",
+   "time": "2026-12-23T19:56+05:30",
+   "category": "defence",
+   "region": "west_bengal",
+   "state": "West Bengal",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Railways",
+    "State PSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Kolkata",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353955",
+   "text": {
+    "title": "GRSE to Build 22 Interceptor Boats for Indian Coast Guard",
+    "one_liner": "Garden Reach Shipbuilders & Engineers emerged as L1 bidder to construct 22 Interceptor Boats for the Indian Coast Guard.",
+    "summary": "Garden Reach Shipbuilders & Engineers Ltd. (GRSE), a Navratna Public Sector Undertaking under the Ministry of Defence, has emerged as the L1 bidder to construct and deliver 22 Interceptor Boats for the Indian Coast Guard. The vessels will be about 26 metres long with a 1.3-metre draught, achieving a maximum speed of 40 knots. Designed for round-the-clock coastal patrol, surveillance, and law enforcement, each boat will have an endurance of over 24 hours, accommodate a crew of more than 10 personnel, and feature advanced weapon systems including a Stabilised Remote-Control Gun and Heavy Machine Gun.",
+    "key_points": [
+     "Vessels: 22 Interceptor Boats for the Indian Coast Guard.",
+     "Builder: Garden Reach Shipbuilders & Engineers Ltd. (GRSE), Kolkata.",
+     "Dimensions: Overall length of around 26 metres and draught of 1.3 metres.",
+     "Performance: Maximum speed of 40 knots with an endurance of over 24 hours."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many Interceptor Boats is GRSE set to build for the Indian Coast Guard?",
+     "options": [
+      "12",
+      "15",
+      "20",
+      "22"
+     ],
+     "answer": 3,
+     "explanation": "GRSE emerged as the L1 bidder to build 22 Interceptor Boats for the Indian Coast Guard."
+    },
+    {
+     "question": "What is the maximum speed capability of the Interceptor Boats being built by GRSE?",
+     "options": [
+      "30 knots",
+      "35 knots",
+      "40 knots",
+      "45 knots"
+     ],
+     "answer": 2,
+     "explanation": "The vessels will be capable of achieving a maximum speed of 40 knots."
+    }
+   ],
+   "mcq": {
+    "question": "How many Interceptor Boats is GRSE set to build for the Indian Coast Guard?",
+    "options": [
+     "12",
+     "15",
+     "20",
+     "22"
+    ],
+    "answer": 3,
+    "explanation": "GRSE emerged as the L1 bidder to build 22 Interceptor Boats for the Indian Coast Guard."
+   },
+   "gk": [
+    "Headquarters of Garden Reach Shipbuilders & Engineers: Kolkata",
+    "Garden Reach Shipbuilders & Engineers was established in 1884",
+    "Headquarters of Indian Coast Guard: New Delhi",
+    "Indian Coast Guard was established in 1978",
+    "Ministry of Defence was established in 1776"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "GRSE to Build 22 Interceptor Boats for Indian Coast Guard",
+    "one_liner": "Garden Reach Shipbuilders & Engineers emerged as L1 bidder to construct 22 Interceptor Boats for the Indian Coast Guard.",
+    "summary": "Garden Reach Shipbuilders & Engineers Ltd. (GRSE), a Navratna Public Sector Undertaking under the Ministry of Defence, has emerged as the L1 bidder to construct and deliver 22 Interceptor Boats for the Indian Coast Guard. The vessels will be about 26 metres long with a 1.3-metre draught, achieving a maximum speed of 40 knots. Designed for round-the-clock coastal patrol, surveillance, and law enforcement, each boat will have an endurance of over 24 hours, accommodate a crew of more than 10 personnel, and feature advanced weapon systems including a Stabilised Remote-Control Gun and Heavy Machine Gun.",
+    "key_points": [
+     "Vessels: 22 Interceptor Boats for the Indian Coast Guard.",
+     "Builder: Garden Reach Shipbuilders & Engineers Ltd. (GRSE), Kolkata.",
+     "Dimensions: Overall length of around 26 metres and draught of 1.3 metres.",
+     "Performance: Maximum speed of 40 knots with an endurance of over 24 hours."
+    ]
+   }
+  },
+  {
+   "id": "3682794a96a9",
+   "date": "2026-12-23",
+   "time": "2026-12-23T19:56+05:30",
+   "category": "reports_indices",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354050",
+   "text": {
+    "title": "NITI Aayog Releases Institutional Research Translation Score Report",
+    "one_liner": "NITI Aayog released the Institutional Research Translation Score (IRTS) Report to assess research translation and innovation in higher education and R&D labs.",
+    "summary": "NITI Aayog, in association with FAST India, released the Institutional Research Translation Score (IRTS) Report on 23rd December 2026 in New Delhi. Released by Vice Chairman Shri Ashok Kumar Lahiri, the IRTS is a first-of-its-kind institutional assessment framework examining research translation pathways across 31 institutions, including 14 higher education institutions and 17 centrally funded R&D laboratories for financial years 2024–25 and 2025–26. The assessment covers four pillars: Translation Outputs, Translation Pathways, Industry Collaboration, and Leadership and Culture.",
+    "key_points": [
+     "Released by: NITI Aayog in association with FAST India on 23rd December 2026.",
+     "Coverage: Assesses 31 institutions (14 higher education institutions and 17 centrally funded R&D labs).",
+     "Assessment pillars: Translation Outputs, Translation Pathways, Industry Collaboration, and Leadership and Culture.",
+     "Data period: Financial years 2024–25 and 2025–26."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many institutions are covered under the newly released Institutional Research Translation Score (IRTS) Report?",
+     "options": [
+      "21",
+      "25",
+      "31",
+      "40"
+     ],
+     "answer": 2,
+     "explanation": "The IRTS exercise covers 31 institutions comprising 14 higher education institutions and 17 centrally funded R&D laboratories."
+    },
+    {
+     "question": "Who developed the Institutional Research Translation Score (IRTS) framework in association with NITI Aayog?",
+     "options": [
+      "FAST India",
+      "CSIR",
+      "DRDO",
+      "FICCI"
+     ],
+     "answer": 0,
+     "explanation": "The IRTS was developed by NITI Aayog in association with FAST India."
+    }
+   ],
+   "mcq": {
+    "question": "How many institutions are covered under the newly released Institutional Research Translation Score (IRTS) Report?",
+    "options": [
+     "21",
+     "25",
+     "31",
+     "40"
+    ],
+    "answer": 2,
+    "explanation": "The IRTS exercise covers 31 institutions comprising 14 higher education institutions and 17 centrally funded R&D laboratories."
+   },
+   "gk": [
+    "Headquarters of Niti Aayog: New Delhi",
+    "Niti Aayog was established in 2015"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "NITI Aayog Releases Institutional Research Translation Score Report",
+    "one_liner": "NITI Aayog released the Institutional Research Translation Score (IRTS) Report to assess research translation and innovation in higher education and R&D labs.",
+    "summary": "NITI Aayog, in association with FAST India, released the Institutional Research Translation Score (IRTS) Report on 23rd December 2026 in New Delhi. Released by Vice Chairman Shri Ashok Kumar Lahiri, the IRTS is a first-of-its-kind institutional assessment framework examining research translation pathways across 31 institutions, including 14 higher education institutions and 17 centrally funded R&D laboratories for financial years 2024–25 and 2025–26. The assessment covers four pillars: Translation Outputs, Translation Pathways, Industry Collaboration, and Leadership and Culture.",
+    "key_points": [
+     "Released by: NITI Aayog in association with FAST India on 23rd December 2026.",
+     "Coverage: Assesses 31 institutions (14 higher education institutions and 17 centrally funded R&D labs).",
+     "Assessment pillars: Translation Outputs, Translation Pathways, Industry Collaboration, and Leadership and Culture.",
+     "Data period: Financial years 2024–25 and 2025–26."
+    ]
+   }
+  },
+  {
+   "id": "4a30fa18861f",
+   "date": "2026-12-23",
+   "time": "2026-12-23T19:56+05:30",
+   "category": "culture",
+   "region": "west_bengal",
+   "state": "West Bengal",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "WBCS"
+   ],
+   "source_name": "PIB Kolkata",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354001",
+   "text": {
+    "title": "NCSM's Har Ghar Museum Campaign Wins ICOM COMMS Awards 2026",
+    "one_liner": "The National Council of Science Museums won the ICOM COMMS Awards 2026 for its Har Ghar Museum digital campaign.",
+    "summary": "The National Council of Science Museums under the Ministry of Culture won the ICOM COMMS Awards 2026 in the Best Digital or Social Media Campaign category for its 'Har Ghar Museum - Unveiling Collections from Every Household' initiative. The award was presented at Heureka Science Centre, Vantaa, Finland, during the ICOM COMMS + ICOMON Annual Conference 2026 held from December 2 to 4, 2026. The campaign, launched in May 2025, has showcased over 1 lakh objects with more than 1.5 crore views.",
+    "key_points": [
+     "Award won: ICOM COMMS Awards 2026 in Best Digital or Social Media Campaign category.",
+     "Initiative name: Har Ghar Museum - Unveiling Collections from Every Household.",
+     "Venue of conference: Heureka Science Centre, Vantaa, Finland, held from December 2 to 4, 2026.",
+     "Campaign launch date: May 2025."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which initiative of NCSM won the ICOM COMMS Awards 2026?",
+     "options": [
+      "Har Ghar Museum",
+      "Vigyan Samagam",
+      "Museum on Wheels",
+      "Digital Heritage India"
+     ],
+     "answer": 0,
+     "explanation": "NCSM won the ICOM COMMS Awards 2026 for its 'Har Ghar Museum - Unveiling Collections from Every Household' initiative."
+    },
+    {
+     "question": "Where was the ICOM COMMS + ICOMON Annual Conference 2026 held?",
+     "options": [
+      "New Delhi, India",
+      "Vantaa, Finland",
+      "Kolkata, India",
+      "Stockholm, Sweden"
+     ],
+     "answer": 1,
+     "explanation": "The conference was held at Heureka Science Centre, Vantaa, Finland, from December 2 to 4, 2026."
+    }
+   ],
+   "mcq": {
+    "question": "Which initiative of NCSM won the ICOM COMMS Awards 2026?",
+    "options": [
+     "Har Ghar Museum",
+     "Vigyan Samagam",
+     "Museum on Wheels",
+     "Digital Heritage India"
+    ],
+    "answer": 0,
+    "explanation": "NCSM won the ICOM COMMS Awards 2026 for its 'Har Ghar Museum - Unveiling Collections from Every Household' initiative."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "NCSM's Har Ghar Museum Campaign Wins ICOM COMMS Awards 2026",
+    "one_liner": "The National Council of Science Museums won the ICOM COMMS Awards 2026 for its Har Ghar Museum digital campaign.",
+    "summary": "The National Council of Science Museums under the Ministry of Culture won the ICOM COMMS Awards 2026 in the Best Digital or Social Media Campaign category for its 'Har Ghar Museum - Unveiling Collections from Every Household' initiative. The award was presented at Heureka Science Centre, Vantaa, Finland, during the ICOM COMMS + ICOMON Annual Conference 2026 held from December 2 to 4, 2026. The campaign, launched in May 2025, has showcased over 1 lakh objects with more than 1.5 crore views.",
+    "key_points": [
+     "Award won: ICOM COMMS Awards 2026 in Best Digital or Social Media Campaign category.",
+     "Initiative name: Har Ghar Museum - Unveiling Collections from Every Household.",
+     "Venue of conference: Heureka Science Centre, Vantaa, Finland, held from December 2 to 4, 2026.",
+     "Campaign launch date: May 2025."
+    ]
+   }
+  },
+  {
+   "id": "fb4f36d45180",
+   "date": "2026-12-23",
+   "time": "2026-12-23T19:56+05:30",
+   "category": "defence",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Railways",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354123",
+   "text": {
+    "title": "Vice Admiral Anil Jaggi Assumes Charge as Chief of Staff, Western Naval Command",
+    "one_liner": "Vice Admiral Anil Jaggi assumed charge as the Chief of Staff of the Western Naval Command on December 21, 2026.",
+    "summary": "Vice Admiral Anil Jaggi assumed charge as the Chief of Staff of the Western Naval Command on December 21, 2026. An alumnus of the Indian Naval Academy, Goa, he was commissioned into the Indian Navy on January 1, 1993. A Navigation and Direction specialist, he has previously commanded INS Veer and INS Sahyadri, served as Naval Adviser in London, and held the position of Commandant of the National Defence Academy.",
+    "key_points": [
+     "Officer appointed: Vice Admiral Anil Jaggi.",
+     "Post assumed: Chief of Staff, Western Naval Command.",
+     "Date of assumption: December 21, 2026.",
+     "Commission date in Indian Navy: January 1, 1993."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "When did Vice Admiral Anil Jaggi assume charge as Chief of Staff, Western Naval Command?",
+     "options": [
+      "01 January 1993",
+      "21 December 2026",
+      "02 December 2026",
+      "24 December 2026"
+     ],
+     "answer": 1,
+     "explanation": "Vice Admiral Anil Jaggi assumed charge as the Chief of Staff, Western Naval Command, on December 21, 2026."
+    },
+    {
+     "question": "Vice Admiral Anil Jaggi was commissioned into the Indian Navy on which date?",
+     "options": [
+      "01 January 1993",
+      "15 August 1995",
+      "26 January 1992",
+      "01 December 1994"
+     ],
+     "answer": 0,
+     "explanation": "He was commissioned into the Indian Navy on January 1, 1993."
+    }
+   ],
+   "mcq": {
+    "question": "When did Vice Admiral Anil Jaggi assume charge as Chief of Staff, Western Naval Command?",
+    "options": [
+     "01 January 1993",
+     "21 December 2026",
+     "02 December 2026",
+     "24 December 2026"
+    ],
+    "answer": 1,
+    "explanation": "Vice Admiral Anil Jaggi assumed charge as the Chief of Staff, Western Naval Command, on December 21, 2026."
+   },
+   "gk": [
+    "Headquarters of Western Naval Command: Mumbai",
+    "Headquarters of Indian Navy: New Delhi",
+    "Indian Navy was established in 1612"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Vice Admiral Anil Jaggi Assumes Charge as Chief of Staff, Western Naval Command",
+    "one_liner": "Vice Admiral Anil Jaggi assumed charge as the Chief of Staff of the Western Naval Command on December 21, 2026.",
+    "summary": "Vice Admiral Anil Jaggi assumed charge as the Chief of Staff of the Western Naval Command on December 21, 2026. An alumnus of the Indian Naval Academy, Goa, he was commissioned into the Indian Navy on January 1, 1993. A Navigation and Direction specialist, he has previously commanded INS Veer and INS Sahyadri, served as Naval Adviser in London, and held the position of Commandant of the National Defence Academy.",
+    "key_points": [
+     "Officer appointed: Vice Admiral Anil Jaggi.",
+     "Post assumed: Chief of Staff, Western Naval Command.",
+     "Date of assumption: December 21, 2026.",
+     "Commission date in Indian Navy: January 1, 1993."
+    ]
+   }
+  },
+  {
+   "id": "eb1380c0b86c",
+   "date": "2026-12-23",
+   "time": "2026-12-23T19:56+05:30",
+   "category": "polity",
+   "region": "jammu_kashmir",
+   "state": "Jammu and Kashmir",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "Police Bharti",
+    "SSC"
+   ],
+   "source_name": "PIB Ahmedabad",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354119",
+   "text": {
+    "title": "Second Roundtable Conference of Inspectors General of Prisons Held at RRU",
+    "one_liner": "The Second Roundtable Conference of Inspectors General of Prisons was inaugurated at Rashtriya Raksha University in Gandhinagar.",
+    "summary": "Shri Manoj Sinha, Lieutenant Governor of Jammu and Kashmir, inaugurated the Second Roundtable Conference of Inspectors General of Prisons on Correctional Administration at Rashtriya Raksha University (RRU), Gandhinagar. Organised by GCAS and SBSFI, RRU, the conference focused on the theme 'Transforming Correctional Administration: From Commitment to Implementation.' Participants reviewed the GCAS 2026-2030 Action Roadmap and shared state best practices in correctional reform.",
+    "key_points": [
+     "Event: Second Roundtable Conference of Inspectors General of Prisons.",
+     "Venue: Rashtriya Raksha University (RRU), Gandhinagar.",
+     "Inaugurated by: Shri Manoj Sinha, Lieutenant Governor of Jammu and Kashmir.",
+     "Theme: Transforming Correctional Administration: From Commitment to Implementation."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Who inaugurated the Second Roundtable Conference of Inspectors General of Prisons?",
+     "options": [
+      "Shri Manoj Sinha",
+      "Prof. Bimal N. Patel",
+      "Dr. Geetesh Kumar Singh",
+      "Dr. K. L. N. Rao"
+     ],
+     "answer": 0,
+     "explanation": "Shri Manoj Sinha, Lieutenant Governor of Jammu and Kashmir, inaugurated the conference."
+    },
+    {
+     "question": "Where is Rashtriya Raksha University located?",
+     "options": [
+      "New Delhi",
+      "Gandhinagar",
+      "Srinagar",
+      "Mumbai"
+     ],
+     "answer": 1,
+     "explanation": "Rashtriya Raksha University is located in Gandhinagar, Gujarat."
+    }
+   ],
+   "mcq": {
+    "question": "Who inaugurated the Second Roundtable Conference of Inspectors General of Prisons?",
+    "options": [
+     "Shri Manoj Sinha",
+     "Prof. Bimal N. Patel",
+     "Dr. Geetesh Kumar Singh",
+     "Dr. K. L. N. Rao"
+    ],
+    "answer": 0,
+    "explanation": "Shri Manoj Sinha, Lieutenant Governor of Jammu and Kashmir, inaugurated the conference."
+   },
+   "gk": [
+    "Capital of Jammu and Kashmir: Srinagar"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Second Roundtable Conference of Inspectors General of Prisons Held at RRU",
+    "one_liner": "The Second Roundtable Conference of Inspectors General of Prisons was inaugurated at Rashtriya Raksha University in Gandhinagar.",
+    "summary": "Shri Manoj Sinha, Lieutenant Governor of Jammu and Kashmir, inaugurated the Second Roundtable Conference of Inspectors General of Prisons on Correctional Administration at Rashtriya Raksha University (RRU), Gandhinagar. Organised by GCAS and SBSFI, RRU, the conference focused on the theme 'Transforming Correctional Administration: From Commitment to Implementation.' Participants reviewed the GCAS 2026-2030 Action Roadmap and shared state best practices in correctional reform.",
+    "key_points": [
+     "Event: Second Roundtable Conference of Inspectors General of Prisons.",
+     "Venue: Rashtriya Raksha University (RRU), Gandhinagar.",
+     "Inaugurated by: Shri Manoj Sinha, Lieutenant Governor of Jammu and Kashmir.",
+     "Theme: Transforming Correctional Administration: From Commitment to Implementation."
+    ]
+   }
+  },
+  {
+   "id": "5fdb776b7eef",
+   "date": "2026-12-23",
+   "time": "2026-12-23T19:56+05:30",
+   "category": "schemes",
+   "region": "chhattisgarh",
+   "state": "Chhattisgarh",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Raipur",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353962",
+   "text": {
+    "title": "Kabirdham Ranks Among Top 10 Districts in Water Conservation",
+    "one_liner": "Chhattisgarh's Kabirdham district secured a spot among the country's top 10 districts in water conservation under the Jal Sanchay, Jan Bhagidari campaign.",
+    "summary": "Kabirdham district in Chhattisgarh has been recognized among the top 10 best-performing districts nationally for effective water conservation through the Jal Sanchay, Jan Bhagidari campaign. President of India Smt. Droupadi Murmu will present the national honour at the 7th National Water Awards 2025 ceremony in New Delhi on December 28. Over 211186 water conservation structures were developed via public participation and the Mor Gaon Mor Pani campaign.",
+    "key_points": [
+     "Kabirdham district is ranked among the country's top 10 districts for water conservation.",
+     "National honour will be conferred by President Smt. Droupadi Murmu on December 28, 2025, in New Delhi at the 7th National Water Awards.",
+     "A total of 2,11,186 water conservation structures were developed under the district campaigns.",
+     "Chhattisgarh secured second place nationally under the water conservation campaign."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which district in Chhattisgarh secured a place among the country's top 10 best-performing districts in water conservation?",
+     "options": [
+      "Kabirdham",
+      "Raipur",
+      "Bilaspur",
+      "Bastar"
+     ],
+     "answer": 0,
+     "explanation": "Kabirdham district in Chhattisgarh achieved national recognition and secured a place among the top 10 best-performing districts for water conservation."
+    },
+    {
+     "question": "How many water conservation structures were constructed in Kabirdham district under the campaign?",
+     "options": [
+      "1,11,186",
+      "2,11,186",
+      "3,11,186",
+      "4,11,186"
+     ],
+     "answer": 1,
+     "explanation": "Under the campaign, a total of 2,11,186 water conservation structures have been constructed in Kabirdham district."
+    }
+   ],
+   "mcq": {
+    "question": "Which district in Chhattisgarh secured a place among the country's top 10 best-performing districts in water conservation?",
+    "options": [
+     "Kabirdham",
+     "Raipur",
+     "Bilaspur",
+     "Bastar"
+    ],
+    "answer": 0,
+    "explanation": "Kabirdham district in Chhattisgarh achieved national recognition and secured a place among the top 10 best-performing districts for water conservation."
+   },
+   "gk": [
+    "Capital of Chhattisgarh: Raipur"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "Kabirdham Ranks Among Top 10 Districts in Water Conservation",
+    "one_liner": "Chhattisgarh's Kabirdham district secured a spot among the country's top 10 districts in water conservation under the Jal Sanchay, Jan Bhagidari campaign.",
+    "summary": "Kabirdham district in Chhattisgarh has been recognized among the top 10 best-performing districts nationally for effective water conservation through the Jal Sanchay, Jan Bhagidari campaign. President of India Smt. Droupadi Murmu will present the national honour at the 7th National Water Awards 2025 ceremony in New Delhi on December 28. Over 211186 water conservation structures were developed via public participation and the Mor Gaon Mor Pani campaign.",
+    "key_points": [
+     "Kabirdham district is ranked among the country's top 10 districts for water conservation.",
+     "National honour will be conferred by President Smt. Droupadi Murmu on December 28, 2025, in New Delhi at the 7th National Water Awards.",
+     "A total of 2,11,186 water conservation structures were developed under the district campaigns.",
+     "Chhattisgarh secured second place nationally under the water conservation campaign."
+    ]
+   }
+  },
+  {
    "id": "dec50c781443",
    "date": "2026-12-23",
    "time": "2026-12-23T16:11+05:30",
