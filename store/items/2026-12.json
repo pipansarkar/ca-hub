@@ -1,5 +1,171 @@
 [
  {
+  "id": "04cb7dc5ac2e",
+  "date": "2026-12-23",
+  "time": "2026-12-24T02:11+05:30",
+  "region": "gujarat",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Ahmedabad",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354342",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "UIDAI Opens New Aadhaar Seva Kendra in Mahisagar, Gujarat",
+    "one_liner": "UIDAI inaugurated a new state-of-the-art Aadhaar Seva Kendra in Mahisagar, Gujarat, to provide 7-day citizen-centric digital identity services.",
+    "summary": "The Unique Identification Authority of India (UIDAI), Regional Office Mumbai, inaugurated a new Aadhaar Seva Kendra (ASK) in Mahisagar, Gujarat, on December 23, 2026. Located in Lunawada, the centre operates seven days a week to offer Aadhaar enrolment, free mandatory biometric updates for children aged 5 to 17, and demographic corrections. The facility is directly operated through service partner BLS International Services Ltd.",
+    "points": [
+     "UIDAI inaugurated a new Aadhaar Seva Kendra (ASK) in Mahisagar, Gujarat, on December 23, 2026.",
+     "The centre operates 7 days a week, providing enrolment and demographic correction services.",
+     "Offers free mandatory biometric updates for children aged 5 to 17 years.",
+     "The facility is operated through partner M/s BLS International Services Ltd."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "In which district of Gujarat did UIDAI inaugurate a new Aadhaar Seva Kendra on December 23, 2026?",
+      "options": [
+       "Mahisagar",
+       "Anand",
+       "Kheda",
+       "Panchmahal"
+      ],
+      "explanation": "UIDAI Regional Office Mumbai inaugurated a new Aadhaar Seva Kendra in Mahisagar, Gujarat, on December 23, 2026."
+     },
+     {
+      "question": "What is the age group eligible for free mandatory biometric updates at the newly inaugurated Aadhaar Seva Kendra in Mahisagar?",
+      "options": [
+       "0–5 years",
+       "5–17 years",
+       "18–25 years",
+       "60 years and above"
+      ],
+      "explanation": "The new ASK offers free mandatory biometric updates for children aged 5–17 years."
+     }
+    ]
+   },
+   "hi": {
+    "title": "UIDAI ने गुजरात के महिसागर में नया आधार सेवा केंद्र खोला",
+    "one_liner": "UIDAI ने 7 दिन नागरिकों के अनुकूल डिजिटल पहचान सेवाएं प्रदान करने के लिए गुजरात के महिसागर में एक नए अत्याधुनिक आधार सेवा केंद्र का उद्घाटन किया।",
+    "summary": "भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI - Unique Identification Authority of India), क्षेत्रीय कार्यालय मुंबई ने 23 दिसंबर 2026 को गुजरात के महिसागर में एक नए आधार सेवा केंद्र (ASK) का उद्घाटन किया। लूनावाड़ा में स्थित यह केंद्र आधार नामांकन, 5 से 17 वर्ष की आयु के बच्चों के लिए मुफ्त अनिवार्य बायोमेट्रिक अपडेट और जनसांख्यिकीय सुधार प्रदान करने के लिए सप्ताह में सातों दिन संचालित होता है। यह सुविधा सीधे सेवा भागीदार BLS इंटरनेशनल सर्विसेज लिमिटेड के माध्यम से संचालित की जाती है।",
+    "points": [
+     "UIDAI ने 23 दिसंबर 2026 को गुजरात के महिसागर में एक नए आधार सेवा केंद्र (ASK) का उद्घाटन किया।",
+     "यह केंद्र सप्ताह में 7 दिन संचालित होता है, जो नामांकन और जनसांख्यिकीय सुधार सेवाएं प्रदान करता है।",
+     "5 से 17 वर्ष की आयु के बच्चों के लिए मुफ्त अनिवार्य बायोमेट्रिक अपडेट प्रदान करता है।",
+     "यह सुविधा भागीदार मैसर्स BLS इंटरनेशनल सर्विसेज लिमिटेड के माध्यम से संचालित की जाती है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "UIDAI ने 23 दिसंबर 2026 को गुजरात के किस जिले में एक नए आधार सेवा केंद्र का उद्घाटन किया?",
+      "options": [
+       "महिसागर",
+       "आणंद",
+       "खेड़ा",
+       "पंचमहल"
+      ],
+      "explanation": "UIDAI क्षेत्रीय कार्यालय मुंबई ने 23 दिसंबर 2026 को गुजरात के महिसागर में एक नए आधार सेवा केंद्र का उद्घाटन किया।"
+     },
+     {
+      "question": "महिसागर में नव-उद्घाटित आधार सेवा केंद्र पर मुफ्त अनिवार्य बायोमेट्रिक अपडेट के लिए कौन सा आयु वर्ग पात्र है?",
+      "options": [
+       "0-5 वर्ष",
+       "5-17 वर्ष",
+       "18-25 वर्ष",
+       "60 वर्ष और उससे अधिक"
+      ],
+      "explanation": "नया ASK 5-17 वर्ष की आयु के बच्चों के लिए मुफ्त अनिवार्य बायोमेट्रिक अपडेट प्रदान करता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "UIDAI ने महीसागर, गुजरात येथे नवीन आधार सेवा केंद्र सुरू केले",
+    "one_liner": "UIDAI ने महीसागर, गुजरात येथे नागरिकांसाठी ७ दिवस डिजिटल ओळख सेवा पुरवण्यासाठी अत्याधुनिक आधार सेवा केंद्राचे उद्घाटन केले.",
+    "summary": "युनिक आयडेंटिफिकेशन अथॉरिटी ऑफ इंडिया (UIDAI), प्रादेशिक कार्यालय मुंबई यांनी २३ डिसेंबर २०२६ रोजी महीसागर, गुजरात येथे नवीन आधार सेवा केंद्राचे (ASK) उद्घाटन केले. लुणावाडा येथे स्थित हे केंद्र आठवड्याचे सातही दिवस आधार नोंदणी, ५ ते १७ वयोगटातील मुलांसाठी मोफत अनिवार्य बायोमेट्रिक अपडेट आणि लोकसंख्याशास्त्रीय दुरुस्ती (demographic corrections) सेवा पुरवते. ही सुविधा सेवा भागीदार BLS इंटरनॅशनल सर्व्हिसेस लिमिटेडद्वारे थेट चालवली जाते.",
+    "points": [
+     "UIDAI ने २३ डिसेंबर २०२६ रोजी महीसागर, गुजरात येथे नवीन आधार सेवा केंद्राचे (ASK) उद्घाटन केले.",
+     "हे केंद्र आठवड्याचे ७ दिवस कार्यरत असून नोंदणी आणि लोकसंख्याशास्त्रीय दुरुस्ती सेवा पुरवते.",
+     "५ ते १७ वयोगटातील मुलांसाठी मोफत अनिवार्य बायोमेट्रिक अपडेटची सुविधा उपलब्ध आहे.",
+     "ही सुविधा भागीदार मेसर्स BLS इंटरनॅशनल सर्व्हिसेस लिमिटेडद्वारे चालवली जाते."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "UIDAI ने २३ डिसेंबर २०२६ रोजी गुजरातच्या कोणत्या जिल्ह्यात नवीन आधार सेवा केंद्राचे उद्घाटन केले?",
+      "options": [
+       "महीसागर",
+       "आणंद",
+       "खेडा",
+       "पंचमहाल"
+      ],
+      "explanation": "UIDAI प्रादेशिक कार्यालय मुंबई यांनी २३ डिसेंबर २०२६ रोजी महीसागर, गुजरात येथे नवीन आधार सेवा केंद्राचे उद्घाटन केले."
+     },
+     {
+      "question": "महीसागर येथील नवीन आधार सेवा केंद्रात मोफत अनिवार्य बायोमेट्रिक अपडेटसाठी कोणता वयोगट पात्र आहे?",
+      "options": [
+       "०-५ वर्षे",
+       "५-१७ वर्षे",
+       "१८-२५ वर्षे",
+       "६० वर्षे आणि त्यावरील"
+      ],
+      "explanation": "नवीन ASK ५ ते १७ वयोगटातील मुलांसाठी मोफत अनिवार्य बायोमेट्रिक अपडेटची सुविधा देते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Unique Identification Authority of India",
+    "short": "UIDAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Gujarat",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Mahisagar",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   },
+   {
+    "en": "Capital of Gujarat: Gandhinagar",
+    "bn": "গুজরাত-এর রাজধানী: গান্ধীনগর",
+    "hi": "गुजरात की राजधानी: गाँधीनगर",
+    "mr": "गुजरात ची राजधानी: गांधीनगर"
+   }
+  ]
+ },
+ {
   "id": "9696d97dca7d",
   "date": "2026-12-23",
   "time": "2026-12-23T23:03+05:30",

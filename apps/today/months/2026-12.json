@@ -5,6 +5,84 @@
    "date": "2026-12-23",
    "items": [
     {
+     "id": "04cb7dc5ac2e",
+     "date": "2026-12-23",
+     "time": "2026-12-24T02:11+05:30",
+     "category": "polity",
+     "region": "gujarat",
+     "state": "Gujarat",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Ahmedabad",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354342",
+     "text": {
+      "title": "UIDAI Opens New Aadhaar Seva Kendra in Mahisagar, Gujarat",
+      "one_liner": "UIDAI inaugurated a new state-of-the-art Aadhaar Seva Kendra in Mahisagar, Gujarat, to provide 7-day citizen-centric digital identity services.",
+      "summary": "The Unique Identification Authority of India (UIDAI), Regional Office Mumbai, inaugurated a new Aadhaar Seva Kendra (ASK) in Mahisagar, Gujarat, on December 23, 2026. Located in Lunawada, the centre operates seven days a week to offer Aadhaar enrolment, free mandatory biometric updates for children aged 5 to 17, and demographic corrections. The facility is directly operated through service partner BLS International Services Ltd.",
+      "key_points": [
+       "UIDAI inaugurated a new Aadhaar Seva Kendra (ASK) in Mahisagar, Gujarat, on December 23, 2026.",
+       "The centre operates 7 days a week, providing enrolment and demographic correction services.",
+       "Offers free mandatory biometric updates for children aged 5 to 17 years.",
+       "The facility is operated through partner M/s BLS International Services Ltd."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "In which district of Gujarat did UIDAI inaugurate a new Aadhaar Seva Kendra on December 23, 2026?",
+       "options": [
+        "Mahisagar",
+        "Anand",
+        "Kheda",
+        "Panchmahal"
+       ],
+       "answer": 0,
+       "explanation": "UIDAI Regional Office Mumbai inaugurated a new Aadhaar Seva Kendra in Mahisagar, Gujarat, on December 23, 2026."
+      },
+      {
+       "question": "What is the age group eligible for free mandatory biometric updates at the newly inaugurated Aadhaar Seva Kendra in Mahisagar?",
+       "options": [
+        "0–5 years",
+        "5–17 years",
+        "18–25 years",
+        "60 years and above"
+       ],
+       "answer": 1,
+       "explanation": "The new ASK offers free mandatory biometric updates for children aged 5–17 years."
+      }
+     ],
+     "mcq": {
+      "question": "In which district of Gujarat did UIDAI inaugurate a new Aadhaar Seva Kendra on December 23, 2026?",
+      "options": [
+       "Mahisagar",
+       "Anand",
+       "Kheda",
+       "Panchmahal"
+      ],
+      "answer": 0,
+      "explanation": "UIDAI Regional Office Mumbai inaugurated a new Aadhaar Seva Kendra in Mahisagar, Gujarat, on December 23, 2026."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016",
+      "Capital of Gujarat: Gandhinagar"
+     ],
+     "importance": 5,
+     "en": {
+      "title": "UIDAI Opens New Aadhaar Seva Kendra in Mahisagar, Gujarat",
+      "one_liner": "UIDAI inaugurated a new state-of-the-art Aadhaar Seva Kendra in Mahisagar, Gujarat, to provide 7-day citizen-centric digital identity services.",
+      "summary": "The Unique Identification Authority of India (UIDAI), Regional Office Mumbai, inaugurated a new Aadhaar Seva Kendra (ASK) in Mahisagar, Gujarat, on December 23, 2026. Located in Lunawada, the centre operates seven days a week to offer Aadhaar enrolment, free mandatory biometric updates for children aged 5 to 17, and demographic corrections. The facility is directly operated through service partner BLS International Services Ltd.",
+      "key_points": [
+       "UIDAI inaugurated a new Aadhaar Seva Kendra (ASK) in Mahisagar, Gujarat, on December 23, 2026.",
+       "The centre operates 7 days a week, providing enrolment and demographic correction services.",
+       "Offers free mandatory biometric updates for children aged 5 to 17 years.",
+       "The facility is operated through partner M/s BLS International Services Ltd."
+      ]
+     }
+    },
+    {
      "id": "9696d97dca7d",
      "date": "2026-12-23",
      "time": "2026-12-23T23:03+05:30",
