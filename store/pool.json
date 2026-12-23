@@ -8926,5 +8926,14 @@
   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242",
   "first_seen": "2026-12-23T12:04:06+05:30",
   "status": "new"
+ },
+ "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244": {
+  "source": "RBI",
+  "region": "national",
+  "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
+  "body": "Tenor 1-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 14,615 Amount allotted (in ₹ crore) 14,615 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut off rate (%) NA Ajit Prasad \n Deputy General Manager\n (Communications) \n Press Release: 2026-2027/1766",
+  "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
+  "first_seen": "2026-12-23T12:12:52+05:30",
+  "status": "new"
  }
 }
