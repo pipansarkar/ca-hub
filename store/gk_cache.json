@@ -5628,5 +5628,57 @@
 "organisation:True:tribal cooperative marketing development federation of india limited": {
 "at": "2026-12-24",
 "facts": []
+},
+"organisation:True:andhra pradesh forest development corporation": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:True:national crime records bureau": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:False:united nations children's fund": {
+"at": "2026-12-24",
+"facts": [
+{
+"en": "Headquarters of UNICEF: New York City",
+"bn": "ইউনিসেফ-এর সদর দপ্তর: নিউ ইয়র্ক সিটি",
+"hi": "यूनिसेफ का मुख्यालय: न्यूयॉर्क नगर",
+"mr": "युनिसेफ चे मुख्यालय: न्यू यॉर्क शहर"
+},
+{
+"en": "UNICEF was established in 1946",
+"bn": "ইউনিসেফ প্রতিষ্ঠিত হয় 1946 সালে",
+"hi": "यूनिसेफ की स्थापना: 1946",
+"mr": "युनिसेफ ची स्थापना: 1946"
+}
+]
+},
+"organisation:True:central road research institute": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:True:ramuka global services llp": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:True:sri aurobindo ashram trust": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:False:international fertilizer development center": {
+"at": "2026-12-24",
+"facts": [
+{
+"en": "Headquarters of International Fertilizer Development Center: Muscle Shoals"
+},
+{
+"en": "International Fertilizer Development Center was established in 1974"
+}
+]
+},
+"organisation:True:cochin port authority": {
+"at": "2026-12-24",
+"facts": []
 }
 }
