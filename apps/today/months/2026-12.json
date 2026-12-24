@@ -5,6 +5,1060 @@
    "date": "2026-12-24",
    "items": [
     {
+     "id": "6ef8682c50ca",
+     "date": "2026-12-24",
+     "time": "2026-12-24T17:47+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC",
+      "Bank"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354579",
+     "text": {
+      "title": "Cabinet Approves 6-Laning of Hyderabad-Vijayawada Section of NH-65",
+      "one_liner": "CCEA approved the 6-laning of the Hyderabad-Vijayawada Section of NH-65 spanning 226.30 km at a capital cost of Rs.10,287.08 crore.",
+      "summary": "The Cabinet Committee on Economic Affairs approved the 6-laning of the Hyderabad-Vijayawada Section of NH-65 spanning a total length of 226.30 km across Telangana and Andhra Pradesh. Built on BOT (Toll) mode with a capital cost of Rs.10,287.08 crore, the project aims to reduce travel time from 4.5 hours to 3 hours. It includes access-controlled corridors, greenfield bypasses, and multi-nodal economic integrations.",
+      "key_points": [
+       "Total length of the approved NH-65 section is 226.30 km.",
+       "Total capital cost of the project is Rs.10,287.08 crore.",
+       "The project will be implemented under BOT (Toll) mode in two packages over 2.5 years."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the total capital cost approved for the 6-laning of the Hyderabad-Vijayawada section of NH-65?",
+       "options": [
+        "Rs.8,540.20 crore",
+        "Rs.10,287.08 crore",
+        "Rs.11,220.00 crore",
+        "Rs.7,389.00 crore"
+       ],
+       "answer": 1,
+       "explanation": "The total capital cost for the 6-laning of NH-65 project is Rs.10,287.08 crore."
+      },
+      {
+       "question": "What is the total length of the approved Hyderabad-Vijayawada section of NH-65?",
+       "options": [
+        "163.00 km",
+        "181.30 km",
+        "226.30 km",
+        "245.50 km"
+       ],
+       "answer": 2,
+       "explanation": "The 6-laning is approved for a total length of 226.30 km."
+      }
+     ],
+     "mcq": {
+      "question": "What is the total capital cost approved for the 6-laning of the Hyderabad-Vijayawada section of NH-65?",
+      "options": [
+       "Rs.8,540.20 crore",
+       "Rs.10,287.08 crore",
+       "Rs.11,220.00 crore",
+       "Rs.7,389.00 crore"
+      ],
+      "answer": 1,
+      "explanation": "The total capital cost for the 6-laning of NH-65 project is Rs.10,287.08 crore."
+     },
+     "gk": [
+      "Capital of Telangana: Hyderabad",
+      "Capital of Andhra Pradesh: Amaravati"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "Cabinet Approves 6-Laning of Hyderabad-Vijayawada Section of NH-65",
+      "one_liner": "CCEA approved the 6-laning of the Hyderabad-Vijayawada Section of NH-65 spanning 226.30 km at a capital cost of Rs.10,287.08 crore.",
+      "summary": "The Cabinet Committee on Economic Affairs approved the 6-laning of the Hyderabad-Vijayawada Section of NH-65 spanning a total length of 226.30 km across Telangana and Andhra Pradesh. Built on BOT (Toll) mode with a capital cost of Rs.10,287.08 crore, the project aims to reduce travel time from 4.5 hours to 3 hours. It includes access-controlled corridors, greenfield bypasses, and multi-nodal economic integrations.",
+      "key_points": [
+       "Total length of the approved NH-65 section is 226.30 km.",
+       "Total capital cost of the project is Rs.10,287.08 crore.",
+       "The project will be implemented under BOT (Toll) mode in two packages over 2.5 years."
+      ]
+     }
+    },
+    {
+     "id": "5c595ca2d472",
+     "date": "2026-12-24",
+     "time": "2026-12-24T17:47+05:30",
+     "category": "economy",
+     "region": "odisha",
+     "state": "Odisha",
+     "tags": [
+      "Railways",
+      "State PSC",
+      "SSC",
+      "Bank"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354574",
+     "text": {
+      "title": "Odisha: Cabinet Approves Two New Railway Lines Under HAM",
+      "one_liner": "CCEA approved two new railway lines in Odisha spanning about 163 km under the Hybrid Annuity Model worth Rs.11,220 crore.",
+      "summary": "The Cabinet Committee on Economic Affairs approved two new railway projects in Odisha involving an estimated capital cost of Rs.11,220 crore under the Public Private Partnership Hybrid Annuity Model (HAM). The projects comprise the Budhapank–Luburi New Single Line (113 km) and Balaram–Putagadia–Tentuloi New Single Line (50 km). These lines aim to strengthen coal evacuation from Talcher Coalfields and enhance mineral corridors.",
+      "key_points": [
+       "Total estimated capital cost of the two railway projects in Odisha is Rs.11,220 crore.",
+       "Total length added to the railway network is about 163 km.",
+       "Projects are implemented via PPP Hybrid Annuity Model (HAM), marking a first for Indian Railways."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the total estimated capital cost for the two new railway lines approved in Odisha?",
+       "options": [
+        "Rs.10,287 crore",
+        "Rs.11,220 crore",
+        "Rs.73,890 crore",
+        "Rs.19,204 crore"
+       ],
+       "answer": 1,
+       "explanation": "The total estimated capital cost of the two Odisha railway projects is Rs. 11,220 crore."
+      },
+      {
+       "question": "Under which model are the two new railway lines in Odisha being implemented?",
+       "options": [
+        "Engineering, Procurement and Construction (EPC)",
+        "Build-Operate-Transfer (BOT)",
+        "Hybrid Annuity Model (HAM)",
+        "Design-Build-Finance-Operate-Transfer (DBFOT)"
+       ],
+       "answer": 2,
+       "explanation": "The projects will be implemented through a Public-Private Partnership under the Hybrid Annuity Model (HAM)."
+      }
+     ],
+     "mcq": {
+      "question": "What is the total estimated capital cost for the two new railway lines approved in Odisha?",
+      "options": [
+       "Rs.10,287 crore",
+       "Rs.11,220 crore",
+       "Rs.73,890 crore",
+       "Rs.19,204 crore"
+      ],
+      "answer": 1,
+      "explanation": "The total estimated capital cost of the two Odisha railway projects is Rs. 11,220 crore."
+     },
+     "gk": [
+      "Headquarters of Indian Railways: New Delhi",
+      "Indian Railways was established in 1845",
+      "Capital of Odisha: Bhubaneswar"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Odisha: Cabinet Approves Two New Railway Lines Under HAM",
+      "one_liner": "CCEA approved two new railway lines in Odisha spanning about 163 km under the Hybrid Annuity Model worth Rs.11,220 crore.",
+      "summary": "The Cabinet Committee on Economic Affairs approved two new railway projects in Odisha involving an estimated capital cost of Rs.11,220 crore under the Public Private Partnership Hybrid Annuity Model (HAM). The projects comprise the Budhapank–Luburi New Single Line (113 km) and Balaram–Putagadia–Tentuloi New Single Line (50 km). These lines aim to strengthen coal evacuation from Talcher Coalfields and enhance mineral corridors.",
+      "key_points": [
+       "Total estimated capital cost of the two railway projects in Odisha is Rs.11,220 crore.",
+       "Total length added to the railway network is about 163 km.",
+       "Projects are implemented via PPP Hybrid Annuity Model (HAM), marking a first for Indian Railways."
+      ]
+     }
+    },
+    {
+     "id": "e65efa513e13",
+     "date": "2026-12-24",
+     "time": "2026-12-24T17:47+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354588",
+     "text": {
+      "title": "India Records All-Time High Seafood Exports of Rs.73,890 Crore",
+      "one_liner": "India's seafood exports reached an all-time high of Rs.73,890.46 crore in FY 2025-26 with fish production rising to 215.56 lakh tonnes.",
+      "summary": "India recorded all-time high seafood exports worth Rs.73,890.46 crore in FY 2025-26, reflecting an 18.4% increase from FY 2024-25. Total fish production reached 215.56 lakh tonnes, comprising 169.44 lakh tonnes inland and 46.12 lakh tonnes marine production. Cumulative investments approved under major fisheries schemes stand at Rs.39,272 crore, empowering over 3 crore fishers and fish farmers through initiatives like PMMSY.",
+      "key_points": [
+       "Seafood export earnings reached Rs.73,890.46 crore in FY 2025-26.",
+       "Total fish production rose to 215.56 lakh tonnes in FY 2025-26.",
+       "Cumulative investments approved under major fisheries schemes stand at Rs.39,272 crore."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was India's total seafood export value in the financial year 2025-26?",
+       "options": [
+        "Rs.39,272.00 crore",
+        "Rs.73,890.46 crore",
+        "Rs.41,192.08 crore",
+        "Rs.21,461.03 crore"
+       ],
+       "answer": 1,
+       "explanation": "India's seafood export earnings reached Rs.73,890.46 crore in FY 2025-26."
+      },
+      {
+       "question": "What was the total fish production recorded in India for FY 2025-26?",
+       "options": [
+        "95.79 lakh tonnes",
+        "197.75 lakh tonnes",
+        "215.56 lakh tonnes",
+        "169.44 lakh tonnes"
+       ],
+       "answer": 2,
+       "explanation": "Fish production rose to 215.56 lakh tonnes in FY 2025-26."
+      }
+     ],
+     "mcq": {
+      "question": "What was India's total seafood export value in the financial year 2025-26?",
+      "options": [
+       "Rs.39,272.00 crore",
+       "Rs.73,890.46 crore",
+       "Rs.41,192.08 crore",
+       "Rs.21,461.03 crore"
+      ],
+      "answer": 1,
+      "explanation": "India's seafood export earnings reached Rs.73,890.46 crore in FY 2025-26."
+     },
+     "gk": [],
+     "importance": 9,
+     "en": {
+      "title": "India Records All-Time High Seafood Exports of Rs.73,890 Crore",
+      "one_liner": "India's seafood exports reached an all-time high of Rs.73,890.46 crore in FY 2025-26 with fish production rising to 215.56 lakh tonnes.",
+      "summary": "India recorded all-time high seafood exports worth Rs.73,890.46 crore in FY 2025-26, reflecting an 18.4% increase from FY 2024-25. Total fish production reached 215.56 lakh tonnes, comprising 169.44 lakh tonnes inland and 46.12 lakh tonnes marine production. Cumulative investments approved under major fisheries schemes stand at Rs.39,272 crore, empowering over 3 crore fishers and fish farmers through initiatives like PMMSY.",
+      "key_points": [
+       "Seafood export earnings reached Rs.73,890.46 crore in FY 2025-26.",
+       "Total fish production rose to 215.56 lakh tonnes in FY 2025-26.",
+       "Cumulative investments approved under major fisheries schemes stand at Rs.39,272 crore."
+      ]
+     }
+    },
+    {
+     "id": "353bbf21c67c",
+     "date": "2026-12-24",
+     "time": "2026-12-24T17:47+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354555",
+     "text": {
+      "title": "Universal Coverage Under Jal Jeevan Mission Achieved By 11 States",
+      "one_liner": "Eleven States and UTs have achieved 100 percent Har Ghar Jal status under the Jal Jeevan Mission.",
+      "summary": "The Ministry of Jal Shakti announced that 11 States and UTs have achieved 100% 'Har Ghar Jal' status under the Jal Jeevan Mission, providing tap water to all rural households. Overall, around 16.01 crore rural households have received tap water connections. The mission has also been extended by 2028. State Minister for Jal Shakti V. Somanna shared this information in the Lok Sabha.",
+      "key_points": [
+       "11 States and UTs achieved 100 percent Har Ghar Jal status.",
+       "Around 16.01 crore out of 19.35 crore rural households covered as of 15.12.2026.",
+       "Mission extended by 2028 as approved by the Union Cabinet.",
+       "9,35,644 schools and 9,74,496 Anganwadi centres provided with tap water supply."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many States/UTs have achieved 100 percent Har Ghar Jal status as per December 2026 data?",
+       "options": [
+        "9",
+        "11",
+        "15",
+        "7"
+       ],
+       "answer": 1,
+       "explanation": "The report states that 11 States/UTs have achieved 100 percent Har Ghar Jal status."
+      },
+      {
+       "question": "What is the targeted service level of potable water per capita per day under the Jal Jeevan Mission?",
+       "options": [
+        "55 litres",
+        "70 litres",
+        "40 litres",
+        "100 litres"
+       ],
+       "answer": 0,
+       "explanation": "The Jal Jeevan Mission targets a service level of 55 litre per capita per day."
+      }
+     ],
+     "mcq": {
+      "question": "How many States/UTs have achieved 100 percent Har Ghar Jal status as per December 2026 data?",
+      "options": [
+       "9",
+       "11",
+       "15",
+       "7"
+      ],
+      "answer": 1,
+      "explanation": "The report states that 11 States/UTs have achieved 100 percent Har Ghar Jal status."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "Universal Coverage Under Jal Jeevan Mission Achieved By 11 States",
+      "one_liner": "Eleven States and UTs have achieved 100 percent Har Ghar Jal status under the Jal Jeevan Mission.",
+      "summary": "The Ministry of Jal Shakti announced that 11 States and UTs have achieved 100% 'Har Ghar Jal' status under the Jal Jeevan Mission, providing tap water to all rural households. Overall, around 16.01 crore rural households have received tap water connections. The mission has also been extended by 2028. State Minister for Jal Shakti V. Somanna shared this information in the Lok Sabha.",
+      "key_points": [
+       "11 States and UTs achieved 100 percent Har Ghar Jal status.",
+       "Around 16.01 crore out of 19.35 crore rural households covered as of 15.12.2026.",
+       "Mission extended by 2028 as approved by the Union Cabinet.",
+       "9,35,644 schools and 9,74,496 Anganwadi centres provided with tap water supply."
+      ]
+     }
+    },
+    {
+     "id": "d67a3101c6a3",
+     "date": "2026-12-24",
+     "time": "2026-12-24T17:47+05:30",
+     "category": "appointments",
+     "region": "manipur",
+     "state": "Manipur",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "TPSC"
+     ],
+     "source_name": "PIB Imphal",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354570",
+     "text": {
+      "title": "Dr Anupam Mishra Elected Vice President of IAUA for 2027",
+      "one_liner": "Dr Anupam Mishra has been elected as the Vice President of the Indian Agricultural Universities Association for 2027.",
+      "summary": "Dr Anupam Mishra, Vice Chancellor of Central Agricultural University, Imphal, has been elected as the Vice President of the Indian Agricultural Universities Association for the year 2027. The election took place during the Annual General Body Meeting at Bihar Agricultural University, Sabour.",
+      "key_points": [
+       "Dr Anupam Mishra is the Vice Chancellor of Central Agricultural University, Imphal.",
+       "Elected as Vice President of Indian Agricultural Universities Association for 2027.",
+       "Election held on 29 November 2026 at Bihar Agricultural University, Sabour."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Who was elected as the Vice President of the Indian Agricultural Universities Association for 2027?",
+       "options": [
+        "Dr Dinesh Kumar",
+        "Dr Anupam Mishra",
+        "Dr Pradeep Multani",
+        "Dr A. Raghu"
+       ],
+       "answer": 1,
+       "explanation": "Dr Anupam Mishra was elected as the Vice President of IAUA for 2027."
+      },
+      {
+       "question": "Where is the Central Agricultural University located?",
+       "options": [
+        "Sabour",
+        "New Delhi",
+        "Imphal",
+        "Patna"
+       ],
+       "answer": 2,
+       "explanation": "Central Agricultural University is located in Imphal."
+      }
+     ],
+     "mcq": {
+      "question": "Who was elected as the Vice President of the Indian Agricultural Universities Association for 2027?",
+      "options": [
+       "Dr Dinesh Kumar",
+       "Dr Anupam Mishra",
+       "Dr Pradeep Multani",
+       "Dr A. Raghu"
+      ],
+      "answer": 1,
+      "explanation": "Dr Anupam Mishra was elected as the Vice President of IAUA for 2027."
+     },
+     "gk": [],
+     "importance": 6,
+     "en": {
+      "title": "Dr Anupam Mishra Elected Vice President of IAUA for 2027",
+      "one_liner": "Dr Anupam Mishra has been elected as the Vice President of the Indian Agricultural Universities Association for 2027.",
+      "summary": "Dr Anupam Mishra, Vice Chancellor of Central Agricultural University, Imphal, has been elected as the Vice President of the Indian Agricultural Universities Association for the year 2027. The election took place during the Annual General Body Meeting at Bihar Agricultural University, Sabour.",
+      "key_points": [
+       "Dr Anupam Mishra is the Vice Chancellor of Central Agricultural University, Imphal.",
+       "Elected as Vice President of Indian Agricultural Universities Association for 2027.",
+       "Election held on 29 November 2026 at Bihar Agricultural University, Sabour."
+      ]
+     }
+    },
+    {
+     "id": "2d1e9fcc6815",
+     "date": "2026-12-24",
+     "time": "2026-12-24T17:47+05:30",
+     "category": "science",
+     "region": "kerala",
+     "state": "Kerala",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354656",
+     "text": {
+      "title": "AIIA-iCAINE Partners with Kerala Startup Mission for Ayurveda Startups",
+      "one_liner": "AIIA-iCAINE signed an MoU with Kerala Startup Mission to provide specialized research and mentorship to Ayurveda startups.",
+      "summary": "The All India Institute of Ayurveda through its Incubation Centre for Ayurveda Innovation and Entrepreneurship (AIIA-iCAINE) partnered with Kerala Startup Mission via an MoU. The partnership offers Kerala-based Ayurveda innovators access to research, clinical expertise, artificial intelligence incubation, and mentorship to scale their market ventures.",
+      "key_points": [
+       "MoU signed between AIIA-iCAINE and Kerala Startup Mission in November 2026.",
+       "Provides research, clinical validation, and AI integration for Ayurveda startups.",
+       "MoU remains in force for an initial period of three years."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which institution signed an MoU with Kerala Startup Mission for Ayurveda startups?",
+       "options": [
+        "AIIA-iCAINE",
+        "AYUSHEXCIL",
+        "ICAR",
+        "CSIR"
+       ],
+       "answer": 0,
+       "explanation": "AIIA-iCAINE partnered with Kerala Startup Mission to boost Ayurveda startups."
+      },
+      {
+       "question": "What is the initial duration of the signed MoU between AIIA-iCAINE and KSUM?",
+       "options": [
+        "One year",
+        "Three years",
+        "Five years",
+        "Ten years"
+       ],
+       "answer": 1,
+       "explanation": "The MoU remains in force for an initial period of three years."
+      }
+     ],
+     "mcq": {
+      "question": "Which institution signed an MoU with Kerala Startup Mission for Ayurveda startups?",
+      "options": [
+       "AIIA-iCAINE",
+       "AYUSHEXCIL",
+       "ICAR",
+       "CSIR"
+      ],
+      "answer": 0,
+      "explanation": "AIIA-iCAINE partnered with Kerala Startup Mission to boost Ayurveda startups."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "AIIA-iCAINE Partners with Kerala Startup Mission for Ayurveda Startups",
+      "one_liner": "AIIA-iCAINE signed an MoU with Kerala Startup Mission to provide specialized research and mentorship to Ayurveda startups.",
+      "summary": "The All India Institute of Ayurveda through its Incubation Centre for Ayurveda Innovation and Entrepreneurship (AIIA-iCAINE) partnered with Kerala Startup Mission via an MoU. The partnership offers Kerala-based Ayurveda innovators access to research, clinical expertise, artificial intelligence incubation, and mentorship to scale their market ventures.",
+      "key_points": [
+       "MoU signed between AIIA-iCAINE and Kerala Startup Mission in November 2026.",
+       "Provides research, clinical validation, and AI integration for Ayurveda startups.",
+       "MoU remains in force for an initial period of three years."
+      ]
+     }
+    },
+    {
+     "id": "56219154b5de",
+     "date": "2026-12-24",
+     "time": "2026-12-24T17:47+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354633",
+     "text": {
+      "title": "AYUSHEXCIL and NatureFit HealthTech Sign Global Market MoU",
+      "one_liner": "AYUSHEXCIL and NatureFit HealthTech signed an MoU to promote Indian Ayush products and services globally.",
+      "summary": "AYUSHEXCIL and NatureFit HealthTech signed a Memorandum of Understanding in New Delhi to expand Indian Ayush products and services into international markets. Union Minister Shri Prataprao Jadhav emphasized a USD 300 billion target for the Ayush sector by 2047 and highlighted the implementation of the Ayush Quality Mark.",
+      "key_points": [
+       "MoU signed between AYUSHEXCIL and NatureFit HealthTech in New Delhi.",
+       "Union Minister Shri Prataprao Jadhav called for a USD 300 billion Ayush sector target by 2047.",
+       "Ayush Quality Mark granted in-principle approval to strengthen export standards."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What target has been set for the Ayush sector by the year 2047?",
+       "options": [
+        "USD 100 billion",
+        "USD 300 billion",
+        "USD 500 billion",
+        "USD 50 billion"
+       ],
+       "answer": 1,
+       "explanation": "Union Minister Shri Prataprao Jadhav called for a USD 300 billion Ayush sector by 2047."
+      },
+      {
+       "question": "Who signed the MoU with AYUSHEXCIL on behalf of NatureFit HealthTech?",
+       "options": [
+        "Shri Anurag Sharma",
+        "Dr. Pradeep Multani",
+        "Ms. Avneet Bhatia",
+        "Shri Prataprao Jadhav"
+       ],
+       "answer": 2,
+       "explanation": "The MoU was signed by Ms. Avneet Bhatia, Founder and CEO of NatureFit HealthTech."
+      }
+     ],
+     "mcq": {
+      "question": "What target has been set for the Ayush sector by the year 2047?",
+      "options": [
+       "USD 100 billion",
+       "USD 300 billion",
+       "USD 500 billion",
+       "USD 50 billion"
+      ],
+      "answer": 1,
+      "explanation": "Union Minister Shri Prataprao Jadhav called for a USD 300 billion Ayush sector by 2047."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "AYUSHEXCIL and NatureFit HealthTech Sign Global Market MoU",
+      "one_liner": "AYUSHEXCIL and NatureFit HealthTech signed an MoU to promote Indian Ayush products and services globally.",
+      "summary": "AYUSHEXCIL and NatureFit HealthTech signed a Memorandum of Understanding in New Delhi to expand Indian Ayush products and services into international markets. Union Minister Shri Prataprao Jadhav emphasized a USD 300 billion target for the Ayush sector by 2047 and highlighted the implementation of the Ayush Quality Mark.",
+      "key_points": [
+       "MoU signed between AYUSHEXCIL and NatureFit HealthTech in New Delhi.",
+       "Union Minister Shri Prataprao Jadhav called for a USD 300 billion Ayush sector target by 2047.",
+       "Ayush Quality Mark granted in-principle approval to strengthen export standards."
+      ]
+     }
+    },
+    {
+     "id": "e03e6a6df018",
+     "date": "2026-12-24",
+     "time": "2026-12-24T17:47+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "SSC",
+      "UPSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354658",
+     "text": {
+      "title": "India Post Payments Bank Crosses ₹2 Lakh Crore in DBT",
+      "one_liner": "India Post Payments Bank crossed the milestone of ₹2 lakh crore in Direct Benefit Transfers across the country.",
+      "summary": "India Post Payments Bank, a Government of India-owned bank under the Department of Posts, Ministry of Communications, crossed a major milestone by facilitating Direct Benefit Transfers exceeding ₹2 lakh crore to beneficiaries nationwide. The bank leverages the postal network of around 1,65,000 post offices and doorstep banking to bridge the gap between welfare programs and citizens, particularly in rural and remote regions.",
+      "key_points": [
+       "IPPB facilitated Direct Benefit Transfers exceeding ₹2 lakh crore.",
+       "IPPB was established under the Department of Posts and launched on September 1, 2018.",
+       "The bank operates through an extensive network comprising around 1,65,000 post offices.",
+       "Shri R. Viswesvaran serves as the MD and CEO of IPPB."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What milestone has India Post Payments Bank crossed in Direct Benefit Transfers?",
+       "options": [
+        "₹1 lakh crore",
+        "₹2 lakh crore",
+        "₹5 lakh crore",
+        "₹10 lakh crore"
+       ],
+       "answer": 1,
+       "explanation": "IPPB crossed the milestone of ₹2 lakh crore in Direct Benefit Transfers."
+      },
+      {
+       "question": "When was India Post Payments Bank launched?",
+       "options": [
+        "August 15, 2014",
+        "September 1, 2018",
+        "January 26, 2020",
+        "October 2, 2016"
+       ],
+       "answer": 1,
+       "explanation": "IPPB was launched on September 1, 2018."
+      }
+     ],
+     "mcq": {
+      "question": "What milestone has India Post Payments Bank crossed in Direct Benefit Transfers?",
+      "options": [
+       "₹1 lakh crore",
+       "₹2 lakh crore",
+       "₹5 lakh crore",
+       "₹10 lakh crore"
+      ],
+      "answer": 1,
+      "explanation": "IPPB crossed the milestone of ₹2 lakh crore in Direct Benefit Transfers."
+     },
+     "gk": [
+      "Headquarters of Ministry of Communications: New Delhi"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "India Post Payments Bank Crosses ₹2 Lakh Crore in DBT",
+      "one_liner": "India Post Payments Bank crossed the milestone of ₹2 lakh crore in Direct Benefit Transfers across the country.",
+      "summary": "India Post Payments Bank, a Government of India-owned bank under the Department of Posts, Ministry of Communications, crossed a major milestone by facilitating Direct Benefit Transfers exceeding ₹2 lakh crore to beneficiaries nationwide. The bank leverages the postal network of around 1,65,000 post offices and doorstep banking to bridge the gap between welfare programs and citizens, particularly in rural and remote regions.",
+      "key_points": [
+       "IPPB facilitated Direct Benefit Transfers exceeding ₹2 lakh crore.",
+       "IPPB was established under the Department of Posts and launched on September 1, 2018.",
+       "The bank operates through an extensive network comprising around 1,65,000 post offices.",
+       "Shri R. Viswesvaran serves as the MD and CEO of IPPB."
+      ]
+     }
+    },
+    {
+     "id": "3830598eabc7",
+     "date": "2026-12-24",
+     "time": "2026-12-24T17:47+05:30",
+     "category": "science",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354687",
+     "text": {
+      "title": "National Panchang Now Online in 14 Languages",
+      "one_liner": "The National Panchang is now available online free of cost in 14 languages, announced Union Minister Dr. Jitendra Singh.",
+      "summary": "The National Panchang is published in 14 languages and offered online free of cost, while the Positional Astronomy Centre in Kolkata is being developed as a Centre of Excellence under the India Meteorological Department. The National Calendar based on the Saka Era has been published since 1958 following recommendations of a committee headed by Professor Meghnad Saha.",
+      "key_points": [
+       "National Panchang is now published online free of cost in 14 languages.",
+       "Positional Astronomy Centre, Kolkata is being developed as a Centre of Excellence under IMD.",
+       "National Calendar based on the Saka Era commenced publication in 1958 under the guidance of a committee headed by Prof. Meghnad Saha.",
+       "PAC was formally inaugurated in Kolkata in 1980."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "In how many languages is the National Panchang now available online?",
+       "options": [
+        "10",
+        "12",
+        "14",
+        "22"
+       ],
+       "answer": 2,
+       "explanation": "The National Panchang is available online free of cost in 14 languages."
+      },
+      {
+       "question": "Who headed the committee that recommended the adoption of the Saka system as India's National Calendar?",
+       "options": [
+        "Prof. Meghnad Saha",
+        "Dr. Raman",
+        "Dr. Homi Bhabha",
+        "Prof. S. Chandrasekhar"
+       ],
+       "answer": 0,
+       "explanation": "The committee that recommended the Saka system as India's National Calendar was headed by Prof. Meghnad Saha."
+      }
+     ],
+     "mcq": {
+      "question": "In how many languages is the National Panchang now available online?",
+      "options": [
+       "10",
+       "12",
+       "14",
+       "22"
+      ],
+      "answer": 2,
+      "explanation": "The National Panchang is available online free of cost in 14 languages."
+     },
+     "gk": [
+      "Headquarters of India Meteorological Department: Lodhi Road",
+      "India Meteorological Department was established in 1875"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "National Panchang Now Online in 14 Languages",
+      "one_liner": "The National Panchang is now available online free of cost in 14 languages, announced Union Minister Dr. Jitendra Singh.",
+      "summary": "The National Panchang is published in 14 languages and offered online free of cost, while the Positional Astronomy Centre in Kolkata is being developed as a Centre of Excellence under the India Meteorological Department. The National Calendar based on the Saka Era has been published since 1958 following recommendations of a committee headed by Professor Meghnad Saha.",
+      "key_points": [
+       "National Panchang is now published online free of cost in 14 languages.",
+       "Positional Astronomy Centre, Kolkata is being developed as a Centre of Excellence under IMD.",
+       "National Calendar based on the Saka Era commenced publication in 1958 under the guidance of a committee headed by Prof. Meghnad Saha.",
+       "PAC was formally inaugurated in Kolkata in 1980."
+      ]
+     }
+    },
+    {
+     "id": "d902422cc71a",
+     "date": "2026-12-24",
+     "time": "2026-12-24T17:47+05:30",
+     "category": "polity",
+     "region": "goa",
+     "state": "Goa",
+     "tags": [
+      "State PSC",
+      "Police Bharti",
+      "SSC"
+     ],
+     "source_name": "PIB Mumbai",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354705",
+     "text": {
+      "title": "Goa University and VMSCL Launch ELIQ App for Voters",
+      "one_liner": "Goa University and V. M. Salgaocar College of Law launched the ELIQ web app for voter education and electoral literacy.",
+      "summary": "Goa University and V. M. Salgaocar College of Law launched the ELIQ (Electoral iQ) web app on December 22, 2026, to promote voter education and prevent malpractices. Built around the concept of Electoral IQ, the platform assesses users' understanding of voting procedures and rights. The platform incorporates Bhashini for translation into 22 languages and includes interactive tests, games, and educational stories.",
+      "key_points": [
+       "ELIQ web app was launched on December 22, 2026.",
+       "The initiative is a collaboration between Goa University and V. M. Salgaocar College of Law.",
+       "ELIQ assesses voter understanding through an Electoral IQ test, Seshan Test, stories, and games.",
+       "The platform incorporates Bhashini for translation into 22 languages."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the primary objective of the newly launched ELIQ web application?",
+       "options": [
+        "Digital banking",
+        "Voters' education and electoral literacy",
+        "Agricultural crop monitoring",
+        "Medical teleconsultation"
+       ],
+       "answer": 1,
+       "explanation": "ELIQ was launched to promote voters' education, electoral literacy, and prevent malpractices."
+      },
+      {
+       "question": "Which institutions collaborated to launch the ELIQ app?",
+       "options": [
+        "Goa University and V. M. Salgaocar College of Law",
+        "Delhi University and National Law University",
+        "Mumbai University and Tata Institute",
+        "Goa University and IIT Bombay"
+       ],
+       "answer": 0,
+       "explanation": "The ELIQ app was launched jointly by Goa University and V. M. Salgaocar College of Law."
+      }
+     ],
+     "mcq": {
+      "question": "What is the primary objective of the newly launched ELIQ web application?",
+      "options": [
+       "Digital banking",
+       "Voters' education and electoral literacy",
+       "Agricultural crop monitoring",
+       "Medical teleconsultation"
+      ],
+      "answer": 1,
+      "explanation": "ELIQ was launched to promote voters' education, electoral literacy, and prevent malpractices."
+     },
+     "gk": [
+      "Headquarters of Election Commission of India: New Delhi",
+      "Election Commission of India was established in 1950",
+      "Capital of Goa: Panaji"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "Goa University and VMSCL Launch ELIQ App for Voters",
+      "one_liner": "Goa University and V. M. Salgaocar College of Law launched the ELIQ web app for voter education and electoral literacy.",
+      "summary": "Goa University and V. M. Salgaocar College of Law launched the ELIQ (Electoral iQ) web app on December 22, 2026, to promote voter education and prevent malpractices. Built around the concept of Electoral IQ, the platform assesses users' understanding of voting procedures and rights. The platform incorporates Bhashini for translation into 22 languages and includes interactive tests, games, and educational stories.",
+      "key_points": [
+       "ELIQ web app was launched on December 22, 2026.",
+       "The initiative is a collaboration between Goa University and V. M. Salgaocar College of Law.",
+       "ELIQ assesses voter understanding through an Electoral IQ test, Seshan Test, stories, and games.",
+       "The platform incorporates Bhashini for translation into 22 languages."
+      ]
+     }
+    },
+    {
+     "id": "2879ed294a57",
+     "date": "2026-12-24",
+     "time": "2026-12-24T17:47+05:30",
+     "category": "national",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354736",
+     "text": {
+      "title": "MDoNER Year End Review Highlights Infrastructure Growth in North East",
+      "one_liner": "MDoNER completed 171 projects and sanctioned 25 new infrastructure projects in the North Eastern Region during 2026-27.",
+      "summary": "The Ministry of Development of North Eastern Region released its year-end review, highlighting significant infrastructure momentum with 171 projects completed and 25 new projects sanctioned in 2026-27. The review covers progress under key schemes like PM-DevINE, NESIDS-Roads, NESIDS-OTRI, and SoNEC. It also noted the 73rd Plenary Session of the North Eastern Council held in Shillong.",
+      "key_points": [
+       "171 projects completed and 25 new projects sanctioned in 2026-27.",
+       "Schemes include PM-DevINE, NESIDS-Roads, NESIDS-OTRI, and SoNEC.",
+       "The 73rd Plenary Session of NEC was held on June 4, 2026, in Shillong, Meghalaya.",
+       "Total sanctioned projects across schemes reached 3,779 with an approved cost of Rs. 51,206.55 crore."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many new projects were sanctioned by MDoNER in 2026-27 as per the year-end review?",
+       "options": [
+        "15",
+        "25",
+        "171",
+        "130"
+       ],
+       "answer": 1,
+       "explanation": "MDoNER sanctioned 25 new projects in the North Eastern Region during 2026-27."
+      },
+      {
+       "question": "Where was the 73rd Plenary Session of the North Eastern Council held?",
+       "options": [
+        "Guwahati",
+        "Imphal",
+        "Shillong",
+        "Aizawl"
+       ],
+       "answer": 2,
+       "explanation": "The 73rd Plenary Session of NEC was held on June 4, 2026, at the State Convention Centre in Shillong, Meghalaya."
+      }
+     ],
+     "mcq": {
+      "question": "How many new projects were sanctioned by MDoNER in 2026-27 as per the year-end review?",
+      "options": [
+       "15",
+       "25",
+       "171",
+       "130"
+      ],
+      "answer": 1,
+      "explanation": "MDoNER sanctioned 25 new projects in the North Eastern Region during 2026-27."
+     },
+     "gk": [
+      "Ministry of Development of North Eastern Region was established in 2001"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "MDoNER Year End Review Highlights Infrastructure Growth in North East",
+      "one_liner": "MDoNER completed 171 projects and sanctioned 25 new infrastructure projects in the North Eastern Region during 2026-27.",
+      "summary": "The Ministry of Development of North Eastern Region released its year-end review, highlighting significant infrastructure momentum with 171 projects completed and 25 new projects sanctioned in 2026-27. The review covers progress under key schemes like PM-DevINE, NESIDS-Roads, NESIDS-OTRI, and SoNEC. It also noted the 73rd Plenary Session of the North Eastern Council held in Shillong.",
+      "key_points": [
+       "171 projects completed and 25 new projects sanctioned in 2026-27.",
+       "Schemes include PM-DevINE, NESIDS-Roads, NESIDS-OTRI, and SoNEC.",
+       "The 73rd Plenary Session of NEC was held on June 4, 2026, in Shillong, Meghalaya.",
+       "Total sanctioned projects across schemes reached 3,779 with an approved cost of Rs. 51,206.55 crore."
+      ]
+     }
+    },
+    {
+     "id": "1caac5d05639",
+     "date": "2026-12-24",
+     "time": "2026-12-24T17:47+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354713",
+     "text": {
+      "title": "Rural Households in Drought-Affected Areas Get 175 Days Employment",
+      "one_liner": "The Ministry of Rural Development approved an additional 50 days of guaranteed employment under Viksit Bharat–G RAM G in drought-affected areas.",
+      "summary": "The Ministry of Rural Development approved an additional 50 days of guaranteed employment under Viksit Bharat–G RAM G for rural households in notified drought-affected areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana, and Maharashtra. This brings the total guaranteed unskilled wage employment to 175 days for the financial year 2026-27. Women's participation accounted for 61.20 per cent of total person-days generated.",
+      "key_points": [
+       "Beneficiary states: Karnataka, Andhra Pradesh, Rajasthan, Telangana, and Maharashtra.",
+       "Total guaranteed employment increased from 125 days to 175 days for financial year 2026-27.",
+       "Women's participation accounted for 61.20 per cent of total person-days generated.",
+       "Share of Scheduled Caste workers rose to 19.10 per cent under Viksit Bharat–G RAM G."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many total days of guaranteed employment are now available in notified drought-affected areas of the five states for 2026-27?",
+       "options": [
+        "100 days",
+        "125 days",
+        "150 days",
+        "175 days"
+       ],
+       "answer": 3,
+       "explanation": "Rural households in notified drought-affected areas are eligible for 175 days of guaranteed unskilled wage employment in 2026-27."
+      },
+      {
+       "question": "What was the percentage of women's participation in rural employment activities under Viksit Bharat–G RAM G?",
+       "options": [
+        "50.50 per cent",
+        "61.20 per cent",
+        "79.00 per cent",
+        "19.10 per cent"
+       ],
+       "answer": 1,
+       "explanation": "Women accounted for 61.20 per cent of the total person-days generated under the programme."
+      }
+     ],
+     "mcq": {
+      "question": "How many total days of guaranteed employment are now available in notified drought-affected areas of the five states for 2026-27?",
+      "options": [
+       "100 days",
+       "125 days",
+       "150 days",
+       "175 days"
+      ],
+      "answer": 3,
+      "explanation": "Rural households in notified drought-affected areas are eligible for 175 days of guaranteed unskilled wage employment in 2026-27."
+     },
+     "gk": [],
+     "importance": 9,
+     "en": {
+      "title": "Rural Households in Drought-Affected Areas Get 175 Days Employment",
+      "one_liner": "The Ministry of Rural Development approved an additional 50 days of guaranteed employment under Viksit Bharat–G RAM G in drought-affected areas.",
+      "summary": "The Ministry of Rural Development approved an additional 50 days of guaranteed employment under Viksit Bharat–G RAM G for rural households in notified drought-affected areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana, and Maharashtra. This brings the total guaranteed unskilled wage employment to 175 days for the financial year 2026-27. Women's participation accounted for 61.20 per cent of total person-days generated.",
+      "key_points": [
+       "Beneficiary states: Karnataka, Andhra Pradesh, Rajasthan, Telangana, and Maharashtra.",
+       "Total guaranteed employment increased from 125 days to 175 days for financial year 2026-27.",
+       "Women's participation accounted for 61.20 per cent of total person-days generated.",
+       "Share of Scheduled Caste workers rose to 19.10 per cent under Viksit Bharat–G RAM G."
+      ]
+     }
+    },
+    {
+     "id": "258c09f74907",
+     "date": "2026-12-24",
+     "time": "2026-12-24T17:47+05:30",
+     "category": "science",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354715",
+     "text": {
+      "title": "TDB-DST Announces 23 Projects Under Second Cohort of RDI Scheme",
+      "one_liner": "TDB-DST announced 23 projects under the second cohort of the RDI Scheme, committing Rs. 1,214.33 crore in financial support.",
+      "summary": "The Technology Development Board under the Department of Science and Technology announced the second cohort of 23 projects under the Research, Development and Innovation Scheme, committing Rs. 1,214.33 crore against a cumulative project cost of Rs. 5,699.68 crore. The projects focus on emerging technologies including Deep Tech, AI, biotechnology, medical devices, and clean energy to foster indigenous innovation and reduce import dependence.",
+      "key_points": [
+       "23 projects announced under the Second Cohort of the RDI Scheme.",
+       "Committed RDI support is Rs. 1,214.33 crore against a cumulative project cost of Rs. 5,699.68 crore.",
+       "Announcement follows an agreement between TDB and ANRF for an additional Rs. 3,000 crore.",
+       "Sectors covered include Artificial Intelligence, biotechnology, quantum technologies, and advanced manufacturing."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many projects were announced under the Second Cohort of the RDI Scheme?",
+       "options": [
+        "15",
+        "23",
+        "45",
+        "160"
+       ],
+       "answer": 1,
+       "explanation": "The Technology Development Board announced 23 projects under the second cohort of the RDI Scheme."
+      },
+      {
+       "question": "What is the total committed RDI support amount for the 23 projects in the second cohort?",
+       "options": [
+        "Rs. 1,214.33 crore",
+        "Rs. 3,000 crore",
+        "Rs. 5,699.68 crore",
+        "Rs. 160 crore"
+       ],
+       "answer": 0,
+       "explanation": "TDB committed Rs. 1,214.33 crore in RDI support against a cumulative project cost of Rs. 5,699.68 crore."
+      }
+     ],
+     "mcq": {
+      "question": "How many projects were announced under the Second Cohort of the RDI Scheme?",
+      "options": [
+       "15",
+       "23",
+       "45",
+       "160"
+      ],
+      "answer": 1,
+      "explanation": "The Technology Development Board announced 23 projects under the second cohort of the RDI Scheme."
+     },
+     "gk": [
+      "Headquarters of Travancore Devaswom Board: Thiruvananthapuram"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "TDB-DST Announces 23 Projects Under Second Cohort of RDI Scheme",
+      "one_liner": "TDB-DST announced 23 projects under the second cohort of the RDI Scheme, committing Rs. 1,214.33 crore in financial support.",
+      "summary": "The Technology Development Board under the Department of Science and Technology announced the second cohort of 23 projects under the Research, Development and Innovation Scheme, committing Rs. 1,214.33 crore against a cumulative project cost of Rs. 5,699.68 crore. The projects focus on emerging technologies including Deep Tech, AI, biotechnology, medical devices, and clean energy to foster indigenous innovation and reduce import dependence.",
+      "key_points": [
+       "23 projects announced under the Second Cohort of the RDI Scheme.",
+       "Committed RDI support is Rs. 1,214.33 crore against a cumulative project cost of Rs. 5,699.68 crore.",
+       "Announcement follows an agreement between TDB and ANRF for an additional Rs. 3,000 crore.",
+       "Sectors covered include Artificial Intelligence, biotechnology, quantum technologies, and advanced manufacturing."
+      ]
+     }
+    },
+    {
+     "id": "4de2449f9c88",
+     "date": "2026-12-24",
+     "time": "2026-12-24T17:47+05:30",
+     "category": "culture",
+     "region": "chhattisgarh",
+     "state": "Chhattisgarh",
+     "tags": [
+      "State PSC",
+      "SSC",
+      "Police Bharti",
+      "WBCS"
+     ],
+     "source_name": "PIB Raipur",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354752",
+     "text": {
+      "title": "Grand Aadi Bazaar Showcasing Tribal Art Opens in Bilaspur",
+      "one_liner": "A ten-day Aadi Bazaar began in Bilaspur on December 26 to showcase tribal art, crafts, and traditional products from across India.",
+      "summary": "TRIFED under the Ministry of Tribal Affairs organized a ten-day Aadi Bazaar at Raghvendra Bhawan in Bilaspur from December 26, 2026, to January 4, 2027. Inaugurated by MLA Amar Agrawal, the event features about 30 tribal artisans, including 15 from Chhattisgarh and 15 from other states, displaying traditional handicrafts and handloom textiles under the TRIBES INDIA brand.",
+      "key_points": [
+       "Event held at Raghvendra Bhawan, Bilaspur, from December 26, 2026, to January 4, 2027.",
+       "Organized by TRIFED, Ministry of Tribal Affairs.",
+       "Features around 30 tribal artisans (15 from Chhattisgarh and 15 from other states).",
+       "Aims to promote tribal art, handlooms, and sustainable livelihoods under the TRIBES INDIA brand."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where is the ten-day 'Aadi Bazaar' being organized starting December 26, 2026?",
+       "options": [
+        "Raipur",
+        "Bilaspur",
+        "Korba",
+        "Durg"
+       ],
+       "answer": 1,
+       "explanation": "The Aadi Bazaar is being organized at Raghvendra Bhawan in Bilaspur."
+      },
+      {
+       "question": "How many tribal artisans are participating in the Bilaspur Aadi Bazaar?",
+       "options": [
+        "15",
+        "30",
+        "45",
+        "60"
+       ],
+       "answer": 1,
+       "explanation": "Approximately 30 tribal artisans are participating in the event, consisting of 15 from Chhattisgarh and 15 from other states."
+      }
+     ],
+     "mcq": {
+      "question": "Where is the ten-day 'Aadi Bazaar' being organized starting December 26, 2026?",
+      "options": [
+       "Raipur",
+       "Bilaspur",
+       "Korba",
+       "Durg"
+      ],
+      "answer": 1,
+      "explanation": "The Aadi Bazaar is being organized at Raghvendra Bhawan in Bilaspur."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "Grand Aadi Bazaar Showcasing Tribal Art Opens in Bilaspur",
+      "one_liner": "A ten-day Aadi Bazaar began in Bilaspur on December 26 to showcase tribal art, crafts, and traditional products from across India.",
+      "summary": "TRIFED under the Ministry of Tribal Affairs organized a ten-day Aadi Bazaar at Raghvendra Bhawan in Bilaspur from December 26, 2026, to January 4, 2027. Inaugurated by MLA Amar Agrawal, the event features about 30 tribal artisans, including 15 from Chhattisgarh and 15 from other states, displaying traditional handicrafts and handloom textiles under the TRIBES INDIA brand.",
+      "key_points": [
+       "Event held at Raghvendra Bhawan, Bilaspur, from December 26, 2026, to January 4, 2027.",
+       "Organized by TRIFED, Ministry of Tribal Affairs.",
+       "Features around 30 tribal artisans (15 from Chhattisgarh and 15 from other states).",
+       "Aims to promote tribal art, handlooms, and sustainable livelihoods under the TRIBES INDIA brand."
+      ]
+     }
+    },
+    {
      "id": "81ccd27ab801",
      "date": "2026-12-24",
      "time": "2026-12-24T13:51+05:30",

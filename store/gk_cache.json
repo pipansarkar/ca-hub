@@ -5571,5 +5571,62 @@
 "mr": "नीती आयोग ची स्थापना: 2015"
 }
 ]
+},
+"organisation:True:ministry of fisheries, animal husbandry & dairying": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:True:national fisheries development board": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:True:central agricultural university": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:True:indian agricultural universities association": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:True:bihar agricultural university": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:True:kerala startup mission": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:False:naturefit healthtech": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:True:positional astronomy centre": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:True:goa university": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:True:election commission of india": {
+"at": "2026-12-24",
+"facts": [
+{
+"en": "Headquarters of Election Commission of India: New Delhi",
+"bn": "ভারতের নির্বাচন কমিশন-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "भारत निर्वाचन आयोग का मुख्यालय: नई दिल्ली",
+"mr": "भारतीय निवडणूक आयोग चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Election Commission of India was established in 1950",
+"bn": "ভারতের নির্বাচন কমিশন প্রতিষ্ঠিত হয় 1950 সালে",
+"hi": "भारत निर्वाचन आयोग की स्थापना: 1950",
+"mr": "भारतीय निवडणूक आयोग ची स्थापना: 1950"
+}
+]
+},
+"organisation:True:tribal cooperative marketing development federation of india limited": {
+"at": "2026-12-24",
+"facts": []
 }
 }

@@ -1,5 +1,2479 @@
 [
  {
+  "id": "6ef8682c50ca",
+  "date": "2026-12-24",
+  "time": "2026-12-24T17:47+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354579",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Cabinet Approves 6-Laning of Hyderabad-Vijayawada Section of NH-65",
+    "one_liner": "CCEA approved the 6-laning of the Hyderabad-Vijayawada Section of NH-65 spanning 226.30 km at a capital cost of Rs.10,287.08 crore.",
+    "summary": "The Cabinet Committee on Economic Affairs approved the 6-laning of the Hyderabad-Vijayawada Section of NH-65 spanning a total length of 226.30 km across Telangana and Andhra Pradesh. Built on BOT (Toll) mode with a capital cost of Rs.10,287.08 crore, the project aims to reduce travel time from 4.5 hours to 3 hours. It includes access-controlled corridors, greenfield bypasses, and multi-nodal economic integrations.",
+    "points": [
+     "Total length of the approved NH-65 section is 226.30 km.",
+     "Total capital cost of the project is Rs.10,287.08 crore.",
+     "The project will be implemented under BOT (Toll) mode in two packages over 2.5 years."
+    ],
+    "static_gk": "National Highway 65 (NH 65) connects Pune in Maharashtra to Machilipatnam in Andhra Pradesh.",
+    "mcqs": [
+     {
+      "question": "What is the total capital cost approved for the 6-laning of the Hyderabad-Vijayawada section of NH-65?",
+      "options": [
+       "Rs.8,540.20 crore",
+       "Rs.10,287.08 crore",
+       "Rs.11,220.00 crore",
+       "Rs.7,389.00 crore"
+      ],
+      "explanation": "The total capital cost for the 6-laning of NH-65 project is Rs.10,287.08 crore."
+     },
+     {
+      "question": "What is the total length of the approved Hyderabad-Vijayawada section of NH-65?",
+      "options": [
+       "163.00 km",
+       "181.30 km",
+       "226.30 km",
+       "245.50 km"
+      ],
+      "explanation": "The 6-laning is approved for a total length of 226.30 km."
+     }
+    ]
+   },
+   "hi": {
+    "title": "मंत्रिमंडल ने NH-65 के हैदराबाद-विजयवाड़ा खंड को 6-लेन का बनाने की मंजूरी दी",
+    "one_liner": "CCEA (आर्थिक मामलों की मंत्रिमंडलीय समिति) ने 10,287.08 करोड़ रुपये की पूंजीगत लागत के साथ 226.30 किमी लंबाई वाले NH-65 के हैदराबाद-विजयवाड़ा खंड को 6-लेन का बनाने की मंजूरी दी।",
+    "summary": "आर्थिक मामलों की मंत्रिमंडलीय समिति ने तेलंगाना और आंध्र प्रदेश में कुल 226.30 किमी लंबाई वाले NH-65 के हैदराबाद-विजयवाड़ा खंड को 6-लेन का बनाने की मंजूरी दी। 10,287.08 करोड़ रुपये की पूंजीगत लागत के साथ BOT (टोल) मोड पर निर्मित, इस परियोजना का उद्देश्य यात्रा के समय को 4.5 घंटे से घटाकर 3 घंटे करना है। इसमें एक्सेस-नियंत्रित कॉरिडोर, ग्रीनफील्ड बायपास और बहु-नोडल आर्थिक एकीकरण शामिल हैं।",
+    "points": [
+     "स्वीकृत NH-65 खंड की कुल लंबाई 226.30 किमी है।",
+     "परियोजना की कुल पूंजीगत लागत 10,287.08 करोड़ रुपये है।",
+     "यह परियोजना 2.5 वर्षों में दो पैकेजों में BOT (टोल) मोड के तहत क्रियान्वित की जाएगी।"
+    ],
+    "static_gk": "राष्ट्रीय राजमार्ग 65 (NH 65) महाराष्ट्र में पुणे को आंध्र प्रदेश में मछलीपट्टनम से जोड़ता है।",
+    "mcqs": [
+     {
+      "question": "NH-65 के हैदराबाद-विजयवाड़ा खंड को 6-लेन का बनाने के लिए स्वीकृत कुल पूंजीगत लागत क्या है?",
+      "options": [
+       "8,540.20 करोड़ रुपये",
+       "10,287.08 करोड़ रुपये",
+       "11,220.00 करोड़ रुपये",
+       "7,389.00 करोड़ रुपये"
+      ],
+      "explanation": "NH-65 परियोजना को 6-लेन का बनाने की कुल पूंजीगत लागत 10,287.08 करोड़ रुपये है।"
+     },
+     {
+      "question": "NH-65 के स्वीकृत हैदराबाद-विजयवाड़ा खंड की कुल लंबाई कितनी है?",
+      "options": [
+       "163.00 किमी",
+       "181.30 किमी",
+       "226.30 किमी",
+       "245.50 किमी"
+      ],
+      "explanation": "कुल 226.30 किमी लंबाई के लिए 6-लेन बनाने की मंजूरी दी गई है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "मंत्रीमंडळाकडून एनएच-६५ (NH-65) च्या हैदराबाद-विजयवाडा विभागाच्या ६-पदरीकरणास मंजुरी",
+    "one_liner": "आर्थिक बाबींच्या मंत्रीमंडळ समितीने (CCEA) १०,२८७.०८ कोटी रुपये भांडवली खर्चासह २२६.३० किमी पसरलेल्या एनएच-६५ (NH-65) च्या हैदराबाद-विजयवाडा विभागाच्या ६-पदरीकरणास मंजुरी दिली.",
+    "summary": "आर्थिक बाबींच्या मंत्रीमंडळ समितीने (CCEA) तेलंगणा आणि आंध्र प्रदेशमध्ये एकूण २२६.३० किमी लांबीच्या एनएच-६५ (NH-65) च्या हैदराबाद-विजयवाडा विभागाच्या ६-पदरीकरणास मंजुरी दिली. १०,२८७.०८ कोटी रुपये भांडवली खर्चासह बीओटी (BOT - Toll) पद्धतीने बांधण्यात येणाऱ्या या प्रकल्पाचा उद्देश प्रवासाचा वेळ ४.५ तासांवरून ३ तासांपर्यंत कमी करणे हा आहे. यात प्रवेश-नियंत्रित कॉरिडॉर, ग्रीनफिल्ड बायपास आणि बहु-स्तरीय आर्थिक एकात्मतेचा समावेश आहे.",
+    "points": [
+     "मान्यताप्राप्त एनएच-६५ (NH-65) विभागाची एकूण लांबी २२६.३० किमी आहे.",
+     "प्रकल्पाचा एकूण भांडवली खर्च १०,२८७.०८ कोटी रुपये आहे.",
+     "हा प्रकल्प दोन पॅकेजमध्ये २.५ वर्षांत बीओटी (BOT - Toll) पद्धती अंतर्गत राबविला जाईल."
+    ],
+    "static_gk": "राष्ट्रीय महामार्ग ६५ (NH 65) महाराष्ट्रातील पुणे ते आंध्र प्रदेशमधील मछिलीपट्टणम यांना जोडतो.",
+    "mcqs": [
+     {
+      "question": "एनएच-६५ (NH-65) च्या हैदराबाद-विजयवाडा विभागाच्या ६-पदरीकरणासाठी मंजूर करण्यात आलेला एकूण भांडवली खर्च किती आहे?",
+      "options": [
+       "८,५४०.२० कोटी रुपये",
+       "१०,२८७.०८ कोटी रुपये",
+       "११,२२०.०० कोटी रुपये",
+       "७,३८९.०० कोटी रुपये"
+      ],
+      "explanation": "एनएच-६५ (NH-65) च्या ६-पदरीकरण प्रकल्पाचा एकूण भांडवली खर्च १०,२८७.०८ कोटी रुपये आहे."
+     },
+     {
+      "question": "मान्यताप्राप्त एनएच-६५ (NH-65) च्या हैदराबाद-विजयवाडा विभागाची एकूण लांबी किती आहे?",
+      "options": [
+       "१६३.०० किमी",
+       "१८१.३० किमी",
+       "२२६.३० किमी",
+       "२४५.५० किमी"
+      ],
+      "explanation": "६-पदरीकरणास एकूण २२६.३० किमी लांबीसाठी मान्यता देण्यात आली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Cabinet Committee on Economic Affairs",
+    "short": "CCEA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Telangana",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Andhra Pradesh",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Capital of Telangana: Hyderabad",
+    "bn": "তেলেঙ্গানা-এর রাজধানী: হায়দরাবাদ",
+    "hi": "तेलंगाना की राजधानी: हैदराबाद",
+    "mr": "तेलंगणा ची राजधानी: हैदराबाद"
+   },
+   {
+    "en": "Capital of Andhra Pradesh: Amaravati",
+    "bn": "অন্ধ্রপ্রদেশ-এর রাজধানী: অমরাবতী, অন্ধ্রপ্রদেশ",
+    "hi": "आन्ध्र प्रदेश की राजधानी: अमरावती, आन्ध्र प्रदेश",
+    "mr": "आंध्र प्रदेश ची राजधानी: अमरावती"
+   }
+  ]
+ },
+ {
+  "id": "5c595ca2d472",
+  "date": "2026-12-24",
+  "time": "2026-12-24T17:47+05:30",
+  "region": "odisha",
+  "category": "economy",
+  "tags": [
+   "Railways",
+   "State PSC",
+   "SSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354574",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Odisha: Cabinet Approves Two New Railway Lines Under HAM",
+    "one_liner": "CCEA approved two new railway lines in Odisha spanning about 163 km under the Hybrid Annuity Model worth Rs.11,220 crore.",
+    "summary": "The Cabinet Committee on Economic Affairs approved two new railway projects in Odisha involving an estimated capital cost of Rs.11,220 crore under the Public Private Partnership Hybrid Annuity Model (HAM). The projects comprise the Budhapank–Luburi New Single Line (113 km) and Balaram–Putagadia–Tentuloi New Single Line (50 km). These lines aim to strengthen coal evacuation from Talcher Coalfields and enhance mineral corridors.",
+    "points": [
+     "Total estimated capital cost of the two railway projects in Odisha is Rs.11,220 crore.",
+     "Total length added to the railway network is about 163 km.",
+     "Projects are implemented via PPP Hybrid Annuity Model (HAM), marking a first for Indian Railways."
+    ],
+    "static_gk": "Talcher Coalfields are located in the Angul district of Odisha.",
+    "mcqs": [
+     {
+      "question": "What is the total estimated capital cost for the two new railway lines approved in Odisha?",
+      "options": [
+       "Rs.10,287 crore",
+       "Rs.11,220 crore",
+       "Rs.73,890 crore",
+       "Rs.19,204 crore"
+      ],
+      "explanation": "The total estimated capital cost of the two Odisha railway projects is Rs. 11,220 crore."
+     },
+     {
+      "question": "Under which model are the two new railway lines in Odisha being implemented?",
+      "options": [
+       "Engineering, Procurement and Construction (EPC)",
+       "Build-Operate-Transfer (BOT)",
+       "Hybrid Annuity Model (HAM)",
+       "Design-Build-Finance-Operate-Transfer (DBFOT)"
+      ],
+      "explanation": "The projects will be implemented through a Public-Private Partnership under the Hybrid Annuity Model (HAM)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ওড়িশা: মন্ত্রিসভা HAM-এর অধীনে দুটি নতুন রেললাইন অনুমোদন করেছে",
+    "one_liner": "CCEA হাইব্রিড অ্যানুইটি মডেলের অধীনে প্রায় ১৬৩ কিমি জুড়ে ওড়িশায় ১১,২২০ কোটি টাকা মূল্যের দুটি নতুন রেললাইন অনুমোদন করেছে।",
+    "summary": "অর্থনৈতিক বিষয়ক ক্যাবিনেট কমিটি (CCEA) পাবলিক প্রাইভেট পার্টনারশিপ হাইব্রিড অ্যানুইটি মডেলের (HAM) অধীনে আনুমানিক ১১,২২০ কোটি টাকা মূলধন ব্যয়ে ওড়িশায় দুটি নতুন রেলওয়ে প্রকল্প অনুমোদন করেছে। প্রকল্পগুলির মধ্যে রয়েছে বুধপঙ্ক-লুবুরি নতুন একক লাইন (১১৩ কিমি) এবং বলরাম-পুতগাদিয়া-তেনতুলোই নতুন একক লাইন (৫০ কিমি)। এই লাইনগুলির লক্ষ্য তালচের কয়লা ক্ষেত্র থেকে কয়লা নিষ্কাশন জোরদার করা এবং খনিজ করিডোর বৃদ্ধি করা।",
+    "points": [
+     "ওড়িশার দুটি রেলওয়ে প্রকল্পের মোট আনুমানিক মূলধন ব্যয় ১১,২২০ কোটি টাকা।",
+     "রেল নেটওয়ার্কে যোগ করা মোট দৈর্ঘ্য প্রায় ১৬৩ কিমি।",
+     "প্রকল্পগুলি পিপিই হাইব্রিড অ্যানুইটি মডেলের (HAM) মাধ্যমে বাস্তবায়িত হচ্ছে, যা ভারতীয় রেলওয়ের জন্য প্রথম।"
+    ],
+    "static_gk": "তালচের কয়লা ক্ষেত্র ওড়িশার অনুগুল জেলায় অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "ওড়িশায় অনুমোদিত দুটি নতুন রেললাইনের মোট আনুমানিক মূলধন ব্যয় কত?",
+      "options": [
+       "১০,২৮৭ কোটি টাকা",
+       "১১,২২০ কোটি টাকা",
+       "৭৩,৮৯০ কোটি টাকা",
+       "১৯,২০৪ কোটি টাকা"
+      ],
+      "explanation": "ওড়িশার দুটি রেলওয়ে প্রকল্পের মোট আনুমানিক মূলধন ব্যয় হল ১১,২২০ কোটি টাকা।"
+     },
+     {
+      "question": "ওড়িশায় কোন মডেলের অধীনে দুটি নতুন রেললাইন বাস্তবায়িত হচ্ছে?",
+      "options": [
+       "ইঞ্জিনিয়ারিং, প্রকিউরমেন্ট অ্যান্ড কনস্ট্রাকশন (EPC)",
+       "বিল্ড-অপারেট-ট্রান্সফার (BOT)",
+       "হাইব্রিড অ্যানুইটি মডেল (HAM)",
+       "ডিজাইন-বিল্ড-ফাইন্যান্স-অপারেট-ট্রান্সফার (DBFOT)"
+      ],
+      "explanation": "প্রকল্পগুলি হাইব্রিড অ্যানুইটি মডেলের (HAM) অধীনে পাবলিক-প্রাইভেট পার্টনারশিপের মাধ্যমে বাস্তবায়িত হবে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "ओडिशा: मंत्रिमंडल ने HAM के तहत दो नई रेलवे लाइनों को मंजूरी दी",
+    "one_liner": "CCEA (आर्थिक मामलों की मंत्रिमंडलीय समिति) ने 11,220 करोड़ रुपये की हाइब्रिड एन्युइटी मॉडल के तहत ओडिशा में लगभग 163 किमी लंबी दो नई रेलवे लाइनों को मंजूरी दी।",
+    "summary": "आर्थिक मामलों की मंत्रिमंडलीय समिति ने पब्लिक प्राइवेट पार्टनरशिप हाइब्रिड एन्युइटी मॉडल (HAM) के तहत अनुमानित 11,220 करोड़ रुपये की पूंजीगत लागत वाली ओडिशा की दो नई रेलवे परियोजनाओं को मंजूरी दी। इन परियोजनाओं में बुधपंक-लुबुरी नई सिंगल लाइन (113 किमी) और बलराम-पुटगदिया-तेंदुलोई नई सिंगल लाइन (50 किमी) शामिल हैं। इन लाइनों का उद्देश्य तालचेर कोलफील्ड्स से कोयला निकासी को मजबूत करना और खनिज कॉरिडोर को बढ़ाना है।",
+    "points": [
+     "ओडिशा में दो रेलवे परियोजनाओं की कुल अनुमानित पूंजीगत लागत 11,220 करोड़ रुपये है।",
+     "रेलवे नेटवर्क में जोड़ी गई कुल लंबाई लगभग 163 किमी है।",
+     "परियोजनाएं पीपीपी हाइब्रिड एन्युइटी मॉडल (HAM) के माध्यम से कार्यान्वित की जाती हैं, जो भारतीय रेलवे के लिए एक पहली मिसाल है।"
+    ],
+    "static_gk": "तालचेर कोलफील्ड्स ओडिशा के अंगुल जिले में स्थित हैं।",
+    "mcqs": [
+     {
+      "question": "ओडिशा में स्वीकृत दो नई रेलवे लाइनों के लिए कुल अनुमानित पूंजीगत लागत क्या है?",
+      "options": [
+       "10,287 करोड़ रुपये",
+       "11,220 करोड़ रुपये",
+       "73,890 करोड़ रुपये",
+       "19,204 करोड़ रुपये"
+      ],
+      "explanation": "ओडिशा की दो रेलवे परियोजनाओं की कुल अनुमानित पूंजीगत लागत 11,220 करोड़ रुपये है।"
+     },
+     {
+      "question": "ओडिशा में दो नई रेलवे लाइनें किस मॉडल के तहत क्रियान्वित की जा रही हैं?",
+      "options": [
+       "इंजीनियरिंग, प्रोक्योरमेंट एंड कंस्ट्रक्शन (EPC)",
+       "बिल्ड-ऑपरेट-ट्रांसफर (BOT)",
+       "हाइब्रिड एन्युइटी मॉडल (HAM)",
+       "डिजाइन-बिल्ड-फाइनेंस-ऑपरेट-ट्रांसफर (DBFOT)"
+      ],
+      "explanation": "ये परियोजनाएं हाइब्रिड एन्युइटी मॉडल (HAM) के तहत पब्लिक-प्राइवेट पार्टनरशिप के माध्यम से क्रियान्वित की जाएंगी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "ओडिशा: मंत्रीमंडळाकडून एचएएम (HAM) अंतर्गत दोन नवीन रेल्वे मार्गांना मंजुरी",
+    "one_liner": "आर्थिक बाबींच्या मंत्रीमंडळ समितीने (CCEA) हायब्रिड एन्युइटी मॉडेल (HAM) अंतर्गत सुमारे १६३ किमी पसरलेल्या ओडिशातील दोन नवीन रेल्वे मार्गांना ११,२२० कोटी रुपये खर्चासह मंजुरी दिली.",
+    "summary": "आर्थिक बाबींच्या मंत्रीमंडळ समितीने (CCEA) सार्वजनिक-खाजगी भागीदारी हायब्रिड एन्युइटी मॉडेल (HAM) अंतर्गत अंदाजे ११,२२० कोटी रुपये भांडवली खर्चाच्या ओडिशातील दोन नवीन रेल्वे प्रकल्पांना मंजुरी दिली. या प्रकल्पांमध्ये बुधपंक-लुबुरी नवीन एकेरी मार्ग (११३ किमी) आणि बलराम-पुटगडिया-तंतुलोई नवीन एकेरी मार्ग (५० किमी) यांचा समावेश आहे. या रेल्वे मार्गांचा उद्देश तल्चेर कोळसा क्षेत्रांमधून (Talcher Coalfields) कोळसा काढणी मजबूत करणे आणि खनिज कॉरिडॉर वाढवणे हा आहे.",
+    "points": [
+     "ओडिशातील दोन रेल्वे प्रकल्पांचा एकूण अंदाजित भांडवली खर्च ११,२२० कोटी रुपये आहे.",
+     "रेल्वे नेटवर्कमध्ये जोडलेली एकूण लांबी सुमारे १६३ किमी आहे.",
+     "भारतीय रेल्वेच्या इतिहासात प्रथमच हे प्रकल्प पीपीपी हायब्रिड एन्युइटी मॉडेल (HAM) द्वारे राबवले जात आहेत."
+    ],
+    "static_gk": "तल्चेर कोळसा क्षेत्र (Talcher Coalfields) ओडिशाच्या अंगुल जिल्ह्यात स्थित आहेत.",
+    "mcqs": [
+     {
+      "question": "ओडिशासाठी मंजूर केलेल्या दोन नवीन रेल्वे मार्गांचा एकूण अंदाजित भांडवली खर्च किती आहे?",
+      "options": [
+       "१०,२८७ कोटी रुपये",
+       "११,२२० कोटी रुपये",
+       "७३,८९० कोटी रुपये",
+       "१९,२०४ कोटी रुपये"
+      ],
+      "explanation": "ओडिशातील दोन रेल्वे प्रकल्पांचा एकूण अंदाजित भांडवली खर्च ११,२२० कोटी रुपये आहे."
+     },
+     {
+      "question": "ओडिशातील दोन नवीन रेल्वे मार्ग कोणत्या मॉडेल अंतर्गत राबवले जात आहेत?",
+      "options": [
+       "अभियांत्रिकी, खरेदी आणि बांधकाम (EPC)",
+       "बांधणी-चालवा-हस्तांतरण (BOT)",
+       "हायब्रिड एन्युइटी मॉडेल (HAM)",
+       "डिझाईन-बिल्ड-फायनान्स-ऑपरेट-ट्रान्सफर (DBFOT)"
+      ],
+      "explanation": "हे प्रकल्प हायब्रिड एन्युइटी मॉडेल (HAM) अंतर्गत सार्वजनिक-खाजगी भागीदारीद्वारे राबवले जातील."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Cabinet Committee on Economic Affairs",
+    "short": "CCEA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Railways",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Odisha",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Railways: New Delhi",
+    "bn": "ভারতীয় রেল-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय रेल का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय रेल्वे चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Railways was established in 1845",
+    "bn": "ভারতীয় রেল প্রতিষ্ঠিত হয় 1845 সালে",
+    "hi": "भारतीय रेल की स्थापना: 1845",
+    "mr": "भारतीय रेल्वे ची स्थापना: 1845"
+   },
+   {
+    "en": "Capital of Odisha: Bhubaneswar",
+    "bn": "ওড়িশা-এর রাজধানী: ভুবনেশ্বর",
+    "hi": "ओडिशा की राजधानी: भुवनेश्वर",
+    "mr": "ओडिशा ची राजधानी: भुवनेश्वर"
+   }
+  ]
+ },
+ {
+  "id": "e65efa513e13",
+  "date": "2026-12-24",
+  "time": "2026-12-24T17:47+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354588",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "India Records All-Time High Seafood Exports of Rs.73,890 Crore",
+    "one_liner": "India's seafood exports reached an all-time high of Rs.73,890.46 crore in FY 2025-26 with fish production rising to 215.56 lakh tonnes.",
+    "summary": "India recorded all-time high seafood exports worth Rs.73,890.46 crore in FY 2025-26, reflecting an 18.4% increase from FY 2024-25. Total fish production reached 215.56 lakh tonnes, comprising 169.44 lakh tonnes inland and 46.12 lakh tonnes marine production. Cumulative investments approved under major fisheries schemes stand at Rs.39,272 crore, empowering over 3 crore fishers and fish farmers through initiatives like PMMSY.",
+    "points": [
+     "Seafood export earnings reached Rs.73,890.46 crore in FY 2025-26.",
+     "Total fish production rose to 215.56 lakh tonnes in FY 2025-26.",
+     "Cumulative investments approved under major fisheries schemes stand at Rs.39,272 crore."
+    ],
+    "static_gk": "India is the world's second-largest fish producer, accounting for 8% of global output.",
+    "mcqs": [
+     {
+      "question": "What was India's total seafood export value in the financial year 2025-26?",
+      "options": [
+       "Rs.39,272.00 crore",
+       "Rs.73,890.46 crore",
+       "Rs.41,192.08 crore",
+       "Rs.21,461.03 crore"
+      ],
+      "explanation": "India's seafood export earnings reached Rs.73,890.46 crore in FY 2025-26."
+     },
+     {
+      "question": "What was the total fish production recorded in India for FY 2025-26?",
+      "options": [
+       "95.79 lakh tonnes",
+       "197.75 lakh tonnes",
+       "215.56 lakh tonnes",
+       "169.44 lakh tonnes"
+      ],
+      "explanation": "Fish production rose to 215.56 lakh tonnes in FY 2025-26."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারত ৭৩,৮৯০ কোটি টাকার সর্বকালের সর্বোচ্চ সামুদ্রিক খাদ্য রপ্তানি রেকর্ড করেছে",
+    "one_liner": "অর্থবর্ষ ২০২৫-২৬-এ ভারতের সামুদ্রিক খাদ্য রপ্তানি সর্বকালের সর্বোচ্চ ৭৩,৮৯০.৪৬ কোটি টাকায় পৌঁছেছে এবং মাছের উৎপাদন ২১৫.৫৬ লক্ষ টনে উন্নীত হয়েছে।",
+    "summary": "ভারত অর্থবর্ষ ২০২৫-২৬-এ ৭৩,৮৯০.৪৬ কোটি টাকার সর্বকালের সর্বোচ্চ সামুদ্রিক খাদ্য রপ্তানি রেকর্ড করেছে, যা অর্থবর্ষ ২০২৪-২৫ থেকে ১৮.৪% বৃদ্ধি পেয়েছে। মোট মাছের উৎপাদন ২১৫.৫৬ লক্ষ টনে পৌঁছেছে, যার মধ্যে ১৬৯.৪৪ লক্ষ টন অভ্যন্তরীণ এবং ৪৬.১২ লক্ষ টন সামুদ্রিক উৎপাদন। প্রধান মৎস্য প্রকল্পগুলির অধীনে অনুমোদিত মোট বিনিয়োগের পরিমাণ ৩৯,২৭২ কোটি টাকা, যা PMMSY-এর মতো উদ্যোগের মাধ্যমে ৩ কোটিরও বেশি জেলে এবং মৎস্যচাষীকে ক্ষমতায়ন করছে।",
+    "points": [
+     "অর্থবর্ষ ২০২৫-২৬-এ সামুদ্রিক খাদ্য রপ্তানি আয় ৭৩,৮৯০.৪৬ কোটি টাকায় পৌঁছেছে।",
+     "অর্থবর্ষ ২০২৫-২৬-এ মোট মাছের উৎপাদন ২১৫.৫৬ লক্ষ টনে উন্নীত হয়েছে।",
+     "প্রধান মৎস্য প্রকল্পগুলির অধীনে অনুমোদিত মোট বিনিয়োগের পরিমাণ ৩৯,২৭২ কোটি টাকা।"
+    ],
+    "static_gk": "ভারত বিশ্বের দ্বিতীয় বৃহত্তম মৎস্য উৎপাদনকারী দেশ, যা বিশ্বব্যাপী উৎপাদনের ৮% অবদান রাখে।",
+    "mcqs": [
+     {
+      "question": "২০২৫-২৬ আর্থিক বছরে ভারতের মোট সামুদ্রিক খাদ্য রপ্তানির মূল্য কত ছিল?",
+      "options": [
+       "৩৯,২৭২.০০ কোটি টাকা",
+       "৭৩,৮৯০.৪৬ কোটি টাকা",
+       "৪১,১৯২.০৮ কোটি টাকা",
+       "২১,৪৬১.০৩ কোটি টাকা"
+      ],
+      "explanation": "অর্থবর্ষ ২০২৫-২৬-এ ভারতের সামুদ্রিক খাদ্য রপ্তানি আয় ৭৩,৮৯০.৪৬ কোটি টাকায় পৌঁছেছে।"
+     },
+     {
+      "question": "অর্থবর্ষ ২০২৫-২৬-এর জন্য ভারতে মোট কত মাছ উৎপাদনের রেকর্ড করা হয়েছে?",
+      "options": [
+       "৯৫.৭৯ লক্ষ টন",
+       "১৯৭.৭৫ লক্ষ টন",
+       "২১৫.৫৬ লক্ষ টন",
+       "১৬৯.৪৪ লক্ষ টন"
+      ],
+      "explanation": "অর্থবর্ষ ২০২৫-২৬-এ মাছের উৎপাদন ২১৫.৫৬ লক্ষ টনে উন্নীত হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत ने 73,890 करोड़ रुपये का अब तक का सबसे अधिक समुद्री खाद्य निर्यात दर्ज किया",
+    "one_liner": "वित्त वर्ष 2025-26 में भारत का समुद्री खाद्य निर्यात 215.56 लाख टन तक के मछली उत्पादन के साथ 73,890.46 करोड़ रुपये के सर्वकालिक उच्च स्तर पर पहुंच गया।",
+    "summary": "भारत ने वित्त वर्ष 2025-26 में 73,890.46 करोड़ रुपये का अब तक का सबसे अधिक समुद्री खाद्य निर्यात दर्ज किया, जो वित्त वर्ष 2024-25 से 18.4% की वृद्धि को दर्शाता है। कुल मछली उत्पादन 215.56 लाख टन तक पहुंच गया, जिसमें 169.44 लाख टन आंतरिक और 46.12 लाख टन समुद्री उत्पादन शामिल है। प्रमुख मत्स्य पालन योजनाओं के तहत स्वीकृत संचयी निवेश PMMSY (प्रधानमंत्री मत्स्य संपदा योजना) जैसी पहलों के माध्यम से 3 करोड़ से अधिक मछुआरों और मछली किसानों को सशक्त बनाते हुए 39,272 करोड़ रुपये है।",
+    "points": [
+     "वित्त वर्ष 2025-26 में समुद्री खाद्य निर्यात की कमाई 73,890.46 करोड़ रुपये तक पहुंच गई।",
+     "वित्त वर्ष 2025-26 में कुल मछली उत्पादन बढ़कर 215.56 लाख टन हो गया।",
+     "प्रमुख मत्स्य पालन योजनाओं के तहत स्वीकृत संचयी निवेश 39,272 करोड़ रुपये है।"
+    ],
+    "static_gk": "भारत वैश्विक उत्पादन का 8% हिस्सा रखते हुए दुनिया का दूसरा सबसे बड़ा मछली उत्पादक है।",
+    "mcqs": [
+     {
+      "question": "वित्त वर्ष 2025-26 में भारत का कुल समुद्री खाद्य निर्यात मूल्य कितना था?",
+      "options": [
+       "39,272.00 करोड़ रुपये",
+       "73,890.46 करोड़ रुपये",
+       "41,192.08 करोड़ रुपये",
+       "21,461.03 करोड़ रुपये"
+      ],
+      "explanation": "वित्त वर्ष 2025-26 में भारत की समुद्री खाद्य निर्यात आय 73,890.46 करोड़ रुपये तक पहुंच गई।"
+     },
+     {
+      "question": "वित्त वर्ष 2025-26 के लिए भारत में दर्ज कुल मछली उत्पादन कितना था?",
+      "options": [
+       "95.79 लाख टन",
+       "197.75 लाख टन",
+       "215.56 लाख टन",
+       "169.44 लाख टन"
+      ],
+      "explanation": "वित्त वर्ष 2025-26 में मछली उत्पादन बढ़कर 215.56 लाख टन हो गया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारताची ७३,८९० कोटी रुपयांची आतापर्यंतची सर्वोच्च सागरी अन्न (सीफूड) निर्यात नोंदवली गेली",
+    "one_liner": "आर्थिक वर्ष २०२५-२६ मध्ये भारताची सागरी अन्न (सीफूड) निर्यात ७३,८९०.४६ कोटी रुपयांच्या सर्वकालीन उच्चांकावर पोहोचली असून मत्स्य उत्पादन २१५.५६ लाख टनांवर पोहोचले आहे.",
+    "summary": "भारताने आर्थिक वर्ष २०२५-२६ मध्ये ७३,८९०.४६ कोटी रुपयांची सर्वकालीन उच्चांकी सागरी अन्न (सीफूड) निर्यात नोंदवली, जी आर्थिक वर्ष २०२४-२५ च्या तुलनेत १८.४% वाढ दर्शवते. एकूण मत्स्य उत्पादन २१५.५६ लाख टनांवर पोहोचले, ज्यामध्ये १६९.४४ लाख टन अंतर्गत आणि ४६.१२ लाख टन सागरी उत्पादनाचा समावेश आहे. पीएमएमएसवाय (PMMSY) सारख्या उपक्रमांद्वारे ३ कोटींहून अधिक मत्स्यव्यवसाय करणाऱ्यांना आणि मत्स्य शेतकऱ्यांना सक्षम बनवून, प्रमुख मत्स्यव्यवसाय योजनांतर्गत मंजूर झालेली एकत्रित गुंतवणूक ३९,२७२ कोटी रुपये आहे.",
+    "points": [
+     "आर्थिक वर्ष २०२५-२६ मध्ये सागरी अन्न (सीफूड) निर्यातीची कमाई ७३,८९०.४६ कोटी रुपयांवर पोहोचली.",
+     "आर्थिक वर्ष २०२५-२६ मध्ये एकूण मत्स्य उत्पादन वाढून २१५.५६ लाख टन झाले.",
+     "प्रमुख मत्स्यव्यवसाय योजनांतर्गत मंजूर झालेली एकत्रित गुंतवणूक ३९,२७२ कोटी रुपये आहे."
+    ],
+    "static_gk": "भारत हा जगातील दुसरासर्वात मोठा मत्स्य उत्पादक देश आहे, जो जागतिक उत्पादनाच्या ८% योगदान देतो.",
+    "mcqs": [
+     {
+      "question": "आर्थिक वर्ष २०२५-२६ मध्ये भारताचे एकूण सागरी अन्न (सीफूड) निर्यात मूल्य किती होते?",
+      "options": [
+       "३९,२७२.०० कोटी रुपये",
+       "७३,८९०.४६ कोटी रुपये",
+       "४१,१९२.०८ कोटी रुपये",
+       "२१,४६१.०३ कोटी रुपये"
+      ],
+      "explanation": "आर्थिक वर्ष २०२५-२६ मध्ये भारताची सागरी अन्न (सीफूड) निर्यातीची कमाई ७३,८९०.४६ कोटी रुपयांवर पोहोचली."
+     },
+     {
+      "question": "आर्थिक वर्ष २०२५-२६ साठी भारतात एकूण मत्स्य उत्पादन किती नोंदवले गेले?",
+      "options": [
+       "९५.७९ लाख टन",
+       "१९७.७५ लाख टन",
+       "२१५.५६ लाख टन",
+       "१६९.४४ लाख टन"
+      ],
+      "explanation": "आर्थिक वर्ष २०२५-२६ मध्ये मत्स्य उत्पादन वाढून २१५.५६ लाख टन झाले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Fisheries, Animal Husbandry & Dairying",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Fisheries Development Board",
+    "short": "NFDB",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "India",
+    "short": "",
+    "kind": "country",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "353bbf21c67c",
+  "date": "2026-12-24",
+  "time": "2026-12-24T17:47+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354555",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Universal Coverage Under Jal Jeevan Mission Achieved By 11 States",
+    "one_liner": "Eleven States and UTs have achieved 100 percent Har Ghar Jal status under the Jal Jeevan Mission.",
+    "summary": "The Ministry of Jal Shakti announced that 11 States and UTs have achieved 100% 'Har Ghar Jal' status under the Jal Jeevan Mission, providing tap water to all rural households. Overall, around 16.01 crore rural households have received tap water connections. The mission has also been extended by 2028. State Minister for Jal Shakti V. Somanna shared this information in the Lok Sabha.",
+    "points": [
+     "11 States and UTs achieved 100 percent Har Ghar Jal status.",
+     "Around 16.01 crore out of 19.35 crore rural households covered as of 15.12.2026.",
+     "Mission extended by 2028 as approved by the Union Cabinet.",
+     "9,35,644 schools and 9,74,496 Anganwadi centres provided with tap water supply."
+    ],
+    "static_gk": "Jal Jeevan Mission aims to provide 55 litres of potable water per capita per day to every rural household.",
+    "mcqs": [
+     {
+      "question": "How many States/UTs have achieved 100 percent Har Ghar Jal status as per December 2026 data?",
+      "options": [
+       "9",
+       "11",
+       "15",
+       "7"
+      ],
+      "explanation": "The report states that 11 States/UTs have achieved 100 percent Har Ghar Jal status."
+     },
+     {
+      "question": "What is the targeted service level of potable water per capita per day under the Jal Jeevan Mission?",
+      "options": [
+       "55 litres",
+       "70 litres",
+       "40 litres",
+       "100 litres"
+      ],
+      "explanation": "The Jal Jeevan Mission targets a service level of 55 litre per capita per day."
+     }
+    ]
+   },
+   "bn": {
+    "title": "জল জীবন মিশনের (Jal Jeevan Mission) অধীনে ১১টি রাজ্য কর্তৃক সার্বজনীন কভারেজ অর্জিত হয়েছে",
+    "one_liner": "জল জীবন মিশনের (Jal Jeevan Mission) অধীনে ১১টি রাজ্য এবং কেন্দ্রশাসিত অঞ্চল ১০০ শতাংশ হর ঘর জল (Har Ghar Jal) এর মর্যাদা অর্জন করেছে।",
+    "summary": "জল শক্তি মন্ত্রক (Ministry of Jal Shakti) ঘোষণা করেছে যে জল জীবন মিশনের (Jal Jeevan Mission) অধীনে ১১টি রাজ্য এবং কেন্দ্রশাসিত অঞ্চল ১০০% হর ঘর জল (Har Ghar Jal) এর মর্যাদা অর্জন করেছে, যা সমস্ত গ্রামীণ পরিবারকে কলের জল সরবরাহ করে। সামগ্রিকভাবে, প্রায় ১৬.০১ কোটি গ্রামীণ পরিবার কলের জলের সংযোগ পেয়েছে। এই মিশনটি ২০২৮ সাল পর্যন্ত বাড়ানো হয়েছে। জল শক্তি মন্ত্রকের (Ministry of Jal Shakti) রাজ্য মন্ত্রী ভি সোমন্না লোকসভায় এই তথ্য ভাগ করে নিয়েছেন।",
+    "points": [
+     "১১টি রাজ্য এবং কেন্দ্রশাসিত অঞ্চল ১০০ শতাংশ হর ঘর জল (Har Ghar Jal) এর মর্যাদা অর্জন করেছে।",
+     "১৫.১২.২০২৬ তারিখের হিসাব অনুযায়ী ১৯.৩৫ কোটি গ্রামীণ পরিবারের মধ্যে প্রায় ১৬.০১ কোটি পরিবারকে কভার করা হয়েছে।",
+     "কেন্দ্রীয় মন্ত্রিসভার অনুমোদনক্রমে মিশনটি ২০২৮ সাল পর্যন্ত বাড়ানো হয়েছে।",
+     "৯,৩৫,৬৪৪টি স্কুল এবং ৯,৭৪,৪৯৬টি অঙ্গনওয়াড়ি কেন্দ্রে কলের জল সরবরাহ করা হয়েছে।"
+    ],
+    "static_gk": "জল জীবন মিশন প্রতিটি গ্রামীণ পরিবারকে প্রতিদিন প্রতি ব্যক্তিতে ৫৫ লিটার পানীয় জল সরবরাহ করার লক্ষ্য রাখে।",
+    "mcqs": [
+     {
+      "question": "২০২৬ সালের ডিসেম্বরের তথ্য অনুযায়ী কতটি রাজ্য/কেন্দ্রশাসিত অঞ্চল ১০০ শতাংশ হর ঘর জল (Har Ghar Jal) এর মর্যাদা অর্জন করেছে?",
+      "options": [
+       "৯",
+       "১১",
+       "১৫",
+       "৭"
+      ],
+      "explanation": "প্রতিবেদনে বলা হয়েছে যে ১১টি রাজ্য/কেন্দ্রশাসিত অঞ্চল ১০০ শতাংশ হর ঘর জল (Har Ghar Jal) এর মর্যাদা অর্জন করেছে।"
+     },
+     {
+      "question": "জল জীবন মিশনের (Jal Jeevan Mission) অধীনে প্রতিদিন প্রতি ব্যক্তিতে পানীয় জলের নির্ধারিত সেবার মাত্রা কত?",
+      "options": [
+       "৫৫ লিটার",
+       "৭০ লিটার",
+       "৪০ লিটার",
+       "১০০ লিটার"
+      ],
+      "explanation": "জল জীবন মিশন প্রতিদিন প্রতি ব্যক্তিতে ৫৫ লিটার সেবার মাত্রা নির্ধারণ করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "जल जीवन मिशन के तहत 11 राज्यों द्वारा सार्वभौमिक कवरेज प्राप्त",
+    "one_liner": "ग्यारह राज्यों और केन्द्र शासित प्रदेशों ने जल जीवन मिशन (Jal Jeevan Mission) के तहत 100 प्रतिशत हर घर जल की स्थिति हासिल कर ली है।",
+    "summary": "जल शक्ति मंत्रालय ने घोषणा की कि 11 राज्यों और केन्द्र शासित प्रदेशों ने जल जीवन मिशन (Jal Jeevan Mission) के तहत 100% 'हर घर जल' की स्थिति हासिल कर ली है, जिससे सभी ग्रामीण परिवारों को नल का पानी मिल रहा है। कुल मिलाकर, लगभग 16.01 करोड़ ग्रामीण परिवारों को नल के पानी के कनेक्शन मिल चुके हैं। इस मिशन को 2028 तक बढ़ा भी दिया गया है। जल शक्ति राज्य मंत्री वी. सोमन्ना ने लोकसभा में यह जानकारी साझा की।",
+    "points": [
+     "11 राज्यों और केन्द्र शासित प्रदेशों ने 100 प्रतिशत हर घर जल की स्थिति हासिल की।",
+     "15.12.2026 तक 19.35 करोड़ ग्रामीण परिवारों में से लगभग 16.01 करोड़ कवर किए गए।",
+     "केंद्रीय मंत्रिमंडल द्वारा अनुमोदित होने के बाद मिशन को 2028 तक बढ़ाया गया।",
+     "9,35,644 स्कूलों और 9,74,496 आंगनवाड़ी केन्द्रों को नल के पानी की आपूर्ति प्रदान की गई।"
+    ],
+    "static_gk": "जल जीवन मिशन (Jal Jeevan Mission) का उद्देश्य प्रत्येक ग्रामीण परिवार को प्रति व्यक्ति प्रति दिन 55 लीटर पीने योग्य पानी प्रदान करना है।",
+    "mcqs": [
+     {
+      "question": "दिसंबर 2026 के आंकड़ों के अनुसार कितने राज्यों/केन्द्र शासित प्रदेशों ने 100 प्रतिशत हर घर जल की स्थिति हासिल कर ली है?",
+      "options": [
+       "9",
+       "11",
+       "15",
+       "7"
+      ],
+      "explanation": "रिपोर्ट में कहा गया है कि 11 राज्यों/केन्द्र शासित प्रदेशों ने 100 प्रतिशत हर घर जल की स्थिति हासिल कर ली है।"
+     },
+     {
+      "question": "जल जीवन मिशन (Jal Jeevan Mission) के तहत प्रति व्यक्ति प्रति दिन पीने योग्य पानी का लक्षित सेवा स्तर क्या है?",
+      "options": [
+       "55 लीटर",
+       "70 लीटर",
+       "40 लीटर",
+       "100 लीटर"
+      ],
+      "explanation": "जल जीवन मिशन (Jal Jeevan Mission) का लक्ष्य प्रति व्यक्ति प्रति दिन 55 लीटर सेवा स्तर है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "जल जीवन मिशन अंतर्गत ११ राज्यांकडून सार्वत्रिक पाणी पुरवठा साध्य",
+    "one_liner": "जल जीवन Mission (जल जीवन मिशन) अंतर्गत ११ राज्ये आणि केंद्रशासित प्रदेशांनी १०० टक्के 'हर घर जल' दर्जा साध्य केला आहे.",
+    "summary": "जल शक्ती मंत्रालयाने जाहीर केले की जल जीवन Mission (जल जीवन मिशन) अंतर्गत ११ राज्ये आणि केंद्रशासित प्रदेशांनी सर्व ग्रामीण कुटुंबांना नळाचे पाणी पुरवून १०० टक्के 'हर घर जल' दर्जा साध्य केला आहे. एकूण, सुमारे १६.०१ कोटी ग्रामीण कुटुंबांना नळ जोडण्या प्राप्त झाल्या आहेत. तसेच या मिशनला २०२८ पर्यंत मुदतवाढ देण्यात आली आहे. जल शक्ती राज्याचे मंत्री व्ही. सोमन्ना यांनी लोकसभेत ही माहिती सामायिक केली.",
+    "points": [
+     "११ राज्ये आणि केंद्रशासित प्रदेशांनी १०० टक्के हर घर जल दर्जा साध्य केला.",
+     "दिनांक १५.१२.२०२६ पर्यंत १९.३५ कोटी ग्रामीण कुटुंबांपैकी सुमारे १६.०१ कोटी कुटुंब समाविष्ट करण्यात आली.",
+     "केंद्रीय मंत्रिमंडळाच्या मान्यतेनुसार मिशनला २०२८ पर्यंत मुदतवाढ देण्यात आली.",
+     "९,३५,६४४ शाळा आणि ९,७४,४९६ अंगणवाडी केंद्रांना नळाच्या पाण्याचा पुरवठा करण्यात आला."
+    ],
+    "static_gk": "जल जीवन Mission (जल जीवन मिशन) चे उद्दिष्ट प्रत्येक ग्रामीण कुटुंबास प्रति व्यक्ती दररोज ५५ लिटर पिण्यायोग्य पाणी पुरवणे हे आहे.",
+    "mcqs": [
+     {
+      "question": "डिसेंबर २०२६ च्या डेटा अनुसार किती राज्यांनी/केंद्रशासित प्रदेशांनी १०० टक्के हर घर जल दर्जा साध्य केला आहे?",
+      "options": [
+       "९",
+       "११",
+       "१५",
+       "७"
+      ],
+      "explanation": "अहवालानुसार ११ राज्ये/केंद्रशासित प्रदेशांनी १०० टक्के हर घर जल दर्जा साध्य केला आहे."
+     },
+     {
+      "question": "जल जीवन Mission (जल जीवन मिशन) अंतर्गत प्रति व्यक्ती दररोज पिण्यायोग्य पाण्याचा लक्षित सेवा स्तर किती आहे?",
+      "options": [
+       "५५ लिटर",
+       "७० लिटर",
+       "४० लिटर",
+       "१०० लिटर"
+      ],
+      "explanation": "जल जीवन Mission (जल जीवन मिशन) प्रति व्यक्ती दररोज ५५ लिटर सेवा स्तराचे लक्ष्य ठेवते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Jal Shakti",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Lok Sabha",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "d67a3101c6a3",
+  "date": "2026-12-24",
+  "time": "2026-12-24T17:47+05:30",
+  "region": "manipur",
+  "category": "appointments",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "TPSC"
+  ],
+  "source_name": "PIB Imphal",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354570",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Dr Anupam Mishra Elected Vice President of IAUA for 2027",
+    "one_liner": "Dr Anupam Mishra has been elected as the Vice President of the Indian Agricultural Universities Association for 2027.",
+    "summary": "Dr Anupam Mishra, Vice Chancellor of Central Agricultural University, Imphal, has been elected as the Vice President of the Indian Agricultural Universities Association for the year 2027. The election took place during the Annual General Body Meeting at Bihar Agricultural University, Sabour.",
+    "points": [
+     "Dr Anupam Mishra is the Vice Chancellor of Central Agricultural University, Imphal.",
+     "Elected as Vice President of Indian Agricultural Universities Association for 2027.",
+     "Election held on 29 November 2026 at Bihar Agricultural University, Sabour."
+    ],
+    "static_gk": "Central Agricultural University is located in Imphal, Manipur.",
+    "mcqs": [
+     {
+      "question": "Who was elected as the Vice President of the Indian Agricultural Universities Association for 2027?",
+      "options": [
+       "Dr Dinesh Kumar",
+       "Dr Anupam Mishra",
+       "Dr Pradeep Multani",
+       "Dr A. Raghu"
+      ],
+      "explanation": "Dr Anupam Mishra was elected as the Vice President of IAUA for 2027."
+     },
+     {
+      "question": "Where is the Central Agricultural University located?",
+      "options": [
+       "Sabour",
+       "New Delhi",
+       "Imphal",
+       "Patna"
+      ],
+      "explanation": "Central Agricultural University is located in Imphal."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ড. অনুপম মিশ্র ২০২৭ সালের জন্য IAUA-এর সহ-সভাপতি নির্বাচিত হয়েছেন",
+    "one_liner": "ড. অনুপম মিশ্র ২০২৭ সালের জন্য ভারতীয় কৃষি বিশ্ববিদ্যালয় সমিতি (Indian Agricultural Universities Association)-এর সহ-সভাপতি নির্বাচিত হয়েছেন।",
+    "summary": "ইম্ফলের সেন্ট্রাল এগ্রিকালচারাল ইউনিভার্সিটির (Central Agricultural University) উপাচার্য ড. অনুপম মিশ্র ২০২৭ সালের জন্য ভারতীয় কৃষি বিশ্ববিদ্যালয় সমিতি (Indian Agricultural Universities Association)-এর সহ-সভাপতি নির্বাচিত হয়েছেন। সাবৌরের বিহার এগ্রিকালচারাল ইউনিভার্সিটিতে বার্ষিক সাধারণ সভায় এই নির্বাচন অনুষ্ঠিত হয়।",
+    "points": [
+     "ড. অনুপম মিশ্র ইম্ফলের সেন্ট্রাল এগ্রিকালচারাল ইউনিভার্সিটির (Central Agricultural University) উপাচার্য।",
+     "২০২৭ সালের জন্য ভারতীয় কৃষি বিশ্ববিদ্যালয় সমিতি (Indian Agricultural Universities Association)-এর সহ-সভাপতি নির্বাচিত হয়েছেন।",
+     "২০২৬ সালের ২৯ নভেম্বর সাবৌরের বিহার এগ্রিকালচারাল ইউনিভার্সিটিতে নির্বাচন অনুষ্ঠিত হয়।"
+    ],
+    "static_gk": "সেন্ট্রাল এগ্রিকালচারাল ইউনিভার্সিটি (Central Agricultural University) মণিপুরের ইম্ফলে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "২০২৭ সালের জন্য ভারতীয় কৃষি বিশ্ববিদ্যালয় সমিতি (Indian Agricultural Universities Association)-এর সহ-সভাপতি হিসেবে কে নির্বাচিত হয়েছেন?",
+      "options": [
+       "ড. দিনেশ কুমার",
+       "ড. অনুপম মিশ্র",
+       "ড. প্রদীপ মুলতানি",
+       "ড. এ রঘু"
+      ],
+      "explanation": "ড. অনুপম মিশ্র ২০২৭ সালের জন্য IAUA-এর সহ-সভাপতি নির্বাচিত হয়েছেন।"
+     },
+     {
+      "question": "সেন্ট্রাল এগ্রিকালচারাল ইউনিভার্সিটি (Central Agricultural University) কোথায় অবস্থিত?",
+      "options": [
+       "সাবৌর",
+       "নয়াদিল্লি",
+       "ইম্ফল",
+       "পাটনা"
+      ],
+      "explanation": "সেন্ট্রাল এগ্রিকালচারাল ইউনিভার্সিটি (Central Agricultural University) ইম্ফলে অবস্থিত।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "डॉ. अनुपम मिश्रा 2027 के लिए IAUA के उपाध्यक्ष चुने गए",
+    "one_liner": "डॉ. अनुपम मिश्रा को 2027 के लिए भारतीय कृषि विश्वविद्यालय संघ (Indian Agricultural Universities Association) का उपाध्यक्ष चुना गया है।",
+    "summary": "केंद्रीय कृषि विश्वविद्यालय, इम्फाल के कुलपति डॉ. अनुपम मिश्रा को वर्ष 2027 के लिए भारतीय कृषि विश्वविद्यालय संघ (Indian Agricultural Universities Association) का उपाध्यक्ष चुना गया है। यह चुनाव बिहार कृषि विश्वविद्यालय, सबौर में वार्षिक आम बैठक के दौरान हुआ।",
+    "points": [
+     "डॉ. अनुपम मिश्रा केंद्रीय कृषि विश्वविद्यालय, इम्फाल के कुलपति हैं।",
+     "2027 के लिए भारतीय कृषि विश्वविद्यालय संघ के उपाध्यक्ष के रूप में चुने गए।",
+     "यह चुनाव 29 नवंबर 2026 को बिहार कृषि विश्वविद्यालय, सबौर में आयोजित किया गया था।"
+    ],
+    "static_gk": "केंद्रीय कृषि विश्वविद्यालय इम्फाल, मणिपुर में स्थित है।",
+    "mcqs": [
+     {
+      "question": "2027 के लिए भारतीय कृषि विश्वविद्यालय संघ के उपाध्यक्ष के रूप में किसे चुना गया?",
+      "options": [
+       "डॉ. दिनेश कुमार",
+       "डॉ. अनुपम मिश्रा",
+       "डॉ. प्रदीप मुलतानी",
+       "डॉ. ए. रघु"
+      ],
+      "explanation": "डॉ. अनुपम मिश्रा को 2027 के लिए IAUA का उपाध्यक्ष चुना गया था।"
+     },
+     {
+      "question": "केंद्रीय कृषि विश्वविद्यालय कहाँ स्थित है?",
+      "options": [
+       "सबौर",
+       "नई दिल्ली",
+       "इम्फाल",
+       "पटना"
+      ],
+      "explanation": "केंद्रीय कृषि विश्वविद्यालय इम्फाल में स्थित है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "डॉ. अनुपम मिश्रा यांची २०२७ साठी IAUA चे उपाध्यक्ष म्हणून निवड",
+    "one_liner": "डॉ. अनुपम मिश्रा यांची २०२७ साठी भारतीय कृषी विद्यापीठ संघटनेच्या (Indian Agricultural Universities Association) उपाध्यक्षपदी निवड झाली आहे.",
+    "summary": "केंद्रीय कृषी विद्यापीठ, इम्फाल चे कुलगुरू डॉ. अनुपम मिश्रा यांची वर्ष २०२७ साठी भारतीय कृषी विद्यापीठ असोसिएशनचे (Indian Agricultural Universities Association) उपाध्यक्ष म्हणून निवड झाली आहे. सबौर येथील बिहार कृषी विद्यापीठात झालेल्या वार्षिक सर्वसाधारण सभेदरम्यान ही निवडणूक पार पडली.",
+    "points": [
+     "डॉ. अनुपम मिश्रा हे केंद्रीय कृषी विद्यापीठ, इम्फाल चे कुलगुरू आहेत.",
+     "२०२७ साठी भारतीय कृषी विद्यापीठ असोसिएशनच्या (Indian Agricultural Universities Association) उपाध्यक्षपदी निवड.",
+     "२९ नोव्हेंबर २०२६ रोजी बिहार कृषी विद्यापीठ, सबौर येथे निवडणूक पार पडली."
+    ],
+    "static_gk": "केंद्रीय कृषी विद्यापीठ इम्फाल, मणिपूर येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "२०२७ साठी भारतीय कृषी विद्यापीठ असोसिएशनच्या (Indian Agricultural Universities Association) उपाध्यक्षपदी कोणाची निवड झाली?",
+      "options": [
+       "डॉ. दिनेश कुमार",
+       "डॉ. अनुपम मिश्रा",
+       "डॉ. प्रदीप मुलतानी",
+       "डॉ. ए. रघु"
+      ],
+      "explanation": "डॉ. अनुपम मिश्रा यांची २०२७ साठी IAUA चे उपाध्यक्ष म्हणून निवड झाली."
+     },
+     {
+      "question": "केंद्रीय कृषी विद्यापीठ कुठे स्थित आहे?",
+      "options": [
+       "सबौर",
+       "नवी दिल्ली",
+       "इम्फाल",
+       "पटना"
+      ],
+      "explanation": "केंद्रीय कृषी विद्यापीठ इम्फाल येथे स्थित आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Central Agricultural University",
+    "short": "CAU",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Agricultural Universities Association",
+    "short": "IAUA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Bihar Agricultural University",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": []
+ },
+ {
+  "id": "2d1e9fcc6815",
+  "date": "2026-12-24",
+  "time": "2026-12-24T17:47+05:30",
+  "region": "kerala",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354656",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "AIIA-iCAINE Partners with Kerala Startup Mission for Ayurveda Startups",
+    "one_liner": "AIIA-iCAINE signed an MoU with Kerala Startup Mission to provide specialized research and mentorship to Ayurveda startups.",
+    "summary": "The All India Institute of Ayurveda through its Incubation Centre for Ayurveda Innovation and Entrepreneurship (AIIA-iCAINE) partnered with Kerala Startup Mission via an MoU. The partnership offers Kerala-based Ayurveda innovators access to research, clinical expertise, artificial intelligence incubation, and mentorship to scale their market ventures.",
+    "points": [
+     "MoU signed between AIIA-iCAINE and Kerala Startup Mission in November 2026.",
+     "Provides research, clinical validation, and AI integration for Ayurveda startups.",
+     "MoU remains in force for an initial period of three years."
+    ],
+    "static_gk": "The All India Institute of Ayurveda is located in New Delhi.",
+    "mcqs": [
+     {
+      "question": "Which institution signed an MoU with Kerala Startup Mission for Ayurveda startups?",
+      "options": [
+       "AIIA-iCAINE",
+       "AYUSHEXCIL",
+       "ICAR",
+       "CSIR"
+      ],
+      "explanation": "AIIA-iCAINE partnered with Kerala Startup Mission to boost Ayurveda startups."
+     },
+     {
+      "question": "What is the initial duration of the signed MoU between AIIA-iCAINE and KSUM?",
+      "options": [
+       "One year",
+       "Three years",
+       "Five years",
+       "Ten years"
+      ],
+      "explanation": "The MoU remains in force for an initial period of three years."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আয়ুর্বেদ স্টার্টআপগুলির জন্য AIIA-iCAINE কেরালা স্টার্টআপ মিশনের সাথে অংশীদারিত্ব করেছে",
+    "one_liner": "AIIA-iCAINE আয়ুর্বেদ স্টার্টআপগুলিকে বিশেষায়িত গবেষণা এবং মেন্টরশিপ প্রদানের জন্য কেরালা স্টার্টআপ মিশনের সাথে একটি সমঝোতাপত্র স্বাক্ষর করেছে।",
+    "summary": "অল ইন্ডিয়া ইনস্টিটিউট অফ আয়ুর্বেদ (All India Institute of Ayurveda) তার ইনকিউবেশন সেন্টার ফর আয়ুর্বেদ ইনোভেশন অ্যান্ড এন্টারপ্রেনারশিপ (AIIA-iCAINE)-এর মাধ্যমে একটি সমঝোতাপত্রের মাধ্যমে কেরালা স্টার্টআপ মিশনের সাথে অংশীদারিত্ব করেছে। এই অংশীদারিত্ব কেরালা ভিত্তিক আয়ুর্বেদ উদ্ভাবকদের তাদের বাজারের উদ্যোগগুলিকে প্রসারিত করার জন্য গবেষণা, ক্লিনিক্যাল দক্ষতা, কৃত্রিম বুদ্ধিমত্তা ইনকিউবেশন এবং মেন্টরশিপ অ্যাক্সেস করার সুযোগ দেয়।",
+    "points": [
+     "২০২৬ সালের নভেম্বরে AIIA-iCAINE এবং কেরালা স্টার্টআপ মিশনের মধ্যে সমঝোতাপত্র স্বাক্ষরিত হয়েছে।",
+     "আয়ুর্বেদ স্টার্টআপগুলির জন্য গবেষণা, ক্লিনিক্যাল বৈধতা এবং এআই ইন্টিগ্রেশন প্রদান করে।",
+     "সমঝোতাপত্রটি প্রাথমিক তিন বছরের মেয়াদের জন্য বলবৎ থাকে।"
+    ],
+    "static_gk": "অল ইন্ডিয়া ইনস্টিটিউট অফ আয়ুর্বেদ (All India Institute of Ayurveda) নয়াদিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "আয়ুর্বেদ স্টার্টআপগুলির জন্য কোন প্রতিষ্ঠান কেরালা স্টার্টআপ মিশনের সাথে একটি সমঝোতাপত্র স্বাক্ষর করেছে?",
+      "options": [
+       "AIIA-iCAINE",
+       "AYUSHEXCIL",
+       "ICAR",
+       "CSIR"
+      ],
+      "explanation": "আয়ুর্বেদ স্টার্টআপগুলিকে উৎসাহিত করতে AIIA-iCAINE কেরালা স্টার্টআপ মিশনের সাথে অংশীদারিত্ব করেছে।"
+     },
+     {
+      "question": "AIIA-iCAINE এবং KSUM-এর মধ্যে স্বাক্ষরিত সমঝোতাপত্রের প্রাথমিক মেয়াদ কত?",
+      "options": [
+       "এক বছর",
+       "তিন বছর",
+       "পাঁচ বছর",
+       "দশ বছর"
+      ],
+      "explanation": "সমঝোতাপত্রটি প্রাথমিক তিন বছরের মেয়াদের জন্য বলবৎ থাকে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "AIIA-iCAINE ने आयुर्वेद स्टार्टअप के लिए केरल स्टार्टअप मिशन के साथ साझेदारी की",
+    "one_liner": "AIIA-iCAINE ने आयुर्वेद स्टार्टअप्स को विशेष अनुसंधान और मार्गदर्शन प्रदान करने के लिए केरल स्टार्टअप मिशन के साथ एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए।",
+    "summary": "अखिल भारतीय आयुर्वेद संस्थान ने अपने इनक्यूबेशन सेंटर फॉर आयुर्वेद इनोवेशन एंड एंटरप्रेन्योरशिप (AIIA-iCAINE) के माध्यम से एक समझौता ज्ञापन (MoU) के जरिए केरल स्टार्टअप मिशन के साथ साझेदारी की। इस साझेदारी से केरल स्थित आयुर्वेद नवप्रवर्तकों को अपने बाजार उद्यमों को बढ़ाने के लिए अनुसंधान, नैदानिक विशेषज्ञता, कृत्रिम बुद्धिमत्ता इनक्यूबेशन और मार्गदर्शन तक पहुंच मिलती है।",
+    "points": [
+     "नवंबर 2026 में AIIA-iCAINE और केरल स्टार्टअप मिशन के बीच समझौता ज्ञापन पर हस्ताक्षर किए गए।",
+     "आयुर्वेद स्टार्टअप्स के लिए अनुसंधान, नैदानिक सत्यापन और AI एकीकरण प्रदान करता है।",
+     "समझौता ज्ञापन प्रारंभिक तीन वर्षों की अवधि के लिए लागू रहता है।"
+    ],
+    "static_gk": "अखिल भारतीय आयुर्वेद संस्थान (All India Institute of Ayurveda) नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "किस संस्थान ने आयुर्वेद स्टार्टअप्स के लिए केरल स्टार्टअप मिशन के साथ समझौता ज्ञापन पर हस्ताक्षर किए?",
+      "options": [
+       "AIIA-iCAINE",
+       "AYUSHEXCIL",
+       "ICAR",
+       "CSIR"
+      ],
+      "explanation": "AIIA-iCAINE ने आयुर्वेद स्टार्टअप्स को बढ़ावा देने के लिए केरल स्टार्टअप मिशन के साथ साझेदारी की।"
+     },
+     {
+      "question": "AIIA-iCAINE और KSUM के बीच हस्ताक्षरित समझौता ज्ञापन की प्रारंभिक अवधि क्या है?",
+      "options": [
+       "एक वर्ष",
+       "तीन वर्ष",
+       "पाँच वर्ष",
+       "दस वर्ष"
+      ],
+      "explanation": "समझौता ज्ञापन प्रारंभिक तीन वर्ष की अवधि के लिए लागू रहता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आयुर्वेद स्टार्टअप्ससाठी AIIA-iCAINE ची केरळ स्टार्टअप मिशनसोबत भागीदारी",
+    "one_liner": "AIIA-iCAINE ने आयुर्वेद स्टार्टअप्सना विशेष संशोधन आणि मार्गदर्शन प्रदान करण्यासाठी केरळ स्टार्टअप मिशनसोबत सामंजस्य करारावर (MoU) स्वाक्षरी केली.",
+    "summary": "अखिल भारतीय आयुर्वेद संस्था (All India Institute of Ayurveda) द्वारे तिची इन्क्युबेशन सेंटर फॉर आयुर्वेद इनोव्हेशन अँड एंटरप्राइझर (AIIA-iCAINE) ने सामंजस्य कराराद्वारे (MoU) केरळ स्टार्टअप मिशनसोबत भागीदारी केली आहे. या भागीदारीमुळे केरळमधील आयुर्वेद नवकल्पककर्त्यांना त्यांच्या बाजारपेठेतील व्यवसाय वाढवण्यासाठी संशोधन, क्लिनिकल कौशल्य, कृत्रिम बुद्धिमत्ता इन्क्युबेशन आणि मार्गदर्शनाचा लाभ घेता येईल.",
+    "points": [
+     "नोव्हेंबर २०२६ मध्ये AIIA-iCAINE आणि केरळ स्टार्टअप मिशन यांच्यात सामंजस्य करारावर (MoU) स्वाक्षरी.",
+     "आयुर्वेद स्टार्टअप्ससाठी संशोधन, क्लिनिकल प्रमाणीकरण आणि AI एकात्मिकरण प्रदान करते.",
+     "सामंजस्य करार (MoU) सुरुवातीच्या तीन वर्षांच्या कालावधीसाठी अमलात राहील."
+    ],
+    "static_gk": "अखिल भारतीय आयुर्वेद संस्था (All India Institute of Ayurveda) नवी दिल्ली येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "कोणत्या संस्थेने आयुर्वेद स्टार्टअप्ससाठी केरळ स्टार्टअप मिशनसोबत सामंजस्य करारावर (MoU) स्वाक्षरी केली?",
+      "options": [
+       "AIIA-iCAINE",
+       "AYUSHEXCIL",
+       "ICAR",
+       "CSIR"
+      ],
+      "explanation": "आयुर्वेद स्टार्टअप्सना चालना देण्यासाठी AIIA-iCAINE ने केरळ स्टार्टअप मिशनसोबत भागीदारी केली."
+     },
+     {
+      "question": "AIIA-iCAINE आणि KSUM मधील स्वाक्षरी केलेल्या सामंजस्य कराराचा (MoU) सुरुवातीचा कालावधी किती आहे?",
+      "options": [
+       "एक वर्ष",
+       "तीन वर्षे",
+       "पाच वर्षे",
+       "दहा वर्षे"
+      ],
+      "explanation": "सामंजस्य करार (MoU) सुरुवातीच्या तीन वर्षांच्या कालावधीसाठी अमलात राहील."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "All India Institute of Ayurveda",
+    "short": "AIIA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Kerala Startup Mission",
+    "short": "KSUM",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Ayush",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "56219154b5de",
+  "date": "2026-12-24",
+  "time": "2026-12-24T17:47+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354633",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "AYUSHEXCIL and NatureFit HealthTech Sign Global Market MoU",
+    "one_liner": "AYUSHEXCIL and NatureFit HealthTech signed an MoU to promote Indian Ayush products and services globally.",
+    "summary": "AYUSHEXCIL and NatureFit HealthTech signed a Memorandum of Understanding in New Delhi to expand Indian Ayush products and services into international markets. Union Minister Shri Prataprao Jadhav emphasized a USD 300 billion target for the Ayush sector by 2047 and highlighted the implementation of the Ayush Quality Mark.",
+    "points": [
+     "MoU signed between AYUSHEXCIL and NatureFit HealthTech in New Delhi.",
+     "Union Minister Shri Prataprao Jadhav called for a USD 300 billion Ayush sector target by 2047.",
+     "Ayush Quality Mark granted in-principle approval to strengthen export standards."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What target has been set for the Ayush sector by the year 2047?",
+      "options": [
+       "USD 100 billion",
+       "USD 300 billion",
+       "USD 500 billion",
+       "USD 50 billion"
+      ],
+      "explanation": "Union Minister Shri Prataprao Jadhav called for a USD 300 billion Ayush sector by 2047."
+     },
+     {
+      "question": "Who signed the MoU with AYUSHEXCIL on behalf of NatureFit HealthTech?",
+      "options": [
+       "Shri Anurag Sharma",
+       "Dr. Pradeep Multani",
+       "Ms. Avneet Bhatia",
+       "Shri Prataprao Jadhav"
+      ],
+      "explanation": "The MoU was signed by Ms. Avneet Bhatia, Founder and CEO of NatureFit HealthTech."
+     }
+    ]
+   },
+   "bn": {
+    "title": "AYUSHEXCIL এবং নেচারফিট হেলথটেক বৈশ্বিক বাজারের জন্য সমঝোতাপত্র স্বাক্ষর করেছে",
+    "one_liner": "AYUSHEXCIL এবং নেচারফিট হেলথটেক আন্তর্জাতিক স্তরে ভারতীয় আয়ুষ পণ্য এবং পরিষেবাগুলি প্রচার করার জন্য একটি সমঝোতাপত্র স্বাক্ষর করেছে।",
+    "summary": "AYUSHEXCIL এবং নেচারফিট হেলথটেক আন্তর্জাতিক বাজারে ভারতীয় আয়ুষ পণ্য এবং পরিষেবাগুলি প্রসারিত করতে নয়াদিল্লিতে একটি সমঝোতাপত্র স্বাক্ষর করেছে। কেন্দ্রীয় মন্ত্রী শ্রী প্রতাপরাও যাদব ২০৪৭ সালের মধ্যে আয়ুষ খাতের জন্য ৩০০ বিলিয়ন মার্কিন ডলারের লক্ষ্যমাত্রা এবং আয়ুষ কোয়ালিটি মার্ক বাস্তবায়নের উপর জোর দিয়েছেন।",
+    "points": [
+     "নয়াদিল্লিতে AYUSHEXCIL এবং নেচারফিট হেলথটেকের মধ্যে সমঝোতাপত্র স্বাক্ষরিত হয়েছে।",
+     "কেন্দ্রীয় মন্ত্রী শ্রী প্রতাপরাও যাদব ২০৪৭ সালের মধ্যে ৩০০ বিলিয়ন মার্কিন ডলার আয়ুষ খাত লক্ষ্যের আহ্বান জানিয়েছেন।",
+     "রপ্তানি মান জোরদার করার জন্য আয়ুষ কোয়ালিটি মার্ক নীতিগত অনুমোদন দেওয়া হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "২০৪৭ সালের মধ্যে আয়ুষ খাতের জন্য কী লক্ষ্যমাত্রা নির্ধারণ করা হয়েছে?",
+      "options": [
+       "১০০ বিলিয়ন মার্কিন ডলার",
+       "৩০০ বিলিয়ন মার্কিন ডলার",
+       "৫০০ বিলিয়ন মার্কিন ডলার",
+       "৫০ বিলিয়ন মার্কিন ডলার"
+      ],
+      "explanation": "কেন্দ্রীয় মন্ত্রী শ্রী প্রতাপরাও যাদব ২০৪৭ সালের মধ্যে ৩০০ বিলিয়ন মার্কিন ডলার আয়ুষ খাতের আহ্বান জানিয়েছেন।"
+     },
+     {
+      "question": "নেচারফিট হেলথটেকের পক্ষে কে AYUSHEXCIL-এর সাথে সমঝোতাপত্র স্বাক্ষর করেছিলেন?",
+      "options": [
+       "শ্রী অনুরাগ শর্মা",
+       "ড. প্রদীপ মুলতানি",
+       "সুশ্রী অবনীৎ ভাটিয়া",
+       "শ্রী প্রতাপরাও যাদব"
+      ],
+      "explanation": "নেচারফিট হেলথটেকের প্রতিষ্ঠাতা এবং সিইও সুশ্রী অবনীৎ ভাটিয়া সমঝোতাপত্রটি স্বাক্ষর করেছিলেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "AYUSHEXCIL और नेचरफिट हेल्थटेक ने वैश्विक बाजार के लिए समझौता ज्ञापन पर हस्ताक्षर किए",
+    "one_liner": "AYUSHEXCIL और नेचरफिट हेल्थटेक ने वैश्विक स्तर पर भारतीय आयुष उत्पादों और सेवाओं को बढ़ावा देने के लिए एक समझौता ज्ञापन पर हस्ताक्षर किए।",
+    "summary": "AYUSHEXCIL और नेचरफिट हेल्थटेक ने अंतर्राष्ट्रीय बाजारों में भारतीय आयुष उत्पादों और सेवाओं का विस्तार करने के लिए नई दिल्ली में एक समझौता ज्ञापन (MoU) पर हस्ताक्षर किए। केंद्रीय मंत्री श्री प्रतापराव जाधव ने 2047 तक आयुष क्षेत्र के लिए 300 बिलियन अमेरिकी डॉलर के लक्ष्य पर जोर दिया और आयुष गुणवत्ता चिह्न के कार्यान्वयन पर प्रकाश डाला।",
+    "points": [
+     "नई दिल्ली में AYUSHEXCIL और नेचरफिट हेल्थटेक के बीच समझौता ज्ञापन पर हस्ताक्षर किए गए।",
+     "केंद्रीय मंत्री श्री प्रतापराव जाधव ने 2047 तक 300 बिलियन अमेरिकी डॉलर के आयुष क्षेत्र के लक्ष्य का आह्वान किया।",
+     "निर्यात मानकों को मजबूत करने के लिए आयुष गुणवत्ता चिह्न को सैद्धांतिक मंजूरी दी गई।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "वर्ष 2047 तक आयुष क्षेत्र के लिए क्या लक्ष्य निर्धारित किया गया है?",
+      "options": [
+       "100 बिलियन अमेरिकी डॉलर",
+       "300 बिलियन अमेरिकी डॉलर",
+       "500 बिलियन अमेरिकी डॉलर",
+       "50 बिलियन अमेरिकी डॉलर"
+      ],
+      "explanation": "केंद्रीय मंत्री श्री प्रतापराव जाधव ने 2047 तक 300 बिलियन अमेरिकी डॉलर के आयुष क्षेत्र का आह्वान किया।"
+     },
+     {
+      "question": "नेचरफिट हेल्थटेक की ओर से AYUSHEXCIL के साथ समझौता ज्ञापन पर किसने हस्ताक्षर किए?",
+      "options": [
+       "श्री अनुराग शर्मा",
+       "डॉ. प्रदीप मुलतानी",
+       "सुश्री अवनीत भाटिया",
+       "श्री प्रतापराव जाधव"
+      ],
+      "explanation": "इस समझौता ज्ञापन पर नेचरफिट हेल्थटेक की संस्थापक और सीईओ सुश्री अवनीत भाटिया ने हस्ताक्षर किए।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "AYUSHEXCIL आणि नेचरफिट हेल्थटेक द्वारे जागतिक बाजारपेठेसाठी सामंजस्य करारावर (MoU) स्वाक्षरी",
+    "one_liner": "AYUSHEXCIL आणि नेचरफिट हेल्थटेक (NatureFit HealthTech) यांनी भारतीय आयुष उत्पादने आणि सेवा जागतिक स्तरावर प्रचारित करण्यासाठी सामंजस्य करारावर (MoU) स्वाक्षरी केली.",
+    "summary": "AYUSHEXCIL आणि नेचरफिट हेल्थटेक (NatureFit HealthTech) यांनी भारतीय आयुष उत्पादने आणि सेवा आंतरराष्ट्रीय बाजारपेठेत विस्तारण्यासाठी नवी दिल्ली येथे सामंजस्य करारावर (MoU) स्वाक्षरी केली. केंद्रीय मंत्री श्री प्रतापराव जाधव यांनी २०४७ पर्यंत आयुष क्षेत्रासाठी ३०० अब्ज अमेरिकन डॉलर (USD) च्या लक्ष्यावर भर दिला आणि आयुष गुणवत्ता चिन्हाची (Ayush Quality Mark) अंमलबजावणी अधोरेखित केली.",
+    "points": [
+     "नवी दिल्ली येथे AYUSHEXCIL आणि नेचरफिट हेल्थटेक (NatureFit HealthTech) यांच्यात सामंजस्य करारावर (MoU) स्वाक्षरी.",
+     "केंद्रीय मंत्री श्री प्रतापराव जाधव यांनी २०४७ पर्यंत ३०० अब्ज अमेरिकन डॉलर (USD) आयुष क्षेत्राच्या लक्ष्याचे आवाहन केले.",
+     "निर्यातीचे मानक बळकट करण्यासाठी आयुष गुणवत्ता चिन्हाला (Ayush Quality Mark) तत्त्वतः मंजुरी देण्यात आली."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "वर्ष २०४७ पर्यंत आयुष क्षेत्रासाठी कोणते लक्ष निर्धारित करण्यात आले आहे?",
+      "options": [
+       "१०० अब्ज अमेरिकन डॉलर (USD)",
+       "३०० अब्ज अमेरिकन डॉलर (USD)",
+       "५०० अब्ज अमेरिकन डॉलर (USD)",
+       "५० अब्ज अमेरिकन डॉलर (USD)"
+      ],
+      "explanation": "केंद्रीय मंत्री श्री प्रतापराव जाधव यांनी २०४७ पर्यंत ३०० अब्ज अमेरिकन डॉलर (USD) आयुष क्षेत्राचे आवाहन केले."
+     },
+     {
+      "question": "नेचरफिट हेल्थटेक (NatureFit HealthTech) च्या वतीने AYUSHEXCIL सोबत कोणी सामंजस्य करारावर (MoU) स्वाक्षरी केली?",
+      "options": [
+       "श्री अनुराग शर्मा",
+       "डॉ. प्रदीप मुलतानी",
+       "सुश्री अवनीत भाटिया",
+       "श्री प्रतापराव जाधव"
+      ],
+      "explanation": "हा सामंजस्य करार (MoU) नेचरफिट हेल्थटेकच्या संस्थापक आणि CEO सुश्री अवनीत भाटिया यांनी केला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Ayush",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "NatureFit HealthTech",
+    "short": "",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "e03e6a6df018",
+  "date": "2026-12-24",
+  "time": "2026-12-24T17:47+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "SSC",
+   "UPSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354658",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "India Post Payments Bank Crosses ₹2 Lakh Crore in DBT",
+    "one_liner": "India Post Payments Bank crossed the milestone of ₹2 lakh crore in Direct Benefit Transfers across the country.",
+    "summary": "India Post Payments Bank, a Government of India-owned bank under the Department of Posts, Ministry of Communications, crossed a major milestone by facilitating Direct Benefit Transfers exceeding ₹2 lakh crore to beneficiaries nationwide. The bank leverages the postal network of around 1,65,000 post offices and doorstep banking to bridge the gap between welfare programs and citizens, particularly in rural and remote regions.",
+    "points": [
+     "IPPB facilitated Direct Benefit Transfers exceeding ₹2 lakh crore.",
+     "IPPB was established under the Department of Posts and launched on September 1, 2018.",
+     "The bank operates through an extensive network comprising around 1,65,000 post offices.",
+     "Shri R. Viswesvaran serves as the MD and CEO of IPPB."
+    ],
+    "static_gk": "India Post Payments Bank was launched on September 1, 2018.",
+    "mcqs": [
+     {
+      "question": "What milestone has India Post Payments Bank crossed in Direct Benefit Transfers?",
+      "options": [
+       "₹1 lakh crore",
+       "₹2 lakh crore",
+       "₹5 lakh crore",
+       "₹10 lakh crore"
+      ],
+      "explanation": "IPPB crossed the milestone of ₹2 lakh crore in Direct Benefit Transfers."
+     },
+     {
+      "question": "When was India Post Payments Bank launched?",
+      "options": [
+       "August 15, 2014",
+       "September 1, 2018",
+       "January 26, 2020",
+       "October 2, 2016"
+      ],
+      "explanation": "IPPB was launched on September 1, 2018."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ইন্ডিয়া পোস্ট পেমেন্টস ব্যাংক ডিবিটিতে (DBT) ২ লক্ষ কোটি টাকা অতিক্রম করেছে",
+    "one_liner": "ইন্ডিয়া পোস্ট পেমেন্টস ব্যাংক দেশজুড়ে সরাসরি সুবিধা হস্তান্তরে (Direct Benefit Transfers) ২ লক্ষ কোটি টাকার মাইলফলক অতিক্রম করেছে।",
+    "summary": "যোগাযোগ মন্ত্রকের ডাক বিভাগের অধীনে ভারত সরকারের মালিকানাধীন ইন্ডিয়া পোস্ট পেমেন্টস ব্যাংক দেশব্যাপী সুবিধাভোগীদের কাছে ২ লক্ষ কোটি টাকারও বেশি সরাসরি সুবিধা স্থানান্তর (Direct Benefit Transfers) সহজতর করে একটি বড় মাইলফলক অতিক্রম করেছে। ব্যাংকটি প্রায় ১,৬৫,০০০ পোস্ট অফিসের ডাক নেটওয়ার্ক এবং ডোরস্টেপ ব্যাংকিং ব্যবহার করে কল্যাণমূলক কর্মসূচি এবং নাগরিকদের মধ্যে ব্যবধান দূর করে, বিশেষ করে গ্রামীণ এবং দূরবর্তী অঞ্চলে।",
+    "points": [
+     "আইপিপিপি (IPPB) ২ লক্ষ কোটি টাকার বেশি সরাসরি সুবিধা স্থানান্তর সহজতর করেছে।",
+     "আইপিপিপি ডাক বিভাগের অধীনে প্রতিষ্ঠিত হয়েছিল এবং ২০১৮ সালের ১ সেপ্টেম্বর চালু হয়েছিল।",
+     "ব্যাংকটি প্রায় ১,৬৫,০০০ পোস্ট অফিস নিয়ে গঠিত একটি বিস্তৃত নেটওয়ার্কের মাধ্যমে কাজ করে।",
+     "শ্রী আর. বিশ্বেস্বরন আইপিপিপি-র এমডি এবং সিইও হিসেবে দায়িত্ব পালন করছেন।"
+    ],
+    "static_gk": "ইন্ডিয়া পোস্ট পেমেন্টস ব্যাংক ২০১৮ সালের ১ সেপ্টেম্বর চালু হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "সরাসরি সুবিধা হস্তান্তরে ইন্ডিয়া পোস্ট পেমেন্টস ব্যাংক কোন মাইলফলক অতিক্রম করেছে?",
+      "options": [
+       "১ লক্ষ কোটি টাকা",
+       "২ লক্ষ কোটি টাকা",
+       "৫ লক্ষ কোটি টাকা",
+       "১০ লক্ষ কোটি টাকা"
+      ],
+      "explanation": "আইপিপিপি সরাসরি সুবিধা হস্তান্তরে ২ লক্ষ কোটি টাকার মাইলফলক অতিক্রম করেছে।"
+     },
+     {
+      "question": "ইন্ডিয়া পোস্ট পেমেন্টস ব্যাংক কবে চালু হয়েছিল?",
+      "options": [
+       "২০১৪ সালের ১৫ আগস্ট",
+       "২০১৮ সালের ১ সেপ্টেম্বর",
+       "২০২০ সালের ২৬ জানুয়ারি",
+       "২০১৬ সালের ২ অক্টোবর"
+      ],
+      "explanation": "আইপিপিপি ২০১৮ সালের ১ সেপ্টেম্বর চালু হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "इंडिया पोस्ट पेमेंट बैंक ने डीबीटी में 2 लाख करोड़ रुपये का आंकड़ा पार किया",
+    "one_liner": "इंडिया पोस्ट पेमेंट बैंक (India Post Payments Bank) ने देश भर में प्रत्यक्ष लाभ अंतरण (Direct Benefit Transfer) में 2 लाख करोड़ रुपये का मील का पत्थर पार कर लिया है।",
+    "summary": "डाक विभाग, संचार मंत्रालय के तहत भारत सरकार के स्वामित्व वाले बैंक इंडिया पोस्ट पेमेंट बैंक ने देश भर के लाभार्थियों को 2 लाख करोड़ रुपये से अधिक के प्रत्यक्ष लाभ अंतरण की सुविधा प्रदान करके एक महत्वपूर्ण मील का पत्थर पार किया है। यह बैंक लगभग 1,65,000 डाकघरों के डाक नेटवर्क और डोरस्टेप बैंकिंग का लाभ उठाकर कल्याणकारी कार्यक्रमों और नागरिकों के बीच की खाई को पाटता है, विशेष रूप से ग्रामीण और दूरदराज के क्षेत्रों में।",
+    "points": [
+     "आईपीपीबी (IPPB) ने 2 लाख करोड़ रुपये से अधिक के प्रत्यक्ष लाभ अंतरण की सुविधा प्रदान की।",
+     "आईपीपीबी की स्थापना डाक विभाग के तहत की गई थी और इसे 1 सितंबर 2018 को लॉन्च किया गया था।",
+     "यह बैंक लगभग 1,65,000 डाकघरों वाले एक व्यापक नेटवर्क के माध्यम से संचालित होता है।",
+     "श्री आर. विश्वेश्वरन आईपीपीबी के एमडी और सीईओ के रूप में कार्यरत हैं।"
+    ],
+    "static_gk": "इंडिया पोस्ट पेमेंट बैंक को 1 सितंबर 2018 को लॉन्च किया गया था।",
+    "mcqs": [
+     {
+      "question": "इंडिया पोस्ट पेमेंट बैंक ने प्रत्यक्ष लाभ अंतरण में कौन सा मील का पत्थर पार कर लिया है?",
+      "options": [
+       "1 लाख करोड़ रुपये",
+       "2 लाख करोड़ रुपये",
+       "5 लाख करोड़ रुपये",
+       "10 लाख करोड़ रुपये"
+      ],
+      "explanation": "आईपीपीबी ने प्रत्यक्ष लाभ अंतरण में 2 लाख करोड़ रुपये का मील का पत्थर पार कर लिया है।"
+     },
+     {
+      "question": "इंडिया पोस्ट पेमेंट बैंक कब लॉन्च किया गया था?",
+      "options": [
+       "15 अगस्त 2014",
+       "1 सितंबर 2018",
+       "26 जनवरी 2020",
+       "2 अक्टूबर 2016"
+      ],
+      "explanation": "आईपीपीबी को 1 सितंबर 2018 को लॉन्च किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "इंडिया पोस्ट पेमेंट बँकेचा (India Post Payments Bank - IPPB) थेट लाभ हस्तांतरणात (Direct Benefit Transfer - DBT) २ लाख कोटी रुपयांचा टप्पा पार",
+    "one_liner": "इंडिया पोस्ट पेमेंट बँकेने देशभरात थेट लाभ हस्तांतरणात २ लाख कोटी रुपयांचा टप्पा ओलांडला आहे.",
+    "summary": "माहिती आणि प्रसारण मंत्रालयाच्या अंतर्गत टपाल विभागाच्या मालकीची इंडिया पोस्ट पेमेंट बँक (India Post Payments Bank) ही भारत सरकारच्या मालकीची बँक असून तिने देशभरातील लाभार्थ्यांना २ लाख कोटी रुपयांहून अधिक थेट लाभ हस्तांतरण सुलभ करून एक मोठा टप्पा पार केला आहे. ही बँक सुमारे १,६५,००० पोस्ट ऑफिसचे टपाल नेटवर्क आणि घरोघरी जाऊन बँकिंग सेवा (doorstep banking) यांच्या सहाय्याने कल्याणकारी कार्यक्रम आणि नागरिक यांच्यातील दरी भरून काढते, विशेषतः ग्रामीण आणि दुर्गम भागात.",
+    "points": [
+     "आयपीपीबी (IPPB) ने २ लाख कोटी रुपयांहून अधिक थेट लाभ हस्तांतरण (DBT) सुलभ केले.",
+     "आयपीपीबी ची स्थापना टपाल विभागांतर्गत करण्यात आली आणि ती १ सप्टेंबर २०१८ रोजी सुरू झाली.",
+     "ही बँक सुमारे १,६५,००० पोस्ट ऑफिसच्या विस्तृत नेटवर्कद्वारे चालते.",
+     "श्री. आर. विश्वेश्वरन हे आयपीपीबीचे (IPPB) एमडी आणि सीईओ म्हणून काम पाहतात."
+    ],
+    "static_gk": "इंडिया पोस्ट पेमेंट बँक (India Post Payments Bank) १ सप्टेंबर २०१८ रोजी सुरू करण्यात आली.",
+    "mcqs": [
+     {
+      "question": "थेट लाभ हस्तांतरणात (Direct Benefit Transfer) इंडिया पोस्ट पेमेंट बँकेने कोणता टप्पा पार केला आहे?",
+      "options": [
+       "१ लाख कोटी रुपये",
+       "२ लाख कोटी रुपये",
+       "५ लाख कोटी रुपये",
+       "१० लाख कोटी रुपये"
+      ],
+      "explanation": "आयपीपीबीने (IPPB) थेट लाभ हस्तांतरणात २ लाख कोटी रुपयांचा टप्पा पार केला आहे."
+     },
+     {
+      "question": "इंडिया पोस्ट पेमेंट बँक (India Post Payments Bank) कधी सुरू करण्यात आली?",
+      "options": [
+       "१५ ऑगस्ट २०१४",
+       "१ सप्टेंबर २०१८",
+       "२६ जानेवारी २०२०",
+       "२ ऑक्टोबर २०१६"
+      ],
+      "explanation": "आयपीपीबी (IPPB) १ सप्टेंबर २०१८ रोजी सुरू करण्यात आली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "India Post Payments Bank",
+    "short": "IPPB",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Communications",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Communications: New Delhi",
+    "mr": "दूरसंचार मंत्रालय चे मुख्यालय: नवी दिल्ली"
+   }
+  ]
+ },
+ {
+  "id": "3830598eabc7",
+  "date": "2026-12-24",
+  "time": "2026-12-24T17:47+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354687",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "National Panchang Now Online in 14 Languages",
+    "one_liner": "The National Panchang is now available online free of cost in 14 languages, announced Union Minister Dr. Jitendra Singh.",
+    "summary": "The National Panchang is published in 14 languages and offered online free of cost, while the Positional Astronomy Centre in Kolkata is being developed as a Centre of Excellence under the India Meteorological Department. The National Calendar based on the Saka Era has been published since 1958 following recommendations of a committee headed by Professor Meghnad Saha.",
+    "points": [
+     "National Panchang is now published online free of cost in 14 languages.",
+     "Positional Astronomy Centre, Kolkata is being developed as a Centre of Excellence under IMD.",
+     "National Calendar based on the Saka Era commenced publication in 1958 under the guidance of a committee headed by Prof. Meghnad Saha.",
+     "PAC was formally inaugurated in Kolkata in 1980."
+    ],
+    "static_gk": "India Meteorological Department is headquartered in New Delhi.",
+    "mcqs": [
+     {
+      "question": "In how many languages is the National Panchang now available online?",
+      "options": [
+       "10",
+       "12",
+       "14",
+       "22"
+      ],
+      "explanation": "The National Panchang is available online free of cost in 14 languages."
+     },
+     {
+      "question": "Who headed the committee that recommended the adoption of the Saka system as India's National Calendar?",
+      "options": [
+       "Prof. Meghnad Saha",
+       "Dr. Raman",
+       "Dr. Homi Bhabha",
+       "Prof. S. Chandrasekhar"
+      ],
+      "explanation": "The committee that recommended the Saka system as India's National Calendar was headed by Prof. Meghnad Saha."
+     }
+    ]
+   },
+   "bn": {
+    "title": "জাতীয় পঞ্জিকা এখন ১৪টি ভাষায় অনলাইনে উপলব্ধ",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী ড. জিতেন্দ্র সিং ঘোষণা করেছেন যে জাতীয় পঞ্জিকা এখন ১৪টি ভাষায় বিনামূল্যে অনলাইনে পাওয়া যাচ্ছে।",
+    "summary": "জাতীয় পঞ্জিকা ১৪টি ভাষায় প্রকাশিত হয় এবং অনলাইনে বিনামূল্যে দেওয়া হয়, অন্যদিকে কলকাতার পজিশনাল অ্যাস্ট্রোনমি সেন্টারকে ইন্ডিয়া মেটিওরোলজিক্যাল ডিপার্টমেন্টের (IMD) অধীনে একটি সেন্টার অফ এক্সিলেন্স হিসেবে গড়ে তোলা হচ্ছে। অধ্যাপক মেঘনাদ সাহার নেতৃত্বাধীন একটি কমিটির সুপারিশের পরে ১৯৫৮ সাল থেকে শক যুগ ভিত্তিক জাতীয় ক্যালেন্ডার প্রকাশিত হয়ে আসছে।",
+    "points": [
+     "জাতীয় পঞ্জিকা এখন ১৪টি ভাষায় বিনামূল্যে অনলাইনে প্রকাশিত হয়।",
+     "আইএমডি-র (IMD) অধীনে পজিশনাল অ্যাস্ট্রোনমি সেন্টার, কলকাতাকে সেন্টার অফ এক্সিলেন্স হিসেবে গড়ে তোলা হচ্ছে।",
+     "প্রফেসর মেঘনাদ সাহার নেতৃত্বাধীন একটি কমিটির নির্দেশনায় ১৯৫৮ সালে শক যুগের ওপর ভিত্তি করে জাতীয় ক্যালেন্ডারের প্রকাশ শুরু হয়।",
+     "১৯৮০ সালে কলকাতায় আনুষ্ঠানিকভাবে পিএসি (PAC) উদ্বোধন করা হয়।"
+    ],
+    "static_gk": "ইন্ডিয়া মেটিওরোলজিক্যাল ডিপার্টমেন্টের সদর দফতর নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "জাতীয় পঞ্জিকা এখন কতটি ভাষায় অনলাইনে উপলব্ধ?",
+      "options": [
+       "১০",
+       "১২",
+       "১৪",
+       "২২"
+      ],
+      "explanation": "জাতীয় পঞ্জিকা ১৪টি ভাষায় বিনামূল্যে অনলাইনে উপলব্ধ।"
+     },
+     {
+      "question": "ভারতের জাতীয় ক্যালেন্ডার হিসেবে শক পদ্ধতি গ্রহণের সুপারিশকারী কমিটির প্রধান কে ছিলেন?",
+      "options": [
+       "প্রফেসর মেঘনাদ সাহা",
+       "ড. রামন",
+       "ড. হোমি ভাবা",
+       "প্রফেসর এস. চন্দ্রশেখর"
+      ],
+      "explanation": "ভারতের জাতীয় ক্যালেন্ডার হিসেবে শক পদ্ধতি গ্রহণের সুপারিশকারী কমিটির প্রধান ছিলেন প্রফেসর মেঘনাদ সাহা।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "राष्ट्रीय पंचांग अब 14 भाषाओं में ऑनलाइन उपलब्ध है",
+    "one_liner": "केंद्रीय मंत्री डॉ. जितेंद्र सिंह ने घोषणा की कि राष्ट्रीय पंचांग अब 14 भाषाओं में मुफ्त में ऑनलाइन उपलब्ध है।",
+    "summary": "राष्ट्रीय पंचांग 14 भाषाओं में प्रकाशित होता है और मुफ्त में ऑनलाइन उपलब्ध कराया जाता है, जबकि कोलकाता स्थित पॉजिशनल एस्ट्रोनॉमी सेंटर को भारत मौसम विज्ञान विभाग (India Meteorological Department) के तहत उत्कृष्टता केंद्र के रूप में विकसित किया जा रहा है। प्रोफेसर मेघनाद साहा की अध्यक्षता वाली समिति की सिफारिशों के बाद शक संवत पर आधारित राष्ट्रीय पंचांग (National Calendar) 1958 से प्रकाशित हो रहा है।",
+    "points": [
+     "राष्ट्रीय पंचांग अब 14 भाषाओं में मुफ्त में ऑनलाइन प्रकाशित किया जाता है।",
+     "पॉजिशनल एस्ट्रोनॉमी सेंटर, कोलकाता को आईएमडी (IMD) के तहत उत्कृष्टता केंद्र के रूप में विकसित किया जा रहा है।",
+     "शक संवत पर आधारित राष्ट्रीय पंचांग ने प्रो. मेघनाद साहा की अध्यक्षता वाली समिति के मार्गदर्शन में 1958 में प्रकाशन शुरू किया।",
+     "पीएसी (PAC) का औपचारिक उद्घाटन 1980 में कोलकाता में हुआ था।"
+    ],
+    "static_gk": "भारत मौसम विज्ञान विभाग का मुख्यालय नई दिल्ली में है।",
+    "mcqs": [
+     {
+      "question": "राष्ट्रीय पंचांग अब कितनी भाषाओं में ऑनलाइन उपलब्ध है?",
+      "options": [
+       "10",
+       "12",
+       "14",
+       "22"
+      ],
+      "explanation": "राष्ट्रीय पंचांग 14 भाषाओं में मुफ्त में ऑनलाइन उपलब्ध है।"
+     },
+     {
+      "question": "भारत के राष्ट्रीय पंचांग के रूप में शक प्रणाली को अपनाने की सिफारिश करने वाली समिति के अध्यक्ष कौन थे?",
+      "options": [
+       "प्रो. मेघनाद साहा",
+       "डॉ. रमन",
+       "डॉ. होमी भाभा",
+       "प्रो. एस. चंद्रशेखर"
+      ],
+      "explanation": "भारत के राष्ट्रीय पंचांग के रूप में शक प्रणाली की सिफारिश करने वाली समिति के अध्यक्ष प्रो. मेघनाद साहा थे।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "राष्ट्रीय पंचांग आता १४ भाषांमध्ये ऑनलाइन उपलब्ध",
+    "one_liner": "राष्ट्रीय पंचांग आता १४ भाषांमध्ये विनामूल्य ऑनलाइन उपलब्ध आहे, अशी घोषणा केंद्रीय मंत्री डॉ. जितेंद्र सिंह यांनी केली.",
+    "summary": "राष्ट्रीय पंचांग १४ भाषांमध्ये प्रकाशित केले जाते आणि विनामूल्य ऑनलाइन उपलब्ध करून दिले जाते, तर कोलकाता येथील पोझिशनाल अ‍ॅस्ट्रोनॉमी सेंटरचा (Positional Astronomy Centre - PAC) भारत हवामानशास्त्र विभागाच्या (India Meteorological Department - IMD) अंतर्गत उत्कृष्ट केंद्र (Centre of Excellence) म्हणून विकास केला जात आहे. प्रोफेसर मेघनाद साहा यांच्या अध्यक्षतेखालील समितीच्या शिफारशींनंतर शक संवतावर आधारित राष्ट्रीय कॅलेंडर १९५८ पासून प्रकाशित केले जात आहे.",
+    "points": [
+     "राष्ट्रीय पंचांग आता १४ भाषांमध्ये विनामूल्य ऑनलाइन प्रकाशित केले जाते.",
+     "पोझिशनाल अ‍ॅस्ट्रोनॉमी सेंटर (PAC), कोलकाता यांचा आयएमडीच्या (IMD) अंतर्गत उत्कृष्ट केंद्र म्हणून विकास केला जात आहे.",
+     "शक संवतावर आधारित राष्ट्रीय कॅलेंडरचे प्रकाशन प्रा. मेघनाद साहा यांच्या अध्यक्षतेखालील समितीच्या मार्गदर्शनाखाली १९५८ मध्ये सुरू झाले.",
+     "पीएसीची (PAC) १९८० मध्ये कोलकाता येथे औपचारिक स्थापना झाली."
+    ],
+    "static_gk": "भारत हवामानशास्त्र विभागाचे (India Meteorological Department) मुख्यालय नवी दिल्ली येथे आहे.",
+    "mcqs": [
+     {
+      "question": "राष्ट्रीय पंचांग आता किती भाषांमध्ये ऑनलाइन उपलब्ध आहे?",
+      "options": [
+       "१०",
+       "१२",
+       "१४",
+       "२२"
+      ],
+      "explanation": "राष्ट्रीय पंचांग १४ भाषांमध्ये विनामूल्य ऑनलाइन उपलब्ध आहे."
+     },
+     {
+      "question": "भारताचे राष्ट्रीय कॅलेंडर म्हणून शक प्रणाली स्वीकारण्याची शिफारस करणाऱ्या समितीचे अध्यक्ष कोण होते?",
+      "options": [
+       "प्रा. मेघनाद साहा",
+       "डॉ. रामन",
+       "डॉ. होमी भाभा",
+       "प्रा. एस. चंद्रशेखर"
+      ],
+      "explanation": "भारताचे राष्ट्रीय कॅलेंडर म्हणून शक प्रणाली शिफारस करणारी समिती प्रा. मेघनाद साहा यांच्या अध्यक्षतेखाली होती."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "India Meteorological Department",
+    "short": "IMD",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Positional Astronomy Centre",
+    "short": "PAC",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of India Meteorological Department: Lodhi Road",
+    "hi": "भारत मौसम विज्ञान विभाग का मुख्यालय: लोधी मार्ग"
+   },
+   {
+    "en": "India Meteorological Department was established in 1875",
+    "bn": "ভারতীয় মৌসুম বিজ্ঞান বিভাগ প্রতিষ্ঠিত হয় 1875 সালে",
+    "hi": "भारत मौसम विज्ञान विभाग की स्थापना: 1875"
+   }
+  ]
+ },
+ {
+  "id": "d902422cc71a",
+  "date": "2026-12-24",
+  "time": "2026-12-24T17:47+05:30",
+  "region": "goa",
+  "category": "polity",
+  "tags": [
+   "State PSC",
+   "Police Bharti",
+   "SSC"
+  ],
+  "source_name": "PIB Mumbai",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354705",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Goa University and VMSCL Launch ELIQ App for Voters",
+    "one_liner": "Goa University and V. M. Salgaocar College of Law launched the ELIQ web app for voter education and electoral literacy.",
+    "summary": "Goa University and V. M. Salgaocar College of Law launched the ELIQ (Electoral iQ) web app on December 22, 2026, to promote voter education and prevent malpractices. Built around the concept of Electoral IQ, the platform assesses users' understanding of voting procedures and rights. The platform incorporates Bhashini for translation into 22 languages and includes interactive tests, games, and educational stories.",
+    "points": [
+     "ELIQ web app was launched on December 22, 2026.",
+     "The initiative is a collaboration between Goa University and V. M. Salgaocar College of Law.",
+     "ELIQ assesses voter understanding through an Electoral IQ test, Seshan Test, stories, and games.",
+     "The platform incorporates Bhashini for translation into 22 languages."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the primary objective of the newly launched ELIQ web application?",
+      "options": [
+       "Digital banking",
+       "Voters' education and electoral literacy",
+       "Agricultural crop monitoring",
+       "Medical teleconsultation"
+      ],
+      "explanation": "ELIQ was launched to promote voters' education, electoral literacy, and prevent malpractices."
+     },
+     {
+      "question": "Which institutions collaborated to launch the ELIQ app?",
+      "options": [
+       "Goa University and V. M. Salgaocar College of Law",
+       "Delhi University and National Law University",
+       "Mumbai University and Tata Institute",
+       "Goa University and IIT Bombay"
+      ],
+      "explanation": "The ELIQ app was launched jointly by Goa University and V. M. Salgaocar College of Law."
+     }
+    ]
+   },
+   "bn": {
+    "title": "গোয়া বিশ্ববিদ্যালয় এবং ভিএমএসসিএল (VMSCL) ভোটারদের জন্য ইএলআইকিউ (ELIQ) অ্যাপ চালু করেছে",
+    "one_liner": "গোয়া বিশ্ববিদ্যালয় এবং ভি. এম. সালগাওকার কলেজ অফ ল ভোটার শিক্ষা এবং নির্বাচনী সাক্ষরতার জন্য ইএলআইকিউ ওয়েব অ্যাপ চালু করেছে।",
+    "summary": "ভোটার শিক্ষাকে উন্নীত করতে এবং অপকর্ম রোধ করতে গোয়া বিশ্ববিদ্যালয় এবং ভি. এম. সালগাওকার কলেজ অফ ল ২০২৬ সালের ২২ ডিসেম্বর ইএলআইকিউ (Electoral iQ) ওয়েব অ্যাপ চালু করেছে। ইলেক্টোরাল আইকিউ ধারণার চারপাশে নির্মিত, এই প্ল্যাটফর্মটি ভোটিং পদ্ধতি এবং অধিকার সম্পর্কে ব্যবহারকারীদের বোঝাপড়াকে মূল্যায়ন করে। প্ল্যাটফর্মটি ২২টি ভাষায় অনুবাদের জন্য ভাসিনীকে অন্তর্ভুক্ত করেছে এবং এতে ইন্টারেক্টিভ পরীক্ষা, গেম এবং শিক্ষামূলক গল্প অন্তর্ভুক্ত রয়েছে।",
+    "points": [
+     "২০২৬ সালের ২২ ডিসেম্বর ইএলআইকিউ ওয়েব অ্যাপ চালু করা হয়।",
+     "এই উদ্যোগটি গোয়া বিশ্ববিদ্যালয় এবং ভি. এম. সালগাওকার কলেজ অফ ল-এর একটি সহযোগিতা।",
+     "ইএলআইকিউ একটি ইলেক্টোরাল আইকিউ টেস্ট, শেষান টেস্ট, গল্প এবং গেমের মাধ্যমে ভোটারের বোঝার ক্ষমতা মূল্যায়ন করে।",
+     "প্ল্যাটফর্মটি ২২টি ভাষায় অনুবাদের জন্য ভাসিনীকে অন্তর্ভুক্ত করেছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "নবনির্মিত ইএলআইকিউ ওয়েব অ্যাপ্লিকেশনটির প্রাথমিক উদ্দেশ্য কী?",
+      "options": [
+       "ডিজিটাল ব্যাংকিং",
+       "ভোটার শিক্ষা এবং নির্বাচনী সাক্ষরতা",
+       "কৃষি শস্য পর্যবেক্ষণ",
+       "মেডিকেল টেলিকনসালটেশন"
+      ],
+      "explanation": "ভোটার শিক্ষা, নির্বাচনী সাক্ষরতা এবং অপকর্ম রোধের প্রচারের জন্য ইএলআইকিউ চালু করা হয়েছিল।"
+     },
+     {
+      "question": "কোন প্রতিষ্ঠানগুলি যৌথভাবে ইএলআইকিউ অ্যাপ চালু করেছে?",
+      "options": [
+       "গোয়া বিশ্ববিদ্যালয় এবং ভি. এম. সালগাওকার কলেজ অফ ল",
+       "দিল্লি বিশ্ববিদ্যালয় এবং ন্যাশনাল ল ইউনিভার্সিটি",
+       "মুম্বাই বিশ্ববিদ্যালয় এবং টাটা ইনস্টিটিউট",
+       "গোয়া বিশ্ববিদ্যালয় এবং আইআইটি বোম্বে"
+      ],
+      "explanation": "ইএলআইকিউ অ্যাপটি যৌথভাবে গোয়া বিশ্ববিদ্যালয় এবং ভি. এম. সালগাওকার কলেজ অফ ল চালু করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "गोवा विश्वविद्यालय और वीएमएससीएल (VMSCL) ने मतदाताओं के लिए ईएलआईक्यू (ELIQ) ऐप लॉन्च किया",
+    "one_liner": "गोवा विश्वविद्यालय और वी. एम. सलगांवकर कॉलेज ऑफ लॉ ने मतदाता शिक्षा और चुनावी साक्षरता के लिए ईएलआईक्यू वेब ऐप लॉन्च किया।",
+    "summary": "गोवा विश्वविद्यालय और वी. एम. सलगांवकर कॉलेज ऑफ लॉ ने मतदाता शिक्षा को बढ़ावा देने और कदाचार को रोकने के लिए 22 दिसंबर 2026 को ईएलआईक्यू (इलेक्टोरल आईक्यू) वेब ऐप लॉन्च किया। चुनावी आईक्यू की अवधारणा के आसपास निर्मित, यह प्लेटफॉर्म मतदान प्रक्रियाओं और अधिकारों की उपयोगकर्ताओं की समझ का आकलन करता है। यह प्लेटफॉर्म 22 भाषाओं में अनुवाद के लिए भाषणि (Bhashini) को शामिल करता है और इसमें इंटरैक्टिव परीक्षण, गेम और शैक्षिक कहानियां शामिल हैं।",
+    "points": [
+     "ईएलआईक्यू वेब ऐप 22 दिसंबर 2026 को लॉन्च किया गया था।",
+     "यह पहल गोवा विश्वविद्यालय और वी. एम. सलगांवकर कॉलेज ऑफ लॉ के बीच एक सहयोग है।",
+     "ईएलआईक्यू इलेक्टोरल आईक्यू टेस्ट, शेषाण टेस्ट, कहानियों और गेम के माध्यम से मतदाता की समझ का आकलन करता है।",
+     "यह प्लेटफॉर्म 22 भाषाओं में अनुवाद के लिए भाषणि को शामिल करता है।"
+    ],
+    "static_gk": "लागू नहीं",
+    "mcqs": [
+     {
+      "question": "हाल ही में लॉन्च किए गए ईएलआईक्यू वेब एप्लिकेशन का प्राथमिक उद्देश्य क्या है?",
+      "options": [
+       "डिजिटल बैंकिंग",
+       "मतदाता शिक्षा और चुनावी साक्षरता",
+       "कृषि फसल की निगरानी",
+       "चिकित्सा टेलीपरामर्श"
+      ],
+      "explanation": "मतदाता शिक्षा, चुनावी साक्षरता को बढ़ावा देने और कदाचार को रोकने के लिए ईएलआईक्यू लॉन्च किया गया था।"
+     },
+     {
+      "question": "ईएलआईक्यू ऐप लॉन्च करने के लिए किन संस्थानों ने सहयोग किया?",
+      "options": [
+       "गोवा विश्वविद्यालय और वी. एम. सलगांवकर कॉलेज ऑफ लॉ",
+       "दिल्ली विश्वविद्यालय और राष्ट्रीय विधि विश्वविद्यालय",
+       "मुंबई विश्वविद्यालय और टाटा संस्थान",
+       "गोवा विश्वविद्यालय और आईआईटी बॉम्बे"
+      ],
+      "explanation": "ईएलआईक्यू ऐप संयुक्त रूप से गोवा विश्वविद्यालय और वी. एम. सलगांवकर कॉलेज ऑफ लॉ द्वारा लॉन्च किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "गोवा विद्यापीठ आणि व्हीएमएससीएलतर्फे (VMSCL) मतदारांसाठी 'ELIQ' ॲप लाँच",
+    "one_liner": "गोवा विद्यापीठ आणि व्ही. एम. साळगावकर कॉलेज ऑफ लॉ ने मतदार शिक्षण आणि निवडणूक साक्षरतेसाठी 'ELIQ' वेब ॲप लाँच केले.",
+    "summary": "गोवा विद्यापीठ आणि व्ही. एम. साळगावकर कॉलेज ऑफ लॉ (V. M. Salgaocar College of Law) यांनी मतदार शिक्षणाला चालना देण्यासाठी आणि गैरप्रकार रोखण्यासाठी २२ डिसेंबर २०२६ रोजी 'ELIQ' (Electoral iQ) वेब ॲप लाँच केले. इलेक्टोरल आयक्यू (Electoral IQ) या संकल्पनेवर आधारित, हे प्लॅटफॉर्म वापरकर्त्यांच्या मतदान प्रक्रिया आणि हक्कांच्या समजुतीचे मूल्यांकन करते. या प्लॅटफॉर्ममध्ये २२ भाषांमध्ये भाषांतरासाठी 'भाषिणी' (Bhashini) चा समावेश असून त्यात संवादात्मक चाचण्या, खेळ आणि शैक्षणिक कथा समाविष्ट आहेत.",
+    "points": [
+     "'ELIQ' वेब ॲप २२ डिसेंबर २०२६ रोजी लाँच करण्यात आले.",
+     "हा उपक्रम गोवा विद्यापीठ आणि व्ही. एम. साळगावकर कॉलेज ऑफ लॉ यांचा सहभाग असलेला प्रकल्प आहे.",
+     "इलेक्टोरल आयक्यू चाचणी, शेषन चाचणी, कथा आणि खेळांद्वारे 'ELIQ' मतदारांच्या समजुतीचे मूल्यांकन करते.",
+     "या प्लॅटफॉर्ममध्ये २२ भाषांमध्ये भाषांतरासाठी 'भाषिणी' (Bhashini) चा समावेश आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नुकत्याच लाँच केलेल्या 'ELIQ' वेब अनुप्रयोगाचा मुख्य उद्देश काय आहे?",
+      "options": [
+       "डिजिटल बँकिंग",
+       "मतदारांचे शिक्षण आणि निवडणूक साक्षरता",
+       "शेती पीक निरीक्षण",
+       "वैद्यकीय टेलिकन्सलटेशन"
+      ],
+      "explanation": "मतदारांचे शिक्षण, निवडणूक साक्षरता वाढवण्यासाठी आणि गैरप्रकार रोखण्यासाठी 'ELIQ' लाँच करण्यात आले."
+     },
+     {
+      "question": "कोणत्या संस्थांनी 'ELIQ' ॲप लाँच करण्यासाठी सहकार्य केले?",
+      "options": [
+       "गोवा विद्यापीठ आणि व्ही. एम. साळगावकर कॉलेज ऑफ लॉ",
+       "दिल्ली विद्यापीठ आणि नॅशनल लॉ युनिव्हर्सिटी",
+       "मुंबई विद्यापीठ आणि टाटा इन्स्टिट्यूट",
+       "गोवा विद्यापीठ आणि आयआयटी मुंबई"
+      ],
+      "explanation": "'ELIQ' ॲप संयुक्तपणे गोवा विद्यापीठ आणि व्ही. एम. साळगावकर कॉलेज ऑफ लॉ द्वारे लाँच करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Goa University",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Election Commission of India",
+    "short": "ECI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Goa",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Headquarters of Election Commission of India: New Delhi",
+    "bn": "ভারতের নির্বাচন কমিশন-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारत निर्वाचन आयोग का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय निवडणूक आयोग चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Election Commission of India was established in 1950",
+    "bn": "ভারতের নির্বাচন কমিশন প্রতিষ্ঠিত হয় 1950 সালে",
+    "hi": "भारत निर्वाचन आयोग की स्थापना: 1950",
+    "mr": "भारतीय निवडणूक आयोग ची स्थापना: 1950"
+   },
+   {
+    "en": "Capital of Goa: Panaji",
+    "bn": "গোয়া-এর রাজধানী: পানাজি",
+    "hi": "गोवा की राजधानी: पणजी",
+    "mr": "गोवा ची राजधानी: पणजी"
+   }
+  ]
+ },
+ {
+  "id": "2879ed294a57",
+  "date": "2026-12-24",
+  "time": "2026-12-24T17:47+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354736",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "MDoNER Year End Review Highlights Infrastructure Growth in North East",
+    "one_liner": "MDoNER completed 171 projects and sanctioned 25 new infrastructure projects in the North Eastern Region during 2026-27.",
+    "summary": "The Ministry of Development of North Eastern Region released its year-end review, highlighting significant infrastructure momentum with 171 projects completed and 25 new projects sanctioned in 2026-27. The review covers progress under key schemes like PM-DevINE, NESIDS-Roads, NESIDS-OTRI, and SoNEC. It also noted the 73rd Plenary Session of the North Eastern Council held in Shillong.",
+    "points": [
+     "171 projects completed and 25 new projects sanctioned in 2026-27.",
+     "Schemes include PM-DevINE, NESIDS-Roads, NESIDS-OTRI, and SoNEC.",
+     "The 73rd Plenary Session of NEC was held on June 4, 2026, in Shillong, Meghalaya.",
+     "Total sanctioned projects across schemes reached 3,779 with an approved cost of Rs. 51,206.55 crore."
+    ],
+    "static_gk": "The headquarters of the North Eastern Council (NEC) is located in Shillong, Meghalaya.",
+    "mcqs": [
+     {
+      "question": "How many new projects were sanctioned by MDoNER in 2026-27 as per the year-end review?",
+      "options": [
+       "15",
+       "25",
+       "171",
+       "130"
+      ],
+      "explanation": "MDoNER sanctioned 25 new projects in the North Eastern Region during 2026-27."
+     },
+     {
+      "question": "Where was the 73rd Plenary Session of the North Eastern Council held?",
+      "options": [
+       "Guwahati",
+       "Imphal",
+       "Shillong",
+       "Aizawl"
+      ],
+      "explanation": "The 73rd Plenary Session of NEC was held on June 4, 2026, at the State Convention Centre in Shillong, Meghalaya."
+     }
+    ]
+   },
+   "bn": {
+    "title": "উত্তর পূর্ব অঞ্চলের উন্নয়ন মন্ত্রকের (MDoNER) বছরের শেষের পর্যালোচনা উত্তর-পূর্বে পরিকাঠামোগত বৃদ্ধিকে তুলে ধরেছে",
+    "one_liner": "MDoNER 2026-27 মেয়াদে উত্তর-পূর্ব অঞ্চলে 171টি প্রকল্প সম্পন্ন করেছে এবং 25টি নতুন পরিকাঠামো প্রকল্প মঞ্জুর করেছে।",
+    "summary": "উত্তর পূর্ব অঞ্চলের উন্নয়ন মন্ত্রক (Ministry of Development of North Eastern Region - MDoNER) তার বছরের শেষের পর্যালোচনা প্রকাশ করেছে, যেখানে 2026-27 সালে 171টি প্রকল্প সম্পন্ন করা এবং 25টি নতুন প্রকল্প মঞ্জুর করার মাধ্যমে উল্লেখযোগ্য পরিকাঠামোগত গতির কথা তুলে ধরা হয়েছে। এই পর্যালোচনায় PM-DevINE, NESIDS-Roads, NESIDS-OTRI এবং SoNEC-এর মতো প্রধান প্রকল্পগুলির অধীনে অগ্রগতি অন্তর্ভুক্ত রয়েছে। এতে শিলংয়ে অনুষ্ঠিত উত্তর-পূর্ব পরিষদের (North Eastern Council - NEC) 73তম পূর্ণাঙ্গ অধিবেশনের কথাও উল্লেখ করা হয়েছে।",
+    "points": [
+     "2026-27 সালে 171টি প্রকল্প সম্পন্ন হয়েছে এবং 25টি নতুন প্রকল্প মঞ্জুর করা হয়েছে।",
+     "প্রকল্পগুলির মধ্যে রয়েছে PM-DevINE, NESIDS-Roads, NESIDS-OTRI এবং SoNEC।",
+     "NEC-এর 73তম পূর্ণাঙ্গ অধিবেশন 2026 সালের 4 জুন মেঘালয়ের শিলংয়ে অনুষ্ঠিত হয়েছিল।",
+     "বিভিন্ন প্রকল্পে মোট মঞ্জুরিকৃত প্রকল্পের সংখ্যা 3,779টিতে পৌঁছেছে, যার অনুমোদিত খরচ 51,206.55 কোটি টাকা।"
+    ],
+    "static_gk": "উত্তর-পূর্ব পরিষদের (NEC) সদর দপ্তর মেঘালয়ের শিলংয়ে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "বছরের শেষের পর্যালোচনা অনুসারে 2026-27 সালে MDoNER কতগুলি নতুন প্রকল্প মঞ্জুর করেছে?",
+      "options": [
+       "15",
+       "25",
+       "171",
+       "130"
+      ],
+      "explanation": "MDoNER 2026-27 সালে উত্তর-পূর্ব অঞ্চলে 25টি নতুন প্রকল্প মঞ্জুর করেছে।"
+     },
+     {
+      "question": "উত্তর-পূর্ব পরিষদের 73তম পূর্ণাঙ্গ অধিবেশন কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "গুয়াহাটি",
+       "ইম্ফল",
+       "শিলং",
+       "আইজল"
+      ],
+      "explanation": "NEC-এর 73তম পূর্ণাঙ্গ অধিবেশন 2026 সালের 4 জুন মেঘালয়ের শিলংয়ের স্টেট কনভেনশন সেন্টারে অনুষ্ঠিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "पूर्ोत्तर में बुनियादी ढांचे के विकास को उजागर करती MDoNER की वर्ष के अंत की समीक्षा",
+    "one_liner": "पूर्ोत्तर क्षेत्र विकास मंत्रालय (MDoNER) ने 2026-27 के दौरान पूर्वोत्तर क्षेत्र में 171 परियोजनाएं पूरी कीं और 25 नई बुनियादी ढांचा परियोजनाओं को मंजूरी दी।",
+    "summary": "पूर्ोत्तर क्षेत्र विकास मंत्रालय (MDoNER) ने अपनी वर्ष के अंत की समीक्षा जारी की, जिसमें 2026-27 में 171 परियोजनाओं के पूरा होने और 25 नई परियोजनाओं के स्वीकृत होने के साथ महत्वपूर्ण बुनियादी ढांचे की गति को उजागर किया गया। समीक्षा में PM-DevINE, NESIDS-Roads, NESIDS-OTRI और SoNEC जैसी प्रमुख योजनाओं के तहत प्रगति को शामिल किया गया है। इसने शिलोंग में आयोजित पूर्वोत्तर परिषद (North Eastern Council - NEC) के 73वें पूर्ण सत्र का भी उल्लेख किया।",
+    "points": [
+     "2026-27 में 171 परियोजनाएं पूरी हुईं और 25 नई परियोजनाएं स्वीकृत की गईं।",
+     "योजनाओं में PM-DevINE, NESIDS-Roads, NESIDS-OTRI और SoNEC शामिल हैं।",
+     "NEC का 73वां पूर्ण सत्र 4 जून, 2026 को शिलोंग, मेघालय में आयोजित किया गया था।",
+     "विभिन्न योजनाओं के तहत कुल स्वीकृत परियोजनाएं 51,206.55 करोड़ रुपये की स्वीकृत लागत के साथ 3,779 तक पहुंच गईं।"
+    ],
+    "static_gk": "पूर्ोत्तर परिषद (North Eastern Council - NEC) का मुख्यालय शिलोंग, मेघालय में स्थित है।",
+    "mcqs": [
+     {
+      "question": "वर्ष के अंत की समीक्षा के अनुसार 2026-27 में MDoNER द्वारा कितनी नई परियोजनाएं स्वीकृत की गईं?",
+      "options": [
+       "15",
+       "25",
+       "171",
+       "130"
+      ],
+      "explanation": "MDoNER ने 2026-27 के दौरान पूर्वोत्तर क्षेत्र में 25 नई परियोजनाओं को मंजूरी दी।"
+     },
+     {
+      "question": "पूर्ोत्तर परिषद का 73वां पूर्ण सत्र कहाँ आयोजित किया गया था?",
+      "options": [
+       "गुवाहाटी",
+       "इम्फाल",
+       "शिलोंग",
+       "आइजोल"
+      ],
+      "explanation": "NEC का 73वां पूर्ण सत्र 4 जून, 2026 को शिलोंग, मेघालय के राज्य कन्वेंशन सेंटर में आयोजित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "MDoNER च्या वर्षअखेरच्या आढाव्यात ईशान्य भारतातील पायाभूत सुविधांच्या वाढीवर भर",
+    "one_liner": "MDoNER ने 2026-27 मध्ये ईशान्य प्रदेशात 171 प्रकल्प पूर्ण केले आणि 25 नवीन पायाभूत सुविधा प्रकल्पांना मंजुरी दिली.",
+    "summary": "ईशान्य क्षेत्र विकास मंत्रालयाने (Ministry of Development of North Eastern Region - MDoNER) आपला वर्षअखेरचा आढावा प्रसिद्ध केला, ज्यामध्ये 2026-27 मध्ये 171 प्रकल्प पूर्ण झाल्यामुळे आणि 25 नवीन प्रकल्पांना मंजुरी मिळाल्यामुळे पायाभूत सुविधांच्या गतीवर प्रकाश टाकला आहे. या आढाव्यात PM-DevINE, NESIDS-Roads, NESIDS-OTRI आणि SoNEC यांसारख्या प्रमुख योजनांच्या प्रगतीचा समावेश आहे. तसेच, शिलाँग येथे झालेल्या ईशान्य परिषदेच्या (North Eastern Council - NEC) 73 व्या पूर्ण सत्राची नोंद घेण्यात आली.",
+    "points": [
+     "2026-27 मध्ये 171 प्रकल्प पूर्ण झाले आणि 25 नवीन प्रकल्पांना मंजुरी देण्यात आली.",
+     "योजनांमध्ये PM-DevINE, NESIDS-Roads, NESIDS-OTRI आणि SoNEC यांचा समावेश आहे.",
+     "NEC चे 73 वे पूर्ण सत्र 4 जून 2026 रोजी शिलाँग, मेघालय येथे आयोजित करण्यात आले होते.",
+     "सर्व योजनांमधील एकूण मंजूर प्रकल्पांची संख्या 3,779 झाली असून त्यांची मंजूर किंमत 51,206.55 कोटी रुपये आहे."
+    ],
+    "static_gk": "ईशान्य परिषदेचे (NEC) मुख्यालय शिलाँग, मेघालय येथे आहे.",
+    "mcqs": [
+     {
+      "question": "वर्षअखेरच्या आढाव्यानुसार MDoNER ने 2026-27 मध्ये किती नवीन प्रकल्पांना मंजुरी दिली?",
+      "options": [
+       "15",
+       "25",
+       "171",
+       "130"
+      ],
+      "explanation": "MDoNER ने 2026-27 दरम्यान ईशान्य प्रदेशात 25 नवीन प्रकल्पांना मंजुरी दिली."
+     },
+     {
+      "question": "ईशान्य परिषदेचे 73 वे पूर्ण सत्र कोठे आयोजित करण्यात आले होते?",
+      "options": [
+       "गुवाहाटी",
+       "इंफाळ",
+       "शिलाँग",
+       "आयझॉल"
+      ],
+      "explanation": "NEC चे 73 वे पूर्ण सत्र 4 जून 2026 रोजी शिलाँग, मेघालय येथील स्टेट कन्व्हेन्शन सेंटरमध्ये आयोजित करण्यात आले होते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Development of North Eastern Region",
+    "short": "MDoNER",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "North Eastern Council",
+    "short": "NEC",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Ministry of Development of North Eastern Region was established in 2001",
+    "bn": "উত্তর-পূর্ব উন্নয়ন মন্ত্রণালয় প্রতিষ্ঠিত হয় 2001 সালে",
+    "mr": "पूर्वोत्तर क्षेत्र विकास मंत्रालय ची स्थापना: 2001"
+   }
+  ]
+ },
+ {
+  "id": "1caac5d05639",
+  "date": "2026-12-24",
+  "time": "2026-12-24T17:47+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354713",
+  "answers": [
+   3,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Rural Households in Drought-Affected Areas Get 175 Days Employment",
+    "one_liner": "The Ministry of Rural Development approved an additional 50 days of guaranteed employment under Viksit Bharat–G RAM G in drought-affected areas.",
+    "summary": "The Ministry of Rural Development approved an additional 50 days of guaranteed employment under Viksit Bharat–G RAM G for rural households in notified drought-affected areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana, and Maharashtra. This brings the total guaranteed unskilled wage employment to 175 days for the financial year 2026-27. Women's participation accounted for 61.20 per cent of total person-days generated.",
+    "points": [
+     "Beneficiary states: Karnataka, Andhra Pradesh, Rajasthan, Telangana, and Maharashtra.",
+     "Total guaranteed employment increased from 125 days to 175 days for financial year 2026-27.",
+     "Women's participation accounted for 61.20 per cent of total person-days generated.",
+     "Share of Scheduled Caste workers rose to 19.10 per cent under Viksit Bharat–G RAM G."
+    ],
+    "static_gk": "Viksit Bharat–G RAM G builds upon earlier rural employment guarantee frameworks in India.",
+    "mcqs": [
+     {
+      "question": "How many total days of guaranteed employment are now available in notified drought-affected areas of the five states for 2026-27?",
+      "options": [
+       "100 days",
+       "125 days",
+       "150 days",
+       "175 days"
+      ],
+      "explanation": "Rural households in notified drought-affected areas are eligible for 175 days of guaranteed unskilled wage employment in 2026-27."
+     },
+     {
+      "question": "What was the percentage of women's participation in rural employment activities under Viksit Bharat–G RAM G?",
+      "options": [
+       "50.50 per cent",
+       "61.20 per cent",
+       "79.00 per cent",
+       "19.10 per cent"
+      ],
+      "explanation": "Women accounted for 61.20 per cent of the total person-days generated under the programme."
+     }
+    ]
+   },
+   "bn": {
+    "title": "খরা কবলিত এলাকার গ্রামীণ পরিবারগুলি 175 দিনের কর্মসংস্থান পাবে",
+    "one_liner": "গ্রামীণ উন্নয়ন মন্ত্রক খরা কবলিত এলাকাগুলিতে বিকশিত ভারত-জি রাম জি (Viksit Bharat–G RAM G)-এর অধীনে অতিরিক্ত 50 দিনের নিশ্চিত কর্মসংস্থান অনুমোদন করেছে।",
+    "summary": "গ্রামীণ উন্নয়ন মন্ত্রক কর্ণাটক, অন্ধ্রপ্রদেশ, রাজস্থান, তেলেঙ্গানা এবং মহারাষ্ট্রের বিজ্ঞাপিত খরা কবলিত এলাকার গ্রামীণ পরিবারগুলির জন্য বিকশিত ভারত-জি রাম জি (Viksit Bharat–G RAM G)-এর অধীনে অতিরিক্ত 50 দিনের নিশ্চিত কর্মসংস্থান অনুমোদন করেছে। এর ফলে 2026-27 অর্থবর্ষের জন্য মোট নিশ্চিত অদক্ষ মজুরি কর্মসংস্থান 175 দিনে উন্নীত হয়েছে। মোট সৃষ্ট শ্রমদিবসের মধ্যে মহিলাদের অংশগ্রহণ ছিল 61.20 শতাংশ।",
+    "points": [
+     "উপকারভোগী রাজ্য: কর্ণাটক, অন্ধ্রপ্রদেশ, রাজস্থান, তেলেঙ্গানা এবং মহারাষ্ট্র।",
+     "2026-27 অর্থবর্ষের জন্য মোট নিশ্চিত কর্মসংস্থান 125 দিন থেকে বাড়িয়ে 175 দিন করা হয়েছে।",
+     "মোট সৃষ্ট শ্রমদিবসের মধ্যে মহিলাদের অংশগ্রহণ ছিল 61.20 শতাংশ।",
+     "বিকশিত ভারত-জি রাম জি-এর অধীনে তফসিলি জাতির শ্রমিকদের অংশ 19.10 শতাংশে উন্নীত হয়েছে।"
+    ],
+    "static_gk": "বিকশিত ভারত-জি রাম জি ভারতের পূর্ববর্তী গ্রামীণ কর্মসংস্থান গ্যারান্টি কাঠামোর ওপর ভিত্তি করে গড়ে উঠেছে।",
+    "mcqs": [
+     {
+      "question": "2026-27 সালের জন্য পাঁচটি রাজ্যের বিজ্ঞাপিত খরা কবলিত এলাকায় এখন মোট কত দিনের নিশ্চিত কর্মসংস্থান পাওয়া যাবে?",
+      "options": [
+       "100 দিন",
+       "125 দিন",
+       "150 দিন",
+       "175 দিন"
+      ],
+      "explanation": "বিজ্ঞাপিত খরা কবলিত এলাকার গ্রামীণ পরিবারগুলি 2026-27 সালে 175 দিনের নিশ্চিত অদক্ষ মজুরি কর্মসংস্থানের জন্য যোগ্য।"
+     },
+     {
+      "question": "বিকশিত ভারত-জি রাম জি-এর অধীনে গ্রামীণ কর্মসংস্থানমূলক কর্মকাণ্ডে মহিলাদের অংশগ্রহণের শতাংশ কত ছিল?",
+      "options": [
+       "50.50 শতাংশ",
+       "61.20 শতাংশ",
+       "79.00 শতাংশ",
+       "19.10 শতাংশ"
+      ],
+      "explanation": "এই কর্মসূচির অধীনে মোট সৃষ্ট শ্রমদিবসের 61.20 শতাংশ ছিল মহিলাদের।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सूखा प्रभावित क्षेत्रों के ग्रामीण परिवारों को मिला 175 दिनों का रोजगार",
+    "one_liner": "ग्रामीण विकास मंत्रालय ने विकसित भारत–G RAM G के तहत सूखा प्रभावित क्षेत्रों में 50 दिनों के अतिरिक्त गारंटीशुदा रोजगार को मंजूरी दी।",
+    "summary": "ग्रामीण विकास मंत्रालय ने कर्नाटक, आंध्र प्रदेश, राजस्थान, तेलंगाना और महाराष्ट्र के अधिसूचित सूखा प्रभावित क्षेत्रों में ग्रामीण परिवारों के लिए विकसित भारत–G RAM G के तहत 50 दिनों के अतिरिक्त गारंटीशुदा रोजगार को मंजूरी दी। इससे वित्त वर्ष 2026-27 के लिए कुल गारंटीशुदा अकुशल मजदूरी रोजगार 175 दिन हो गया है। कुल सृजित व्यक्ति-दिनों में महिलाओं की भागीदारी 61.20 प्रतिशत रही।",
+    "points": [
+     "लाभार्थी राज्य: कर्नाटक, आंध्र प्रदेश, राजस्थान, तेलंगाना और महाराष्ट्र।",
+     "वित्त वर्ष 2026-27 के लिए कुल गारंटीशुदा रोजगार 125 दिनों से बढ़ाकर 175 दिन किया गया।",
+     "कुल सृजित व्यक्ति-दिनों में महिलाओं की भागीदारी 61.20 प्रतिशत थी।",
+     "विकसित भारत–G RAM G के तहत अनुसूचित जाति के श्रमिकों की हिस्सेदारी बढ़कर 19.10 प्रतिशत हो गई।"
+    ],
+    "static_gk": "विकसित भारत–G RAM G भारत में पहले के ग्रामीण रोजगार गारंटी ढांचे पर आधारित है।",
+    "mcqs": [
+     {
+      "question": "2026-27 के लिए पाँच राज्यों के अधिसूचित सूखा प्रभावित क्षेत्रों में अब कुल कितने दिनों का गारंटीशुदा रोजगार उपलब्ध है?",
+      "options": [
+       "100 दिन",
+       "125 दिन",
+       "150 दिन",
+       "175 दिन"
+      ],
+      "explanation": "अधिसूचित सूखा प्रभावित क्षेत्रों के ग्रामीण परिवार 2026-27 में 175 दिनों के गारंटीशुदा अकुशल मजदूरी रोजगार के पात्र हैं।"
+     },
+     {
+      "question": "विकसित भारत–G RAM G के तहत ग्रामीण रोजगार गतिविधियों में महिलाओं की भागीदारी का प्रतिशत कितना था?",
+      "options": [
+       "50.50 प्रतिशत",
+       "61.20 प्रतिशत",
+       "79.00 प्रतिशत",
+       "19.10 प्रतिशत"
+      ],
+      "explanation": "कार्यक्रम के तहत कुल सृजित व्यक्ति-दिनों में महिलाओं की हिस्सेदारी 61.20 प्रतिशत थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "दुष्काळग्रस्त भागातील ग्रामीण कुटुंबांना 175 दिवसांचा रोजगार",
+    "one_liner": "ग्रामीण विकास मंत्रालयाने दुष्काळग्रस्त भागात 'विकसित भारत–जी राम जी' (Viksit Bharat–G RAM G) अंतर्गत 50 दिवसांच्या अतिरिक्त हमी रोजगाराला मंजुरी दिली.",
+    "summary": "ग्रामीण विकास मंत्रालयाने कर्नाटक, आंध्र प्रदेश, राजस्थान, तेलंगणा आणि महाराष्ट्र या राज्यांतील अधिसूचित दुष्काळग्रस्त भागातील ग्रामीण कुटुंबांसाठी 'विकसित भारत–जी राम जी' अंतर्गत 50 दिवसांच्या अतिरिक्त हमी रोजगाराला मंजुरी दिली आहे. यामुळे 2026-27 या आर्थिक वर्षासाठी एकूण हमी अकुशल वेतन रोजगाराची संख्या 175 दिवस झाली आहे. एकूण निर्माण झालेल्या मनुष्य-दिवसांपैकी महिलांचा सहभाग 61.20 टक्के होता.",
+    "points": [
+     "लाभार्थी राज्ये: कर्नाटक, आंध्र प्रदेश, राजस्थान, तेलंगणा आणि महाराष्ट्र.",
+     "2026-27 या आर्थिक वर्षासाठी एकूण हमी रोजगार 125 दिवसांवरून 175 दिवसांपर्यंत वाढवण्यात आला.",
+     "एकूण निर्माण झालेल्या मनुष्य-दिवसांपैकी महिलांचा सहभाग 61.20 टक्के होता.",
+     "विकसित भारत–जी राम जी अंतर्गत अनुसूचित जातीच्या कामगारांचा वाटा 19.10 टक्क्यांपर्यंत वाढला."
+    ],
+    "static_gk": "विकसित भारत–जी राम जी हे भारतातील पूर्वीच्या ग्रामीण रोजगार हमी आराखड्यांवर आधारित आहे.",
+    "mcqs": [
+     {
+      "question": "2026-27 साठी पाच राज्यांतील अधिसूचित दुष्काळग्रस्त भागात आता एकूण किती दिवसांचा हमी रोजगार उपलब्ध आहे?",
+      "options": [
+       "100 दिवस",
+       "125 दिवस",
+       "150 दिवस",
+       "175 दिवस"
+      ],
+      "explanation": "अधिसूचित दुष्काळग्रस्त भागातील ग्रामीण कुटुंबे 2026-27 मध्ये 175 दिवसांच्या हमी अकुशल वेतन रोजगारासाठी पात्र आहेत."
+     },
+     {
+      "question": "विकसित भारत–जी राम जी अंतर्गत ग्रामीण रोजगार उपक्रमांमध्ये महिलांच्या सहभागाची टक्केवारी किती होती?",
+      "options": [
+       "50.50 टक्के",
+       "61.20 टक्के",
+       "79.00 टक्के",
+       "19.10 टक्के"
+      ],
+      "explanation": "कार्यक्रमांतर्गत निर्माण झालेल्या एकूण मनुष्य-दिवसांपैकी 61.20 टक्के वाटा महिलांचा होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Rural Development",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "258c09f74907",
+  "date": "2026-12-24",
+  "time": "2026-12-24T17:47+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354715",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "TDB-DST Announces 23 Projects Under Second Cohort of RDI Scheme",
+    "one_liner": "TDB-DST announced 23 projects under the second cohort of the RDI Scheme, committing Rs. 1,214.33 crore in financial support.",
+    "summary": "The Technology Development Board under the Department of Science and Technology announced the second cohort of 23 projects under the Research, Development and Innovation Scheme, committing Rs. 1,214.33 crore against a cumulative project cost of Rs. 5,699.68 crore. The projects focus on emerging technologies including Deep Tech, AI, biotechnology, medical devices, and clean energy to foster indigenous innovation and reduce import dependence.",
+    "points": [
+     "23 projects announced under the Second Cohort of the RDI Scheme.",
+     "Committed RDI support is Rs. 1,214.33 crore against a cumulative project cost of Rs. 5,699.68 crore.",
+     "Announcement follows an agreement between TDB and ANRF for an additional Rs. 3,000 crore.",
+     "Sectors covered include Artificial Intelligence, biotechnology, quantum technologies, and advanced manufacturing."
+    ],
+    "static_gk": "The Technology Development Board (TDB) functions under the Department of Science and Technology, Government of India.",
+    "mcqs": [
+     {
+      "question": "How many projects were announced under the Second Cohort of the RDI Scheme?",
+      "options": [
+       "15",
+       "23",
+       "45",
+       "160"
+      ],
+      "explanation": "The Technology Development Board announced 23 projects under the second cohort of the RDI Scheme."
+     },
+     {
+      "question": "What is the total committed RDI support amount for the 23 projects in the second cohort?",
+      "options": [
+       "Rs. 1,214.33 crore",
+       "Rs. 3,000 crore",
+       "Rs. 5,699.68 crore",
+       "Rs. 160 crore"
+      ],
+      "explanation": "TDB committed Rs. 1,214.33 crore in RDI support against a cumulative project cost of Rs. 5,699.68 crore."
+     }
+    ]
+   },
+   "bn": {
+    "title": "TDB-DST গবেষণা, উন্নয়ন ও উদ্ভাবন (RDI) প্রকল্পের দ্বিতীয় ব্যাচের অধীনে 23টি প্রকল্প ঘোষণা করেছে",
+    "one_liner": "TDB-DST RDI প্রকল্পের দ্বিতীয় ব্যাচের অধীনে 23টি প্রকল্প ঘোষণা করেছে, যেখানে 1,214.33 কোটি টাকার আর্থিক সহায়তার প্রতিশ্রুতি দেওয়া হয়েছে।",
+    "summary": "বিজ্ঞান ও প্রযুক্তি বিভাগের অধীনস্থ প্রযুক্তি উন্নয়ন পর্ষদ (Technology Development Board - TDB) গবেষণা, উন্নয়ন ও উদ্ভাবন (Research, Development and Innovation - RDI) প্রকল্পের অধীনে 23টি প্রকল্পের দ্বিতীয় ব্যাচ ঘোষণা করেছে, যার মোট প্রকল্প ব্যয় 5,699.68 কোটি টাকার বিপরীতে 1,214.33 কোটি টাকার আর্থিক সহায়তার প্রতিশ্রুতি দেওয়া হয়েছে। দেশীয় উদ্ভাবন বৃদ্ধি এবং আমদানি নির্ভরতা কমানোর জন্য এই প্রকল্পগুলি ডিপ টেক, এআই (AI), বায়োটেকনোলজি, চিকিৎসা সরঞ্জাম এবং পরিচ্ছন্ন শক্তি সহ উদীয়মান প্রযুক্তির ওপর জোর দেয়।",
+    "points": [
+     "RDI প্রকল্পের দ্বিতীয় ব্যাচের অধীনে 23টি প্রকল্প ঘোষণা করা হয়েছে।",
+     "মোট 5,699.68 কোটি টাকার প্রকল্প খরচের বিপরীতে প্রতিশ্রুতিবদ্ধ RDI সহায়তা হলো 1,214.33 কোটি টাকা।",
+     "অতিরিক্ত 3,000 কোটি টাকার জন্য TDB এবং ANRF-এর মধ্যে একটি চুক্তির পর এই ঘোষণাটি করা হয়েছে।",
+     "অন্তর্ভুক্ত ক্ষেত্রগুলির মধ্যে রয়েছে কৃত্রিম বুদ্ধিমত্তা (Artificial Intelligence), বায়োটেকনোলজি, কোয়ান্টাম প্রযুক্তি এবং উন্নত ম্যানুফ্যাকচারিং।"
+    ],
+    "static_gk": "প্রযুক্তি উন্নয়ন পর্ষদ (TDB) ভারত সরকারের বিজ্ঞান ও প্রযুক্তি বিভাগের অধীনে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "RDI প্রকল্পের দ্বিতীয় ব্যাচের অধীনে কতগুলি প্রকল্প ঘোষণা করা হয়েছে?",
+      "options": [
+       "15",
+       "23",
+       "45",
+       "160"
+      ],
+      "explanation": "প্রযুক্তি উন্নয়ন পর্ষদ RDI প্রকল্পের দ্বিতীয় ব্যাচের অধীনে 23টি প্রকল্প ঘোষণা করেছে।"
+     },
+     {
+      "question": "দ্বিতীয় ব্যাচের 23টি প্রকল্পের জন্য প্রতিশ্রুতিবদ্ধ মোট RDI সহায়তার পরিমাণ কত?",
+      "options": [
+       "1,214.33 কোটি টাকা",
+       "3,000 কোটি টাকা",
+       "5,699.68 কোটি টাকা",
+       "160 কোটি টাকা"
+      ],
+      "explanation": "TDB মোট 5,699.68 কোটি টাকার প্রকল্প খরচের বিপরীতে 1,214.33 কোটি টাকা RDI সহায়তা হিসাবে দেওয়ার প্রতিশ্রুতি দিয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "TDB-DST ने RDI योजना के दूसरे चरण के तहत 23 परियोजनाओं की घोषणा की",
+    "one_liner": "TDB-DST ने RDI योजना के दूसरे चरण के तहत 1,214.33 करोड़ रुपये की वित्तीय सहायता के साथ 23 परियोजनाओं की घोषणा की।",
+    "summary": "विज्ञान और प्रौद्योगिकी विभाग के तहत प्रौद्योगिकी विकास बोर्ड (Technology Development Board - TDB) ने अनुसंधान, विकास और नवाचार (Research, Development and Innovation - RDI) योजना के तहत 23 परियोजनाओं के दूसरे चरण की घोषणा की, जिसमें 5,699.68 करोड़ रुपये की संचयी परियोजना लागत के मुकाबले 1,214.33 करोड़ रुपये की प्रतिबद्धता जताई गई। ये परियोजनाएं स्वदेशी नवाचार को बढ़ावा देने और आयात निर्भरता को कम करने के लिए डीप टेक, AI, जैव प्रौद्योगिकी, चिकित्सा उपकरण और स्वच्छ ऊर्जा सहित उभरती प्रौद्योगिकियों पर केंद्रित हैं।",
+    "points": [
+     "RDI योजना के दूसरे चरण के तहत 23 परियोजनाओं की घोषणा की गई।",
+     "5,699.68 करोड़ रुपये की संचयी परियोजना लागत के मुकाबले प्रतिबद्ध RDI समर्थन 1,214.33 करोड़ रुपये है।",
+     "यह घोषणा अतिरिक्त 3,000 करोड़ रुपये के लिए TDB और ANRF के बीच हुए समझौते के बाद आई है।",
+     "शामिल क्षेत्रों में आर्टिफिशियल इंटेलिजेंस, जैव प्रौद्योगिकी, क्वांटम प्रौद्योगिकियां और उन्नत विनिर्माण शामिल हैं।"
+    ],
+    "static_gk": "प्रौद्योगिकी विकास बोर्ड (Technology Development Board - TDB) भारत सरकार के विज्ञान और प्रौद्योगिकी विभाग के तहत कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "RDI योजना के दूसरे चरण के तहत कितनी परियोजनाओं की घोषणा की गई?",
+      "options": [
+       "15",
+       "23",
+       "45",
+       "160"
+      ],
+      "explanation": "प्रौद्योगिकी विकास बोर्ड ने RDI योजना के दूसरे चरण के तहत 23 परियोजनाओं की घोषणा की।"
+     },
+     {
+      "question": "दूसरे चरण में 23 परियोजनाओं के लिए कुल प्रतिबद्ध RDI सहायता राशि कितनी है?",
+      "options": [
+       "1,214.33 करोड़ रुपये",
+       "3,000 करोड़ रुपये",
+       "5,699.68 करोड़ रुपये",
+       "160 करोड़ रुपये"
+      ],
+      "explanation": "TDB ने 5,699.68 करोड़ रुपये की संचयी परियोजना लागत के मुकाबले RDI सहायता में 1,214.33 करोड़ रुपये की प्रतिबद्धता जताई।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "TDB-DST ने RDI योजनेच्या दुसऱ्या गटांतर्गत 23 प्रकल्पांची घोषणा केली",
+    "one_liner": "TDB-DST ने RDI योजनेच्या दुसऱ्या गटांतर्गत 23 प्रकल्पांची घोषणा केली असून, 1,214.33 कोटी रुपयांच्या आर्थिक मदतीची वचनबद्धता दिली आहे.",
+    "summary": "विज्ञान आणि तंत्रज्ञान विभागांतर्गत (Department of Science and Technology - DST) असलेल्या तंत्रज्ञान विकास मंडळाने (Technology Development Board - TDB) संशोधन, विकास आणि नाविन्यपूर्ण (Research, Development and Innovation - RDI) योजनेच्या दुसऱ्या गटांतर्गत 23 प्रकल्पांची घोषणा केली आहे. 5,699.68 कोटी रुपयांच्या एकूण प्रकल्प खर्चाच्या तुलनेत 1,214.33 कोटी रुपयांची वचनबद्धता दिली आहे. हे प्रकल्प स्वदेशी नाविन्यपूर्णतेला चालना देण्यासाठी आणि आयातीवरील अवलंबित्व कमी करण्यासाठी डीप टेक, एआय (AI), जैवतंत्रज्ञान, वैद्यकीय उपकरणे आणि स्वच्छ ऊर्जा यांसारख्या उदयोन्मुख तंत्रज्ञानावर लक्ष केंद्रित करतात.",
+    "points": [
+     "RDI योजनेच्या दुसऱ्या गटांतर्गत 23 प्रकल्पांची घोषणा.",
+     "5,699.68 कोटी रुपयांच्या एकूण प्रकल्प खर्चाच्या तुलनेत 1,214.33 कोटी रुपयांची RDI मदत दिली आहे.",
+     "ही घोषणा TDB आणि ANRF यांच्यातील अतिरिक्त 3,000 कोटी रुपयांच्या करारानंतर करण्यात आली आहे.",
+     "क्षेत्रांमध्ये कृत्रिम बुद्धिमत्ता (AI), जैवतंत्रज्ञान, क्वांटम तंत्रज्ञान आणि प्रगत उत्पादन यांचा समावेश आहे."
+    ],
+    "static_gk": "तंत्रज्ञान विकास मंडळ (TDB) भारत सरकारच्या विज्ञान आणि तंत्रज्ञान विभागांतर्गत कार्य करते.",
+    "mcqs": [
+     {
+      "question": "RDI योजनेच्या दुसऱ्या गटांतर्गत किती प्रकल्पांची घोषणा करण्यात आली?",
+      "options": [
+       "15",
+       "23",
+       "45",
+       "160"
+      ],
+      "explanation": "तंत्रज्ञान विकास मंडळाने RDI योजनेच्या दुसऱ्या गटांतर्गत 23 प्रकल्पांची घोषणा केली."
+     },
+     {
+      "question": "दुसऱ्या गटातील 23 प्रकल्पांसाठी एकूण वचनबद्ध RDI मदत रक्कम किती आहे?",
+      "options": [
+       "1,214.33 कोटी रुपये",
+       "3,000 कोटी रुपये",
+       "5,699.68 कोटी रुपये",
+       "160 कोटी रुपये"
+      ],
+      "explanation": "TDB ने 5,699.68 कोटी रुपयांच्या एकूण प्रकल्प खर्चाच्या तुलनेत 1,214.33 कोटी रुपयांची RDI मदत दिली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Technology Development Board",
+    "short": "TDB",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Department of Science and Technology",
+    "short": "DST",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Anusandhan National Research Foundation",
+    "short": "ANRF",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Travancore Devaswom Board: Thiruvananthapuram",
+    "hi": "ट्रावणकोर देवस्वोम बोर्ड का मुख्यालय: तिरुवनन्तपुरम"
+   }
+  ]
+ },
+ {
+  "id": "4de2449f9c88",
+  "date": "2026-12-24",
+  "time": "2026-12-24T17:47+05:30",
+  "region": "chhattisgarh",
+  "category": "culture",
+  "tags": [
+   "State PSC",
+   "SSC",
+   "Police Bharti",
+   "WBCS"
+  ],
+  "source_name": "PIB Raipur",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354752",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Grand Aadi Bazaar Showcasing Tribal Art Opens in Bilaspur",
+    "one_liner": "A ten-day Aadi Bazaar began in Bilaspur on December 26 to showcase tribal art, crafts, and traditional products from across India.",
+    "summary": "TRIFED under the Ministry of Tribal Affairs organized a ten-day Aadi Bazaar at Raghvendra Bhawan in Bilaspur from December 26, 2026, to January 4, 2027. Inaugurated by MLA Amar Agrawal, the event features about 30 tribal artisans, including 15 from Chhattisgarh and 15 from other states, displaying traditional handicrafts and handloom textiles under the TRIBES INDIA brand.",
+    "points": [
+     "Event held at Raghvendra Bhawan, Bilaspur, from December 26, 2026, to January 4, 2027.",
+     "Organized by TRIFED, Ministry of Tribal Affairs.",
+     "Features around 30 tribal artisans (15 from Chhattisgarh and 15 from other states).",
+     "Aims to promote tribal art, handlooms, and sustainable livelihoods under the TRIBES INDIA brand."
+    ],
+    "static_gk": "TRIFED operates under the administrative control of the Ministry of Tribal Affairs, Government of India.",
+    "mcqs": [
+     {
+      "question": "Where is the ten-day 'Aadi Bazaar' being organized starting December 26, 2026?",
+      "options": [
+       "Raipur",
+       "Bilaspur",
+       "Korba",
+       "Durg"
+      ],
+      "explanation": "The Aadi Bazaar is being organized at Raghvendra Bhawan in Bilaspur."
+     },
+     {
+      "question": "How many tribal artisans are participating in the Bilaspur Aadi Bazaar?",
+      "options": [
+       "15",
+       "30",
+       "45",
+       "60"
+      ],
+      "explanation": "Approximately 30 tribal artisans are participating in the event, consisting of 15 from Chhattisgarh and 15 from other states."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বিলাসপুরে আদিবাসী শিল্পকলা প্রদর্শনের জন্য জমকালো 'আদি বাজার' উদ্বোধন হলো",
+    "one_liner": "সমগ্র ভারতের আদিবাসী শিল্প, কারুশিল্প এবং ঐতিহ্যবাহী পণ্য প্রদর্শনের জন্য 26 ডিসেম্বর বিলাসপুরে দশ দিনব্যাপী 'আদি বাজার' শুরু হয়েছে।",
+    "summary": "আদিবাসী বিষয়ক মন্ত্রকের অধীনে ট্রাইফেড (TRIFED) 26 ডিসেম্বর, 2026 থেকে 4 জানুয়ারি, 2027 পর্যন্ত বিলাসপুরের রাঘবেন্দ্র ভবনে দশ দিনব্যাপী আদি বাজারের আয়োজন করেছে। বিধায়ক অমর আগরওয়াল কর্তৃক উদ্বোধন করা এই অনুষ্ঠানে ছত্তিশগড়ের 15 জন এবং অন্যান্য রাজ্যের 15 জন সহ প্রায় 30 জন আদিবাসী কারিগর 'TRIBES INDIA' ব্র্যান্ডের অধীনে ঐতিহ্যবাহী হস্তশিল্প এবং তাঁত বস্ত্র প্রদর্শন করছেন।",
+    "points": [
+     "26 ডিসেম্বর, 2026 থেকে 4 জানুয়ারি, 2027 পর্যন্ত বিলাসপুরের রাঘবেন্দ্র ভবনে অনুষ্ঠানটি অনুষ্ঠিত হয়।",
+     "আদিবাসী বিষয়ক মন্ত্রকের ট্রাইফেড (TRIFED) দ্বারা আয়োজিত।",
+     "প্রায় 30 জন আদিবাসী কারিগর অংশগ্রহণ করছেন (ছত্তিশগড়ের 15 জন এবং অন্যান্য রাজ্যের 15 জন)।",
+     "'TRIBES INDIA' ব্র্যান্ডের অধীনে আদিবাসী শিল্প, তাঁত এবং টেকসই জীবিকাকে উৎসাহিত করা এর মূল লক্ষ্য।"
+    ],
+    "static_gk": "ট্রাইফেড (TRIFED) ভারত সরকারের আদিবাসী বিষয়ক মন্ত্রকের প্রশাসনিক নিয়ন্ত্রণে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "26 ডিসেম্বর, 2026 থেকে দশ দিনব্যাপী 'আদি বাজার' কোথায় আয়োজিত হচ্ছে?",
+      "options": [
+       "রায়পুর",
+       "বিলাসপুর",
+       "কোরবা",
+       "দুর্গ"
+      ],
+      "explanation": "বিলাসপুরের রাঘবেন্দ্র ভবনে আদি বাজার আয়োজিত হচ্ছে।"
+     },
+     {
+      "question": "বিলাসপুর আদি বাজারে কতজন আদিবাসী কারিগর অংশগ্রহণ করছেন?",
+      "options": [
+       "15",
+       "30",
+       "45",
+       "60"
+      ],
+      "explanation": "এই অনুষ্ঠানে প্রায় 30 জন আদিবাসী কারিগর অংশগ্রহণ করছেন, যার মধ্যে 15 জন ছত্তিশগড়ের এবং 15 জন অন্যান্য রাজ্যের।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "बिलासपुर में जनजातीय कला को प्रदर्शित करने वाला भव्य आदि बाजार शुरू हुआ",
+    "one_liner": "भारत भर की जनजातीय कला, शिल्प और पारंपरिक उत्पादों को प्रदर्शित करने के लिए 26 दिसंबर को बिलासपुर में दस दिवसीय आदि बाजार शुरू हुआ।",
+    "summary": "जनजातीय कार्य मंत्रालय के तहत TRIFED ने 26 दिसंबर, 2026 से 4 जनवरी, 2027 तक बिलासपुर के राघवेन्द्र भवन में दस दिवसीय आदि बाजार का आयोजन किया। विधायक अमर अग्रवाल द्वारा उद्घाटन किए गए इस कार्यक्रम में लगभग 30 जनजातीय शिल्पकार शामिल हैं, जिनमें छत्तीसगढ़ से 15 और अन्य राज्यों से 15 शिल्पकार शामिल हैं, जो TRIBES INDIA ब्रांड के तहत पारंपरिक हथकरघा वस्त्र और हस्तशिल्प प्रदर्शित कर रहे हैं।",
+    "points": [
+     "कार्यक्रम 26 दिसंबर, 2026 से 4 जनवरी, 2027 तक राघवेन्द्र भवन, बिलासपुर में आयोजित किया गया।",
+     "जनजातीय कार्य मंत्रालय के TRIFED द्वारा आयोजित।",
+     "लगभग 30 जनजातीय शिल्पकार (छत्तीसगढ़ से 15 और अन्य राज्यों से 15) शामिल हैं।",
+     "TRIBES INDIA ब्रांड के तहत जनजातीय कला, हथकरघा और टिकाऊ आजीविका को बढ़ावा देना उद्देश्य है।"
+    ],
+    "static_gk": "TRIFED भारत सरकार के जनजातीय कार्य मंत्रालय के प्रशासनिक नियंत्रण में संचालित होता है।",
+    "mcqs": [
+     {
+      "question": "26 दिसंबर, 2026 से शुरू होने वाले दस दिवसीय 'आदि बाजार' का आयोजन कहाँ किया जा रहा है?",
+      "options": [
+       "रायपुर",
+       "बिलासपुर",
+       "कोरबा",
+       "दुर्ग"
+      ],
+      "explanation": "आदि बाजार का आयोजन बिलासपुर के राघवेन्द्र भवन में किया जा रहा है।"
+     },
+     {
+      "question": "बिलासपुर आदि बाजार में कितने जनजातीय शिल्पकार भाग ले रहे हैं?",
+      "options": [
+       "15",
+       "30",
+       "45",
+       "60"
+      ],
+      "explanation": "इस कार्यक्रम में लगभग 30 जनजातीय शिल्पकार भाग ले रहे हैं, जिसमें छत्तीसगढ़ से 15 और अन्य राज्यों से 15 शिल्पकार शामिल हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "बिलासपूरमध्ये आदिवासी कला प्रदर्शित करणारा भव्य 'आदी बाजार' सुरू",
+    "one_liner": "भारतातील आदिवासी कला, हस्तकला आणि पारंपारिक उत्पादने प्रदर्शित करण्यासाठी 26 डिसेंबर रोजी बिलासपूरमध्ये दहा दिवसांचा 'आदी बाजार' सुरू झाला.",
+    "summary": "आदिवासी व्यवहार मंत्रालयांतर्गत असलेल्या ट्रायफेडने (TRIFED) 26 डिसेंबर 2026 ते 4 जानेवारी 2027 या कालावधीत बिलासपूरमधील राघवेंद्र भवन येथे दहा दिवसांच्या 'आदी बाजार'चे आयोजन केले आहे. आमदार अमर अग्रवाल यांच्या हस्ते उद्घाटन झालेल्या या कार्यक्रमात छत्तीसगडमधील 15 आणि इतर राज्यांतील 15 अशा सुमारे 30 आदिवासी कारागिरांचा समावेश आहे, जे 'ट्राइब्स इंडिया' (TRIBES INDIA) ब्रँड अंतर्गत पारंपारिक हस्तकला आणि हातमाग कापड प्रदर्शित करत आहेत.",
+    "points": [
+     "कार्यक्रम 26 डिसेंबर 2026 ते 4 जानेवारी 2027 या कालावधीत राघवेंद्र भवन, बिलासपूर येथे आयोजित.",
+     "आदिवासी व्यवहार मंत्रालयांतर्गत ट्रायफेडद्वारे आयोजित.",
+     "सुमारे 30 आदिवासी कारागीर (छत्तीसगडमधील 15 आणि इतर राज्यांतील 15) सहभागी.",
+     "ट्राइब्स इंडिया ब्रँड अंतर्गत आदिवासी कला, हातमाग आणि शाश्वत उपजीविकेला चालना देण्याचे उद्दिष्ट."
+    ],
+    "static_gk": "ट्रायफेड (TRIFED) भारत सरकारच्या आदिवासी व्यवहार मंत्रालयाच्या प्रशासकीय नियंत्रणाखाली कार्य करते.",
+    "mcqs": [
+     {
+      "question": "26 डिसेंबर 2026 पासून दहा दिवसांचा 'आदी बाजार' कोठे आयोजित केला जात आहे?",
+      "options": [
+       "रायपूर",
+       "बिलासपूर",
+       "कोरबा",
+       "दुर्ग"
+      ],
+      "explanation": "आदी बाजार बिलासपूरमधील राघवेंद्र भवन येथे आयोजित केला जात आहे."
+     },
+     {
+      "question": "बिलासपूर आदी बाजारमध्ये किती आदिवासी कारागीर सहभागी होत आहेत?",
+      "options": [
+       "15",
+       "30",
+       "45",
+       "60"
+      ],
+      "explanation": "या कार्यक्रमात सुमारे 30 आदिवासी कारागीर सहभागी होत आहेत, ज्यामध्ये छत्तीसगडमधील 15 आणि इतर राज्यांतील 15 कारागिरांचा समावेश आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Tribal Cooperative Marketing Development Federation of India Limited",
+    "short": "TRIFED",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Tribal Affairs",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
   "id": "81ccd27ab801",
   "date": "2026-12-24",
   "time": "2026-12-24T13:51+05:30",
