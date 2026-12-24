@@ -1,5 +1,423 @@
 [
  {
+  "id": "81fba898de9f",
+  "date": "2026-12-24",
+  "time": "2026-12-25T01:38+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355101",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "DRI Busts International Drug Syndicate in Operation Narco Glaze",
+    "one_liner": "Under Operation Narco Glaze, the DRI seized 615.43 kg pseudoephedrine/ephedrine, 2.08 kg amphetamine, and 41.50 kg butalbital formulations, arresting one person.",
+    "summary": "The Directorate of Revenue Intelligence (DRI) conducted Operation Narco Glaze between 19 and 23 December 2026, busting an international drug-trafficking syndicate. Coordinated searches were carried out in Palghar, Maharashtra, and Morbi, Gujarat. Authorities recovered 615.43 kg of pseudoephedrine/ephedrine hidden in glazed ceramic tile adhesive drums meant for export to Australia, along with 2.08 kg of amphetamine and 41.50 kg of butalbital formulations. One person has been arrested under the NDPS Act, 1985.",
+    "points": [
+     "Operation codenamed “OPERATION NARCO GLAZE” executed between 19 and 23 December 2026.",
+     "Seized 615.43 kg of pseudoephedrine/ephedrine, 2.08 kg of amphetamine, and 41.50 kg of butalbital formulations.",
+     "Searches conducted at premises in Palghar (Maharashtra), Mumbai, and Morbi (Gujarat).",
+     "Contraband was concealed in a consignment of glazed ceramic tiles meant for export to Australia."
+    ],
+    "static_gk": "The Directorate of Revenue Intelligence (DRI) functions under the Central Board of Indirect Taxes and Customs in the Ministry of Finance.",
+    "mcqs": [
+     {
+      "question": "What was the code name of the DRI operation that seized over 615 kg of pseudoephedrine/ephedrine?",
+      "options": [
+       "Operation Narco Glaze",
+       "Operation Tile Shield",
+       "Operation Clean Export",
+       "Operation Border Guard"
+      ],
+      "explanation": "The operation was codenamed Operation Narco Glaze by the Directorate of Revenue Intelligence."
+     },
+     {
+      "question": "Where were the ceramic tile manufacturing units and premises searched during Operation Narco Glaze located?",
+      "options": [
+       "Surat and Pune",
+       "Morbi and Palghar",
+       "Ahmedabad and Thane",
+       "Nagpur and Vadodara"
+      ],
+      "explanation": "Searches were conducted at premises in Palghar, Maharashtra, and Morbi, Gujarat."
+     }
+    ]
+   },
+   "bn": {
+    "title": "অপারেশন নারকো গ্লেজ (Operation Narco Glaze)-এ আন্তর্জাতিক মাদক চক্রের হদিশ দিল ডিআরআই (DRI)",
+    "one_liner": "অপারেশন নারকো গ্লেজ (Operation Narco Glaze)-এর অধীনে ডিআরআই (DRI) ৬১৫.৪৩ কেজি সিউডোফেড্রিন/এফেড্রিন, ২.০৮ কেজি অ্যামফিটামিন এবং ৪১.৫০ কেজি বিউটালবিটাল ফর্মুলেশন বাজেট করেছে এবং একজনকে গ্রেপ্তার করেছে।",
+    "summary": "ডিরেক্টরেট অফ রেভিনিউ ইন্টেলিজেন্স (DRI) ১৯ থেকে ২৩ ডিসেম্বর ২০২৬-এর মধ্যে অপারেশন নারকো গ্লেজ পরিচালনা করে একটি আন্তর্জাতিক মাদক পাচার চক্রের হদিশ দেয়। মহারাষ্ট্রের পালঘর এবং গুজরাটের মোরবিতে সমন্বিত তল্লাশি চালানো হয়। অস্ট্রেলিয়ায় রপ্তানির উদ্দেশ্যে গ্লেজ করা সিরামিক টাইলসের আঠার ড্রেমে লুকানো ৬১৫.৪৩ কেজি সিউডোফেড্রিন/এফেড্রিন, ২.০৮ কেজি অ্যামফিটামিন এবং ৪১.৫০ কেজি বিউটালবিটাল ফর্মুলেশন উদ্ধার করে কর্তৃপক্ষ। এনডিপিএস আইন (NDPS Act), ১৯৮৫-এর অধীনে একজনকে গ্রেপ্তার করা হয়েছে।",
+    "points": [
+     "১৯ থেকে ২৩ ডিসেম্বর ২০২৬-এর মধ্যে “অপারেশন নারকো গ্লেজ (OPERATION NARCO GLAZE)” কোড নামে অভিযান চালানো হয়েছে।",
+     "৬১৫.৪৩ কেজি সিউডোফেড্রিন/এফেড্রিন, ২.০৮ কেজি অ্যামফিটামিন এবং ৪১.৫০ কেজি বিউটালবিটাল ফর্মুলেশন বাজোপ্ত করা হয়েছে।",
+     "পালঘর (মহারাষ্ট্র), মুম্বাই এবং মোরবি (গুজরাট)-এর বিভিন্ন জায়গায় তল্লাশি চালানো হয়েছে।",
+     "অস্ট্রেলিয়ায় রপ্তানির উদ্দেশ্যে পাঠানো গ্লেজ করা সিরামিক টাইলসের চালানের মধ্যে মাদক লুকিয়ে রাখা হয়েছিল।"
+    ],
+    "static_gk": "ডিরেক্টরেট অফ রেভিনিউ ইন্টেলিজেন্স (DRI) অর্থ মন্ত্রকের সেন্ট্রাল বোর্ড অফ ইনডাইরেক্ট ট্যাক্সেস অ্যান্ড কাস্টমস-এর অধীনে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "৬১৫ কেজির বেশি সিউডোফেড্রিন/এফেড্রিন বাজোপ্ত করা ডিআরআই (DRI)-এর অভিযানটির কোড নাম কী ছিল?",
+      "options": [
+       "অপারেশন নারকো গ্লেজ (Operation Narco Glaze)",
+       "অপারেশন টাইল শিল্ড (Operation Tile Shield)",
+       "অপারেশন ক্লিন এক্সপোর্ট (Operation Clean Export)",
+       "অপারেশন বর্ডার গার্ড (Operation Border Guard)"
+      ],
+      "explanation": "ডিরেক্টরেট অফ রেভিনিউ ইন্টেলিজেন্স এই অভিযಾನটির নাম দিয়েছিল অপারেশন নারকো গ্লেজ (Operation Narco Glaze)।"
+     },
+     {
+      "question": "অপারেশন নারকো গ্লেজ (Operation Narco Glaze)-এর সময় সিরামিক টাইলস প্রস্তুতকারী ইউনিট এবং প্রাঙ্গণগুলিতে কোথায় তল্লাশি চালানো হয়েছিল?",
+      "options": [
+       "সুরাট এবং পুনে",
+       "মোরবি এবং পালঘর",
+       "আমেদাবাদ এবং থানে",
+       "নাগপুর এবং ভোদোদরা"
+      ],
+      "explanation": "মহারাষ্ট্রের পালঘর এবং গুজরাটের মোরবিতে তল্লাশি চালানো হয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "डीआरआई (DRI) ने ऑपरेशन नारको ग्लेज में अंतर्राष्ट्रीय ड्रग सिंडिकेट का भंडाफोड़ किया",
+    "one_liner": "ऑपरेशन नारको ग्लेज के तहत, डीआरआई (DRI) ने 615.43 किलोग्राम स्यूडोएफ़ेड्रिन/एफ़ेड्रिन, 2.08 किलोग्राम एम्फेटामाइन और 41.50 किलोग्राम बूटलबिटाल फॉर्मूलेशन ज़ब्त किया, और एक व्यक्ति को गिरफ्तार किया।",
+    "summary": "राजस्व खुफिया निदेशालय (Directorate of Revenue Intelligence - DRI) ने 19 से 23 दिसंबर 2026 के बीच ऑपरेशन नारको ग्लेज चलाया, जिससे एक अंतर्राष्ट्रीय ड्रग-तस्करी सिंडिकेट का भंडाफोड़ हुआ। महाराष्ट्र के पालघर और गुजरात के मोरबी में समन्वित तलाशी ली गई। अधिकारियों ने ऑस्ट्रेलिया को निर्यात किए जाने वाले ग्लेज्ड सिरेमिक टाइल चिपकने वाले ड्रमों में छिपे 615.43 किलोग्राम स्यूडोएफ़ेड्रिन/एफ़ेड्रिन के साथ-साथ 2.08 किलोग्राम एम्फेटामाइन और 41.50 किलोग्राम बूटलबिटाल फॉर्मूलेशन बरामद किया। एनडीपीएस अधिनियम (NDPS Act), 1985 के तहत एक व्यक्ति को गिरफ्तार किया गया है।",
+    "points": [
+     "19 और 23 दिसंबर 2026 के बीच “ऑपरेशन नारको ग्लेज” (OPERATION NARCO GLAZE) कूट नाम से ऑपरेशन चलाया गया।",
+     "615.43 किलोग्राम स्यूडोएफ़ेड्रिन/एफ़ेड्रिन, 2.08 किलोग्राम एम्फेटामाइन और 41.50 किलोग्राम बूटलबिटाल फॉर्मूलेशन ज़ब्त किया गया।",
+     "पालघर (महाराष्ट्र), मुंबई और मोरबी (गुजरात) में परिसरों पर तलाशी ली गई।",
+     "अवैध सामान को ऑस्ट्रेलिया को निर्यात किए जाने वाले ग्लेज्ड सिरेमिक टाइलों की खेप में छिपाया गया था।"
+    ],
+    "static_gk": "राजस्व खुफिया निदेशालय (DRI) वित्त मंत्रालय के तहत केंद्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड के अधीन कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "615 किलोग्राम से अधिक स्यूडोएफ़ेड्रिन/एफ़ेड्रिन ज़ब्त करने वाले डीआरआई (DRI) ऑपरेशन का कूट नाम क्या था?",
+      "options": [
+       "ऑपरेशन नारको ग्लेज (Operation Narco Glaze)",
+       "ऑपरेशन टाइल शील्ड (Operation Tile Shield)",
+       "ऑपरेशन क्लीन एक्सपोर्ट (Operation Clean Export)",
+       "ऑपरेशन बॉर्डर गार्ड (Operation Border Guard)"
+      ],
+      "explanation": "राजस्व खुफिया निदेशालय द्वारा इस ऑपरेशन का कूट नाम ऑपरेशन नारको ग्लेज रखा गया था।"
+     },
+     {
+      "question": "ऑपरेशन नारको ग्लेज के दौरान तलाशी गई सिरेमिक टाइल निर्माण इकाइयां और परिसर कहाँ स्थित थे?",
+      "options": [
+       "सूरत और पुणे",
+       "मोरबी और पालघर",
+       "अहमदाबाद और ठाणे",
+       "नागपुर और वडोदरा"
+      ],
+      "explanation": "महाराष्ट्र के पालघर और गुजरात के मोरबी में परिसरों पर तलाशी ली गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "डीआरआयने (DRI) 'ऑपरेशन नारको ग्लेझ' (Operation Narco Glaze) अंतर्गत आंतरराष्ट्रीय ड्रग्स सिंडिकेटचा केला पर्दाफाश",
+    "one_liner": "'ऑपरेशन नारको ग्लेझ' (Operation Narco Glaze) अंतर्गत महसूल गुप्तचर संचालनालयाने (DRI) ६१५.४३ किलो स्यूडोफेड्रिन/फेड्रिन, २.०८ किलो अँफेटामाइन आणि ४१.५० किलो ब्युटाबिटल फॉर्म्युलेशन जप्त केले असून एका व्यक्तीला अटक केली आहे.",
+    "summary": "महसूल गुप्तचर संचालनालयाने (DRI - Directorate of Revenue Intelligence) १९ ते २३ डिसेंबर २०२६ दरम्यान 'ऑपरेशन नारको ग्लेझ' (Operation Narco Glaze) राबवून आंतरराष्ट्रीय ड्रग्स तस्करी करणाऱ्या सिंडिकेटचा पर्दाफाश केला. महाराष्ट्र राज्यातील पालघर आणि गुजरात राज्यातील मोरबी येथे समन्वित शोधमोहीम राबविण्यात आली. ऑस्ट्रेलियाला निर्यातीसाठी असलेल्या ग्लेज्ड सिरामिक टाईलच्या चिकट ड्रममध्ये लपवून ठेवलेले ६१५.४३ किलो स्यूडोफेड्रिन/फेड्रिन, २.०८ किलो अँफेटामाइन आणि ४१.५० किलो ब्युटाबिटल फॉर्म्युलेशन जप्त करण्यात आले. एनडीपीएस कायदा, १९८५ (NDPS Act, 1985) अंतर्गत एका व्यक्तीला अटक करण्यात आली आहे.",
+    "points": [
+     "१९ आणि २३ डिसेंबर २०२६ दरम्यान 'ऑपरेशन नारको ग्लेझ' (OPERATION NARCO GLAZE) या सांकेतिक नावाखाली मोहीम राबवली.",
+     "६१५.४३ किलो स्यूडोफेड्रिन/फेड्रिन, २.०८ किलो अँफेटामाइन आणि ४१.५० किलो ब्युटाबिटल फॉर्म्युलेशन जप्त केले.",
+     "पालघर (महाराष्ट्र), मुंबई आणि मोरबी (गुजरात) येथील ठिकाणांवर शोधमोहीम राबवली.",
+     "ऑस्ट्रेलियाला निर्यातीसाठी असलेल्या ग्लेज्ड सिरामिक टाईल्सच्या साठ्यामध्ये अंमली पदार्थ लपवून ठेवले होते."
+    ],
+    "static_gk": "महसूल गुप्तचर संचालनालय (DRI - Directorate of Revenue Intelligence) हे वित्त मंत्रालयांतर्गत केंद्रीय अप्रत्यक्ष कर आणि सीमाशुल्क मंडळाच्या (Central Board of Indirect Taxes and Customs) अंतर्गत कार्य करते.",
+    "mcqs": [
+     {
+      "question": "६१५ किलोपेक्षा जास्त स्यूडोफेड्रिन/फेड्रिन जप्त केलेल्या डीआरआयच्या (DRI) मोहिमेचे सांकेतिक नाव काय होते?",
+      "options": [
+       "ऑपरेशन नारको ग्लेझ (Operation Narco Glaze)",
+       "ऑपरेशन टाईल शील्ड (Operation Tile Shield)",
+       "ऑपरेशन क्लीन एक्सपोर्ट (Operation Clean Export)",
+       "ऑपरेशन बॉर्डर गार्ड (Operation Border Guard)"
+      ],
+      "explanation": "महसूल गुप्तचर संचालनालयाने या मोहिमेचे सांकेतिक नाव ऑपरेशन नारको ग्लेझ (Operation Narco Glaze) असे ठेवले होते."
+     },
+     {
+      "question": "ऑपरेशन नारको ग्लेझ (Operation Narco Glaze) दरम्यान सिरामिक टाईल उत्पादक युनिट्स आणि ठिकाणांची तपासणी कोठे करण्यात आली?",
+      "options": [
+       "सुरत आणि पुणे",
+       "मोरबी आणि पालघर",
+       "अहमदाबाद आणि ठाणे",
+       "नागपूर आणि वडोदरा"
+      ],
+      "explanation": "महाराष्ट्र राज्यातील पालघर आणि गुजरात राज्यातील मोरबी येथील ठिकाणांवर शोधमोहीम राबविण्यात आली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Directorate of Revenue Intelligence",
+    "short": "DRI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Finance",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Maharashtra",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Gujarat",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Directorate of Revenue Intelligence: New Delhi",
+    "hi": "राजस्व-आसूचना निदेशालय का मुख्यालय: नई दिल्ली",
+    "mr": "महसूल गुप्तचर संचालनालय चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Capital of Maharashtra: Mumbai",
+    "bn": "মহারাষ্ট্র-এর রাজধানী: মুম্বই",
+    "hi": "महाराष्ट्र की राजधानी: मुम्बई",
+    "mr": "महाराष्ट्र ची राजधानी: मुंबई"
+   },
+   {
+    "en": "Capital of Gujarat: Gandhinagar",
+    "bn": "গুজরাত-এর রাজধানী: গান্ধীনগর",
+    "hi": "गुजरात की राजधानी: गाँधीनगर",
+    "mr": "गुजरात ची राजधानी: गांधीनगर"
+   }
+  ]
+ },
+ {
+  "id": "86087a5ff23b",
+  "date": "2026-12-24",
+  "time": "2026-12-25T01:38+05:30",
+  "region": "assam",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355100",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "DRI Seizes 18 kg Methamphetamine Tablets in Assam",
+    "one_liner": "The DRI intercepted a vehicle in Silchar, Assam, recovering 18 kg of methamphetamine tablets smuggled from Myanmar and arresting three persons.",
+    "summary": "On 23 December 2026, the Directorate of Revenue Intelligence (DRI) intercepted a commercial Traveller Mini-Bus near Badripar in Silchar, Assam, coming from Imphal, Manipur. Authorities recovered 18 kg of pinkish-orange methamphetamine tablets concealed inside the vehicle's side panels. Preliminary findings indicate the drugs were smuggled from Myanmar through the Manipur-Myanmar border. A follow-up operation led to the apprehension of the coordinator, and a total of three persons were arrested under the NDPS Act, 1985.",
+    "points": [
+     "18 kg of methamphetamine tablets recovered in Silchar, Assam on 23 December 2026.",
+     "Contraband was being transported in a commercial Traveller Mini-Bus coming from Imphal, Manipur.",
+     "Consignment was smuggled from Myanmar through the Manipur-Myanmar border.",
+     "Total of three persons arrested including the mini-bus occupants and the alleged coordinator."
+    ],
+    "static_gk": "Silchar is located on the banks of the Barak River in the Cachar district of Assam.",
+    "mcqs": [
+     {
+      "question": "How much quantity of methamphetamine tablets was seized by the DRI in Assam?",
+      "options": [
+       "10 kg",
+       "18 kg",
+       "25 kg",
+       "41.5 kg"
+      ],
+      "explanation": "The DRI recovered 18 brick-shaped packets weighing 18 kg suspected to be methamphetamine tablets."
+     },
+     {
+      "question": "Through which border was the methamphetamine consignment initially smuggled into India?",
+      "options": [
+       "India-Bangladesh border",
+       "India-Nepal border",
+       "Manipur-Myanmar border",
+       "India-Bhutan border"
+      ],
+      "explanation": "Preliminary investigation suggested the consignment had been smuggled from Myanmar through the Manipur-Myanmar border."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আসামে ১৮ কেজি মেথামফেটামিন ট্যাবলেট বাজোপ্ত করল ডিআরআই (DRI)",
+    "one_liner": "ডিআরআই (DRI) আসামের শিলচরে একটি গাড়ি আটক করে, মিয়ানমার থেকে পাচার হওয়া ১৮ কেজি মেথামফেটামিন ট্যাবলেট উদ্ধার করে এবং তিনজনকে গ্রেপ্তার করে।",
+    "summary": "২৩ ডিসেম্বর ২০২৬-এ, ডিরেক্টরেট অফ রেভিনিউ ইন্টেলিজেন্স (DRI) মণিপুরের ইম্ফল থেকে আসা আসামের শিলচরের বদ্রিপরের কাছে একটি বাণিজ্যিক ট্রাভেলার মিনি-বাস আটক করে। গাড়ির সাইড প্যানেলের ভেতরে লুকিয়ে রাখা ১৮ কেজি গোলাপী-কমলা রঙের মেথামফেটামিন ট্যাবলেট উদ্ধার করে কর্তৃপক্ষ। প্রাথমিক অনুসন্ধানে জানা যায় যে মাদকগুলি মণিপুর-মিয়ানমার সীমান্ত দিয়ে মিয়ানমার থেকে পাচার করা হয়েছিল। একটি ফলো-আপ অভিযানের ফলে সমন্বয়কারীকে ধরা হয় এবং এনডিপিএস আইন (NDPS Act), ১৯৮৫-এর অধীনে মোট তিনজনকে গ্রেপ্তার করা হয়।",
+    "points": [
+     "২৩ ডিসেম্বর ২০২৬-এ আসামের শিলচরে ১৮ কেজি মেথামফেটামিন ট্যাবলেট উদ্ধার করা হয়েছে।",
+     "মণিপুরের ইম্ফল থেকে আসা একটি বাণিজ্যিক ট্রাভেলার মিনি-বাসে করে মাদক পরিবহন করা হচ্ছিল।",
+     "মণিপুর-মিয়ানমার সীমান্ত দিয়ে মিয়ানমার থেকে চালানটি পাচার করা হয়েছিল।",
+     "মিনি-বাসের যাত্রী এবং অভিযুক্ত সমন্বয়কারী সহ মোট তিনজনকে গ্রেপ্তার করা হয়েছে।"
+    ],
+    "static_gk": "শিলচর আসামের কাচার জেলায় বরাক নদীর তীরে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "আসামে ডিআরআই (DRI) কত পরিমাণ মেথামফেটামিন ট্যাবলেট বাজোপ্ত করেছে?",
+      "options": [
+       "১০ কেজি",
+       "১৮ কেজি",
+       "২৫ কেজি",
+       "৪১.৫ কেজি"
+      ],
+      "explanation": "ডিআরআই (DRI) ১৮ কেজি ওজনের ১৮টি ইট আকৃতির প্যাকেট উদ্ধার করে যেগুলি মেথামফেটামিন ট্যাবলেট বলে সন্দেহ করা হচ্ছে।"
+     },
+     {
+      "question": "কোন সীমান্ত দিয়ে মেথামফেটামিনের চালানটি প্রাথমিকভাবে ভারতে পাচার করা হয়েছিল?",
+      "options": [
+       "ভারত-বাংলাদেশ সীমান্ত",
+       "ভারত-নেপাল সীমান্ত",
+       "মণিপুর-মিয়ানমার সীমান্ত",
+       "ভারত-ভুটান সীমান্ত"
+      ],
+      "explanation": "প্রাথমিক তদন্তে ইঙ্গিত পাওয়া গেছে যে চালানটি মণিপুর-মিয়ানমার সীমান্ত দিয়ে মিয়ানমার থেকে পাচার করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "डीआरआई (DRI) ने असम में 18 किलोग्राम मेथामफेटामाइन गोलियां ज़ब्त कीं",
+    "one_liner": "डीआरआई (DRI) ने असम के सिलचर में एक वाहन को रोका, म्यांमार से तस्करी कर लाई गई 18 किलोग्राम मेथामफेटामाइन गोलियां बरामद कीं और तीन लोगों को गिरफ्तार किया।",
+    "summary": "23 दिसंबर 2026 को, राजस्व खुफिया निदेशालय (DRI) ने इंफाल, मणिपुर से आ रही असम के सिलचर में बद्रीपार के पास एक कमर्शियल ट्रैवलर मिनी-बस को रोका। अधिकारियों ने वाहन के साइड पैनल के अंदर छिपी हुई 18 किलोग्राम गुलाबी-नारंगी रंग की मेथामफेटामाइन गोलियां बरामद कीं। प्रारंभिक निष्कर्षों से पता चलता है कि ड्रग्स की तस्करी म्यांमार से मणिपुर-म्यांमार सीमा के माध्यम से की गई थी। एक अनुवर्ती कार्रवाई से समन्वयक की गिरफ्तारी हुई, और एनडीपीएस अधिनियम (NDPS Act), 1985 के तहत कुल तीन लोगों को गिरफ्तार किया गया।",
+    "points": [
+     "23 दिसंबर 2026 को असम के सिलचर में 18 किलोग्राम मेथामफेटामाइन गोलियां बरामद की गईं।",
+     "अवैध सामग्री को मणिपुर के इंफाल से आ रही एक कमर्शियल ट्रैवलर मिनी-बस में ले जाया जा रहा था।",
+     "खेप की तस्करी म्यांमार-मणिपुर सीमा के रास्ते म्यांमार से की गई थी।",
+     "मिनी-बस के यात्रियों और कथित समन्वयक सहित कुल तीन लोगों को गिरफ्तार किया गया।"
+    ],
+    "static_gk": "सिलचर असम के कछार जिले में बराक नदी के तट पर स्थित है।",
+    "mcqs": [
+     {
+      "question": "असम में डीआरआई (DRI) द्वारा मेथामफेटामाइन की कितनी मात्रा ज़ब्त की गई?",
+      "options": [
+       "10 किलोग्राम",
+       "18 किलोग्राम",
+       "25 किलोग्राम",
+       "41.5 किलोग्राम"
+      ],
+      "explanation": "डीआरआई (DRI) ने 18 किलोग्राम वजन के 18 ईंट के आकार के पैकेट बरामद किए, जिन पर मेथामफेटामाइन गोलियां होने का संदेह था।"
+     },
+     {
+      "question": "मेथामफेटामाइन की खेप की शुरुआत में किस सीमा के माध्यम से भारत में तस्करी की गई थी?",
+      "options": [
+       "भारत-बांग्लादेश सीमा",
+       "भारत-नेपाल सीमा",
+       "मणिपुर-म्यांमार सीमा",
+       "भारत-भूटान सीमा"
+      ],
+      "explanation": "प्रारंभिक जांच से पता चला कि खेप की तस्करी म्यांमार-मणिपुर सीमा के रास्ते म्यांमार से की गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "डीआरआयने (DRI) आसाममध्ये १८ किलो मेथअँफेटामाइनच्या गोळ्या केल्या जप्त",
+    "one_liner": "डीआरआयने (DRI) आसाममधील सिल्चर येथे एका वाहनाची अडवणूक करून म्यानमारमधून तस्करी करून आणलेल्या १८ किलो मेथअँफेटामाइनच्या गोळ्या जप्त केल्या आणि तीन जणांना अटक केली.",
+    "summary": "२३ डिसेंबर २०२६ रोजी, महसूल गुप्तचर संचालनालयाने (DRI) मणिपूरमधील इम्फालहून येणाऱ्या, आसाममधील सिल्चर येथील बद्रीपरजवळ एका व्यावसायिक ट्रॅव्हलर मिनी-बसची अडवणूक केली. अधिकाऱ्यांनी वाहनाच्या साइड पॅनल्समध्ये लपवलेल्या १८ किलो गुलाबी-केशरी रंगाच्या मेथअँफेटामाइनच्या गोळ्या जप्त केल्या. प्राथमिक तपासातून असे दिसून आले आहे की हे ड्रग्स मणिपूर-म्यानमार सीमेवरून म्यानमारमधून तस्करीत आणले होते. त्यानंतरच्या कारवाईत सूत्रधाराला पकडण्यात आले आणि एनडीपीएस कायदा, १९८५ (NDPS Act, 1985) अंतर्गत एकूण तीन जणांना अटक करण्यात आली.",
+    "points": [
+     "२३ डिसेंबर २०२६ रोजी आसाममधील सिल्चर येथे १८ किलो मेथअँफेटामाइनच्या गोळ्या जप्त केल्या.",
+     "मणिपूरमधील इम्फालहून येणाऱ्या व्यावसायिक ट्रॅव्हलर मिनी-बसमध्ये अंमली पदार्थांची वाहतूक केली जात होती.",
+     "मणिपूर-म्यानमार सीमेवरून म्यानमारमधून अंमली पदार्थांची तस्करी केली जात होती.",
+     "मिनी-बस मधील प्रवासी आणि कथित सूत्रधारासह एकूण तीन जणांना अटक केली."
+    ],
+    "static_gk": "सिल्चर हे आसामच्या कछार जिल्ह्यातील बराक नदीच्या काठावर वसलेले आहे.",
+    "mcqs": [
+     {
+      "question": "डीआरआयने (DRI) आसाममध्ये किती प्रमाणातील मेथअँफेटामाइनच्या गोळ्या जप्त केल्या?",
+      "options": [
+       "१० किलो",
+       "१८ किलो",
+       "२५ किलो",
+       "४१.५ किलो"
+      ],
+      "explanation": "डीआरआयने (DRI) मेथअँफेटामाइनच्या संशयास्पद १८ किलो वजनाची विटांच्या आकाराची १८ पॅकेट्स जप्त केली."
+     },
+     {
+      "question": "मेथअँफेटामाइनचा साठा सुरुवातीला कोणत्या सीमेवरून भारतात तस्करीत आणला गेला होता?",
+      "options": [
+       "भारत-बांगलादेश सीमा",
+       "भारत-नेपाळ सीमा",
+       "मणिपूर-म्यानमार सीमा",
+       "भारत-भूतान सीमा"
+      ],
+      "explanation": "प्राथमिक तपासात असे सुचवले गेले की हा साठा मणिपूर-म्यानमार सीमेवरून म्यानमारमधून तस्करीत आणला गेला होता."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Directorate of Revenue Intelligence",
+    "short": "DRI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Assam",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Manipur",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Myanmar",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Directorate of Revenue Intelligence: New Delhi",
+    "hi": "राजस्व-आसूचना निदेशालय का मुख्यालय: नई दिल्ली",
+    "mr": "महसूल गुप्तचर संचालनालय चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Capital of Assam: Dispur",
+    "bn": "আসাম-এর রাজধানী: দিসপুর",
+    "hi": "असम की राजधानी: दिसपुर",
+    "mr": "आसाम ची राजधानी: दिसपूर"
+   },
+   {
+    "en": "Capital of Manipur: Imphal",
+    "bn": "মণিপুর-এর রাজধানী: ইম্ফল",
+    "hi": "मणिपुर की राजधानी: इम्फाल",
+    "mr": "मणिपूर ची राजधानी: इम्फाल"
+   },
+   {
+    "en": "Capital of Myanmar: Naypyidaw",
+    "bn": "মিয়ানমার-এর রাজধানী: নেপিডো",
+    "hi": "म्यान्मार की राजधानी: नाएप्यीडॉ",
+    "mr": "म्यानमार ची राजधानी: नेपिडो"
+   },
+   {
+    "en": "Currency of Myanmar: kyat",
+    "bn": "মিয়ানমার-এর মুদ্রা: মিয়ানমার ক্যত",
+    "hi": "म्यान्मार की मुद्रा: म्यान्मार क्यात",
+    "mr": "म्यानमार चे चलन: म्यानमारी क्यात"
+   }
+  ]
+ },
+ {
   "id": "9a1ce7c54ca6",
   "date": "2026-12-24",
   "time": "2026-12-24T21:42+05:30",
