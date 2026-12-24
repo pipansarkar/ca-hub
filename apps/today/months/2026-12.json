@@ -2,6 +2,89 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "id": "82c30c0651b1",
+     "date": "2026-12-24",
+     "time": "2026-12-24T09:54+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Railways",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354347",
+     "text": {
+      "title": "Thermal Power Plant Coal Stocks Rise to 25.87 MT",
+      "one_liner": "Coal stocks at Indian thermal power plants rose to 25.87 Million Tonnes as on 22 December 2026, marking a 49 percent increase from October.",
+      "summary": "Coal stocks at thermal power plants in India increased to 25.87 Million Tonnes as on 22 December 2026, marking an accretion of 8.46 Million Tonnes or nearly 49 percent from the seasonal low of 17.41 Million Tonnes recorded on 24 October 2026. This rise is backed by improved coal supplies, with rake loading for the power sector hitting 512 rakes per day on 21 December 2026, facilitated by Indian Railways.",
+      "key_points": [
+       "Thermal power plant coal stocks reached 25.87 Million Tonnes as on 22 December 2026.",
+       "Stocks increased by 8.46 Million Tonnes or nearly 49 percent from the October low of 17.41 Million Tonnes.",
+       "Rake loading for the power sector touched 512 rakes per day on 21 December 2026.",
+       "Indian Railways assisted in augmenting rake availability and coal movement."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was the quantum of coal stocks at thermal power plants as on 22 December 2026?",
+       "options": [
+        "17.41 Million Tonnes",
+        "25.87 Million Tonnes",
+        "512 Million Tonnes",
+        "8.46 Million Tonnes"
+       ],
+       "answer": 1,
+       "explanation": "Coal stocks at thermal power plants increased to 25.87 Million Tonnes as on 22 December 2026."
+      },
+      {
+       "question": "How much did coal stocks increase from the seasonal low recorded on 24 October 2026?",
+       "options": [
+        "Nearly 25 percent",
+        "Nearly 35 percent",
+        "Nearly 49 percent",
+        "Nearly 60 percent"
+       ],
+       "answer": 2,
+       "explanation": "Stocks registered an accretion of 8.46 Million Tonnes, which is nearly 49 percent over the seasonal low of 17.41 Million Tonnes recorded on 24 October 2026."
+      }
+     ],
+     "mcq": {
+      "question": "What was the quantum of coal stocks at thermal power plants as on 22 December 2026?",
+      "options": [
+       "17.41 Million Tonnes",
+       "25.87 Million Tonnes",
+       "512 Million Tonnes",
+       "8.46 Million Tonnes"
+      ],
+      "answer": 1,
+      "explanation": "Coal stocks at thermal power plants increased to 25.87 Million Tonnes as on 22 December 2026."
+     },
+     "gk": [
+      "Headquarters of Indian Railways: New Delhi",
+      "Indian Railways was established in 1845"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Thermal Power Plant Coal Stocks Rise to 25.87 MT",
+      "one_liner": "Coal stocks at Indian thermal power plants rose to 25.87 Million Tonnes as on 22 December 2026, marking a 49 percent increase from October.",
+      "summary": "Coal stocks at thermal power plants in India increased to 25.87 Million Tonnes as on 22 December 2026, marking an accretion of 8.46 Million Tonnes or nearly 49 percent from the seasonal low of 17.41 Million Tonnes recorded on 24 October 2026. This rise is backed by improved coal supplies, with rake loading for the power sector hitting 512 rakes per day on 21 December 2026, facilitated by Indian Railways.",
+      "key_points": [
+       "Thermal power plant coal stocks reached 25.87 Million Tonnes as on 22 December 2026.",
+       "Stocks increased by 8.46 Million Tonnes or nearly 49 percent from the October low of 17.41 Million Tonnes.",
+       "Rake loading for the power sector touched 512 rakes per day on 21 December 2026.",
+       "Indian Railways assisted in augmenting rake availability and coal movement."
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "items": [
     {
