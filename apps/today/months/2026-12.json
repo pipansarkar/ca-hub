@@ -5,6 +5,542 @@
    "date": "2026-12-24",
    "items": [
     {
+     "id": "81ccd27ab801",
+     "date": "2026-12-24",
+     "time": "2026-12-24T13:51+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354360",
+     "text": {
+      "title": "MeitY Receives 13 Applications for Consent Manager Framework Registration",
+      "one_liner": "MeitY has received 13 applications for registration as Consent Managers under the Digital Personal Data Protection Act, 2023.",
+      "summary": "The Ministry of Electronics and Information Technology has operationalised the Consent Manager framework under the Digital Personal Data Protection Act, 2023, launching a dedicated portal at dpbi.gov.in. As of 18 December 2026, 13 applications were received. Applicants must be Indian-incorporated companies with a minimum net worth of ₹2 crore, independent from Data Fiduciaries, and equipped with necessary technical infrastructure to provide a unified digital interface for citizens to manage and withdraw data consent.",
+      "key_points": [
+       "Framework launched under the Digital Personal Data Protection Act, 2023.",
+       "Dedicated portal dpbi.gov.in launched for applications.",
+       "13 applications received as of 18 December 2026.",
+       "Mandatory minimum net worth of ₹2 crore for applicant companies."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the minimum net worth requirement for a company applying to be a Consent Manager?",
+       "options": [
+        "₹1 crore",
+        "₹2 crore",
+        "₹5 crore",
+        "₹10 crore"
+       ],
+       "answer": 1,
+       "explanation": "Applicants seeking registration as Consent Managers must possess a minimum net worth of ₹2 crore."
+      },
+      {
+       "question": "Which portal has been launched for the registration process of Consent Managers?",
+       "options": [
+        "dpbi.gov.in",
+        "meity.gov.in",
+        "consent.gov.in",
+        "dpdp.gov.in"
+       ],
+       "answer": 0,
+       "explanation": "A dedicated online portal, dpbi.gov.in, has been launched to facilitate the application and registration process."
+      }
+     ],
+     "mcq": {
+      "question": "What is the minimum net worth requirement for a company applying to be a Consent Manager?",
+      "options": [
+       "₹1 crore",
+       "₹2 crore",
+       "₹5 crore",
+       "₹10 crore"
+      ],
+      "answer": 1,
+      "explanation": "Applicants seeking registration as Consent Managers must possess a minimum net worth of ₹2 crore."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "MeitY Receives 13 Applications for Consent Manager Framework Registration",
+      "one_liner": "MeitY has received 13 applications for registration as Consent Managers under the Digital Personal Data Protection Act, 2023.",
+      "summary": "The Ministry of Electronics and Information Technology has operationalised the Consent Manager framework under the Digital Personal Data Protection Act, 2023, launching a dedicated portal at dpbi.gov.in. As of 18 December 2026, 13 applications were received. Applicants must be Indian-incorporated companies with a minimum net worth of ₹2 crore, independent from Data Fiduciaries, and equipped with necessary technical infrastructure to provide a unified digital interface for citizens to manage and withdraw data consent.",
+      "key_points": [
+       "Framework launched under the Digital Personal Data Protection Act, 2023.",
+       "Dedicated portal dpbi.gov.in launched for applications.",
+       "13 applications received as of 18 December 2026.",
+       "Mandatory minimum net worth of ₹2 crore for applicant companies."
+      ]
+     }
+    },
+    {
+     "id": "e9d9095632e1",
+     "date": "2026-12-24",
+     "time": "2026-12-24T13:51+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Railways",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354358",
+     "text": {
+      "title": "IndiaAI Mission Establishes 244 Data and AI Labs Nationwide",
+      "one_liner": "The IndiaAI Mission has established 244 Data and AI Labs across 23 States and UTs to build AI-ready talent.",
+      "summary": "Approved in March 2024 with a ₹10,371 crore outlay, the IndiaAI Mission is establishing 244 Data and AI Labs across 23 States and UTs to provide hands-on training in emerging technologies at ITIs, Polytechnics, and NIELIT Centres. Financial support of ₹68.98 lakh per lab is provided over three years. Currently, 27 labs at NIELIT Centres are fully operational, while ₹42.80 crore has been released to set up 217 additional labs in ITIs and Polytechnics.",
+      "key_points": [
+       "IndiaAI Mission approved in March 2024 with an outlay of ₹10,371 crore.",
+       "244 Data and AI Labs being established across 23 States/UTs.",
+       "Financial support of ₹68.98 lakh provided per lab for three years.",
+       "27 labs at NIELIT Centres are already operational."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the total financial outlay approved for the IndiaAI Mission over five years?",
+       "options": [
+        "₹5,000 crore",
+        "₹10,371 crore",
+        "₹15,500 crore",
+        "₹20,000 crore"
+       ],
+       "answer": 1,
+       "explanation": "The Government approved the IndiaAI Mission with an outlay of ₹10,371 crore over five years."
+      },
+      {
+       "question": "What financial support is provided per lab under the IndiaAI Data & AI Labs initiative?",
+       "options": [
+        "₹50.00 lakh",
+        "₹68.98 lakh",
+        "₹75.50 lakh",
+        "₹1.00 crore"
+       ],
+       "answer": 1,
+       "explanation": "A financial support of ₹68.98 lakh per lab is provided for a period of three years."
+      }
+     ],
+     "mcq": {
+      "question": "What is the total financial outlay approved for the IndiaAI Mission over five years?",
+      "options": [
+       "₹5,000 crore",
+       "₹10,371 crore",
+       "₹15,500 crore",
+       "₹20,000 crore"
+      ],
+      "answer": 1,
+      "explanation": "The Government approved the IndiaAI Mission with an outlay of ₹10,371 crore over five years."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "IndiaAI Mission Establishes 244 Data and AI Labs Nationwide",
+      "one_liner": "The IndiaAI Mission has established 244 Data and AI Labs across 23 States and UTs to build AI-ready talent.",
+      "summary": "Approved in March 2024 with a ₹10,371 crore outlay, the IndiaAI Mission is establishing 244 Data and AI Labs across 23 States and UTs to provide hands-on training in emerging technologies at ITIs, Polytechnics, and NIELIT Centres. Financial support of ₹68.98 lakh per lab is provided over three years. Currently, 27 labs at NIELIT Centres are fully operational, while ₹42.80 crore has been released to set up 217 additional labs in ITIs and Polytechnics.",
+      "key_points": [
+       "IndiaAI Mission approved in March 2024 with an outlay of ₹10,371 crore.",
+       "244 Data and AI Labs being established across 23 States/UTs.",
+       "Financial support of ₹68.98 lakh provided per lab for three years.",
+       "27 labs at NIELIT Centres are already operational."
+      ]
+     }
+    },
+    {
+     "id": "16945781fb89",
+     "date": "2026-12-24",
+     "time": "2026-12-24T13:51+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354417",
+     "text": {
+      "title": "India and Trinidad and Tobago Explore Land Governance Cooperation",
+      "one_liner": "India and Trinidad and Tobago held a virtual meeting to discuss technical cooperation in geospatial technologies, surveying, and land governance modernisation.",
+      "summary": "The Department of Land Resources and the Survey of India held a virtual meeting with the Ministry of Land and Legal Affairs of Trinidad and Tobago on 23 December 2026. Discussions centred on UAV-based surveying, LiDAR, GNSS, RTK positioning, capacity building, and digital land records modernisation. The meeting built upon earlier introductory talks held in July 2026 to support Trinidad and Tobago in strengthening its surveying capabilities using India's technical expertise.",
+      "key_points": [
+       "Meeting Date: 23 December 2026.",
+       "Indian Delegation Lead: Shri P. Narahari, Joint Secretary Land Resources.",
+       "Key Focus Areas: UAV-based surveying, LiDAR, GNSS, RTK positioning, and digital land records.",
+       "Previous Interaction: Held on 22 July 2026."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which Indian departments led the virtual meeting with Trinidad and Tobago on land governance?",
+       "options": [
+        "Department of Land Resources and Survey of India",
+        "Ministry of External Affairs and ISRO",
+        "Ministry of Home Affairs and Survey of India",
+        "Department of Science and Technology and NITI Aayog"
+       ],
+       "answer": 0,
+       "explanation": "The Department of Land Resources, Ministry of Rural Development, in collaboration with the Survey of India, held the meeting."
+      },
+      {
+       "question": "When was the initial introductory interaction held between India and Trinidad and Tobago on geospatial cooperation?",
+       "options": [
+        "22 July 2026",
+        "23 December 2025",
+        "15 August 2026",
+        "26 January 2026"
+       ],
+       "answer": 0,
+       "explanation": "The meeting built upon the introductory interaction held on 22 July 2026."
+      }
+     ],
+     "mcq": {
+      "question": "Which Indian departments led the virtual meeting with Trinidad and Tobago on land governance?",
+      "options": [
+       "Department of Land Resources and Survey of India",
+       "Ministry of External Affairs and ISRO",
+       "Ministry of Home Affairs and Survey of India",
+       "Department of Science and Technology and NITI Aayog"
+      ],
+      "answer": 0,
+      "explanation": "The Department of Land Resources, Ministry of Rural Development, in collaboration with the Survey of India, held the meeting."
+     },
+     "gk": [
+      "Capital of Trinidad and Tobago: Port of Spain",
+      "Currency of Trinidad and Tobago: Trinidad and Tobago dollar"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "India and Trinidad and Tobago Explore Land Governance Cooperation",
+      "one_liner": "India and Trinidad and Tobago held a virtual meeting to discuss technical cooperation in geospatial technologies, surveying, and land governance modernisation.",
+      "summary": "The Department of Land Resources and the Survey of India held a virtual meeting with the Ministry of Land and Legal Affairs of Trinidad and Tobago on 23 December 2026. Discussions centred on UAV-based surveying, LiDAR, GNSS, RTK positioning, capacity building, and digital land records modernisation. The meeting built upon earlier introductory talks held in July 2026 to support Trinidad and Tobago in strengthening its surveying capabilities using India's technical expertise.",
+      "key_points": [
+       "Meeting Date: 23 December 2026.",
+       "Indian Delegation Lead: Shri P. Narahari, Joint Secretary Land Resources.",
+       "Key Focus Areas: UAV-based surveying, LiDAR, GNSS, RTK positioning, and digital land records.",
+       "Previous Interaction: Held on 22 July 2026."
+      ]
+     }
+    },
+    {
+     "id": "a6f06d60472c",
+     "date": "2026-12-24",
+     "time": "2026-12-24T13:51+05:30",
+     "category": "science",
+     "region": "kerala",
+     "state": "Kerala",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "WBCS",
+      "SSC"
+     ],
+     "source_name": "PIB Thiruvananthapuram",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354432",
+     "text": {
+      "title": "CMFRI Achieves First Captive Breeding of Red Linckia Starfish",
+      "one_liner": "ICAR-CMFRI researchers at Vizhinjam achieved successful captive breeding of the Red Linckia starfish for the first time with high larval survival rates.",
+      "summary": "ICAR-Central Marine Fisheries Research Institute (ICAR-CMFRI) achieved a significant milestone by successfully breeding the Red Linckia starfish (Linckia laevigata) in captivity for the first time at its Vizhinjam Regional Centre. Recreating favourable natural conditions yielded successful spawning, larval development, and over 85 per cent survival rate after 30 days of rearing. This breakthrough offers prospects for sustainable marine ornamental aquaculture, aquarium businesses, and livelihood generation.",
+      "key_points": [
+       "Institution: ICAR-Central Marine Fisheries Research Institute (ICAR-CMFRI).",
+       "Location: Vizhinjam Regional Centre, Kerala.",
+       "Key Milestone: First-time captive breeding of Red Linckia starfish with over 85% survival rate after 30 days.",
+       "Leadership: Dr Krishna Sukumaran and Dr B. Santhosh."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which species was successfully bred in captivity for the first time by CMFRI researchers?",
+       "options": [
+        "Blue Ringed Octopus",
+        "Red Linckia Starfish",
+        "Crown-of-thorns Starfish",
+        "Nudibranch Sea Slug"
+       ],
+       "answer": 1,
+       "explanation": "ICAR-CMFRI achieved captive breeding of the Red Linckia starfish (Linckia laevigata)."
+      },
+      {
+       "question": "Where is the Vizhinjam Regional Centre of CMFRI located?",
+       "options": [
+        "Kochi",
+        "Visakhapatnam",
+        "Mandapam",
+        "Chennai"
+       ],
+       "answer": 0,
+       "explanation": "The research was carried out at the Vizhinjam Regional Centre of CMFRI, which is based in Kochi."
+      }
+     ],
+     "mcq": {
+      "question": "Which species was successfully bred in captivity for the first time by CMFRI researchers?",
+      "options": [
+       "Blue Ringed Octopus",
+       "Red Linckia Starfish",
+       "Crown-of-thorns Starfish",
+       "Nudibranch Sea Slug"
+      ],
+      "answer": 1,
+      "explanation": "ICAR-CMFRI achieved captive breeding of the Red Linckia starfish (Linckia laevigata)."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "CMFRI Achieves First Captive Breeding of Red Linckia Starfish",
+      "one_liner": "ICAR-CMFRI researchers at Vizhinjam achieved successful captive breeding of the Red Linckia starfish for the first time with high larval survival rates.",
+      "summary": "ICAR-Central Marine Fisheries Research Institute (ICAR-CMFRI) achieved a significant milestone by successfully breeding the Red Linckia starfish (Linckia laevigata) in captivity for the first time at its Vizhinjam Regional Centre. Recreating favourable natural conditions yielded successful spawning, larval development, and over 85 per cent survival rate after 30 days of rearing. This breakthrough offers prospects for sustainable marine ornamental aquaculture, aquarium businesses, and livelihood generation.",
+      "key_points": [
+       "Institution: ICAR-Central Marine Fisheries Research Institute (ICAR-CMFRI).",
+       "Location: Vizhinjam Regional Centre, Kerala.",
+       "Key Milestone: First-time captive breeding of Red Linckia starfish with over 85% survival rate after 30 days.",
+       "Leadership: Dr Krishna Sukumaran and Dr B. Santhosh."
+      ]
+     }
+    },
+    {
+     "id": "3b4f3b9b2940",
+     "date": "2026-12-24",
+     "time": "2026-12-24T13:51+05:30",
+     "category": "defence",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354500",
+     "text": {
+      "title": "Maroon Beret Ceremonial Parade Marks Passing Out of Garuds",
+      "one_liner": "The Maroon Beret Ceremonial Parade marked the successful training completion of Indian Air Force Special Forces operators at GRTC.",
+      "summary": "The Maroon Beret Ceremonial Parade was held at the Garud Regimental Training Centre (GRTC) to mark the successful training completion of the Indian Air Force's Special Forces operators, the Garuds. Air Marshal George Thomas, Air Officer Commanding-in-Chief, Western Air Command, reviewed the parade as the Chief Guest. Trainees were awarded the Maroon Beret, Garud Proficiency Badge, and Special Forces Tabs after demonstrating combat skills.",
+      "key_points": [
+       "Event: Maroon Beret Ceremonial Parade.",
+       "Venue: Garud Regimental Training Centre (GRTC).",
+       "Reviewing Officer: Air Marshal George Thomas.",
+       "Force: Indian Air Force Special Forces (Garuds)."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the name of the elite Special Forces of the Indian Air Force?",
+       "options": [
+        "MARCOS",
+        "Para SF",
+        "Garuds",
+        "NSG"
+       ],
+       "answer": 2,
+       "explanation": "The Special Forces of the Indian Air Force are known as the Garuds."
+      },
+      {
+       "question": "Who reviewed the Maroon Beret Ceremonial Parade as the Chief Guest?",
+       "options": [
+        "Air Marshal George Thomas",
+        "Chief of the Air Staff",
+        "Defence Minister",
+        "Prime Minister of India"
+       ],
+       "answer": 0,
+       "explanation": "Air Marshal George Thomas, Air Officer Commanding-in-Chief, Western Air Command, reviewed the parade as the Chief Guest."
+      }
+     ],
+     "mcq": {
+      "question": "What is the name of the elite Special Forces of the Indian Air Force?",
+      "options": [
+       "MARCOS",
+       "Para SF",
+       "Garuds",
+       "NSG"
+      ],
+      "answer": 2,
+      "explanation": "The Special Forces of the Indian Air Force are known as the Garuds."
+     },
+     "gk": [
+      "Headquarters of Indian Air Force: New Delhi",
+      "Indian Air Force was established in 1932"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Maroon Beret Ceremonial Parade Marks Passing Out of Garuds",
+      "one_liner": "The Maroon Beret Ceremonial Parade marked the successful training completion of Indian Air Force Special Forces operators at GRTC.",
+      "summary": "The Maroon Beret Ceremonial Parade was held at the Garud Regimental Training Centre (GRTC) to mark the successful training completion of the Indian Air Force's Special Forces operators, the Garuds. Air Marshal George Thomas, Air Officer Commanding-in-Chief, Western Air Command, reviewed the parade as the Chief Guest. Trainees were awarded the Maroon Beret, Garud Proficiency Badge, and Special Forces Tabs after demonstrating combat skills.",
+      "key_points": [
+       "Event: Maroon Beret Ceremonial Parade.",
+       "Venue: Garud Regimental Training Centre (GRTC).",
+       "Reviewing Officer: Air Marshal George Thomas.",
+       "Force: Indian Air Force Special Forces (Garuds)."
+      ]
+     }
+    },
+    {
+     "id": "4d688f1e51fc",
+     "date": "2026-12-24",
+     "time": "2026-12-24T13:51+05:30",
+     "category": "national",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354495",
+     "text": {
+      "title": "Year-End Review 2026 of Department of Higher Education",
+      "one_liner": "Ministry of Education's 2026 year-end review highlighted growth in higher education enrolment, digital learning adoption, and faculty training initiatives.",
+      "summary": "The Department of Higher Education released its year-end review for 2026, noting that total higher education enrolment rose to 4.50 crore, supported by increases in female, SC, ST, and OBC student participation. Key achievements include SWAYAM crossing 6 crore cumulative course enrolments, the launch of the 'Exam Prep Karo' portal, expansion of MMTTP faculty training, and strong performance in global rankings and research indices.",
+      "key_points": [
+       "Higher Education Enrolment: Reached 4.50 crore.",
+       "SWAYAM Enrolments: Crossed 6 crore cumulative course enrolments.",
+       "Global Innovation Index 2026: India retained its 38th position.",
+       "New Portal: 'Exam Prep Karo' developed for free entrance and recruitment exam preparation."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is India's rank in the Global Innovation Index 2026 as per the year-end review?",
+       "options": [
+        "35th",
+        "38th",
+        "42nd",
+        "50th"
+       ],
+       "answer": 1,
+       "explanation": "India retained its 38th position in the Global Innovation Index 2026."
+      },
+      {
+       "question": "What is the name of the portal developed by the Ministry of Education in December 2026 for free exam preparation?",
+       "options": [
+        "Exam Prep Karo",
+        "Study India Portal",
+        "EduSupport 2026",
+        "Viksit Shiksha"
+       ],
+       "answer": 0,
+       "explanation": "The Ministry of Education developed the 'Exam Prep Karo' portal to provide free preparation resources for entrance and recruitment examinations."
+      }
+     ],
+     "mcq": {
+      "question": "What is India's rank in the Global Innovation Index 2026 as per the year-end review?",
+      "options": [
+       "35th",
+       "38th",
+       "42nd",
+       "50th"
+      ],
+      "answer": 1,
+      "explanation": "India retained its 38th position in the Global Innovation Index 2026."
+     },
+     "gk": [],
+     "importance": 9,
+     "en": {
+      "title": "Year-End Review 2026 of Department of Higher Education",
+      "one_liner": "Ministry of Education's 2026 year-end review highlighted growth in higher education enrolment, digital learning adoption, and faculty training initiatives.",
+      "summary": "The Department of Higher Education released its year-end review for 2026, noting that total higher education enrolment rose to 4.50 crore, supported by increases in female, SC, ST, and OBC student participation. Key achievements include SWAYAM crossing 6 crore cumulative course enrolments, the launch of the 'Exam Prep Karo' portal, expansion of MMTTP faculty training, and strong performance in global rankings and research indices.",
+      "key_points": [
+       "Higher Education Enrolment: Reached 4.50 crore.",
+       "SWAYAM Enrolments: Crossed 6 crore cumulative course enrolments.",
+       "Global Innovation Index 2026: India retained its 38th position.",
+       "New Portal: 'Exam Prep Karo' developed for free entrance and recruitment exam preparation."
+      ]
+     }
+    },
+    {
+     "id": "94fd7fc5afb0",
+     "date": "2026-12-24",
+     "time": "2026-12-24T13:51+05:30",
+     "category": "reports_indices",
+     "region": "kerala",
+     "state": "Kerala",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Thiruvananthapuram",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354476",
+     "text": {
+      "title": "CSIR-NIIST Ranks Second Among Indian R&D Labs in IRTS Assessment",
+      "one_liner": "CSIR-NIIST Thiruvananthapuram secured the second-highest overall score among India's R&D laboratories in the NITI Aayog–FAST India Institutional Research Translation Score assessment.",
+      "summary": "CSIR-National Institute for Interdisciplinary Science and Technology (CSIR-NIIST) in Thiruvananthapuram achieved the second-highest overall score among participating R&D laboratories in India in the Institutional Research Translation Score (IRTS) assessment by NITI Aayog and FAST India. Based on FY 2024-25 and FY 2025-26 data, the institute excelled in translation pathways, industrial consultancy assignments, consultancy funding, and technology-transfer income, demonstrating strong research commercialisation and industry engagement.",
+      "key_points": [
+       "CSIR-NIIST secured the second-highest overall score among participating R&D laboratories in India.",
+       "The assessment was jointly conducted by NITI Aayog and FAST India for FY 2024-25 and FY 2025-26.",
+       "CSIR-NIIST scored 74.7 out of 100 as a Top Performer in Translation Pathways.",
+       "The institute recorded the highest licensing and technology-transfer income of ₹462.9 lakh per 100 scientists."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What position did CSIR-NIIST achieve in the NITI Aayog–FAST India IRTS assessment?",
+       "options": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+       ],
+       "answer": 1,
+       "explanation": "CSIR-NIIST secured the second-highest overall score among participating R&D laboratories in India in the IRTS assessment."
+      },
+      {
+       "question": "Which organizations jointly undertook the Institutional Research Translation Score assessment?",
+       "options": [
+        "CSIR and NITI Aayog",
+        "NITI Aayog and FAST India",
+        "DST and FAST India",
+        "CSIR and FAST India"
+       ],
+       "answer": 1,
+       "explanation": "The Institutional Research Translation Score assessment was jointly undertaken by NITI Aayog and the Foundation for Advancing Science and Technology (FAST India)."
+      }
+     ],
+     "mcq": {
+      "question": "What position did CSIR-NIIST achieve in the NITI Aayog–FAST India IRTS assessment?",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "answer": 1,
+      "explanation": "CSIR-NIIST secured the second-highest overall score among participating R&D laboratories in India in the IRTS assessment."
+     },
+     "gk": [
+      "Headquarters of Niti Aayog: New Delhi",
+      "Niti Aayog was established in 2015"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "CSIR-NIIST Ranks Second Among Indian R&D Labs in IRTS Assessment",
+      "one_liner": "CSIR-NIIST Thiruvananthapuram secured the second-highest overall score among India's R&D laboratories in the NITI Aayog–FAST India Institutional Research Translation Score assessment.",
+      "summary": "CSIR-National Institute for Interdisciplinary Science and Technology (CSIR-NIIST) in Thiruvananthapuram achieved the second-highest overall score among participating R&D laboratories in India in the Institutional Research Translation Score (IRTS) assessment by NITI Aayog and FAST India. Based on FY 2024-25 and FY 2025-26 data, the institute excelled in translation pathways, industrial consultancy assignments, consultancy funding, and technology-transfer income, demonstrating strong research commercialisation and industry engagement.",
+      "key_points": [
+       "CSIR-NIIST secured the second-highest overall score among participating R&D laboratories in India.",
+       "The assessment was jointly conducted by NITI Aayog and FAST India for FY 2024-25 and FY 2025-26.",
+       "CSIR-NIIST scored 74.7 out of 100 as a Top Performer in Translation Pathways.",
+       "The institute recorded the highest licensing and technology-transfer income of ₹462.9 lakh per 100 scientists."
+      ]
+     }
+    },
+    {
      "id": "82c30c0651b1",
      "date": "2026-12-24",
      "time": "2026-12-24T09:54+05:30",

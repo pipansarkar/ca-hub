@@ -1,5 +1,1251 @@
 [
  {
+  "id": "81ccd27ab801",
+  "date": "2026-12-24",
+  "time": "2026-12-24T13:51+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354360",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "MeitY Receives 13 Applications for Consent Manager Framework Registration",
+    "one_liner": "MeitY has received 13 applications for registration as Consent Managers under the Digital Personal Data Protection Act, 2023.",
+    "summary": "The Ministry of Electronics and Information Technology has operationalised the Consent Manager framework under the Digital Personal Data Protection Act, 2023, launching a dedicated portal at dpbi.gov.in. As of 18 December 2026, 13 applications were received. Applicants must be Indian-incorporated companies with a minimum net worth of ₹2 crore, independent from Data Fiduciaries, and equipped with necessary technical infrastructure to provide a unified digital interface for citizens to manage and withdraw data consent.",
+    "points": [
+     "Framework launched under the Digital Personal Data Protection Act, 2023.",
+     "Dedicated portal dpbi.gov.in launched for applications.",
+     "13 applications received as of 18 December 2026.",
+     "Mandatory minimum net worth of ₹2 crore for applicant companies."
+    ],
+    "static_gk": "The Digital Personal Data Protection Act was enacted in the year 2023.",
+    "mcqs": [
+     {
+      "question": "What is the minimum net worth requirement for a company applying to be a Consent Manager?",
+      "options": [
+       "₹1 crore",
+       "₹2 crore",
+       "₹5 crore",
+       "₹10 crore"
+      ],
+      "explanation": "Applicants seeking registration as Consent Managers must possess a minimum net worth of ₹2 crore."
+     },
+     {
+      "question": "Which portal has been launched for the registration process of Consent Managers?",
+      "options": [
+       "dpbi.gov.in",
+       "meity.gov.in",
+       "consent.gov.in",
+       "dpdp.gov.in"
+      ],
+      "explanation": "A dedicated online portal, dpbi.gov.in, has been launched to facilitate the application and registration process."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কনসেন্ট ম্যানেজার ফ্রেমওয়ার্ক নিবন্ধনের জন্য ১৩টি আবেদন পেয়েছে MeitY",
+    "one_liner": "ডিজিটাল ব্যক্তিগত ডেটা সুরক্ষা আইন, ২০২৩ (Digital Personal Data Protection Act, 2023)-এর অধীনে কনসেন্ট ম্যানেজার হিসেবে নিবন্ধনের জন্য MeitY ১৩টি আবেদন পেয়েছে।",
+    "summary": "ইলেকট্রনিক্স এবং তথ্যপ্রযুক্তি মন্ত্রক ডিজিটাল ব্যক্তিগত ডেটা সুরক্ষা আইন, ২০২৩ (Digital Personal Data Protection Act, 2023)-এর অধীনে কনসেন্ট ম্যানেজার ফ্রেমওয়ার্ক চালু করেছে এবং dpbi.gov.in-এ একটি নির্দিষ্ট পোর্টাল চালু করেছে। ১৮ ডিসেম্বর ২০২৬ পর্যন্ত ১৩টি আবেদন পাওয়া গেছে। আবেদনকারীদের ভারতের আইন অনুযায়ী নিবন্ধিত কোম্পানি হতে হবে যাদের ন্যূনতম নিট মূল্য ২ কোটি টাকা, ডেটা ফিজ়িউয়ারিজ়-এর থেকে স্বাধীন হতে হবে এবং নাগরিকদের ডেটা সম্মতি পরিচালনা ও প্রত্যাহার করার জন্য একটি সমন্বিত ডিজিটাল ইন্টারফেস প্রদানের জন্য প্রয়োজনীয় প্রযুক্তিগত পরিকাঠামো থাকতে হবে।",
+    "points": [
+     "ডিজিটাল ব্যক্তিগত ডেটা সুরক্ষা আইন, ২০২৩ (Digital Personal Data Protection Act, 2023)-এর অধীনে ফ্রেমওয়ার্ক চালু করা হয়েছে।",
+     "আবেদনের জন্য dpbi.gov.in নির্দিষ্ট পোর্টাল চালু করা হয়েছে।",
+     "১৮ ডিসেম্বর ২০২৬ পর্যন্ত ১৩টি আবেদন পাওয়া গেছে।",
+     "আবেদনকারী কোম্পানিগুলির জন্য ন্যূনতম ২ কোটি টাকা নিট মূল্য বাধ্যতামূলক।"
+    ],
+    "static_gk": "ডিজিটাল ব্যক্তিগত ডেটা সুরক্ষা আইন ২০২৩ সালে প্রণয়ন করা হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "কনসেন্ট ম্যানেজার হওয়ার জন্য আবেদনকারী কোম্পানির ন্যূনতম নিট মূল্যের প্রয়োজনীয়তা কত?",
+      "options": [
+       "১ কোটি টাকা",
+       "২ কোটি টাকা",
+       "৫ কোটি টাকা",
+       "১০ কোটি টাকা"
+      ],
+      "explanation": "কনসেন্ট ম্যানেজার হিসাবে নিবন্ধনের জন্য আবেদনকারীদের ন্যূনতম ২ কোটি টাকার নিট মূল্য থাকতে হবে।"
+     },
+     {
+      "question": "কনসেন্ট ম্যানেজারদের নিবন্ধন প্রক্রিয়ার জন্য কোন পোর্টালটি চালু করা হয়েছে?",
+      "options": [
+       "dpbi.gov.in",
+       "meity.gov.in",
+       "consent.gov.in",
+       "dpdp.gov.in"
+      ],
+      "explanation": "আবেদন ও নিবন্ধন প্রক্রিয়া সহজতর করার জন্য dpbi.gov.in নামক একটি নির্দিষ্ট অনলাইন পোর্টাল চালু করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मीटइ (MeitY) को सहमति प्रबंधक फ्रेमवर्क पंजीकरण के लिए 13 आवेदन प्राप्त हुए",
+    "one_liner": "मीटइ (MeitY) को डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 (Digital Personal Data Protection Act, 2023) के तहत सहमति प्रबंधकों के रूप में पंजीकरण के लिए 13 आवेदन प्राप्त हुए हैं।",
+    "summary": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (Ministry of Electronics and Information Technology) ने डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 (Digital Personal Data Protection Act, 2023) के तहत सहमति प्रबंधक फ्रेमवर्क को चालू कर दिया है और dpbi.gov.in पर एक समर्पित पोर्टल लॉन्च किया है। 18 दिसंबर 2026 तक, 13 आवेदन प्राप्त हुए थे। आवेदकों को भारत में पंजीकृत कंपनियाँ होना आवश्यक है जिनकी न्यूनतम कुल संपत्ति ₹2 करोड़ हो, डेटा न्यासियों (Data Fiduciaries) से स्वतंत्र हों, और नागरिकों को डेटा सहमति प्रबंधित करने तथा वापस लेने के लिए एक एकीकृत डिजिटल इंटरफ़ेस प्रदान करने हेतु आवश्यक तकनीकी बुनियादी ढाँचे से लैस हों।",
+    "points": [
+     "डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 (Digital Personal Data Protection Act, 2023) के तहत फ्रेमवर्क लॉन्च किया गया।",
+     "आवेदनों के लिए समर्पित पोर्टल dpbi.gov.in लॉन्च किया गया।",
+     "18 दिसंबर 2026 तक 13 आवेदन प्राप्त हुए।",
+     "आवेदक कंपनियों के लिए ₹2 करोड़ की अनिवार्य न्यूनतम कुल संपत्ति।"
+    ],
+    "static_gk": "डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम वर्ष 2023 में अधिनियमित किया गया था।",
+    "mcqs": [
+     {
+      "question": "सहमति प्रबंधक (Consent Manager) बनने के लिए आवेदन करने वाली कंपनी के लिए न्यूनतम कुल संपत्ति की आवश्यकता क्या है?",
+      "options": [
+       "₹1 करोड़",
+       "₹2 करोड़",
+       "₹5 करोड़",
+       "₹10 करोड़"
+      ],
+      "explanation": "सहमति प्रबंधक (Consent Manager) के रूप में पंजीकरण चाहने वाले आवेदकों के पास न्यूनतम ₹2 करोड़ की कुल संपत्ति होनी चाहिए।"
+     },
+     {
+      "question": "सहमति प्रबंधकों की पंजीकरण प्रक्रिया के लिए कौन सा पोर्टल लॉन्च किया गया है?",
+      "options": [
+       "dpbi.gov.in",
+       "meity.gov.in",
+       "consent.gov.in",
+       "dpdp.gov.in"
+      ],
+      "explanation": "आवेदन और पंजीकरण प्रक्रिया को सुविधाजनक बनाने के लिए एक समर्पित ऑनलाइन पोर्टल dpbi.gov.in लॉन्च किया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "MeitY ला संमती व्यवस्थापक फ्रेमवर्क नोंदणीसाठी 13 अर्ज प्राप्त",
+    "one_liner": "डिजिटल वैयक्तिक डेटा संरक्षण कायदा, 2023 अंतर्गत MeitY ला संमती व्यवस्थापक म्हणून नोंदणीसाठी 13 अर्ज प्राप्त झाले आहेत.",
+    "summary": "इलेक्ट्रॉनिक आणि माहिती तंत्रज्ञान मंत्रालयाने (MeitY) डिजिटल वैयक्तिक डेटा संरक्षण कायदा, 2023 अंतर्गत संमती व्यवस्थापक फ्रेमवर्क कार्यान्वित केले आहे आणि dpbi.gov.in हे समर्पित पोर्टल सुरू केले आहे. 18 डिसेंबर 2026 पर्यंत 13 अर्ज प्राप्त झाले होते. अर्जदारा कंपन्या भारतीय कायद्यानुसार स्थापन झालेल्या असाव्यात, त्यांची किमान नेट वर्थ 2 कोटी रुपये असावी, त्या डेटा फिड्यूशरीजपासून स्वतंत्र असाव्यात आणि नागरिकांना डेटा संमती व्यवस्थापित करण्यासाठी आणि मागे घेण्यासाठी एक युनिफाइड डिजिटल इंटरफेस प्रदान करण्यासाठी आवश्यक तांत्रिक पायाभूत सुविधांनी सुसज्ज असाव्यात.",
+    "points": [
+     "डिजिटल वैयक्तिक डेटा संरक्षण कायदा, 2023 अंतर्गत फ्रेमवर्क सुरू करण्यात आले.",
+     "अर्जांसाठी dpbi.gov.in हे समर्पित पोर्टल सुरू करण्यात आले.",
+     "18 डिसेंबर 2026 पर्यंत 13 अर्ज प्राप्त झाले.",
+     "अर्जदार कंपन्यांसाठी किमान 2 कोटी रुपयांची नेट वर्थ अनिवार्य आहे."
+    ],
+    "static_gk": "डिजिटल वैयक्तिक डेटा संरक्षण कायदा 2023 या वर्षी अधिनियमित करण्यात आला.",
+    "mcqs": [
+     {
+      "question": "संमती व्यवस्थापक होण्यासाठी अर्ज करणाऱ्या कंपनीसाठी किमान नेट वर्थची अट काय आहे?",
+      "options": [
+       "1 कोटी रुपये",
+       "2 कोटी रुपये",
+       "5 कोटी रुपये",
+       "10 कोटी रुपये"
+      ],
+      "explanation": "संमती व्यवस्थापक म्हणून नोंदणी मागणाऱ्या अर्जदारांकडे किमान 2 कोटी रुपयांची नेट वर्थ असणे आवश्यक आहे."
+     },
+     {
+      "question": "संमती व्यवस्थापकांच्या नोंदणी प्रक्रियेसाठी कोणते पोर्टल सुरू करण्यात आले आहे?",
+      "options": [
+       "dpbi.gov.in",
+       "meity.gov.in",
+       "consent.gov.in",
+       "dpdp.gov.in"
+      ],
+      "explanation": "अर्ज आणि नोंदणी प्रक्रिया सुलभ करण्यासाठी dpbi.gov.in हे समर्पित ऑनलाइन पोर्टल सुरू करण्यात आले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   }
+  ]
+ },
+ {
+  "id": "e9d9095632e1",
+  "date": "2026-12-24",
+  "time": "2026-12-24T13:51+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Railways",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354358",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "IndiaAI Mission Establishes 244 Data and AI Labs Nationwide",
+    "one_liner": "The IndiaAI Mission has established 244 Data and AI Labs across 23 States and UTs to build AI-ready talent.",
+    "summary": "Approved in March 2024 with a ₹10,371 crore outlay, the IndiaAI Mission is establishing 244 Data and AI Labs across 23 States and UTs to provide hands-on training in emerging technologies at ITIs, Polytechnics, and NIELIT Centres. Financial support of ₹68.98 lakh per lab is provided over three years. Currently, 27 labs at NIELIT Centres are fully operational, while ₹42.80 crore has been released to set up 217 additional labs in ITIs and Polytechnics.",
+    "points": [
+     "IndiaAI Mission approved in March 2024 with an outlay of ₹10,371 crore.",
+     "244 Data and AI Labs being established across 23 States/UTs.",
+     "Financial support of ₹68.98 lakh provided per lab for three years.",
+     "27 labs at NIELIT Centres are already operational."
+    ],
+    "static_gk": "The IndiaAI Mission was approved by the Union Government in March 2024.",
+    "mcqs": [
+     {
+      "question": "What is the total financial outlay approved for the IndiaAI Mission over five years?",
+      "options": [
+       "₹5,000 crore",
+       "₹10,371 crore",
+       "₹15,500 crore",
+       "₹20,000 crore"
+      ],
+      "explanation": "The Government approved the IndiaAI Mission with an outlay of ₹10,371 crore over five years."
+     },
+     {
+      "question": "What financial support is provided per lab under the IndiaAI Data & AI Labs initiative?",
+      "options": [
+       "₹50.00 lakh",
+       "₹68.98 lakh",
+       "₹75.50 lakh",
+       "₹1.00 crore"
+      ],
+      "explanation": "A financial support of ₹68.98 lakh per lab is provided for a period of three years."
+     }
+    ]
+   },
+   "bn": {
+    "title": "IndiaAI মিশন দেশব্যাপী ২৪৪টি ডেটা এবং AI ল্যাব প্রতিষ্ঠা করেছে",
+    "one_liner": "AI-এর জন্য প্রস্তুত প্রতিভা গড়ে তুলতে IndiaAI মিশন ২৩টি রাজ্য এবং কেন্দ্রশাসিত অঞ্চলে ২৪৪টি ডেটা এবং AI ল্যাব প্রতিষ্ঠা করেছে।",
+    "summary": "১০,৩৭১ কোটি টাকা ব্যয়ে মার্চ ২০২৪-এ অনুমোদিত, IndiaAI মিশন আইটিআই (ITI), পলিটেকনিক এবং NIELIT কেন্দ্রগুলিতে উদীয়মান প্রযুক্তিতে হাতে-কলমে প্রশিক্ষণ দেওয়ার জন্য ২৩টি রাজ্য ও কেন্দ্রশাসিত অঞ্চলে ২৪৪টি ডেটা এবং AI ল্যাব স্থাপন করছে। তিন বছর ধরে প্রতি ল্যাবের জন্য ৬৮.৯৮ লক্ষ টাকার আর্থিক সহায়তা প্রদান করা হয়। বর্তমানে, NIELIT কেন্দ্রগুলিতে ২৭টি ল্যাব সম্পূর্ণরূপে চালু রয়েছে এবং আইটিআই (ITI) ও পলিটেকনিকে ২১৭টি অতিরিক্ত ল্যাব স্থাপনের জন্য ৪২.৮০ কোটি টাকা বরাদ্দ করা হয়েছে।",
+    "points": [
+     "১০,৩৭১ কোটি টাকা ব্যয়ে মার্চ ২০২৪-এ IndiaAI মিশন অনুমোদিত হয়েছে।",
+     "২৩টি রাজ্য/কেন্দ্রশাসিত অঞ্চলে ২৪৪টি ডেটা এবং AI ল্যাব স্থাপন করা হচ্ছে।",
+     "তিন বছরের জন্য প্রতি ল্যাবে ৬৮.৯৮ লক্ষ টাকার আর্থিক সহায়তা প্রদান করা হয়।",
+     "NIELIT কেন্দ্রগুলিতে ২৭টি ল্যাব ইতিমধ্যেই চালু রয়েছে।"
+    ],
+    "static_gk": "IndiaAI মিশনটি মার্চ ২০২৪ সালে কেন্দ্রীয় সরকার কর্তৃক অনুমোদিত হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "পাঁচ বছরে IndiaAI মিশনের জন্য অনুমোদিত মোট আর্থিক ব্যয় কত?",
+      "options": [
+       "৫,০০০ কোটি টাকা",
+       "১০,৩৭১ কোটি টাকা",
+       "১৫,৫০০ কোটি টাকা",
+       "২০,০০০ কোটি টাকা"
+      ],
+      "explanation": "সরকার পাঁচ বছরে ১০,৩৭১ কোটি টাকা ব্যয়ে IndiaAI মিশন অনুমোদন করেছে।"
+     },
+     {
+      "question": "IndiaAI ডেটা এবং AI ল্যাব উদ্যোগের অধীনে প্রতি ল্যাবে কী আর্থিক সহায়তা প্রদান করা হয়?",
+      "options": [
+       "৫০.০০ লক্ষ টাকা",
+       "৬৮.৯৮ লক্ষ টাকা",
+       "৭৫.৫০ লক্ষ টাকা",
+       "১.০০ কোটি টাকা"
+      ],
+      "explanation": "তিন বছরের মেয়াদে প্রতি ল্যাবের জন্য ৬৮.৯৮ লক্ষ টাকার আর্থিক সহায়তা প্রদান করা হয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "इंडियाएआई मिशन (IndiaAI Mission) ने देश भर में 244 डेटा और एआई लैब्स स्थापित किए",
+    "one_liner": "इंडियाएआई मिशन (IndiaAI Mission) ने एआई-तैयार प्रतिभा तैयार करने के लिए 23 राज्यों और केंद्र शासित प्रदेशों में 244 डेटा और एआई लैब्स स्थापित किए हैं।",
+    "summary": "मार्च 2024 में ₹10,371 करोड़ के परिव्यय के साथ स्वीकृत, इंडियाएआई मिशन (IndiaAI Mission) आईटीआई (ITIs), पॉलिटेक्निक और निएलिट (NIELIT) केंद्रों में उभरती हुई तकनीकों में व्यावहारिक प्रशिक्षण प्रदान करने के लिए 23 राज्यों और केंद्र शासित प्रदेशों में 244 डेटा और एआई लैब्स स्थापित कर रहा है। तीन वर्षों में प्रति लैब ₹68.98 लाख की वित्तीय सहायता प्रदान की जाती है। वर्तमान में, निएलिट (NIELIT) केंद्रों पर 27 लैब्स पूरी तरह से चालू हैं, जबकि आईटीआई (ITIs) और पॉलिटेक्निक में 217 अतिरिक्त लैब्स स्थापित करने के लिए ₹42.80 करोड़ जारी किए गए हैं।",
+    "points": [
+     "इंडियाएआई मिशन (IndiaAI Mission) मार्च 2024 में ₹10,371 करोड़ के परिव्यय के साथ स्वीकृत हुआ।",
+     "23 राज्यों/केंद्र शासित प्रदेशों में 244 डेटा और एआई लैब्स स्थापित किए जा रहे हैं।",
+     "तीन वर्षों के लिए प्रति लैब ₹68.98 लाख की वित्तीय सहायता प्रदान की जाती है।",
+     "निएलिट (NIELIT) केंद्रों पर 27 लैब्स पहले से ही चालू हैं।"
+    ],
+    "static_gk": "इंडियाएआई मिशन (IndiaAI Mission) को केंद्र सरकार द्वारा मार्च 2024 में मंजूरी दी गई थी।",
+    "mcqs": [
+     {
+      "question": "पाँच वर्षों में इंडियाएआई मिशन (IndiaAI Mission) के लिए स्वीकृत कुल वित्तीय परिव्यय कितना है?",
+      "options": [
+       "₹5,000 करोड़",
+       "₹10,371 करोड़",
+       "₹15,500 करोड़",
+       "₹20,000 करोड़"
+      ],
+      "explanation": "सरकार ने पाँच वर्षों में ₹10,371 करोड़ के परिव्यय के साथ इंडियाएआई मिशन (IndiaAI Mission) को मंजूरी दी।"
+     },
+     {
+      "question": "इंडियाएआई डेटा और एआई लैब्स पहल के तहत प्रति लैब क्या वित्तीय सहायता प्रदान की जाती है?",
+      "options": [
+       "₹50.00 लाख",
+       "₹68.98 लाख",
+       "₹75.50 लाख",
+       "₹1.00 करोड़"
+      ],
+      "explanation": "तीन की अवधि के लिए प्रति लैब ₹68.98 लाख की वित्तीय सहायता प्रदान की जाती है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "इंडियाएआय मिशनने देशभरात 244 डेटा आणि AI लॅब्ज स्थापन केल्या",
+    "one_liner": "एआय-सज्ज टॅलेंट तयार करण्यासाठी इंडियाएआय (IndiaAI) मिशनने 23 राज्ये आणि केंद्रशासित प्रदेशांमध्ये 244 डेटा आणि AI लॅब्ज स्थापन केल्या आहेत.",
+    "summary": "मार्च 2024 मध्ये 10,371 कोटी रुपयांच्या तरतूदीसह मंजूर झालेले इंडियाएआय (IndiaAI) मिशन आयटीआय (ITIs), पॉलिटेक्निक आणि NIELIT केंद्रांवर उदयोन्मुख तंत्रज्ञानामध्ये हँड्स-ऑन प्रशिक्षण देण्यासाठी 23 राज्ये आणि केंद्रशासित प्रदेशांमध्ये 244 डेटा आणि AI लॅब्ज स्थापन करत आहे. तीन वर्षांसाठी प्रति लॅब 68.98 लाख रुपयांचे आर्थिक सहाय्य प्रदान केले जाते. सध्या NIELIT केंद्रांवर 27 लॅब्ज पूर्णपणे कार्यान्वित आहेत, तर आयटीआय (ITIs) आणि पॉलिटेक्निकमध्ये 217 अतिरिक्त लॅब्ज स्थापन करण्यासाठी 42.80 कोटी रुपये वितरीत करण्यात आले आहेत.",
+    "points": [
+     "इंडियाएआय (IndiaAI) मिशन मार्च 2024 मध्ये 10,371 कोटी रुपयांच्या तरतूदीसह मंजूर झाले.",
+     "23 राज्ये/केंद्रशासित प्रदेशांमध्ये 244 डेटा आणि AI लॅब्ज स्थापन केल्या जात आहेत.",
+     "तीन वर्षांसाठी प्रति लॅब 68.98 लाख रुपयांचे आर्थिक सहाय्य प्रदान केले जाते.",
+     "NIELIT केंद्रांवर 27 लॅब्ज आधीच कार्यान्वित आहेत."
+    ],
+    "static_gk": "इंडियाएआय (IndiaAI) मिशन मार्च 2024 मध्ये केंद्र सरकारद्वारे मंजूर करण्यात आले.",
+    "mcqs": [
+     {
+      "question": "पाच वर्षांसाठी इंडियाएआय (IndiaAI) मिशनसाठी मंजूर केलेली एकूण आर्थिक तरतूद किती आहे?",
+      "options": [
+       "5,000 कोटी रुपये",
+       "10,371 कोटी रुपये",
+       "15,500 कोटी रुपये",
+       "20,000 कोटी रुपये"
+      ],
+      "explanation": "पहिले पाच वर्षांसाठी सरकारने 10,371 कोटी रुपयांच्या तरतूदीसह इंडियाएआय (IndiaAI) मिशनला मंजुरी दिली."
+     },
+     {
+      "question": "इंडियाएआय (IndiaAI) डेटा आणि AI लॅब्ज उपक्रमांतर्गत प्रति लॅब किती आर्थिक सहाय्य दिले जाते?",
+      "options": [
+       "50.00 लाख रुपये",
+       "68.98 लाख रुपये",
+       "75.50 लाख रुपये",
+       "1.00 कोटी रुपये"
+      ],
+      "explanation": "तीन वर्षांच्या कालावधीसाठी प्रति लॅब 68.98 लाख रुपयांचे आर्थिक सहाय्य प्रदान केले जाते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   }
+  ]
+ },
+ {
+  "id": "16945781fb89",
+  "date": "2026-12-24",
+  "time": "2026-12-24T13:51+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354417",
+  "answers": [
+   0,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "India and Trinidad and Tobago Explore Land Governance Cooperation",
+    "one_liner": "India and Trinidad and Tobago held a virtual meeting to discuss technical cooperation in geospatial technologies, surveying, and land governance modernisation.",
+    "summary": "The Department of Land Resources and the Survey of India held a virtual meeting with the Ministry of Land and Legal Affairs of Trinidad and Tobago on 23 December 2026. Discussions centred on UAV-based surveying, LiDAR, GNSS, RTK positioning, capacity building, and digital land records modernisation. The meeting built upon earlier introductory talks held in July 2026 to support Trinidad and Tobago in strengthening its surveying capabilities using India's technical expertise.",
+    "points": [
+     "Meeting Date: 23 December 2026.",
+     "Indian Delegation Lead: Shri P. Narahari, Joint Secretary Land Resources.",
+     "Key Focus Areas: UAV-based surveying, LiDAR, GNSS, RTK positioning, and digital land records.",
+     "Previous Interaction: Held on 22 July 2026."
+    ],
+    "static_gk": "The Survey of India is the National Survey and Mapping Organisation of the country under the Department of Science and Technology.",
+    "mcqs": [
+     {
+      "question": "Which Indian departments led the virtual meeting with Trinidad and Tobago on land governance?",
+      "options": [
+       "Department of Land Resources and Survey of India",
+       "Ministry of External Affairs and ISRO",
+       "Ministry of Home Affairs and Survey of India",
+       "Department of Science and Technology and NITI Aayog"
+      ],
+      "explanation": "The Department of Land Resources, Ministry of Rural Development, in collaboration with the Survey of India, held the meeting."
+     },
+     {
+      "question": "When was the initial introductory interaction held between India and Trinidad and Tobago on geospatial cooperation?",
+      "options": [
+       "22 July 2026",
+       "23 December 2025",
+       "15 August 2026",
+       "26 January 2026"
+      ],
+      "explanation": "The meeting built upon the introductory interaction held on 22 July 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারত এবং ত্রিনিদাদ ও টোবাগো ভূমি শাসন সহযোগিতা অন্বেষণ করছে",
+    "one_liner": "ভারত এবং ত্রিনিদাদ ও টোবাগো ভূ-স্থানিক প্রযুক্তি, সমীক্ষা এবং ভূমি শাসন আধুনিকীকরণে প্রযুক্তিগত সহযোগিতা নিয়ে আলোচনা করার জন্য একটি ভার্চুয়াল বৈঠক করেছে।",
+    "summary": "ভূমি সম্পদ বিভাগ (Department of Land Resources) এবং সার্ভে অফ ইন্ডিয়া (Survey of India) ২০২৬ সালের ২৩ ডিসেম্বর ত্রিনিদাদ ও টোবাগোর ভূমি ও আইনি বিষয়ক মন্ত্রকের সাথে একটি ভার্চুয়াল বৈঠক করেছে। আলোচনাগুলি ইউএভি-ভিত্তিক (UAV-based) সমীক্ষা, লাইডার (LiDAR), জিএনএসএস (GNSS), আরটিকে (RTK) পজিশনিং, সক্ষমতা বৃদ্ধি এবং ডিজিটাল ভূমি রেকর্ড আধুনিকীকরণের উপর কেন্দ্রীভূত ছিল। ভারতের প্রযুক্তিগত দক্ষতার সাহায্যে ত্রিনিদাদ ও টোবাগোকে তাদের সমীক্ষা ক্ষমতা জোরদার করতে সহায়তা করার জন্য ২০২৬ সালের জুলাই মাসে অনুষ্ঠিত পূর্ববর্তী প্রাথমিক আলোচনার ভিত্তিতে এই বৈঠকটি গড়ে ওঠে।",
+    "points": [
+     "বৈঠকের তারিখ: ২৩ ডিসেম্বর ২০২৬।",
+     "ভারতীয় প্রতিনিধি দলের প্রধান: শ্রী পি. নাহারী, ভূমি সম্পদের যুগ্ম সচিব।",
+     "মূল ফোকাস ক্ষেত্র: ইউএভি-ভিত্তিক (UAV-based) সমীক্ষা, লাইডার (LiDAR), জিএনএসএস (GNSS), আরটিকে (RTK) পজিশনিং এবং ডিজিটাল ভূমি রেকর্ড।",
+     "পূর্ববর্তী মিথস্ক্রিয়া: ২২ জুলাই ২০২৬ এ অনুষ্ঠিত।"
+    ],
+    "static_gk": "সার্ভে অফ ইন্ডিয়া (Survey of India) হল বিজ্ঞান ও প্রযুক্তি বিভাগের অধীনে দেশের জাতীয় সমীক্ষা এবং ম্যাপিং সংস্থা।",
+    "mcqs": [
+     {
+      "question": "কোন ভারতীয় বিভাগগুলি ভূমি শাসনের বিষয়ে ত্রিনিদাদ ও টোবাগোর সাথে ভার্চুয়াল বৈঠকের নেতৃত্ব দিয়েছে?",
+      "options": [
+       "ভূমি সম্পদ বিভাগ এবং সার্ভে অফ ইন্ডিয়া",
+       "বিদেশ মন্ত্রক এবং ইসরো (ISRO)",
+       "স্বরাষ্ট্র মন্ত্রক এবং সার্ভে অফ ইন্ডিয়া",
+       "বিজ্ঞান ও প্রযুক্তি বিভাগ এবং নীতি আয়োগ (NITI Aayog)"
+      ],
+      "explanation": "গ্রামীণ উন্নয়ন মন্ত্রকের ভূমি সম্পদ বিভাগ, সার্ভে অফ ইন্ডিয়ার সহযোগিতায় বৈঠকটি করেছে।"
+     },
+     {
+      "question": "ভারত এবং ত্রিনিদাদ ও টোবাগোর মধ্যে ভূ-স্থানিক সহযোগিতার বিষয়ে প্রাথমিক পরিচিতিমূলক মিথস্ক্রিয়া কবে অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "২২ জুলাই ২০২৬",
+       "২৩ ডিসেম্বর ২০২৫",
+       "১৫ আগস্ট ২০২৬",
+       "২৬ জানুয়ারি ২০২৬"
+      ],
+      "explanation": "বৈঠকটি ২২ জুলাই ২০২৬-এ অনুষ্ঠিত প্রাথমিক মিথস্ক্রিয়ার উপর ভিত্তি করে তৈরি হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत और त्रinidad and Tobago (त्रिinidad और टोबैगो) ने भूमि प्रशासन सहयोग पर चर्चा की",
+    "one_liner": "भारत और त्रinidad and Tobago (त्रinidad और टोबैगो) ने भू-स्थानिक प्रौद्योगिकियों, सर्वेक्षण और भूमि प्रशासन आधुनिकीकरण में तकनीकी सहयोग पर चर्चा करने के लिए एक वर्चुअल बैठक की।",
+    "summary": "भूमि संसाधन विभाग और भारतीय सर्वेक्षण विभाग (Survey of India) ने 23 दिसंबर 2026 को त्रinidad and Tobago (त्रinidad और टोबैगो) के भूमि और कानूनी मामलों के मंत्रालय के साथ एक वर्चुअल बैठक की। चर्चा यूएवी-आधारित सर्वेक्षण, लिडार (LiDAR), जीएनएसएस (GNSS), आरटीके (RTK) पोजिशनिंग, क्षमता निर्माण और डिजिटल भूमि रिकॉर्ड आधुनिकीकरण पर केंद्रित थी। यह बैठक भारत की तकनीकी विशेषज्ञता का उपयोग करके त्रinidad and Tobago (त्रinidad और टोबैगो) को अपनी सर्वेक्षण क्षमताओं को मजबूत करने में सहायता करने के लिए जुलाई 2026 में आयोजित पिछली परिचयात्मक वार्ताओं पर आधारित थी।",
+    "points": [
+     "बैठक की तिथि: 23 दिसंबर 2026।",
+     "भारतीय प्रतिनिधिमंडल के प्रमुख: श्री पी. नाहरी, संयुक्त सचिव भूमि संसाधन।",
+     "मुख्य फोकस क्षेत्र: यूएवी-आधारित सर्वेक्षण, लिडार (LiDAR), जीएनएसएस (GNSS), आरटीके (RTK) पोजिशनिंग और डिजिटल भूमि रिकॉर्ड।",
+     "पिछली बातचीत: 22 जुलाई 2026 को आयोजित की गई।"
+    ],
+    "static_gk": "भारतीय सर्वेक्षण विभाग (Survey of India) विज्ञान और प्रौद्योगिकी विभाग के तहत देश का राष्ट्रीय सर्वेक्षण और मानचित्रण संगठन है।",
+    "mcqs": [
+     {
+      "question": "भूमि प्रशासन पर त्रinidad and Tobago (त्रinidad और टोबैगो) के साथ किस भारतीय विभाग ने वर्चुअल बैठक का नेतृत्व किया?",
+      "options": [
+       "भूमि संसाधन विभाग और भारतीय सर्वेक्षण विभाग (Survey of India)",
+       "विदेश मंत्रालय और इसरो (ISRO)",
+       "गृह मंत्रालय और भारतीय सर्वेक्षण विभाग (Survey of India)",
+       "विज्ञान और प्रौद्योगिकी विभाग और नीति आयोग (NITI Aayog)"
+      ],
+      "explanation": "ग्रामीण विकास मंत्रालय के भूमि संसाधन विभाग ने भारतीय सर्वेक्षण विभाग (Survey of India) के सहयोग से यह बैठक आयोजित की।"
+     },
+     {
+      "question": "भारत और त्रinidad and Tobago (त्रinidad और टोबैगो) के बीच भू-स्थानिक सहयोग पर प्रारंभिक परिचयात्मक बातचीत कब आयोजित की गई थी?",
+      "options": [
+       "22 जुलाई 2026",
+       "23 दिसंबर 2025",
+       "15 अगस्त 2026",
+       "26 जनवरी 2026"
+      ],
+      "explanation": "यह बैठक 22 जुलाई 2026 को आयोजित परिचयात्मक बातचीत पर आधारित थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारत आणि त्रinidad आणि टोबॅगो द्वारे भूमी प्रशासन सहकार्याचा आढावा",
+    "one_liner": "भारत आणि त्रिनिदाद आणि टोबॅगो यांनी जिओस्पेशियल तंत्रज्ञान, सर्वेक्षण आणि भूमी प्रशासन आधुनिकीकरण यावर तांत्रिक सहकार्याची चर्चा करण्यासाठी एक आभासी बैठक घेतली.",
+    "summary": "भूमी संसाधन विभाग आणि भारतीय सर्वेक्षण विभाग (Survey of India) यांनी त्रिनिदाद आणि टोबॅगोच्या भूमी आणि कायदेशीर व्यवहार मंत्रालयासोबत २३ डिसेंबर २०२६ रोजी एक आभासी बैठक घेतली. या चर्चेत यूएव्ही-आधारित सर्वेक्षण, लिडार (LiDAR), जीएनएसएस (GNSS), आरटीके (RTK) पोझिशनिंग, क्षमता निर्माण आणि डिजिटल जमीन रेकॉर्डचे आधुनिकीकरण या मुद्द्यांवर भर देण्यात आला. त्रिनिदाद आणि टोबॅगोला भारताच्या तांत्रिक कौशल्याचा वापर करून आपली सर्वेक्षण क्षमता मजबूत करण्यास मदत करण्यासाठी जुलै २०२६ मध्ये झालेल्या आधीच्या प्राथमिक चर्चेच्या आधारावर ही बैठक आयोजित करण्यात आली होती.",
+    "points": [
+     "बैठकीची तारीख: २३ डिसेंबर २०२६.",
+     "भारतीय शिष्टमंडळाचे नेतृत्व: श्री. पी. नरहरी, सहसचिव, भूमी संसाधन.",
+     "प्रमुख फोकस क्षेत्रे: यूएव्ही-आधारित सर्वेक्षण, लिडार (LiDAR), जीएनएसएस (GNSS), आरटीके (RTK) पोझिशनिंग आणि डिजिटल जमीन रेकॉर्ड.",
+     "पूर्वीची चर्चा: २२ जुलै २०२६ रोजी पार पडली."
+    ],
+    "static_gk": "भारतीय सर्वेक्षण विभाग (Survey of India) ही विज्ञान आणि तंत्रज्ञान विभागांतर्गत देशाची राष्ट्रीय सर्वेक्षण आणि मॅपिंग संस्था आहे.",
+    "mcqs": [
+     {
+      "question": "भूमी प्रशासनावर त्रिनिदाद आणि टोबॅगो सोबतच्या आभासी बैठकीचे नेतृत्व कोणत्या भारतीय विभागांनी केले?",
+      "options": [
+       "भूमी संसाधन विभाग आणि भारतीय सर्वेक्षण विभाग (Department of Land Resources and Survey of India)",
+       "परराष्ट्र मंत्रालय आणि ISRO",
+       "गृह मंत्रालय आणि भारतीय सर्वेक्षण विभाग",
+       "विज्ञान आणि तंत्रज्ञान विभाग आणि नीती आयोग (NITI Aayog)"
+      ],
+      "explanation": "ग्रामीण विकास मंत्रालयांतर्गत भूमी संसाधन विभागाने, भारतीय सर्वेक्षण विभागाच्या सहकार्याने ही बैठक घेतली."
+     },
+     {
+      "question": "भारत आणि त्रिनिदाद आणि टोबॅगो यांच्यात जिओस्पेशियल सहकार्याबाबत पहिली प्राथमिक चर्चा कधी झाली?",
+      "options": [
+       "२२ जुलै २०२६",
+       "२३ डिसेंबर २०२५",
+       "१५ ऑगस्ट २०२६",
+       "२६ जानेवारी २०२६"
+      ],
+      "explanation": "ही बैठक २२ जुलै २०२६ रोजी झालेल्या प्राथमिक चर्चेवर आधारित होती."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Rural Development",
+    "short": "MoRD",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Survey of India",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Trinidad and Tobago",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Trinidad and Tobago: Port of Spain",
+    "bn": "ত্রিনিদাদ ও টোবাগো-এর রাজধানী: পোর্ট অব স্পেন",
+    "hi": "त्रिनिदाद और टोबैगो की राजधानी: पोर्ट ऑफ स्पेन",
+    "mr": "त्रिनिदाद व टोबॅगो ची राजधानी: पोर्ट ऑफ स्पेन"
+   },
+   {
+    "en": "Currency of Trinidad and Tobago: Trinidad and Tobago dollar",
+    "mr": "त्रिनिदाद व टोबॅगो चे चलन: त्रिनिदाद व टोबॅगो डॉलर"
+   }
+  ]
+ },
+ {
+  "id": "a6f06d60472c",
+  "date": "2026-12-24",
+  "time": "2026-12-24T13:51+05:30",
+  "region": "kerala",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "WBCS",
+   "SSC"
+  ],
+  "source_name": "PIB Thiruvananthapuram",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354432",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "CMFRI Achieves First Captive Breeding of Red Linckia Starfish",
+    "one_liner": "ICAR-CMFRI researchers at Vizhinjam achieved successful captive breeding of the Red Linckia starfish for the first time with high larval survival rates.",
+    "summary": "ICAR-Central Marine Fisheries Research Institute (ICAR-CMFRI) achieved a significant milestone by successfully breeding the Red Linckia starfish (Linckia laevigata) in captivity for the first time at its Vizhinjam Regional Centre. Recreating favourable natural conditions yielded successful spawning, larval development, and over 85 per cent survival rate after 30 days of rearing. This breakthrough offers prospects for sustainable marine ornamental aquaculture, aquarium businesses, and livelihood generation.",
+    "points": [
+     "Institution: ICAR-Central Marine Fisheries Research Institute (ICAR-CMFRI).",
+     "Location: Vizhinjam Regional Centre, Kerala.",
+     "Key Milestone: First-time captive breeding of Red Linckia starfish with over 85% survival rate after 30 days.",
+     "Leadership: Dr Krishna Sukumaran and Dr B. Santhosh."
+    ],
+    "static_gk": "ICAR-Central Marine Fisheries Research Institute (CMFRI) has its headquarters in Kochi, Kerala.",
+    "mcqs": [
+     {
+      "question": "Which species was successfully bred in captivity for the first time by CMFRI researchers?",
+      "options": [
+       "Blue Ringed Octopus",
+       "Red Linckia Starfish",
+       "Crown-of-thorns Starfish",
+       "Nudibranch Sea Slug"
+      ],
+      "explanation": "ICAR-CMFRI achieved captive breeding of the Red Linckia starfish (Linckia laevigata)."
+     },
+     {
+      "question": "Where is the Vizhinjam Regional Centre of CMFRI located?",
+      "options": [
+       "Kochi",
+       "Visakhapatnam",
+       "Mandapam",
+       "Chennai"
+      ],
+      "explanation": "The research was carried out at the Vizhinjam Regional Centre of CMFRI, which is based in Kochi."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সিএমএফআরআই (CMFRI) লাল লিনকিয়া স্টারফিশের প্রথম বন্দীদশায় প্রজনন অর্জন করেছে",
+    "one_liner": "সিএমএফআরআই (ICAR-CMFRI) গবেষকরা ভিজিনজামে উচ্চ লার্ভা বেঁচে থাকার হার সহ প্রথমবারের মতো লাল লিনকিয়া স্টারফিশের সফল বন্দীদশায় প্রজনন অর্জন করেছেন।",
+    "summary": "আইসিএআর-সেন্ট্রাল মেরিন ফিশারিজ রিসার্চ ইনস্টিটিউট (ICAR-Central Marine Fisheries Research Institute) তার ভিজিনজাম আঞ্চলিক কেন্দ্রে প্রথমবারের মতো বন্দীদশায় লাল লিনকিয়া স্টারফিশ (Linckia laevigata) সফলভাবে প্রজনন করে একটি উল্লেখযোগ্য মাইলফলক অর্জন করেছে। অনুকূল প্রাকৃতিক অবস্থা পুনর্সৃষ্টি করার ফলে সফল স্পাউনিং, লার্ভার বিকাশ এবং ৩০ দিন লালন-পালনের পর ৮৫ শতাংশের বেশি বেঁচে থাকার হার পাওয়া গেছে। এই অগ্রগতি টেকসই সামুদ্রিক শোভাময় জলজ চাষ, অ্যাকোরিয়াম ব্যবসা এবং জীবিকা অর্জনের সম্ভাবনা প্রদান করে।",
+    "points": [
+     "প্রতিষ্ঠান: আইসিএআর-সেন্ট্রাল মেরিন ফিশারিজ রিসার্চ ইনস্টিটিউট (ICAR-CMFRI)।",
+     "অবস্থান: ভিজিনজাম আঞ্চলিক কেন্দ্র, কেরালা।",
+     "মূল মাইলফলক: ৩০ দিন পর ৮৫%-এর বেশি বেঁচে থাকার হার সহ লাল লিনকিয়া স্টারফিশের প্রথমবার বন্দীদশায় প্রজনন।",
+     "নেতৃত্ব: ড. কৃষ্ণা সুকুমারন এবং ড. বি. সন্তোষ।"
+    ],
+    "static_gk": "আইসিএআর-সেন্ট্রাল মেরিন ফিশারিজ রিসার্চ ইনস্টিটিউট (CMFRI)-এর সদর দপ্তর কেরালার কোচিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "সিএমএফআরআই (CMFRI) গবেষকদের দ্বারা প্রথমবারের মতো কোন প্রজাতি সফলভাবে বন্দীদশায় প্রজনন করা হয়েছিল?",
+      "options": [
+       "ব্লু রিংড অক্টোপাস",
+       "লাল লিনকিয়া স্টারফিশ",
+       "ক্রাউন-অফ-থর্নস স্টারফিশ",
+       "নিউডিব্রাঙ্ক সি স্লাগ"
+      ],
+      "explanation": "আইসিএআর-সিএমএফআরআই (ICAR-CMFRI) লাল লিনকিয়া স্টারফিশের (Linckia laevigata) বন্দীদশায় প্রজনন অর্জন করেছে।"
+     },
+     {
+      "question": "সিএমএফআরআই (CMFRI)-এর ভিজিনজাম আঞ্চলিক কেন্দ্র কোথায় অবস্থিত?",
+      "options": [
+       "কোচি",
+       "বিশাখাপত্তনম",
+       "মন্ডপম",
+       "চেন্নাই"
+      ],
+      "explanation": "গবেষণাটি সিএমএফআরআই (CMFRI)-এর ভিজিনজাম আঞ্চলিক কেন্দ্রে পরিচালিত হয়েছিল, যা কোচিতে অবস্থিত।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "CMFRI (सीएमएफआरआई) ने रेड लिंक्सिया स्टारफिश का पहला कैप्टिव ब्रीडिंग हासिल किया",
+    "one_liner": "ICAR-CMFRI (आईसीएआर-सीएमएफआरआई) के Vizhinjam (विझिंजम) के शोधकर्ताओं ने उच्च लार्वाजीय उत्तरजीविता दरों के साथ पहली बार रेड लिंक्सिया स्टारफिश की सफल कैप्टिव ब्रीडिंग हासिल की।",
+    "summary": "ICAR-केंद्रीय समुद्री मत्स्य अनुसंधान संस्थान (ICAR-Central Marine Fisheries Research Institute) ने अपने Vizhinjam (विझिंजम) क्षेत्रीय केंद्र में पहली बार कैद में रेड लिंक्सिया स्टारफिश (लिंक्सिया लेविगाटा) का सफलतापूर्वक प्रजनन करके एक महत्वपूर्ण मील का पत्थर हासिल किया। अनुकूल प्राकृतिक परिस्थितियों को फिर से बनाने से सफल स्पॉनिंग, लार्वा विकास और 30 दिनों के पालन-पोषण के बाद 85 प्रतिशत से अधिक उत्तरजीविता दर प्राप्त हुई। यह सफलता टिकाऊ समुद्री सजावटी जलीय कृषि, एक्वेरियम व्यवसायों और आजीविका सृजन की संभावनाएं प्रदान करती है।",
+    "points": [
+     "संस्थान: ICAR-केंद्रीय समुद्री मत्स्य अनुसंधान संस्थान (ICAR-CMFRI)।",
+     "स्थान: Vizhinjam (विझिंजम) क्षेत्रीय केंद्र, केरल।",
+     "प्रमुख मील का पत्थर: 30 दिनों के बाद 85% से अधिक उत्तरजीविता दर के साथ रेड लिंक्सिया स्टारफिश की पहली बार कैप्टिव ब्रीडिंग।",
+     "नेतृत्व: डॉ. कृष्णा सुकुमारन और डॉ. बी. संतोश।"
+    ],
+    "static_gk": "ICAR-केंद्रीय समुद्री मत्स्य अनुसंधान संस्थान (CMFRI) का मुख्यालय कोची, केरल में है।",
+    "mcqs": [
+     {
+      "question": "CMFRI (सीएमएफआरआई) के शोधकर्ताओं द्वारा पहली बार कैद में किस प्रजाति का सफलतापूर्वक प्रजनन कराया गया?",
+      "options": [
+       "ब्लू रिंग्ड ऑक्टोपस",
+       "रेड लिंक्सिया स्टारफिश",
+       "क्राउन-ऑफ-थorns स्टारफिश",
+       "नूडीब्रैंच सी स्लग"
+      ],
+      "explanation": "ICAR-CMFRI ने रेड लिंक्सिया स्टारफिश (लिंक्सिया लेविगाटा) की कैप्टिव ब्रीडिंग हासिल की।"
+     },
+     {
+      "question": "CMFRI (सीएमएफआरआई) का Vizhinjam (विझिंजम) क्षेत्रीय केंद्र कहाँ स्थित है?",
+      "options": [
+       "कोची",
+       "विशाखापत्तनम",
+       "मंडपम",
+       "चेन्नई"
+      ],
+      "explanation": "यह अनुसंधान CMFRI के Vizhinjam (विझिंजम) क्षेत्रीय केंद्र में किया गया था, जो कोची में आधारित है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "सीएमएफआरआयने (CMFRI) लाल लिंक्किया स्टारफिशचे पहिले बंदीस्त प्रजनन साध्य केले",
+    "one_liner": "विझिंजम येथील ICAR-CMFRI च्या संशोधकांनी उच्च अळी जगण्याचे दर राखून प्रथमच लाल लिंक्किया स्टारफिशचे यशस्वी बंदीस्त प्रजनन साध्य केले.",
+    "summary": "ICAR-केंद्रीय सागरी मत्स्य संशोधन संस्था (ICAR-Central Marine Fisheries Research Institute - CMFRI) ने विझिंजम प्रादेशिक केंद्रावर प्रथमच बंदीस्त वातावरणात लाल लिंक्किया स्टारफिश (Linckia laevigata) यशस्वीरित्या प्रजनन करून एक महत्त्वपूर्ण मैलाचा दगड गाठला आहे. अनुकूल नैसर्गिक परिस्थिती निर्माण केल्यामुळे यशस्वी स्पॉनिंग, अळीचा विकास आणि ३० दिवसांच्या संगोपनानंतर ८५ टक्क्यांहून अधिक जगण्याचा दर साध्य झाला. या यशामुळे शाश्वत सागरी शोभिवंत जलकृषी (aquaculture), मत्स्यालय व्यवसाय आणि उपजीविकेच्या निर्मितीसाठी नवीन मार्ग उपलब्ध झाले आहेत.",
+    "points": [
+     "संस्था: ICAR-केंद्रीय सागरी मत्स्य संशोधन संस्था (ICAR-CMFRI).",
+     "स्थान: विझिंजम प्रादेशिक केंद्र, केरळ.",
+     "प्रमुख यश: ३० दिवसांनंतर ८५% पेक्षा जास्त जगण्याच्या दरासह लाल लिंक्किया स्टारफिशचे प्रथमच बंदीस्त प्रजनन.",
+     "नेतृत्व: डॉ. कृष्णा सुकुमारन आणि डॉ. बी. संतोष."
+    ],
+    "static_gk": "ICAR-केंद्रीय सागरी मत्स्य संशोधन संस्था (CMFRI) यांचे मुख्यालय केरळमधील कोची येथे आहे.",
+    "mcqs": [
+     {
+      "question": "सीएमएफआरआय (CMFRI) संशोधकांनी प्रथमच बंदीस्त वातावरणात कोणत्या प्रजातीचे यशस्वी प्रजनन केले?",
+      "options": [
+       "ब्लू रिंग्ड ऑक्टोपस",
+       "लाल लिंक्किया स्टारफिश (Red Linckia Starfish)",
+       "क्राउन-ऑफ-थॉर्न्स स्टारफिश",
+       "न्युडिब्रँछ सी स्लग"
+      ],
+      "explanation": "ICAR-CMFRI ने लाल लिंक्किया स्टारफिशचे (Linckia laevigata) बंदीस्त प्रजनन साध्य केले."
+     },
+     {
+      "question": "CMFRI चे विझिंजम प्रादेशिक केंद्र कुठे स्थित आहे?",
+      "options": [
+       "कोची",
+       "विशाखापट्टणम",
+       "मंडपम",
+       "चेन्नई"
+      ],
+      "explanation": "हे संशोधन CMFRI च्या विझिंजम प्रादेशिक केंद्रात केले गेले, जे कोची येथे आधारित आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "ICAR-Central Marine Fisheries Research Institute",
+    "short": "ICAR-CMFRI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "3b4f3b9b2940",
+  "date": "2026-12-24",
+  "time": "2026-12-24T13:51+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354500",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Maroon Beret Ceremonial Parade Marks Passing Out of Garuds",
+    "one_liner": "The Maroon Beret Ceremonial Parade marked the successful training completion of Indian Air Force Special Forces operators at GRTC.",
+    "summary": "The Maroon Beret Ceremonial Parade was held at the Garud Regimental Training Centre (GRTC) to mark the successful training completion of the Indian Air Force's Special Forces operators, the Garuds. Air Marshal George Thomas, Air Officer Commanding-in-Chief, Western Air Command, reviewed the parade as the Chief Guest. Trainees were awarded the Maroon Beret, Garud Proficiency Badge, and Special Forces Tabs after demonstrating combat skills.",
+    "points": [
+     "Event: Maroon Beret Ceremonial Parade.",
+     "Venue: Garud Regimental Training Centre (GRTC).",
+     "Reviewing Officer: Air Marshal George Thomas.",
+     "Force: Indian Air Force Special Forces (Garuds)."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the name of the elite Special Forces of the Indian Air Force?",
+      "options": [
+       "MARCOS",
+       "Para SF",
+       "Garuds",
+       "NSG"
+      ],
+      "explanation": "The Special Forces of the Indian Air Force are known as the Garuds."
+     },
+     {
+      "question": "Who reviewed the Maroon Beret Ceremonial Parade as the Chief Guest?",
+      "options": [
+       "Air Marshal George Thomas",
+       "Chief of the Air Staff",
+       "Defence Minister",
+       "Prime Minister of India"
+      ],
+      "explanation": "Air Marshal George Thomas, Air Officer Commanding-in-Chief, Western Air Command, reviewed the parade as the Chief Guest."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মুন বেরেট সেরিমোনিয়াল প্যারেড গরুদ (Garuds)-দের পাসিং আউট চিহ্নিত করে",
+    "one_liner": "মুন বেরেট সেরিমোনিয়াল প্যারেড জিআরটিসি (GRTC)-তে ভারতীয় বিমান বাহিনীর স্পেশাল ফোর্সেস অপারেটরদের সফল প্রশিক্ষণ সমাপ্তি চিহ্নিত করেছে।",
+    "summary": "ভারতীয় বিমান বাহিনীর স্পেশাল ফোর্সেস অপারেটর, গরুদ (Garuds)-দের সফল প্রশিক্ষণ সমাপ্তি চিহ্নিত করতে গরুদ রেজিমেন্টাল ট্রেনিং সেন্টার (GRTC)-এ মুন বেরেট সেরিমোনিয়াল প্যারেড অনুষ্ঠিত হয়েছিল। এয়ার মার্শাল জর্জ থমাস, এয়ার অফিসার কমান্ডিং-ইন-চিফ, ওয়েস্টার্ন এয়ার কমান্ড, প্রধান অতিথি হিসেবে প্যারেড পর্যালোচনা করেন। যুদ্ধ দক্ষতা প্রদর্শনের পর প্রশিক্ষণার্থীদের মুন বেরেট, গরুদ প্রফিশিয়েন্সি ব্যাজ এবং স্পেশাল ফোর্সেস ট্যাব প্রদান করা হয়।",
+    "points": [
+     "ইভেন্ট: মুন বেরেট সেরিমোনিয়াল প্যারেড।",
+     "ভেন্যু: গরুদ রেজিমেন্টাল ট্রেনিং সেন্টার (GRTC)।",
+     "রিভিউইং অফিসার: এয়ার মার্শাল জর্জ থমাস।",
+     "বাহিনী: ভারতীয় বিমান বাহিনী স্পেশাল ফোর্সেস (গরুদ)।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ভারতীয় বিমান বাহিনীর অভিজাত স্পেশাল ফোর্সের নাম কী?",
+      "options": [
+       "মার্কোস (MARCOS)",
+       "প্যারা এসএফ (Para SF)",
+       "গরুদ (Garuds)",
+       "এনএসজি (NSG)"
+      ],
+      "explanation": "ভারতীয় বিমান বাহিনীর স্পেশাল ফোর্স গরুদ নামে পরিচিত।"
+     },
+     {
+      "question": "কে প্রধান অতিথি হিসেবে মুন বেরেট সেরিমোনিয়াল প্যারেড পর্যালোচনা করেছেন?",
+      "options": [
+       "এয়ার মার্শাল জর্জ থমাস",
+       "বায়ুসেনা প্রধান",
+       "প্রতিরক্ষা মন্ত্রী",
+       "ভারতের প্রধানমন্ত্রী"
+      ],
+      "explanation": "এয়ার মার্শাল জর্জ থমাস, এয়ার অফিসার কমান্ডিং-ইন-চিফ, ওয়েস্টার্ন এয়ার কমান্ড, প্রধান অতিথি হিসেবে প্যারেড পর্যালোচনা করেছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मारून बेरेट्स सेरेमोनियल परेड ने गरुड़ के पासिंग आउट को चिह्नित किया",
+    "one_liner": "मारून बेरेट्स सेरेमोनियल परेड ने GRTC (जीआरटीसी) में भारतीय वायु सेना के विशेष बल ऑपरेटरों के सफल प्रशिक्षण पूरा होने को चिह्नित किया।",
+    "summary": "भारतीय वायु सेना के विशेष बल ऑपरेटरों, गरुड़ के सफल प्रशिक्षण पूरा होने को चिह्नित करने के लिए गरुड़ रेजिमेंटल ट्रेनिंग सेंटर (GRTC) में मारून बेरेट्स सेरेमोनियल परेड आयोजित की गई थी। पश्चिमी वायु कमान के एयर ऑफिसर कमांडिंग-इन-चीफ, एयर मार्शल जॉर्ज थॉमस ने मुख्य अतिथि के रूप में परेड का निरीक्षण किया। मुकाबला कौशल का प्रदर्शन करने के बाद प्रशिक्षुओं को मारून बेरेट, गरुड़ प्रोफिशिएंसी बैज और स्पेशल फोर्सेस टैब से सम्मानित किया गया।",
+    "points": [
+     "कार्यक्रम: मारून बेरेट्स सेरेमोनियल परेड।",
+     "स्थान: गरुड़ रेजिमेंटल ट्रेनिंग सेंटर (GRTC)।",
+     "समीक्षा अधिकारी: एयर मार्शल जॉर्ज थॉमस।",
+     "बल: भारतीय वायु सेना के विशेष बल (गरुड़)।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "भारतीय वायु सेना के विशिष्ट विशेष बल का नाम क्या है?",
+      "options": [
+       "मार्कोस (MARCOS)",
+       "पैरा एसएफ (Para SF)",
+       "गरुड़",
+       "एनएसजी (NSG)"
+      ],
+      "explanation": "भारतीय वायु सेना के विशेष बल को गरुड़ के रूप में जाना जाता है।"
+     },
+     {
+      "question": "मुख्य अतिथि के रूप में मारून बेरेट्स सेरेमोनियल परेड की समीक्षा किसने की?",
+      "options": [
+       "एयर मार्शल जॉर्ज थॉमस",
+       "वायु सेना प्रमुख",
+       "रक्षा मंत्री",
+       "भारत के प्रधानमंत्री"
+      ],
+      "explanation": "पश्चिमी वायु कमान के एयर ऑफिसर कमांडिंग-इन-चीफ, एयर मार्शल जॉर्ज थॉमस ने मुख्य अतिथि के रूप में परेड की समीक्षा की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "मून बेरेट सेरेमोनियल परेडने गरुडांचे पासिंग आउट साजरे केले",
+    "one_liner": "मरून बेरेट सेरेमोनियल परेडने जीआरटीसी (GRTC) येथे भारतीय वायुसेनेच्या विशेष दल ऑपरेटरचे यशस्वी प्रशिक्षण पूर्ण झाल्याचे चिन्हांकित केले.",
+    "summary": "भारतीय वायुसेनेच्या विशेष दल ऑपरेटर, गरुड यांचे यशस्वी प्रशिक्षण पूर्ण झाल्याचे चिन्हांकित करण्यासाठी गरुड रेजिमेंटल ट्रेनिंग सेंटर (GRTC) येथे मरून बेरेट सेरेमोनियल परेड आयोजित करण्यात आली होती. वेस्टर्न एअर कमांडचे एअर ऑफिसर कमांडिंग-इन-चीफ, एअर मार्शल जॉर्ज थॉमस यांनी मुख्य पाहुणे म्हणून परेडचे निरीक्षण केले. प्रशिक्षणार्थींना त्यांची लढाऊ कौशल्ये दाखवल्यानंतर मरून बेरेट, गरुड प्रोफिशियन्सी बॅज आणि स्पेशल फोर्स टॅब्स प्रदान करण्यात आले.",
+    "points": [
+     "कार्यक्रम: मरून बेरेट सेरेमोनियल परेड.",
+     "स्थळ: गरुड रेजिमेंटल ट्रेनिंग सेंटर (GRTC).",
+     "निरीक्षक अधिकारी: एअर मार्शल जॉर्ज थॉमस.",
+     "दल: भारतीय वायुसेना विशेष दल (गरुड)."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "भारतीय वायुसेनेच्या एलिट स्पेशल फोर्सेसचे नाव काय आहे?",
+      "options": [
+       "मार्कोस (MARCOS)",
+       "पॅरा एसएफ (Para SF)",
+       "गरुड (Garuds)",
+       "एनएसजी (NSG)"
+      ],
+      "explanation": "भारतीय वायुसेनेच्या विशेष दलाला गरुड म्हणून ओळखले जाते."
+     },
+     {
+      "question": "मुख्य पाहुणे म्हणून मरून बेरेट सेरेमोनियल परेडचे निरीक्षण कोणी केले?",
+      "options": [
+       "एअर मार्शल जॉर्ज थॉमस",
+       "एअर स्टाफचे प्रमुख",
+       "संरक्षण मंत्री",
+       "भारताचे पंतप्रधान"
+      ],
+      "explanation": "वेस्टर्न एअर कमांडचे एअर ऑफिसर कमांडिंग-इन-चीफ, एअर मार्शल जॉर्ज थॉमस यांनी मुख्य पाहुणे म्हणून परेडचे निरीक्षण केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Air Force",
+    "short": "IAF",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Air Force: New Delhi",
+    "bn": "ভারতীয় বিমানবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय वायुसेना का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय वायुसेना चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Air Force was established in 1932",
+    "bn": "ভারতীয় বিমানবাহিনী প্রতিষ্ঠিত হয় 1932 সালে",
+    "hi": "भारतीय वायुसेना की स्थापना: 1932",
+    "mr": "भारतीय वायुसेना ची स्थापना: 1932"
+   }
+  ]
+ },
+ {
+  "id": "4d688f1e51fc",
+  "date": "2026-12-24",
+  "time": "2026-12-24T13:51+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354495",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Year-End Review 2026 of Department of Higher Education",
+    "one_liner": "Ministry of Education's 2026 year-end review highlighted growth in higher education enrolment, digital learning adoption, and faculty training initiatives.",
+    "summary": "The Department of Higher Education released its year-end review for 2026, noting that total higher education enrolment rose to 4.50 crore, supported by increases in female, SC, ST, and OBC student participation. Key achievements include SWAYAM crossing 6 crore cumulative course enrolments, the launch of the 'Exam Prep Karo' portal, expansion of MMTTP faculty training, and strong performance in global rankings and research indices.",
+    "points": [
+     "Higher Education Enrolment: Reached 4.50 crore.",
+     "SWAYAM Enrolments: Crossed 6 crore cumulative course enrolments.",
+     "Global Innovation Index 2026: India retained its 38th position.",
+     "New Portal: 'Exam Prep Karo' developed for free entrance and recruitment exam preparation."
+    ],
+    "static_gk": "The Union Minister of Education is Dharmendra Pradhan.",
+    "mcqs": [
+     {
+      "question": "What is India's rank in the Global Innovation Index 2026 as per the year-end review?",
+      "options": [
+       "35th",
+       "38th",
+       "42nd",
+       "50th"
+      ],
+      "explanation": "India retained its 38th position in the Global Innovation Index 2026."
+     },
+     {
+      "question": "What is the name of the portal developed by the Ministry of Education in December 2026 for free exam preparation?",
+      "options": [
+       "Exam Prep Karo",
+       "Study India Portal",
+       "EduSupport 2026",
+       "Viksit Shiksha"
+      ],
+      "explanation": "The Ministry of Education developed the 'Exam Prep Karo' portal to provide free preparation resources for entrance and recruitment examinations."
+     }
+    ]
+   },
+   "bn": {
+    "title": "উচ্চ শিক্ষা বিভাগের ২০২৬ সালের বছর শেষের পর্যালোচনা",
+    "one_liner": "শিক্ষা মন্ত্রকের ২০২৬ সালের বছর শেষের পর্যালোচনা উচ্চ শিক্ষায় নথিভুক্তি বৃদ্ধি, ডিজিটাল লার্নিং গ্রহণ এবং অনুষদ প্রশিক্ষণ উদ্যোগগুলিকে তুলে ধরেছে।",
+    "summary": "উচ্চ শিক্ষা বিভাগ ২০২৬ সালের জন্য তার বছর শেষের পর্যালোচনা প্রকাশ করেছে, যাতে উল্লেখ করা হয়েছে যে মহিলা, এসসি, এসটি এবং ওবিসি শিক্ষার্থীদের অংশগ্রহণে বৃদ্ধির দ্বারা সমর্থিত মোট উচ্চ শিক্ষা নথিভুক্তি ৪.৫০ কোটিতে পৌঁছেছে। মূল কৃতিত্বগুলির মধ্যে রয়েছে স্বয়ং (SWAYAM) ৬ কোটিরও বেশি ক্রমবর্ধমান কোর্স নথিভুক্তি অতিক্রম করেছে, 'এক্সাম প্রিপ করো' পোর্টালের প্রবর্তন, এমএমটিটিপি (MMTTP) অনুষদ প্রশিক্ষণের সম্প্রসারণ এবং বিশ্বব্যাপী র‍্যাঙ্কিং ও গবেষণা সূচকে শক্তিশালী পারফরম্যান্স।",
+    "points": [
+     "উচ্চ শিক্ষা নথিভুক্তি: ৪.৫০ কোটিতে পৌঁছেছে।",
+     "স্বয়ম (SWAYAM) নথিভুক্তি: ৬ কোটিরও বেশি ক্রমবর্ধমান কোর্স নথিভুক্তি অতিক্রম করেছে।",
+     "গ্লোবাল ইনোভেশন ইনডেক্স ২০২৬: ভারত তার ৩৮ তম অবস্থান ধরে রেখেছে।",
+     "নতুন পোর্টাল: বিনামূল্যে প্রবেশিকা এবং নিয়োগ পরীক্ষার প্রস্তুতির জন্য 'এক্সাম প্রিপ করো' তৈরি করা হয়েছে।"
+    ],
+    "static_gk": "কেন্দ্রীয় শিক্ষামন্ত্রী হলেন ধর্মেন্দ্র প্রধান।",
+    "mcqs": [
+     {
+      "question": "বছর শেষের পর্যালোচনা অনুসারে গ্লোবাল ইনোভেশন ইনডেক্স ২০২৬-এ ভারতের র‍্যাঙ্ক কত?",
+      "options": [
+       "৩৫ তম",
+       "৩৮ তম",
+       "৪২ তম",
+       "৫০ তম"
+      ],
+      "explanation": "ভারত গ্লোবাল ইনোভেশন ইনডেক্স ২০২৬-এ তার ৩৮ তম অবস্থান ধরে রেখেছে।"
+     },
+     {
+      "question": "বিনামূল্যে পরীক্ষার প্রস্তুতির জন্য শিক্ষা মন্ত্রক কর্তৃক ২০২৬ সালের ডিসেম্বরে তৈরি পোর্টালের নাম কী?",
+      "options": [
+       "এক্সাম প্রিপ করো",
+       "স্টাডি ইন্ডিয়া পোর্টাল",
+       "এডু সাপোর্ট ২০২৬",
+       "বিকশিত শিক্ষা"
+      ],
+      "explanation": "শিক্ষা মন্ত্রক প্রবেশিকা এবং নিয়োগ পরীক্ষার জন্য বিনামূল্যে প্রস্তুতির সংস্থান সরবরাহ করতে 'এক্সাম প্রিপ করো' পোর্টাল তৈরি করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "उच्च शिक्षा विभाग की वर्ष-अंत समीक्षा 2026",
+    "one_liner": "शिक्षा मंत्रालय की 2026 की वर्ष-अंत समीक्षा में उच्च शिक्षा नामांकन, डिजिटल शिक्षण अपनाए जाने और संकाय प्रशिक्षण पहलों में वृद्धि पर प्रकाश डाला गया।",
+    "summary": "उच्च शिक्षा विभाग ने 2026 के लिए अपनी वर्ष-अंत समीक्षा जारी की, जिसमें उल्लेख किया गया कि महिला, एससी, एसटी और ओबीसी छात्र भागीदारी में वृद्धि के समर्थन से कुल उच्च शिक्षा नामांकन बढ़कर 4.50 करोड़ हो गया। प्रमुख उपलब्धियों में SWAYAM (स्वयं) का 6 करोड़ से अधिक संचयी पाठ्यक्रम नामांकन को पार करना, 'Exam Prep Karo' पोर्टल का लॉन्च, MMTTP संकाय प्रशिक्षण का विस्तार और वैश्विक रैंकिंग और अनुसंधान सूचकांकों में मजबूत प्रदर्शन शामिल हैं।",
+    "points": [
+     "उच्च शिक्षा नामांकन: 4.50 करोड़ तक पहुँचा।",
+     "SWAYAM (स्वयं) नामांकन: 6 करोड़ संचयी पाठ्यक्रम नामांकन को पार कर गया।",
+     "वैश्विक नवाचार सूचकांक 2026: भारत ने अपना 38 वां स्थान बरकरार रखा।",
+     "नया पोर्टल: मुफ्त प्रवेश और भर्ती परीक्षा की तैयारी के लिए विकसित 'Exam Prep Karo' पोर्टल।"
+    ],
+    "static_gk": "केंद्रीय शिक्षा मंत्री धर्मेंद्र प्रधान हैं।",
+    "mcqs": [
+     {
+      "question": "वर्ष-अंत समीक्षा के अनुसार वैश्विक नवाचार सूचकांक 2026 में भारत की रैंक क्या है?",
+      "options": [
+       "35 वीं",
+       "38 वीं",
+       "42 वीं",
+       "50 वीं"
+      ],
+      "explanation": "भारत ने वैश्विक नवाचार सूचकांक 2026 में अपना 38 वां स्थान बरकरार रखा।"
+     },
+     {
+      "question": "मुफ्त परीक्षा की तैयारी के लिए दिसंबर 2026 में शिक्षा मंत्रालय द्वारा विकसित पोर्टल का नाम क्या है?",
+      "options": [
+       "Exam Prep Karo",
+       "स्टडी इंडिया पोर्टल",
+       "EduSupport 2026",
+       "विकसित शिक्षा"
+      ],
+      "explanation": "शिक्षा मंत्रालय ने प्रवेश और भर्ती परीक्षाओं के लिए मुफ्त तैयारी संसाधन प्रदान करने के लिए 'Exam Prep Karo' पोर्टल विकसित किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "उच्च शिक्षण विभागाचा २०२६ चा वर्षअखेर आढावा",
+    "one_liner": "शिक्षण मंत्रालयाच्या २०२६ च्या वर्षअखेर आढाव्यात उच्च शिक्षण पटसंख्येतील वाढ, डिजिटल शिक्षण स्वीकारणे आणि प्राध्यापक प्रशिक्षण उपक्रमांवर प्रकाश टाकला.",
+    "summary": "उच्च शिक्षण विभागाने २०२६ साठी आपला वर्षअखेर आढावा जाहीर केला, ज्यामध्ये महिला, एससी, एसटी आणि ओबीसी विद्यार्थ्यांच्या सहभागातील वाढीमुळे एकूण उच्च शिक्षण पटसंख्या ४.५० कोटींवर पोहोचली आहे. प्रमुख उपलब्धींमध्ये स्वयम् (SWAYAM) चे ६ कोटींहून अधिक एकत्रित कोर्स नोंदणी ओलांडणे, 'एग्जाम प्रॅप करो' (Exam Prep Karo) पोर्टलचे अनावरण, MMTTP प्राध्यापक प्रशिक्षणाचा विस्तार आणि जागतिक क्रमवारी व संशोधन निर्देशांकांमध्ये मजबूत कामगिरी यांचा समावेश आहे.",
+    "points": [
+     "उच्च शिक्षण पटसंख्या: ४.५० कोटींवर पोहोचली.",
+     "स्वयम् (SWAYAM) नोंदणी: ६ कोटींहून अधिक एकत्रित कोर्स नोंदणी ओलांडली.",
+     "ग्लोबल इनोव्हेशन इंडेक्स २०२६: भारताने आपले ३८ वे स्थान कायम ठेवले.",
+     "नवीन पोर्टल: मोफत प्रवेश आणि भर्ती परीक्षा तयारीसाठी 'Exam Prep Karo' विकसित केले."
+    ],
+    "static_gk": "केंद्रीय शिक्षण मंत्री धर्मेंद्र प्रधान हे आहेत.",
+    "mcqs": [
+     {
+      "question": "वर्षअखेर आढाव्यानुसार ग्लोबल इनोव्हेशन इंडेक्स २०२६ मध्ये भारताचा क्रमांक कोणता आहे?",
+      "options": [
+       "३५ वा",
+       "३८ वा",
+       "४२ वा",
+       "५० वा"
+      ],
+      "explanation": "भारताने ग्लोबल इनोव्हेशन इंडेक्स २०२६ मध्ये आपले ३८ वे स्थान कायम ठेवले."
+     },
+     {
+      "question": "मोफत परीक्षा तयारीसाठी डिसेंबर २०२६ मध्ये शिक्षण मंत्रालयाने विकसित केलेल्या पोर्टलचे नाव काय आहे?",
+      "options": [
+       "Exam Prep Karo",
+       "Study India Portal",
+       "EduSupport 2026",
+       "Viksit Shiksha"
+      ],
+      "explanation": "प्रवेश आणि भर्ती परीक्षांसाठी मोफत तयारी संसाधने प्रदान करण्यासाठी शिक्षण मंत्रालयाने 'Exam Prep Karo' पोर्टल विकसित केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Education",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "94fd7fc5afb0",
+  "date": "2026-12-24",
+  "time": "2026-12-24T13:51+05:30",
+  "region": "kerala",
+  "category": "reports_indices",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Thiruvananthapuram",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2354476",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "CSIR-NIIST Ranks Second Among Indian R&D Labs in IRTS Assessment",
+    "one_liner": "CSIR-NIIST Thiruvananthapuram secured the second-highest overall score among India's R&D laboratories in the NITI Aayog–FAST India Institutional Research Translation Score assessment.",
+    "summary": "CSIR-National Institute for Interdisciplinary Science and Technology (CSIR-NIIST) in Thiruvananthapuram achieved the second-highest overall score among participating R&D laboratories in India in the Institutional Research Translation Score (IRTS) assessment by NITI Aayog and FAST India. Based on FY 2024-25 and FY 2025-26 data, the institute excelled in translation pathways, industrial consultancy assignments, consultancy funding, and technology-transfer income, demonstrating strong research commercialisation and industry engagement.",
+    "points": [
+     "CSIR-NIIST secured the second-highest overall score among participating R&D laboratories in India.",
+     "The assessment was jointly conducted by NITI Aayog and FAST India for FY 2024-25 and FY 2025-26.",
+     "CSIR-NIIST scored 74.7 out of 100 as a Top Performer in Translation Pathways.",
+     "The institute recorded the highest licensing and technology-transfer income of ₹462.9 lakh per 100 scientists."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What position did CSIR-NIIST achieve in the NITI Aayog–FAST India IRTS assessment?",
+      "options": [
+       "First",
+       "Second",
+       "Third",
+       "Fourth"
+      ],
+      "explanation": "CSIR-NIIST secured the second-highest overall score among participating R&D laboratories in India in the IRTS assessment."
+     },
+     {
+      "question": "Which organizations jointly undertook the Institutional Research Translation Score assessment?",
+      "options": [
+       "CSIR and NITI Aayog",
+       "NITI Aayog and FAST India",
+       "DST and FAST India",
+       "CSIR and FAST India"
+      ],
+      "explanation": "The Institutional Research Translation Score assessment was jointly undertaken by NITI Aayog and the Foundation for Advancing Science and Technology (FAST India)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইআরটিএস মূল্যায়নে ভারতীয় গবেষণা ও উন্নয়ন ল্যাবগুলির মধ্যে দ্বিতীয় স্থান অর্জন করল সিএসআইআর-এনআইআইএসটি (CSIR-NIIST)",
+    "one_liner": "নীতি আয়োগ (NITI Aayog)-ফাস্ট ইন্ডিয়া (FAST India) প্রাতিষ্ঠানিক গবেষণা রূপান্তর স্কোর মূল্যায়নে ভারতের গবেষণা ও উন্নয়ন ল্যাবগুলির মধ্যে ত্রিবান্দ্রমের সিএসআইআর-এনআইআইএসটি দ্বিতীয় সর্বোচ্চ সামগ্রিক স্কোর অর্জন করেছে।",
+    "summary": "নীতি আয়োগ এবং ফাস্ট ইন্ডিয়া (FAST India)-র করা প্রাতিষ্ঠানিক গবেষণা রূপান্তর স্কোর (IRTS) মূল্যায়নে অংশগ্রহণকারী ভারতীয় গবেষণা ও উন্নয়ন ল্যাবগুলির মধ্যে ত্রিবান্দ্রমের সিএসআইআর-ন্যাশনাল ইনস্টিটিউট ফর ইন্টারডিসিপ্লিনারি সায়েন্স অ্যান্ড টেকনোলজি (CSIR-NIIST) দ্বিতীয় সর্বোচ্চ সামগ্রিক স্কোর অর্জন করেছে। ২০২৪-২৫ এবং ২০২৫-২৬ অর্থবর্ষের তথ্যের ওপর ভিত্তি করে, এই প্রতিষ্ঠানটি গবেষণা রূপান্তর, শিল্প পরামর্শদাতা অ্যাসাইনমেন্ট, কনসালটেন্সি ফান্ডিং এবং প্রযুক্তি-হস্তান্তর আয়ে উৎকর্ষ প্রদর্শন করেছে, যা শক্তিশালী গবেষণা বাণিজ্যিকীকরণ এবং শিল্প সংযোগ প্রদর্শন করে।",
+    "points": [
+     "সিএসআইআর-এনআইআইএসটি (CSIR-NIIST) অংশগ্রহণকারী ভারতীয় গবেষণা ও উন্নয়ন ল্যাবগুলির মধ্যে দ্বিতীয় সর্বোচ্চ সামগ্রিক স্কোর অর্জন করেছে।",
+     "মূল্যায়নটি ২০২৪-২৫ এবং ২০২৫-২৬ অর্থবর্ষের জন্য নীতি আয়োগ এবং ফাস্ট ইন্ডিয়া (FAST India) যৌথভাবে পরিচালনা করেছিল।",
+     "রূপান্তর পথের ক্ষেত্রে শীর্ষ পারফর্মার হিসেবে সিএসআইআর-এনআইআইএসটি (CSIR-NIIST) ১০০-র মধ্যে ৭৪.৭ স্কোর করেছে।",
+     "প্রতিষ্ঠানটি প্রতি ১০০ জন বিজ্ঞানীর জন্য ৪৬২.৯ লক্ষ টাকা সর্বোচ্চ লাইসেন্সিং এবং প্রযুক্তি-হস্তান্তর আয় রেকর্ড করেছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "নীতি আয়োগ-ফাস্ট ইন্ডিয়া আইআরটিএস (IRTS) মূল্যায়নে সিএসআইআর-এনআইআইএসটি (CSIR-NIIST) কোন স্থান অর্জন করেছে?",
+      "options": [
+       "প্রথম",
+       "দ্বিতীয়",
+       "তৃতীয়",
+       "চতুর্থ"
+      ],
+      "explanation": "সিএসআইআর-এনআইআইএসটি (CSIR-NIIST) আইআরটিএস (IRTS) মূল্যায়নে অংশগ্রহণকারী ভারতের গবেষণা ও উন্নয়ন ল্যাবগুলির মধ্যে দ্বিতীয় সর্বোচ্চ সামগ্রিক স্কোর অর্জন করেছে।"
+     },
+     {
+      "question": "কোন সংস্থাগুলি যৌথভাবে প্রাতিষ্ঠানিক গবেষণা রূপান্তর স্কোর মূল্যায়ন পরিচালনা করেছে?",
+      "options": [
+       "সিএসআইআর এবং নীতি আয়োগ",
+       "নীতি আয়োগ এবং ফাস্ট ইন্ডিয়া",
+       "ডিএসটি এবং ফাস্ট ইন্ডিয়া",
+       "সিএসআইআর এবং ফাস্ট ইন্ডিয়া"
+      ],
+      "explanation": "প্রাতিষ্ঠানিক গবেষণা রূপান্তর স্কোর মূল্যায়ন নীতি আয়োগ এবং ফাউন্ডেশন ফর অ্যাডভান্সিং সায়েন্স অ্যান্ড টেকনোলজি (FAST India) যৌথভাবে পরিচালনা করেছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आईआरटीएस (IRTS) मूल्यांकन में सीएसआईआर-एनआईआईएसटी (CSIR-NIIST) भारतीय आरएंडडी (R&D) प्रयोगशालाओं में दूसरे स्थान पर रहा",
+    "one_liner": "सीएसआईआर-एनआईआईएसटी (CSIR-NIIST) तिरुवनंतपुरम ने नीति आयोग (NITI Aayog)–फास्ट इंडिया (FAST India) संस्थागत अनुसंधान अनुवाद स्कोर मूल्यांकन में भारत की आरएंडडी (R&D) प्रयोगशालाओं में दूसरा सबसे अधिक समग्र स्कोर प्राप्त किया।",
+    "summary": "तिरुवनंतपुरम स्थित सीएसआईआर-नेशनल इंस्टीट्यूट फॉर इंटरडिसिप्लिनरी साइंस एंड टेक्नोलॉजी (CSIR-NIIST) ने नीति आयोग (NITI Aayog) और फास्ट इंडिया (FAST India) द्वारा किए गए संस्थागत अनुसंधान अनुवाद स्कोर (IRTS) मूल्यांकन में भाग लेने वाली भारत की आरएंडडी (R&D) प्रयोगशालाओं में दूसरा सबसे अधिक समग्र स्कोर प्राप्त किया। वित्त वर्ष 2024-25 और वित्त वर्ष 2025-26 के आंकड़ों के आधार पर, इस संस्थान ने अनुवाद मार्गों, औद्योगिक परामर्श असाइनमेंट, परामर्श वित्त पोषण और प्रौद्योगिकी-हस्तांतरण आय में उत्कृष्ट प्रदर्शन किया, जो मजबूत अनुसंधान व्यावसायीकरण और उद्योग जुड़ाव को प्रदर्शित करता है।",
+    "points": [
+     "सीएसआईआर-एनआईआईएसटी (CSIR-NIIST) ने भाग लेने वाली भारत की आरएंडडी (R&D) प्रयोगशालाओं में दूसरा सबसे अधिक समग्र स्कोर प्राप्त किया।",
+     "यह मूल्यांकन नीति आयोग (NITI Aayog) और फास्ट इंडिया (FAST India) द्वारा वित्त वर्ष 2024-25 और वित्त वर्ष 2025-26 के लिए संयुक्त रूप से आयोजित किया गया था।",
+     "सीएसआईआर-एनआईआईएसटी (CSIR-NIIST) ने अनुवाद मार्गों में शीर्ष प्रदर्शन करने वाले के रूप में 100 में से 74.7 अंक प्राप्त किए।",
+     "संस्थान ने प्रति 100 वैज्ञानिकों पर ₹462.9 लाख की उच्चतम लाइसेंसिंग और प्रौद्योगिकी-हस्तांतरण आय दर्ज की।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नीति आयोग (NITI Aayog)–फास्ट इंडिया (FAST India) आईआरटीएस (IRTS) मूल्यांकन में सीएसआईआर-एनआईआईएसटी (CSIR-NIIST) ने कौन सा स्थान प्राप्त किया?",
+      "options": [
+       "पहला",
+       "दूसरा",
+       "तीसरा",
+       "चौथा"
+      ],
+      "explanation": "सीएसआईआर-एनआईआईएसटी (CSIR-NIIST) ने आईआरटीएस (IRTS) मूल्यांकन में भारत की भाग लेने वाली आरएंडडी (R&D) प्रयोगशालाओं में दूसरा सबसे अधिक समग्र स्कोर प्राप्त किया।"
+     },
+     {
+      "question": "किस संगठन ने संयुक्त रूप से संस्थागत अनुसंधान अनुवाद स्कोर मूल्यांकन किया?",
+      "options": [
+       "सीएसआईआर (CSIR) और नीति आयोग (NITI Aayog)",
+       "नीति आयोग (NITI Aayog) और फास्ट इंडिया (FAST India)",
+       "डीएसटी (DST) और फास्ट इंडिया (FAST India)",
+       "सीएसआईआर (CSIR) और फास्ट इंडिया (FAST India)"
+      ],
+      "explanation": "संस्थागत अनुसंधान अनुवाद स्कोर मूल्यांकन नीति आयोग (NITI Aayog) और फाउंडेशन फॉर एडवांसिंग साइंस एंड टेक्नोलॉजी (FAST India) द्वारा संयुक्त रूप से किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आयआरटीएस (IRTS) मूल्यांकनात सीएसआयआर-एनआयआयएसटी (CSIR-NIIST) भारतीय संशोधन आणि विकास (R&D) प्रयोगशाळांमध्ये दुसऱ्या क्रमांकावर",
+    "one_liner": "नीती आयोग (NITI Aayog) आणि फाऊंडेशन फॉर ॲडव्हान्सिंग सायन्स अँड टेक्नॉलॉजी (FAST India) संस्थागत संशोधन भाषांतर गुण (IRTS) मूल्यांकनात सीएसआयआर-एनआयआयएसटी (CSIR-NIIST) तिरुवनंतपुरमने भारतातील संशोधन आणि विकास (R&D) प्रयोगशाळांमध्ये दुसरा सर्वोच्च एकूण गुण मिळवला.",
+    "summary": "तिरुवनंतपुरममधील सीएसआयआर-नॅशनल इन्स्टिट्यूट फॉर इंटरडिसिप्लिनरी सायन्स अँड टेक्नॉलॉजी (CSIR-NIIST) ने नीती आयोग (NITI Aayog) आणि एफΑΣटी इंडिया (FAST India) द्वारे इन्स्टिट्यूशनल रिसर्च ट्रान्सलेशन स्कोअर (IRTS) मूल्यांकनात भारतातील सहभागी संशोधन आणि विकास (R&D) प्रयोगशाळांमध्ये दुसरा सर्वोच्च एकूण गुण प्राप्त केला आहे. आर्थिक वर्ष २०२४-२५ आणि आर्थिक वर्ष २०२५-२६ च्या डेटावर आधारित, या संस्थेने भाषांतर मार्ग, औद्योगिक सल्लागार असाइनमेंट, सल्लागार निधी आणि तंत्रज्ञान-हस्तांतरण उत्पन्न यामध्ये उत्कृष्ट कामगिरी केली, जी मजबूत संशोधन व्यावसायिकरण आणि उद्योग सहभाग दर्शवते.",
+    "points": [
+     "सीएसआयआर-एनआयआयएसटी (CSIR-NIIST) ने भारतातील सहभागी संशोधन आणि विकास (R&D) प्रयोगशाळांमध्ये दुसरा सर्वोच्च एकूण गुण मिळवला.",
+     "हे मूल्यांकन आर्थिक वर्ष २०२४-२५ आणि आर्थिक वर्ष २०२५-२६ साठी नीती आयोग (NITI Aayog) आणि एफΑΣटी इंडिया (FAST India) द्वारे संयुक्तपणे आयोजित केले गेले होते.",
+     "सीएसआयआर-एनआयआयएसटी (CSIR-NIIST) ने भाषांतर मार्गांमध्ये शीर्ष कामगिरी करणारी संस्था म्हणून १०० पैकी ७४.७ गुण मिळवले.",
+     "संस्थेने दर १०० वैज्ञानिकांमागे ४६२.९ लाख रुपयांचे सर्वाधिक परवाना आणि तंत्रज्ञान-हस्तांतरण उत्पन्न नोंदवले."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नीती आयोग (NITI Aayog)–एफΑΣटी इंडिया (FAST India) आयआरटीएस (IRTS) मूल्यांकनात सीएसआयआर-एनआयआयएसटी (CSIR-NIIST) ने कोणते स्थान प्राप्त केले?",
+      "options": [
+       "पहिले",
+       "दुसरे",
+       "तिसरे",
+       "चौथे"
+      ],
+      "explanation": "आयआरटीएस (IRTS) मूल्यांकनात सीएसआयआर-एनआयआयएसटी (CSIR-NIIST) ने भारतातील सहभागी संशोधन आणि विकास (R&D) प्रयोगशाळांमध्ये दुसरा सर्वोच्च एकूण गुण मिळवला."
+     },
+     {
+      "question": "कोणत्या संस्थांनी संयुक्तपणे इन्स्टिट्यूशनल रिसर्च ट्रान्सलेशन स्कोअर (IRTS) मूल्यांकनाचे काम हाती घेतले?",
+      "options": [
+       "सीएसआयआर (CSIR) आणि नीती आयोग (NITI Aayog)",
+       "नीती आयोग (NITI Aayog) आणि एफΑΣटी इंडिया (FAST India)",
+       "डीएसटी (DST) आणि एफΑΣटी इंडिया (FAST India)",
+       "सीएसआयआर (CSIR) आणि एफΑΣटी इंडिया (FAST India)"
+      ],
+      "explanation": "इन्स्टिट्यूशनल रिसर्च ट्रान्सलेशन स्कोअर (IRTS) मूल्यांकन नीती आयोग (NITI Aayog) आणि फाऊंडेशन फॉर ॲडव्हान्सिंग सायन्स अँड टेक्नॉलॉजी (FAST India) द्वारे संयुक्तपणे हाती घेण्यात आले होते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "CSIR-National Institute for Interdisciplinary Science and Technology",
+    "short": "CSIR-NIIST",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Institution for Transforming India",
+    "short": "NITI Aayog",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Foundation for Advancing Science and Technology",
+    "short": "FAST India",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Niti Aayog: New Delhi",
+    "bn": "নীতি আয়োগ-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "नीति आयोग का मुख्यालय: नई दिल्ली",
+    "mr": "नीती आयोग चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Niti Aayog was established in 2015",
+    "bn": "নীতি আয়োগ প্রতিষ্ঠিত হয় 2015 সালে",
+    "hi": "नीति आयोग की स्थापना: 2015",
+    "mr": "नीती आयोग ची स्थापना: 2015"
+   }
+  ]
+ },
+ {
   "id": "82c30c0651b1",
   "date": "2026-12-24",
   "time": "2026-12-24T09:54+05:30",

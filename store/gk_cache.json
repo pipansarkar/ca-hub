@@ -5535,5 +5535,41 @@
 "place:True:mahisagar": {
 "at": "2026-12-23",
 "facts": []
+},
+"country:False:trinidad and tobago": {
+"at": "2026-12-24",
+"facts": [
+{
+"en": "Capital of Trinidad and Tobago: Port of Spain",
+"bn": "ত্রিনিদাদ ও টোবাগো-এর রাজধানী: পোর্ট অব স্পেন",
+"hi": "त्रिनिदाद और टोबैगो की राजधानी: पोर्ट ऑफ स्पेन",
+"mr": "त्रिनिदाद व टोबॅगो ची राजधानी: पोर्ट ऑफ स्पेन"
+},
+{
+"en": "Currency of Trinidad and Tobago: Trinidad and Tobago dollar",
+"mr": "त्रिनिदाद व टोबॅगो चे चलन: त्रिनिदाद व टोबॅगो डॉलर"
+}
+]
+},
+"organisation:True:icar-central marine fisheries research institute": {
+"at": "2026-12-24",
+"facts": []
+},
+"organisation:True:national institution for transforming india": {
+"at": "2026-12-24",
+"facts": [
+{
+"en": "Headquarters of Niti Aayog: New Delhi",
+"bn": "নীতি আয়োগ-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "नीति आयोग का मुख्यालय: नई दिल्ली",
+"mr": "नीती आयोग चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Niti Aayog was established in 2015",
+"bn": "নীতি আয়োগ প্রতিষ্ঠিত হয় 2015 সালে",
+"hi": "नीति आयोग की स्थापना: 2015",
+"mr": "नीती आयोग ची स्थापना: 2015"
+}
+]
 }
 }
