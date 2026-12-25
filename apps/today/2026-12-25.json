@@ -2,6 +2,82 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "343fe8414017",
+   "date": "2026-12-25",
+   "time": "2026-12-26T00:33+05:30",
+   "category": "polity",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355405",
+   "text": {
+    "title": "MDoNER Convenes Brainstorming Session with North Eastern Chief Secretaries",
+    "one_liner": "MDoNER convened a brainstorming session with Chief Secretaries of eight North Eastern States in New Delhi to strengthen State-NEC partnerships.",
+    "summary": "The Ministry of Development of North Eastern Region organized a brainstorming session in New Delhi with Chief Secretaries and senior officials of all eight North Eastern States. Chaired by MDoNER Secretary Katikithala Srinivas, the meeting focused on strengthening the State-North Eastern Council partnership for regional growth under Viksit Bharat @ 2047. Discussions covered data repositories, revamped PM-DevINE schemes, and fast-tracking state-specific flagship initiatives with a combined outlay exceeding Rs. 1700 crore.",
+    "key_points": [
+     "Session convened by MDoNER in New Delhi with Chief Secretaries of eight North Eastern States.",
+     "Chaired by Shri Katikithala Srinivas, Secretary, MDoNER.",
+     "Discussed fast-tracking eight State-specific flagship initiatives with an outlay of over Rs. 1700 crore.",
+     "Explored setting up a unified NER Data Repository supported by AI-based analytics."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Who chaired the brainstorming session convened by MDoNER with North Eastern Chief Secretaries?",
+     "options": [
+      "Shri Amit Shah",
+      "Shri Jyotiraditya M. Scindia",
+      "Shri Katikithala Srinivas",
+      "Shri Manish Kumar Gupta"
+     ],
+     "answer": 2,
+     "explanation": "The session was chaired by Shri Katikithala Srinivas, Secretary, MDoNER."
+    },
+    {
+     "question": "What is the combined outlay discussed for the eight State-specific flagship initiatives during the session?",
+     "options": [
+      "More than Rs. 1000 crore",
+      "More than Rs. 1700 crore",
+      "More than Rs. 2000 crore",
+      "More than Rs. 500 crore"
+     ],
+     "answer": 1,
+     "explanation": "Fast-tracking implementation of eight State-specific flagship initiatives carrying a combined outlay of more than Rs. 1700 crore was discussed."
+    }
+   ],
+   "mcq": {
+    "question": "Who chaired the brainstorming session convened by MDoNER with North Eastern Chief Secretaries?",
+    "options": [
+     "Shri Amit Shah",
+     "Shri Jyotiraditya M. Scindia",
+     "Shri Katikithala Srinivas",
+     "Shri Manish Kumar Gupta"
+    ],
+    "answer": 2,
+    "explanation": "The session was chaired by Shri Katikithala Srinivas, Secretary, MDoNER."
+   },
+   "gk": [
+    "Ministry of Development of North Eastern Region was established in 2001"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "MDoNER Convenes Brainstorming Session with North Eastern Chief Secretaries",
+    "one_liner": "MDoNER convened a brainstorming session with Chief Secretaries of eight North Eastern States in New Delhi to strengthen State-NEC partnerships.",
+    "summary": "The Ministry of Development of North Eastern Region organized a brainstorming session in New Delhi with Chief Secretaries and senior officials of all eight North Eastern States. Chaired by MDoNER Secretary Katikithala Srinivas, the meeting focused on strengthening the State-North Eastern Council partnership for regional growth under Viksit Bharat @ 2047. Discussions covered data repositories, revamped PM-DevINE schemes, and fast-tracking state-specific flagship initiatives with a combined outlay exceeding Rs. 1700 crore.",
+    "key_points": [
+     "Session convened by MDoNER in New Delhi with Chief Secretaries of eight North Eastern States.",
+     "Chaired by Shri Katikithala Srinivas, Secretary, MDoNER.",
+     "Discussed fast-tracking eight State-specific flagship initiatives with an outlay of over Rs. 1700 crore.",
+     "Explored setting up a unified NER Data Repository supported by AI-based analytics."
+    ]
+   }
+  },
+  {
    "id": "78995018057d",
    "date": "2026-12-25",
    "time": "2026-12-25T21:20+05:30",

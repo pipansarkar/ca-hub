@@ -2,8 +2,246 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "id": "0e4fb7b68cfb",
+     "date": "2026-12-26",
+     "time": "2026-12-26T00:33+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Bank"
+     ],
+     "source_name": "MEA",
+     "source_url": "https://www.mea.gov.in/press-releases?dtl/42065/12th_round_of_IndiaHungary_Foreign_Office_Consultations",
+     "text": {
+      "title": "12th round of India-Hungary Foreign Office Consultations Held in Budapest",
+      "one_liner": "India and Hungary held the 12th round of Foreign Office Consultations in Budapest, reviewing bilateral relations and regional issues.",
+      "summary": "The 12th round of Foreign Office Consultations between India and Hungary took place in Budapest. The Indian delegation was led by Shri Sibi George, Secretary (West), Ministry of External Affairs, while the Hungarian side was led by State Secretary Klára Breuer. Both nations reviewed political, trade, defence, and scientific cooperation, and initiated discussions on an India-Hungary Action Plan for 2027-2028, besides exploring new avenues in biotechnology, artificial intelligence, and green technologies.",
+      "key_points": [
+       "Held on 14 December 2026 in Budapest, Hungary.",
+       "Indian delegation led by Shri Sibi George, Secretary (West), MEA.",
+       "Hungarian delegation led by Ms. Klára Breuer, State Secretary for Bilateral Affairs.",
+       "Discussions initiated on an India-Hungary Action Plan for 2027-2028."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the 12th round of India-Hungary Foreign Office Consultations held?",
+       "options": [
+        "New Delhi",
+        "Budapest",
+        "Vienna",
+        "Mumbai"
+       ],
+       "answer": 1,
+       "explanation": "The 12th round of FOCs between India and Hungary was held in Budapest on 14 December 2026."
+      },
+      {
+       "question": "Who led the Indian delegation during the 12th India-Hungary Foreign Office Consultations?",
+       "options": [
+        "Dr. Suhel Ajaz Khan",
+        "Shri Sibi George",
+        "Shri Jyotiraditya M. Scindia",
+        "Ms. Klára Breuer"
+       ],
+       "answer": 1,
+       "explanation": "The Indian delegation was led by Shri Sibi George, Secretary (West), Ministry of External Affairs."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the 12th round of India-Hungary Foreign Office Consultations held?",
+      "options": [
+       "New Delhi",
+       "Budapest",
+       "Vienna",
+       "Mumbai"
+      ],
+      "answer": 1,
+      "explanation": "The 12th round of FOCs between India and Hungary was held in Budapest on 14 December 2026."
+     },
+     "gk": [
+      "Ministry of External Affairs was established in 1946",
+      "Capital of Hungary: Budapest",
+      "Currency of Hungary: forint"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "12th round of India-Hungary Foreign Office Consultations Held in Budapest",
+      "one_liner": "India and Hungary held the 12th round of Foreign Office Consultations in Budapest, reviewing bilateral relations and regional issues.",
+      "summary": "The 12th round of Foreign Office Consultations between India and Hungary took place in Budapest. The Indian delegation was led by Shri Sibi George, Secretary (West), Ministry of External Affairs, while the Hungarian side was led by State Secretary Klára Breuer. Both nations reviewed political, trade, defence, and scientific cooperation, and initiated discussions on an India-Hungary Action Plan for 2027-2028, besides exploring new avenues in biotechnology, artificial intelligence, and green technologies.",
+      "key_points": [
+       "Held on 14 December 2026 in Budapest, Hungary.",
+       "Indian delegation led by Shri Sibi George, Secretary (West), MEA.",
+       "Hungarian delegation led by Ms. Klára Breuer, State Secretary for Bilateral Affairs.",
+       "Discussions initiated on an India-Hungary Action Plan for 2027-2028."
+      ]
+     }
+    },
+    {
+     "id": "33d2de7e4b84",
+     "date": "2026-12-26",
+     "time": "2026-12-26T00:33+05:30",
+     "category": "defence",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC"
+     ],
+     "source_name": "MEA",
+     "source_url": "https://www.mea.gov.in/press-releases?dtl/42064/IndiaVietnam_CounterTerrorism_Dialogue",
+     "text": {
+      "title": "India-Vietnam Counter-Terrorism Dialogue Held in New Delhi",
+      "one_liner": "India and Vietnam held their Counter-Terrorism Dialogue in New Delhi, condemning terrorism and discussing regional security challenges.",
+      "summary": "The India-Vietnam Counter Terrorism Dialogue took place in New Delhi. The Indian delegation was led by Dr. Suhel Ajaz Khan, Additional Secretary (Counter Terrorism), Ministry of External Affairs, and the Vietnamese delegation was headed by Lieutenant Colonel Le Ngoc Giap. Both nations condemned terrorism in all forms, reviewed cross-border threats, discussed cyber-security and terror financing, and planned a visit to the National Security Guard headquarters for capacity-building measures.",
+      "key_points": [
+       "Held on 15 December 2026 in New Delhi.",
+       "Indian side led by Dr. Suhel Ajaz Khan, Additional Secretary (Counter Terrorism), MEA.",
+       "Vietnamese side led by Lieutenant Colonel Le Ngoc Giap, Deputy Director General, Department of Homeland Security.",
+       "Vietnamese delegation scheduled to visit the National Security Guard (NSG) headquarters."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the India-Vietnam Counter-Terrorism Dialogue held?",
+       "options": [
+        "Hanoi",
+        "New Delhi",
+        "Ho Chi Minh City",
+        "Mumbai"
+       ],
+       "answer": 1,
+       "explanation": "The India-Vietnam Counter Terrorism Dialogue was held in New Delhi on 15 December 2026."
+      },
+      {
+       "question": "Who led the Indian side at the India-Vietnam Counter-Terrorism Dialogue?",
+       "options": [
+        "Shri Sibi George",
+        "Dr. Suhel Ajaz Khan",
+        "Lieutenant Colonel Le Ngoc Giap",
+        "Shri Katikithala Srinivas"
+       ],
+       "answer": 1,
+       "explanation": "The Indian side was led by Dr. Suhel Ajaz Khan, Additional Secretary (Counter Terrorism), Ministry of External Affairs."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the India-Vietnam Counter-Terrorism Dialogue held?",
+      "options": [
+       "Hanoi",
+       "New Delhi",
+       "Ho Chi Minh City",
+       "Mumbai"
+      ],
+      "answer": 1,
+      "explanation": "The India-Vietnam Counter Terrorism Dialogue was held in New Delhi on 15 December 2026."
+     },
+     "gk": [
+      "Ministry of External Affairs was established in 1946",
+      "Headquarters of National Security Guard: New Delhi",
+      "National Security Guard was established in 1986",
+      "Capital of Vietnam: Hanoi",
+      "Currency of Vietnam: Vietnamese đồng"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "India-Vietnam Counter-Terrorism Dialogue Held in New Delhi",
+      "one_liner": "India and Vietnam held their Counter-Terrorism Dialogue in New Delhi, condemning terrorism and discussing regional security challenges.",
+      "summary": "The India-Vietnam Counter Terrorism Dialogue took place in New Delhi. The Indian delegation was led by Dr. Suhel Ajaz Khan, Additional Secretary (Counter Terrorism), Ministry of External Affairs, and the Vietnamese delegation was headed by Lieutenant Colonel Le Ngoc Giap. Both nations condemned terrorism in all forms, reviewed cross-border threats, discussed cyber-security and terror financing, and planned a visit to the National Security Guard headquarters for capacity-building measures.",
+      "key_points": [
+       "Held on 15 December 2026 in New Delhi.",
+       "Indian side led by Dr. Suhel Ajaz Khan, Additional Secretary (Counter Terrorism), MEA.",
+       "Vietnamese side led by Lieutenant Colonel Le Ngoc Giap, Deputy Director General, Department of Homeland Security.",
+       "Vietnamese delegation scheduled to visit the National Security Guard (NSG) headquarters."
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "items": [
+    {
+     "id": "343fe8414017",
+     "date": "2026-12-25",
+     "time": "2026-12-26T00:33+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355405",
+     "text": {
+      "title": "MDoNER Convenes Brainstorming Session with North Eastern Chief Secretaries",
+      "one_liner": "MDoNER convened a brainstorming session with Chief Secretaries of eight North Eastern States in New Delhi to strengthen State-NEC partnerships.",
+      "summary": "The Ministry of Development of North Eastern Region organized a brainstorming session in New Delhi with Chief Secretaries and senior officials of all eight North Eastern States. Chaired by MDoNER Secretary Katikithala Srinivas, the meeting focused on strengthening the State-North Eastern Council partnership for regional growth under Viksit Bharat @ 2047. Discussions covered data repositories, revamped PM-DevINE schemes, and fast-tracking state-specific flagship initiatives with a combined outlay exceeding Rs. 1700 crore.",
+      "key_points": [
+       "Session convened by MDoNER in New Delhi with Chief Secretaries of eight North Eastern States.",
+       "Chaired by Shri Katikithala Srinivas, Secretary, MDoNER.",
+       "Discussed fast-tracking eight State-specific flagship initiatives with an outlay of over Rs. 1700 crore.",
+       "Explored setting up a unified NER Data Repository supported by AI-based analytics."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Who chaired the brainstorming session convened by MDoNER with North Eastern Chief Secretaries?",
+       "options": [
+        "Shri Amit Shah",
+        "Shri Jyotiraditya M. Scindia",
+        "Shri Katikithala Srinivas",
+        "Shri Manish Kumar Gupta"
+       ],
+       "answer": 2,
+       "explanation": "The session was chaired by Shri Katikithala Srinivas, Secretary, MDoNER."
+      },
+      {
+       "question": "What is the combined outlay discussed for the eight State-specific flagship initiatives during the session?",
+       "options": [
+        "More than Rs. 1000 crore",
+        "More than Rs. 1700 crore",
+        "More than Rs. 2000 crore",
+        "More than Rs. 500 crore"
+       ],
+       "answer": 1,
+       "explanation": "Fast-tracking implementation of eight State-specific flagship initiatives carrying a combined outlay of more than Rs. 1700 crore was discussed."
+      }
+     ],
+     "mcq": {
+      "question": "Who chaired the brainstorming session convened by MDoNER with North Eastern Chief Secretaries?",
+      "options": [
+       "Shri Amit Shah",
+       "Shri Jyotiraditya M. Scindia",
+       "Shri Katikithala Srinivas",
+       "Shri Manish Kumar Gupta"
+      ],
+      "answer": 2,
+      "explanation": "The session was chaired by Shri Katikithala Srinivas, Secretary, MDoNER."
+     },
+     "gk": [
+      "Ministry of Development of North Eastern Region was established in 2001"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "MDoNER Convenes Brainstorming Session with North Eastern Chief Secretaries",
+      "one_liner": "MDoNER convened a brainstorming session with Chief Secretaries of eight North Eastern States in New Delhi to strengthen State-NEC partnerships.",
+      "summary": "The Ministry of Development of North Eastern Region organized a brainstorming session in New Delhi with Chief Secretaries and senior officials of all eight North Eastern States. Chaired by MDoNER Secretary Katikithala Srinivas, the meeting focused on strengthening the State-North Eastern Council partnership for regional growth under Viksit Bharat @ 2047. Discussions covered data repositories, revamped PM-DevINE schemes, and fast-tracking state-specific flagship initiatives with a combined outlay exceeding Rs. 1700 crore.",
+      "key_points": [
+       "Session convened by MDoNER in New Delhi with Chief Secretaries of eight North Eastern States.",
+       "Chaired by Shri Katikithala Srinivas, Secretary, MDoNER.",
+       "Discussed fast-tracking eight State-specific flagship initiatives with an outlay of over Rs. 1700 crore.",
+       "Explored setting up a unified NER Data Repository supported by AI-based analytics."
+      ]
+     }
+    },
     {
      "id": "78995018057d",
      "date": "2026-12-25",
@@ -23824,168 +24062,6 @@
        "Formally inaugurated by Kerala Tourism Minister P. C. Vishnunath at ICAR-CTCRI, Thiruvananthapuram.",
        "Farm tourism clusters established in Mankulam, Vattavada, and Kanthalloor.",
        "Introduced value-added product 'Marayoor Candy' and exchanged MoUs with ICAR-CTCRI, KAU, and Saintgits College."
-      ]
-     }
-    },
-    {
-     "id": "0e4fb7b68cfb",
-     "date": "2026-12-15",
-     "time": "2026-12-15T22:06+05:30",
-     "category": "international",
-     "region": "national",
-     "state": "",
-     "tags": [
-      "UPSC",
-      "SSC",
-      "State PSC",
-      "Bank"
-     ],
-     "source_name": "MEA",
-     "source_url": "https://www.mea.gov.in/press-releases?dtl/42065/12th_round_of_IndiaHungary_Foreign_Office_Consultations",
-     "text": {
-      "title": "12th India-Hungary Foreign Office Consultations Held in Budapest",
-      "one_liner": "India and Hungary held their 12th Foreign Office Consultations in Budapest, initiating discussions on an Action Plan for 2027–2028.",
-      "summary": "The 12th round of India-Hungary Foreign Office Consultations took place in Budapest on 14 December 2026. Secretary (West) Sibi George led the Indian delegation while State Secretary Klára Breuer led Hungary's team. Both sides reviewed bilateral ties in trade, defence, water management, space, and science while initiating discussions on an Action Plan for 2027–2028. Talks also covered the India-EU FTA, Visegrád Group cooperation, and the India-Middle East-Europe Economic Corridor.",
-      "key_points": [
-       "12th FOC held in Budapest on 14 December 2026.",
-       "Indian delegation led by Secretary (West) Sibi George; Hungarian side by State Secretary Klára Breuer.",
-       "Initiated discussions on an India-Hungary Action Plan for 2027-2028.",
-       "Covered key sectors including trade, defence, space, science, AI, and Visegrád Group (V4) cooperation."
-      ]
-     },
-     "mcqs": [
-      {
-       "question": "Where was the 12th round of India-Hungary Foreign Office Consultations held in December 2026?",
-       "options": [
-        "New Delhi",
-        "Budapest",
-        "Vienna",
-        "Warsaw"
-       ],
-       "answer": 1,
-       "explanation": "The 12th round of India-Hungary Foreign Office Consultations was held in Budapest on 14 December 2026."
-      },
-      {
-       "question": "Who led the Indian delegation at the 12th India-Hungary Foreign Office Consultations?",
-       "options": [
-        "Vikram Misri",
-        "Sibi George",
-        "Vinay Mohan Kwatra",
-        "Dr. S. Jaishankar"
-       ],
-       "answer": 1,
-       "explanation": "The Indian delegation was led by Shri Sibi George, Secretary (West) in the Ministry of External Affairs."
-      }
-     ],
-     "mcq": {
-      "question": "Where was the 12th round of India-Hungary Foreign Office Consultations held in December 2026?",
-      "options": [
-       "New Delhi",
-       "Budapest",
-       "Vienna",
-       "Warsaw"
-      ],
-      "answer": 1,
-      "explanation": "The 12th round of India-Hungary Foreign Office Consultations was held in Budapest on 14 December 2026."
-     },
-     "gk": [
-      "Ministry of External Affairs was established in 1946",
-      "Capital of Hungary: Budapest",
-      "Currency of Hungary: forint",
-      "Headquarters of European Union: Brussels",
-      "European Union was established in 1993"
-     ],
-     "importance": 7,
-     "en": {
-      "title": "12th India-Hungary Foreign Office Consultations Held in Budapest",
-      "one_liner": "India and Hungary held their 12th Foreign Office Consultations in Budapest, initiating discussions on an Action Plan for 2027–2028.",
-      "summary": "The 12th round of India-Hungary Foreign Office Consultations took place in Budapest on 14 December 2026. Secretary (West) Sibi George led the Indian delegation while State Secretary Klára Breuer led Hungary's team. Both sides reviewed bilateral ties in trade, defence, water management, space, and science while initiating discussions on an Action Plan for 2027–2028. Talks also covered the India-EU FTA, Visegrád Group cooperation, and the India-Middle East-Europe Economic Corridor.",
-      "key_points": [
-       "12th FOC held in Budapest on 14 December 2026.",
-       "Indian delegation led by Secretary (West) Sibi George; Hungarian side by State Secretary Klára Breuer.",
-       "Initiated discussions on an India-Hungary Action Plan for 2027-2028.",
-       "Covered key sectors including trade, defence, space, science, AI, and Visegrád Group (V4) cooperation."
-      ]
-     }
-    },
-    {
-     "id": "33d2de7e4b84",
-     "date": "2026-12-15",
-     "time": "2026-12-15T22:06+05:30",
-     "category": "international",
-     "region": "national",
-     "state": "",
-     "tags": [
-      "UPSC",
-      "SSC",
-      "State PSC",
-      "Police Bharti"
-     ],
-     "source_name": "MEA",
-     "source_url": "https://www.mea.gov.in/press-releases?dtl/42064/IndiaVietnam_CounterTerrorism_Dialogue",
-     "text": {
-      "title": "India and Vietnam Hold Counter-Terrorism Dialogue in New Delhi",
-      "one_liner": "India and Vietnam conducted their bilateral Counter-Terrorism Dialogue in New Delhi to strengthen cooperation against cross-border terrorism.",
-      "summary": "The India-Vietnam Counter-Terrorism Dialogue was held in New Delhi on 15 December 2026. The Indian side was led by MEA Additional Secretary Dr. Suhel Ajaz Khan, and the Vietnamese side by Deputy Director General Lieutenant Colonel Le Ngoc Giap. Both nations condemned terrorism in all forms and discussed threat assessments, terror financing, and misuse of emerging technologies. The Vietnamese delegation also scheduled a visit to the National Security Guard headquarters.",
-      "key_points": [
-       "Dialogue conducted in New Delhi on 15 December 2026.",
-       "Indian delegation led by Dr. Suhel Ajaz Khan; Vietnamese side led by Lt. Col. Le Ngoc Giap.",
-       "Reviewed threats of cross-border terrorism, terror financing, and misuse of emerging technologies.",
-       "Vietnamese delegation scheduled to visit National Security Guard (NSG) headquarters on 16 December 2026."
-      ]
-     },
-     "mcqs": [
-      {
-       "question": "Where was the India-Vietnam Counter-Terrorism Dialogue held on 15 December 2026?",
-       "options": [
-        "Hanoi",
-        "New Delhi",
-        "Da Nang",
-        "Mumbai"
-       ],
-       "answer": 1,
-       "explanation": "The India-Vietnam Counter-Terrorism Dialogue was held in New Delhi on 15 December 2026."
-      },
-      {
-       "question": "Which Indian security organisation's headquarters is the Vietnamese delegation visiting for capacity-building discussions?",
-       "options": [
-        "Central Reserve Police Force",
-        "Border Security Force",
-        "National Security Guard",
-        "Central Industrial Security Force"
-       ],
-       "answer": 2,
-       "explanation": "The Vietnamese delegation is visiting the headquarters of the National Security Guard (NSG) on 16 December 2026."
-      }
-     ],
-     "mcq": {
-      "question": "Where was the India-Vietnam Counter-Terrorism Dialogue held on 15 December 2026?",
-      "options": [
-       "Hanoi",
-       "New Delhi",
-       "Da Nang",
-       "Mumbai"
-      ],
-      "answer": 1,
-      "explanation": "The India-Vietnam Counter-Terrorism Dialogue was held in New Delhi on 15 December 2026."
-     },
-     "gk": [
-      "Ministry of External Affairs was established in 1946",
-      "Capital of Vietnam: Hanoi",
-      "Currency of Vietnam: Vietnamese đồng",
-      "Headquarters of National Security Guard: New Delhi",
-      "National Security Guard was established in 1986"
-     ],
-     "importance": 7,
-     "en": {
-      "title": "India and Vietnam Hold Counter-Terrorism Dialogue in New Delhi",
-      "one_liner": "India and Vietnam conducted their bilateral Counter-Terrorism Dialogue in New Delhi to strengthen cooperation against cross-border terrorism.",
-      "summary": "The India-Vietnam Counter-Terrorism Dialogue was held in New Delhi on 15 December 2026. The Indian side was led by MEA Additional Secretary Dr. Suhel Ajaz Khan, and the Vietnamese side by Deputy Director General Lieutenant Colonel Le Ngoc Giap. Both nations condemned terrorism in all forms and discussed threat assessments, terror financing, and misuse of emerging technologies. The Vietnamese delegation also scheduled a visit to the National Security Guard headquarters.",
-      "key_points": [
-       "Dialogue conducted in New Delhi on 15 December 2026.",
-       "Indian delegation led by Dr. Suhel Ajaz Khan; Vietnamese side led by Lt. Col. Le Ngoc Giap.",
-       "Reviewed threats of cross-border terrorism, terror financing, and misuse of emerging technologies.",
-       "Vietnamese delegation scheduled to visit National Security Guard (NSG) headquarters on 16 December 2026."
       ]
      }
     },

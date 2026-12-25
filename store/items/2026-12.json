@@ -1,5 +1,580 @@
 [
  {
+  "id": "343fe8414017",
+  "date": "2026-12-25",
+  "time": "2026-12-26T00:33+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355405",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "MDoNER Convenes Brainstorming Session with North Eastern Chief Secretaries",
+    "one_liner": "MDoNER convened a brainstorming session with Chief Secretaries of eight North Eastern States in New Delhi to strengthen State-NEC partnerships.",
+    "summary": "The Ministry of Development of North Eastern Region organized a brainstorming session in New Delhi with Chief Secretaries and senior officials of all eight North Eastern States. Chaired by MDoNER Secretary Katikithala Srinivas, the meeting focused on strengthening the State-North Eastern Council partnership for regional growth under Viksit Bharat @ 2047. Discussions covered data repositories, revamped PM-DevINE schemes, and fast-tracking state-specific flagship initiatives with a combined outlay exceeding Rs. 1700 crore.",
+    "points": [
+     "Session convened by MDoNER in New Delhi with Chief Secretaries of eight North Eastern States.",
+     "Chaired by Shri Katikithala Srinivas, Secretary, MDoNER.",
+     "Discussed fast-tracking eight State-specific flagship initiatives with an outlay of over Rs. 1700 crore.",
+     "Explored setting up a unified NER Data Repository supported by AI-based analytics."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Who chaired the brainstorming session convened by MDoNER with North Eastern Chief Secretaries?",
+      "options": [
+       "Shri Amit Shah",
+       "Shri Jyotiraditya M. Scindia",
+       "Shri Katikithala Srinivas",
+       "Shri Manish Kumar Gupta"
+      ],
+      "explanation": "The session was chaired by Shri Katikithala Srinivas, Secretary, MDoNER."
+     },
+     {
+      "question": "What is the combined outlay discussed for the eight State-specific flagship initiatives during the session?",
+      "options": [
+       "More than Rs. 1000 crore",
+       "More than Rs. 1700 crore",
+       "More than Rs. 2000 crore",
+       "More than Rs. 500 crore"
+      ],
+      "explanation": "Fast-tracking implementation of eight State-specific flagship initiatives carrying a combined outlay of more than Rs. 1700 crore was discussed."
+     }
+    ]
+   },
+   "bn": {
+    "title": "উত্তর-পূর্বাঞ্চলীয় মুখ্যসচিবদের সঙ্গে MDoNER-এর মস্তিষ্কপ্রসূত মন্থন অধিবেশন আয়োজন",
+    "one_liner": "রাজ্য-NEC অংশীদারিত্ব জোরদার করতে MDoNER নতুন দিল্লিতে আটটি উত্তর-পূর্ব রাজ্যের মুখ্যসচিবদের নিয়ে একটি মস্তিষ্কপ্রসূত মন্থন অধিবেশনের আয়োজন করেছে।",
+    "summary": "উত্তর-পূর্বাঞ্চল উন্নয়ন মন্ত্রক (MDoNER) নতুন দিল্লিতে সমস্ত আটটি উত্তর-পূর্ব রাজ্যের মুখ্যসচিব এবং উচ্চপদস্থ কর্মকর্তাদের নিয়ে একটি মস্তিষ্কপ্রসূত মন্থন অধিবেশনের আয়োজন করেছে। MDoNER-এর সচিব কার্তিকিথালা শ্রীনিবাসের সভাপতিত্বে এই বৈঠকে বিকশিত ভারত @ ২০৪৭-এর অধীনে আঞ্চলিক প্রবৃদ্ধির জন্য রাজ্য-উত্তর-পূর্ব পরিষদ অংশীদারিত্ব জোরদার করার ওপর ফোকাস করা হয়েছে। ১৭০০ কোটি টাকার বেশি সম্মিলিত ব্যয়ের ডেটা রিপোজিটরি, পুনরুজ্জীবিত PM-DevINE স্কিম এবং রাজ্য-নির্দিষ্ট ফ্ল্যাগশিপ উদ্যোগগুলির কাজ দ্রুত সম্পন্ন করার বিষয়গুলি আলোচনায় কভার করা হয়েছে।",
+    "points": [
+     "আটটি উত্তর-পূর্ব রাজ্যের মুখ্যসচিবদের নিয়ে নতুন দিল্লিতে MDoNER দ্বারা অধিবেশন আয়োজিত হয়েছে।",
+     "MDoNER-এর সচিব শ্রী কার্তিকিথালা শ্রীনিবাস এর সভাপতিত্ব করেছেন।",
+     "১৭০০ কোটি টাকার বেশি ব্যয়ে আটটি রাজ্য-নির্দিষ্ট ফ্ল্যাগশিপ উদ্যোগের দ্রুত বাস্তবায়ন নিয়ে আলোচনা করা হয়েছে।",
+     "কৃত্রিম বুদ্ধিমত্তা-ভিত্তিক অ্যানালিটিক্স দ্বারা সমর্থিত একটি একীভূত NER ডেটা রিপোজিটরি স্থাপন অন্বেষণ করা হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "উত্তর-পূর্বাঞ্চলীয় মুখ্যসচিবদের নিয়ে MDoNER কর্তৃক আহত মস্তিষ্কপ্রসূত মন্থন অধিবেশনের সভাপতিত্ব কে করেছেন?",
+      "options": [
+       "শ্রী অমিত শাহ",
+       "শ্রী জ্যোতিরাদিত্য এম. সিন্ধিয়া",
+       "শ্রী কার্তিকিথালা শ্রীনিবাস",
+       "শ্রী মনীশ কুমার গুপ্ত"
+      ],
+      "explanation": "এই অধিবেশনের সভাপতিত্ব করেছেন MDoNER-এর সচিব শ্রী কার্তিকিথালা শ্রীনিবাস।"
+     },
+     {
+      "question": "অধিবেশন চলাকালীন আটটি রাজ্য-নির্দিষ্ট ফ্ল্যাগশিপ উদ্যোগের জন্য আলোচিত সম্মিলিত ব্যয় কত?",
+      "options": [
+       "১০০০ কোটি টাকার বেশি",
+       "১৭০০ কোটি টাকার বেশি",
+       "২০০০ কোটি টাকার বেশি",
+       "৫০০ কোটি টাকার বেশি"
+      ],
+      "explanation": "১৭০০ কোটি টাকার বেশি সম্মিলিত ব্যয় বহনকারী আটটি রাজ্য-নির্দিষ্ট ফ্ল্যাগশিপ উদ্যোগের বাস্তবায়ন ত্বরান্বিত করার বিষয়ে আলোচনা করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "पूर्वोत्तर क्षेत्र विकास मंत्रालय (MDoNER) ने पूर्वोत्तर के मुख्य सचिवों के साथ मंथन सत्र आयोजित किया",
+    "one_liner": "MDoNER ने राज्य-NEC साझेदारी को मजबूत करने के लिए नई दिल्ली में आठ पूर्वोत्तर राज्यों के मुख्य सचिवों के साथ एक मंथन सत्र आयोजित किया।",
+    "summary": "पूर्वोत्तर क्षेत्र विकास मंत्रालय (Ministry of Development of North Eastern Region - MDoNER) ने सभी आठ पूर्वोत्तर राज्यों के मुख्य सचिवों और वरिष्ठ अधिकारियों के साथ नई दिल्ली में एक मंथन सत्र आयोजित किया। MDoNER के सचिव कतिकिथला श्रीनिवास की अध्यक्षता में हुई इस बैठक का मुख्य उद्देश्य विकसित भारत @ 2047 के तहत क्षेत्रीय विकास के लिए राज्य-पूर्वोत्तर परिषद (North Eastern Council - NEC) साझेदारी को मजबूत करना था। चर्चा में डेटा रिपॉजिटरी, संशोधित PM-DevINE योजनाएं और 1700 करोड़ रुपये से अधिक के कुल परिव्यय वाली राज्य-विशिष्ट प्रमुख पहलों को तेजी से आगे बढ़ाना शामिल था।",
+    "points": [
+     "MDoNER द्वारा नई दिल्ली में आठ पूर्वोत्तर राज्यों के मुख्य सचिवों के साथ सत्र आयोजित किया गया।",
+     "इसकी अध्यक्षता MDoNER के सचिव श्री कतिकिथला श्रीनिवास ने की।",
+     "1700 करोड़ रुपये से अधिक के परिव्यय वाली आठ राज्य-विशिष्ट प्रमुख पहलों को तेजी से लागू करने पर चर्चा की गई।",
+     "AI-आधारित एनालिटिक्स द्वारा समर्थित एक एकीकृत NER डेटा रिपॉजिटरी स्थापित करने की संभावनाओं पर विचार किया गया।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "MDoNER द्वारा पूर्वोत्तर के मुख्य सचिवों के साथ आयोजित मंथन सत्र की अध्यक्षता किसने की?",
+      "options": [
+       "श्री अमित शाह",
+       "श्री ज्योतिरादित्य एम. सिंधिया",
+       "श्री कतिकिथला श्रीनिवास",
+       "श्री मनीष कुमार गुप्ता"
+      ],
+      "explanation": "इस सत्र की अध्यक्षता MDoNER के सचिव श्री कतिकिथला श्रीनिवास ने की।"
+     },
+     {
+      "question": "सत्र के दौरान आठ राज्य-विशिष्ट प्रमुख पहलों के लिए चर्चा किया गया संयुक्त परिव्यय कितना है?",
+      "options": [
+       "1000 करोड़ रुपये से अधिक",
+       "1700 करोड़ रुपये से अधिक",
+       "2000 करोड़ रुपये से अधिक",
+       "500 करोड़ रुपये से अधिक"
+      ],
+      "explanation": "1700 करोड़ रुपये से अधिक के संयुक्त परिव्यय वाली आठ राज्य-विशिष्ट प्रमुख पहलों के कार्यान्वयन को तेजी से आगे बढ़ाने पर चर्चा की गई।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एमडोनेरने (MDoNER) उत्तर पूर्व मुख्य सचिवांसोबत विचारमंथन सत्र आयोजित केले",
+    "one_liner": "एमडोनेरने (MDoNER) राज्य-एनईसी (NEC) भागीदारी बळकट करण्यासाठी नवी दिल्लीत आठ उत्तर राज्यांच्या मुख्य सचिवांसोबत विचारमंथन सत्र आयोजित केले.",
+    "summary": "उत्तर पूर्व क्षेत्र विकास मंत्रालयाने (Ministry of Development of North Eastern Region - MDoNER) नवी दिल्लीत सर्व आठ उत्तर राज्यांच्या मुख्य सचिव आणि वरिष्ठ अधिकाऱ्यांसोबत विचारमंथन सत्राचे आयोजन केले. MDoNER चे सचिव कातिकिथला श्रीनिवास यांच्या अध्यक्षतेखाली झालेल्या या बैठकीत विकसित भारत @ 2047 अंतर्गत क्षेत्रीय विकासासाठी राज्य-उत्तर पूर्व परिषद भागीदारी बळकट करण्यावर लक्ष केंद्रित करण्यात आले. चर्चेमध्ये डेटा भांडार, नूतनीकरण केलेल्या पीएम-डिव्हाईन (PM-DevInE) योजना आणि 1700 कोटी रुपयांपेक्षा जास्त एकत्रित खर्चाच्या राज्य-विशिष्ट प्रमुख उपक्रमांना गती देणे यांचा समावेश होता.",
+    "points": [
+     "एमडोनेरने (MDoNER) नवी दिल्लीत आठ उत्तर राज्यांच्या मुख्य सचिवांसोबत सत्र आयोजित केले.",
+     "अध्यक्षता श्री कातिकिथला श्रीनिवास, सचिव, MDoNER यांनी केली.",
+     "1700 कोटी रुपयांपेक्षा जास्त खर्चासह आठ राज्य-विशिष्ट प्रमुख उपक्रमांना गती देण्याबाबत चर्चा केली.",
+     "एआय-आधारित (AI-based) विश्लेषणाद्वारे समर्थित एकात्मिक एनईआर डेटा रिपॉझिटरी (NER Data Repository) स्थापन करण्याबाबत अन्वेषण केले."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "उत्तर पूर्व मुख्य सचिवांसोबत एमडोनेरने (MDoNER) आयोजित केलेल्या विचारमंथन सत्राचे अध्यक्षस्थान कोणी भूषवले?",
+      "options": [
+       "श्री अमित शाह",
+       "श्री ज्योतिरादित्य एम. सिंधिया",
+       "श्री कातिकिथला श्रीनिवास",
+       "श्री मनीष कुमार गुप्ता"
+      ],
+      "explanation": "या सत्राचे अध्यक्षस्थान MDoNER चे सचिव श्री कातिकिथला श्रीनिवास यांनी भूषवले."
+     },
+     {
+      "question": "सत्रादरम्यान आठ राज्य-विशिष्ट प्रमुख उपक्रमांसाठी चर्चा केलेली एकत्रित खर्चाची रक्कम किती होती?",
+      "options": [
+       "1000 कोटी रुपयांपेक्षा जास्त",
+       "1700 कोटी रुपयांपेक्षा जास्त",
+       "2000 कोटी रुपयांपेक्षा जास्त",
+       "500 कोटी रुपयांपेक्षा जास्त"
+      ],
+      "explanation": "1700 कोटी रुपयांपेक्षा जास्त एकत्रित खर्च असलेल्या आठ राज्य-विशिष्ट प्रमुख उपक्रमांच्या जलद अंमलबजावणीवर चर्चा करण्यात आली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Development of North Eastern Region",
+    "short": "MDoNER",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "North Eastern Council",
+    "short": "NEC",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Ministry of Development of North Eastern Region was established in 2001",
+    "bn": "উত্তর-পূর্ব উন্নয়ন মন্ত্রণালয় প্রতিষ্ঠিত হয় 2001 সালে",
+    "mr": "पूर्वोत्तर क्षेत्र विकास मंत्रालय ची स्थापना: 2001"
+   }
+  ]
+ },
+ {
+  "id": "0e4fb7b68cfb",
+  "date": "2026-12-26",
+  "time": "2026-12-26T00:33+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Bank"
+  ],
+  "source_name": "MEA",
+  "source_url": "https://www.mea.gov.in/press-releases?dtl/42065/12th_round_of_IndiaHungary_Foreign_Office_Consultations",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "12th round of India-Hungary Foreign Office Consultations Held in Budapest",
+    "one_liner": "India and Hungary held the 12th round of Foreign Office Consultations in Budapest, reviewing bilateral relations and regional issues.",
+    "summary": "The 12th round of Foreign Office Consultations between India and Hungary took place in Budapest. The Indian delegation was led by Shri Sibi George, Secretary (West), Ministry of External Affairs, while the Hungarian side was led by State Secretary Klára Breuer. Both nations reviewed political, trade, defence, and scientific cooperation, and initiated discussions on an India-Hungary Action Plan for 2027-2028, besides exploring new avenues in biotechnology, artificial intelligence, and green technologies.",
+    "points": [
+     "Held on 14 December 2026 in Budapest, Hungary.",
+     "Indian delegation led by Shri Sibi George, Secretary (West), MEA.",
+     "Hungarian delegation led by Ms. Klára Breuer, State Secretary for Bilateral Affairs.",
+     "Discussions initiated on an India-Hungary Action Plan for 2027-2028."
+    ],
+    "static_gk": "Budapest is the capital city of Hungary and is divided by the Danube River.",
+    "mcqs": [
+     {
+      "question": "Where was the 12th round of India-Hungary Foreign Office Consultations held?",
+      "options": [
+       "New Delhi",
+       "Budapest",
+       "Vienna",
+       "Mumbai"
+      ],
+      "explanation": "The 12th round of FOCs between India and Hungary was held in Budapest on 14 December 2026."
+     },
+     {
+      "question": "Who led the Indian delegation during the 12th India-Hungary Foreign Office Consultations?",
+      "options": [
+       "Dr. Suhel Ajaz Khan",
+       "Shri Sibi George",
+       "Shri Jyotiraditya M. Scindia",
+       "Ms. Klára Breuer"
+      ],
+      "explanation": "The Indian delegation was led by Shri Sibi George, Secretary (West), Ministry of External Affairs."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বুদাপেস্টে ভারত-হাঙ্গেরি দ্বিপাক্ষিক বৈদেশিক কার্যালয় পরামর্শের দ্বাদশ রাউন্ড অনুষ্ঠিত",
+    "one_liner": "দ্বিপাক্ষিক সম্পর্ক এবং আঞ্চলিক বিষয়গুলি পর্যালোচনা করতে ভারত ও হাঙ্গেরি বুদাপেস্টে বৈদেশিক কার্যালয় পরামর্শের দ্বাদশ রাউন্ড অনুষ্ঠিত করেছে।",
+    "summary": "ভারত ও হাঙ্গerির মধ্যে বৈদেশিক কার্যালয় পরামর্শের দ্বাদশ রাউন্ড বুদাপেস্টে অনুষ্ঠিত হয়েছে। ভারতীয় প্রতিনিধি দলের নেতৃত্ব দিয়েছেন বিদেশ মন্ত্রকের সচিব (পশ্চিম) শ্রী সিব এবং হাঙ্গেরির পক্ষের নেতৃত্ব দিয়েছেন রাষ্ট্রীয় সচিব ক্লারা ব্রুয়ের। উভয় দেশ রাজনৈতিক, বাণিজ্য, প্রতিরক্ষা এবং বৈজ্ঞানিক সহযোগিতা পর্যালোচনা করেছে এবং জৈবপ্রযুক্তি, কৃত্রিম বুদ্ধিমত্তা ও সবুজ প্রযুক্তিতে নতুন পথ অন্বেষণ করার পাশাপাশি ২০২৭-২০২৮ সালের জন্য একটি ভারত-হাঙ্গেরি অ্যাকশন প্ল্যান নিয়ে আলোচনা শুরু করেছে।",
+    "points": [
+     "হাঙ্গেরির বুদাপেস্টে ১৪ ডিসেম্বর ২০২৬ তারিখে অনুষ্ঠিত হয়েছে।",
+     "MEA-এর সচিব (পশ্চিম) শ্রী সিব জর্জ ভারতীয় প্রতিনিধি দলের নেতৃত্ব দিয়েছেন।",
+     "দ্বিপাক্ষিক বিষয়ক রাষ্ট্রীয় সচিব মিসেস ক্লারা ব্রুয়ের হাঙ্গেরীয় প্রতিনিধি দলের নেতৃত্ব দিয়েছেন।",
+     "২০২৭-২০২৮ সালের জন্য ভারত-হাঙ্গেরি অ্যাকশন প্ল্যান নিয়ে আলোচনা শুরু হয়েছে।"
+    ],
+    "static_gk": "বুদাপেস্ট হল হাঙ্গেরির রাজধানী শহর এবং এটি দানিউব নদী দ্বারা বিভক্ত।",
+    "mcqs": [
+     {
+      "question": "ভারত-হাঙ্গেরি বৈদেশিক কার্যালয় পরামর্শের দ্বাদশ রাউন্ড কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "নয়াদিল্লি",
+       "বুদাপেস্ট",
+       "ভিয়েনা",
+       "মুম্বই"
+      ],
+      "explanation": "ভারত ও হাঙ্গেরির মধ্যে FOC-এর দ্বাদশ রাউন্ড ১৪ ডিসেম্বর ২০২৬ তারিখে বুদাপেস্টে অনুষ্ঠিত হয়েছিল।"
+     },
+     {
+      "question": "দ্বাদশ ভারত-হাঙ্গেরি বৈদেশিক কার্যালয় পরামর্শের সময় ভারতীয় প্রতিনিধি দলের নেতৃত্ব কে দিয়েছিলেন?",
+      "options": [
+       "ডঃ সুহেল আজাজ খান",
+       "শ্রী সিব জর্জ",
+       "শ্রী জ্যোতিরাদিত্য এম. সিন্ধিয়া",
+       "মিসেস ক্লারা ব্রুয়ের"
+      ],
+      "explanation": "ভারতীয় প্রতিনিধি দলের নেতৃত্ব দিয়েছেন বিদেশ মন্ত্রকের সচিব (পশ্চিম) শ্রী সিব জর্জ।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत-हंगरी विदेश कार्यालय परामर्श का 12वां दौर बुडापेस्ट में आयोजित",
+    "one_liner": "भारत और हंगरी ने द्विपक्षीय संबंधों और क्षेत्रीय मुद्दों की समीक्षा के लिए बुडापेस्ट में विदेश कार्यालय परामर्श का 12वां दौर आयोजित किया।",
+    "summary": "भारत और हंगरी के बीच विदेश कार्यालय परामर्श का 12वां दौर बुडापेस्ट में आयोजित किया गया। भारतीय प्रतिनिधिमंडल का नेतृत्व विदेश मंत्रालय में सचिव (पश्चिम) श्री सिबी जॉर्ज ने किया, जबकि हंगरी पक्ष का नेतृत्व राज्य सचिव क्लारा ब्रूअर ने किया। दोनों देशों ने राजनीतिक, व्यापार, रक्षा और वैज्ञानिक सहयोग की समीक्षा की और जैव प्रौद्योगिकी, कृत्रिम बुद्धिमत्ता (AI) और हरित प्रौद्योगिकियों में नए रास्ते तलाशने के अलावा 2027-2028 के लिए भारत-हंगरी एक्शन प्लान पर चर्चा शुरू की।",
+    "points": [
+     "14 दिसंबर 2026 को बुडापेस्ट, हंगरी में आयोजित किया गया।",
+     "भारतीय प्रतिनिधिमंडल का नेतृत्व MEA के सचिव (पश्चिम) श्री सिबी जॉर्ज ने किया।",
+     "हंगरी के प्रतिनिधिमंडल का नेतृत्व द्विपक्षीय मामलों की राज्य सचिव सुश्री क्लारा ब्रूअर ने किया।",
+     "2027-2028 के लिए भारत-हंगरी एक्शन प्लान पर चर्चा शुरू की गई।"
+    ],
+    "static_gk": "बुडापेस्ट हंगरी की राजधानी है और यह डेन्यूब नदी द्वारा विभाजित है।",
+    "mcqs": [
+     {
+      "question": "भारत-हंगरी विदेश कार्यालय परामर्श का 12वां दौर कहाँ आयोजित किया गया था?",
+      "options": [
+       "नई दिल्ली",
+       "बुडापेस्ट",
+       "वियना",
+       "मुंबई"
+      ],
+      "explanation": "भारत और हंगरी के बीच FOC का 12वां दौर 14 दिसंबर 2026 को बुडापेस्ट में आयोजित किया गया था।"
+     },
+     {
+      "question": "12वें भारत-हंगरी विदेश कार्यालय परामर्श के दौरान भारतीय प्रतिनिधिमंडल का नेतृत्व किसने किया?",
+      "options": [
+       "डॉ. सुहेल एजाज खान",
+       "श्री सिबी जॉर्ज",
+       "श्री ज्योतिरादित्य एम. सिंधिया",
+       "सुश्री क्लारा ब्रूअर"
+      ],
+      "explanation": "भारतीय प्रतिनिधिमंडल का नेतृत्व विदेश मंत्रालय में सचिव (पश्चिम) श्री सिबी जॉर्ज ने किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारत-हंगेरी परराष्ट्र कार्यालय सल्लामसलतीची 12 वी फेरी बुडापेस्ट येथे पार पडली",
+    "one_liner": "भारत आणि हंगेरीने द्विपक्षीय संबंध आणि प्रादेशिक मुद्द्यांचा आढावा घेण्यासाठी बुडापेस्ट येथे परराष्ट्र कार्यालय सल्लामसलतीची 12 वी फेरी घेतली.",
+    "summary": "भारत आणि हंगेरीमधील परराष्ट्र कार्यालय सल्लामसलतीची (Foreign Office Consultations) 12 वी फेरी बुडापेस्ट येथे पार पडली. भारतीय शिष्टमंडळाचे नेतृत्व परराष्ट्र मंत्रालयाचे सचिव (पश्चिम) श्री सिबी जॉर्ज यांनी केले, तर हंगेरीच्या बाजूचे नेतृत्व राज्याच्या सचिव क्लारा ब्रुअर यांनी केले. दोन्ही राष्ट्रांनी राजकीय, व्यापार, संरक्षण आणि वैज्ञानिक सहकार्याचा आढावा घेतला आणि जैवतंत्रज्ञान, कृत्रिम बुद्धिमत्ता (AI) आणि हरित तंत्रज्ञानातील नवीन मार्ग शोधण्याव्यतिरिक्त 2027-2028 साठी भारत-हंगेरी कृती आराखड्यावर चर्चा सुरू केली.",
+    "points": [
+     "14 डिसेंबर 2026 रोजी बुडापेस्ट, हंगेरी येथे आयोजित.",
+     "भारतीय शिष्टमंडळाचे नेतृत्व श्री सिबी जॉर्ज, सचिव (पश्चिम), MEA यांनी केले.",
+     "हंगेरियन शिष्टमंडळाचे नेतृत्व सुश्री क्लारा ब्रुअर, द्विपक्षीय घडामोडींच्या राज्य सचिव यांनी केले.",
+     "2027-2028 साठी भारत-हंगेरी कृती आराखड्यावर चर्चा सुरू केली."
+    ],
+    "static_gk": "बुडापेस्ट ही हंगेरीची राजधानी असून डॅन्युब नदीने ती विभागली आहे.",
+    "mcqs": [
+     {
+      "question": "भारत-हंगेरी परराष्ट्र कार्यालय सल्लामसलतीची 12 वी फेरी कुठे आयोजित करण्यात आली होती?",
+      "options": [
+       "नवी दिल्ली",
+       "बुडापेस्ट",
+       "व्हिएन्ना",
+       "मुंबई"
+      ],
+      "explanation": "भारत आणि हंगेरीमधील FOC ची 12 वी फेरी 14 डिसेंबर 2026 रोजी बुडापेस्ट येथे आयोजित करण्यात आली होती."
+     },
+     {
+      "question": "12 व्या भारत-हंगेरी परराष्ट्र कार्यालय सल्लामसलतीदरम्यान भारतीय शिष्टमंडळाचे नेतृत्व कोणी केले?",
+      "options": [
+       "डॉ. सुहेल एजाज खान",
+       "श्री सिबी जॉर्ज",
+       "श्री ज्योतिरादित्य एम. सिंधिया",
+       "सुश्री क्लारा ब्रुअर"
+      ],
+      "explanation": "भारतीय शिष्टमंडळाचे नेतृत्व परराष्ट्र मंत्रालयाचे सचिव (पश्चिम) श्री सिबी जॉर्ज यांनी केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of External Affairs",
+    "short": "MEA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Hungary",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Ministry of External Affairs was established in 1946",
+    "bn": "বিদেশ মন্ত্রক প্রতিষ্ঠিত হয় 1946 সালে",
+    "hi": "विदेश मन्त्रालय की स्थापना: 1946",
+    "mr": "परराष्ट्र मंत्रालय (भारत) ची स्थापना: 1946"
+   },
+   {
+    "en": "Capital of Hungary: Budapest",
+    "bn": "হাঙ্গেরি-এর রাজধানী: বুদাপেস্ট",
+    "hi": "हंगरी की राजधानी: बुडापेस्ट",
+    "mr": "हंगेरी ची राजधानी: बुडापेस्ट"
+   },
+   {
+    "en": "Currency of Hungary: forint",
+    "hi": "हंगरी की मुद्रा: फ़ोरिंट",
+    "mr": "हंगेरी चे चलन: हंगेरियन फोरिंट"
+   }
+  ]
+ },
+ {
+  "id": "33d2de7e4b84",
+  "date": "2026-12-26",
+  "time": "2026-12-26T00:33+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC"
+  ],
+  "source_name": "MEA",
+  "source_url": "https://www.mea.gov.in/press-releases?dtl/42064/IndiaVietnam_CounterTerrorism_Dialogue",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "India-Vietnam Counter-Terrorism Dialogue Held in New Delhi",
+    "one_liner": "India and Vietnam held their Counter-Terrorism Dialogue in New Delhi, condemning terrorism and discussing regional security challenges.",
+    "summary": "The India-Vietnam Counter Terrorism Dialogue took place in New Delhi. The Indian delegation was led by Dr. Suhel Ajaz Khan, Additional Secretary (Counter Terrorism), Ministry of External Affairs, and the Vietnamese delegation was headed by Lieutenant Colonel Le Ngoc Giap. Both nations condemned terrorism in all forms, reviewed cross-border threats, discussed cyber-security and terror financing, and planned a visit to the National Security Guard headquarters for capacity-building measures.",
+    "points": [
+     "Held on 15 December 2026 in New Delhi.",
+     "Indian side led by Dr. Suhel Ajaz Khan, Additional Secretary (Counter Terrorism), MEA.",
+     "Vietnamese side led by Lieutenant Colonel Le Ngoc Giap, Deputy Director General, Department of Homeland Security.",
+     "Vietnamese delegation scheduled to visit the National Security Guard (NSG) headquarters."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Where was the India-Vietnam Counter-Terrorism Dialogue held?",
+      "options": [
+       "Hanoi",
+       "New Delhi",
+       "Ho Chi Minh City",
+       "Mumbai"
+      ],
+      "explanation": "The India-Vietnam Counter Terrorism Dialogue was held in New Delhi on 15 December 2026."
+     },
+     {
+      "question": "Who led the Indian side at the India-Vietnam Counter-Terrorism Dialogue?",
+      "options": [
+       "Shri Sibi George",
+       "Dr. Suhel Ajaz Khan",
+       "Lieutenant Colonel Le Ngoc Giap",
+       "Shri Katikithala Srinivas"
+      ],
+      "explanation": "The Indian side was led by Dr. Suhel Ajaz Khan, Additional Secretary (Counter Terrorism), Ministry of External Affairs."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নয়াদিল্লিতে ভারত-ভিয়েতনাম সন্ত্রাসবাদ বিরোধী সংলাপ অনুষ্ঠিত",
+    "one_liner": "ভারত ও ভিয়েতনাম নয়াদিল্লিতে তাদের সন্ত্রাসবাদ বিরোধী সংলাপ আয়োজন করেছে, সন্ত্রাসবাদের নিন্দা জানিয়েছে এবং আঞ্চলিক নিরাপত্তা চ্যালেঞ্জ নিয়ে আলোচনা করেছে।",
+    "summary": "ভারত-ভিয়েতনাম সন্ত্রাসবাদ বিরোধী সংলাপ নয়াদিল্লিতে অনুষ্ঠিত হয়েছে। ভারতীয় প্রতিনিধি দলের নেতৃত্ব দিয়েছেন বিদেশ মন্ত্রকের অতিরিক্ত সচিব (সন্ত্রাসবাদ বিরোধী) ডঃ সুহেল আজাজ খান এবং ভিয়েতনামী প্রতিনিধি দলের প্রধান ছিলেন লেফটেন্যান্ট কর্নেল লে নোগ জিয়াপ। উভয় দেশ সব ধরনের সন্ত্রাসবাদের নিন্দা জানিয়েছে, সীমান্ত পারাপারের হুমকি পর্যালোচনা করেছে, সাইবার নিরাপত্তা এবং সন্ত্রাসবাদে অর্থায়ন নিয়ে আলোচনা করেছে এবং ক্ষমতা বৃদ্ধির ব্যবস্থার জন্য জাতীয় নিরাপত্তা গার্ড সদর দফতর পরিদর্শনের পরিকল্পনা করেছে।",
+    "points": [
+     "১৫ ডিসেম্বর ২০২৬ তারিখে নয়াদিল্লিতে অনুষ্ঠিত হয়েছে।",
+     "MEA-এর অতিরিক্ত সচিব (সন্ত্রাসবাদ বিরোধী) ডঃ সুহেল আজাজ খানের নেতৃত্বে ভারতীয় পক্ষ ছিল।",
+     "হোমল্যান্ড সিকিউরিটি বিভাগের উপ-মহাপরিচালক লেফটেন্যান্ট কর্নেল লে নোগ জিয়াপের নেতৃত্বে ভিয়েতনামী পক্ষ ছিল।",
+     "ভিয়েতনামী প্রতিনিধি দল ন্যাশনাল সিকিউরিটি গার্ড (NSG) সদর দফতর পরিদর্শনের জন্য নির্ধারিত রয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ভারত-ভিয়েতনাম সন্ত্রাসবাদ বিরোধী সংলাপ কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "হ্যানয়",
+       "নয়াদিল্লি",
+       "হো চি মিন সিটি",
+       "মুম্বই"
+      ],
+      "explanation": "ভারত-ভিয়েতনাম সন্ত্রাসবাদ বিরোধী সংলাপ ১৫ ডিসেম্বর ২০২৬ তারিখে নয়াদিল্লিতে অনুষ্ঠিত হয়েছিল।"
+     },
+     {
+      "question": "ভারত-ভিয়েতনাম সন্ত্রাসবাদ বিরোধী সংলাপে ভারতীয় পক্ষের নেতৃত্ব কে দিয়েছিলেন?",
+      "options": [
+       "শ্রী সিব জর্জ",
+       "ডঃ সুহেল আজাজ খান",
+       "লেফটেন্যান্ট কর্নেল লে নোগ জিয়াপ",
+       "শ্রী কার্তিকিথালা শ্রীনিবাস"
+      ],
+      "explanation": "বিদেশ মন্ত্রকের অতিরিক্ত সচিব (সন্ত্রাসবাদ বিরোধী) ডঃ সুহেল আজাজ খানের নেতৃত্বে ভারতীয় পক্ষ ছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत-वियतनाम आतंकवाद-रोधी वार्ता नई दिल्ली में आयोजित",
+    "one_liner": "भारत और वियतनाम ने आतंकवाद की निंदा करते हुए और क्षेत्रीय सुरक्षा चुनौतियों पर चर्चा करने के लिए नई दिल्ली में अपनी आतंकवाद-रोधी वार्ता आयोजित की।",
+    "summary": "भारत-वियतनाम आतंकवाद-रोधी वार्ता नई दिल्ली में आयोजित की गई। भारतीय प्रतिनिधिमंडल का नेतृत्व विदेश मंत्रालय के अतिरिक्त सचिव (आतंकवाद-रोधी) डॉ. सुहेल एजाज खान ने किया, और वियतनामी प्रतिनिधिमंडल का नेतृत्व लेफ्टिनेंट कर्नल ले नगोक गियाप ने किया। दोनों देशों ने सभी रूपों में आतंकवाद की निंदा की, सीमा पार खतरों की समीक्षा की, साइबर-सुरक्षा और आतंकवादी वित्तपोषण पर चर्चा की, और क्षमता निर्माण उपायों के लिए राष्ट्रीय सुरक्षा गार्ड (NSG) मुख्यालय के दौरे की योजना बनाई।",
+    "points": [
+     "15 दिसंबर 2026 को नई दिल्ली में आयोजित की गई।",
+     "भारतीय पक्ष का नेतृत्व MEA के अतिरिक्त सचिव (आतंकवाद-रोधी) डॉ. सुहेल एजाज खान ने किया।",
+     "वियतनामी पक्ष का नेतृत्व होमलैंड सुरक्षा विभाग के उप महानिदेशक लेफ्टिनेंट कर्नल ले नगोक गियाप ने किया।",
+     "वियतनामी प्रतिनिधिमंडल को राष्ट्रीय सुरक्षा गार्ड (NSG) मुख्यालय का दौरा करना है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "भारत-वियतनाम आतंकवाद-रोधी वार्ता कहाँ आयोजित की गई थी?",
+      "options": [
+       "हनोई",
+       "नई दिल्ली",
+       "हो ची मिन्ह सिटी",
+       "मुंबई"
+      ],
+      "explanation": "भारत-वियतनाम आतंकवाद-रोधी वार्ता 15 दिसंबर 2026 को नई दिल्ली में आयोजित की गई थी।"
+     },
+     {
+      "question": "भारत-वियतनाम आतंकवाद-रोधी वार्ता में भारतीय पक्ष का नेतृत्व किसने किया?",
+      "options": [
+       "श्री सिबी जॉर्ज",
+       "डॉ. सुहेल एजाज खान",
+       "लेफ्टिनेंट कर्नल ले नगोक गियाप",
+       "श्री कतिकिथला श्रीनिवास"
+      ],
+      "explanation": "भारतीय पक्ष का नेतृत्व विदेश मंत्रालय के अतिरिक्त सचिव (आतंकवाद-रोधी) डॉ. सुहेल एजाज खान ने किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारत-व्हिएतनाम दहशतवादविरोधी संवाद नवी दिल्लीत पार पडला",
+    "one_liner": "भारत आणि व्हिएतनामने नवी दिल्लीत त्यांची दहशतवादविरोधी चर्चा घेतली, ज्यामध्ये दहशतवादाचा निषेध करण्यात आला आणि प्रादेशिक सुरक्षा आव्हानांवर चर्चा झाली.",
+    "summary": "भारत-व्हिएतनाम दहशतवादविरोधी संवाद (Counter-Terrorism Dialogue) नवी दिल्लीत पार पडला. भारतीय शिष्टमंडळाचे नेतृत्व परराष्ट्र मंत्रालयाचे अतिरिक्त सचिव (दहशतवादविरोधी) डॉ. सुहेल एजाज खान यांनी केले आणि व्हिएतनामच्या शिष्टमंडळाचे नेतृत्व लेफ्टनंट কর্নেল ले नोगोक गियाप यांनी केले. दोन्ही राष्ट्रांनी सर्व स्वरूपातील दहशतवादाचा निषेध केला, सीमापार धोक्यांचा आढावा घेतला, सायबर-सुरक्षा आणि दहशतवादाच्या वित्तपुरवठyावर चर्चा केली आणि क्षमता निर्माण उपायांसाठी राष्ट्रीय सुरक्षा रक्षक (NSG) मुख्यालयाच्या भेटीचे नियोजन केले.",
+    "points": [
+     "15 डिसेंबर 2026 रोजी नवी दिल्लीत आयोजित.",
+     "भारतीय बाजूचे नेतृत्व डॉ. सुहेल एजाज खान, अतिरिक्त सचिव (दहशतवादविरोधी), MEA यांनी केले.",
+     "व्हिएतनामच्या बाजूचे नेतृत्व लेफ्टनंट কর্নেল ले नोगोक गियाप, उपमसंचालक, गृह सुरक्षा विभाग यांनी केले.",
+     "व्हिएतनामचे शिष्टमंडळ राष्ट्रीय सुरक्षा रक्षक (NSG) मुख्यालयाला भेट देणार आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "भारत-व्हिएतनाम दहशतवादविरोधी संवाद कुठे आयोजित करण्यात आला होता?",
+      "options": [
+       "हनोई",
+       "नवी दिल्ली",
+       "हो ची मिह सिटी",
+       "मुंबई"
+      ],
+      "explanation": "भारत-व्हिएतनाम दहशतवादविरोधी संवाद 15 डिसेंबर 2026 रोजी नवी दिल्लीत आयोजित करण्यात आला होता."
+     },
+     {
+      "question": "भारत-व्हिएतनाम दहशतवादविरोधी संवादात भारतीय बाजूचे नेतृत्व कोणी केले?",
+      "options": [
+       "श्री सिबी जॉर्ज",
+       "डॉ. सुहेल एजाज खान",
+       "लेफ्टनंट কর্নেল ले नोगोक गियाप",
+       "श्री कातिकिथला श्रीनिवास"
+      ],
+      "explanation": "भारतीय बाजूचे नेतृत्व परराष्ट्र मंत्रालयाचे अतिरिक्त सचिव (दहशतवादविरोधी) डॉ. सुहेल एजाज खान यांनी केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of External Affairs",
+    "short": "MEA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Security Guard",
+    "short": "NSG",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Vietnam",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Ministry of External Affairs was established in 1946",
+    "bn": "বিদেশ মন্ত্রক প্রতিষ্ঠিত হয় 1946 সালে",
+    "hi": "विदेश मन्त्रालय की स्थापना: 1946",
+    "mr": "परराष्ट्र मंत्रालय (भारत) ची स्थापना: 1946"
+   },
+   {
+    "en": "Headquarters of National Security Guard: New Delhi",
+    "bn": "ন্যাশনাল সিকিউরিটি গার্ড-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "राष्ट्रीय सुरक्षा प्रहरी का मुख्यालय: नई दिल्ली",
+    "mr": "राष्ट्रीय सुरक्षा रक्षक चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "National Security Guard was established in 1986",
+    "bn": "ন্যাশনাল সিকিউরিটি গার্ড প্রতিষ্ঠিত হয় 1986 সালে",
+    "hi": "राष्ट्रीय सुरक्षा प्रहरी की स्थापना: 1986",
+    "mr": "राष्ट्रीय सुरक्षा रक्षक ची स्थापना: 1986"
+   },
+   {
+    "en": "Capital of Vietnam: Hanoi",
+    "bn": "ভিয়েতনাম-এর রাজধানী: হ্যানয়",
+    "hi": "वियतनाम की राजधानी: हनोई",
+    "mr": "व्हियेतनाम ची राजधानी: हनोई"
+   },
+   {
+    "en": "Currency of Vietnam: Vietnamese đồng",
+    "hi": "वियतनाम की मुद्रा: वियतनामी दोंग",
+    "mr": "व्हियेतनाम चे चलन: व्हियेतनामी डाँग"
+   }
+  ]
+ },
+ {
   "id": "78995018057d",
   "date": "2026-12-25",
   "time": "2026-12-25T21:20+05:30",
@@ -57108,430 +57683,6 @@
     "bn": "কেরল-এর রাজধানী: তিরুবনন্তপুরম",
     "hi": "केरल की राजधानी: तिरुवनन्तपुरम",
     "mr": "केरळ ची राजधानी: तिरुवनंतपुरम"
-   }
-  ]
- },
- {
-  "id": "0e4fb7b68cfb",
-  "date": "2026-12-15",
-  "time": "2026-12-15T22:06+05:30",
-  "region": "national",
-  "category": "international",
-  "tags": [
-   "UPSC",
-   "SSC",
-   "State PSC",
-   "Bank"
-  ],
-  "source_name": "MEA",
-  "source_url": "https://www.mea.gov.in/press-releases?dtl/42065/12th_round_of_IndiaHungary_Foreign_Office_Consultations",
-  "answers": [
-   1,
-   1
-  ],
-  "langs": {
-   "en": {
-    "title": "12th India-Hungary Foreign Office Consultations Held in Budapest",
-    "one_liner": "India and Hungary held their 12th Foreign Office Consultations in Budapest, initiating discussions on an Action Plan for 2027–2028.",
-    "summary": "The 12th round of India-Hungary Foreign Office Consultations took place in Budapest on 14 December 2026. Secretary (West) Sibi George led the Indian delegation while State Secretary Klára Breuer led Hungary's team. Both sides reviewed bilateral ties in trade, defence, water management, space, and science while initiating discussions on an Action Plan for 2027–2028. Talks also covered the India-EU FTA, Visegrád Group cooperation, and the India-Middle East-Europe Economic Corridor.",
-    "points": [
-     "12th FOC held in Budapest on 14 December 2026.",
-     "Indian delegation led by Secretary (West) Sibi George; Hungarian side by State Secretary Klára Breuer.",
-     "Initiated discussions on an India-Hungary Action Plan for 2027-2028.",
-     "Covered key sectors including trade, defence, space, science, AI, and Visegrád Group (V4) cooperation."
-    ],
-    "static_gk": "The capital of Hungary is Budapest and its currency is the Hungarian Forint.",
-    "mcqs": [
-     {
-      "question": "Where was the 12th round of India-Hungary Foreign Office Consultations held in December 2026?",
-      "options": [
-       "New Delhi",
-       "Budapest",
-       "Vienna",
-       "Warsaw"
-      ],
-      "explanation": "The 12th round of India-Hungary Foreign Office Consultations was held in Budapest on 14 December 2026."
-     },
-     {
-      "question": "Who led the Indian delegation at the 12th India-Hungary Foreign Office Consultations?",
-      "options": [
-       "Vikram Misri",
-       "Sibi George",
-       "Vinay Mohan Kwatra",
-       "Dr. S. Jaishankar"
-      ],
-      "explanation": "The Indian delegation was led by Shri Sibi George, Secretary (West) in the Ministry of External Affairs."
-     }
-    ]
-   },
-   "bn": {
-    "title": "বুদাপেস্টে দ্বাদশ ভারত-হাঙ্গেরি ফরেন অফিস কনসালটেশন অনুষ্ঠিত",
-    "one_liner": "ভারত এবং হাঙ্গেরি বুদাপেস্টে তাদের দ্বাদশ ফরেন অফিস কনসালটেশন সম্পন্ন করেছে, যেখানে ২০২৭-২০২৮ সালের অ্যাকশন প্ল্যান নিয়ে আলোচনা শুরু হয়েছে।",
-    "summary": "২০২৬ সালের ১৪ ডিসেম্বর বুদাপেস্টে ভারত-হাঙ্গেরি ফরেন অফিস কনসালটেশনের দ্বাদশ পর্ব অনুষ্ঠিত হয়। ভারতীয় প্রতিনিধি দলের নেতৃত্ব দেন সেক্রেটারি (ওয়েস্ট) সিবি জর্জ এবং হাঙ্গেরির দলের নেতৃত্ব দেন স্টেট সেক্রেটারি ক্লারা ব্রুয়ার। উভয় পক্ষ বাণিজ্য, প্রতিরক্ষা, জল ব্যবস্থাপনা, মহাকাশ এবং বিজ্ঞানের ক্ষেত্রে দ্বিপাক্ষিক সম্পর্ক পর্যালোচনা করে এবং ২০২৭-২০২৮ সালের অ্যাকশন প্ল্যান নিয়ে আলোচনা শুরু করে। এছাড়া ভারত-ইইউ এফটিএ (FTA), ভিসেগ্রাড গ্রুপ সহযোগিতা এবং ভারত-মধ্যপ্রাচ্য-ইউরোপ অর্থনৈতিক করিডোর নিয়েও আলোচনা হয়েছে।",
-    "points": [
-     "২০২৬ সালের ১৪ ডিসেম্বর বুদাপেস্টে দ্বাদশ FOC অনুষ্ঠিত হয়েছে।",
-     "ভারতীয় প্রতিনিধি দলের নেতৃত্বে ছিলেন সেক্রেটারি (ওয়েস্ট) সিবি জর্জ; হাঙ্গেরির পক্ষে ছিলেন স্টেট সেক্রেটারি ক্লারা ব্রুয়ার।",
-     "২০২৭-২০২৮ সালের ভারত-হাঙ্গেরি অ্যাকশন প্ল্যান নিয়ে আলোচনা শুরু হয়েছে।",
-     "বাণিজ্য, প্রতিরক্ষা, মহাকাশ, বিজ্ঞান, এআই (AI) এবং ভিসেগ্রাড গ্রুপ (V4) সহযোগিতা সহ গুরুত্বপূর্ণ ক্ষেত্রগুলো নিয়ে আলোচনা হয়েছে।"
-    ],
-    "static_gk": "হাঙ্গেরির রাজধানী হলো বুদাপেস্ট এবং এর মুদ্রা হলো হাঙ্গেরিয়ান ফোরিন্ট।",
-    "mcqs": [
-     {
-      "question": "২০২৬ সালের ডিসেম্বরে ভারত-হাঙ্গেরি ফরেন অফিস কনসালটেশনের দ্বাদশ পর্ব কোথায় অনুষ্ঠিত হয়েছিল?",
-      "options": [
-       "নয়াদিল্লি",
-       "বুদাপেস্ট",
-       "ভিয়েনা",
-       "ওয়ারশ"
-      ],
-      "explanation": "২০২৬ সালের ১৪ ডিসেম্বর বুদাপেস্টে ভারত-হাঙ্গেরি ফরেন অফিস কনসালটেশনের দ্বাদশ পর্ব অনুষ্ঠিত হয়েছিল।"
-     },
-     {
-      "question": "দ্বাদশ ভারত-হাঙ্গেরি ফরেন অফিস কনসালটেশনে ভারতীয় প্রতিনিধি দলের নেতৃত্ব কে দিয়েছিলেন?",
-      "options": [
-       "বিক্রম মিশ্রি",
-       "সিবি জর্জ",
-       "বিনয় মোহন কোয়াত্রা",
-       "ড. এস. জয়শঙ্কর"
-      ],
-      "explanation": "ভারতীয় প্রতিনিধি দলের নেতৃত্ব দিয়েছিলেন বিদেশ মন্ত্রকের সেক্রেটারি (ওয়েস্ট) শ্রী সিবি জর্জ।"
-     }
-    ]
-   },
-   "hi": {
-    "title": "बुडापेस्ट में 12वीं भारत-हंगरी विदेश कार्यालय परामर्श बैठक आयोजित",
-    "one_liner": "भारत और हंगरी ने बुडापेस्ट में अपना 12वां विदेश कार्यालय परामर्श आयोजित किया, जिसमें 2027-2028 के लिए कार्य योजना पर चर्चा शुरू की गई।",
-    "summary": "भारत-हंगरी विदेश कार्यालय परामर्श (FOC) का 12वां दौर 14 दिसंबर 2026 को बुडापेस्ट में हुआ। सचिव (पश्चिम) सिबी जॉर्ज ने भारतीय प्रतिनिधिमंडल का नेतृत्व किया, जबकि राज्य सचिव क्लारा ब्रुअर ने हंगरी की टीम का नेतृत्व किया। दोनों पक्षों ने व्यापार, रक्षा, जल प्रबंधन, अंतरिक्ष और विज्ञान में द्विपक्षीय संबंधों की समीक्षा की और 2027-2028 के लिए कार्य योजना पर चर्चा शुरू की। वार्ता में भारत-EU FTA, विसेग्राद समूह (Visegrád Group) सहयोग और भारत-मध्य पूर्व-यूरोप आर्थिक गलियारे पर भी चर्चा हुई।",
-    "points": [
-     "12वीं FOC 14 दिसंबर 2026 को बुडापेस्ट में आयोजित की गई।",
-     "भारतीय प्रतिनिधिमंडल का नेतृत्व सचिव (पश्चिम) सिबी जॉर्ज ने किया; हंगेरियन पक्ष का नेतृत्व राज्य सचिव क्लारा ब्रुअर ने किया।",
-     "2027-2028 के लिए भारत-हंगरी कार्य योजना पर चर्चा शुरू की गई।",
-     "व्यापार, रक्षा, अंतरिक्ष, विज्ञान, AI और विसेग्राद समूह (V4) सहयोग सहित प्रमुख क्षेत्रों को कवर किया गया।"
-    ],
-    "static_gk": "हंगरी की राजधानी बुडापेस्ट है और इसकी मुद्रा हंगेरियन फोरिंट है।",
-    "mcqs": [
-     {
-      "question": "दिसंबर 2026 में 12वां भारत-हंगरी विदेश कार्यालय परामर्श कहां आयोजित किया गया था?",
-      "options": [
-       "नई दिल्ली",
-       "बुडापेस्ट",
-       "वियना",
-       "वारसॉ"
-      ],
-      "explanation": "12वां भारत-हंगरी विदेश कार्यालय परामर्श 14 दिसंबर 2026 को बुडापेस्ट में आयोजित किया गया था।"
-     },
-     {
-      "question": "12वें भारत-हंगरी विदेश कार्यालय परामर्श में भारतीय प्रतिनिधिमंडल का नेतृत्व किसने किया?",
-      "options": [
-       "विक्रम मिस्री",
-       "सिबी जॉर्ज",
-       "विनय मोहन क्वात्रा",
-       "डॉ. एस. जयशंकर"
-      ],
-      "explanation": "भारतीय प्रतिनिधिमंडल का नेतृत्व विदेश मंत्रालय में सचिव (पश्चिम) श्री सिबी जॉर्ज ने किया।"
-     }
-    ]
-   },
-   "mr": {
-    "title": "बुडापेस्ट येथे १२ वी भारत-हंगेरी परराष्ट्र कार्यालय सल्लामसलत संपन्न",
-    "one_liner": "भारत आणि हंगेरीने बुडापेस्ट येथे १२ वी परराष्ट्र कार्यालय सल्लामसलत (Foreign Office Consultations) आयोजित केली असून २०२७-२०२८ च्या कृती आराखड्यावर चर्चा सुरू केली आहे.",
-    "summary": "भारत-हंगेरी परराष्ट्र कार्यालय सल्लामसलतीची १२ वी फेरी १४ डिसेंबर २०२६ रोजी बुडापेस्ट येथे पार पडली. भारतीय शिष्टमंडळाचे नेतृत्व सचिव (पश्चिम) सिबी जॉर्ज यांनी केले, तर हंगेरीच्या टीमचे नेतृत्व राज्य सचिव क्लारा ब्रुअर यांनी केले. दोन्ही बाजूंनी व्यापार, संरक्षण, जलव्यवस्थापन, अंतराळ आणि विज्ञान या क्षेत्रांतील द्विपक्षीय संबंधांचा आढावा घेतला आणि २०२७-२०२८ च्या कृती आराखड्यावर चर्चा सुरू केली. चर्चेत भारत-EU FTA, विसेग्राड ग्रुप (Visegrád Group) सहकार्य आणि भारत-मध्य पूर्व-युरोप आर्थिक कॉरिडॉरचाही समावेश होता.",
-    "points": [
-     "१२ वी FOC १४ डिसेंबर २०२६ रोजी बुडापेस्ट येथे आयोजित.",
-     "भारतीय शिष्टमंडळाचे नेतृत्व सचिव (पश्चिम) सिबी जॉर्ज यांनी तर हंगेरियन बाजूचे नेतृत्व राज्य सचिव क्लारा ब्रुअर यांनी केले.",
-     "भारत-हंगेरी २०२७-२०२८ कृती आराखड्यावर चर्चा सुरू केली.",
-     "व्यापार, संरक्षण, अंतराळ, विज्ञान, AI आणि विसेग्राड ग्रुप (V4) सहकार्य यांसारख्या प्रमुख क्षेत्रांचा समावेश."
-    ],
-    "static_gk": "हंगेरीची राजधानी बुडापेस्ट आहे आणि तिचे चलन हंगेरियन फोरिंट आहे.",
-    "mcqs": [
-     {
-      "question": "डिसेंबर २०२६ मध्ये १२ वी भारत-हंगेरी परराष्ट्र कार्यालय सल्लामसलत कोठे आयोजित करण्यात आली होती?",
-      "options": [
-       "नवी दिल्ली",
-       "बुडापेस्ट",
-       "व्हिएन्ना",
-       "वॉर्सा"
-      ],
-      "explanation": "१२ वी भारत-हंगेरी परराष्ट्र कार्यालय सल्लामसलत १४ डिसेंबर २०२६ रोजी बुडापेस्ट येथे आयोजित करण्यात आली होती."
-     },
-     {
-      "question": "१२ व्या भारत-हंगेरी परराष्ट्र कार्यालय सल्लामसलतीमध्ये भारतीय शिष्टमंडळाचे नेतृत्व कोणी केले?",
-      "options": [
-       "विक्रम मिस्री",
-       "सिबी जॉर्ज",
-       "विनय मोहन क्वात्रा",
-       "डॉ. एस. जयशंकर"
-      ],
-      "explanation": "भारतीय शिष्टमंडळाचे नेतृत्व परराष्ट्र मंत्रालयातील सचिव (पश्चिम) श्री सिबी जॉर्ज यांनी केले."
-     }
-    ]
-   }
-  },
-  "entities": [
-   {
-    "name": "Ministry of External Affairs",
-    "short": "MEA",
-    "kind": "organisation",
-    "indian": true
-   },
-   {
-    "name": "Hungary",
-    "short": "",
-    "kind": "country",
-    "indian": false
-   },
-   {
-    "name": "European Union",
-    "short": "EU",
-    "kind": "organisation",
-    "indian": false
-   },
-   {
-    "name": "Visegrád Group",
-    "short": "V4",
-    "kind": "organisation",
-    "indian": false
-   }
-  ],
-  "importance": 7,
-  "gk": [
-   {
-    "en": "Ministry of External Affairs was established in 1946",
-    "bn": "বিদেশ মন্ত্রক প্রতিষ্ঠিত হয় 1946 সালে",
-    "hi": "विदेश मन्त्रालय की स्थापना: 1946",
-    "mr": "परराष्ट्र मंत्रालय (भारत) ची स्थापना: 1946"
-   },
-   {
-    "en": "Capital of Hungary: Budapest",
-    "bn": "হাঙ্গেরি-এর রাজধানী: বুদাপেস্ট",
-    "hi": "हंगरी की राजधानी: बुडापेस्ट",
-    "mr": "हंगेरी ची राजधानी: बुडापेस्ट"
-   },
-   {
-    "en": "Currency of Hungary: forint",
-    "hi": "हंगरी की मुद्रा: फ़ोरिंट",
-    "mr": "हंगेरी चे चलन: हंगेरियन फोरिंट"
-   },
-   {
-    "en": "Headquarters of European Union: Brussels",
-    "bn": "ইউরোপীয় ইউনিয়ন-এর সদর দপ্তর: ব্রাসেলস",
-    "hi": "यूरोपीय संघ का मुख्यालय: ब्रसेल्स",
-    "mr": "युरोपीय संघ चे मुख्यालय: ब्रसेल्स"
-   },
-   {
-    "en": "European Union was established in 1993",
-    "bn": "ইউরোপীয় ইউনিয়ন প্রতিষ্ঠিত হয় 1993 সালে",
-    "hi": "यूरोपीय संघ की स्थापना: 1993",
-    "mr": "युरोपीय संघ ची स्थापना: 1993"
-   }
-  ]
- },
- {
-  "id": "33d2de7e4b84",
-  "date": "2026-12-15",
-  "time": "2026-12-15T22:06+05:30",
-  "region": "national",
-  "category": "international",
-  "tags": [
-   "UPSC",
-   "SSC",
-   "State PSC",
-   "Police Bharti"
-  ],
-  "source_name": "MEA",
-  "source_url": "https://www.mea.gov.in/press-releases?dtl/42064/IndiaVietnam_CounterTerrorism_Dialogue",
-  "answers": [
-   1,
-   2
-  ],
-  "langs": {
-   "en": {
-    "title": "India and Vietnam Hold Counter-Terrorism Dialogue in New Delhi",
-    "one_liner": "India and Vietnam conducted their bilateral Counter-Terrorism Dialogue in New Delhi to strengthen cooperation against cross-border terrorism.",
-    "summary": "The India-Vietnam Counter-Terrorism Dialogue was held in New Delhi on 15 December 2026. The Indian side was led by MEA Additional Secretary Dr. Suhel Ajaz Khan, and the Vietnamese side by Deputy Director General Lieutenant Colonel Le Ngoc Giap. Both nations condemned terrorism in all forms and discussed threat assessments, terror financing, and misuse of emerging technologies. The Vietnamese delegation also scheduled a visit to the National Security Guard headquarters.",
-    "points": [
-     "Dialogue conducted in New Delhi on 15 December 2026.",
-     "Indian delegation led by Dr. Suhel Ajaz Khan; Vietnamese side led by Lt. Col. Le Ngoc Giap.",
-     "Reviewed threats of cross-border terrorism, terror financing, and misuse of emerging technologies.",
-     "Vietnamese delegation scheduled to visit National Security Guard (NSG) headquarters on 16 December 2026."
-    ],
-    "static_gk": "",
-    "mcqs": [
-     {
-      "question": "Where was the India-Vietnam Counter-Terrorism Dialogue held on 15 December 2026?",
-      "options": [
-       "Hanoi",
-       "New Delhi",
-       "Da Nang",
-       "Mumbai"
-      ],
-      "explanation": "The India-Vietnam Counter-Terrorism Dialogue was held in New Delhi on 15 December 2026."
-     },
-     {
-      "question": "Which Indian security organisation's headquarters is the Vietnamese delegation visiting for capacity-building discussions?",
-      "options": [
-       "Central Reserve Police Force",
-       "Border Security Force",
-       "National Security Guard",
-       "Central Industrial Security Force"
-      ],
-      "explanation": "The Vietnamese delegation is visiting the headquarters of the National Security Guard (NSG) on 16 December 2026."
-     }
-    ]
-   },
-   "bn": {
-    "title": "নয়াদিল্লিতে ভারত ও ভিয়েতনামের সন্ত্রাসবাদ বিরোধী সংলাপ অনুষ্ঠিত",
-    "one_liner": "সীমান্তপারের সন্ত্রাসবাদের বিরুদ্ধে সহযোগিতা জোরদার করতে ভারত ও ভিয়েতনাম নয়াদিল্লিতে তাদের দ্বিপাক্ষিক সন্ত্রাসবাদ বিরোধী সংলাপ পরিচালনা করেছে।",
-    "summary": "২০২৬ সালের ১৫ ডিসেম্বর নয়াদিল্লিতে ভারত-ভিয়েতনাম সন্ত্রাসবাদ বিরোধী সংলাপ অনুষ্ঠিত হয়। ভারতীয় দলের নেতৃত্ব দেন বিদেশ মন্ত্রকের অতিরিক্ত সচিব ড. সুহেল আজাজ খান এবং ভিয়েতনামের দলের নেতৃত্ব দেন ডেপুটি ডিরেক্টর জেনারেল লেফটেন্যান্ট কর্নেল লে এনগক গিয়াপ। উভয় দেশই সব ধরনের সন্ত্রাসবাদের নিন্দা জানায় এবং হুমকির মূল্যায়ন, সন্ত্রাসবাদে অর্থায়ন এবং উদীয়মান প্রযুক্তির অপব্যবহার নিয়ে আলোচনা করে। ভিয়েতনামের প্রতিনিধি দল ন্যাশনাল সিকিউরিটি গার্ড (NSG) সদর দপ্তরে পরিদর্শনের পরিকল্পনাও করেছে।",
-    "points": [
-     "২০২৬ সালের ১৫ ডিসেম্বর নয়াদিল্লিতে সংলাপটি অনুষ্ঠিত হয়েছে।",
-     "ভারতীয় দলের নেতৃত্বে ছিলেন ড. সুহেল আজাজ খান; ভিয়েতনামের পক্ষে ছিলেন লে. কর্নেল লে এনগক গিয়াপ।",
-     "সীমান্তপারের সন্ত্রাসবাদ, সন্ত্রাসবাদে অর্থায়ন এবং উদীয়মান প্রযুক্তির অপব্যবহারের হুমকি পর্যালোচনা করা হয়েছে।",
-     "ভিয়েতনামের প্রতিনিধি দল ২০২৬ সালের ১৬ ডিসেম্বর ন্যাশনাল সিকিউরিটি গার্ড (NSG) সদর দপ্তর পরিদর্শনের পরিকল্পনা করেছে।"
-    ],
-    "static_gk": "",
-    "mcqs": [
-     {
-      "question": "২০২৬ সালের ১৫ ডিসেম্বর ভারত-ভিয়েতনাম সন্ত্রাসবাদ বিরোধী সংলাপ কোথায় অনুষ্ঠিত হয়েছিল?",
-      "options": [
-       "হ্যানয়",
-       "নয়াদিল্লি",
-       "দা নাং",
-       "মুম্বাই"
-      ],
-      "explanation": "২০২৬ সালের ১৫ ডিসেম্বর নয়াদিল্লিতে ভারত-ভিয়েতনাম সন্ত্রাসবাদ বিরোধী সংলাপ অনুষ্ঠিত হয়েছিল।"
-     },
-     {
-      "question": "ভিয়েতনামের প্রতিনিধি দল সক্ষমতা বৃদ্ধির আলোচনার জন্য কোন ভারতীয় নিরাপত্তা সংস্থার সদর দপ্তর পরিদর্শন করছে?",
-      "options": [
-       "সেন্ট্রাল রিজার্ভ পুলিশ ফোর্স",
-       "বর্ডার সিকিউরিটি ফোর্স",
-       "ন্যাশনাল সিকিউরিটি গার্ড",
-       "সেন্ট্রাল ইন্ডাস্ট্রিয়াল সিকিউরিটি ফোর্স"
-      ],
-      "explanation": "ভিয়েতনামের প্রতিনিধি দল ২০২৬ সালের ১৬ ডিসেম্বর ন্যাশনাল সিকিউরিটি গার্ড (NSG) সদর দপ্তর পরিদর্শন করছে।"
-     }
-    ]
-   },
-   "hi": {
-    "title": "भारत और वियतनाम ने नई दिल्ली में आतंकवाद विरोधी वार्ता आयोजित की",
-    "one_liner": "भारत और वियतनाम ने सीमा पार आतंकवाद के खिलाफ सहयोग को मजबूत करने के लिए नई दिल्ली में अपनी द्विपक्षीय आतंकवाद विरोधी वार्ता आयोजित की।",
-    "summary": "भारत-वियतनाम आतंकवाद विरोधी वार्ता 15 दिसंबर 2026 को नई दिल्ली में आयोजित की गई। भारतीय पक्ष का नेतृत्व विदेश मंत्रालय के अतिरिक्त सचिव डॉ. सुहेल एजाज खान ने किया और वियतनामी पक्ष का नेतृत्व उप महानिदेशक लेफ्टिनेंट कर्नल ले न्गोक जियाप ने किया। दोनों देशों ने सभी रूपों में आतंकवाद की निंदा की और खतरे के आकलन, आतंकी वित्तपोषण और उभरती प्रौद्योगिकियों के दुरुपयोग पर चर्चा की। वियतनामी प्रतिनिधिमंडल ने राष्ट्रीय सुरक्षा गार्ड (NSG) मुख्यालय का दौरा भी निर्धारित किया।",
-    "points": [
-     "वार्ता 15 दिसंबर 2026 को नई दिल्ली में आयोजित की गई।",
-     "भारतीय प्रतिनिधिमंडल का नेतृत्व डॉ. सुहेल एजाज खान ने किया; वियतनामी पक्ष का नेतृत्व लेफ्टिनेंट कर्नल ले न्गोक जियाप ने किया।",
-     "सीमा पार आतंकवाद, आतंकी वित्तपोषण और उभरती प्रौद्योगिकियों के दुरुपयोग के खतरों की समीक्षा की गई।",
-     "वियतनामी प्रतिनिधिमंडल 16 दिसंबर 2026 को राष्ट्रीय सुरक्षा गार्ड (NSG) मुख्यालय का दौरा करने वाला था।"
-    ],
-    "static_gk": "",
-    "mcqs": [
-     {
-      "question": "15 दिसंबर 2026 को भारत-वियतनाम आतंकवाद विरोधी वार्ता कहां आयोजित की गई थी?",
-      "options": [
-       "हनोई",
-       "नई दिल्ली",
-       "दा नांग",
-       "मुंबई"
-      ],
-      "explanation": "भारत-वियतनाम आतंकवाद विरोधी वार्ता 15 दिसंबर 2026 को नई दिल्ली में आयोजित की गई थी।"
-     },
-     {
-      "question": "वियतनामी प्रतिनिधिमंडल क्षमता निर्माण चर्चा के लिए किस भारतीय सुरक्षा संगठन के मुख्यालय का दौरा कर रहा है?",
-      "options": [
-       "केंद्रीय रिजर्व पुलिस बल",
-       "सीमा सुरक्षा बल",
-       "राष्ट्रीय सुरक्षा गार्ड",
-       "केंद्रीय औद्योगिक सुरक्षा बल"
-      ],
-      "explanation": "वियतनामी प्रतिनिधिमंडल 16 दिसंबर 2026 को राष्ट्रीय सुरक्षा गार्ड (NSG) के मुख्यालय का दौरा कर रहा है।"
-     }
-    ]
-   },
-   "mr": {
-    "title": "भारत आणि व्हिएतनाम यांच्यात नवी दिल्लीत दहशतवादविरोधी संवाद",
-    "one_liner": "भारत आणि व्हिएतनामने सीमापार दहशतवादाविरुद्ध सहकार्य मजबूत करण्यासाठी नवी दिल्लीत द्विपक्षीय दहशतवादविरोधी संवाद (Counter-Terrorism Dialogue) आयोजित केला.",
-    "summary": "भारत-व्हिएतनाम दहशतवादविरोधी संवाद १५ डिसेंबर २०२६ रोजी नवी दिल्लीत पार पडला. भारतीय बाजूचे नेतृत्व परराष्ट्र मंत्रालयाचे अतिरिक्त सचिव डॉ. सुहेल एजाज खान यांनी केले, तर व्हिएतनामी बाजूचे नेतृत्व उपमहासंचालक लेफ्टनंट कर्नल ले न्गोक गियाप यांनी केले. दोन्ही देशांनी सर्व प्रकारच्या दहशतवादाचा निषेध केला आणि धोक्यांचे मूल्यांकन, दहशतवादाला वित्तपुरवठा आणि उदयोन्मुख तंत्रज्ञानाचा गैरवापर यावर चर्चा केली. व्हिएतनामी शिष्टमंडळाने नॅशनल सिक्युरिटी गार्ड (NSG) मुख्यालयाला भेट देण्याचेही नियोजन केले आहे.",
-    "points": [
-     "संवाद १५ डिसेंबर २०२६ रोजी नवी दिल्लीत आयोजित.",
-     "भारतीय शिष्टमंडळाचे नेतृत्व डॉ. सुहेल एजाज खान यांनी तर व्हिएतनामी बाजूचे नेतृत्व लेफ्टनंट कर्नल ले न्गोक गियाप यांनी केले.",
-     "सीमापार दहशतवाद, दहशतवादाला वित्तपुरवठा आणि उदयोन्मुख तंत्रज्ञानाचा गैरवापर या धोक्यांचा आढावा घेतला.",
-     "व्हिएतनामी शिष्टमंडळाने १६ डिसेंबर २०२६ रोजी नॅशनल सिक्युरिटी गार्ड (NSG) मुख्यालयाला भेट देण्याचे नियोजन केले आहे."
-    ],
-    "static_gk": "नाही",
-    "mcqs": [
-     {
-      "question": "१५ डिसेंबर २०२६ रोजी भारत-व्हिएतनाम दहशतवादविरोधी संवाद कोठे आयोजित करण्यात आला होता?",
-      "options": [
-       "हनोई",
-       "नवी दिल्ली",
-       "दा नांग",
-       "मुंबई"
-      ],
-      "explanation": "भारत-व्हिएतनाम दहशतवादविरोधी संवाद १५ डिसेंबर २०२६ रोजी नवी दिल्लीत आयोजित करण्यात आला होता."
-     },
-     {
-      "question": "व्हिएतनामी शिष्टमंडळ क्षमता बांधणी चर्चेसाठी कोणत्या भारतीय सुरक्षा संस्थेच्या मुख्यालयाला भेट देत आहे?",
-      "options": [
-       "केंद्रीय राखीव पोलीस दल (CRPF)",
-       "सीमा सुरक्षा दल (BSF)",
-       "नॅशनल सिक्युरिटी गार्ड (NSG)",
-       "केंद्रीय औद्योगिक सुरक्षा दल (CISF)"
-      ],
-      "explanation": "व्हिएतनामी शिष्टमंडळ १६ डिसेंबर २०२६ रोजी नॅशनल सिक्युरिटी गार्ड (NSG) मुख्यालयाला भेट देत आहे."
-     }
-    ]
-   }
-  },
-  "entities": [
-   {
-    "name": "Ministry of External Affairs",
-    "short": "MEA",
-    "kind": "organisation",
-    "indian": true
-   },
-   {
-    "name": "Vietnam",
-    "short": "",
-    "kind": "country",
-    "indian": false
-   },
-   {
-    "name": "National Security Guard",
-    "short": "NSG",
-    "kind": "organisation",
-    "indian": true
-   }
-  ],
-  "importance": 7,
-  "gk": [
-   {
-    "en": "Ministry of External Affairs was established in 1946",
-    "bn": "বিদেশ মন্ত্রক প্রতিষ্ঠিত হয় 1946 সালে",
-    "hi": "विदेश मन्त्रालय की स्थापना: 1946",
-    "mr": "परराष्ट्र मंत्रालय (भारत) ची स्थापना: 1946"
-   },
-   {
-    "en": "Capital of Vietnam: Hanoi",
-    "bn": "ভিয়েতনাম-এর রাজধানী: হ্যানয়",
-    "hi": "वियतनाम की राजधानी: हनोई",
-    "mr": "व्हियेतनाम ची राजधानी: हनोई"
-   },
-   {
-    "en": "Currency of Vietnam: Vietnamese đồng",
-    "hi": "वियतनाम की मुद्रा: वियतनामी दोंग",
-    "mr": "व्हियेतनाम चे चलन: व्हियेतनामी डाँग"
-   },
-   {
-    "en": "Headquarters of National Security Guard: New Delhi",
-    "bn": "ন্যাশনাল সিকিউরিটি গার্ড-এর সদর দপ্তর: নয়াদিল্লি",
-    "hi": "राष्ट्रीय सुरक्षा प्रहरी का मुख्यालय: नई दिल्ली",
-    "mr": "राष्ट्रीय सुरक्षा रक्षक चे मुख्यालय: नवी दिल्ली"
-   },
-   {
-    "en": "National Security Guard was established in 1986",
-    "bn": "ন্যাশনাল সিকিউরিটি গার্ড প্রতিষ্ঠিত হয় 1986 সালে",
-    "hi": "राष्ट्रीय सुरक्षा प्रहरी की स्थापना: 1986",
-    "mr": "राष्ट्रीय सुरक्षा रक्षक ची स्थापना: 1986"
    }
   ]
  },
