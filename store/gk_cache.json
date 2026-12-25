@@ -5680,5 +5680,31 @@
 "organisation:True:cochin port authority": {
 "at": "2026-12-24",
 "facts": []
+},
+"organisation:False:international renewable energy agency": {
+"at": "2026-12-25",
+"facts": [
+{
+"en": "Headquarters of International Renewable Energy Agency: Masdar City"
+},
+{
+"en": "International Renewable Energy Agency was established in 2009"
+}
+]
+},
+"organisation:True:naval science and technological laboratory": {
+"at": "2026-12-25",
+"facts": []
+},
+"organisation:True:naval physical and oceanographic laboratory": {
+"at": "2026-12-25",
+"facts": [
+{
+"en": "Headquarters of Naval Physical and Oceanographic Laboratory: Kochi"
+},
+{
+"en": "Naval Physical and Oceanographic Laboratory was established in 1958"
+}
+]
 }
 }

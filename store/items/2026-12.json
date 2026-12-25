@@ -1,5 +1,1265 @@
 [
  {
+  "id": "1db5c6ab4df3",
+  "date": "2026-12-25",
+  "time": "2026-12-25T13:27+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355141",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Women’s Reservation and Progress Milestones in 2026",
+    "one_liner": "The Constitution (One Hundred and Seventh Amendment) Act, 2026 enables one-third reservation for women in the Lok Sabha and State Legislative Assemblies.",
+    "summary": "The year 2026 marked significant milestones for women's leadership and welfare in India, highlighted by the enactment of the Constitution (One Hundred and Seventh Amendment) Act, 2026, which introduces one-third reservation for women in the Lok Sabha and Legislative Assemblies after delimitation. The Gender Budget Statement allocated Rs. 5.01 lakh crore across 53 Ministries, Departments and 5 Union Territories. Other notable achievements include 3.76 crore Lakhpati Didis, over 1 crore HPV vaccine doses administered, and 19 women honoured with Padma Awards.",
+    "points": [
+     "The Constitution (One Hundred and Seventh Amendment) Act, 2026 received Presidential assent on 12 December 2026.",
+     "The Gender Budget Statement for 2026-27 reported an allocation of Rs. 5.01 lakh crore.",
+     "Female Labour Force Participation Rate stood at 40.0% in usual status for women aged 15 years and above as per PLFS 2025.",
+     "Nineteen women were named among the Padma Awards 2026 recipients."
+    ],
+    "static_gk": "N Rajam received the Padma Vibhushan in 2026 for art.",
+    "mcqs": [
+     {
+      "question": "Which constitutional amendment act enabled one-third reservation for women in the Lok Sabha and State Legislative Assemblies in 2026?",
+      "options": [
+       "Constitution (One Hundred and Fifth Amendment) Act, 2026",
+       "Constitution (One Hundred and Sixth Amendment) Act, 2026",
+       "Constitution (One Hundred and Seventh Amendment) Act, 2026",
+       "Constitution (One Hundred and Eighth Amendment) Act, 2026"
+      ],
+      "explanation": "The Constitution (One Hundred and Seventh Amendment) Act, 2026 enables one-third reservation for women in the Lok Sabha and Legislative Assemblies."
+     },
+     {
+      "question": "What was the total allocation reported in the Gender Budget Statement of 2026-27?",
+      "options": [
+       "Rs. 4.01 lakh crore",
+       "Rs. 5.01 lakh crore",
+       "Rs. 6.01 lakh crore",
+       "Rs. 3.01 lakh crore"
+      ],
+      "explanation": "The Gender Budget Statement of 2026-27 reported an allocation of Rs. 5.01 lakh crore for the welfare of women and girls."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মহিলাদের সংরক্ষণ এবং ২০২৬ সালের অগ্রগতির মাইলফলক",
+    "one_liner": "সংবিধান (একশ সপ্তম সংশোধন) আইন, ২০২৬ (Constitution (One Hundred and Seventh Amendment) Act, 2026) লোকসভা এবং রাজ্য বিধানসভাগুলিতে মহিলাদের জন্য এক-তৃতীয়াংশ সংরক্ষণের ব্যবস্থা করেছে।",
+    "summary": "২০২৬ সাল ভারতে মহিলাদের নেতৃত্ব এবং কল্যাণের জন্য উল্লেখযোগ্য মাইলফলক চিহ্নিত করেছে, যার প্রধান দিকটি হল সংবিধান (একশ সপ্তম সংশোধন) আইন, ২০২৬ (Constitution (One Hundred and Seventh Amendment) Act, 2026)-এর প্রবর্তন, যা সীমানা পুনর্নির্ধারণের পর লোকসভা এবং বিধানসভাগুলিতে মহিলাদের জন্য এক-তৃতীয়াংশ সংরক্ষণ প্রবর্তন করে। জেন্ডার বাজেট বিবৃতিতে ৫৩টি মন্ত্রক, বিভাগ এবং ৫টি কেন্দ্রশাসিত অঞ্চলে ৫.০১ লক্ষ কোটি টাকা বরাদ্দ করা হয়েছে। অন্যান্য উল্লেখযোগ্য অর্জনের মধ্যে রয়েছে ৩.৭৬ কোটি লখপতি দিদি, ১ কোটির বেশি এইচপিভি ভ্যাকসিনের ডোজ প্রদান এবং ১৯ জন মহিলাকে পদ্ম পুরস্কারে ভূষিত করা।",
+    "points": [
+     "সংবিধান (একশ সপ্তম সংশোধন) আইন, ২০২৬ (Constitution (One Hundred and Seventh Amendment) Act, 2026) ২০২৬ সালের ১২ ডিসেম্বর রাষ্ট্রপতির সম্মতি লাভ করে।",
+     "২০২৬-২৭ সালের জেন্ডার বাজেট বিবৃতিতে ৫.০১ লক্ষ কোটি টাকা বরাদ্দের কথা জানানো হয়েছে।",
+     "PLFS ২০২৫ অনুযায়ী ১৫ বছর বা তার বেশি বয়সী মহিলাদের জন্য প্রচলিত অবস্থায় মহিলা শ্রমশক্তি অংশগ্রহণ হার ছিল ৪০.০ শতাংশ।",
+     "পদ্ম পুরস্কার ২০২৬ প্রাপকদের মধ্যে ১৯ জন মহিলার নাম ঘোষণা করা হয়েছে।"
+    ],
+    "static_gk": "এন রাজম (N Rajam) শিল্পকলায় অবদানের জন্য ২০২৬ সালে পদ্মভূষণ লাভ করেন।",
+    "mcqs": [
+     {
+      "question": "কোন সাংবিধানিক সংশোধন আইন ২০২৬ সালে লোকসভা এবং রাজ্য বিধানসভাগুলিতে মহিলাদের জন্য এক-তৃতীয়াংশ সংরক্ষণ নিশ্চিত করেছে?",
+      "options": [
+       "সংবিধান (একশ পঞ্চম সংশোধন) আইন, ২০২৬ (Constitution (One Hundred and Fifth Amendment) Act, 2026)",
+       "সংবিধান (একশ ষষ্ঠ সংশোধন) আইন, ২০২৬ (Constitution (One Hundred and Sixth Amendment) Act, 2026)",
+       "সংবিধান (একশ সপ্তম সংশোধন) আইন, ২০২৬ (Constitution (One Hundred and Seventh Amendment) Act, 2026)",
+       "সংবিধান (একশ অষ্টম সংশোধন) আইন, ২০২৬ (Constitution (One Hundred and Eighth Amendment) Act, 2026)"
+      ],
+      "explanation": "সংবিধান (একশ সপ্তম সংশোধন) আইন, ২০২৬ (Constitution (One Hundred and Seventh Amendment) Act, 2026) লোকসভা এবং বিধানসভাগুলিতে মহিলাদের জন্য এক-তৃতীয়াংশ সংরক্ষণের ব্যবস্থা করেছে।"
+     },
+     {
+      "question": "২০২৬-২৭ সালের জেন্ডার বাজেট বিবৃতিতে মোট কত টাকা বরাদ্দের কথা বলা হয়েছিল?",
+      "options": [
+       "৪.০১ লক্ষ কোটি টাকা",
+       "৫.০১ লক্ষ কোটি টাকা",
+       "৬.০১ লক্ষ কোটি টাকা",
+       "৩.০১ লক্ষ কোটি টাকা"
+      ],
+      "explanation": "মহিলা ও শিশুদের কল্যাণের জন্য ২০২৬-২৭ সালের জেন্ডার বাজেট বিবৃতিতে ৫.০১ লক্ষ কোটি টাকা বরাদ্দের কথা জানানো হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "महिलाओं का आरक्षण और 2026 में प्रगति के मील के पत्थर",
+    "one_liner": "संविधान (एक सौ सातवां संशोधन) अधिनियम, 2026 लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए एक तिहाई आरक्षण सक्षम बनाता है।",
+    "summary": "वर्ष 2026 भारत में महिलाओं के नेतृत्व और कल्याण के लिए महत्वपूर्ण मील के पत्थर साबित हुआ, जिसे संविधान (एक सौ सातवां संशोधन) अधिनियम, 2026 के अधिनियमन द्वारा उजागर किया गया, जो परिसीमन के बाद लोकसभा और विधानसभाओं में महिलाओं के लिए एक तिहाई आरक्षण पेश करता है। जेंडर बजट स्टेटमेंट ने 53 मंत्रालयों, विभागों और 5 केंद्र शासित प्रदेशों में 5.01 लाख करोड़ रुपये आवंटित किए। अन्य उल्लेखनीय उपलब्धियों में 3.76 करोड़ लखपति दीदियां, 1 करोड़ से अधिक एचपीवी वैक्सीन की खुराक दी जाना और 19 महिलाओं को पद्म पुरस्कारों से सम्मानित किया जाना शामिल है।",
+    "points": [
+     "संविधान (एक सौ सातवां संशोधन) अधिनियम, 2026 को 12 दिसंबर 2026 को राष्ट्रपति की सहमति प्राप्त हुई।",
+     "वर्ष 2026-27 के लिए जेंडर बजट स्टेटमेंट ने 5.01 लाख करोड़ रुपये के आवंटन की सूचना दी।",
+     "पीएलएफएस (PLFS) 2025 के अनुसार 15 वर्ष और उससे अधिक आयु की महिलाओं के लिए सामान्य स्थिति में महिला श्रम बल भागीदारी दर 40.0% रही।",
+     "पद्म पुरस्कार 2026 प्राप्तकर्ताओं में उन्नीस महिलाओं के नाम शामिल थे।"
+    ],
+    "static_gk": "एन राजम (N Rajam) को कला के लिए 2026 में पद्म विभूषण से सम्मानित किया गया।",
+    "mcqs": [
+     {
+      "question": "किस संवैधानिक संशोधन अधिनियम ने 2026 में लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए एक तिहाई आरक्षण सक्षम किया?",
+      "options": [
+       "संविधान (एक सौ पांचवां संशोधन) अधिनियम, 2026",
+       "संविधान (एक सौ छठा संशोधन) अधिनियम, 2026",
+       "संविधान (एक सौ सातवां संशोधन) अधिनियम, 2026",
+       "संविधान (एक सौ आठवां संशोधन) अधिनियम, 2026"
+      ],
+      "explanation": "संविधान (एक सौ सातवां संशोधन) अधिनियम, 2026 लोकसभा और विधानसभाओं में महिलाओं के लिए एक तिहाई आरक्षण सक्षम बनाता है।"
+     },
+     {
+      "question": "वर्ष 2026-27 के जेंडर बजट स्टेटमेंट में कुल कितना आवंटन बताया गया था?",
+      "options": [
+       "4.01 लाख करोड़ रुपये",
+       "5.01 लाख करोड़ रुपये",
+       "6.01 लाख करोड़ रुपये",
+       "3.01 लाख करोड़ रुपये"
+      ],
+      "explanation": "वर्ष 2026-27 के जेंडर बजट स्टेटमेंट में 5.01 लाख करोड़ रुपये के आवंटन की सूचना दी गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "2026 मधील महिला आरक्षण आणि प्रगतीचे महत्त्वाचे टप्पे",
+    "one_liner": "संविधान (एकशे सातवी दुरुस्ती) अधिनियम, 2026 द्वारे लोकसभा आणि राज्य विधानसभांमध्ये महिलांसाठी एक-तृतीयांश आरक्षणाची तरतूद केली आहे.",
+    "summary": "2026 हे वर्ष भारतातील महिलांचे नेतृत्व आणि कल्याणासाठी महत्त्वाच्या टप्प्यांचे ठरले, ज्यामध्ये परिसीमनानंतर लोकसभा आणि विधानसभांमध्ये महिलांसाठी एक-तृतीयांश आरक्षण लागू करणाऱ्या संविधान (एकशे सातवी दुरुस्ती) अधिनियम, 2026 (Constitution (One Hundred and Seventh Amendment) Act, 2026) चा समावेश आहे. जेंडर बजेट स्टेटमेंटमध्ये 53 मंत्रालये, विभाग आणि 5 केंद्रशासित प्रदेशांमध्ये 5.01 लाख कोटी रुपयांची तरतूद करण्यात आली. इतर महत्त्वाच्या कामगिरींमध्ये 3.76 कोटी लखपती दिदी, 1 कोटींहून अधिक एचपीव्ही (HPV) लस डोस देणे आणि 19 महिलांना पद्म पुरस्कारांनी सन्मानित करणे यांचा समावेश आहे.",
+    "points": [
+     "संविधान (एकशे सातवी दुरुस्ती) अधिनियम, 2026 ला 12 डिसेंबर 2026 रोजी राष्ट्रपतींची मंजुरी मिळाली.",
+     "2026-27 साठीच्या जेंडर बजेट स्टेटमेंटमध्ये 5.01 लाख कोटी रुपयांच्या निधीची नोंद करण्यात आली.",
+     "PLFS 2025 नुसार 15 वर्षे आणि त्याहून अधिक वयाच्या महिलांसाठी सामान्य स्थितीत महिला श्रमशक्ती सहभाग दर 40.0% होता.",
+     "पद्म पुरस्कार 2026 च्या विजेत्यांमध्ये 19 महिलांचा समावेश होता."
+    ],
+    "static_gk": "एन राजम यांना 2026 मध्ये कला क्षेत्रासाठी पद्मविभूषण मिळाला.",
+    "mcqs": [
+     {
+      "question": "2026 मध्ये लोकसभा आणि राज्य विधानसभांमध्ये महिलांसाठी एक-तृतीयांश आरक्षण कोणत्या घटनादुरुस्ती कायद्याद्वारे लागू करण्यात आले?",
+      "options": [
+       "संविधान (एकशे पाचवी दुरुस्ती) अधिनियम, 2026",
+       "संविधान (एकशे सहावी दुरुस्ती) अधिनियम, 2026",
+       "संविधान (एकशे सातवी दुरुस्ती) अधिनियम, 2026",
+       "संविधान (एकशे आठवी दुरुस्ती) अधिनियम, 2026"
+      ],
+      "explanation": "संविधान (एकशे सातवी दुरुस्ती) अधिनियम, 2026 द्वारे लोकसभा आणि विधानसभांमध्ये महिलांसाठी एक-तृतीयांश आरक्षणाची तरतूद केली आहे."
+     },
+     {
+      "question": "2026-27 च्या जेंडर बजेट स्टेटमेंटमध्ये एकूण किती रक्कमेची तरतूद नोंदवली गेली?",
+      "options": [
+       "रु. 4.01 लाख कोटी",
+       "रु. 5.01 लाख कोटी",
+       "रु. 6.01 लाख कोटी",
+       "रु. 3.01 लाख कोटी"
+      ],
+      "explanation": "2026-27 च्या जेंडर बजेट स्टेटमेंटमध्ये महिला आणि मुलींच्या कल्याणासाठी 5.01 लाख कोटी रुपयांची तरतूद करण्यात आली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Defence Academy",
+    "short": "NDA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 10,
+  "gk": []
+ },
+ {
+  "id": "e24ddd1aad5f",
+  "date": "2026-12-25",
+  "time": "2026-12-25T13:27+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355157",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Ministry of Ayush Year End Review 2026 Milestones",
+    "one_liner": "Ministry of Ayush achieved major milestones in 2026, allocating Rs. 4,408.93 crore and expanding healthcare networks to 25,246 facilities.",
+    "summary": "The Ministry of Ayush reviewed its key achievements for 2026, highlighting the expansion of Ayush healthcare infrastructure to 25,246 facilities and 12,500 Ayushman Arogya Mandirs. Patient access through Ayushman Arogya Mandirs grew from 5.08 crore to 12.65 crore. The Union Budget 2026-27 allocated Rs. 4,408.93 crore to the Ministry, which included Rs. 1,300 crore under the National Ayush Mission. Furthermore, 21 December was designated to be celebrated annually as Siddha Day.",
+    "points": [
+     "The Ayush healthcare network expanded to 25,246 facilities and 12,500 Ayushman Arogya Mandirs.",
+     "Total allocation to the Ministry of Ayush for 2026-27 stands at Rs. 4,408.93 crore.",
+     "National Ayush Mission received an allocation of Rs. 1,300 crore.",
+     "21 December will be celebrated as Siddha Day every year."
+    ],
+    "static_gk": "The Ministry of Ayush was formed on 9 November 2014.",
+    "mcqs": [
+     {
+      "question": "What date will be celebrated as Siddha Day every year according to the 2026 review?",
+      "options": [
+       "21 December",
+       "21 June",
+       "18 February",
+       "26 January"
+      ],
+      "explanation": "21 December is to be celebrated as Siddha Day every year."
+     },
+     {
+      "question": "How much amount was allocated to the Ministry of Ayush for the year 2026-27?",
+      "options": [
+       "Rs. 2,588.47 crore",
+       "Rs. 4,408.93 crore",
+       "Rs. 1,300.00 crore",
+       "Rs. 6,40,699.24 lakh"
+      ],
+      "explanation": "Rs. 4,408.93 crore was allocated to the Ministry of Ayush for 2026-27."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আয়ুষ মন্ত্রকের (Ministry of Ayush) ২০২৬ সালের বার্ষিক পর্যালোচনার মাইলফলকসমূহ",
+    "one_liner": "আয়ুষ মন্ত্রক ২০২৬ সালে বড় বড় মাইলফলক অর্জন করেছে, যার মধ্যে ৪,৪০৮.৯৩ কোটি টাকা বরাদ্দ এবং ২৫,২৪৬টি সুবিধাযুক্ত স্থানে স্বাস্থ্যসেবা নেটওয়ার্কের সম্প্রসারণ অন্তর্ভুক্ত রয়েছে।",
+    "summary": "আয়ুষ মন্ত্রক ২০২৬ সালের তাদের প্রধান অর্জনগুলির পর্যালোচনা করেছে, যেখানে আয়ুষ স্বাস্থ্যসেবা পরিকাঠামো ২৫,২৪৬টি সুবিধা এবং ১২,৫০০টি আয়ুষ্মান আরোগ্য মন্দিরে (Ayushman Arogya Mandir) সম্প্রসারিত হওয়ার বিষয়টি তুলে ধরা হয়েছে। আয়ুষ্মান আরোগ্য মন্দিরের মাধ্যমে রোগীর পরিষেবা ৫.০৮ কোটি থেকে বেড়ে ১২.৬৫ কোটি হয়েছে। কেন্দ্রীয় বাজেট ২০২৬-২৭-এ মন্ত্রকটির জন্য ৪,৪০৮.৯৩ কোটি টাকা বরাদ্দ করা হয়েছে, যার মধ্যে ন্যাশনাল আয়ুষ মিশন (National Ayush Mission)-এর অধীনে ১,৩০০ কোটি টাকা অন্তর্ভুক্ত রয়েছে। এছাড়া, প্রতি বছর ২১ ডিসেম্বর তারিখটিকে সিদ্ধা দিবস (Siddha Day) হিসেবে উদযাপনের জন্য নির্ধারণ করা হয়েছে।",
+    "points": [
+     "আয়ুষ স্বাস্থ্যসেবা নেটওয়ার্ক প্রসারিত হয়ে ২৫,২৪৬টি সুবিধা এবং ১২,৫০০টি আয়ুষ্মান আরোগ্য মন্দিরে পৌঁছেছে।",
+     "২০২৬-২৭ সালের জন্য আয়ুষ মন্ত্রকের মোট বরাদ্দ ৪,৪০৮.৯৩ কোটি টাকা।",
+     "ন্যাশনাল আয়ুষ মিশন ১,৩০০ কোটি টাকা বরাদ্দ পেয়েছে।",
+     "প্রতি বছর ২১ ডিসেম্বর সিদ্ধা দিবস হিসেবে উদযাপিত হবে।"
+    ],
+    "static_gk": "আয়ুষ মন্ত্রক ২০১৪ সালের ৯ নভেম্বর গঠিত হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "২০২৬ সালের পর্যালোচনা অনুযায়ী প্রতি বছর কোন তারিখটি সিদ্ধা দিবস হিসেবে উদযাপিত হবে?",
+      "options": [
+       "২১ ডিসেম্বর",
+       "২১ জুন",
+       "১৮ ফেব্রুয়ারি",
+       "২৬ জানুয়ারি"
+      ],
+      "explanation": "প্রতি বছর ২১ ডিসেম্বর তারিখটিকে সিদ্ধা দিবস হিসেবে উদযাপনের সিদ্ধান্ত নেওয়া হয়েছে।"
+     },
+     {
+      "question": "২০২৬-২৭ সালের জন্য আয়ুষ মন্ত্রককে কত টাকা বরাদ্দ করা হয়েছিল?",
+      "options": [
+       "২,৫৮৮.৪৭ কোটি টাকা",
+       "৪,৪০৮.৯৩ কোটি টাকা",
+       "১,৩০০.০০ কোটি টাকা",
+       "৬,৪০,৬৯৯.২৪ লক্ষ টাকা"
+      ],
+      "explanation": "২০২৬-২৭ সালের জন্য আয়ুষ মন্ত্রককে ৪,৪০৮.৯৩ কোটি টাকা বরাদ্দ করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आयुष मंत्रालय वर्ष अंत समीक्षा 2026 के मील के पत्थर",
+    "one_liner": "आयुष मंत्रालय ने 2026 में प्रमुख मील के पत्थर हासिल किए, 4,408.93 करोड़ रुपये का आवंटन किया और स्वास्थ्य सेवा नेटवर्क को 25,246 सुविधाओं तक बढ़ाया।",
+    "summary": "आयुष मंत्रालय ने 2026 की अपनी प्रमुख उपलब्धियों की समीक्षा की, जिसमें आयुष स्वास्थ्य सेवा बुनियादी ढांचे के 25,246 सुविधाओं और 12,500 आयुष्मान आरोग्य मंदिरों तक विस्तार पर प्रकाश डाला गया। आयुष्मान आरोग्य मंदिरों के माध्यम से रोगी की पहुंच 5.08 करोड़ से बढ़कर 12.65 करोड़ हो गई। केंद्रीय बजट 2026-27 ने मंत्रालय को 4,408.93 करोड़ रुपये आवंटित किए, जिसमें राष्ट्रीय आयुष मिशन के तहत 1,300 करोड़ रुपये शामिल थे। इसके अलावा, 21 दिसंबर को प्रतिवर्ष सिद्ध दिवस के रूप में मनाने के लिए नामित किया गया था।",
+    "points": [
+     "आयुष स्वास्थ्य सेवा नेटवर्क 25,246 सुविधाओं और 12,500 आयुष्मान आरोग्य मंदिरों तक फैल गया।",
+     "वर्ष 2026-27 के लिए आयुष मंत्रालय को कुल आवंटन 4,408.93 करोड़ रुपये है।",
+     "राष्ट्रीय आयुष मिशन को 1,300 करोड़ रुपये का आवंटन प्राप्त हुआ।",
+     "21 दिसंबर को हर साल सिद्ध दिवस के रूप में मनाया जाएगा।"
+    ],
+    "static_gk": "आयुष मंत्रालय का गठन 9 नवंबर 2014 को हुआ था।",
+    "mcqs": [
+     {
+      "question": "2026 की समीक्षा के अनुसार किस तारीख को हर साल सिद्ध दिवस के रूप में मनाया जाएगा?",
+      "options": [
+       "21 दिसंबर",
+       "21 जून",
+       "18 फरवरी",
+       "26 जनवरी"
+      ],
+      "explanation": "21 दिसंबर को हर साल सिद्ध दिवस के रूप में मनाया जाना है।"
+     },
+     {
+      "question": "वर्ष 2026-27 के लिए आयुष मंत्रालय को कितनी राशि आवंटित की गई थी?",
+      "options": [
+       "2,588.47 करोड़ रुपये",
+       "4,408.93 करोड़ रुपये",
+       "1,300.00 करोड़ रुपये",
+       "6,40,699.24 लाख रुपये"
+      ],
+      "explanation": "वर्ष 2026-27 के लिए आयुष मंत्रालय को 4,408.93 करोड़ रुपये आवंटित किए गए थे।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आयुष मंत्रालयाचा 2026 वर्षाचा अखेरचा आढावा आणि महत्त्वाचे टप्पे",
+    "one_liner": "आयुष मंत्रालयाने (Ministry of Ayush) 2026 मध्ये 4,408.93 कोटी रुपयांची तरतूद करत आणि आरोग्य सुविधांचे नेटवर्क 25,246 केंद्रांपर्यंत विस्तारत मोठे टप्पे गाठले.",
+    "summary": "आयुष मंत्रालयाने 2026 मधील आपल्या प्रमुख कामगिरीचा आढावा घेतला, ज्यामध्ये आयुष आरोग्य पायाभूत सुविधांचा 25,246 केंद्रे आणि 12,500 आयुष्मान आरोग्य मंदिरांपर्यंत विस्तार करण्यात आला. आयुष्मान आरोग्य मंदिरांच्या माध्यमातून रुग्णांची संख्या 5.08 कोटींवरून 12.65 कोटींवर पोहोचली. केंद्रीय अर्थसंकल्प 2026-27 मध्ये आयुष मंत्रालयासाठी 4,408.93 कोटी रुपयांची तरतूद करण्यात आली, ज्यामध्ये राष्ट्रीय आयुष अभियानांतर्गत (National Ayush Mission) 1,300 कोटी रुपयांचा समावेश आहे. याशिवाय, दरवर्षी 21 डिसेंबर हा दिवस सिद्ध दिन (Siddha Day) म्हणून साजरा करण्याचे निश्चित करण्यात आले.",
+    "points": [
+     "आयुष आरोग्य नेटवर्कचा 25,246 केंद्रे आणि 12,500 आयुष्मान आरोग्य मंदिरांपर्यंत विस्तार झाला.",
+     "2026-27 साठी आयुष मंत्रालयासाठी एकूण तरतूद 4,408.93 कोटी रुपये आहे.",
+     "राष्ट्रीय आयुष अभियानाला 1,300 कोटी रुपयांची तरतूद मिळाली.",
+     "दरवर्षी 21 डिसेंबर हा सिद्ध दिन म्हणून साजरा केला जाईल."
+    ],
+    "static_gk": "आयुष मंत्रालयाची स्थापना 9 नोव्हेंबर 2014 रोजी झाली होती.",
+    "mcqs": [
+     {
+      "question": "2026 च्या आढाव्यानुसार दरवर्षी कोणता दिवस सिद्ध दिन म्हणून साजरा केला जाईल?",
+      "options": [
+       "21 डिसेंबर",
+       "21 जून",
+       "18 फेब्रुवारी",
+       "26 जानेवारी"
+      ],
+      "explanation": "दरवर्षी 21 डिसेंबर हा दिवस सिद्ध दिन म्हणून साजरा केला जाईल."
+     },
+     {
+      "question": "वर्ष 2026-27 साठी आयुष मंत्रालयाला किती रक्कम मंजूर करण्यात आली होती?",
+      "options": [
+       "रु. 2,588.47 कोटी",
+       "रु. 4,408.93 कोटी",
+       "रु. 1,300.00 कोटी",
+       "रु. 6,40,699.24 लाख"
+      ],
+      "explanation": "2026-27 साठी आयुष मंत्रालयाला 4,408.93 कोटी रुपये मंजूर करण्यात आले होते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Ayush",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "World Health Organization",
+    "short": "WHO",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of World Health Organization: Geneva",
+    "bn": "বিশ্ব স্বাস্থ্য সংস্থা-এর সদর দপ্তর: জেনেভা",
+    "hi": "विश्व स्वास्थ्य संगठन का मुख्यालय: जिनेवा",
+    "mr": "विश्व स्वास्थ्य संस्था चे मुख्यालय: जिनिव्हा"
+   },
+   {
+    "en": "World Health Organization was established in 1948",
+    "bn": "বিশ্ব স্বাস্থ্য সংস্থা প্রতিষ্ঠিত হয় 1948 সালে",
+    "hi": "विश्व स्वास्थ्य संगठन की स्थापना: 1948",
+    "mr": "विश्व स्वास्थ्य संस्था ची स्थापना: 1948"
+   }
+  ]
+ },
+ {
+  "id": "d8e6b873767b",
+  "date": "2026-12-25",
+  "time": "2026-12-25T13:27+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355155",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "MoHUA Conducts Virtual Workshop on Carbon Credits for ULBs",
+    "one_liner": "MoHUA organised a virtual workshop on carbon credits under the Urban Challenge Fund to help ULBs finance urban infrastructure.",
+    "summary": "The Department of Urban Development under the Ministry of Housing and Urban Affairs (MoHUA) organized a virtual workshop on carbon credits under the Urban Challenge Fund (UCF) on 24 December 2026. Municipal Commissioners and senior technical officials from 15 Urban Local Bodies (ULBs) participated to explore revenue generation from verified greenhouse gas emission reductions as a supplementary financing source for sectors like solid waste management, sewage treatment, and renewable energy.",
+    "points": [
+     "The virtual workshop was held on 24 December 2026 under the Urban Challenge Fund.",
+     "Municipal Commissioners and technical officials from 15 ULBs participated.",
+     "The initiative aims to leverage verified greenhouse gas emission reductions as project financing.",
+     "Eligible urban sectors include solid waste management, sewage treatment, renewable energy, and sustainable mobility."
+    ],
+    "static_gk": "The headquarters of the Ministry of Housing and Urban Affairs is located in New Delhi.",
+    "mcqs": [
+     {
+      "question": "Under which fund was the virtual workshop on carbon credits organized by MoHUA on 24 December 2026?",
+      "options": [
+       "Smart Cities Mission Fund",
+       "Urban Challenge Fund",
+       "Amrut Development Fund",
+       "National Urban Infrastructure Fund"
+      ],
+      "explanation": "The virtual workshop on carbon credits was organized under the Urban Challenge Fund (UCF)."
+     },
+     {
+      "question": "How many Urban Local Bodies were invited to participate in the MoHUA workshop on carbon credits?",
+      "options": [
+       "10 ULBs",
+       "15 ULBs",
+       "20 ULBs",
+       "25 ULBs"
+      ],
+      "explanation": "Municipal Commissioners and senior technical officials from 15 Urban Local Bodies (ULBs) were invited."
+     }
+    ]
+   },
+   "bn": {
+    "title": "MoHUA শহুরে স্থানীয় সংস্থাগুলির (ULB) জন্য কার্বন ক্রেডিট সংক্রান্ত ভার্চুয়াল কর্মশালা আয়োজন করেছে",
+    "one_liner": "বাসস্থান ও নগর বিষয়ক মন্ত্রক (MoHUA) শহুরে স্থানীয় সংস্থাগুলিকে (ULB) শহুরে পরিকাঠামো অর্জনে সহায়তা করার জন্য আর্বান চ্যালেঞ্জ ফান্ডের (Urban Challenge Fund) অধীনে কার্বন ক্রেডিট সম্পর্কিত একটি ভার্চুয়াল কর্মশালা আয়োজন করেছে।",
+    "summary": "বাসস্থান ও নগর বিষয়ক মন্ত্রকের (MoHUA) অধীনস্থ নগর উন্নয়ন বিভাগ ২০২৬ সালের ২৪ ডিসেম্বর আর্বান চ্যালেঞ্জ ফান্ডের (UCF) অধীনে কার্বন ক্রেডিট নিয়ে একটি ভার্চুয়াল কর্মশালার আয়োজন করে। কঠিন বর্জ্য ব্যবস্থাপনা, নিকাশি শোধন এবং পুনর্নবীকরণযোগ্য শক্তির মতো ক্ষেত্রগুলির জন্য সম্পূরক অর্থায়নের উৎস হিসেবে যাচাইকৃত গ্রীনহাউস গ্যাস নির্গমন হ্রাস থেকে রাজস্ব উৎপাদন অন্বেষণ করতে ১৫টি শহুরে স্থানীয় সংস্থার (ULB) মিউনিসিপ্যাল কমিশনার এবং সিনিয়র প্রযুক্তিগত আধিকারিকরা অংশগ্রহণ করেছিলেন।",
+    "points": [
+     "ভার্চুয়াল কর্মশালাটি ২০২৬ সালের ২৪ ডিসেম্বর আর্বান চ্যালেঞ্জ ফান্ডের (Urban Challenge Fund) অধীনে অনুষ্ঠিত হয়েছিল।",
+     "১৫টি ULB-এর মিউনিসিপ্যাল কমিশনার এবং প্রযুক্তিগত আধিকারিকরা অংশগ্রহণ করেছিলেন।",
+     "এই উদ্যোগের লক্ষ্য হল প্রকল্প অর্থায়ন হিসেবে যাচাইকৃত গ্রীনহাউস গ্যাস নির্গমন হ্রাসকে কাজে লাগানো।",
+     "উপযুক্ত শহুরে ক্ষেত্রগুলির মধ্যে রয়েছে কঠিন বর্জ্য ব্যবস্থাপনা, নিকাশি শোধন, পুনর্নবীকরণযোগ্য শক্তি এবং টেকসই গতিশীলতা।"
+    ],
+    "static_gk": "বাসস্থান ও নগর বিষয়ক মন্ত্রকের (Ministry of Housing and Urban Affairs) সদর দপ্তর নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন তহবিলের অধীনে ২০২৬ সালের ২৪ ডিসেম্বর MoHUA কার্বন ক্রেডিট সংক্রান্ত ভার্চুয়াল কর্মশালার আয়োজন করেছিল?",
+      "options": [
+       "স্মার্ট সিটিজ মিশন ফান্ড (Smart Cities Mission Fund)",
+       "আর্বান চ্যালেঞ্জ ফান্ড (Urban Challenge Fund)",
+       "অমৃত ডেভেলপমেন্ট ফান্ড (Amrut Development Fund)",
+       "ন্যাশনাল আরবান ইনফ্রাস্ট্রাকচার ফান্ড (National Urban Infrastructure Fund)"
+      ],
+      "explanation": "কার্বন ক্রেডিট সংক্রান্ত ভার্চুয়াল কর্মশালাটি আর্বান চ্যালেঞ্জ ফান্ডের (UCF) অধীনে আয়োজিত হয়েছিল।"
+     },
+     {
+      "question": "কার্বন ক্রেডিট সংক্রান্ত MoHUA-এর কর্মশালায় অংশগ্রহণের জন্য কতটি শহুরে স্থানীয় সংস্থাকে (ULB) আমন্ত্রণ জানানো হয়েছিল?",
+      "options": [
+       "১০টি ULB",
+       "১৫টি ULB",
+       "২০টি ULB",
+       "২৫টি ULB"
+      ],
+      "explanation": "১৫টি শহুরে স্থানীয় সংস্থার (ULB) মিউনিসিপ্যাল কমিশনার এবং সিনিয়র প্রযুক্তিগত আধিকারিকদের আমন্ত্রণ জানানো হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "MoHUA ने शहरी स्थानीय निकायों (ULB) के लिए कार्बन क्रेडिट पर वर्चुअल कार्यशाला आयोजित की",
+    "one_liner": "MoHUA ने शहरी स्थानीय निकायों (ULB) को शहरी बुनियादी ढांचे के वित्तपोषण में मदद करने के लिए अर्बन चैलेंज फंड के तहत कार्बन क्रेडिट पर एक वर्चुअल कार्यशाला आयोजित की।",
+    "summary": "आवास और शहरी मामलों के मंत्रालय (MoHUA) के तहत शहरी विकास विभाग ने 24 दिसंबर 2026 को अर्बन चैलेंज फंड (UCF) के तहत कार्बन क्रेडिट पर एक वर्चुअल कार्यशाला का आयोजन किया। ठोस अपशिष्ट प्रबंधन, सीवेज उपचार और नवीकरणीय ऊर्जा जैसे क्षेत्रों के लिए एक पूरक वित्तपोषण स्रोत के रूप में सत्यापित ग्रीनहाउस गैस उत्सर्जन में कमी से राजस्व उत्पन्न करने का पता लगाने के लिए 15 शहरी स्थानीय निकायों (ULB) के नगर आयुक्त और वरिष्ठ तकनीकी अधिकारी शामिल हुए।",
+    "points": [
+     "वर्चुअल कार्यशाला 24 दिसंबर 2026 को अर्बन चैलेंज फंड के तहत आयोजित की गई थी।",
+     "15 ULB के नगर आयुक्त और तकनीकी अधिकारी शामिल हुए।",
+     "इस पहल का उद्देश्य परियोजना वित्तपोषण के रूप में सत्यापित ग्रीनहाउस गैस उत्सर्जन में कमी का लाभ उठाना है।",
+     "पात्र शहरी क्षेत्रों में ठोस अपशिष्ट प्रबंधन, सीवेज उपचार, नवीकरणीय ऊर्जा और टिकाऊ गतिशीलता शामिल हैं।"
+    ],
+    "static_gk": "आवास और शहरी मामलों के मंत्रालय का मुख्यालय नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "MoHUA द्वारा 24 दिसंबर 2026 को कार्बन क्रेडिट पर वर्चुअल कार्यशाला किस फंड के तहत आयोजित की गई थी?",
+      "options": [
+       "स्मार्ट सिटीज मिशन फंड (Smart Cities Mission Fund)",
+       "अर्बन चैलेंज फंड (Urban Challenge Fund)",
+       "अमृत डेवलपमेंट फंड (Amrut Development Fund)",
+       "राष्ट्रीय शहरी बुनियादी ढांचा फंड (National Urban Infrastructure Fund)"
+      ],
+      "explanation": "कार्बन क्रेडिट पर वर्चुअल कार्यशाला अर्बन चैलेंज फंड (UCF) के तहत आयोजित की गई थी।"
+     },
+     {
+      "question": "कार्बन क्रेडिट पर MoHUA कार्यशाला में भाग लेने के लिए कितने शहरी स्थानीय निकायों को आमंत्रित किया गया था?",
+      "options": [
+       "10 ULB",
+       "15 ULB",
+       "20 ULB",
+       "25 ULB"
+      ],
+      "explanation": "15 शहरी स्थानीय निकायों (ULB) के नगर आयुक्तों और वरिष्ठ तकनीकी अधिकारियों को आमंत्रित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "MoHUA कडून ULBs साठी कार्बन क्रेडिट्सवर आभासी कार्यशाळेचे आयोजन",
+    "one_liner": "MoHUA ने नागरी स्थानिक संस्थांना (ULBs) नागरी पायाभूत सुविधांसाठी निधी उभारणीस मदत करण्यासाठी अर्बन चॅलेंज फंड अंतर्गत कार्बन क्रेडिट्सवर आभासी कार्यशाळा आयोजित केली.",
+    "summary": "गृहनिर्माण आणि नागरी व्यवहार मंत्रालयांतर्गत (MoHUA) नागरी विकास विभागाने 24 डिसेंबर 2026 रोजी अर्बन चॅलेंज फंड (Urban Challenge Fund - UCF) अंतर्गत कार्बन क्रेडिट्सवर आभासी कार्यशाळा आयोजित केली. घनकचरा व्यवस्थापन, सांडपाणी प्रक्रिया आणि नवीकरणीय ऊर्जा यांसारख्या क्षेत्रांसाठी पूरक निधी स्रोत म्हणून हरितगृह वायू उत्सर्जन कमी करण्याच्या प्रमाणित प्रयत्नांतून महसूल निर्मितीचा शोध घेण्यासाठी 15 नागरी स्थानिक संस्थांच्या (ULB) महापालिका आयुक्त आणि वरिष्ठ तांत्रिक अधिकाऱ्यांनी यात भाग घेतला.",
+    "points": [
+     "अर्बन चॅलेंज फंड अंतर्गत 24 डिसेंबर 2026 रोजी आभासी कार्यशाळा आयोजित करण्यात आली होती.",
+     "यामध्ये 15 ULBs चे महापालिका आयुक्त आणि तांत्रिक अधिकारी सहभागी झाले होते.",
+     "प्रकल्प निधी म्हणून प्रमाणित हरितगृह वायू उत्सर्जन कपातीचा वापर करणे हा या उपक्रमाचा उद्देश आहे.",
+     "पात्र नागरी क्षेत्रांमध्ये घनकचरा व्यवस्थापन, सांडपाणी प्रक्रिया, नवीकरणीय ऊर्जा आणि शाश्वत गतिशीलता यांचा समावेश आहे."
+    ],
+    "static_gk": "गृहनिर्माण आणि नागरी व्यवहार मंत्रालयाचे मुख्यालय नवी दिल्ली येथे आहे.",
+    "mcqs": [
+     {
+      "question": "24 डिसेंबर 2026 रोजी MoHUA द्वारे कार्बन क्रेडिट्सवरील आभासी कार्यशाळा कोणत्या फंडांतर्गत आयोजित करण्यात आली होती?",
+      "options": [
+       "स्मार्ट सिटीज मिशन फंड",
+       "अर्बन चॅलेंज फंड",
+       "अमृत विकास फंड",
+       "नॅशनल अर्बन इन्फ्रास्ट्रक्चर फंड"
+      ],
+      "explanation": "कार्बन क्रेडिट्सवरील आभासी कार्यशाळा अर्बन चॅलेंज फंड (UCF) अंतर्गत आयोजित करण्यात आली होती."
+     },
+     {
+      "question": "MoHUA च्या कार्बन क्रेडिट्स कार्यशाळेत सहभागी होण्यासाठी किती नागरी स्थानिक संस्थांना (ULBs) आमंत्रित करण्यात आले होते?",
+      "options": [
+       "10 ULBs",
+       "15 ULBs",
+       "20 ULBs",
+       "25 ULBs"
+      ],
+      "explanation": "15 नागरी स्थानिक संस्थांचे (ULBs) महापालिका आयुक्त आणि वरिष्ठ तांत्रिक अधिकारी यामध्ये सहभागी झाले होते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Housing and Urban Affairs",
+    "short": "MoHUA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": []
+ },
+ {
+  "id": "529314c8a565",
+  "date": "2026-12-25",
+  "time": "2026-12-25T13:27+05:30",
+  "region": "national",
+  "category": "environment",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355165",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "India Achieves 318.48 GW Non-Fossil Power Installed Capacity",
+    "one_liner": "India reached 318.48 GW of non-fossil fuel installed capacity in November 2026, ranking third globally in total renewable energy capacity.",
+    "summary": "According to the Year-End Review 2026 of the Ministry of New and Renewable Energy, India crossed 300 GW of non-fossil power capacity in July 2026, reaching 318.48 GW by November 2026, which forms 55.9% of total electricity capacity. India now stands third globally in overall renewable energy capacity, surpassing Brazil. Additionally, under PM-KUSUM, 6,702 MW of solar capacity was added during 2026, and PM Surya Ghar benefited 72 lakh households.",
+    "points": [
+     "Non-fossil installed capacity reached 318.48 GW (55.9% of total power capacity) by November 2026.",
+     "India ranks 3rd globally in renewable energy capacity, 3rd in solar, and 4th in wind power.",
+     "Cabinet approved PM Surya Sarovar Yojana with Rs 5,070 crore outlay for 5,000 MW floating solar.",
+     "Solar module capacity under ALMM reached 231 GW per annum with 87 GW added in 2026."
+    ],
+    "static_gk": "The International Renewable Energy Agency (IRENA) is an intergovernmental organisation headquartered in Masdar City, Abu Dhabi.",
+    "mcqs": [
+     {
+      "question": "As of November 2026, what is India's global ranking in total Renewable Energy capacity according to MNRE's Year-End Review?",
+      "options": [
+       "1st",
+       "2nd",
+       "3rd",
+       "4th"
+      ],
+      "explanation": "India stands in 3rd place globally in overall Renewable Energy capacity, surpassing Brazil."
+     },
+     {
+      "question": "What is the total financial outlay approved for the Pradhan Mantri Surya Sarovar Yojana (PM-SSY) in 2026?",
+      "options": [
+       "Rs 3,050 crore",
+       "Rs 5,070 crore",
+       "Rs 7,200 crore",
+       "Rs 10,000 crore"
+      ],
+      "explanation": "The Union Cabinet approved PM-SSY on 31 July 2026 with a total outlay of Rs 5,070 crore for floating solar PV projects."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারত ৩১৮.৪৮ গিগাওয়াট জীবাশ্ম-বহির্ভূত বিদ্যুৎ স্থাপন ক্ষমতা অর্জন করেছে",
+    "one_liner": "২০২৬ সালের নভেম্বরে ভারত ৩১৮.৪৮ গিগাওয়াট জীবাশ্ম-বহির্ভূত জ্বালানি স্থাপন ক্ষমতা অর্জন করেছে এবং মোট নবায়নযোগ্য শক্তি ক্ষমতায় বিশ্বব্যাপী তৃতীয় স্থান অধিকার করেছে।",
+    "summary": "নতুন ও নবায়নযোগ্য শক্তি মন্ত্রকের (Ministry of New and Renewable Energy) বছরের শেষ সমীক্ষা ২০২৬ (Year-End Review 2026) অনুযায়ী, ভারত ২০২৬ সালের জুলাই মাসে ৩০০ গিগাওয়াট জীবাশ্ম-বহির্ভূত বিদ্যুৎ ক্ষমতা অতিক্রম করে এবং ২০২৬ সালের নভেম্বরের মধ্যে তা ৩১৮.৪৮ গিগাওয়াটে পৌঁছায়, যা মোট বিদ্যুৎ ক্ষমতার ৫৫.৯%। ব্রাজিলকে ছাড়িয়ে ভারত এখন সামগ্রিক নবায়নযোগ্য শক্তি ক্ষমতায় বিশ্বব্যাপী তৃতীয় স্থানে রয়েছে। এছাড়া পিএম-কুসুম (PM-KUSUM) প্রকল্পের অধীনে ২০২৬ সালে ৬,৭০২ মেগাওয়াট সৌর ক্ষমতা যুক্ত করা হয়েছে এবং পিএম সূর্য ঘর (PM Surya Ghar) প্রকল্প থেকে ৭২ লক্ষ পরিবার উপকৃত হয়েছে।",
+    "points": [
+     "২০২৬ সালের নভেম্বরের মধ্যে জীবাশ্ম-বহির্ভূত স্থাপন ক্ষমতা ৩১৮.৪৮ গিগাওয়াটে (মোট বিদ্যুৎ ক্ষমতার ৫৫.৯%) পৌঁছেছে।",
+     "নবায়নযোগ্য শক্তি ক্ষমতায় ভারত বিশ্বে ৩য়, সৌর শক্তিতে ৩য় এবং বায়ু শক্তিতে ৪র্থ স্থানে রয়েছে।",
+     "মন্ত্রিসভা ৫,০০০ মেগাওয়াট ভাসমান সৌর শক্তির জন্য ৫,০৭০ কোটি টাকা ব্যয়ে প্রধানমন্ত্রী সূর্য সরোবর যোজনা (PM Surya Sarovar Yojana) অনুমোদন করেছে।",
+     "এএলএমএম (ALMM)-এর অধীনে সৌর মডিউল ক্ষমতা প্রতি বছর ২৩১ গিগাওয়াটে পৌঁছেছে এবং ২০২৬ সালে ৮৭ গিগাওয়াট যুক্ত হয়েছে।"
+    ],
+    "static_gk": "আন্তর্জাতিক নবায়নযোগ্য শক্তি সংস্থা (IRENA) হল আবু ধাবির মাসদার সিটিতে অবস্থিত একটি আন্তঃসরকারি সংস্থা।",
+    "mcqs": [
+     {
+      "question": "এমএনআরই (MNRE)-এর বছরের শেষ সমীক্ষা অনুযায়ী, ২০২৬ সালের নভেম্বর পর্যন্ত মোট নবায়নযোগ্য শক্তি ক্ষমতায় ভারতের বৈশ্বিক অবস্থান কী?",
+      "options": [
+       "১ম",
+       "২য়",
+       "৩rd",
+       "৪র্থ"
+      ],
+      "explanation": "ব্রাজিলকে ছাড়িয়ে সামগ্রিক নবায়নযোগ্য শক্তি ক্ষমতায় ভারত বিশ্বজুড়ে ৩য় স্থানে রয়েছে।"
+     },
+     {
+      "question": "২০২৬ সালে প্রধানমন্ত্রী সূর্য সরোবর যোজনা (PM-SSY)-এর জন্য অনুমোদিত মোট আর্থিক ব্যয় কত?",
+      "options": [
+       "৩,০৫০ কোটি টাকা",
+       "৫,০৭০ কোটি টাকা",
+       "৭,২০০ কোটি টাকা",
+       "১০,০০০ কোটি টাকা"
+      ],
+      "explanation": "কেন্দ্রীয় মন্ত্রিসভা ভাসমান সৌর পিভি প্রকল্পের জন্য ৫,০৭০ কোটি টাকা মোট ব্যয়ে ৩১ জুলাই ২০২৬ তারিখে পিএম-এসএসওয়াই অনুমোদন করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत ने 318.48 गीगावॉट गैर-जीवाश्म बिजली स्थापित क्षमता हासिल की",
+    "one_liner": "भारत नवंबर 2026 में 318.48 गीगावॉट गैर-जीवाश्म ईंधन स्थापित क्षमता पर पहुंच गया, और कुल अक्षय ऊर्जा क्षमता में वैश्विक स्तर पर तीसरे स्थान पर है।",
+    "summary": "नवीन और नवीकरणीय ऊर्जा मंत्रालय (Ministry of New and Renewable Energy - MNRE) की वर्ष-अंत समीक्षा 2026 के अनुसार, भारत ने जुलाई 2026 में 300 गीगावॉट गैर-जीवाश्म बिजली क्षमता को पार कर लिया, और नवंबर 2026 तक 318.48 गीगावॉट तक पहुंच गया, जो कुल बिजली क्षमता का 55.9% है। भारत अब कुल अक्षय ऊर्जा क्षमता में ब्राजील को पीछे छोड़ते हुए वैश्विक स्तर पर तीसरे स्थान पर है। इसके अतिरिक्त, पीएम-कुसुम (PM-KUSUM) के तहत 2026 के दौरान 6,702 मेगावाट सौर क्षमता जोड़ी गई, और पीएम सूर्य घर (PM Surya Ghar) से 72 लाख परिवारों को लाभ हुआ।",
+    "points": [
+     "नवंबर 2026 तक गैर-जीवाश्म स्थापित क्षमता 318.48 गीगावॉट (कुल बिजली क्षमता का 55.9%) तक पहुंच गई।",
+     "भारत अक्षय ऊर्जा क्षमता में वैश्विक स्तर पर तीसरे, सौर में तीसरे और पवन ऊर्जा में चौथे स्थान पर है।",
+     "मंत्रिमंडल ने 5,000 मेगावाट तैरते सौर (floating solar) के लिए 5,070 करोड़ रुपये के परिव्यय के साथ पीएम सूर्य सरोवर योजना (PM Surya Sarovar Yojana) को मंजूरी दी।",
+     "एएलएमएम (ALMM) के तहत सौर मॉड्यूल क्षमता प्रति वर्ष 231 गीगावॉट तक पहुंच गई, जिसमें 2026 में 87 गीगावॉट जोड़ी गई।"
+    ],
+    "static_gk": "अंतर्राष्ट्रीय अक्षय ऊर्जा एजेंसी (International Renewable Energy Agency - IRENA) एक अंतर-सरकारी संगठन है जिसका मुख्यालय मसदर सिटी, अबू धाबी में है।",
+    "mcqs": [
+     {
+      "question": "नवंबर 2026 तक, एमएनआरई (MNRE) की वर्ष-अंत समीक्षा के अनुसार कुल अक्षय ऊर्जा क्षमता में भारत की वैश्विक रैंकिंग क्या है?",
+      "options": [
+       "पहला",
+       "दूसरा",
+       "तीसरा",
+       "चौथा"
+      ],
+      "explanation": "भारत ब्राजील को पीछे छोड़ते हुए कुल अक्षय ऊर्जा क्षमता में वैश्विक स्तर पर तीसरे स्थान पर है।"
+     },
+     {
+      "question": "2026 में प्रधानमंत्री सूर्य सरोवर योजना (PM-SSY) के लिए स्वीकृत कुल वित्तीय परिव्यय क्या है?",
+      "options": [
+       "3,050 करोड़ रुपये",
+       "5,070 करोड़ रुपये",
+       "7,200 करोड़ रुपये",
+       "10,000 करोड़ रुपये"
+      ],
+      "explanation": "केंद्रीय मंत्रिमंडल ने तैरते सौर पीवी (solar PV) परियोजनाओं के लिए 5,070 करोड़ रुपये के कुल परिव्यय के साथ 31 जुलाई 2026 को पीएम-एसएसवाई (PM-SSY) को मंजूरी दी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारताची ३१८.४८ GW अपारंपरिक ऊर्जा स्थापित क्षमता साध्य",
+    "one_liner": "नोव्हेंबर २०२६ मध्ये भारताने ३१८.४८ GW अपारंपरिक ऊर्जा स्थापित क्षमता गाठली असून, एकूण अपारंपरिक ऊर्जा क्षमतेमध्ये भारत जगात तिसऱ्या क्रमांकावर आहे.",
+    "summary": "नवीन आणि अपारंपरिक ऊर्जा मंत्रालयाच्या (Ministry of New and Renewable Energy - MNRE) २०२६ च्या वर्षअखेरच्या पुनरावलोकनानुसार, भारताने जुलै २०२६ मध्ये ३०० GW अपारंपरिक ऊर्जा क्षमता ओलांडली आणि नोव्हेंबर २०२६ पर्यंत ती ३१८.४८ GW वर पोहोचली, जी एकूण वीज क्षमतेच्या ५५.९% आहे. ब्राझीलला मागे टाकत भारत आता एकूण अपारंपरिक ऊर्जा क्षमतेमध्ये जागतिक स्तरावर तिसऱ्या स्थानी आहे. याशिवाय, PM-KUSUM अंतर्गत २०२६ मध्ये ६,७०२ MW सौर क्षमता जोडली गेली आणि PM सूर्य घर योजनेचा लाभ ७२ लाख कुटुंबांना झाला.",
+    "points": [
+     "नोव्हेंबर २०२६ पर्यंत अपारंपरिक स्थापित क्षमता ३१८.४८ GW (एकूण वीज क्षमतेच्या ५५.९%) पर्यंत पोहोचली.",
+     "अपारंपरिक ऊर्जा क्षमतेमध्ये भारत जगात ३ व्या, सौर ऊर्जेमध्ये ३ व्या आणि पवन ऊर्जेमध्ये ४ व्या स्थानी आहे.",
+     "५,००० MW फ्लोटिंग सौर प्रकल्पांसाठी मंत्रिमंडळाने ५,०७० कोटी रुपये खर्चाच्या पंतप्रधान सूर्य सरोवर योजनेला (PM Surya Sarovar Yojana) मंजुरी दिली.",
+     "ALMM अंतर्गत सौर मॉड्यूल क्षमता प्रतिवर्षी २३१ GW वर पोहोचली असून २०२६ मध्ये ८७ GW जोडले गेले."
+    ],
+    "static_gk": "आंतरराष्ट्रीय अपारंपरिक ऊर्जा एजन्सी (International Renewable Energy Agency - IRENA) ही अबू धाबीमधील म्सदार सिटी येथे मुख्यालय असलेली आंतरसरकारी संस्था आहे.",
+    "mcqs": [
+     {
+      "question": "MNRE च्या वर्षअखेरच्या पुनरावलोकनानुसार, नोव्हेंबर २०२६ पर्यंत एकूण अपारंपरिक ऊर्जा क्षमतेमध्ये भारताचा जागतिक क्रमांक कोणता आहे?",
+      "options": [
+       "१ ला",
+       "२ रा",
+       "३ रा",
+       "४ था"
+      ],
+      "explanation": "ब्राझीलला मागे टाकत भारत एकूण अपारंपरिक ऊर्जा क्षमतेमध्ये जागतिक स्तरावर ३ व्या स्थानावर आहे."
+     },
+     {
+      "question": "२०२६ मध्ये पंतप्रधान सूर्य सरोवर योजना (PM-SSY) साठी मंजूर करण्यात आलेला एकूण आर्थिक खर्च किती आहे?",
+      "options": [
+       "३,०५० कोटी रुपये",
+       "५,०७० कोटी रुपये",
+       "७,२०० कोटी रुपये",
+       "१०,००० कोटी रुपये"
+      ],
+      "explanation": "केंद्रीय मंत्रिमंडळाने ३१ जुलै २०२६ रोजी फ्लोटिंग सौर पीव्ही (PV) प्रकल्पांसाठी ५,०७० कोटी रुपये एकूण खर्चासह PM-SSY ला मंजुरी दिली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of New and Renewable Energy",
+    "short": "MNRE",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "International Renewable Energy Agency",
+    "short": "IRENA",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of International Renewable Energy Agency: Masdar City"
+   },
+   {
+    "en": "International Renewable Energy Agency was established in 2009"
+   }
+  ]
+ },
+ {
+  "id": "4eb0d190f7ec",
+  "date": "2026-12-25",
+  "time": "2026-12-25T13:27+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "Police Bharti",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355199",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "DRDO Conducts Deep Dive Trials of Autonomous Underwater Vehicle",
+    "one_liner": "DRDO's NSTL successfully completed deep dive trials of the High Endurance Autonomous Underwater Vehicle in the Arabian Sea.",
+    "summary": "The Naval Science & Technological Laboratory (NSTL), a DRDO unit, successfully conducted three-day deep dive trials of the High Endurance Autonomous Underwater Vehicle (HEAUV) in the Arabian Sea during December 2026. The trials demonstrated autonomous navigation, guidance, control, and indigenous autopilot systems. HEAUV utilized indigenous SONARs developed by the Naval Physical & Oceanographic Laboratory (NPOL) to map the seabed and detect targets.",
+    "points": [
+     "HEAUV deep dive trials completed in the Arabian Sea over three days in December 2026.",
+     "Trial conducted jointly by NSTL, NPOL, CAIR, Indian Navy, and Cochin Shipyard Limited.",
+     "Equipped with indigenous SONARs developed by NPOL to detect targets and map the seabed.",
+     "Demonstrated autonomous navigation, guidance, control, and indigenous autopilot capabilities."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which DRDO laboratory conducted the deep dive trials of the High Endurance Autonomous Underwater Vehicle (HEAUV)?",
+      "options": [
+       "Aeronautical Development Establishment",
+       "Naval Science & Technological Laboratory",
+       "Instruments Research & Development Establishment",
+       "Armament Research & Development Establishment"
+      ],
+      "explanation": "The trials of HEAUV were successfully completed by the Naval Science & Technological Laboratory (NSTL), DRDO."
+     },
+     {
+      "question": "Which laboratory developed the indigenous SONARs deployed on the HEAUV during trials in the Arabian Sea?",
+      "options": [
+       "Centre for Artificial Intelligence & Robotics",
+       "Naval Physical & Oceanographic Laboratory",
+       "Defence Electronics Research Laboratory",
+       "Naval Materials Research Laboratory"
+      ],
+      "explanation": "The indigenous SONARs on the HEAUV were developed by the Naval Physical & Oceanographic Laboratory (NPOL), DRDO."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ডিআরডিও স্বয়ংচালিত জলের তলার যানের গভীর জলে ডুব দেওয়ার পরীক্ষা চালাল",
+    "one_liner": "ডিআরডিও (DRDO)-র এনএসটিএল (NSTL) আরব সাগরে হাই এনডুরেন্স অটোনোমাস আন্ডারওয়াটার ভেহিকল (High Endurance Autonomous Underwater Vehicle)-এর গভীর জলে ডুব দেওয়ার পরীক্ষা সফলভাবে সম্পন্ন করেছে।",
+    "summary": "ডিআরডিও (DRDO)-র একটি ইউনিট, নেভাল সায়েন্স অ্যান্ড টেকনোলজিক্যাল ল্যাবরেটরি (NSTL), ২০২৬ সালের ডিসেম্বরে আরব সাগরে হাই এনডুরেন্স অটোনোমাস আন্ডারওয়াটার ভেহিকল (HEAUV)-এর তিন দিনব্যাপী গভীর জলে ডুব দেওয়ার পরীক্ষা সফলভাবে পরিচালনা করে। পরীক্ষাগুলি স্বয়ংচালিত নেভিগেশন, নির্দেশিকা, নিয়ন্ত্রণ এবং দেশীয় অটোপাইলট সিস্টেম প্রদর্শন করেছে। সমুদ্রের তলদেশ ম্যাপ করতে এবং লক্ষ্য শনাক্ত করতে HEAUV নেভাল ফিজিক্যাল অ্যান্ড ওশানোগ্রাফিক ল্যাবরেটরি (NPOL) দ্বারা বিকশিত দেশীয় সোনার (SONAR) ব্যবহার করেছিল।",
+    "points": [
+     "২০২৬ সালের ডিসেম্বরে তিন দিন ধরে আরব সাগরে HEAUV-এর গভীর জলে ডুব দেওয়ার পরীক্ষা সম্পন্ন হয়েছে।",
+     "এনএসটিএল (NSTL), এনপিওএল (NPOL), সিএআইআর (CAIR), ভারতীয় নৌবাহিনী এবং কোচিন শিপইয়ার্ড লিমিটেড যৌথভাবে পরীক্ষাটি পরিচালনা করেছে।",
+     "লক্ষ্য শনাক্ত করতে এবং সমুদ্রের তলদেশ ম্যাপ করতে এনপিওএল (NPOL) দ্বারা বিকশিত দেশীয় সোনার (SONAR) দিয়ে সজ্জিত।",
+     "স্বয়ংক্রিয় নেভিগেশন, নির্দেশিকা, নিয়ন্ত্রণ এবং দেশীয় অটোপাইলট ক্ষমতা প্রদর্শন করেছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "কোন ডিআরডিও (DRDO) গবেষণাগার হাই এনডুরেন্স অটোনোমাস আন্ডারওয়াটার ভেহিকল (HEAUV)-এর গভীর জলে ডুব দেওয়ার পরীক্ষা পরিচালনা করেছে?",
+      "options": [
+       "এ্যারোনটিক্যাল ডেভেলপমেন্ট এস্টাবলিশমেন্ট",
+       "নেভাল সায়েন্স অ্যান্ড টেকনোলজিক্যাল ল্যাবরেটরি",
+       "ইন্সট্রুমেন্টস রিসার্চ অ্যান্ড ডেভেলপমেন্ট এস্টাবলিশমেন্ট",
+       "আর্মামেন্ট রিসার্চ অ্যান্ড ডেভেলপমেন্ট এস্টাবলিশমেন্ট"
+      ],
+      "explanation": "HEAUV-এর পরীক্ষা সফলভাবে সম্পন্ন করেছে ডিআরডিও (DRDO)-র নেভাল সায়েন্স অ্যান্ড টেকনোলজিক্যাল ল্যাবরেটরি (NSTL)।"
+     },
+     {
+      "question": "আরব সাগরে পরীক্ষার সময় HEAUV-এ কোন গবেষণাগার দেশীয় সোনার (SONAR) স্থাপন করেছিল?",
+      "options": [
+       "সেন্টার ফর আর্টিফিশিয়াল ইন্টেলিজেন্স অ্যান্ড রোবটিক্স",
+       "নেভাল ফিজিক্যাল অ্যান্ড ওশানোগ্রাফিক ল্যাবরেটরি",
+       "ডিফেন্স ইলেকট্রনিক্স রিসার্চ ল্যাবরেটরি",
+       "নেভাল মেটেরিয়ালস রিসার্চ ল্যাবরেটরি"
+      ],
+      "explanation": "HEAUV-এর দেশীয় সোনারগুলি ডিআরডিও (DRDO)-র নেভাল ফিজিক্যাল অ্যান্ড ওশানোগ্রাফিক ল্যাবরেটরি (NPOL) দ্বারা বিকশিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "डीआरडीओ ने स्वायत्त पानी के भीतर चलने वाले वाहन के गहरे गोता परीक्षण किए",
+    "one_liner": "डीआरडीओ (DRDO) के एनएसटीएल (NSTL) ने अरब सागर में हाई एंड्योरेंस ऑटोनॉमस अंडरवाटर व्हीकल के गहरे गोता परीक्षण सफलतापूर्वक पूरे किए।",
+    "summary": "नौसेना विज्ञान और तकनीकी प्रयोगशाला (Naval Science & Technological Laboratory - NSTL), जो डीआरडीओ (DRDO) की एक इकाई है, ने दिसंबर 2026 के दौरान अरब सागर में हाई एंड्योरेंस ऑटोनॉमस अंडरवाटर व्हीकल (HEAUV) के तीन दिवसीय गहरे गोता परीक्षण सफलतापूर्वक आयोजित किए। परीक्षणों में स्वायत्त नेविगेशन, मार्गदर्शन, नियंत्रण और स्वदेशी ऑटोपायलट प्रणालियों का प्रदर्शन किया गया। HEAUV ने समुद्र तल का नक्शा बनाने और लक्ष्यों का पता लगाने के लिए नवल फिजिकल एंड ओशनोग्राफिक लेबोरेटरी (NPOL) द्वारा विकसित स्वदेशी सोनार (SONARs) का उपयोग किया।",
+    "points": [
+     "HEAUV के गहरे गोता परीक्षण दिसंबर 2026 में तीन दिनों में अरब सागर में पूरे हुए।",
+     "परीक्षण एनएसटीएल (NSTL), एनपीओएल (NPOL), सीएआईआर (CAIR), भारतीय नौसेना और कोचीन शिपयार्ड लिमिटेड द्वारा संयुक्त रूप से आयोजित किया गया।",
+     "लक्ष्यों का पता लगाने और समुद्र तल का नक्शा बनाने के लिए एनपीओएल (NPOL) द्वारा विकसित स्वदेशी सोनार (SONARs) से लैस।",
+     "स्वायत्त नेविगेशन, मार्गदर्शन, नियंत्रण और स्वदेशी ऑटोपायलट क्षमताओं का प्रदर्शन किया।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "किस डीआरडीओ (DRDO) प्रयोगशाला ने हाई एंड्योरेंस ऑटोनॉमस अंडरवाटर व्हीकल (HEAUV) के गहरे गोता परीक्षण किए?",
+      "options": [
+       "एयरोनॉटिकल डेवलपमेंट एस्टेब्लिशमेंट",
+       "नेवल साइंस एंड टेक्नोलॉजिकल लेबोरेटरी",
+       "इंस्ट्रूमेंट्स रिसर्च एंड डेवलपमेंट एस्टेब्लिशमेंट",
+       "आर्मामेंट रिसर्च एंड डेवलपमेंट एस्टेब्लिशमेंट"
+      ],
+      "explanation": "HEAUV के परीक्षण नौसेना विज्ञान और तकनीकी प्रयोगशाला (NSTL), डीआरडीओ (DRDO) द्वारा सफलतापूर्वक पूरे किए गए।"
+     },
+     {
+      "question": "अरब सागर में परीक्षण के दौरान HEAUV पर तैनात स्वदेशी सोनार (SONARs) किस प्रयोगशाला ने विकसित किए थे?",
+      "options": [
+       "सेंटर फॉर आर्टिफिशियल इंटेलिजेंस एंड रोबोटिक्स",
+       "नेवल फिजिकल एंड ओशनोग्राफिक लेबोरेटरी",
+       "डिफेंस इलेक्ट्रॉनिक्स रिसर्च लेबोरेटरी",
+       "नेवल मटेरियल्स रिसर्च लेबोरेटरी"
+      ],
+      "explanation": "HEAUV पर स्वदेशी सोनार (SONARs) नवल फिजिकल एंड ओशनोग्राफिक लेबोरेटरी (NPOL), डीआरडीओ (DRDO) द्वारा विकसित किए गए थे।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "डीआरडीओने (DRDO) स्वयंचलित पाणबुडी वाहनांच्या खोल समुद्रातील चाचण्या घेतल्या",
+    "one_liner": "डीआरडीओच्या (DRDO) एनएसटीएलने (NSTL) अरबी समुद्रात हाय एन्ड्यूरन्स ऑटोनॉमस अंडरवॉटर व्हेईकलच्या खोल समुद्रातील चाचण्या यशस्वीपणे पूर्ण केल्या.",
+    "summary": "नवल सायन्स अँड टेक्नॉलॉजिकल लॅबोरेटरी (NSTL), जी डीआरडीओची (DRDO) एक युनिट आहे, त्यांनी डिसेबर 2026 मध्ये अरबी समुद्रात हाय एन्ड्यूरन्स ऑटोनॉमस अंडरवॉटर व्हेईकलच्या (HEAUV) तीन दिवसांच्या खोल समुद्रातील चाचण्या यशस्वीपणे पार पाडल्या. या चाचण्यांनी स्वयंचलित नेव्हिगेशन, मार्गदर्शन, नियंत्रण आणि स्वदेशी ऑटोपायलट प्रणालीचे प्रदर्शन केले. एचईएयुव्हीने (HEAUV) समुद्रतळाचा नकाशा तयार करण्यासाठी आणि लक्ष्यांचा शोध घेण्यासाठी नवल फिजिकल अँड ओशनोग्राफिक लॅबोरेटरीने (NPOL) विकसित केलेल्या स्वदेशी सोलनारचा (SONARs) वापर केला.",
+    "points": [
+     "डिसेंबर 2026 मध्ये तीन दिवसांत अरबी समुद्रात HEAUV च्या खोल समुद्रातील चाचण्या पूर्ण झाल्या.",
+     "एनस्टेल (NSTL), एनपोल (NPOL), सीएआयआर (CAIR), भारतीय नौदल आणि कोचीन शिपयार्ड लिमिटेड द्वारे संयुक्तपणे चाचणी घेण्यात आली.",
+     "लक्ष्य शोधण्यासाठी आणि समुद्रतळाचा नकाशा तयार करण्यासाठी NPOL द्वारे विकसित केलेल्या स्वदेशी सोलनारने (SONARs) सुसज्ज.",
+     "स्वयंचलित नेव्हिगेशन, मार्गदर्शन, नियंत्रण आणि स्वदेशी ऑटोपायलट क्षमतांचे प्रदर्शन केले."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "कोणत्या डीआरडीओ (DRDO) प्रयोगशाळेने हाय एन्ड्यूरन्स ऑटोनॉमस अंडरवॉटर व्हेईकलच्या (HEAUV) खोल समुद्रातील चाचण्या घेतल्या?",
+      "options": [
+       "एरोनॉटिकल डेव्हलपमेंट स्थापना",
+       "नवल सायन्स अँड टेक्नॉलॉजिकल लॅबोरेटरी",
+       "इन्स्ट्रुमेंट्स रिसर्च अँड डेव्हलपमेंट इस्टब्लिशमेंट",
+       "आर्मामेंट रिसर्च अँड डेव्हलपमेंट इस्टब्लिशमेंट"
+      ],
+      "explanation": "HEAUV च्या चाचण्या नवल सायन्स अँड टेक्नॉलॉजिकल लॅबोरेटरी (NSTL), डीआरडीओ (DRDO) द्वारे यशस्वीरीत्या पूर्ण करण्यात आल्या."
+     },
+     {
+      "question": "अरबी समुद्रातील चाचण्यादरम्यान HEAUV वर तैनात केलेले स्वदेशी सोलनार (SONARs) कोणत्या प्रयोगशाळेने विकसित केले होते?",
+      "options": [
+       "सेंटर फॉर आर्टिफिशिअल इंटेलिजन्स अँड रोबोटिक्स",
+       "नवल फिजिकल अँड ओशनोग्राफिक लॅबोरेटरी",
+       "डिफेन्स इलेक्ट्रॉनिक्स रिसर्च लॅबोरेटरी",
+       "नवल मटेरियल्स रिसर्च लॅबोरेटरी"
+      ],
+      "explanation": "HEAUV मधील स्वदेशी सोलनार (SONARs) नवल फिजिकल अँड ओशनोग्राफिक लॅबोरेटरी (NPOL), डीआरडीओ (DRDO) द्वारे विकसित करण्यात आले होते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Defence Research and Development Organisation",
+    "short": "DRDO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Naval Science and Technological Laboratory",
+    "short": "NSTL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Naval Physical and Oceanographic Laboratory",
+    "short": "NPOL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Navy",
+    "short": "IN",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Defence Research and Development Organisation: New Delhi",
+    "bn": "প্রতিরক্ষা গবেষণা ও উন্নয়ন সংস্থা-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "रक्षा अनुसंधान एवं विकास संगठन का मुख्यालय: नई दिल्ली",
+    "mr": "संरक्षण संशोधन आणि विकास संस्था चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Defence Research and Development Organisation was established in 1958",
+    "bn": "প্রতিরক্ষা গবেষণা ও উন্নয়ন সংস্থা প্রতিষ্ঠিত হয় 1958 সালে",
+    "hi": "रक्षा अनुसंधान एवं विकास संगठन की स्थापना: 1958",
+    "mr": "संरक्षण संशोधन आणि विकास संस्था ची स्थापना: 1958"
+   },
+   {
+    "en": "Headquarters of Naval Physical and Oceanographic Laboratory: Kochi"
+   },
+   {
+    "en": "Naval Physical and Oceanographic Laboratory was established in 1958"
+   },
+   {
+    "en": "Headquarters of Indian Navy: New Delhi",
+    "bn": "ভারতীয় নৌবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय नौसेना का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय नौदल चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Navy was established in 1612",
+    "bn": "ভারতীয় নৌবাহিনী প্রতিষ্ঠিত হয় 1612 সালে",
+    "hi": "भारतीय नौसेना की स्थापना: 1612",
+    "mr": "भारतीय नौदल ची स्थापना: 1612"
+   }
+  ]
+ },
+ {
+  "id": "f269d8c978b6",
+  "date": "2026-12-25",
+  "time": "2026-12-25T13:27+05:30",
+  "region": "national",
+  "category": "awards",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355190",
+  "answers": [
+   2,
+   3
+  ],
+  "langs": {
+   "en": {
+    "title": "President to Confer Pradhan Mantri Rashtriya Bal Puraskar 2026",
+    "one_liner": "President Droupadi Murmu will confer the Pradhan Mantri Rashtriya Bal Puraskar on 22 children on Veer Baal Diwas 2026.",
+    "summary": "President Smt. Droupadi Murmu will confer the Pradhan Mantri Rashtriya Bal Puraskar (PMRBP) on 22 children from 16 States and Union Territories at Vigyan Bhawan, New Delhi on 26 December 2026. The Ministry of Women and Child Development is observing 'Veer Baal Diwas' at the national level at Bharat Mandapam to honour young heroes. The PMRBP recognizes excellence in Bravery, Art & Culture, Environment, Science & Technology, Social Service, and Sports.",
+    "points": [
+     "22 children from 16 States/UTs selected for Pradhan Mantri Rashtriya Bal Puraskar 2026.",
+     "Conferred by President Droupadi Murmu on 26 December 2026 at Vigyan Bhawan, New Delhi.",
+     "Veer Baal Diwas national programme organised at Bharat Mandapam on 26 December 2026.",
+     "Awards recognize achievement in Bravery, Art & Culture, Environment, S&T, Social Service, and Sports."
+    ],
+    "static_gk": "Veer Baal Diwas is observed annually on 26 December to commemorate the martyrdom of Sahibzada Zorawar Singh and Sahibzada Fateh Singh.",
+    "mcqs": [
+     {
+      "question": "How many children from across India were selected for the Pradhan Mantri Rashtriya Bal Puraskar in 2026?",
+      "options": [
+       "16",
+       "20",
+       "22",
+       "25"
+      ],
+      "explanation": "A total of 22 children from 16 States and Union Territories were selected for the Pradhan Mantri Rashtriya Bal Puraskar 2026."
+     },
+     {
+      "question": "On which date is Veer Baal Diwas observed at the national level in India?",
+      "options": [
+       "14 November",
+       "26 November",
+       "25 December",
+       "26 December"
+      ],
+      "explanation": "Veer Baal Diwas is observed at the national level on 26 December."
+     }
+    ]
+   },
+   "bn": {
+    "title": "রাষ্ট্রপতি প্রধানমন্ত্রী রাষ্ট্রীয় বাল পুরস্কার ২০২৬ প্রদান করবেন",
+    "one_liner": "রাষ্ট্রপতি দ্রৌপদী মুর্মু ২০২৬ সালের বীর বাল দিবসে ২২ জন শিশুকে প্রধানমন্ত্রী রাষ্ট্রীয় বাল পুরস্কার প্রদান করবেন।",
+    "summary": "রাষ্ট্রপতি শ্রীমতী দ্রৌপদী মুর্মু ২৬ ডিসেম্বর ২০২৬ তারিখে নতুন দিল্লির বিজ্ঞান ভবনে ১৬টি রাজ্য ও কেন্দ্রশাসিত অঞ্চলের ২২ জন শিশুকে প্রধানমন্ত্রী রাষ্ট্রীয় বাল পুরস্কার (PMRBP) প্রদান করবেন। নারী ও শিশু উন্নয়ন মন্ত্রক তরুণ বীরদের সম্মান জানাতে ভারত মণ্ডপমে জাতীয় স্তরে 'বীর বাল দিবস' পালন করছে। বীরত্ব, শিল্প ও সংস্কৃতি, পরিবেশ, বিজ্ঞান ও প্রযুক্তি, সমাজসেবা এবং খেলাধুলায় উৎকর্ষের জন্য পিএমআরবিপি (PMRBP) স্বীকৃতি দেয়।",
+    "points": [
+     "১৬টি রাজ্য/কেন্দ্রশাসিত অঞ্চলের ২২ জন শিশুকে প্রধানমন্ত্রী রাষ্ট্রীয় বাল পুরস্কার ২০২৬-এর জন্য নির্বাচন করা হয়েছে।",
+     "২৬ ডিসেম্বর ২০২৬ তারিখে নতুন দিল্লির বিজ্ঞান ভবনে রাষ্ট্রপতি দ্রৌপদী মুর্মু এটি প্রদান করবেন।",
+     "২৬ ডিসেম্বর ২০২৬ তারিখে ভারত মণ্ডপমে বীর বাল দিবসের জাতীয় কর্মসূচি আয়োজিত হয়েছে।",
+     "পুরস্কারগুলি বীরত্ব, শিল্প ও সংস্কৃতি, পরিবেশ, বিজ্ঞান ও প্রযুক্তি, সমাজসেবা এবং খেলাধুলায় কৃতিত্বকে স্বীকৃতি দেয়।"
+    ],
+    "static_gk": "সাহিবজাদা জোরাওয়ার সিং এবং সাহিবজাদা ফতেহ সিংয়ের আত্মত্যাগের স্মরণে প্রতি বছর ২৬ ডিসেম্বর বীর বাল দিবস পালিত হয়।",
+    "mcqs": [
+     {
+      "question": "২০২৬ সালের জন্য সমগ্র ভারত থেকে কতজন শিশুকে প্রধানমন্ত্রী রাষ্ট্রীয় বাল পুরস্কারের জন্য নির্বাচন করা হয়েছিল?",
+      "options": [
+       "১৬",
+       "২০",
+       "২২",
+       "২৫"
+      ],
+      "explanation": "১৬টি রাজ্য ও কেন্দ্রশাসিত অঞ্চল থেকে মোট ২২ জন শিশুকে প্রধানমন্ত্রী রাষ্ট্রীয় বাল পুরস্কার ২০২৬-এর জন্য নির্বাচন করা হয়েছিল।"
+     },
+     {
+      "question": "ভারতে কোন তারিখে জাতীয় স্তরে বীর বাল দিবস পালিত হয়?",
+      "options": [
+       "১৪ নভেম্বর",
+       "২৬ নভেম্বর",
+       "২৫ ডিসেম্বর",
+       "২৬ ডিসেম্বর"
+      ],
+      "explanation": "জাতীয় স্তরে ২৬ ডিসেম্বর বীর বাল দিবস পালিত হয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "राष्ट्रपति प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 प्रदान करेंगी",
+    "one_liner": "राष्ट्रपति द्रौपदी मुर्मु वीर बाल दिवस 2026 पर 22 बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रदान करेंगी।",
+    "summary": "राष्ट्रपति श्रीमती द्रौपदी मुर्मु 26 दिसंबर 2026 को विज्ञान भवन, नई दिल्ली में 16 राज्यों और केंद्र शासित प्रदेशों के 22 बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार (PMRBP) प्रदान करेंगी। महिला और बाल विकास मंत्रालय युवा नायकों को सम्मानित करने के लिए भारत मंडपम में राष्ट्रीय स्तर पर 'वीर बाल दिवस' मना रहा है। पीएमआरबीपी (PMRBP) बहादुरी, कला और संस्कृति, पर्यावरण, विज्ञान और प्रौद्योगिकी, समाज सेवा और खेल में उत्कृष्टता को मान्यता देता है।",
+    "points": [
+     "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 के लिए 16 राज्यों/केंद्र शासित प्रदेशों से 22 बच्चों का चयन किया गया।",
+     "राष्ट्रपति द्रौपदी मुर्मु द्वारा 26 दिसंबर 2026 को विज्ञान भवन, नई दिल्ली में प्रदान किया गया।",
+     "वीर बाल दिवस राष्ट्रीय कार्यक्रम 26 दिसंबर 2026 को भारत मंडपम में आयोजित किया गया।",
+     "पुरस्कार बहादुरी, कला और संस्कृति, पर्यावरण, एसएंडटी (S&T), समाज सेवा और खेल में उपलब्धि को मान्यता देते हैं।"
+    ],
+    "static_gk": "साहिबजादा जोरावर सिंह और साहिबजादा फतेह सिंह की शहादत की याद में हर साल 26 दिसंबर को वीर बाल दिवस मनाया जाता है।",
+    "mcqs": [
+     {
+      "question": "2026 में प्रधानमंत्री राष्ट्रीय बाल पुरस्कार के लिए पूरे भारत से कितने बच्चों का चयन किया गया था?",
+      "options": [
+       "16",
+       "20",
+       "22",
+       "25"
+      ],
+      "explanation": "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 के लिए 16 राज्यों और केंद्र शासित प्रदेशों से कुल 22 बच्चों का चयन किया गया था।"
+     },
+     {
+      "question": "भारत में राष्ट्रीय स्तर पर वीर बाल दिवस किस तारीख को मनाया जाता है?",
+      "options": [
+       "14 नवंबर",
+       "26 नवंबर",
+       "25 दिसंबर",
+       "26 दिसंबर"
+      ],
+      "explanation": "वीर बाल दिवस राष्ट्रीय स्तर पर 26 दिसंबर को मनाया जाता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "राष्ट्रपतींकडून पंतप्रधान राष्ट्रीय बाल पुरस्कार २०२६ प्रदान केले जाणार",
+    "one_liner": "राष्ट्रपती द्रौपदी मुमूर् यांनी वीर बाल दिवस २०२६ निमित्त २२ मुलांना पंतप्रधान राष्ट्रीय बाल पुरस्कार प्रदान केला.",
+    "summary": "राष्ट्रपती श्रीमती द्रौपदी मुर्मू २६ डिसेंबर २०२६ रोजी विज्ञान भवन, नवी दिल्ली येथे १६ राज्ये आणि केंद्रशासित प्रदेशांमधील २२ मुलांना पंतप्रधान राष्ट्रीय बाल पुरस्कार (PMRBP) प्रदान करतील. महिला आणि बालविकास मंत्रालय तरुण नायकांचा सन्मान करण्यासाठी भारत मंडपम येथे राष्ट्रीय स्तरावर 'वीर बाल दिवस' साजरा करत आहे. PMRBP शूरता, कला आणि संस्कृती, पर्यावरण, विज्ञान आणि तंत्रज्ञान, समाजसेवा आणि क्रीडा या क्षेत्रांमधील उत्कृष्टतेची दखल घेते.",
+    "points": [
+     "पंतप्रधान राष्ट्रीय बाल पुरस्कार २०२६ साठी १६ राज्ये/केंदशासित प्रदेशांमधील २२ मुलांची निवड.",
+     "राष्ट्रपती द्रौपदी मुर्मू यांच्या हस्ते २६ डिसेंबर २०२६ रोजी विज्ञान भवन, नवी दिल्ली येथे प्रदान.",
+     "२६ डिसेंबर २०२६ रोजी भारत मंडपम येथे वीर बाल दिवस राष्ट्रीय कार्यक्रम आयोजित.",
+     "शूरता, कला आणि संस्कृती, पर्यावरण, S&T, समाजसेवा आणि क्रीडा मधील कामगिरीची पुरस्कारांद्वारे दखल."
+    ],
+    "static_gk": "साहिबजादा झोरावर सिंग आणि साहिबजादा फतेह सिंग यांच्या बलिदानाच्या स्मृतीनिमित्त दरवर्षी २६ डिसेंबर रोजी 'वीर बाल दिवस' पाळला जातो.",
+    "mcqs": [
+     {
+      "question": "२०२६ च्या पंतप्रधान राष्ट्रीय बाल पुरस्कारासाठी देशभरातून किती मुलांची निवड करण्यात आली?",
+      "options": [
+       "१६",
+       "२०",
+       "२२",
+       "२५"
+      ],
+      "explanation": "पंतप्रधान राष्ट्रीय बाल पुरस्कार २०२६ साठी १६ राज्ये आणि केंद्रशासित प्रदेशांमधून एकूण २२ मुलांची निवड करण्यात आली."
+     },
+     {
+      "question": "भारतात राष्ट्रीय स्तरावर वीर बाल दिवस कोणत्या तारखेला पाळला जातो?",
+      "options": [
+       "१४ नोव्हेंबर",
+       "२६ नोव्हेंबर",
+       "२५ डिसेंबर",
+       "२६ डिसेंबर"
+      ],
+      "explanation": "वीर बाल दिवस राष्ट्रीय स्तरावर २६ डिसेंबर रोजी पाळला जातो."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Women and Child Development",
+    "short": "MWCD",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "81f06eca7d74",
+  "date": "2026-12-25",
+  "time": "2026-12-25T13:27+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355212",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Prime Minister Shares Case Study on India's Digital Governance",
+    "one_liner": "Prime Minister Narendra Modi shared a case study detailing India's journey in building one of the world's most extensive digital governance systems.",
+    "summary": "Prime Minister Shri Narendra Modi shared a case study on December 25, 2026, tracing the creation of India's extensive digital governance infrastructure. The report highlights the evolution from early digital initiatives in Gujarat during his tenure as Chief Minister to the nationwide expansion following 2014. It showcases advancements in Digital Public Infrastructure, financial accessibility, public service delivery, and offers lessons for the Global South.",
+    "points": [
+     "Shared by Prime Minister Shri Narendra Modi on 25 December 2026.",
+     "Traces digital governance from early initiatives in Gujarat to nationwide expansion after 2014.",
+     "Focuses on Digital Public Infrastructure, financial service accessibility, and efficient grievance redressal.",
+     "Highlights key lessons from India's digital transformation experience for the Global South."
+    ],
+    "static_gk": "Gujarat was one of the earliest states in India to implement comprehensive e-governance initiatives under the e-Gram Vishgram project.",
+    "mcqs": [
+     {
+      "question": "What is the primary focus of the case study shared by the Prime Minister on 25 December 2026?",
+      "options": [
+       "India's agricultural export growth",
+       "India's digital governance systems and Digital Public Infrastructure",
+       "Railway network electrification progress",
+       "National highway expansion metrics"
+      ],
+      "explanation": "The case study highlights how India built one of the world's most extensive digital governance systems and advanced Digital Public Infrastructure."
+     },
+     {
+      "question": "The digital governance journey highlighted in the case study traces its roots back to early initiatives in which state?",
+      "options": [
+       "Maharashtra",
+       "Uttar Pradesh",
+       "Gujarat",
+       "Karnataka"
+      ],
+      "explanation": "The case study traces the journey from Gujarat's early digital governance initiatives under Shri Narendra Modi as Chief Minister."
+     }
+    ]
+   },
+   "bn": {
+    "title": "প্রধানমন্ত্রী ভারতের ডিজিটাল গভর্নেন্সের ওপর কেস স্টাডি শেয়ার করলেন",
+    "one_liner": "প্রধানমন্ত্রী নরেন্দ্র মোদী বিশ্বের অন্যতম বিস্তৃত ডিজিটাল গভর্নেন্স ব্যবস্থা গড়ে তোলার ক্ষেত্রে ভারতের যাত্রার বিস্তারিত বিবরণ সহ একটি কেস স্টাডি শেয়ার করেছেন।",
+    "summary": "প্রধানমন্ত্রী শ্রী নরেন্দ্র মোদী 25 ডিসেম্বর 2026-এ একটি কেস স্টাডি শেয়ার করেছেন, যা ভারতের বিস্তৃত ডিজিটাল গভর্নেন্স অবকাঠামো তৈরির বিবরণ দেয়। এই প্রতিবেদনে তাঁর মুখ্যমন্ত্রী থাকাকালীন গুজরাটের প্রাথমিক ডিজিটাল উদ্যোগ থেকে শুরু করে 2014 সালের পর দেশব্যাপী সম্প্রসারণের বিবর্তন তুলে ধরা হয়েছে। এটি ডিজিটাল পাবলিক ইনফ্রাস্ট্রাকচার (Digital Public Infrastructure), আর্থিক পরিষেবার সুযোগ, সরকারি পরিষেবা প্রদান এবং গ্লোবাল সাউথ (Global South)-এর জন্য শিক্ষাগুলি তুলে ধরে।",
+    "points": [
+     "25 ডিসেম্বর 2026-এ প্রধানমন্ত্রী শ্রী নরেন্দ্র মোদী এটি শেয়ার করেছেন।",
+     "এটি গুজরাটের প্রাথমিক উদ্যোগ থেকে 2014 সালের পর দেশব্যাপী সম্প্রসারণ পর্যন্ত ডিজিটাল গভর্নেন্সের গতিপথ চিহ্নিত করে।",
+     "এটি ডিজিটাল পাবলিক ইনফ্রাস্ট্রাকচার, আর্থিক পরিষেবার সহজলভ্যতা এবং দক্ষতার সাথে অভিযোগ প্রতিকারের ওপর আলোকপাত করে।",
+     "এটি গ্লোবাল সাউথ (Global South)-এর জন্য ভারতের ডিজিটাল রূপান্তরের অভিজ্ঞতা থেকে পাওয়া মূল শিক্ষাগুলি তুলে ধরে।"
+    ],
+    "static_gk": "ই-গ্রাম বিশ্বগ্রাম (e-Gram Vishgram) প্রকল্পের অধীনে সমন্বিত ই-গভর্নেন্স উদ্যোগ বাস্তবায়নে গুজরাট ভারতের প্রথম দিককার রাজ্যগুলির মধ্যে অন্যতম ছিল।",
+    "mcqs": [
+     {
+      "question": "25 ডিসেম্বর 2026-এ প্রধানমন্ত্রীর শেয়ার করা কেস স্টাডির মূল বিষয়বস্তু কী?",
+      "options": [
+       "ভারতের কৃষি রফতানি বৃদ্ধি",
+       "ভারতের ডিজিটাল গভর্নেন্স ব্যবস্থা এবং ডিজিটাল পাবলিক ইনফ্রাস্ট্রাকচার",
+       "রেল নেটওয়ার্ক বিদ্যুতায়নের অগ্রগতি",
+       "জাতীয় সড়ক সম্প্রসারণের পরিমাপ"
+      ],
+      "explanation": "কেস স্টাডিটিতে তুলে ধরা হয়েছে কীভাবে ভারত বিশ্বের অন্যতম বিস্তৃত ডিজিটাল গভর্নেন্স ব্যবস্থা গড়ে তুলেছে এবং ডিজিটাল পাবলিক ইনফ্রাস্ট্রাকচারকে উন্নত করেছে।"
+     },
+     {
+      "question": "কেস স্টাডিতে উল্লেখিত ডিজিটাল গভর্নেন্সের যাত্রার সূত্রপাত কোন রাজ্যের প্রাথমিক উদ্যোগ থেকে হয়েছিল?",
+      "options": [
+       "মহারাষ্ট্র",
+       "উত্তর প্রদেশ",
+       "গুজরাট",
+       "কর্ণাটক"
+      ],
+      "explanation": "কেস স্টাডিটিতে শ্রী নরেন্দ্র মোদী মুখ্যমন্ত্রী থাকাকালীন গুজরাটের প্রাথমিক ডিজিটাল গভর্নেন্স উদ্যোগগুলি থেকে এই যাত্রার সূত্রপাত চিহ্নিত করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "प्रधानमंत्री ने भारत के डिजिटल शासन पर केस स्टडी साझा की",
+    "one_liner": "प्रधानमंत्री नरेंद्र मोदी ने दुनिया के सबसे व्यापक डिजिटल शासन प्रणालियों में से एक के निर्माण में भारत की यात्रा का विवरण देने वाली एक केस स्टडी साझा की।",
+    "summary": "प्रधानमंत्री श्री नरेंद्र मोदी ने 25 दिसंबर 2026 को भारत के व्यापक डिजिटल शासन बुनियादी ढांचे के निर्माण को रेखांकित करते हुए एक केस स्टडी साझा की। यह रिपोर्ट मुख्यमंत्री के रूप में उनके कार्यकाल के दौरान गुजरात में शुरुआती डिजिटल पहलों से लेकर 2014 के बाद देशव्यापी विस्तार तक के विकास को उजागर करती है। यह डिजिटल पब्लिक इन्फ्रास्ट्रक्चर, वित्तीय पहुंच, सार्वजनिक सेवा वितरण में प्रगति को प्रदर्शित करती है और ग्लोबल साउथ के लिए सबक प्रदान करती है।",
+    "points": [
+     "प्रधानमंत्री श्री नरेंद्र मोदी द्वारा 25 दिसंबर 2026 को साझा की गई।",
+     "गुजरात में शुरुआती पहलों से लेकर 2014 के बाद देशव्यापी विस्तार तक डिजिटल शासन को रेखांकित करती है।",
+     "डिजिटल पब्लिक इन्फ्रास्ट्रक्चर, वित्तीय सेवा पहुंच और कुशल शिकायत निवारण पर ध्यान केंद्रित करती है।",
+     "ग्लोबल साउथ के लिए भारत के डिजिटल परिवर्तन अनुभव से मुख्य सबक उजागर करती है।"
+    ],
+    "static_gk": "ई-ग्राम विश्वग्राम परियोजना के तहत व्यापक ई-शासन पहलों को लागू करने वाला गुजरात भारत के शुरुआती राज्यों में से एक था।",
+    "mcqs": [
+     {
+      "question": "25 दिसंबर 2026 को प्रधानमंत्री द्वारा साझा की गई केस स्टडी का मुख्य फोकस क्या है?",
+      "options": [
+       "भारत की कृषि निर्यात वृद्धि",
+       "भारत की डिजिटल शासन प्रणालियाँ और डिजिटल पब्लिक इन्फ्रास्ट्रक्चर",
+       "रेलवे नेटवर्क विद्युतीकरण प्रगति",
+       "राष्ट्रीय राजमार्ग विस्तार मेट्रिक्स"
+      ],
+      "explanation": "केस स्टडी इस बात पर प्रकाश डालती है कि कैसे भारत ने दुनिया के सबसे व्यापक डिजिटल शासन प्रणालियों में से एक का निर्माण किया और डिजिटल पब्लिक इन्फ्रास्ट्रक्चर को आगे बढ़ाया।"
+     },
+     {
+      "question": "केस स्टडी में हाइलाइट की गई डिजिटल शासन यात्रा अपनी जड़ें किस राज्य की शुरुआती पहलों से मानती है?",
+      "options": [
+       "महाराष्ट्र",
+       "उत्तर प्रदेश",
+       "गुजरात",
+       "कर्नाटक"
+      ],
+      "explanation": "केस स्टडी मुख्यमंत्री के रूप में श्री नरेंद्र मोदी के नेतृत्व में गुजरात की शुरुआती डिजिटल शासन पहलों से इस यात्रा को ट्रेस करती है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पंतप्रधानांनी भारताच्या डिजिटल प्रशासनावरील केस स्टडी सामायिक केली",
+    "one_liner": "पंतप्रधान नरेंद्र मोदी यांनी जगातील सर्वात विस्तृत डिजिटल शासन प्रणालींपैकी एक तयार करण्याच्या भारताच्या प्रवासाचा तपशील देणारी केस स्टडी सामायिक केली.",
+    "summary": "पंतप्रधान श्री नरेंद्र मोदी यांनी 25 डिसेंबर 2026 रोजी भारताच्या विस्तृत डिजिटल शासन पायाभूत सुविधांच्या निर्मितीचा मागोवा घेणारी केस स्टडी सामायिक केली. हा अहवाल मुख्यमंत्री म्हणून त्यांच्या कालावधीत गुजरातमधील सुरुवातीच्या डिजिटल उपक्रमांपासून ते 2014 नंतरच्या देशव्यापी विस्तारापर्यंतच्या उत्क्रांतीवर प्रकाश टाकतो. हे डिजिटल सार्वजनिक पायाभूत सुविधा (Digital Public Infrastructure), आर्थिक सुलभता, सार्वजनिक सेवा वितरण मधील प्रगती दर्शवते आणि ग्लोबल साउथ (Global South) साठी धडे देते.",
+    "points": [
+     "पंतप्रधान श्री नरेंद्र मोदी यांच्याद्वारे 25 डिसेंबर 2026 रोजी सामायिक करण्यात आली.",
+     "गुजरातमधील सुरुवातीच्या उपक्रमांपासून ते 2014 नंतरच्या देशव्यापी विस्तारापर्यंत डिजिटल शासनाचा मागोवा घेते.",
+     "डिजिटल सार्वजनिक पायाभूत सुविधा (Digital Public Infrastructure), वित्तीय सेवा सुलभता आणि कार्यक्षम तक्रार निवारणावर लक्ष केंद्रित करते.",
+     "ग्लोबल साउथ (Global South) साठी भारताच्या डिजिटल परिवर्तनाच्या अनुभवातील प्रमुख धडे हायलाइट करते."
+    ],
+    "static_gk": "ई-ग्राम विश्वग्राम प्रकल्पांतर्गत सर्वसमावेशक ई-शासन उपक्रम राबवणारे गुजरात हे भारतातील सुरुवातीच्या राज्यांपैकी एक होते.",
+    "mcqs": [
+     {
+      "question": "25 डिसेंबर 2026 रोजी पंतप्रधानांनी सामायिक केलेल्या केस स्टडीचा प्राथमिक फोकस काय आहे?",
+      "options": [
+       "भारताची कृषी निर्यात वाढ",
+       "भारताची डिजिटल शासन प्रणाली आणि डिजिटल सार्वजनिक पायाभूत सुविधा (Digital Public Infrastructure)",
+       "रेल्वे नेटवर्क विद्युतीकरण प्रगती",
+       "राष्ट्रीय महामार्ग विस्तार मेट्रिक्स"
+      ],
+      "explanation": "केस स्टडी हायलाइट करते की भारताने जगातील सर्वात विस्तृत डिजिटल शासन प्रणाली कशी तयार केली आणि डिजिटल सार्वजनिक पायाभूत सुविधा (Digital Public Infrastructure) मध्ये कशी प्रगती केली."
+     },
+     {
+      "question": "केस स्टडीमध्ये हायलाइट केलेल्या डिजिटल प्रशासनाचा प्रवास कोणत्या राज्यातील सुरुवातीच्या उपक्रमांपर्यंत मागे ट्रेस होतो?",
+      "options": [
+       "महाराष्ट्र",
+       "उत्तर प्रदेश",
+       "गुजरात",
+       "कर्नाटक"
+      ],
+      "explanation": "केस स्टडी श्री नरेंद्र मोदी मुख्यमंत्री असताना गुजरातमधील सुरुवातीच्या डिजिटल प्रशासकीय उपक्रमांपासूनच्या प्रवासाचा मागोवा घेते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Prime Minister's Office",
+    "short": "PMO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Gujarat",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Gujarat: Gandhinagar",
+    "bn": "গুজরাত-এর রাজধানী: গান্ধীনগর",
+    "hi": "गुजरात की राजधानी: गाँधीनगर",
+    "mr": "गुजरात ची राजधानी: गांधीनगर"
+   }
+  ]
+ },
+ {
   "id": "88318c676d40",
   "date": "2026-12-25",
   "time": "2026-12-25T09:31+05:30",
@@ -83,6 +1343,40 @@
        "G20 ग्रीन (G20 GREEN)"
       ],
       "explanation": "भारताने G20 डीप (G20 DEEP), G20 फेअर (G20 FAIR) आणि G20 फास्ट (G20 FAST) हे उपक्रम प्रस्तावित केले होते; G20 ग्रीन (G20 GREEN) हा त्या 3 प्रस्तावांमध्ये नव्हता."
+     }
+    ]
+   },
+   "hi": {
+    "title": "प्रधानमंत्री ने मियामी में G20 शिखर सम्मेलन के उद्घाटन पूर्ण अधिवेशन को संबोधित किया",
+    "one_liner": "प्रधानमंत्री ने मियामी में 21वें G20 नेताओं के शिखर सम्मेलन को संबोधित किया और ग्लोबल साउथ के लिए तीन प्रमुख पहलों का प्रस्ताव रखा।",
+    "summary": "प्रधानमंत्री ने मियामी में “विकास और विनियमन” (Growth and Deregulation) विषय पर आयोजित 21वें G20 शिखर सम्मेलन के उद्घाटन पूर्ण अधिवेशन में भाग लिया। भारत के “सुधार, प्रदर्शन, परिवर्तन” (Reform, Perform, Transform) के विकास मॉडल और PM गति शक्ति (PM Gati Shakti) प्लेटफॉर्म पर प्रकाश डालते हुए, उन्होंने ग्लोबल साउथ के लिए तीन पहलों का प्रस्ताव रखा: G20 DEEP, G20 FAIR और G20 FAST। उन्होंने पारंपरिक GDP वृद्धि से हटकर मानव-केंद्रित दृष्टिकोण अपनाने पर जोर दिया जो “लोगों के लिए परिणाम देने वाला विकास” (Growth that Delivers for People) को दर्शाता है।",
+    "points": [
+     "21वां G20 शिखर सम्मेलन मियामी में विकास और विनियमन (Growth and Deregulation) विषय के तहत हुआ।",
+     "भारत ने अपने संबोधन के दौरान GDP को लोगों के लिए परिणाम देने वाला विकास (Growth that Delivers for People) के रूप में फिर से परिभाषित किया।",
+     "ग्लोबल साउथ के लिए तीन प्रस्तावों में G20 DEEP, G20 FAIR और G20 FAST शामिल हैं।",
+     "भारत ने इस बात पर प्रकाश डाला कि 500 मिलियन लोगों को गरीबी से बाहर निकाला गया है।"
+    ],
+    "static_gk": "G20 का कोई स्थायी सचिवालय नहीं है; इसकी अध्यक्षता सदस्य देशों के बीच प्रतिवर्ष बदलती रहती है।",
+    "mcqs": [
+     {
+      "question": "मियामी में आयोजित 21वें G20 नेताओं के शिखर सम्मेलन का विषय क्या था?",
+      "options": [
+       "एक पृथ्वी, एक परिवार, एक भविष्य (One Earth, One Family, One Future)",
+       "विकास और विनियमन (Growth and Deregulation)",
+       "एक साथ उबरें, मजबूत उबरें (Recover Together, Recover Stronger)",
+       "मानव-केंद्रित वैश्वीकरण (Human-Centric Globalization)"
+      ],
+      "explanation": "प्रधानमंत्री ने विकास और विनियमन (Growth and Deregulation) विषय के तहत मियामी में 21वें G20 शिखर सम्मेलन में भाग लिया।"
+     },
+     {
+      "question": "G20 मियामी शिखर सम्मेलन में भारत द्वारा निम्नलिखित में से कौन सी पहल का प्रस्ताव नहीं किया गया था?",
+      "options": [
+       "G20 DEEP",
+       "G20 FAIR",
+       "G20 FAST",
+       "G20 GREEN"
+      ],
+      "explanation": "भारत ने G20 DEEP, G20 FAIR और G20 FAST का प्रस्ताव रखा; G20 GREEN इन तीन प्रस्तावों में शामिल नहीं था।"
      }
     ]
    }
