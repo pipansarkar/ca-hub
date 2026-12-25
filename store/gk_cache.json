@@ -5706,5 +5706,44 @@
 "en": "Naval Physical and Oceanographic Laboratory was established in 1958"
 }
 ]
+},
+"organisation:True:chanakya national law university": {
+"at": "2026-12-25",
+"facts": []
+},
+"organisation:False:world trade organization": {
+"at": "2026-12-25",
+"facts": [
+{
+"en": "Headquarters of World Trade Organization: Centre William Rappard"
+},
+{
+"en": "World Trade Organization was established in 1995",
+"bn": "বিশ্ব বাণিজ্য সংস্থা প্রতিষ্ঠিত হয় 1995 সালে",
+"hi": "विश्व व्यापार संगठन की स्थापना: 1995",
+"mr": "जागतिक व्यापार संघटना ची स्थापना: 1995"
+}
+]
+},
+"organisation:True:sashastra seema bal": {
+"at": "2026-12-25",
+"facts": [
+{
+"en": "Headquarters of Sashastra Seema Bal: New Delhi",
+"bn": "সশস্ত্র সীমা বল-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "सशस्त्र सीमा बल का मुख्यालय: नई दिल्ली",
+"mr": "सशस्त्र सीमा दल चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Sashastra Seema Bal was established in 1963",
+"bn": "সশস্ত্র সীমা বল প্রতিষ্ঠিত হয় 1963 সালে",
+"hi": "सशस्त्र सीमा बल की स्थापना: 1963",
+"mr": "सशस्त्र सीमा दल ची स्थापना: 1963"
+}
+]
+},
+"organisation:True:karnataka arya vysya mahasabha": {
+"at": "2026-12-25",
+"facts": []
 }
 }
