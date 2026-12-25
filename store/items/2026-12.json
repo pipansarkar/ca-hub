@@ -1,5 +1,1120 @@
 [
  {
+  "id": "78995018057d",
+  "date": "2026-12-25",
+  "time": "2026-12-25T21:20+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355311",
+  "answers": [
+   1,
+   3
+  ],
+  "langs": {
+   "en": {
+    "title": "Government Announces ‘One Pensioner, One Portal’ Initiative for Digital Pension Services",
+    "one_liner": "Dr. Jitendra Singh announced the ‘One Pensioner, One Portal’ initiative to integrate multiple pension services under a single digital platform.",
+    "summary": "Union Minister Dr. Jitendra Singh announced the 'One Pensioner, One Portal' initiative during Good Governance Day 2026 celebrations in New Delhi. The ₹83-crore Central Sector Scheme will run in phases until March 2031. It aims to integrate pension services across Central Civil Ministries, Railways, and Defence by linking with 19 pension disbursing banks, PFMS, SPARSH, IPAS, and SAMPANN. Powered by AI and Bhashini, the platform will support voice-based interaction in 22 Scheduled Indian Languages.",
+    "points": [
+     "The scheme has an approved outlay of ₹83 crore and will be implemented in phases until March 2031.",
+     "It provides a unified digital platform integrating records, grievances, digital life certificates, and bank transactions.",
+     "AI and Bhashini technologies will enable voice-based natural language queries in all 22 Scheduled Indian Languages.",
+     "The fifth nationwide Digital Life Certificate Campaign in November 2026 generated 1.94 crore certificates."
+    ],
+    "static_gk": "Good Governance Day is observed annually in India on December 25 to mark the birth anniversary of former Prime Minister Atal Bihari Vajpayee.",
+    "mcqs": [
+     {
+      "question": "What is the total approved outlay for the ‘One Pensioner, One Portal’ Central Sector Scheme?",
+      "options": [
+       "₹50 crore",
+       "₹83 crore",
+       "₹100 crore",
+       "₹150 crore"
+      ],
+      "explanation": "The 'One Pensioner, One Portal' scheme has an approved financial outlay of ₹83 crore for implementation until March 2031."
+     },
+     {
+      "question": "How many Scheduled Indian Languages will the AI-powered dashboard support through Bhashini technology?",
+      "options": [
+       "15",
+       "18",
+       "20",
+       "22"
+      ],
+      "explanation": "The portal will support all 22 Scheduled Indian Languages using AI and Bhashini technology for voice-based interactions."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ডিজিটাল পেনশন সেবার জন্য সরকার ‘ওয়ান পেনশনগার, ওয়ান পোর্টাল’ উদ্যোগ ঘোষণা করেছে",
+    "one_liner": "ড. জিতেন্দ্র সিং একাধিক পেনশন ঘন্টাকে একটি একক ডিজিটাল প্ল্যাটফর্মের আওতায় আনতে ‘ওয়ান পেনশনগার, ওয়ান পোর্টাল’ উদ্যোগ ঘোষণা করেছেন।",
+    "summary": "কেন্দ্রীয় মন্ত্রী ড. জিতেন্দ্র সিং নতুন দিল্লিতে সুশাসন দিবস ২০২৬ (Good Governance Day 2026) উদযাপন উপলক্ষে 'ওয়ান পেনশনগার, ওয়ান পোর্টাল' উদ্যোগের ঘোষণা করেন। ৮৩ কোটি টাকার এই কেন্দ্রীয় ক্ষেত্র প্রকল্প (Central Sector Scheme) ২০৩১ সালের মার্চ মাস পর্যন্ত ধাপে ধাপে কার্যকর করা হবে। এটি ১৯টি পেনশন প্রদানকারী ব্যাঙ্ক, পিএফএমএস (PFMS), স্পার্শ (SPARSH), আইপাস (IPAS) এবং সম্পন্ন (SAMPANN)-এর সাথে সংযোগ স্থাপনের মাধ্যমে কেন্দ্রীয় অসামরিক মন্ত্রক, রেলওয়ে এবং প্রতিরক্ষা ক্ষেত্রে পেনশন সেোগগুলিকে একত্রিত করার লক্ষ্য রাখে। কৃত্রিম বুদ্ধিমত্তা (AI) এবং ভাষিণী (Bhashini) দ্বারা চালিত এই প্ল্যাটফর্মটি ভারতের ২২টি তফসিলি ভাষায় কন্ঠস্বর ভিত্তিক মিথস্ক্রিয়া সমর্থন করবে।",
+    "points": [
+     "এই স্কিমটির অনুমোদিত ব্যয় ৮৩ কোটি টাকা এবং এটি ২০৩১ সালের মার্চ মাস পর্যন্ত ধাপে ধাপে বাস্তবায়িত হবে।",
+     "এটি রেকর্ড, অভিযোগ, ডিজিটাল জীবন প্রমাণপত্র এবং ব্যাঙ্কের লেনদেনগুলিকে একত্রিত করে একটি একক ডিজিটাল প্ল্যাটফর্ম প্রদান করে।",
+     "এআই (AI) এবং ভাষিণী (Bhashini) প্রযুক্তি সমস্ত ২২টি তফসিলি ভারতীয় ভাষায় কন্ঠস্বর ভিত্তিক প্রাকৃতিক ভাষা সংক্রান্ত প্রশ্ন সক্ষম করবে।",
+     "নভেম্বর ২০২৬-এ পঞ্চম দেশব্যাপী ডিজিটাল জীবন প্রমাণপত্র অভিযান ১.৯৪ কোটি শংসাপত্র তৈরি করেছে।"
+    ],
+    "static_gk": "ভারতের প্রাক্তন প্রধানমন্ত্রী অটল বিহারী বাজপেয়ীর জন্মবার্ষিকী স্মরণে প্রতি বছর ২৫ ডিসেম্বর ভারতে সুশাসন দিবস পালিত হয়।",
+    "mcqs": [
+     {
+      "question": "‘ওয়ান পেনশনগার, ওয়ান পোর্টাল’ কেন্দ্রীয় ক্ষেত্র প্রকল্পের জন্য মোট অনুমোদিত ব্যয় কত?",
+      "options": [
+       "৫০ কোটি টাকা",
+       "৮৩ কোটি টাকা",
+       "১০০ কোটি টাকা",
+       "১৫০ কোটি টাকা"
+      ],
+      "explanation": "'ওয়ান পেনশনগার, ওয়ান পোর্টাল' স্কিমটির ২০৩১ সালের মার্চ পর্যন্ত বাস্তবায়নের জন্য ৮৩ কোটি টাকার অনুমোদিত আর্থিক ব্যয় রয়েছে।"
+     },
+     {
+      "question": "ভাষিণী প্রযুক্তির মাধ্যমে এআই-চালিত ড্যাশবোর্ডটি কতগুলি তফসিলি ভারতীয় ভাষা সমর্থন করবে?",
+      "options": [
+       "১৫",
+       "১৮",
+       "২০",
+       "২২"
+      ],
+      "explanation": "কন্ঠস্বর ভিত্তিক মিথস্ক্রিয়ার জন্য এই পোর্টালটি এআই এবং ভাষিণী প্রযুক্তি ব্যবহার করে সমস্ত ২২টি তফসিলি ভারতীয় ভাষা সমর্থন করবে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सरकार ने डिजिटल पेंशन सेवाओं के लिए 'वन पेंशनर, वन पोर्टल' पहल की घोषणा की",
+    "one_liner": "डॉ. जितेंद्र सिंह ने विभिन्न पेंशन सेवाओं को एक एकल डिजिटल प्लेटफॉर्म के तहत एकीकृत करने के लिए 'वन पेंशनर, वन पोर्टल' ('One Pensioner, One Portal') पहल की घोषणा की।",
+    "summary": "केंद्रीय मंत्री डॉ. जितेंद्र सिंह ने नई दिल्ली में सुशासन दिवस 2026 (Good Governance Day 2026) समारोह के दौरान 'वन पेंशनर, वन पोर्टल' (One Pensioner, One Portal) पहल की घोषणा की। 83 करोड़ रुपये की यह केंद्रीय क्षेत्र योजना मार्च 2031 तक चरणों में लागू की जाएगी। इसका उद्देश्य 19 पेंशन वितरण बैंकों, PFMS, SPARSH, IPAS और SAMPANN के साथ जोड़कर केंद्रीय सिविल मंत्रालयों, रेलवे और रक्षा क्षेत्रों में पेंशन सेवाओं को एकीकृत करना है। AI और भाषिणी (Bhashini) द्वारा संचालित यह प्लेटफॉर्म 22 अनुसूचित भारतीय भाषाओं में आवाज-आधारित बातचीत का समर्थन करेगा।",
+    "points": [
+     "इस योजना का स्वीकृत परिव्यय 83 करोड़ रुपये है और इसे मार्च 2031 तक चरणों में लागू किया जाएगा।",
+     "यह रिकॉर्ड, शिकायतों, डिजिटल जीवन प्रमाण पत्रों और बैंक लेनदेन को एकीकृत करने वाला एक एकीकृत डिजिटल प्लेटफॉर्म प्रदान करता है।",
+     "AI और भाषिणी प्रौद्योगिकियां सभी 22 अनुसूचित भारतीय भाषाओं में आवाज-आधारित प्राकृतिक भाषा प्रश्नों को सक्षम करेंगी।",
+     "नवंबर 2026 में पांचवें राष्ट्रव्यापी डिजिटल जीवन प्रमाण पत्र अभियान में 1.94 करोड़ प्रमाण पत्र उत्पन्न किए गए।"
+    ],
+    "static_gk": "भारत में पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती के अवसर पर प्रतिवर्ष 25 दिसंबर को सुशासन दिवस मनाया जाता है।",
+    "mcqs": [
+     {
+      "question": "'वन पेंशनर, वन पोर्टल' केंद्रीय क्षेत्र योजना के लिए कुल स्वीकृत परिव्यय कितना है?",
+      "options": [
+       "50 करोड़ रुपये",
+       "83 करोड़ रुपये",
+       "100 करोड़ रुपये",
+       "150 करोड़ रुपये"
+      ],
+      "explanation": "'वन पेंशनर, वन पोर्टल' योजना का मार्च 2031 तक कार्यान्वयन के लिए 83 करोड़ रुपये का वित्तीय परिव्यय स्वीकृत है।"
+     },
+     {
+      "question": "AI-संचालित डैशबोर्ड भाषिणी तकनीक के माध्यम से कितनी अनुसूचित भारतीय भाषाओं का समर्थन करेगा?",
+      "options": [
+       "15",
+       "18",
+       "20",
+       "22"
+      ],
+      "explanation": "यह पोर्टल आवाज-आधारित बातचीत के लिए AI और भाषिणी तकनीक का उपयोग करके सभी 22 अनुसूचित भारतीय भाषाओं का समर्थन करेगा।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "डिजिटल पेन्शन सेवांसाठी सरकारने 'वन पेन्शनर, वन पोर्टल' उपक्रम जाहीर केला",
+    "one_liner": "डॉ. जितेंद्र सिंह यांनी अनेक पेन्शन सेवा एकाच डिजिटल प्लॅटफॉर्मवर एकत्र आणण्यासाठी 'वन पेन्शनर, वन पोर्टल' (One Pensioner, One Portal) उपक्रम जाहीर केला.",
+    "summary": "केंद्रीय मंत्री डॉ. जितेंद्र सिंह यांनी नवी दिल्ली येथे सुशासन दिन २०२६ (Good Governance Day 2026) सोहळ्यादरम्यान 'वन पेन्शनर, वन पोर्टल' उपक्रमाची घोषणा केली. ८३ कोटी रुपयांची ही केंद्रीय क्षेत्र योजना (Central Sector Scheme) मार्च २०३१ पर्यंत टप्प्याटप्प्याने राबवली जाईल. १९ पेन्शन वाटप करणाऱ्या बँका, PFMS, SPARSH, IPAS आणि SAMPANN यांच्याशी जोडणी करून केंद्रीय नागरी मंत्रालये, रेल्वे आणि संरक्षण विभागातील पेन्शन सेवा एकात्मिक करणे हा यामागील उद्देश आहे. एआय (AI) आणि भाषिणी (Bhashini) द्वारे समर्थित, हा प्लॅटफॉर्म २२ अनुसूचित भारतीय भाषांमध्ये व्हॉईस-आधारित संभाषणाला समर्थन देईल.",
+    "points": [
+     "या योजनेसाठी ८३ कोटी रुपयांची मंजूर वित्तीय तरतूद आहे आणि ही मार्च २०३१ पर्यंत टप्प्याटप्प्याने लागू केली जाईल.",
+     "हे नोंदी, तक्रारी, डिजिटल जीवन प्रमाणपत्रे आणि बँक व्यवहार एकत्रित करणारा एक युनिफाइड डिजिटल प्लॅटफॉर्म प्रदान करते.",
+     "एआय (AI) आणि भाषिणी तंत्रज्ञान सर्व २२ अनुसूचित भारतीय भाषांमध्ये व्हॉईस-आधारित नैसर्गिक भाषा क्वेरी सक्षम करेल.",
+     "नोव्हेंबर २०२६ मधील पाचव्या सर्वदेशीय डिजिटल जीवन प्रमाणपत्र मोहिमेत (Digital Life Certificate Campaign) १.९४ कोटी प्रमाणपत्रे तयार झाली."
+    ],
+    "static_gk": "भारतात माजी पंतप्रधान अटल बिहारी वाजपेयी यांच्या जयंतीनिमित्त दरवर्षी २५ डिसेंबर रोजी सुशासन दिन पाळला जातो.",
+    "mcqs": [
+     {
+      "question": "'वन पेन्शनर, वन पोर्टल' केंद्रीय क्षेत्र योजनेसाठी एकूण मंजूर financial outlay किती आहे?",
+      "options": [
+       "५० कोटी रुपये",
+       "८३ कोटी रुपये",
+       "१०० कोटी रुपये",
+       "१५० कोटी रुपये"
+      ],
+      "explanation": "'वन पेन्शनर, वन पोर्टल' योजनेसाठी मार्च २०३१ पर्यंत अंमलबजावणीसाठी ८३ कोटी रुपयांची मंजूर वित्तीय तरतूद आहे."
+     },
+     {
+      "question": "भाषिणी (Bhashini) तंत्रज्ञानाद्वारे एआय-संचालित डॅशबोर्ड किती अनुसूचित भारतीय भाषांना समर्थन देईल?",
+      "options": [
+       "१५",
+       "१८",
+       "२०",
+       "२२"
+      ],
+      "explanation": "व्हॉईस-आधारित संभाषणांसाठी हे पोर्टल एआय आणि भाषिणी तंत्रज्ञानाचा वापर करून सर्व २२ अनुसूचित भारतीय भाषांना समर्थन देईल."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Personnel, Public Grievances and Pensions",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Department of Administrative Reforms and Public Grievances",
+    "short": "DARPG",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Department of Pension and Pensioners’ Welfare",
+    "short": "DoPPW",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National e-Governance Division",
+    "short": "NeGD",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Personnel, Public Grievances and Pensions: New Delhi",
+    "hi": "जनशिकायत मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+    "mr": "कार्मिक, सार्वजनिक तक्रारी आणि निवृत्ती वेतन मंत्रालय चे मुख्यालय: नवी दिल्ली"
+   }
+  ]
+ },
+ {
+  "id": "6d9274099330",
+  "date": "2026-12-25",
+  "time": "2026-12-25T21:20+05:30",
+  "region": "telangana",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355307",
+  "answers": [
+   2,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Centre Announces ₹401 Crore for Rural Roads and Bridges in Telangana",
+    "one_liner": "Union Minister Shivraj Singh Chouhan announced ₹401 crore for rural roads and bridges and increased rural employment days in Telangana.",
+    "summary": "Union Minister for Agriculture and Farmers’ Welfare and Rural Development Shri Shivraj Singh Chouhan announced major rural development projects worth ₹401 crore for constructing 77 roads and 43 bridges under PMGSY in Telangana. Speaking on Atal Bihari Vajpayee's birth anniversary at Raykal village in Ranga Reddy district, he also announced an increase in rural employment days from 125 to 175 due to drought conditions, earmarked ₹6,300 crore for rural infrastructure, and detailed credit support for women's self-help groups.",
+    "points": [
+     "Sanction letter handed over for 77 roads spanning 168 km and 43 bridges worth ₹401 crore under PMGSY.",
+     "Rural employment days under the Viksit Bharat-G RAM G scheme increased from 125 to 175 days due to drought conditions.",
+     "An amount of ₹6,300 crore has been earmarked for rural infrastructure development in Telangana.",
+     "Women associated with Self-Help Groups to receive bank loans worth ₹11 lakh crore over the next five years."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "How much financial allocation was announced for rural roads and bridges in Telangana under PMGSY?",
+      "options": [
+       "₹201 crore",
+       "₹301 crore",
+       "₹401 crore",
+       "₹501 crore"
+      ],
+      "explanation": "Union Minister Shivraj Singh Chouhan announced ₹401 crore for constructing 77 roads and 43 bridges in Telangana under PMGSY."
+     },
+     {
+      "question": "To how many days has rural employment been increased in Telangana to provide relief amidst drought conditions?",
+      "options": [
+       "100 days",
+       "150 days",
+       "175 days",
+       "200 days"
+      ],
+      "explanation": "Rural employment days in Telangana were increased from 125 to 175 days to provide relief to workers amidst drought and El Niño conditions."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কেন্দ্র তেলেঙ্গানায় গ্রামীণ রাস্তা এবং সেতুর জন্য ৪০১ কোটি টাকা ঘোষণা করেছে",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী শিবরাজ সিং চৌহান তেলেঙ্গানায় গ্রামীণ রাস্তা এবং সেতুর জন্য ৪০১ কোটি টাকা ঘোষণা করেছেন এবং গ্রামীণ কর্মসংস্থানের দিন বাড়িয়েছেন।",
+    "summary": "কৃষি ও কৃষক কল্যাণ এবং গ্রামীণ উন্নয়ন বিষয়ক কেন্দ্রীয় মন্ত্রী শ্রী শিবরাজ সিং চৌহান তেলেঙ্গানায় পিএমজিএসওয়াই (PMGSY)-এর অধীনে ৭৭টি রাস্তা এবং ৪৩টি সেতু নির্মাণের জন্য ৪০১ কোটি টাকার প্রধান গ্রামীণ উন্নয়ন প্রকল্পের ঘোষণা করেছেন। রঙ্গারেড্ডি জেলার রায়কাল গ্রামে অটল বিহারী বাজপেয়ীর জন্মবার্ষিকীতে বক্তব্য রাখতে গিয়ে তিনি খরা পরিস্থিতির কারণে গ্রামীণ কর্মসংস্থানের দিন ১২৫ দিন থেকে বাড়িয়ে ১৭৫ দিন করার কথা ঘোষণা করেন, গ্রামীণ অবকাঠামোর জন্য ৬,৩০০ কোটি টাকা বরাদ্দ করেন এবং মহিলাদের স্বনির্ভর গোষ্ঠীগুলির জন্য ঋণ সহায়তার বিশদ বিবরণ দেন।",
+    "points": [
+     "পিএমজিএসওয়াই (PMGSY)-এর অধীনে ১৬৮ কিমি দীর্ঘ ৭৭টি রাস্তা এবং ৪০১ কোটি টাকার ৪৩টি সেতুর জন্য অনুমোদনের চিঠি হস্তান্তর করা হয়েছে।",
+     "খরা পরিস্থিতির কারণে বিকশিত ভারত-জি রাম জি (Viksit Bharat-G RAM G) স্কিমের অধীনে গ্রামীণ কর্মসংস্থানের দিন ১২৫ দিন থেকে বাড়িয়ে ১৭৫ দিন করা হয়েছে।",
+     "তেলেঙ্গানায় গ্রামীণ অবকাঠামো উন্নয়নের জন্য ৬,৩০০ কোটি টাকা বরাদ্দ করা হয়েছে।",
+     "স্বনির্ভর গোষ্ঠীগুলির সাথে যুক্ত মহিলারা আগামী পাঁচ বছরে ১১ লক্ষ কোটি টাকার ব্যাঙ্ক ঋণ পাবেন।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "পিএমজিএসওয়াই (PMGSY)-এর অধীনে তেলেঙ্গানায় গ্রামীণ রাস্তা এবং সেতুর জন্য কত আর্থিক বরাদ্দ ঘোষণা করা হয়েছে?",
+      "options": [
+       "২০১ কোটি টাকা",
+       "৩০১ কোটি টাকা",
+       "৪০১ কোটি টাকা",
+       "৫০১ কোটি টাকা"
+      ],
+      "explanation": "কেন্দ্রীয় মন্ত্রী শিবরাজ সিং চৌহান পিএমজিএসওয়াই (PMGSY)-এর অধীনে তেলেঙ্গানায় ৭৭টি রাস্তা এবং ৪৩টি সেতু নির্মাণের জন্য ৪০১ কোটি টাকা ঘোষণা করেছেন।"
+     },
+     {
+      "question": "খরা পরিস্থিতির মধ্যে স্বস্তি দিতে তেলেঙ্গানায় গ্রামীণ কর্মসংস্থান কত দিনে উন্নীত করা হয়েছে?",
+      "options": [
+       "১০০ দিন",
+       "১৫০ দিন",
+       "১৭৫ দিন",
+       "২০০ দিন"
+      ],
+      "explanation": "খরা ও এল নিনো পরিস্থিতির মধ্যে শ্রমিকদের স্বস্তি দিতে তেলেঙ্গানায় গ্রামীণ কর্মসংস্থানের দিন ১২৫ দিন থেকে বাড়িয়ে ১৭৫ দিন করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्र ने तेलंगाना में ग्रामीण सड़कों और पुलों के लिए 401 करोड़ रुपये की घोषणा की",
+    "one_liner": "केंद्रीय मंत्री शिवराज सिंह चौहान ने तेलंगाना में ग्रामीण सड़कों और पुलों के लिए 401 करोड़ रुपये की घोषणा की और ग्रामीण रोजगार के दिनों में वृद्धि की।",
+    "summary": "केंद्रीय कृषि एवं किसान कल्याण तथा ग्रामीण विकास मंत्री श्री शिवराज सिंह चौहान ने तेलंगाना में प्रधानमंत्री ग्राम सड़क योजना (PMGSY) के तहत 77 सड़कों और 43 पुलों के निर्माण के लिए 401 करोड़ रुपये की प्रमुख ग्रामीण विकास परियोजनाओं की घोषणा की। रंगा रेड्डी जिले के रायकल गांव में अटल बिहारी वाजपेयी की जयंती पर बोलते हुए, उन्होंने सूखे की स्थिति के कारण ग्रामीण रोजगार के दिनों को 125 से बढ़ाकर 175 करने की भी घोषणा की, ग्रामीण बुनियादी ढांचे के लिए 6,300 करोड़ रुपये निर्धारित किए और महिला स्वयं सहायता समूहों के लिए ऋण सहायता का विवरण दिया।",
+    "points": [
+     "PMGSY के तहत 168 किमी लंबी 77 सड़कों और 43 पुलों के लिए 401 करोड़ रुपये का स्वीकृति पत्र सौंपा गया।",
+     "सूखे की स्थिति के कारण विकसित भारत-जी राम जी (Viksit Bharat-G RAM G) योजना के तहत ग्रामीण रोजगार के दिनों को 125 से बढ़ाकर 175 दिन कर दिया गया।",
+     "तेलंगाना में ग्रामीण बुनियादी ढांचे के विकास के लिए 6,300 करोड़ रुपये की राशि निर्धारित की गई है।",
+     "स्वयं सहायता समूहों (Self-Help Groups) से जुड़ी महिलाओं को अगले पांच वर्षों में 11 लाख करोड़ रुपये मूल्य का बैंक ऋण प्राप्त होगा।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "PMGSY के तहत तेलंगाना में ग्रामीण सड़कों और पुलों के लिए कितना वित्तीय आवंटन घोषित किया गया?",
+      "options": [
+       "201 करोड़ रुपये",
+       "301 करोड़ रुपये",
+       "401 करोड़ रुपये",
+       "501 करोड़ रुपये"
+      ],
+      "explanation": "केंद्रीय मंत्री शिवराज सिंह चौहान ने PMGSY के तहत तेलंगाना में 77 सड़कों और 43 पुलों के निर्माण के लिए 401 करोड़ रुपये की घोषणा की।"
+     },
+     {
+      "question": "सूखे की स्थिति के बीच राहत प्रदान करने के लिए तेलंगाना में ग्रामीण रोजगार को कितने दिनों तक बढ़ा दिया गया है?",
+      "options": [
+       "100 दिन",
+       "150 दिन",
+       "175 दिन",
+       "200 दिन"
+      ],
+      "explanation": "सूखे और अल नीनो (El Niño) की स्थिति के बीच श्रमिकों को राहत प्रदान करने के लिए तेलंगाना में ग्रामीण रोजगार के दिनों को 125 से बढ़ाकर 175 दिन कर दिया गया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्राकडून तेलंगणातील ग्रामीण रस्ते आणि पुलांसाठी ४०१ कोटी रुपयांची घोषणा",
+    "one_liner": "केंद्रीय मंत्री शिवराज सिंह चौहान यांनी तेलंगणात ग्रामीण रस्ते आणि पुलांसाठी ४०१ कोटी रुपयांची घोषणा केली आणि ग्रामीण रोजगाराचे दिवस वाढवले.",
+    "summary": "कृषी आणि शेतकरी कल्याण आणि ग्रामीण विकास मंत्री श्री शिवराज सिंह चौहान यांनी तेलंगणामध्ये प्रधानमंत्री ग्राम सडक योजने (PMGSY) अंतर्गत ७७ रस्ते आणि ४३ पूल बांधण्यासाठी ४०१ कोटी रुपयांच्या प्रमुख ग्रामीण विकास प्रकल्पांची घोषणा केली. रंगारेड्डी जिल्ह्यातील रायकल गावात अटल बिहारी वाजपेयी यांच्या जयंतीनिमित्त बोलताना त्यांनी दुष्काळी परिस्थितीमुळे ग्रामीण रोजगाराचे दिवस १२५ वरून १७५ पर्यंत वाढवल्याची घोषणा केली, ग्रामीण पायाभूत सुविधांसाठी ६,३०० कोटी रुपये राखून ठेवले आणि महिला बचत गटांसाठीच्या क्रेडिट सपोर्टचा तपशील दिला.",
+    "points": [
+     "प्रधानमंत्री ग्राम सडक योजने (PMGSY) अंतर्गत १६८ किमी पसरलेले ७७ रस्ते आणि ४३ पुलांसाठी ४०१ कोटी रुपयांचे मंजुरी पत्र सुपूर्द केले.",
+     "दुष्काळी परिस्थितीमुळे 'विकसित भारत-जी राम जी' (Viksit Bharat-G RAM G) योजनेअंतर्गत ग्रामीण रोजगाराचे दिवस १२५ वरून १७५ दिवसांपर्यंत वाढवले.",
+     "तेलंगणातील ग्रामीण पायाभूत सुविधा विकासासाठी ६,३०० कोटी रुपयांची रक्कम राखून ठेवण्यात आली आहे.",
+     "स्वयं-सहायता गटांशी (Self-Help Groups) जोडलेल्या महिलांना पुढील ५ वर्षांत ११ लाख कोटी रुपयांचे बँक कर्ज मिळणार आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "प्रधानमंत्री ग्राम सडक योजने (PMGSY) अंतर्गत तेलंगणातील ग्रामीण रस्ते आणि पुलांसाठी किती आर्थिक वाटप जाहीर करण्यात आले?",
+      "options": [
+       "२०१ कोटी रुपये",
+       "३०१ कोटी रुपये",
+       "४०१ कोटी रुपये",
+       "५०१ कोटी रुपये"
+      ],
+      "explanation": "केंद्रीय मंत्री शिवराज सिंह चौहान यांनी प्रधानमंत्री ग्राम सडक योजने (PMGSY) अंतर्गत तेलंगणात ७७ रस्ते आणि ४३ पूल बांधण्यासाठी ४०१ कोटी रुपयांची घोषणा केली."
+     },
+     {
+      "question": "दुष्काळी परिस्थितीत दिलासा देण्यासाठी तेलंगणामध्ये ग्रामीण रोजगार किती दिवसांपर्यंत वाढवण्यात आला आहे?",
+      "options": [
+       "१०० दिवस",
+       "१५० दिवस",
+       "१७५ दिवस",
+       "२०० दिवस"
+      ],
+      "explanation": "दुष्काळ आणि एल निनो (El Nino) परिस्थितीच्या पार्श्वभूमीवर मजुरांना दिलासा देण्यासाठी तेलंगणातील ग्रामीण रोजगाराचे दिवस १२५ वरून १७५ दिवसांपर्यंत वाढवण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Rural Development",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Telangana",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Madhya Pradesh",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Telangana: Hyderabad",
+    "bn": "তেলেঙ্গানা-এর রাজধানী: হায়দরাবাদ",
+    "hi": "तेलंगाना की राजधानी: हैदराबाद",
+    "mr": "तेलंगणा ची राजधानी: हैदराबाद"
+   },
+   {
+    "en": "Capital of Madhya Pradesh: Bhopal",
+    "bn": "মধ্যপ্রদেশ-এর রাজধানী: ভোপাল",
+    "hi": "मध्य प्रदेश की राजधानी: भोपाल",
+    "mr": "मध्य प्रदेश ची राजधानी: भोपाळ"
+   }
+  ]
+ },
+ {
+  "id": "d9cfcbc7bd2d",
+  "date": "2026-12-25",
+  "time": "2026-12-25T21:20+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "IRDAI",
+  "source_url": "https://irdai.gov.in/documents/37343/366347/%E0%A4%A8%E0%A4%88+%E0%A4%A8%E0%A4%BF%E0%A4%9C%E0%A5%80+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%94%E0%A4%B0+%E0%A4%A6%E0%A5%81%E0%A4%AA%E0%A4%B9%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%B5%E0%A4%BE%E0%A4%B9%E0%A4%A8%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BE%E0%A4%B9%E0%A4%A8+%E0%A4%95%E0%A5%87+%E0%A4%AC%E0%A5%80%E0%A4%9F%E0%A4%BE+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A4%82%E0%A4%AD+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%BE%E0%A4%A5++%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B8%E0%A5%81%E0%A4%97%E0%A4%AE+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B2%E0%A5%87%E0%A4%A8%E0%A4%A6%E0%A5%87%E0%A4%A8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A4%82%E0%A4%AD+%E0%A4%95%E0%A4%B0%E0%A4%A4%E0%A4%BE+%E0%A4%B9%E0%A5%88+_+Bima+Sugam+Commences+Insurance+Transactions+with+the+Beta+Launch+of+Bima+Vahan+for+New+Private+Cars+and+Two-Wheelers.pdf/0093fac3-958f-388f-b487-87db74d82146?version=2.0&t=1797426411184&download=true",
+  "answers": [
+   0,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Bima Sugam Launches Bima Vahan Beta for Private Cars and Two-Wheelers",
+    "one_liner": "IRDAI launched the beta version of Bima Vahan on the Bima Sugam marketplace to facilitate direct motor insurance transactions.",
+    "summary": "The Insurance Regulatory and Development Authority of India (IRDAI) announced the beta launch of 'Bima Vahan' for new private cars and two-wheelers on the Bima Sugam digital marketplace. Regulated by IRDAI and operated by Bima Sugam India Federation (BSIF), the platform allows customers to compare, select, and purchase insurance directly from 12 participating general insurers without sharing mobile numbers for initial quotes. Standardized product structures and transparent comparisons aim to improve insurance penetration and affordability.",
+    "points": [
+     "Bima Vahan beta launch allows customers to compare and buy insurance for new private cars and two-wheelers.",
+     "The service is currently available through 12 participating general insurers on the Bima Sugam marketplace.",
+     "Quotes can be viewed without sharing mobile numbers or personal contact details.",
+     "Bima Sugam is regulated by IRDAI and operated by the Bima Sugam India Federation (BSIF)."
+    ],
+    "static_gk": "The Insurance Regulatory and Development Authority of India (IRDAI) is headquartered in Hyderabad, Telangana.",
+    "mcqs": [
+     {
+      "question": "Who is the current Chairperson of the Insurance Regulatory and Development Authority of India (IRDAI)?",
+      "options": [
+       "Ajay Seth",
+       "Rakesh Joshi",
+       "Prasun Sikdar",
+       "Deepak Sood"
+      ],
+      "explanation": "Sri Ajay Seth is the Chairperson of the Insurance Regulatory and Development Authority of India (IRDAI)."
+     },
+     {
+      "question": "Which specific category of insurance was rolled out initially under the beta launch of Bima Vahan?",
+      "options": [
+       "Health insurance",
+       "Term life insurance",
+       "Motor insurance for new private cars and two-wheelers",
+       "Crop insurance"
+      ],
+      "explanation": "Bima Vahan was launched with the beta release for new private cars and two-wheelers under motor insurance."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বীমা সুগম ব্যক্তিগত গাড়ি এবং দুচাকার গাড়ির জন্য বীমা বাহন বিটা চালু করেছে",
+    "one_liner": "আইআরডিএআই (IRDAI) সরাসরি মোটর বীমা লেনদেন সহজতর করতে বীমা সুগম মার্কেটপ্লেসে বীমা বাহন-এর বিটা সংস্করণ চালু করেছে।",
+    "summary": "বীমা নিয়ন্ত্রণ ও উন্নয়ন কর্তৃপক্ষ (IRDAI) বীমা সুগম ডিজিটাল মার্কেটপ্লেসে নতুন ব্যক্তিগত গাড়ি এবং দুচাকার গাড়ির জন্য 'বীমা বাহন'-এর বিটা চালুর ঘোষণা করেছে। আইআরডিএআই (IRDAI) দ্বারা নিয়ন্ত্রিত এবং বীমা সুগম ইন্ডিয়া ফেডারেশন (BSIF) দ্বারা পরিচালিত, এই প্ল্যাটফর্ম গ্রাহকদের প্রাথমিক উদ্ধৃতির জন্য মোবাইল নম্বর শেয়ার না করেই ১২টি অংশগ্রহণকারী সাধারণ বীমাকারীর কাছ থেকে সরাসরি বীমা তুলনা করতে, নির্বাচন করতে এবং কিনতে দেয়। মানসম্মত পণ্যের কাঠামো এবং স্বচ্ছ তুলনার উদ্দেশ্য হল বীমার ব্যাপ্তি এবং সামর্থ্য উন্নত করা।",
+    "points": [
+     "বীমা বাহন বিটা লঞ্চ গ্রাহকদের নতুন ব্যক্তিগত গাড়ি এবং দুচাকার গাড়ির জন্য বীমা তুলনা করতে এবং কিনতে দেয়।",
+     "এই পরিষেবাটি বর্তমানে বীমা সুগম মার্কেটপ্লেসে ১২টি অংশগ্রহণকারী সাধারণ বীমাকারীর মাধ্যমে উপলব্ধ।",
+     "মোবাইল নম্বর বা ব্যক্তিগত যোগাযোগের বিবরণ শেয়ার না করেই উদ্ধৃতিগুলি দেখা যেতে পারে।",
+     "বীমা সুগম আইআরডিএআই (IRDAI) দ্বারা নিয়ন্ত্রিত এবং বীমা সুগম ইন্ডিয়া ফেডারেশন (BSIF) দ্বারা পরিচালিত হয়।"
+    ],
+    "static_gk": "বীমা নিয়ন্ত্রণ ও উন্নয়ন কর্তৃপক্ষ (IRDAI)-এর সদর দপ্তর তেলেঙ্গানার হায়দ্রাবাদে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "বীমা নিয়ন্ত্রণ ও উন্নয়ন কর্তৃপক্ষ (IRDAI)-এর বর্তমান চেয়ারপারসন কে?",
+      "options": [
+       "অজয় শেঠ",
+       "রাকেশ জোশী",
+       "প্রসূন শিকদার",
+       "দীপক সুদ"
+      ],
+      "explanation": "শ্রী অজয় শেঠ বীমা নিয়ন্ত্রণ ও উন্নয়ন কর্তৃপক্ষ (IRDAI)-এর চেয়ারপারসন।"
+     },
+     {
+      "question": "বীমা বাহন-এর বিটা লঞ্চের অধীনে প্রাথমিকভাবে বীমার কোন নির্দিষ্ট বিভাগটি চালু করা হয়েছিল?",
+      "options": [
+       "স্বাস্থ্য বীমা",
+       "টার্ম লাইফ ইন্স্যুরেন্স",
+       "নতুন ব্যক্তিগত গাড়ি এবং দুচাকার গাড়ির জন্য মোটর বীমা",
+       "ফসল বীমা"
+      ],
+      "explanation": "নতুন ব্যক্তিগত গাড়ি এবং দুচাকার গাড়ির জন্য মোটর বীমার বিটা রিলিজের সাথে বীমা বাহন চালু করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "बीमा सुगम ने निजी कारों और दोपहिया वाहनों के लिए बीमा वाहन बीटा लॉन्च किया",
+    "one_liner": "IRDAI ने प्रत्यक्ष मोटर बीमा लेनदेन को सुविधाजनक बनाने के लिए बीमा सुगम मार्केटप्लेस पर बीमा वाहन (Bima Vahan) का बीटा संस्करण लॉन्च किया।",
+    "summary": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) ने बीमा सुगम (Bima Sugam) डिजिटल मार्केटप्लेस पर नई निजी कारों और दोपहिया वाहनों के लिए 'बीमा वाहन' (Bima Vahan) के बीटा लॉन्च की घोषणा की। IRDAI द्वारा विनियमित और बीमा सुगम इंडिया फेडरेशन (BSIF) द्वारा संचालित यह प्लेटफॉर्म ग्राहकों को शुरुआती कोटेशन के लिए मोबाइल नंबर साझा किए बिना 12 भाग लेने वाली जनरल बीमा कंपनियों से सीधे बीमा की तुलना करने, चुनने और खरीदने की अनुमति देता है। मानकीकृत उत्पाद संरचनाओं और पारदर्शी तुलनाओं का उद्देश्य बीमा पैठ और वहनीयता में सुधार करना है।",
+    "points": [
+     "बीमा वाहन बीटा लॉन्च ग्राहकों को नई निजी कारों और दोपहिया वाहनों के लिए बीमा की तुलना करने और खरीदने की अनुमति देता है।",
+     "यह सेवा वर्तमान में बीमा सुगम मार्केटप्लेस पर 12 भाग लेने वाली जनरल बीमा कंपनियों के माध्यम से उपलब्ध है।",
+     "मोबाइल नंबर या व्यक्तिगत संपर्क विवरण साझा किए बिना कोटेशन देखे जा सकते हैं।",
+     "बीमा सुगम IRDAI द्वारा विनियमित और बीमा सुगम इंडिया फेडरेशन (BSIF) द्वारा संचालित है।"
+    ],
+    "static_gk": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) का मुख्यालय हैदराबाद, तेलंगाना में स्थित है।",
+    "mcqs": [
+     {
+      "question": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) के वर्तमान अध्यक्ष कौन हैं?",
+      "options": [
+       "अजय सेठ",
+       "राकेश जोशी",
+       "प्रसून सिकदार",
+       "दीपक सूद"
+      ],
+      "explanation": "श्री अजय सेठ भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) के अध्यक्ष हैं।"
+     },
+     {
+      "question": "बीमा वाहन के बीटा लॉन्च के तहत शुरू में बीमा की किस विशिष्ट श्रेणी को शुरू किया गया था?",
+      "options": [
+       "स्वास्थ्य बीमा",
+       "टर्म लाइफ इंश्योरेंस",
+       "नई निजी कारों और दोपहिया वाहनों के लिए मोटर बीमा",
+       "फसल बीमा"
+      ],
+      "explanation": "बीमा वाहन को मोटर बीमा के तहत नई निजी कारों और दोपहिया वाहनों के लिए बीटा रिलीज के साथ लॉन्च किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "बीमा सुगमने खाजगी कार आणि दुचाकींसाठी 'बीमा वाहन बीटा' लाँच केले",
+    "one_liner": "IRDAI ने थेट मोटार विमा व्यवहारांना सुलभ करण्यासाठी 'बीमा सुगम' मार्केटप्लेसवर 'बीमा वाहन' ची बीटा आवृत्ती लाँच केली.",
+    "summary": "विमा नियामक आणि विकास प्राधिकरणाने (IRDAI) 'बीमा सुगम' डिजिटल मार्केटप्लेसवर नवीन खाजगी कार आणि दुचाकींसाठी 'बीमा वाहन' च्या बीटा लाँचची घोषणा केली. IRDAI द्वारे नियंत्रित आणि बीमा सुगम इंडिया फेडरेशन (BSIF) द्वारे संचालित, हा प्लॅटफॉर्म ग्राहकांना सुरुवातीच्या कोट्ससाठी मोबाईल नंबर शेअर न करता १२ सहभागी सामान्य विमेदारांकडून थेट विम्याची तुलना करणे, निवडणे आणि खरेदी करण्यास अनुमती देतो. मानकीकृत उत्पादन संरचना आणि पारदर्शक तुलना विमा पोहोच आणि परवडणारी क्षमता सुधारण्याचे ध्येय ठेवतात.",
+    "points": [
+     "'बीमा वाहन' बीटा लाँचमुळे ग्राहकांना नवीन खाजगी कार आणि दुचाकींसाठी विम्याची तुलना करण्याची आणि तो खरेदी करण्याची परवानगी मिळते.",
+     "ही सेवा सध्या 'बीमा सुगम' मार्केटप्लेसवरील १२ सहभागी जनरल इन्शुरन्स कंपन्यांद्वारे उपलब्ध आहे.",
+     "मोबाईल नंबर किंवा वैयक्तिक संपर्काचे तपशील शेअर न करता कोट्स पाहिले जाऊ शकतात.",
+     "बीमा सुगम हे IRDAI द्वारे नियंत्रित आणि बीमा सुगम इंडिया फेडरेशन (BSIF) द्वारे चालवले जाते."
+    ],
+    "static_gk": "विमा नियामक आणि विकास प्राधिकरणाचे (IRDAI) मुख्यालय तेलंगणातील हैदराबाद येथे आहे.",
+    "mcqs": [
+     {
+      "question": "विमा नियामक आणि विकास प्राधिकरणाचे (IRDAI) सध्याचे अध्यक्ष कोण आहेत?",
+      "options": [
+       "अजय सेठ",
+       "राकेश जोशी",
+       "प्रसून सिकदार",
+       "दीपक सूद"
+      ],
+      "explanation": "श्री अजय सेठ हे विमा नियामक आणि विकास प्राधिकरणाचे (IRDAI) अध्यक्ष आहेत."
+     },
+     {
+      "question": "'बीमा वाहन' च्या बीटा लाँच अंतर्गत सुरुवातीला कोणत्या विशिष्ट प्रकारचा विमा सुरू करण्यात आला?",
+      "options": [
+       "आरोग्य विमा",
+       "टर्म लाईफ इन्शुरन्स",
+       "नवीन खाजगी कार आणि दुचाकींसाठी मोटार विमा",
+       "पीक विमा"
+      ],
+      "explanation": "मोटार विम्यामधील नवीन खाजगी कार आणि दुचाकींसाठी 'बीमा वाहन' च्या बीटा रिलीजसह लाँच करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Insurance Regulatory and Development Authority of India",
+    "short": "IRDAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Bima Sugam India Federation",
+    "short": "BSIF",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Insurance Regulatory and Development Authority: Hyderabad",
+    "hi": "बीमा विनियामक और विकास प्राधिकरण का मुख्यालय: हैदराबाद",
+    "mr": "विमा नियामक आणि विकास प्राधिकरण चे मुख्यालय: हैदराबाद"
+   }
+  ]
+ },
+ {
+  "id": "4fea3c02b42c",
+  "date": "2026-12-25",
+  "time": "2026-12-25T21:20+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "IRDAI",
+  "source_url": "https://irdai.gov.in/documents/37343/366347/%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%B9%E0%A5%88%E0%A4%A6%E0%A4%B0%E0%A4%BE%E0%A4%AC%E0%A4%BE%E0%A4%A6+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8+%E0%A4%95%E0%A5%80+%E0%A4%AE%E0%A5%87%E0%A4%9C%E0%A4%AC%E0%A4%BE%E0%A4%A8%E0%A5%80+%E0%A4%95%E0%A4%B0%E0%A4%A4%E0%A4%BE+%E0%A4%B9%E0%A5%88+_+IRDAI+hosts+the+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29+in+Hyderabad.pdf/4a5a995c-2c56-04e5-f451-c22e13e1967e?version=2.0&t=1797507669469&download=true",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "IRDAI Hosts 21st Annual Meeting and Conference of AFIR in Hyderabad",
+    "one_liner": "IRDAI hosted the 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators in Hyderabad.",
+    "summary": "The Insurance Regulatory and Development Authority of India (IRDAI) hosted the 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR) in Hyderabad. Chaired by IRDAI and AFIR Chairman Shri Ajay Seth, the conference focused on the central theme 'Imperative of Value: Reinventing Insurance for a Changing World'. Representatives from various Asian insurance regulatory authorities, the Australian Prudential Regulation Authority, Japan's Financial Services Agency, Indonesia's Financial Services Authority, Monetary Authority of Singapore, and the Asian Development Bank participated in discussions on consumer outcomes, market resilience, and supervisory practices.",
+    "points": [
+     "IRDAI hosted the 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR) in Hyderabad.",
+     "The conference theme was 'Imperative of Value: Reinventing Insurance for a Changing World'.",
+     "Shri Ajay Seth served as the Chairman of AFIR and IRDAI during the conference.",
+     "Delegates from regulatory bodies across Australia, Japan, Indonesia, Singapore, Hong Kong, and ADB participated."
+    ],
+    "static_gk": "The Asian Development Bank (ADB) is headquartered in Mandaluyong, Metro Manila, Philippines.",
+    "mcqs": [
+     {
+      "question": "Where was the 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR) hosted?",
+      "options": [
+       "Mumbai",
+       "New Delhi",
+       "Hyderabad",
+       "Bengaluru"
+      ],
+      "explanation": "IRDAI hosted the 21st Annual Meeting and Conference of AFIR in Hyderabad."
+     },
+     {
+      "question": "What was the central theme of the 21st AFIR Annual Meeting and Conference?",
+      "options": [
+       "Insurance for All by 2047",
+       "Imperative of Value: Reinventing Insurance for a Changing World",
+       "Digital Transformation of Insurance Markets",
+       "Consumer Trust and Market Resilience in Asia"
+      ],
+      "explanation": "The central theme of the conference was 'Imperative of Value: Reinventing Insurance for a Changing World'."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইআরডিএআই (IRDAI) হায়দ্রাবাদে এএফআইআর (AFIR)-এর ২১তম বার্ষিক সভা এবং সম্মেলন আয়োজন করেছে",
+    "one_liner": "আইআরডিএআই (IRDAI) হায়দ্রাবাদে এশিয়ান ফোরাম অফ ইন্স্যুরেন্স রেগুলেটরস-এর ২১তম বার্ষিক সভা এবং সম্মেলন আয়োজন করেছে।",
+    "summary": "বীমা নিয়ন্ত্রণ ও উন্নয়ন কর্তৃপক্ষ (IRDAI) হায়দ্রাবাদে এশিয়ান ফোরাম অফ ইন্স্যুরেন্স রেগুলেটরস (AFIR)-এর ২১তম বার্ষিক সভা এবং সম্মেলন আয়োজন করেছে। আইআরডিএআই (IRDAI) এবং এএফআইআর (AFIR)-এর চেয়ারম্যান শ্রী অজয় শেঠের সভাপতিত্বে এই সম্মেলনে 'পরিবর্তনশীল বিশ্বের জন্য বীমার পুনরুজ্জীবন: মূল্যের অনিবার্যতা' ('Imperative of Value: Reinventing Insurance for a Changing World') কেন্দ্রীয় থিমের উপর ফোকাস করা হয়েছে। বিভিন্ন এশিয়ান বীমা নিয়ন্ত্রক কর্তৃপক্ষের প্রতিনিধিরা, অস্ট্রেলিয়ান প্রুদেন্সিয়াল রেগুলেশন অথরিটি, জাপানের ফাইন্যান্সিয়াল সার্ভিসেস এজেন্সি, ইন্দোনেশিয়ার ফাইন্যান্সিয়াল সার্ভিসেস অথরিটি, সিঙ্গাপুরের মনিটারি অথরিটি এবং এশিয়ান ডেভেলপমেন্ট ব্যাঙ্ক গ্রাহকের ফলাফল, বাজারের স্থিতিস্থাপকতা এবং তত্ত্বাবধায়ক অনুশীলন সংক্রান্ত আলোচনায় অংশ নিয়েছিল।",
+    "points": [
+     "আইআরডিএআই (IRDAI) হায়দ্রাবাদে এশিয়ান ফোরাম অফ ইন্স্যুরেন্স রেগুলেটরস (AFIR)-এর ২১তম বার্ষিক সভা এবং সম্মেলন আয়োজন করেছে।",
+     "সম্মেলনের থিম ছিল 'পরিবর্তনশীল বিশ্বের জন্য বীমার পুনরুজ্জীবন: মূল্যের অনিবার্যতা' ('Imperative of Value: Reinventing Insurance for a Changing World')।",
+     "শ্রী অজয় শেঠ সম্মেলনের সময় এএফআইআর (AFIR) এবং আইআরডিএআই (IRDAI)-এর চেয়ারম্যান হিসেবে দায়িত্ব পালন করেন।",
+     "অস্ট্রেলিয়া, জাপান, ইন্দোনেশিয়া, সিঙ্গাপুর, হংকং এবং এডিপি (ADB)-এর নিয়ন্ত্রক সংস্থাগুলির প্রতিনিধিরা অংশগ্রহণ করেছিলেন।"
+    ],
+    "static_gk": "এশিয়ান ডেভেলপমেন্ট ব্যাঙ্ক (ADB)-এর সদর দপ্তর ফিলিপাইনের মেট্রো ম্যানিলার মান্দালুয়ংয়ে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "এশিয়ান ফোরাম অফ ইন্স্যুরেন্স রেগুলেটরস (AFIR)-এর ২১তম বার্ষিক সভা এবং সম্মেলন কোথায় অনুষ্ঠিত হয়েছিল?",
+      "options": [
+       "মুম্বাই",
+       "নতুন দিল্লি",
+       "হায়দ্রাবাদ",
+       "বেঙ্গালুরু"
+      ],
+      "explanation": "আইআরডিএআই (IRDAI) হায়দ্রাবাদে এএফআইআর (AFIR)-এর ২১তম বার্ষিক সভা এবং সম্মেলন আয়োজন করেছিল।"
+     },
+     {
+      "question": "২১তম এএফআইআর (AFIR) বার্ষিক সভা এবং সম্মেলনের কেন্দ্রীয় থিম কী ছিল?",
+      "options": [
+       "২০৪৭ সালের মধ্যে সকলের জন্য বীমা",
+       "পরিবর্তনশীল বিশ্বের জন্য বীমার পুনরুজ্জীবন: মূল্যের অনিবার্যতা",
+       "বীমা বাজারের ডিজিটাল রূপান্তর",
+       "এশিয়ায় গ্রাহকদের বিশ্বাস এবং বাজারের স্থিতিস্থাপকতা"
+      ],
+      "explanation": "সম্মেলনের কেন্দ্রীয় থিম ছিল 'পরিবর্তনশীল বিশ্বের জন্য বীমার পুনরুজ্জীবন: মূল্যের অনিবার্যতা'।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "IRDAI ने हैदराबाद में AFIR की 21वीं वार्षिक बैठक और सम्मेलन की मेजबानी की",
+    "one_liner": "IRDAI ने हैदराबाद में एशियन फोरम ऑफ इंश्योरेंस रेगुलेटर्स की 21वीं वार्षिक बैठक और सम्मेलन की मेजबानी की।",
+    "summary": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) ने हैदराबाद में एशियन फोरम ऑफ इंश्योरेंस रेगुलेटर्स (AFIR) की 21वीं वार्षिक बैठक और सम्मेलन की मेजबानी की। IRDAI और AFIR के अध्यक्ष श्री अजय सेठ की अध्यक्षता में आयोजित इस सम्मेलन का मुख्य विषय 'मूल्य की अनिवार्यता: बदलती दुनिया के लिए बीमा का पुनराविष्कार' ('Imperative of Value: Reinventing Insurance for a Changing World') था। विभिन्न एशियाई बीमा विनियामक प्राधिकरणों, ऑस्ट्रेलियाई प्रूडेंशियल रेगुलेशन अथॉरिटी, जापान की वित्तीय सेवा एजेंसी, इंडोनेशिया के वित्तीय सेवा प्राधिकरण, सिंगापुर के मौद्रिक प्राधिकरण और एशियाई विकास बैंक (ADB) के प्रतिनिधियों ने उपभोक्ता परिणामों, बाजार लचीलेपन और पर्यवेक्षी प्रथाओं पर चर्चा में भाग लिया।",
+    "points": [
+     "IRDAI ने हैदराबाद में एशियन फोरम ऑफ इंश्योरेंस रेगुलेटर्स (AFIR) की 21वीं वार्षिक बैठक और सम्मेलन की मेजबानी की।",
+     "सम्मेलन का विषय 'मूल्य की अनिवार्यता: बदलती दुनिया के लिए बीमा का पुनराविष्कार' ('Imperative of Value: Reinventing Insurance for a Changing World') था।",
+     "श्री अजय सेठ ने सम्मेलन के दौरान AFIR और IRDAI के अध्यक्ष के रूप में कार्य किया।",
+     "ऑस्ट्रेलिया, जापान, इंडोनेशिया, सिंगापुर, हांगकांग और ADB के विनियामक निकायों के प्रतिनिधियों ने भाग लिया।"
+    ],
+    "static_gk": "एशियाई विकास बैंक (ADB) का मुख्यालय मांडलुयोंग, मेट्रो मनीला, फिलीपींस में स्थित है।",
+    "mcqs": [
+     {
+      "question": "एशियन फोरम ऑफ इंश्योरेंस रेगुलेटर्स (AFIR) की 21वीं वार्षिक बैठक और सम्मेलन की मेजबानी कहाँ की गई थी?",
+      "options": [
+       "मुंबई",
+       "नई दिल्ली",
+       "हैदराबाद",
+       "बेंगलुरु"
+      ],
+      "explanation": "IRDAI ने हैदराबाद में AFIR की 21वीं वार्षिक बैठक और सम्मेलन की मेजबानी की।"
+     },
+     {
+      "question": "21वीं AFIR वार्षिक बैठक और सम्मेलन का मुख्य विषय क्या था?",
+      "options": [
+       "2047 तक सभी के लिए बीमा",
+       "मूल्य की अनिवार्यता: बदलती दुनिया के लिए बीमा का पुनराविष्कार (Imperative of Value: Reinventing Insurance for a Changing World)",
+       "बीमा बाजारों का डिजिटल परिवर्तन",
+       "एशिया में उपभोक्ता विश्वास और बाजार लचीलापन"
+      ],
+      "explanation": "सम्मेलन का मुख्य विषय 'मूल्य की अनिवार्यता: बदलती दुनिया के लिए बीमा का पुनराविष्कार' ('Imperative of Value: Reinventing Insurance for a Changing World') था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "IRDAI ने हैदराबादमध्ये AFIR ची २१ वी वार्षिक बैठक आणि परिषद आयोजित केली",
+    "one_liner": "IRDAI ने हैदराबादमध्ये आशियाई इन्शुरन्स रेग्युलेटर्सच्या फोरमची २१ वी वार्षिक बैठक आणि परिषद आयोजित केली.",
+    "summary": "विमा नियामक आणि विकास प्राधिकरणाने (IRDAI) हैदराबाद येथे आशियाई इन्शुरन्स रेग्युलेटर्सच्या (AFIR - Asian Forum of Insurance Regulators) २१ व्या वार्षिक बैठकीचे आणि परिषदेचे आयोजन केले. IRDAI आणि AFIR चे अध्यक्ष श्री अजय सेठ यांच्या अध्यक्षतेखाली झालेल्या या परिषदेत 'आयक्युअरेट ऑफ व्हॅल्यू: रिइन्व्हेंटिंग इन्शुरन्स फॉर अ चेंजिंग वर्ल्ड' (Imperative of Value: Reinventing Insurance for a Changing World) या मुख्य विषयावर लक्ष केंद्रित करण्यात आले. विविध आशियाई विमा नियामक प्राधिकरणांचे प्रतिनिधी, ऑस्ट्रेलियन प्रुडेन्शियल रेग्युलेशन अथॉरिटी, जपानची फायनान्शियल सर्व्हिसेस एजन्सी, इंडोनेशियाची फायनान्शियल सर्व्हिसेस अथॉरिटी, मॉनेटरी ऑथोरिटी ऑफ सिंगापूर आणि आशियाई विकास बँक (ADB) यांनी ग्राहक परिणाम, बाजार लवचिकता आणि पर्यवेक्षी पद्धतींवर चर्चा केली.",
+    "points": [
+     "IRDAI ने हैदराबादमध्ये आशियाई इन्शुरन्स रेग्युलेटर्सच्या (AFIR) २१ व्या वार्षिक बैठकीचे आणि परिषदेचे आयोजन केले.",
+     "परिषदेची मुख्य थीम 'Imperative of Value: Reinventing Insurance for a Changing World' ही होती.",
+     "परिषदेदरम्यान श्री अजय सेठ यांनी AFIR आणि IRDAI चे अध्यक्ष म्हणून काम पाहिले.",
+     "ऑस्ट्रेलिया, जपान, इंडोनेशिया, सिंगापूर, हाँगकाँग आणि ADB मधील नियामक संस्थांचे प्रतिनिधी सहभागी झाले होते."
+    ],
+    "static_gk": "आशियाई विकास बँकेचे (ADB) मुख्यालय फिलीपमधील मंडालुयोंग, मेट्रो मॅनिला येथे आहे.",
+    "mcqs": [
+     {
+      "question": "आशियाई इन्शुरन्स रेग्युलेटर्सच्या (AFIR) २१ व्या वार्षिक बैठकीचे आणि परिषदेचे आयोजन कुठे करण्यात आले होते?",
+      "options": [
+       "मुंबई",
+       "नवी दिल्ली",
+       "हैदराबाद",
+       "बंगळुरू"
+      ],
+      "explanation": "IRDAI ने हैदराबादमध्ये AFIR च्या २१ व्या वार्षिक बैठकीचे आणि परिषदेचे आयोजन केले."
+     },
+     {
+      "question": "२१ व्या AFIR वार्षिक बैठक आणि परिषदेची मुख्य थीम काय होती?",
+      "options": [
+       "इन्शुरन्स फॉर ऑल बाय २०४७ (Insurance for All by 2047)",
+       "Imperative of Value: Reinventing Insurance for a Changing World",
+       "डिजिटल ट्रान्सफॉर्मेशन ऑफ इन्शुरन्स मार्केट्स (Digital Transformation of Insurance Markets)",
+       "कंझ्युमर ट्रस्ट अँड मार्केट रेझिलियन्स इन आशिया (Consumer Trust and Market Resilience in Asia)"
+      ],
+      "explanation": "परिषदेची मुख्य थीम 'Imperative of Value: Reinventing Insurance for a Changing World' ही होती."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Insurance Regulatory and Development Authority of India",
+    "short": "IRDAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Asian Forum of Insurance Regulators",
+    "short": "AFIR",
+    "kind": "organisation",
+    "indian": false
+   },
+   {
+    "name": "Asian Development Bank",
+    "short": "ADB",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Insurance Regulatory and Development Authority: Hyderabad",
+    "hi": "बीमा विनियामक और विकास प्राधिकरण का मुख्यालय: हैदराबाद",
+    "mr": "विमा नियामक आणि विकास प्राधिकरण चे मुख्यालय: हैदराबाद"
+   },
+   {
+    "en": "Headquarters of Asian Development Bank: Mandaluyong",
+    "bn": "এশীয় উন্নয়ন ব্যাংক-এর সদর দপ্তর: ম্যান্ডালুং",
+    "hi": "एशियाई विकास बैंक का मुख्यालय: मंडलुयोंग"
+   },
+   {
+    "en": "Asian Development Bank was established in 1966",
+    "bn": "এশীয় উন্নয়ন ব্যাংক প্রতিষ্ঠিত হয় 1966 সালে",
+    "hi": "एशियाई विकास बैंक की स्थापना: 1966"
+   }
+  ]
+ },
+ {
+  "id": "5cecfe467052",
+  "date": "2026-12-25",
+  "time": "2026-12-25T21:20+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355349",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "BIS Introduces Indian Standard IS 20326:2026 for Children's Plastic Products",
+    "one_liner": "BIS has introduced IS 20326:2026, banning BPA and PVC and setting strict safety standards for children's plastic feeding and drinking products.",
+    "summary": "The Bureau of Indian Standards has introduced IS 20326:2026 to enhance the safety and quality of plastic feeding and drinking products for infants and children. The standard explicitly prohibits Bisphenol A (BPA) and Polyvinyl Chloride (PVC), sets strict migration limits for heavy metals, and mandates rigorous physical safety, durability, and leakage tests for items like bowls, cups, and cutlery. Feeding bottles and teats are excluded as they are covered separately.",
+    "points": [
+     "Standard introduced: IS 20326:2026 by Bureau of Indian Standards.",
+     "Prohibited chemicals: Bisphenol A (BPA) and Polyvinyl Chloride (PVC).",
+     "Covered items: Bowls, plates, cups, mugs, sipping bottles, straws, and cutlery.",
+     "Excluded items: Feeding bottles and teats."
+    ],
+    "static_gk": "Bureau of Indian Standards functions under the aegis of Ministry of Consumer Affairs, Food & Public Distribution.",
+    "mcqs": [
+     {
+      "question": "Which chemical substances are explicitly prohibited under the new BIS standard IS 20326:2026?",
+      "options": [
+       "BPA and PVC",
+       "Lead and Mercury",
+       "Silicon and Rubber",
+       "Cadmium and Arsenic"
+      ],
+      "explanation": "IS 20326:2026 explicitly prohibits the use of Bisphenol A (BPA) and Polyvinyl Chloride (PVC) in covered children's plastic products."
+     },
+     {
+      "question": "Which of the following items is explicitly excluded from the purview of IS 20326:2026?",
+      "options": [
+       "Sipping bottles",
+       "Feeding bottles and teats",
+       "Cutlery and spoons",
+       "Bowls and plates"
+      ],
+      "explanation": "Feeding bottles and teats remain excluded from IS 20326:2026 as they are covered separately under IS 14625 and IS 3565."
+     }
+    ]
+   },
+   "bn": {
+    "title": "শিশু প্লাস্টিক পণ্যের জন্য বিআইএস (BIS) ভারতীয় মান আইএস ২০৩২৬:২০২৬ (IS 20326:2026) চালু করল",
+    "one_liner": "বিআইএস (BIS) আইএস ২০৩২৬:২০২৬ (IS 20326:2026) চালু করেছে, যা বিপিএ (BPA) এবং পিভিসি (PVC) নিষিদ্ধ করেছে এবং শিশুদের প্লাস্টিকের খাওয়ানোর ও পানের পণ্যের জন্য কঠোর সুরক্ষা মান নির্ধারণ করেছে।",
+    "summary": "ব্যুরো অফ ইন্ডিয়ান স্ট্যান্ডার্ডস (Bureau of Indian Standards - BIS) শিশু ও নবজাতকদের প্লাস্টিকের খাওয়ানোর এবং পানের পণ্যের সুরক্ষা ও মান উন্নত করতে আইএস ২০৩২৬:২০২৬ (IS 20326:2026) চালু করেছে। এই মানটিতে স্পষ্টভাবে বিসফেনল এ (Bisphenol A - BPA) এবং পলিভিনাইল ক্লোরাইড (Polyvinyl Chloride - PVC) নিষিদ্ধ করা হয়েছে, ভারী ধাতুর জন্য কঠোর মাইগ্রেশন সীমা নির্ধারণ করা হয়েছে এবং বাটি, কাপ ও কাটলারির মতো জিনিসগুলির জন্য কঠোর শারীরিক সুরক্ষা, স্থায়িত্ব এবং লিক পরীক্ষা বাধ্যতামূলক করা হয়েছে। খাওয়ানোর বোতল এবং টিটগুলি আলাদাভাবে কভার করা থাকায় সেগুলি বাদ দেওয়া হয়েছে।",
+    "points": [
+     "প্রবর্তিত মান: ব্যুরো অফ ইন্ডিয়ান স্ট্যান্ডার্ডস (Bureau of Indian Standards - BIS) দ্বারা আইএস ২০৩২৬:২০২৬ (IS 20326:2026)।",
+     "নিষিদ্ধ রাসায়নিক: বিসফেনল এ (Bisphenol A - BPA) এবং পলিভিনাইল ক্লোরাইড (Polyvinyl Chloride - PVC)।",
+     "অন্তর্ভুক্ত আইটেম: বাটি, থালা, কাপ, মগ, সিপিং বোতল, স্ট্র এবং কাটলারি।",
+     "বাদ দেওয়া আইটেম: খাওয়ানোর বোতল এবং টিট।"
+    ],
+    "static_gk": "ব্যুরো অফ ইন্ডিয়ান স্ট্যান্ডার্ডস (Bureau of Indian Standards - BIS) ভোক্তা বিষয়ক, খাদ্য ও পাবলিক ডিস্ট্রিবিউশন মন্ত্রকের (Ministry of Consumer Affairs, Food & Public Distribution) অধীনে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "নতুন বিআইএস (BIS) মান আইএস ২০৩২৬:২০২৬ (IS 20326:2026) এর অধীনে কোন রাসায়নিক পদার্থগুলি স্পষ্টভাবে নিষিদ্ধ করা হয়েছে?",
+      "options": [
+       "বিপিএ (BPA) এবং পিভিসি (PVC)",
+       "সিসা এবং পারদ",
+       "সিলিকন এবং রাবার",
+       "ক্যাডমিয়াম এবং আর্সেনিক"
+      ],
+      "explanation": "আইএস ২০৩২৬:২০২৬ (IS 20326:2026) অন্তর্ভুক্ত শিশুদের প্লাস্টিক পণ্যে বিসফেনল এ (BPA) এবং পলিভিনাইল ক্লোরাইড (PVC) এর ব্যবহার স্পষ্টভাবে নিষিদ্ধ করে।"
+     },
+     {
+      "question": "নিচের কোন আইটেমটি আইএস ২০৩২৬:২০২৬ (IS 20326:2026) এর পরিধি থেকে স্পষ্টভাবে বাদ দেওয়া হয়েছে?",
+      "options": [
+       "সিপিং বোতল",
+       "খাওয়ানোর বোতল এবং টিট",
+       "কাটলারি এবং চামচ",
+       "বাটি এবং থালা"
+      ],
+      "explanation": "খাওয়ানোর বোতল এবং টিটগুলি আইএস ২০৩২৬:২০২৬ (IS 20326:2026) থেকে বাদ দেওয়া হয়েছে কারণ সেগুলি আইএস ১৪৬২৫ (IS 14625) এবং আইএস ৩৫৬৫ (IS 3565) এর অধীনে আলাদাভাবে কভার করা আছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "बीआईएस ने बच्चों के प्लास्टिक उत्पादों के लिए भारतीय मानक IS 20326:2026 पेश किया",
+    "one_liner": "बीआईएस (Bureau of Indian Standards) ने IS 20326:2026 पेश किया है, जिसमें बीपीए (BPA) और पीवीसी (PVC) पर प्रतिबंध लगाया गया है और बच्चों के प्लास्टिक फीडिंग तथा पीने के उत्पादों के लिए कड़े सुरक्षा मानक तय किए गए हैं।",
+    "summary": "भारतीय मानक ब्यूरो (Bureau of Indian Standards) ने शिशुओं और बच्चों के प्लास्टिक फीडिंग तथा पीने के उत्पादों की सुरक्षा और गुणवत्ता बढ़ाने के लिए IS 20326:2026 पेश किया है। यह मानक स्पष्ट रूप से बिस्फेनॉल ए (BPA) और पॉलीविनाइल क्लोराइड (PVC) पर प्रतिबंध लगाता है, भारी धातुओं के लिए सख्त माइग्रेशन सीमाएं तय करता है, और कटोरे, कप तथा कटलरी जैसी वस्तुओं के लिए कठोर शारीरिक सुरक्षा, स्थायित्व और रिसाव परीक्षण अनिवार्य करता है। फीडिंग बोतलों और निप्पलों को बाहर रखा गया है क्योंकि उन्हें अलग से कवर किया जाता है।",
+    "points": [
+     "शामिल मानक: भारतीय मानक ब्यूरो (Bureau of Indian Standards) द्वारा IS 20326:2026।",
+     "प्रतिबंधित रसायन: बिस्फेनॉल ए (BPA) और पॉलीविनाइल क्लोराइड (PVC)।",
+     "शामिल वस्तुएं: कटोरे, प्लेट, कप, मग, सिपिंग बोतलें, स्ट्रॉ और कटलरी।",
+     "छूट प्राप्त वस्तुएं: फीडिंग बोतलें और निप्पल।"
+    ],
+    "static_gk": "भारतीय मानक ब्यूरो (Bureau of Indian Standards) उपभोक्ता मामले, खाद्य और सार्वजनिक वितरण मंत्रालय के तत्वावधान में कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "नए बीआईएस (BIS) मानक IS 20326:2026 के तहत किन रासायनिक पदार्थों पर स्पष्ट रूप से प्रतिबंध लगाया गया है?",
+      "options": [
+       "BPA और PVC",
+       "सीड और मरकरी",
+       "सिलिकॉन और रबर",
+       "कैडमियम और आर्सेनिक"
+      ],
+      "explanation": "IS 20326:2026 में शामिल बच्चों के प्लास्टिक उत्पादों में बिस्फेनॉल ए (BPA) और पॉलीविनाइल क्लोराइड (PVC) के उपयोग पर स्पष्ट रूप से प्रतिबंध लगाया गया है।"
+     },
+     {
+      "question": "निम्नलिखित में से कौन सी वस्तु IS 20326:2026 के दायरे से स्पष्ट रूप से बाहर रखी गई है?",
+      "options": [
+       "सिपिंग बोतलें",
+       "फीडिंग बोतलें और निप्पल",
+       "कटलरी और चम्मच",
+       "कटोरे और प्लेटें"
+      ],
+      "explanation": "फीडिंग बोतलें और निप्पल IS 20326:2026 से बाहर हैं क्योंकि उन्हें IS 14625 और IS 3565 के तहत अलग से कवर किया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "BIS द्वारे बालकांच्या प्लॅस्टिक उत्पादनांसाठी भारतीय मानक IS 20326:2026 सुरू",
+    "one_liner": "BIS ने IS 20326:2026 सुरू केले असून, याद्वारे BPA आणि PVC वर बंदी घातली आहे आणि बालकांच्या प्लॅस्टिक फीडिंग व पिण्याच्या उत्पादनांसाठी कडक सुरक्षा मानके निश्चित केली आहेत.",
+    "summary": "बालके आणि लहान मुलांसाठीच्या प्लॅस्टिक फीडिंग व पिण्याच्या उत्पादनांची सुरक्षा आणि गुणवत्ता वाढवण्यासाठी भारतीय मानक बुरो (Bureau of Indian Standards - BIS) ने IS 20326:2026 हे मानक सुरू केले आहे. या मानकामध्ये बिसफेनॉल ए (BPA) आणि पॉलिवіनाइल क्लोराईड (PVC) वर स्पष्टपणे बंदी घालण्यात आली आहे, जड धातूंसाठी कडक स्थलांतर मर्यादा (migration limits) निश्चित केल्या आहेत आणि वाट्या, कप व कटलरी यांसारख्या वस्तूंसाठी कठोर शारीरिक सुरक्षा, टिकाऊपणा आणि गळती चाचण्या अनिवार्य केल्या आहेत. दूध पिण्याच्या बाटल्या आणि निपल (teats) यांना वेगळे कव्हर असल्याने वगळण्यात आले आहे.",
+    "points": [
+     "सुरू केलेले मानक: भारतीय मानक बुरो (BIS) द्वारे IS 20326:2026.",
+     "बंदी घातलेली रसायने: बिसफेनॉल ए (BPA) आणि पॉलिव्हिनाइल क्लोराईड (PVC).",
+     "समाविष्ट वस्तू: वाट्या, बशा, कप, मग, सिपिंग बॉटल्स, स्ट्रॉ आणि कटलरी.",
+     "वगळलेल्या वस्तू: दूध पिण्याच्या बाटल्या आणि निपल (teats)."
+    ],
+    "static_gk": "भारतीय मानक बुरो (Bureau of Indian Standards - BIS) हे ग्राहक व्यवहार, अन्न आणि सार्वजनिक वितरण मंत्रालयाच्या (Ministry of Consumer Affairs, Food & Public Distribution) प्रशासकीय नियंत्रणाखाली कार्य करते.",
+    "mcqs": [
+     {
+      "question": "नवीन BIS मानक IS 20326:2026 अंतर्गत कोणती रासायनिक सत्रे स्पष्टपणे प्रतिबंधित आहेत?",
+      "options": [
+       "BPA आणि PVC",
+       "लेड आणि मर्क्युरी",
+       "सिलिकॉन आणि रबर",
+       "कॅडमियम आणि आर्सेनिक"
+      ],
+      "explanation": "IS 20326:2026 हे मानकामध्ये समाविष्ट बालकांच्या प्लॅस्टिक उत्पादनांमध्ये बिसफेनॉल ए (BPA) आणि पॉलिव्हिनाइल क्लोराईड (PVC) च्या वापरास स्पष्टपणे प्रतिबंधित करते."
+     },
+     {
+      "question": "खालीलपैकी कोणती वस्तू IS 20326:2026 च्या कक्षेतून स्पष्टपणे वगळण्यात आली आहे?",
+      "options": [
+       "सिपिंग बॉटल्स",
+       "फीडिंग बॉटल्स आणि निपल (teats)",
+       "कटलरी आणि चमचे",
+       "वाट्या आणि बशा"
+      ],
+      "explanation": "फीडिंग बॉटल्स आणि निपल (teats) यांना IS 20326:2026 मधून वगळण्यात आले आहे कारण त्यांची स्वतंत्रपणे IS 14625 आणि IS 3565 अंतर्गत नोंदणी होते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Bureau of Indian Standards",
+    "short": "BIS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Consumer Affairs, Food & Public Distribution",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "9b9b7273e3de",
+  "date": "2026-12-25",
+  "time": "2026-12-25T21:20+05:30",
+  "region": "gujarat",
+  "category": "national",
+  "tags": [
+   "State PSC",
+   "UPSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Ahmedabad",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355351",
+  "answers": [
+   0,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Gujarat: SPIPA Signs MoU with NFSU for Academic Collaboration",
+    "one_liner": "SPIPA and NFSU signed an MoU on Good Governance Day for academic collaboration and capacity building in administration and forensic sciences.",
+    "summary": "On the occasion of Good Governance Day on 25 December 2026, the Sardar Patel Institute of Public Administration (SPIPA), Ahmedabad, and the National Forensic Sciences University (NFSU), Gandhinagar, signed a Memorandum of Understanding. Exchanged in the presence of Gujarat Chief Minister Bhupendrabhai Patel, the agreement aims to strengthen administrative training, forensic science applications, cybersecurity, and evidence-based governance for government officers and police personnel.",
+    "points": [
+     "Event date: 25 December 2026 (Good Governance Day).",
+     "Institutions involved: SPIPA (Ahmedabad) and NFSU (Gandhinagar).",
+     "Key focus: Capacity building in forensic science, cybersecurity, and public administration.",
+     "Signatories: Prof. S. O. Junare (NFSU) and Shri Hareet Shukla (SPIPA)."
+    ],
+    "static_gk": "National Forensic Sciences University (NFSU) is located in Gandhinagar, Gujarat.",
+    "mcqs": [
+     {
+      "question": "Which institutions signed an MoU for academic collaboration on Good Governance Day in Gujarat?",
+      "options": [
+       "SPIPA and NFSU",
+       "IIM Ahmedabad and IIT Gandhinagar",
+       "SPIPA and IIT Gandhinagar",
+       "NFSU and Gujarat University"
+      ],
+      "explanation": "SPIPA and NFSU signed an MoU on 25 December 2026 for academic collaboration and capacity building."
+     },
+     {
+      "question": "Good Governance Day is celebrated by the Government of Gujarat on which date?",
+      "options": [
+       "25 December 2026",
+       "15 August 2026",
+       "26 January 2026",
+       "2 October 2026"
+      ],
+      "explanation": "The MoU was signed on Good Governance Day being celebrated on 25th December 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "গুজরাট: শিক্ষাগত সহযোগিতার জন্য SPIPA এবং NFSU-এর মধ্যে সমঝোতা স্মারক স্বাক্ষরিত",
+    "one_liner": "প্রশাসন ও ফরোরেসিক বিজ্ঞানে শিক্ষাগত সহযোগিতা এবং সক্ষমতা বৃদ্ধির জন্য সুশাসন দিবসে SPIPA এবং NFSU একটি সমঝোতা স্মারক স্বাক্ষর করেছে।",
+    "summary": "২০২৬ সালের ২৫ ডিসেম্বর সুশাসন দিবস উপলক্ষে আমেদাবাদের সরদার প্যাটেল ইনস্টিটিউট অফ পাবলিক অ্যাডমিনিস্ট্রেশন (SPIPA) এবং গান্ধীনগরের ন্যাশনাল ফরেসিক সায়েন্সেস ইউনিভার্সিটি (NFSU) একটি সমঝোতা স্মারক স্বাক্ষর করেছে। গুজরাটের মুখ্যমন্ত্রী ভূপেন্দ্রভাই প্যাটেলের উপস্থিতিতে বিনিময়কৃত এই চুক্তির লক্ষ্য হল সরকারি কর্মকর্তা এবং পুলিশ কর্মীদের জন্য প্রশাসনিক প্রশিক্ষণ, ফরেসিক বিজ্ঞান প্রয়োগ, সাইবার নিরাপত্তা এবং প্রমাণভিত্তিক সুশাসন জোরদার করা।",
+    "points": [
+     "ঘটনার তারিখ: ২৫ ডিসেম্বর ২০২৬ (সুশাসন দিবস)।",
+     "জড়িত প্রতিষ্ঠানসমূহ: SPIPA (আমেদাবাদ) এবং NFSU (গান্ধীনগর)।",
+     "মূল ফোকাস: ফরেসিক বিজ্ঞান, সাইবার নিরাপত্তা এবং লোক প্রশাসনে সক্ষমতা বৃদ্ধি।",
+     "স্বাক্ষরকারীগণ: প্রൊফ. এস. ও. জুনারে (NFSU) এবং শ্রী হরিত শুক্ল (SPIPA)।"
+    ],
+    "static_gk": "ন্যাশনাল ফরেসিক সায়েন্সেস ইউনিভার্সিটি (NFSU) গুজরাটের গান্ধীনগরে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "গুজরাটে সুশাসন দিবসে শিক্ষাগত সহযোগিতার জন্য কোন প্রতিষ্ঠানগুলি একটি সমঝোতা স্মারক স্বাক্ষর করেছে?",
+      "options": [
+       "SPIPA এবং NFSU",
+       "IIM আমেদাবাদ এবং IIT গান্ধীনগর",
+       "SPIPA এবং IIT গান্ধীনগর",
+       "NFSU এবং গুজরাট বিশ্ববিদ্যালয়"
+      ],
+      "explanation": "শিক্ষাগত সহযোগিতা এবং সক্ষমতা বৃদ্ধির জন্য ২০২৬ সালের ২৫ ডিসেম্বর SPIPA এবং NFSU একটি সমঝোতা স্মারক স্বাক্ষর করেছে।"
+     },
+     {
+      "question": "গুজরাট সরকার কত তারিখে সুশাসন দিবস পালন করে?",
+      "options": [
+       "২৫ ডিসেম্বর ২০২৬",
+       "১৫ আগস্ট ২০২৬",
+       "২৬ জানুয়ারি ২০২৬",
+       "২ অক্টোবর ২০২৬"
+      ],
+      "explanation": "২০২৬ সালের ২৫ ডিসেম্বরে পালিত সুশাসন দিবসে এই সমঝোতা স্মারক স্বাক্ষরিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "गुजरात: SPIPA ने अकादमिक सहयोग के लिए NFSU के साथ समझौता ज्ञापन पर हस्ताक्षर किए",
+    "one_liner": "SPIPA और NFSU ने प्रशासन और फोरेंसिक विज्ञान में अकादमिक सहयोग और क्षमता निर्माण के लिए सुशासन दिवस पर एक समझौता ज्ञापन पर हस्ताक्षर किए।",
+    "summary": "25 दिसंबर 2026 को सुशासन दिवस के अवसर पर सरदार पटेल लोक प्रशासन संस्थान (Sardar Patel Institute of Public Administration - SPIPA), अहमदाबाद और राष्ट्रीय फोरेंसिक विज्ञान विश्वविद्यालय (National Forensic Sciences University - NFSU), गांधीनगर ने एक समझौता ज्ञापन पर हस्ताक्षर किए। गुजरात के मुख्यमंत्री भूपेंद्रभाई पटेल की उपस्थिति में आदान-प्रदान किए गए इस समझौते का उद्देश्य सरकारी अधिकारियों और पुलिस कर्मियों के लिए प्रशासनिक प्रशिक्षण, फोरेंसिक विज्ञान अनुप्रयोगों, साइबर सुरक्षा और साक्ष्य-आधारित शासन को मजबूत करना है।",
+    "points": [
+     "कार्यक्रम की तिथि: 25 दिसंबर 2026 (सुशासन दिवस)।",
+     "शामिल संस्थान: SPIPA (अहमदाबाद) और NFSU (गांधीनगर)।",
+     "मुख्य फोकस: फोरेंसिक विज्ञान, साइबर सुरक्षा और लोक प्रशासन में क्षमता निर्माण।",
+     "हस्ताक्षरकर्ता: प्रो. एस. ओ. जुनारे (NFSU) और श्री हरीत शुक्ला (SPIPA)।"
+    ],
+    "static_gk": "राष्ट्रीय फोरेंसिक विज्ञान विश्वविद्यालय (National Forensic Sciences University - NFSU) गुजरात के गांधीनगर में स्थित है।",
+    "mcqs": [
+     {
+      "question": "गुजरात में सुशासन दिवस पर अकादमिक सहयोग के लिए किन संस्थानों ने समझौता ज्ञापन पर हस्ताक्षर किए?",
+      "options": [
+       "SPIPA और NFSU",
+       "IIM अहमदाबाद और IIT गांधीनगर",
+       "SPIPA और IIT गांधीनगर",
+       "NFSU और गुजरात यूनिवर्सिटी"
+      ],
+      "explanation": "SPIPA और NFSU ने अकादमिक सहयोग और क्षमता निर्माण के लिए 25 दिसंबर 2026 को समझौता ज्ञापन पर हस्ताक्षर किए।"
+     },
+     {
+      "question": "गुजरात सरकार द्वारा सुशासन दिवस किस तिथि को मनाया जाता है?",
+      "options": [
+       "25 दिसंबर 2026",
+       "15 अगस्त 2026",
+       "26 जनवरी 2026",
+       "2 अक्टूबर 2026"
+      ],
+      "explanation": "समझौता ज्ञापन पर 25 दिसंबर 2026 को मनाए जा रहे सुशासन दिवस के अवसर पर हस्ताक्षर किए गए थे।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "गुजरात: SPIPA ने शैक्षणिक सहकार्यासाठी NFSU सोबत सामंजस्य करार केला",
+    "one_liner": "प्रशासन आणि न्यायवैद्यक विज्ञान क्षेत्रातील शैक्षणिक सहकार्य व क्षमता बांधणीसाठी सुशासन दिनी SPIPA आणि NFSU ने सामंजस्य करारावर स्वाक्षरी केली.",
+    "summary": "२५ डिसेंबर २०२६ रोजी सुशासन दिनाच्या (Good Governance Day) निमित्ताने, अहमदाबाद येथील सरदार पटेल इन्स्टिट्यूट ऑफ पब्लिक एडमिनिस्ट्रेशन (SPIPA) आणि गांधीनगर येथील नॅशनल फॉरेन्सिक सायन्सेस युनिव्हर्सिटी (NFSU) यांनी एका सामंजस्य करारावर (MoU) स्वाक्षरी केली. गुजरातचे मुख्यमंत्री भूपेंद्रभाई पटेल यांच्या उपस्थितीत हा करार आदान-प्रदान करण्यात आला, ज्याचा उद्देश सरकारी अधिकारी आणि पोलीस कर्मचाऱ्यांसाठी प्रशासकीय प्रशिक्षण, न्यायवैद्यक विज्ञान अनुप्रयोग, सायबर सुरक्षा आणि पुराव्यावर आधारित सुशासन बळकट करणे हा आहे.",
+    "points": [
+     "घटना तारीख: २५ डिसेंबर २०२६ (सुशासन दिन).",
+     "सहभागी संस्था: SPIPA (अहमदाबाद) आणि NFSU (गांधीनगर).",
+     "प्रमुख लक्ष: न्यायवैद्यक विज्ञान, सायबर सुरक्षा आणि लोकप्रशासन यामधील क्षमता बांधणी.",
+     "स्वाक्षरीकर्ते: प्रा. एस. ओ. जुनारे (NFSU) आणि श्री. हरीत शुक्ला (SPIPA)."
+    ],
+    "static_gk": "नॅशनल फॉरेन्सिक सायन्सेस युनिव्हर्सिटी (NFSU) ही गुजरातच्या गांधीनगर येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "गुजरातमध्ये सुशासन दिनी शैक्षणिक सहकार्यासाठी कोणत्या संस्थांनी सामंजस्य करारावर स्वाक्षरी केली?",
+      "options": [
+       "SPIPA आणि NFSU",
+       "IIM अहमदाबाद आणि IIT गांधीनगर",
+       "SPIPA आणि IIT गांधीनगर",
+       "NFSU आणि गुजरात विद्यापीठ"
+      ],
+      "explanation": "शैक्षणिक सहकार्य आणि क्षमता बांधणीसाठी २५ डिसेंबर २०२६ रोजी SPIPA आणि NFSU ने सामंजस्य करारावर स्वाक्षरी केली."
+     },
+     {
+      "question": "गुजरात सरकारद्वारे सुशासन दिन खालीलपैकी कोणत्या तारखेला पाळला जातो?",
+      "options": [
+       "२५ डिसेंबर २०२६",
+       "१५ ऑगस्ट २०२६",
+       "२६ जानेवारी २०२६",
+       "२ ऑक्टोबर २०२६"
+      ],
+      "explanation": "हा सामंजस्य करार २५ डिसेंबर २०२६ रोजी साजरा करण्यात आलेल्या सुशासन दिनाच्या दिवशी स्वाक्षरी करण्यात आला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Forensic Sciences University",
+    "short": "NFSU",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Sardar Patel Institute of Public Administration",
+    "short": "SPIPA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Gujarat",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Gujarat: Gandhinagar",
+    "bn": "গুজরাত-এর রাজধানী: গান্ধীনগর",
+    "hi": "गुजरात की राजधानी: गाँधीनगर",
+    "mr": "गुजरात ची राजधानी: गांधीनगर"
+   }
+  ]
+ },
+ {
   "id": "14df653074cb",
   "date": "2026-12-25",
   "time": "2026-12-25T17:24+05:30",

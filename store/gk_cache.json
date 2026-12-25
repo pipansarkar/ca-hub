@@ -5745,5 +5745,31 @@
 "organisation:True:karnataka arya vysya mahasabha": {
 "at": "2026-12-25",
 "facts": []
+},
+"organisation:True:ministry of personnel, public grievances and pensions": {
+"at": "2026-12-25",
+"facts": [
+{
+"en": "Headquarters of Ministry of Personnel, Public Grievances and Pensions: New Delhi",
+"hi": "जनशिकायत मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+"mr": "कार्मिक, सार्वजनिक तक्रारी आणि निवृत्ती वेतन मंत्रालय चे मुख्यालय: नवी दिल्ली"
+}
+]
+},
+"organisation:True:department of pension and pensioners’ welfare": {
+"at": "2026-12-25",
+"facts": []
+},
+"organisation:True:national e-governance division": {
+"at": "2026-12-25",
+"facts": []
+},
+"organisation:True:ministry of consumer affairs, food & public distribution": {
+"at": "2026-12-25",
+"facts": []
+},
+"organisation:True:sardar patel institute of public administration": {
+"at": "2026-12-25",
+"facts": []
 }
 }
