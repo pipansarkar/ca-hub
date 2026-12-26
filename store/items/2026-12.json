@@ -1,5 +1,473 @@
 [
  {
+  "id": "cf5c0ae7e3c0",
+  "date": "2026-12-26",
+  "time": "2026-12-26T12:05+05:30",
+  "region": "national",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355426",
+  "answers": [
+   0,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Prime Minister Pays Tribute on Veer Baal Diwas",
+    "one_liner": "Prime Minister Shri Narendra Modi paid rich tributes to the brave Sahibzades and Mata Gujri Ji on Veer Baal Diwas.",
+    "summary": "Prime Minister Shri Narendra Modi paid rich tributes on Veer Baal Diwas to honor the brave Sahibzades and Mata Gujri Ji. He highlighted that the respected Sahibzades demonstrated exceptional courage and remained firm in their beliefs against threats. Their supreme sacrifice continues to inspire generations to uphold truth, righteousness, and human dignity.",
+    "points": [
+     "Event commemorated: Veer Baal Diwas",
+     "Key figures honored: Sahibzades and Mata Gujri Ji",
+     "Core message: Inspiring generations to uphold truth and righteousness"
+    ],
+    "static_gk": "Veer Baal Diwas is observed annually in India to mark the martyrdom of Guru Gobind Singh's sons (Sahibzades).",
+    "mcqs": [
+     {
+      "question": "Whose supreme sacrifice and courage are remembered on Veer Baal Diwas?",
+      "options": [
+       "Sahibzades and Mata Gujri Ji",
+       "Bhat Sahab and family",
+       "Guru Teg Bahadur Ji only",
+       "Banda Singh Bahadur"
+      ],
+      "explanation": "The Prime Minister paid tributes to the brave Sahibzades and Mata Gujri Ji on Veer Baal Diwas."
+     },
+     {
+      "question": "What qualities did the Prime Minister highlight about the respected Sahibzades?",
+      "options": [
+       "Standing firm in beliefs and extraordinary courage",
+       "Administrative skills in governance",
+       "Military conquests across regions",
+       "Diplomatic negotiations"
+      ],
+      "explanation": "The Prime Minister noted that the Sahibzades showed the world what it means to stand firm in one's beliefs with extraordinary courage."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বীর বাল দিবসে প্রধানমন্ত্রী শ্রদ্ধা নিবেদন করলেন",
+    "one_liner": "প্রধানমন্ত্রী শ্রী নরেন্দ্র মোদী বীর বাল দিবসে বীর সাহিবজাদা এবং মাতা গুজরি জির প্রতি গভীর শ্রদ্ধা নিবেদন করেছেন।",
+    "summary": "প্রধানমন্ত্রী শ্রী নরেন্দ্র মোদী বীর সাহিবজাদা এবং মাতা গুজরি জির প্রতি সম্মান জানাতে বীর বাল দিবসে গভীর শ্রদ্ধা নিবেদন করেছেন। তিনি তুলে ধরেছেন যে সম্মানিত সাহিবজাদারা ব্যতিক্রমী সাহস প্রদর্শন করেছিলেন এবং হুমকির মুখেও তাদের বিশ্বাসের প্রতি অবিচল ছিলেন। সত্য, ধার্মিকতা এবং মানব মর্যাদাকে সমুন্নত রাখতে তাদের সর্বোচ্চ আত্মত্যাগ প্রজন্মকে অনুপ্রাণিত করে চলেছে।",
+    "points": [
+     "স্মরণ করা ইভেন্ট: বীর বাল দিবসে",
+     "সম্মানিত প্রধান ব্যক্তিবর্গ: সাহিবজাদা এবং মাতা গুজরি জি",
+     "মূল বার্তা: সত্য ও ধার্মিকতা সমুন্নত রাখতে প্রজন্মকে অনুপ্রাণিত করা"
+    ],
+    "static_gk": "গুরু গোবিন্দ সিংয়ের পুত্রদের (সাহিবজাদা) শহিদ দিবসকে স্মরণ করার জন্য ভারতে প্রতি বছর বীর বাল দিবস পালিত হয়।",
+    "mcqs": [
+     {
+      "question": "কারা সর্বোচ্চ আত্মত্যাগ এবং সাহসিকতা বীর বাল দিবসে স্মরণ করা হয়?",
+      "options": [
+       "সাহিবজাদা এবং মাতা গুজরি জি",
+       "ভাট সাহেব এবং পরিবার",
+       "শুধুমাত্র গুরু তেগ বাহাদুর জি",
+       "বান্দা সিং বাহাদুর"
+      ],
+      "explanation": "প্রধানমন্ত্রী বীর বাল দিবসে বীর সাহিবজাদা এবং মাতা গুজরি জির প্রতি শ্রদ্ধা নিবেদন করেছেন।"
+     },
+     {
+      "question": "সম্মানিত সাহিবজাদাদের সম্পর্কে প্রধানমন্ত্রী কোন গুণাবলীর উপর জোর দিয়েছেন?",
+      "options": [
+       "বিশ্বাসের প্রতি অবিচল থাকা এবং অসাধারণ সাহস",
+       "শাসনে প্রশাসনিক দক্ষতা",
+       "অঞ্চল জুড়ে সামরিক বিজয়",
+       "কূটনৈতিক আলোচনা"
+      ],
+      "explanation": "প্রধানমন্ত্রী উল্লেখ করেছেন যে সাহিবজাদারা বিশ্বকে দেখিয়েছেন যে অসাধারণ সাহসের সাথে একজনের বিশ্বাসের প্রতি অবিচল থাকার অর্থ কী।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "प्रधानमंत्री ने वीर बाल दिवस पर श्रद्धांजलि अर्पित की",
+    "one_liner": "प्रधानमंत्री श्री नरेंद्र मोदी ने वीर बाल दिवस पर वीर साहिबजादों और माता गुजरी जी को भावभीनी श्रद्धांजलि अर्पित की।",
+    "summary": "प्रधानमंत्री श्री नरेंद्र मोदी ने वीर साहिबजादों और माता गुजरी जी के सम्मान में वीर बाल दिवस पर भावभीनी श्रद्धांजलि अर्पित की। उन्होंने रेखांकित किया कि सम्मानित साहिबजादों ने असाधारण साहस का प्रदर्शन किया और खतरों के सामने अपने विश्वास पर दृढ़ रहे। उनका सर्वोच्च बलिदान पीढ़ियों को सच्चाई, धर्म और मानवीय गरिमा को बनाए रखने के लिए प्रेरित करता रहता है।",
+    "points": [
+     "स्मरण किया गया कार्यक्रम: वीर बाल दिवस",
+     "सम्मानित प्रमुख हस्तियां: साहिबजादे और माता गुजरी जी",
+     "मुख्य संदेश: पीढ़ियों को सच्चाई और धर्म बनाए रखने के लिए प्रेरित करना"
+    ],
+    "static_gk": "गुरु गोबिंद सिंह के पुत्रों (साहिबजादों) के शहादत दिवस को चिह्नित करने के लिए भारत में प्रतिवर्ष वीर बाल दिवस मनाया जाता है।",
+    "mcqs": [
+     {
+      "question": "वीर बाल दिवस पर किसके सर्वोच्च बलिदान और साहस को याद किया जाता है?",
+      "options": [
+       "साहिबजादे और माता गुजरी जी",
+       "भट्ट साहब और परिवार",
+       "केवल गुरु तेग बहादुर जी",
+       "बांदा सिंह बहादुर"
+      ],
+      "explanation": "प्रधानमंत्री ने वीर बाल दिवस पर वीर साहिबजादों और माता गुजरी जी को श्रद्धांजलि अर्पित की।"
+     },
+     {
+      "question": "प्रधानमंत्री ने सम्मानित साहिबजादों के बारे में किन गुणों को रेखांकित किया?",
+      "options": [
+       "अपने विश्वास पर दृढ़ रहना और असाधारण साहस",
+       "शासन में प्रशासनिक कौशल",
+       "विभिन्न क्षेत्रों में सैन्य विजय",
+       "कूटनीतिक वार्ताएं"
+      ],
+      "explanation": "प्रधानमंत्री ने नोट किया कि साहिबजादों ने दुनिया को दिखाया कि असाधारण साहस के साथ अपने विश्वास पर दृढ़ रहने का क्या अर्थ है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पंतप्रधानांनी वीर बाल दिवसावर आदरांजली वाहली",
+    "one_liner": "पंतप्रधान श्री नरेंद्र मोदी यांनी वीर बाल दिवसावर शूर साहिबजादे आणि माता गुजरी जी यांना आदरांजली वाहली.",
+    "summary": "पंतप्रधान श्री नरेंद्र मोदी यांनी शूर साहिबजादे आणि माता गुजरी जी यांच्या सन्मानार्थ वीर बाल दिवसावर भावपूर्ण आदरांजली वाहली. त्यांनी अधोरेखित केले की आदरणीय साहिबजाद्यांनी अपवादात्मक धैर्य दाखवले आणि धमक्यांविरुद्ध आपल्या विश्वासावर ठाम राहिले. सत्य, ऋजुता आणि मानवी प्रतिष्ठा कायम राखण्यासाठी त्यांचा सर्वोच्च बळी पिढियांना प्रेरणा देत राहतो.",
+    "points": [
+     "स्मरण केलेले आयोजन: वीर बाल दिवस",
+     "सन्मानित प्रमुख व्यक्ती: साहिबजादे आणि माता गुजरी जी",
+     "मुख्य संदेश: सत्य आणि ऋजुता कायम राखण्यासाठी पिढियांना प्रेरणा देणे"
+    ],
+    "static_gk": "गुरु गोविंद सिंह यांच्या मुलांच्या (साहिबजादे) बलिदानाचे स्मरण करण्यासाठी भारतात दरवर्षी वीर बाल दिवस पाळला जातो.",
+    "mcqs": [
+     {
+      "question": "वीर बाल दिवसावर कोणाचे सर्वोच्च बलिदान आणि धैर्य स्मरणात ठेवले जाते?",
+      "options": [
+       "साहिबजादे आणि माता गुजरी जी",
+       "भट साहब आणि कुटुंब",
+       "केवळ गुरु तेग बहादूर जी",
+       "बंडा सिंह बहादूर"
+      ],
+      "explanation": "पंतप्रधानांनी वीर बाल दिवसावर शूर साहिबजादे आणि माता गुजरी जी यांना आदरांजली वाहली."
+     },
+     {
+      "question": "पंतप्रधानांनी आदरणीय साहिबजाद्यांबद्दल कोणती वैशिष्ट्ये अधोरेखित केली?",
+      "options": [
+       "विश्वासावर ठाम राहणे आणि असाधारण धैर्य",
+       "राज्यकारभारातील प्रशासकीय कौशल्ये",
+       "विविध प्रदेशांतील लष्करी विजय",
+       "राजनैतिक वाटाघाटी"
+      ],
+      "explanation": "पंतप्रधानांनी नमूद केले की साहिबजाद्यांनी जगाला दाखवून दिले की असाधारण धैर्याने स्वतःच्या विश्वासावर ठाम राहणे म्हणजे काय."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Prime Minister's Office",
+    "short": "PMO",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "04d10971bc57",
+  "date": "2026-12-26",
+  "time": "2026-12-26T12:05+05:30",
+  "region": "tamil_nadu",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355438",
+  "answers": [
+   0,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Dynamic Hydrostatic Pressure Testing Facility Inaugurated at NTH Chennai",
+    "one_liner": "Union Minister Pralhad Joshi virtually inaugurated the Dynamic Hydrostatic Pressure Testing Facility for Valves and Taps at NTH Chennai.",
+    "summary": "Union Minister Shri Pralhad Joshi virtually inaugurated the Dynamic Hydrostatic Pressure Testing Facility for Valves and Taps at the National Test House, Chennai, on the occasion of National Consumer Day 2026. Established in 1912, NTH functions under the Department of Consumer Affairs. The new facility will test sanitary tapware according to IS 8931:2021 standards, ensuring quality, watertightness, and water conservation support.",
+    "points": [
+     "Inaugurated by: Shri Pralhad Joshi",
+     "Facility location: National Test House (NTH), Chennai",
+     "Standard followed: IS 8931:2021",
+     "NTH established year: 1912"
+    ],
+    "static_gk": "National Test House (NTH) was established in the year 1912.",
+    "mcqs": [
+     {
+      "question": "Where was the Dynamic Hydrostatic Pressure Testing Facility for Valves and Taps virtually inaugurated?",
+      "options": [
+       "NTH Chennai",
+       "NTH Mumbai",
+       "NTH Kolkata",
+       "NTH Delhi"
+      ],
+      "explanation": "The facility was inaugurated at the National Test House, Chennai."
+     },
+     {
+      "question": "The testing at the new NTH facility will be undertaken in accordance with which Indian Standard?",
+      "options": [
+       "IS 8931:2021",
+       "IS 10500:2012",
+       "IS 1786:2008",
+       "IS 456:2000"
+      ],
+      "explanation": "The facility will undertake testing in accordance with IS 8931:2021 covering sanitary tapware."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এনটিএইচ চেন্নাইতে ডায়নামিক হাইড্রোস্ট্যাটিক প্রেসার টেগিং সুবিধা উদ্বোধন করা হয়েছে",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী প্রহ্লাদ জোশী এনটিএইচ চেন্নাইতে ভালভ এবং ট্যাপের জন্য ডায়নামিক হাইড্রোস্ট্যাটিক প্রেসার টেগিং সুবিধার ভার্চুয়াল উদ্বোধন করেছেন।",
+    "summary": "কেন্দ্রীয় মন্ত্রী শ্রী প্রহ্লাদ জোশী জাতীয় ভোক্তা দিবস ২০২৬ উপলক্ষে চেন্নাইয়ের ন্যাশনাল টেস্ট হাউস (NTH)-এ ভালভ এবং ট্যাপের জন্য ডায়নামিক হাইড্রোস্ট্যাটিক প্রেসার টেগিং সুবিধা ভার্চুয়ালি উদ্বোধন করেছেন। ১৯১২ সালে প্রতিষ্ঠিত, NTH ভোক্তা বিষয়ক বিভাগের অধীনে কাজ করে। নতুন সুবিধাটি IS 8931:2021 মান অনুযায়ী স্যানিটেশন ট্যাপওয়্যার পরীক্ষা করবে, গুণমান, জলরোধী এবং জল সংরক্ষণের সহায়তা নিশ্চিত করবে।",
+    "points": [
+     "উদ্বোধন করেছেন: শ্রী প্রহ্লাদ জোশী",
+     "সুবিধার অবস্থান: ন্যাশনাল টেস্ট হাউস (NTH), চেন্নাই",
+     "অনুসৃত মান: IS 8931:2021",
+     "NTH প্রতিষ্ঠার বছর: ১৯১২"
+    ],
+    "static_gk": "ন্যাশনাল টেস্ট হাউস (NTH) ১৯১২ সালে প্রতিষ্ঠিত হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "ভালভ এবং ট্যাপের জন্য ডায়নামিক হাইড্রোস্ট্যাটিক প্রেসার টেগিং সুবিধা কোথায় ভার্চুয়ালি উদ্বোধন করা হয়েছিল?",
+      "options": [
+       "NTH চেন্নাই",
+       "NTH মুম্বাই",
+       "NTH কলকাতা",
+       "NTH দিল্লি"
+      ],
+      "explanation": "চেন্নাইয়ের ন্যাশনাল টেস্ট হাউসে এই সুবিধা উদ্বোধন করা হয়।"
+     },
+     {
+      "question": "নতুন NTH সুবিধায় পরীক্ষাটি কোন ভারতীয় মান অনুসারে করা হবে?",
+      "options": [
+       "IS 8931:2021",
+       "IS 10500:2012",
+       "IS 1786:2008",
+       "IS 456:2000"
+      ],
+      "explanation": "সুবিধাটি স্যানিটারি ট্যাপওয়্যার কভার করে IS 8931:2021 মান অনুযায়ী পরীক্ষা পরিচালনা করবে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NTH चेन्नई में डायनेमिक हाइड्रोस्टेटिक प्रेशर टेस्टिंग फैसिलिटी का उद्घाटन किया गया",
+    "one_liner": "केंद्रीय मंत्री प्रल्हाद जोशी ने NTH चेन्नई में वाल्व और टैप के लिए डायनेमिक हाइड्रोस्टेटिक प्रेशर टेस्टिंग फैसिलिटी का वर्चुअल उद्घाटन किया।",
+    "summary": "केंद्रीय मंत्री श्री प्रल्हाद जोशी ने राष्ट्रीय उपभोक्ता दिवस 2026 के अवसर पर नेशनल टेस्ट हाउस (NTH), चेन्नई में वाल्व और टैप के लिए डायनेमिक हाइड्रोस्टेटिक प्रेशर टेस्टिंग फैसिलिटी का वर्चुअल उद्घाटन किया। वर्ष 1912 में स्थापित, NTH उपभोक्ता मामलों के विभाग के तहत कार्य करता है। नई सुविधा IS 8931:2021 मानकों के अनुसार सैनिटरी टैपवेयर का परीक्षण करेगी, जिससे गुणवत्ता, जलरोधकता और जल संरक्षण सहायता सुनिश्चित होगी।",
+    "points": [
+     "द्वारा उद्घाटन: श्री प्रल्हाद जोशी",
+     "सुविधा का स्थान: नेशनल टेस्ट House (NTH), चेन्नई",
+     "अनुसरित मानक: IS 8931:2021",
+     "NTH स्थापना वर्ष: 1912"
+    ],
+    "static_gk": "नेशनल टेस्ट हाउस (NTH) की स्थापना वर्ष 1912 में हुई थी।",
+    "mcqs": [
+     {
+      "question": "वाल्व और टैप के लिए डायनेमिक हाइड्रोस्टेटिक प्रेशर टेस्टिंग फैसिलिटी का वर्चुअल उद्घाटन कहां किया गया?",
+      "options": [
+       "NTH चेन्नई",
+       "NTH मुंबई",
+       "NTH कोलकाता",
+       "NTH दिल्ली"
+      ],
+      "explanation": "इस सुविधा का उद्घाटन नेशनल टेस्ट हाउस, चेन्नई में किया गया।"
+     },
+     {
+      "question": "नई NTH सुविधा में परीक्षण किस भारतीय मानक के अनुसार किया जाएगा?",
+      "options": [
+       "IS 8931:2021",
+       "IS 10500:2012",
+       "IS 1786:2008",
+       "IS 456:2000"
+      ],
+      "explanation": "यह सुविधा सैनिटरी टैपवेयर को कवर करते हुए IS 8931:2021 के अनुसार परीक्षण करेगी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "NTH चेन्नई येथे डायनॅमिक हायड्रोस्टॅटिक प्रेशर टेस्टिंग फॅसिलिटीचे उद्घाटन",
+    "one_liner": "केंद्रीय मंत्री प्रल्हाद जोशी यांनी NTH चेन्नई येथे व्हॉल्व्ह आणि टॅप्ससाठी डायनॅमिक हायड्रोस्टॅटिक प्रेशर टेस्टिंग फॅसिलिटीचे दूरदृश्य प्रणालीद्वारे उद्घाटन केले.",
+    "summary": "केंद्रीय मंत्री श्री प्रल्हाद जोशी यांनी राष्ट्रीय ग्राहक दिन २०२६ (National Consumer Day 2026) निमित्त नॅशनल टेस्ट हाऊस (NTH - National Test House), चेन्नई येथे व्हॉल्व्ह आणि टॅप्ससाठी डायनॅमिक हायड्रोस्टॅटिक प्रेशर टेस्टिंग फॅसिलिटीचे दूरदृश्य प्रणालीद्वारे उद्घाटन केले. १९१२ मध्ये स्थापित, NTH हे ग्राहक व्यवहार विभागांतर्गत कार्य करते. ही नवीन सुविधा IS 8931:2021 मानकामांनुसार सॅनिटरी टॅपवेअरची चाचणी करेल, ज्यामुळे गुणवत्ता, जलरोधकता आणि जल संवर्धनाला समर्थन मिळेल.",
+    "points": [
+     "उद्घाटन करणारे: श्री प्रल्हाद जोशी",
+     "सुविधेचे ठिकाण: नॅशनल टेस्ट हाऊस (NTH), चेन्नई",
+     "पाळण्यात आलेले मानक: IS 8931:2021",
+     "NTH ची स्थापनेचे वर्ष: १९१२"
+    ],
+    "static_gk": "नॅशनल टेस्ट हाऊस (NTH) ची स्थापना १९१२ या वर्षी झाली.",
+    "mcqs": [
+     {
+      "question": "व्हॉल्व्ह आणि टॅप्ससाठी डायनॅमिक हायड्रोस्टॅटिक प्रेशर टेस्टिंग फॅसिलिटीचे दूरदृश्य प्रणालीद्वारे कुठे उद्घाटन करण्यात आले?",
+      "options": [
+       "NTH चेन्नई",
+       "NTH मुंबई",
+       "NTH कोलकाता",
+       "NTH दिल्ली"
+      ],
+      "explanation": "नॅशनल टेस्ट हाऊस, चेन्नई येथे या सुविधेचे उद्घाटन करण्यात आले."
+     },
+     {
+      "question": "नवीन NTH सुविधेतील चाचणी कोणत्या भारतीय मानका नुसार हाती घेतली जाईल?",
+      "options": [
+       "IS 8931:2021",
+       "IS 10500:2012",
+       "IS 1786:2008",
+       "IS 456:2000"
+      ],
+      "explanation": "ही सुविधा सॅनिटरी टॅपवेअरचा समावेश असलेल्या IS 8931:2021 नुसार चाचणी हाती घेईल."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "National Test House",
+    "short": "NTH",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Consumer Affairs, Food & Public Distribution",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "6dfc3ecfcf3c",
+  "date": "2026-12-26",
+  "time": "2026-12-26T12:05+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355441",
+  "answers": [
+   0,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Year-End Review 2026 of Ministry of Petroleum and Natural Gas",
+    "one_liner": "India's active domestic LPG consumers reached 32.64 crore, including 10.57 crore PMUY beneficiaries, as highlighted in the 2026 ministry review.",
+    "summary": "The Year-End Review 2026 of the Ministry of Petroleum and Natural Gas highlighted growth in energy access, infrastructure, and clean energy transition. India recorded 32.64 crore active domestic LPG consumers, which includes 10.57 crore Pradhan Mantri Ujjwala Yojana (PMUY) beneficiaries. The review also noted the expansion of PSU oil retail outlets to 94,150, CNG stations to 9,295, and EV charging stations to 29,121, alongside an overall domestic refining capacity of 267.1 MMTPA.",
+    "points": [
+     "Total active domestic LPG consumers: 32.64 crore",
+     "Total PMUY beneficiaries: 10.57 crore",
+     "PSU oil retail outlets: 94,150",
+     "National refining capacity: 267.1 MMTPA"
+    ],
+    "static_gk": "Pradhan Mantri Ujjwala Yojana (PMUY) was launched in May 2016.",
+    "mcqs": [
+     {
+      "question": "How many active domestic LPG consumers were reported in India as per the ministry review?",
+      "options": [
+       "32.64 crore",
+       "10.57 crore",
+       "26.71 crore",
+       "94.15 crore"
+      ],
+      "explanation": "The total number of active domestic LPG consumers in India stands at 32.64 crore."
+     },
+     {
+      "question": "In which month and year was the Pradhan Mantri Ujjwala Yojana (PMUY) originally launched?",
+      "options": [
+       "May 2016",
+       "August 2021",
+       "January 2022",
+       "July 2024"
+      ],
+      "explanation": "Pradhan Mantri Ujjwala Yojana was launched in May 2016 to provide deposit-free LPG connections."
+     }
+    ]
+   },
+   "hi": {
+    "title": "पेट्रोलियम और प्राकृतिक गैस मंत्रालय की वर्ष-अंत समीक्षा 2026",
+    "one_liner": "मंत्रालय की 2026 की समीक्षा में बताया गया कि भारत के सक्रिय घरेलू LPG उपभोक्ता 32.64 करोड़ तक पहुंच गए, जिसमें 10.57 करोड़ PMUY लाभार्थी शामिल हैं।",
+    "summary": "पेट्रोलियम और प्राकृतिक गैस मंत्रालय की वर्ष-अंत समीक्षा 2026 में ऊर्जा पहुंच, बुनियादी ढांचे और स्वच्छ ऊर्जा परिवर्तन में वृद्धि को रेखांकित किया गया। भारत ने 32.64 करोड़ सक्रिय घरेलू LPG उपभोक्ता दर्ज किए, जिसमें 10.57 करोड़ प्रधानमंत्री उज्ज्वला योजना (PMUY) लाभार्थी शामिल हैं। समीक्षा में PSU तेल खुदरा आउटलेट की संख्या 94,150, CNG स्टेशनों की संख्या 9,295 और EV चार्जिंग स्टेशनों की संख्या 29,121 होने के साथ-साथ कुल घरेलू रिफाइनिंग क्षमता 267.1 MMTPA होने का भी उल्लेख किया गया।",
+    "points": [
+     "कुल सक्रिय घरेलू LPG उपभोक्ता: 32.64 करोड़",
+     "कुल PMUY लाभार्थी: 10.57 करोड़",
+     "PSU तेल खुदरा आउटलेट: 94,150",
+     "राष्ट्रीय रिफाइनिंग क्षमता: 267.1 MMTPA"
+    ],
+    "static_gk": "प्रधानमंत्री उज्ज्वला योजना (PMUY) मई 2016 में शुरू की गई थी।",
+    "mcqs": [
+     {
+      "question": "मंत्रालय की समीक्षा के अनुसार भारत में कितने सक्रिय घरेलू LPG उपभोक्ता बताए गए?",
+      "options": [
+       "32.64 करोड़",
+       "10.57 करोड़",
+       "26.71 करोड़",
+       "94.15 करोड़"
+      ],
+      "explanation": "भारत में सक्रिय घरेलू LPG उपभोक्ताओं की कुल संख्या 32.64 करोड़ है।"
+     },
+     {
+      "question": "प्रधानमंत्री उज्ज्वला योजना (PMUY) मूल रूप से किस महीने और वर्ष में शुरू की गई थी?",
+      "options": [
+       "मई 2016",
+       "अगस्त 2021",
+       "जनवरी 2022",
+       "जुलाई 2024"
+      ],
+      "explanation": "डिपॉजिट-मुक्त LPG कनेक्शन प्रदान करने के लिए प्रधानमंत्री उज्ज्वला योजना मई 2016 में शुरू की गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पे पेट्रोलियम आणि नैसर्गिक वायू मंत्रालयाचा २०२६ चा वर्षअखेर आढावा",
+    "one_liner": "मंत्रालयाच्या २०२६ च्या आढाव्यात अधोरेखित केल्यानुसार, भारताचे सक्रिय देशांतर्गत LPG ग्राहक १०.५७ कोटी PMUY लाभार्थ्यांसह ३२.६४ कोटींवर पोहोचले.",
+    "summary": "पेट्रोलियम आणि नैसर्गिक वायू मंत्रालयाच्या वर्षअखेर आढावा २०२६ मध्ये ऊर्जा प्रवेश, पायाभूत सुविधा आणि स्वच्छ ऊर्जा संक्रमणातील वाढ अधोरेखित करण्यात आली. भारताने ३२.६४ कोटी सक्रिय देशांतर्गत LPG ग्राहकांची नोंद केली, ज्यामध्ये १०.५७ कोटी प्रधानमंत्री उज्ज्वला योजना (PMUY - Pradhan Mantri Ujjwala Yojana) लाभार्थ्यांचा समावेश आहे. आढाव्यात सार्वजनिक क्षेत्रातील उपक्रमांच्या (PSU) ऑइल रिटेल आउटलेटचा विस्तार ९४,१५० पर्यंत, CNG स्टेशनचा विस्तार ९,२९५ पर्यंत आणि EV चार्जिंग स्टेशनचा विस्तार २९,१२१ पर्यंत झाल्याचे नमूद केले, तसेच एकूण देशांतर्गत शुद्धीकरण क्षमता २६७.१ MMTPA इतकी असल्याचे सांगितले.",
+    "points": [
+     "एकूण सक्रिय देशांतर्गत LPG ग्राहक: ३२.६४ कोटी",
+     "एकूण PMUY लाभार्थी: १०.५७ कोटी",
+     "PSU ऑइल रिटेल आउटलेट: ९४,१५०",
+     "राष्ट्रीय शुद्धीकरण क्षमता: २६७.१ MMTPA"
+    ],
+    "static_gk": "प्रधानमंत्री उज्ज्वला योजना (PMUY) मे २०१६ मध्ये सुरू करण्यात आली.",
+    "mcqs": [
+     {
+      "question": "मंत्रालयाच्या आढाव्यानुसार भारतात किती सक्रिय देशांतर्गत LPG ग्राहक नोंदवले गेले?",
+      "options": [
+       "३२.६४ कोटी",
+       "१०.५७ कोटी",
+       "२६.७१ कोटी",
+       "९४.१५ कोटी"
+      ],
+      "explanation": "भारतातील सक्रिय देशांतर्गत LPG ग्राहकांची एकूण संख्या ३२.६४ कोटी आहे."
+     },
+     {
+      "question": "प्रधानमंत्री उज्ज्वला योजना (PMUY) मूळतः कोणत्या महिन्यात आणि वर्षी सुरू करण्यात आली होती?",
+      "options": [
+       "मे २०१६",
+       "ऑगस्ट २०२१",
+       "जानेवारी २०२२",
+       "जुलै २०२४"
+      ],
+      "explanation": "डिपॉझिट-मुक्त LPG जोडण्या देण्यासाठी प्रधानमंत्री उज्ज्वला योजना मे २०१६ मध्ये सुरू करण्यात आली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Petroleum and Natural Gas",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
   "id": "343fe8414017",
   "date": "2026-12-25",
   "time": "2026-12-26T00:33+05:30",
