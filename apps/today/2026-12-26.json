@@ -2,6 +2,81 @@
  "date": "2026-12-26",
  "items": [
   {
+   "id": "fdac06eb5eef",
+   "date": "2026-12-26",
+   "time": "2026-12-26T15:26+05:30",
+   "category": "awards",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355442",
+   "text": {
+    "title": "Pradhan Mantri Rashtriya Bal Puraskar 2026 Awardees Announced",
+    "one_liner": "President Droupadi Murmu conferred the Pradhan Mantri Rashtriya Bal Puraskar 2026 to 22 children at Vigyan Bhawan, New Delhi.",
+    "summary": "President Droupadi Murmu conferred the prestigious Pradhan Mantri Rashtriya Bal Puraskar 2026 to 22 children from various states and union territories at a special ceremony held on 26 December 2026 at Vigyan Bhawan, New Delhi. The awards recognize exceptional achievements of young achievers across categories including Bravery, Art and Culture, Environment, Science and Technology, and Sports.",
+    "key_points": [
+     "Total of 22 children selected for the Pradhan Mantri Rashtriya Bal Puraskar 2026.",
+     "Awards conferred by President Smt. Droupadi Murmu on 26 December 2026.",
+     "Ceremony held at Vigyan Bhawan, New Delhi.",
+     "Awardees recognized in categories including Bravery, Art and Culture, Environment, Science and Technology, and Sports."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many children were selected for the Pradhan Mantri Rashtriya Bal Puraskar 2026?",
+     "options": [
+      "18",
+      "20",
+      "22",
+      "25"
+     ],
+     "answer": 2,
+     "explanation": "A total of 22 children from various States and Union Territories were selected for the Pradhan Mantri Rashtriya Bal Puraskar 2026."
+    },
+    {
+     "question": "Where was the Pradhan Mantri Rashtriya Bal Puraskar 2026 ceremony held?",
+     "options": [
+      "Rashtrapati Bhavan",
+      "Vigyan Bhawan",
+      "Bharat Mandapam",
+      "Ashoka Hall"
+     ],
+     "answer": 1,
+     "explanation": "The awards were conferred by the President of India during a special ceremony held at Vigyan Bhawan, New Delhi."
+    }
+   ],
+   "mcq": {
+    "question": "How many children were selected for the Pradhan Mantri Rashtriya Bal Puraskar 2026?",
+    "options": [
+     "18",
+     "20",
+     "22",
+     "25"
+    ],
+    "answer": 2,
+    "explanation": "A total of 22 children from various States and Union Territories were selected for the Pradhan Mantri Rashtriya Bal Puraskar 2026."
+   },
+   "gk": [],
+   "importance": 9,
+   "en": {
+    "title": "Pradhan Mantri Rashtriya Bal Puraskar 2026 Awardees Announced",
+    "one_liner": "President Droupadi Murmu conferred the Pradhan Mantri Rashtriya Bal Puraskar 2026 to 22 children at Vigyan Bhawan, New Delhi.",
+    "summary": "President Droupadi Murmu conferred the prestigious Pradhan Mantri Rashtriya Bal Puraskar 2026 to 22 children from various states and union territories at a special ceremony held on 26 December 2026 at Vigyan Bhawan, New Delhi. The awards recognize exceptional achievements of young achievers across categories including Bravery, Art and Culture, Environment, Science and Technology, and Sports.",
+    "key_points": [
+     "Total of 22 children selected for the Pradhan Mantri Rashtriya Bal Puraskar 2026.",
+     "Awards conferred by President Smt. Droupadi Murmu on 26 December 2026.",
+     "Ceremony held at Vigyan Bhawan, New Delhi.",
+     "Awardees recognized in categories including Bravery, Art and Culture, Environment, Science and Technology, and Sports."
+    ]
+   }
+  },
+  {
    "id": "cf5c0ae7e3c0",
    "date": "2026-12-26",
    "time": "2026-12-26T12:05+05:30",

@@ -1177,6 +1177,73 @@
     "গুজরাত-এর রাজধানী: গান্ধীনগর"
    ],
    "importance": 8
+  },
+  {
+   "id": "88318c676d40",
+   "date": "2026-12-25",
+   "time": "2026-12-25T09:31+05:30",
+   "category": "international",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC",
+    "Railways"
+   ],
+   "source_name": "MEA",
+   "source_url": "https://www.mea.gov.in/press-releases?dtl/42063/Prime_Minister_addresses_the_Opening_Plenary_Session_of_G20_Leaders_Summit_in_Miami",
+   "text": {
+    "title": "মায়ামিতে G20 শীর্ষ সম্মেলনের উদ্বোধনী পূর্ণাঙ্গ অধিবেশনে প্রধানমন্ত্রীর ভাষণ",
+    "one_liner": "মায়ামিতে অনুষ্ঠিত 21তম G20 লিডারস সামিটে প্রধানমন্ত্রী ভাষণ দেন এবং গ্লোবাল সাউথের জন্য তিনটি প্রধান উদ্যোগের প্রস্তাব করেন।",
+    "summary": "মায়ামিতে \"Growth and Deregulation\" বিষয়ের উপর আয়োজিত 21তম G20 শীর্ষ সম্মেলনের উদ্বোধনী পূর্ণাঙ্গ অধিবেশনে প্রধানমন্ত্রী অংশ নেন। ভারতের \"Reform, Perform, Transform\" বৃদ্ধির মডেল এবং পিএম গতি শক্তি (PM Gati Shakti) প্ল্যাটফর্ম তুলে ধরে তিনি গ্লোবাল সাউথের জন্য তিনটি উদ্যোগের প্রস্তাব করেন: G20 DEEP, G20 FAIR, এবং G20 FAST। তিনি ঐতিহ্যবাহী GDP প্রবৃদ্ধি থেকে সরে এসে \"মানুষের জন্য ফলপ্রসূ প্রবৃদ্ধি\" (Growth that Delivers for People) নির্দেশকারী একটি মানব-কেন্দ্রিক দৃষ্টিভঙ্গির উপর জোর দেন।",
+    "key_points": [
+     "21তম G20 শীর্ষ সম্মেলন \"Growth and Deregulation\" থিমের অধীনে মায়ামিতে অনুষ্ঠিত হয়েছিল।",
+     "ভাষণের সময় ভারত GDP-কে \"Growth that Delivers for People\" (মানুষের জন্য ফলপ্রসূ প্রবৃদ্ধি) হিসেবে পুনর্ব্যাখ্যা করেছে।",
+     "গ্লোবাল সাউথের জন্য তিনটি প্রস্তাবের মধ্যে রয়েছে G20 DEEP, G20 FAIR এবং G20 FAST।",
+     "ভারত তুলে ধরেছে যে 500 মিলিয়ন মানুষকে দারিদ্র্য থেকে মুক্তি দেওয়া হয়েছে।"
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "মায়ামিতে অনুষ্ঠিত 21তম G20 লিডারস সামিটের থিম কী ছিল?",
+     "options": [
+      "One Earth, One Family, One Future",
+      "Growth and Deregulation",
+      "Recover Together, Recover Stronger",
+      "Human-Centric Globalization"
+     ],
+     "answer": 1,
+     "explanation": "প্রধানমন্ত্রী মায়ামিতে \"Growth and Deregulation\" থিমের অধীনে 21তম G20 শীর্ষ সম্মেলনে অংশগ্রহণ করেছিলেন।"
+    },
+    {
+     "question": "G20 মায়ামি শীর্ষ সম্মেলনে ভারতের প্রস্তাবিত নিম্নলিখিত উদ্যোগগুলির মধ্যে কোনটি ছিল না?",
+     "options": [
+      "G20 DEEP",
+      "G20 FAIR",
+      "G20 FAST",
+      "G20 GREEN"
+     ],
+     "answer": 3,
+     "explanation": "ভারত G20 DEEP, G20 FAIR এবং G20 FAST-এর প্রস্তাব করেছিল; G20 GREEN এই তিনটি প্রস্তাবের মধ্যে ছিল না।"
+    }
+   ],
+   "mcq": {
+    "question": "মায়ামিতে অনুষ্ঠিত 21তম G20 লিডারস সামিটের থিম কী ছিল?",
+    "options": [
+     "One Earth, One Family, One Future",
+     "Growth and Deregulation",
+     "Recover Together, Recover Stronger",
+     "Human-Centric Globalization"
+    ],
+    "answer": 1,
+    "explanation": "প্রধানমন্ত্রী মায়ামিতে \"Growth and Deregulation\" থিমের অধীনে 21তম G20 শীর্ষ সম্মেলনে অংশগ্রহণ করেছিলেন।"
+   },
+   "gk": [
+    "মার্কিন যুক্তরাষ্ট্র-এর রাজধানী: ওয়াশিংটন ডি. সি.",
+    "মার্কিন যুক্তরাষ্ট্র-এর মুদ্রা: মার্কিন ডলার"
+   ],
+   "importance": 9
   }
  ]
 }
