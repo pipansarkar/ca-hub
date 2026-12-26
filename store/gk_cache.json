@@ -5802,5 +5802,22 @@
 "hi": "भारतीय विश्वविद्यालय संघ की स्थापना: 1925"
 }
 ]
+},
+"organisation:True:sabarmati gas limited": {
+"at": "2026-12-26",
+"facts": []
+},
+"organisation:True:sri aurobindo society": {
+"at": "2026-12-26",
+"facts": [
+{
+"en": "Headquarters of Sri Aurobindo Society: Pondicherry",
+"mr": "श्रीऑरोबिंदो सोसायटी चे मुख्यालय: पुडुचेरी शहर"
+},
+{
+"en": "Sri Aurobindo Society was established in 1960",
+"mr": "श्रीऑरोबिंदो सोसायटी ची स्थापना: 1960"
+}
+]
 }
 }
