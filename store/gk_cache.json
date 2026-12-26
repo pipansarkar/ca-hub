@@ -5779,5 +5779,28 @@
 "organisation:True:president of india": {
 "at": "2026-12-26",
 "facts": []
+},
+"organisation:True:national scheduled castes finance and development corporation": {
+"at": "2026-12-26",
+"facts": []
+},
+"organisation:True:national handloom development corporation": {
+"at": "2026-12-26",
+"facts": []
+},
+"organisation:True:association of indian universities": {
+"at": "2026-12-26",
+"facts": [
+{
+"en": "Headquarters of Association of Indian Universities: New Delhi",
+"bn": "ভারতীয় বিশ্ববিদ্যালয়সমূহের সমিতি-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "भारतीय विश्वविद्यालय संघ का मुख्यालय: नई दिल्ली"
+},
+{
+"en": "Association of Indian Universities was established in 1925",
+"bn": "ভারতীয় বিশ্ববিদ্যালয়সমূহের সমিতি প্রতিষ্ঠিত হয় 1925 সালে",
+"hi": "भारतीय विश्वविद्यालय संघ की स्थापना: 1925"
+}
+]
 }
 }
