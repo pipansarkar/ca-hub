@@ -1,5 +1,186 @@
 [
  {
+  "id": "1d7c4017a171",
+  "date": "2026-12-28",
+  "time": "2026-12-28T01:15+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "IRDAI",
+  "source_url": "https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9?version=2.0&t=1797596101496&download=true",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "IRDAI Imposes Penalties on India First Life and HDFC Sales",
+    "one_liner": "IRDAI penalized India First Life Insurance Company and HDFC Sales Private Limited for regulatory violations under the Insurance Act, 1938.",
+    "summary": "The Insurance Regulatory and Development Authority of India (IRDAI) has imposed separate financial penalties on India First Life Insurance Company Ltd. and HDFC Sales Private Limited. The insurer was fined Rs. 1 crore for unauthorized backdating of policies, delayed refunds, and improper suspense account management. The corporate agent was fined Rs. 2 crore for failing to tag policy records to specified persons, lacking mandatory KYC documents and agent reports, and non-compliance with claw-back commission rules.",
+    "points": [
+     "IRDAI imposed a penalty of Rs. 1 crore on India First Life Insurance Company Ltd. under Section 102 of the Insurance Act, 1938.",
+     "A penalty of Rs. 2 crore was imposed on HDFC Sales Private Limited under Section 102 of the Insurance Act, 1938.",
+     "Both entities are required to present the orders before their respective boards and submit Action Taken Reports."
+    ],
+    "static_gk": "Insurance Regulatory and Development Authority of India (IRDAI) is headquartered in Hyderabad, Telangana.",
+    "mcqs": [
+     {
+      "question": "What is the penalty amount imposed by IRDAI on India First Life Insurance Company Ltd.?",
+      "options": [
+       "Rs. 50 lakhs",
+       "Rs. 1 crore",
+       "Rs. 2 crore",
+       "Rs. 5 crore"
+      ],
+      "explanation": "IRDAI imposed a penalty of Rs. 1 crore on India First Life Insurance Company Ltd. under Section 102 of the Insurance Act, 1938."
+     },
+     {
+      "question": "Under which section of the Insurance Act, 1938, were the penalties levied by IRDAI?",
+      "options": [
+       "Section 102",
+       "Section 45",
+       "Section 64",
+       "Section 12"
+      ],
+      "explanation": "Both penalties against the insurer and the corporate agent were levied under Section 102 of the Insurance Act, 1938."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইআরডিএআই (IRDAI) ইন্ডিয়া ফার্স্ট লাইফ এবং এইচডিএফসি সেলসের উপর জরিমানা আরোপ করেছে",
+    "one_liner": "বীমা আইন, ১৯৩৮ (Insurance Act, 1938) এর অধীনে নিয়ম লঙ্ঘনের জন্য আইআরডিএআই (IRDAI) ইন্ডিয়া ফার্স্ট লাইফ ইন্স্যুরেন্স কোম্পানি এবং এইচডিএফসি সেলস প্রাইভেট লিমিটেডকে জরিমানা করেছে।",
+    "summary": "বীমা নিয়ন্ত্রণ ও উন্নয়ন কর্তৃপক্ষ বা ইন্ডিয়া ফার্স্ট লাইফ ইন্স্যুরেন্স কোম্পানি লিমিটেড এবং এইচডিএফসি সেলস প্রাইভেট লিমিটেডের উপর পৃথক আর্থিক জরিমানা আরোপ করেছে। অননুমোদিত পলিসি ব্যাকডেটিং, দেরিতে রিফান্ড এবং ভুল সাসপেন্স অ্যাকাউন্ট পরিচালনার জন্য বীমাকারিকে ১ কোটি টাকা জরিমানা করা হয়েছে। নির্দিষ্ট ব্যক্তিদের সাথে পলিসি রেকর্ড ট্যাগ করতে ব্যর্থ হওয়া, বাধ্যতামূলক কেওয়াইসি (KYC) নথি ও এজেন্ট রিপোর্টের অভাব এবং ক্লাব্যাক কমিশন নিয়ম না মানার জন্য কর্পোরেট এজেন্টকে ২ কোটি টাকা জরিমানা করা হয়েছে।",
+    "points": [
+     "আইআরডিএআই (IRDAI) বীমা আইন, ১৯৩৮ (Insurance Act, 1938) এর ধারা ১০২ এর অধীনে ইন্ডিয়া ফার্স্ট লাইফ ইন্স্যুরেন্স কোম্পানি লিমিটেডের উপর ১ কোটি টাকা জরিমানা আরোপ করেছে।",
+     "বীমা আইন, ১৯৩৮ (Insurance Act, 1938) এর ধারা ১০২ এর অধীনে এইচডিএফসি সেলস প্রাইভেট লিমিটেডের উপর ২ কোটি টাকা জরিমানা আরোপ করা হয়েছে।",
+     "উভয় সংস্থাকেই তাদের নিজ নিজ বোর্ডের সামনে নির্দেশাবলী উপস্থাপন করতে হবে এবং গৃহীত পদক্ষেপের প্রতিবেদন জমা দিতে হবে।"
+    ],
+    "static_gk": "বীমা নিয়ন্ত্রণ ও উন্নয়ন কর্তৃপক্ষ (IRDAI)-এর সদর দপ্তর তেলেঙ্গানার হায়দ্রাবাদে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "আইআরডিএআই (IRDAI) ইন্ডিয়া ফার্স্ট লাইফ ইন্স্যুরেন্স কোম্পানি লিমিটেডের উপর কী পরিমাণ জরিমানা আরোপ করেছে?",
+      "options": [
+       "৫০ লক্ষ টাকা",
+       "১ কোটি টাকা",
+       "২ কোটি টাকা",
+       "৫ কোটি টাকা"
+      ],
+      "explanation": "আইআরডিএআই (IRDAI) বীমা আইন, ১৯৩৮ (Insurance Act, 1938) এর ধারা ১০২ এর অধীনে ইন্ডিয়া ফার্স্ট লাইফ ইন্স্যুরেন্স কোম্পানি লিমিটেডের উপর ১ কোটি টাকা জরিমানা আরোপ করেছে।"
+     },
+     {
+      "question": "বীমা আইন, ১৯৩৮ (Insurance Act, 1938) এর কোন ধারার অধীনে আইআরডিএআই (IRDAI) জরিমানা ধার্য করেছে?",
+      "options": [
+       "ধারা ১০২",
+       "ধারা ৪৫",
+       "ধারা ৬৪",
+       "ধারা ১২"
+      ],
+      "explanation": "বীমাকারী এবং কর্পোরেট এজেন্ট উভয়ের বিরুদ্ধে উভয় জোরাজুরি বা জরিমানা বীমা আইন, ১৯৩৮ (Insurance Act, 1938) এর ধারা ১০২ এর অধীনে ধার্য করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "IRDAI ने इंडिया फर्स्ट लाइफ और एचडीएफसी सेल्स पर लगाया जुर्माना",
+    "one_liner": "IRDAI ने बीमा अधिनियम, 1938 के तहत विनियामक उल्लंघनों के लिए इंडिया फर्स्ट लाइफ इंश्योरेंस कंपनी और एचडीएफसी सेल्स प्राइवेट लिमिटेड पर जुर्माना लगाया।",
+    "summary": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) ने इंडिया फर्स्ट लाइफ इंश्योरेंस कंपनी लिमिटेड और एचडीएफसी सेल्स प्राइवेट लिमिटेड पर अलग-अलग वित्तीय जुर्माने लगाए हैं। बीमाकर्ता पर पॉलिसियों की अनधिकृत बैकटेडिंग, विलंबित रिफंड और अनुचित सस्पेंस खाता प्रबंधन के लिए 1 करोड़ रुपये का जुर्माना लगाया गया। कॉर्पोरेट एजेंट पर निर्दिष्ट व्यक्तियों को पॉलिसी रिकॉर्ड टैग करने में विफलता, अनिवार्य केवाईसी दस्तावेजों और एजेंट रिपोर्ट की कमी, और क्लॉ-बैक कमीशन नियमों का पालन न करने के लिए 2 करोड़ रुपये का जुर्माना लगाया गया।",
+    "points": [
+     "IRDAI ने बीमा अधिनियम, 1938 की धारा 102 के तहत इंडिया फर्स्ट लाइफ इंश्योरेंस कंपनी लिमिटेड पर 1 करोड़ रुपये का जुर्माना लगाया।",
+     "बीमा अधिनियम, 1938 की धारा 102 के तहत एचडीएफसी सेल्स प्राइवेट लिमिटेड पर 2 करोड़ रुपये का जुर्माना लगाया गया।",
+     "दोनों संस्थाओं को अपने संबंधित बोर्डों के समक्ष आदेश प्रस्तुत करने और की गई कार्रवाई की रिपोर्ट (Action Taken Reports) प्रस्तुत करने की आवश्यकता है।"
+    ],
+    "static_gk": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) का मुख्यालय हैदराबाद, तेलंगाना में है।",
+    "mcqs": [
+     {
+      "question": "IRDAI द्वारा इंडिया फर्स्ट लाइफ इंश्योरेंस कंपनी लिमिटेड पर कितनी जुर्माना राशि लगाई गई है?",
+      "options": [
+       "50 लाख रुपये",
+       "1 करोड़ रुपये",
+       "2 करोड़ रुपये",
+       "5 करोड़ रुपये"
+      ],
+      "explanation": "IRDAI ने बीमा अधिनियम, 1938 की धारा 102 के तहत इंडिया फर्स्ट लाइफ इंश्योरेंस कंपनी लिमिटेड पर 1 करोड़ रुपये का जुर्माना लगाया।"
+     },
+     {
+      "question": "बीमा अधिनियम, 1938 की किस धारा के तहत IRDAI द्वारा जुर्माना लगाया गया था?",
+      "options": [
+       "धारा 102",
+       "धारा 45",
+       "धारा 64",
+       "धारा 12"
+      ],
+      "explanation": "बीमाकर्ता और कॉर्पोरेट एजेंट दोनों के खिलाफ जुर्माना बीमा अधिनियम, 1938 की धारा 102 के तहत लगाया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "IRDAI ने इंडिया फर्स्ट लाईफ आणि एचडीएफसी सेल्सवर दंड ठोatला",
+    "one_liner": "IRDAI ने विमा कायदा, १९३८ अंतर्गत नियम उल्लंघनासाठी इंडिया फर्स्ट लाईफ इन्शुरन्स कंपनी आणि एचडीएफसी सेल्स प्रायव्हेट लिमिटेडला दंड केला आहे.",
+    "summary": "भारतीय विमा नियामक आणि विकास प्राधिकरणाने (IRDAI) इंडिया फर्स्ट लाईफ इन्शुरन्स कंपनी लिमिटेड आणि एचडीएफसी सेल्स प्रायव्हेट लिमिटेडवर स्वतंत्रपणे आर्थिक दंड आकारला आहे. पॉलिसीच्या अनधिकृत बॅकडेटिंग, विलंबाने परतावा आणि अयोग्य सस्पेन अकाउंट व्यवस्थापनासाठी या विमॅकर्त्याला १ कोटी रुपयांचा दंड ठोठावण्यात आला. निर्दिष्ट व्यक्तींना पॉलिसी रेकॉर्ड टॅग करण्यात अपयशी ठरल्याबद्दल, अनिवार्य KYC कागदपत्रे आणि एजंट अहवाल नसणे आणि क्लॉ-बॅक कमिशन नियमांचे पालन न केल्याबद्दल कॉर्पोरेट एजंटला २ कोटी रुपयांचा दंड आकारण्यात आला.",
+    "points": [
+     "IRDAI ने विमा कायदा, १९३८ च्या कलम १०२ अंतर्गत इंडिया फर्स्ट लाईफ इन्शुरन्स कंपनी लिमिटेडवर १ कोटी रुपयांचा दंड ठोठावला.",
+     "विमा कायदा, १९३८ च्या कलम १०२ अंतर्गत एचडीएफसी सेल्स प्रायव्हेट लिमिटेडवर २ कोटी रुपयांचा दंड ठोठावण्यात आला.",
+     "दोन्ही घटकांना त्यांचे आदेश संबंधित संचालक मंडळासमोर सादर करणे आणि घेतलेल्या कारवाईचे अहवाल (Action Taken Reports) सादर करणे बंधनकारक आहे."
+    ],
+    "static_gk": "भारतीय विमा नियामक आणि विकास प्राधिकरण (IRDAI - Insurance Regulatory and Development Authority of India) चे मुख्यालय हैदराबाद, तेलंगणा येथे आहे.",
+    "mcqs": [
+     {
+      "question": "IRDAI ने इंडिया फर्स्ट लाईफ इन्शुरन्स कंपनी लिमिटेडवर किती दंडाची रक्कम आकारली आहे?",
+      "options": [
+       "५० लाख रुपये",
+       "१ कोटी रुपये",
+       "२ कोटी रुपये",
+       "५ कोटी रुपये"
+      ],
+      "explanation": "IRDAI ने विमा कायदा, १९३८ च्या कलम १०२ अंतर्गत इंडिया फर्स्ट लाईफ इन्शुरन्स कंपनी लिमिटेडवर १ कोटी रुपयांचा दंड ठोठावला."
+     },
+     {
+      "question": "विमा कायदा, १९३८ च्या कोणत्या कलमांतर्गत IRDAI द्वारे दंड आकारण्यात आला?",
+      "options": [
+       "कलम १०२",
+       "कलम ४५",
+       "कलम ६४",
+       "कलम १२"
+      ],
+      "explanation": "विमाकर्त्याविरुद्ध आणि कॉर्पोरेट एजंटविरुद्ध दोन्ही दंड विमा कायदा, १९३८ च्या कलम १०२ अंतर्गत आकारण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Insurance Regulatory and Development Authority of India",
+    "short": "IRDAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "India First Life Insurance Company Ltd.",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "HDFC Sales Private Limited",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Insurance Regulatory and Development Authority: Hyderabad",
+    "hi": "बीमा विनियामक और विकास प्राधिकरण का मुख्यालय: हैदराबाद",
+    "mr": "विमा नियामक आणि विकास प्राधिकरण चे मुख्यालय: हैदराबाद"
+   }
+  ]
+ },
+ {
   "id": "c8f86632d919",
   "date": "2026-12-27",
   "time": "2026-12-27T21:34+05:30",

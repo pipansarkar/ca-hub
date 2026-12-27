@@ -30,7 +30,7 @@
 ]
 },
 "organisation:True:insurance regulatory and development authority of india": {
-"at": "2026-11-26",
+"at": "2026-12-27",
 "facts": [
 {
 "en": "Headquarters of Insurance Regulatory and Development Authority: Hyderabad",
@@ -5852,6 +5852,14 @@
 "facts": []
 },
 "organisation:True:ahmedabad municipal corporation": {
+"at": "2026-12-27",
+"facts": []
+},
+"organisation:True:india first life insurance company ltd.": {
+"at": "2026-12-27",
+"facts": []
+},
+"organisation:True:hdfc sales private limited": {
 "at": "2026-12-27",
 "facts": []
 }

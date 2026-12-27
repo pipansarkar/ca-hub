@@ -2,6 +2,86 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "id": "1d7c4017a171",
+     "date": "2026-12-28",
+     "time": "2026-12-28T01:15+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "IRDAI",
+     "source_url": "https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9?version=2.0&t=1797596101496&download=true",
+     "text": {
+      "title": "IRDAI Imposes Penalties on India First Life and HDFC Sales",
+      "one_liner": "IRDAI penalized India First Life Insurance Company and HDFC Sales Private Limited for regulatory violations under the Insurance Act, 1938.",
+      "summary": "The Insurance Regulatory and Development Authority of India (IRDAI) has imposed separate financial penalties on India First Life Insurance Company Ltd. and HDFC Sales Private Limited. The insurer was fined Rs. 1 crore for unauthorized backdating of policies, delayed refunds, and improper suspense account management. The corporate agent was fined Rs. 2 crore for failing to tag policy records to specified persons, lacking mandatory KYC documents and agent reports, and non-compliance with claw-back commission rules.",
+      "key_points": [
+       "IRDAI imposed a penalty of Rs. 1 crore on India First Life Insurance Company Ltd. under Section 102 of the Insurance Act, 1938.",
+       "A penalty of Rs. 2 crore was imposed on HDFC Sales Private Limited under Section 102 of the Insurance Act, 1938.",
+       "Both entities are required to present the orders before their respective boards and submit Action Taken Reports."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the penalty amount imposed by IRDAI on India First Life Insurance Company Ltd.?",
+       "options": [
+        "Rs. 50 lakhs",
+        "Rs. 1 crore",
+        "Rs. 2 crore",
+        "Rs. 5 crore"
+       ],
+       "answer": 1,
+       "explanation": "IRDAI imposed a penalty of Rs. 1 crore on India First Life Insurance Company Ltd. under Section 102 of the Insurance Act, 1938."
+      },
+      {
+       "question": "Under which section of the Insurance Act, 1938, were the penalties levied by IRDAI?",
+       "options": [
+        "Section 102",
+        "Section 45",
+        "Section 64",
+        "Section 12"
+       ],
+       "answer": 0,
+       "explanation": "Both penalties against the insurer and the corporate agent were levied under Section 102 of the Insurance Act, 1938."
+      }
+     ],
+     "mcq": {
+      "question": "What is the penalty amount imposed by IRDAI on India First Life Insurance Company Ltd.?",
+      "options": [
+       "Rs. 50 lakhs",
+       "Rs. 1 crore",
+       "Rs. 2 crore",
+       "Rs. 5 crore"
+      ],
+      "answer": 1,
+      "explanation": "IRDAI imposed a penalty of Rs. 1 crore on India First Life Insurance Company Ltd. under Section 102 of the Insurance Act, 1938."
+     },
+     "gk": [
+      "Headquarters of Insurance Regulatory and Development Authority: Hyderabad"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "IRDAI Imposes Penalties on India First Life and HDFC Sales",
+      "one_liner": "IRDAI penalized India First Life Insurance Company and HDFC Sales Private Limited for regulatory violations under the Insurance Act, 1938.",
+      "summary": "The Insurance Regulatory and Development Authority of India (IRDAI) has imposed separate financial penalties on India First Life Insurance Company Ltd. and HDFC Sales Private Limited. The insurer was fined Rs. 1 crore for unauthorized backdating of policies, delayed refunds, and improper suspense account management. The corporate agent was fined Rs. 2 crore for failing to tag policy records to specified persons, lacking mandatory KYC documents and agent reports, and non-compliance with claw-back commission rules.",
+      "key_points": [
+       "IRDAI imposed a penalty of Rs. 1 crore on India First Life Insurance Company Ltd. under Section 102 of the Insurance Act, 1938.",
+       "A penalty of Rs. 2 crore was imposed on HDFC Sales Private Limited under Section 102 of the Insurance Act, 1938.",
+       "Both entities are required to present the orders before their respective boards and submit Action Taken Reports."
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "items": [
     {
