@@ -390,7 +390,7 @@
 "facts": []
 },
 "country:True:india": {
-"at": "2026-11-26",
+"at": "2026-12-27",
 "facts": []
 },
 "organisation:True:airports authority of india": {
@@ -629,7 +629,7 @@
 "facts": []
 },
 "organisation:True:ministry of electronics and information technology": {
-"at": "2026-11-26",
+"at": "2026-12-27",
 "facts": [
 {
 "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
@@ -5819,5 +5819,36 @@
 "mr": "श्रीऑरोबिंदो सोसायटी ची स्थापना: 1960"
 }
 ]
+},
+"organisation:True:institute of pesticide formulation technology": {
+"at": "2026-12-27",
+"facts": []
+},
+"organisation:True:department of agricultural research and education": {
+"at": "2026-12-27",
+"facts": []
+},
+"organisation:True:ministry of consumer affairs, food and public distribution": {
+"at": "2026-12-27",
+"facts": [
+{
+"en": "Headquarters of Ministry of Consumer Affairs, Food and Public Distribution: New Delhi",
+"hi": "कृषि, उपभोक्त मामले, खाद्य एवं सार्वजनिक वितरण राज्यमंत्री, भारत सरकार का मुख्यालय: नई दिल्ली",
+"mr": "ग्राहक व्यवहार, अन्न आणि सार्वजनिक वितरण मंत्रालय चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Ministry of Consumer Affairs, Food and Public Distribution was established in 1946",
+"hi": "कृषि, उपभोक्त मामले, खाद्य एवं सार्वजनिक वितरण राज्यमंत्री, भारत सरकार की स्थापना: 1946",
+"mr": "ग्राहक व्यवहार, अन्न आणि सार्वजनिक वितरण मंत्रालय ची स्थापना: 1946"
+}
+]
+},
+"organisation:True:csir-national physical laboratory": {
+"at": "2026-12-27",
+"facts": []
+},
+"organisation:True:national stock exchange": {
+"at": "2026-12-27",
+"facts": []
 }
 }

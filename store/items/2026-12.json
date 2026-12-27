@@ -1,5 +1,1276 @@
 [
  {
+  "id": "749c6f6934ae",
+  "date": "2026-12-27",
+  "time": "2026-12-27T13:41+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355607",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "India's Total Exports Reach US$ 862.8 Billion in FY 2025-26",
+    "one_liner": "India recorded its highest-ever annual exports of US$ 862.8 billion in FY 2025-26, marking five consecutive years of record growth.",
+    "summary": "India's export sector achieved a record performance in FY 2025-26, with total exports touching an all-time high of US$ 862.8 billion, comprising US$ 441.5 billion in merchandise and US$ 421.3 billion in services. This marked the fifth consecutive financial year of record exports. The positive momentum continued into FY 2026-27, with total exports reaching US$ 645.07 billion during April-November, registering a 15.26% growth over the corresponding period. Major drivers included robust growth in electronic goods, engineering goods, and agricultural commodities.",
+    "points": [
+     "Total exports reached an all-time high of US$ 862.8 billion in FY 2025-26.",
+     "Merchandise exports in FY 2025-26 stood at US$ 441.5 billion, and services exports at US$ 421.3 billion.",
+     "Total exports during April-November FY 2026-27 were US$ 645.07 billion, registering 15.26% growth.",
+     "Electronic goods exports during April-November 2026-27 grew by 46.65% to US$ 45.59 billion."
+    ],
+    "static_gk": "India's merchandise trade data is compiled and released monthly by the Directorate General of Commercial Intelligence and Statistics (DGCI&S).",
+    "mcqs": [
+     {
+      "question": "What was India's total export value in the financial year 2025-26?",
+      "options": [
+       "US$ 645.07 billion",
+       "US$ 862.8 billion",
+       "US$ 441.5 billion",
+       "US$ 421.3 billion"
+      ],
+      "explanation": "India's total exports reached an all-time high of US$ 862.8 billion in FY 2025-26."
+     },
+     {
+      "question": "How much growth was registered in total exports during April-November of FY 2026-27 compared to the previous year?",
+      "options": [
+       "10.22%",
+       "15.26%",
+       "20.47%",
+       "46.65%"
+      ],
+      "explanation": "Total exports during April-November FY 2026-27 registered 15.26% growth over the corresponding period."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারতের মোট রপ্তানি ২০২৫-২৬ অর্থবর্ষে ৮৬২.৮ বিলিয়ন মার্কিন ডলারে পৌঁছেছে",
+    "one_liner": "ভারত ২০২৫-২৬ অর্থবর্ষে সর্বকালের সর্বোচ্চ ৮৬২.৮ বিলিয়ন মার্কিন ডলার বার্ষিক রপ্তানি রেকর্ড করেছে, যা টানা পাঁচ বছর ধরে রেকর্ড বৃদ্ধির নির্দেশ করে।",
+    "summary": "ভারতের রপ্তানি খাত ২০২৫-২৬ অর্থবর্ষে একটি রেকর্ড পারফরম্যান্স অর্জন করেছে, যেখানে মোট রপ্তানি সর্বকালের সর্বোচ্চ ৮৬২.৮ বিলিয়ন মার্কিন ডলারে পৌঁছেছে, যার মধ্যে পণ্য রপ্তানি ৪৪১.৫ বিলিয়ন মার্কিন ডলার এবং পরিষেবা রপ্তানি ৪২১.৩ বিলিয়ন মার্কিন ডলার। এটি রেকর্ড রপ্তানির পঞ্চম ধারাবাহিক আর্থিক বছর চিহ্নিত করেছে। ইতিবাচক গতি ২০২৬-২৭ অর্থবর্ষেও অব্যাহত ছিল, এপ্রিল-নভেম্বর মাসে মোট রপ্তানি ৬৪৫.০৭ বিলিয়ন মার্কিন ডলারে পৌঁছেছে, যা সংশ্লিষ্ট সময়ের তুলনায় ১৫.২৬ শতাংশ বৃদ্ধি নথিভুক্ত করেছে। প্রধান চালিকাশক্তিগুলির মধ্যে ছিল ইলেকট্রনিক পণ্য, ইঞ্জিনিয়ারিং পণ্য এবং কৃষি পণ্যের শক্তিশালী বৃদ্ধি।",
+    "points": [
+     "২০২৫-২৬ অর্থবর্ষে মোট রপ্তানি সর্বকালের সর্বোচ্চ ৮৬২.৮ বিলিয়ন মার্কিন ডলারে পৌঁছেছে।",
+     "২০২৫-২৬ অর্থবর্ষে পণ্য রপ্তানি ছিল ৪৪১.৫ বিলিয়ন মার্কিন ডলার এবং পরিষেবা রপ্তানি ছিল ৪২১.৩ বিলিয়ন মার্কিন ডলার।",
+     "২০২৬-২৭ অর্থবর্ষের এপ্রিল-নভেম্বর মাসে মোট রপ্তানি ছিল ৬৪৫.০৭ বিলিয়ন মার্কিন ডলার, যা ১৫.২৬ শতাংশ বৃদ্ধি নথিভুক্ত করেছে।",
+     "২০২৬-২৭ সালের এপ্রিল-নভেম্বর মাসে ইলেকট্রনিক পণ্য রপ্তানি ৪৬.৬৫ শতাংশ বৃদ্ধি পেয়ে ৪৫.৫৯ বিলিয়ন মার্কিন ডলারে দাঁড়িয়েছে।"
+    ],
+    "static_gk": "ভারতের পণ্য বাণিজ্যের ডেটা ডিরেক্টরেট জেনারেল অফ কমার্শিয়াল ইন্টেলিজেন্স অ্যান্ড স্ট্যাটিস্টিকস (DGCI&S) দ্বারা সংকলিত এবং মাসিক প্রকাশিত হয়।",
+    "mcqs": [
+     {
+      "question": "২০২৫-২৬ আর্থিক বছরে ভারতের মোট রপ্তানির পরিমাণ কত ছিল?",
+      "options": [
+       "৬৪৫.০৭ বিলিয়ন মার্কিন ডলার",
+       "৮৬২.৮ বিলিয়ন মার্কিন ডলার",
+       "৪৪১.৫ বিলিয়ন মার্কিন ডলার",
+       "৪২১.৩ বিলিয়ন মার্কিন ডলার"
+      ],
+      "explanation": "২০২৫-২৬ অর্থবর্ষে ভারতের মোট রপ্তানি সর্বকালের সর্বোচ্চ ৮৬২.৮ বিলিয়ন মার্কিন ডলারে পৌঁছেছে।"
+     },
+     {
+      "question": "পূর্ববর্তী বছরের তুলনায় ২০২৬-২৭ অর্থবর্ষের এপ্রিল-নভেম্বর মাসে মোট রপ্তানিতে কত বৃদ্ধি নথিভুক্ত হয়েছে?",
+      "options": [
+       "১০.২২%",
+       "১৫.২৬%",
+       "২০.৪৭%",
+       "৪৬.৬৫%"
+      ],
+      "explanation": "২০২৬-২৭ অর্থবর্ষের এপ্রিল-নভেম্বর মাসে মোট রপ্তানি সংশ্লিষ্ট সময়ের তুলনায় ১৫.২৬ শতাংশ বৃদ্ধি নথিভুক্ত করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "वित्त वर्ष 2025-26 में भारत का कुल निर्यात US$ 862.8 अरब तक पहुँचा",
+    "one_liner": "भारत ने वित्त वर्ष 2025-26 में US$ 862.8 अरब का अब तक का सबसे अधिक वार्षिक निर्यात दर्ज किया, जो रिकॉर्ड वृद्धि के लगातार पाँचवें वर्ष को दर्शाता है।",
+    "summary": "भारत के निर्यात क्षेत्र ने वित्त वर्ष 2025-26 में रिकॉर्ड प्रदर्शन किया, जिसमें कुल निर्यात सर्वकालिक उच्च स्तर US$ 862.8 अरब पर पहुँच गया, जिसमें US$ 441.5 अरब का माल (merchandise) और US$ 421.3 अरब की सेवाएँ (services) शामिल थीं। यह रिकॉर्ड निर्यात का लगातार पाँचवां वित्तीय वर्ष था। सकारात्मक गति वित्त वर्ष 2026-27 में भी जारी रही, अप्रैल-नवंबर के दौरान कुल निर्यात US$ 645.07 अरब तक पहुँच गया, जिसने समान अवधि की तुलना में 15.26% की वृद्धि दर्ज की। प्रमुख चालकों में इलेक्ट्रॉनिक सामान, इंजीनियरिंग सामान और कृषि वस्तुओं में मजबूत वृद्धि शामिल थी।",
+    "points": [
+     "वित्त वर्ष 2025-26 में कुल निर्यात सर्वकालिक उच्च स्तर US$ 862.8 अरब पर पहुँच गया।",
+     "वित्त वर्ष 2025-26 में माल (merchandise) निर्यात US$ 441.5 अरब और सेवा (services) निर्यात US$ 421.3 अरब रहा।",
+     "वित्त वर्ष 2026-27 के दौरान अप्रैल-नवंबर में कुल निर्यात US$ 645.07 अरब था, जिसने 15.26% की वृद्धि दर्ज की।",
+     "अप्रैल-नवंबर 2026-27 के दौरान इलेक्ट्रॉनिक सामानों का निर्यात 46.65% बढ़कर US$ 45.59 अरब हो गया।"
+    ],
+    "static_gk": "भारत के वस्तु व्यापार (merchandise trade) के आंकड़े वाणिज्यिक खुफिया और सांख्यिकी महानिदेशालय (DGCI&S) द्वारा संकलित और मासिक रूप से जारी किए जाते हैं।",
+    "mcqs": [
+     {
+      "question": "वित्तीय वर्ष 2025-26 में भारत का कुल निर्यात मूल्य कितना था?",
+      "options": [
+       "US$ 645.07 अरब",
+       "US$ 862.8 अरब",
+       "US$ 441.5 अरब",
+       "US$ 421.3 अरब"
+      ],
+      "explanation": "वित्त वर्ष 2025-26 में भारत का कुल निर्यात सर्वकालिक उच्च स्तर US$ 862.8 अरब पर पहुँच गया।"
+     },
+     {
+      "question": "पिछले वर्ष की तुलना में वित्त वर्ष 2026-27 के अप्रैल-नवंबर के दौरान कुल निर्यात में कितनी वृद्धि दर्ज की गई?",
+      "options": [
+       "10.22%",
+       "15.26%",
+       "20.47%",
+       "46.65%"
+      ],
+      "explanation": "वित्त वर्ष 2026-27 के अप्रैल-नवंबर के दौरान कुल निर्यात ने समान अवधि की तुलना में 15.26% की वृद्धि दर्ज की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आर्थिक वर्ष 2025-26 मध्ये भारताची एकूण निर्यात US$ 862.8 अब्जांवर पोहोचली",
+    "one_liner": "भारताने आर्थिक वर्ष 2025-26 मध्ये आतापर्यंतची सर्वोच्च US$ 862.8 अब्ज वार्षिक निर्यात नोंदवली, जी सलग पाच वर्षांच्या विक्रमी वाढीची दर्शक आहे.",
+    "summary": "आर्थिक वर्ष 2025-26 मध्ये भारताच्या निर्यात क्षेत्राने विक्रमी कामगिरी केली, ज्यामध्ये एकूण निर्यात सर्वकालीन उच्चांकी US$ 862.8 अब्जांवर पोहोचली, यात US$ 441.5 अब्ज माल निर्यात आणि US$ 421.3 अब्ज सेवा निर्यातीचा समावेश आहे. सलग पाचवे आर्थिक वर्ष विक्रमी निर्यातीचे ठरले. एप्रिल ते नोव्हेंबर दरम्यान एकूण निर्यात US$ 645.07 अब्जांवर पोहोचल्याने आर्थिक वर्ष 2026-27 मध्येही सकारात्मक वाढ कायम राहिली, ज्यामध्ये मागील कालावधीच्या तुलनेत 15.26% वाढ नोंदवली गेली. इलेक्ट्रॉनिक वस्तू, अभियांत्रिकी वस्तू आणि कृषी मालातील दमदार वाढ ही यामागील प्रमुख कारणे होती.",
+    "points": [
+     "आर्थिक वर्ष 2025-26 मध्ये एकूण निर्यात सर्वकालीन उच्चांकी US$ 862.8 अब्जांवर पोहोचली.",
+     "आर्थिक वर्ष 2025-26 मध्ये माल निर्यात US$ 441.5 अब्ज आणि सेवा निर्यात US$ 421.3 अब्ज होती.",
+     "आर्थिक वर्ष 2026-27 च्या एप्रिल-नोव्हेंबर दरम्यान एकूण निर्यात US$ 645.07 अब्ज होती, जिने 15.26% वाढ नोंदवली.",
+     "एप्रिल-नोव्हेंबर 2026-27 दरम्यान इलेक्ट्रॉनिक वस्तूंची निर्यात 46.65% वाढून US$ 45.59 अब्ज झाली."
+    ],
+    "static_gk": "भारताचा माल व्यापाराचा डेटा वाणिज्य गुप्तचर आणि सांख्यिकी महासंचालनालयाद्वारे (DGCI&S) मासिक आधारावर संकलित आणि प्रसिद्ध केला जातो.",
+    "mcqs": [
+     {
+      "question": "आर्थिक वर्ष 2025-26 मध्ये भारताचे एकूण निर्यात मूल्य किती होते?",
+      "options": [
+       "US$ 645.07 अब्ज",
+       "US$ 862.8 अब्ज",
+       "US$ 441.5 अब्ज",
+       "US$ 421.3 अब्ज"
+      ],
+      "explanation": "आर्थिक वर्ष 2025-26 मध्ये भारताची एकूण निर्यात सर्वकालीन उच्चांकी US$ 862.8 अब्जांवर पोहोचली."
+     },
+     {
+      "question": "आर्थिक वर्ष 2026-27 च्या एप्रिल ते नोव्हेंबर दरम्यान मागील वर्षाच्या तुलनेत एकूण निर्यातीत किती वाढ नोंदवली गेली?",
+      "options": [
+       "10.22%",
+       "15.26%",
+       "20.47%",
+       "46.65%"
+      ],
+      "explanation": "आर्थिक वर्ष 2026-27 च्या एप्रिल-नोव्हेंबर दरम्यान एकूण निर्यातीने समान कालावधीच्या तुलनेत 15.26% वाढ नोंदवली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Commerce and Industry",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "India",
+    "short": "",
+    "kind": "country",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "5be351f37f46",
+  "date": "2026-12-27",
+  "time": "2026-12-27T13:41+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355606",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Three New Dedicated Chemical Parks Under BHAVYA Rasayan",
+    "one_liner": "Three new dedicated chemical parks will be established under the Bharat Audyogik Vikas Yojana Rasayan scheme.",
+    "summary": "The Department of Chemicals and Petrochemicals announced the establishment of three new dedicated chemical parks under the Bharat Audyogik Vikas Yojana Rasayan (BHAVYA Rasayan) based on proposals received from State Governments. Additionally, advanced chemicals, petrochemicals, and material technologies were included under the Research, Development and Innovation (RDI) Scheme to support indigenous technology development in specialty chemicals and semiconductor-grade chemicals. Procurement through Government E-Marketplace (GeM) reached Rs. 323.17 lakh between April and November 2026.",
+    "points": [
+     "Three new dedicated chemical parks are proposed under Bharat Audyogik Vikas Yojana Rasayan (BHAVYA Rasayan).",
+     "Advanced chemicals and petrochemicals were included under the Research, Development and Innovation (RDI) Scheme.",
+     "IPFT is an autonomous institute under the DCPC located in Gurugram.",
+     "GeM procurement value for the Department reached Rs. 323.17 lakh from April to November 2026."
+    ],
+    "static_gk": "The Institute of Pesticide Formulation Technology (IPFT) is located in Gurugram, Haryana.",
+    "mcqs": [
+     {
+      "question": "Under which scheme are the three new dedicated chemical parks proposed to be established?",
+      "options": [
+       "BHAVYA Rasayan",
+       "RDI Scheme",
+       "SEHAT Mission",
+       "Sagarmala 2.0"
+      ],
+      "explanation": "Proposals have been received to establish three new dedicated chemical parks under Bharat Audyogik Vikas Yojana Rasayan (BHAVYA Rasayan)."
+     },
+     {
+      "question": "Where is the Institute of Pesticide Formulation Technology (IPFT) located?",
+      "options": [
+       "New Delhi",
+       "Gurugram",
+       "Bengaluru",
+       "Mumbai"
+      ],
+      "explanation": "IPFT is an autonomous institute under DCPC located in Gurugram."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভাব্যা রসায়ন (BHAVYA Rasayan)-এর অধীনে তিনটি নতুন ডেডিকেটেড কেমিক্যাল পার্ক",
+    "one_liner": "ভারত ঔদ্যোগিক বিকাশ যোজনা রসায়ন প্রকল্পের অধীনে তিনটি নতুন ডেডিকেটেড কেমিক্যাল পার্ক স্থাপন করা হবে।",
+    "summary": "রসায়ন ও পেট্রোরসায়ন বিভাগ রাজ্য সরকারগুলির কাছ থেকে প্রাপ্ত প্রস্তাবগুলির উপর ভিত্তি করে ভারত ঔদ্যোগিক বিকাশ যোজনা রসায়ন (BHAVYA Rasayan)-এর অধীনে তিনটি নতুন ডেডিকেটেড কেমিক্যাল পার্ক প্রতিষ্ঠার ঘোষণা করেছে। উপরন্তু, স্পেশালিটি কেমিক্যাল এবং সেমিকন্ডাক্টর-গ্রেড কেমিক্যালের ক্ষেত্রে আদিবাসী প্রযুক্তি উন্নয়নকে সমর্থন করার জন্য গবেষণা, উন্নয়ন এবং উদ্ভাবন (RDI) প্রকল্পের অধীনে উন্নত রসায়ন, পেট্রোরসায়ন এবং উপাদান প্রযুক্তি অন্তর্ভুক্ত করা হয়েছিল। এপ্রিল থেকে নভেম্বর ২০২৬ এর মধ্যে গভর্নমেন্ট ই-মার্কেটপ্লেস (GeM) এর মাধ্যমে ক্রয় ৩২৩.১৭ লক্ষ টাকায় পৌঁছেছে।",
+    "points": [
+     "ভারত ঔদ্যোগিক বিকাশ যোজনা রসায়ন (BHAVYA Rasayan)-এর অধীনে তিনটি নতুন ডেডিকেটেড কেমিক্যাল পার্ক প্রস্তাবিত হয়েছে।",
+     "গবেষণা, উন্নয়ন এবং উদ্ভাবন (RDI) প্রকল্পের অধীনে উন্নত রসায়ন এবং পেট্রোরসায়ন অন্তর্ভুক্ত করা হয়েছে।",
+     "IPFT হল গুরুগ্রামে অবস্থিত DCPC-এর অধীনে একটি স্বায়ত্তশাসিত প্রতিষ্ঠান।",
+     "এপ্রিল থেকে নভেম্বর ২০২৬ পর্যন্ত বিভাগের জন্য GeM সংগ্রহের মূল্য ৩২৩.১৭ লক্ষ টাকায় পৌঁছেছে।"
+    ],
+    "static_gk": "দ্য ইনস্টিটিউট অফ পেস্টিসাইড ফর্মুলেশন টেকনোলজি (IPFT) হরিয়ানার গুরুগ্রামে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন প্রকল্পের অধীনে তিনটি নতুন ডেডিকেটেড কেমিক্যাল পার্ক স্থাপনের প্রস্তাব করা হয়েছে?",
+      "options": [
+       "ভাব্যা রসায়ন (BHAVYA Rasayan)",
+       "RDI স্কিম",
+       "সেহাত মিশন (SEHAT Mission)",
+       "সাগরমালা ২.০ (Sagarmala 2.0)"
+      ],
+      "explanation": "ভারত ঔদ্যোগিক বিকাশ যোজনা রসায়ন (BHAVYA Rasayan)-এর অধীনে তিনটি নতুন ডেডিকেটেড কেমিক্যাল পার্ক স্থাপনের প্রস্তাব পাওয়া গেছে।"
+     },
+     {
+      "question": "ইনস্টিটিউট অফ পেস্টিসাইড ফর্মুলেশন টেকনোলজি (IPFT) কোথায় অবস্থিত?",
+      "options": [
+       "নয়াদিল্লি",
+       "গুরুগ্রাম",
+       "বেঙ্গালুরু",
+       "মুম্বই"
+      ],
+      "explanation": "IPFT হল গুরুগ্রামে অবস্থিত DCPC-এর অধীনে একটি স্বায়ত্তশাসিত প্রতিষ্ঠান।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "BHAVYA Rasayan के तहत तीन नए समर्पित केमिकल पार्क",
+    "one_liner": "भारत औद्योगिक विकास योजना रसायन (Bharat Audyogik Vikas Yojana Rasayan) योजना के तहत तीन नए समर्पित केमिकल पार्क स्थापित किए जाएंगे।",
+    "summary": "रसायन और पेट्रोकेमिकल विभाग (Department of Chemicals and Petrochemicals) ने राज्य सरकारों से प्राप्त प्रस्तावों के आधार पर भारत औद्योगिक विकास योजना रसायन (BHAVYA Rasayan) के तहत तीन नए समर्पित केमिकल पार्कों की स्थापना की घोषणा की। इसके अतिरिक्त, विशेष रसायन (specialty chemicals) और सेमीकंडक्टर-ग्रेड रसायनों में स्वदेशी प्रौद्योगिकी विकास का समर्थन करने के लिए अनुसंधान, विकास और नवाचार (RDI) योजना के तहत उन्नत रसायनों (advanced chemicals), पेट्रोकेमिकल्स और सामग्री प्रौद्योगिकियों को शामिल किया गया। अप्रैल से नवंबर 2026 के बीच गवर्नमेंट ई-मार्केटप्लेस (GeM) के माध्यम से खरीद ₹323.17 लाख तक पहुँच गई।",
+    "points": [
+     "भारत औद्योगिक विकास योजना रसायन (BHAVYA Rasayan) के तहत तीन नए समर्पित केमिकल पार्कों का प्रस्ताव है।",
+     "अनुसंधान, विकास और नवाचार (RDI) योजना के तहत उन्नत रसायनों और पेट्रोकेमिकल्स को शामिल किया गया।",
+     "IPFT, गुरुग्राम में स्थित DCPC के तहत एक स्वायत्त संस्थान है।",
+     "अप्रैल से नवंबर 2026 तक विभाग के लिए GeM खरीद मूल्य ₹323.17 लाख तक पहुँच गया।"
+    ],
+    "static_gk": "कीटनाशक सूत्रीकरण प्रौद्योगिकी संस्थान (Institute of Pesticide Formulation Technology - IPFT) गुरुग्राम, हरियाणा में स्थित है।",
+    "mcqs": [
+     {
+      "question": "किन तीन नई समर्पित केमिकल पार्कों को स्थापित करने का प्रस्ताव किस योजना के तहत है?",
+      "options": [
+       "BHAVYA Rasayan",
+       "RDI Scheme",
+       "SEHAT Mission",
+       "Sagarmala 2.0"
+      ],
+      "explanation": "भारत औद्योगिक विकास योजना रसायन (BHAVYA Rasayan) के तहत तीन नए समर्पित केमिकल पार्क स्थापित करने के प्रस्ताव प्राप्त हुए हैं।"
+     },
+     {
+      "question": "कीटनाशक सूत्रीकरण प्रौद्योगिकी संस्थान (IPFT) कहाँ स्थित है?",
+      "options": [
+       "नई दिल्ली",
+       "गुरुग्राम",
+       "बेंगलुरु",
+       "मुंबई"
+      ],
+      "explanation": "IPFT, गुरुग्राम में स्थित DCPC के तहत एक स्वायत्त संस्थान है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भव्या रसायन (BHAVYA Rasayan) अंतर्गत तीन नवीन समर्पित केमिकल पार्क",
+    "one_liner": "भारत औद्योगिक विकास योजना रसायन (Bharat Audyogik Vikas Yojana Rasayan) योजनेअंतर्गत तीन नवीन समर्पित केमिकल पार्क स्थापन केले जातील.",
+    "summary": "राज्य सरकार कडून प्राप्त प्रस्तावांच्या आधारे रसायन आणि पेट्रोकेमिकल विभागामार्फत भारत औद्योगिक विकास योजना रसायन (भव्या रसायन / BHAVYA Rasayan) अंतर्गत तीन नवीन समर्पित केमिकल पार्क स्थापन करण्याची घोषणा करण्यात आली. तसेच, स्पेशालिटी केमिकल्स आणि सेमीकंडक्टर-ग्रेड केमिकल्समधील स्वदेशी तंत्रज्ञान विकासास समर्थन देण्यासाठी संशोधन, विकास आणि नवोपक्रम (RDI) योजनेअंतर्गत प्रगत रसायने, पेट्रोकेमिकल्स आणि साहित्य तंत्रज्ञान समाविष्ट करण्यात आले. एप्रिल ते नोव्हेंबर 2026 या काळात सरकारी ई-बाजारपेठे (GeM) द्वारे खरेदी 323.17 लाख रुपयांवर पोहोचली.",
+    "points": [
+     "भारत औद्योगिक विकास योजना रसायन (भव्या रसायन / BHAVYA Rasayan) अंतर्गत तीन नवीन समर्पित केमिकल पार्क प्रस्तावित आहेत.",
+     "संशोधन, विकास आणि नवोपक्रम (RDI) योजनेअंतर्गत प्रगत रसायने आणि पेट्रोकेमिकल्स समाविष्ट करण्यात आले.",
+     "आयपीएफटी (IPFT) ही DCPC अंतर्गत गुरुग्राम येथे स्थित एक स्वायत्त संस्था आहे.",
+     "एप्रिल ते नोव्हेंबर 2026 पर्यंत विभागासाठी GeM खरेदीचे मूल्य 323.17 लाख रुपये झाले."
+    ],
+    "static_gk": "इन्स्टिट्यूट ऑफ पेस्टीसाइड फॉर्म्युलेशन टेक्नॉलॉजी (IPFT) ही संस्था हरियाणातील गुरुग्राम येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "कोणत्या योजनेअंतर्गत तीन नवीन समर्पित केमिकल पार्क स्थापन करण्याचा प्रस्ताव आहे?",
+      "options": [
+       "भव्या रसायन (BHAVYA Rasayan)",
+       "RDI योजना",
+       "सेहत मिशन (SEHAT Mission)",
+       "सागरमाला 2.0 (Sagarmala 2.0)"
+      ],
+      "explanation": "भारत औद्योगिक विकास योजना रसायन (भव्या रसायन / BHAVYA Rasayan) अंतर्गत तीन नवीन समर्पित केमिकल पार्क स्थापन करण्याचे प्रस्ताव प्राप्त झाले आहेत."
+     },
+     {
+      "question": "इन्स्टिट्यूट ऑफ पेस्टीसाइड फॉर्म्युलेशन टेक्नॉलॉजी (IPFT) कुठे स्थित आहे?",
+      "options": [
+       "नवी दिल्ली",
+       "गुरुग्राम",
+       "बेंगळुरू",
+       "मुंबई"
+      ],
+      "explanation": "IPFT ही DCPC अंतर्गत गुरुग्राम येथे स्थित एक स्वायत्त संस्था आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Chemicals and Fertilizers",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Institute of Pesticide Formulation Technology",
+    "short": "IPFT",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "9abc70d2f598",
+  "date": "2026-12-27",
+  "time": "2026-12-27T13:41+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355616",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "ICAR Year-End Review 2026 Highlights Agricultural Innovations",
+    "one_liner": "ICAR developed India's first indigenous H5N1 poultry vaccine and released 386 improved crop varieties in 2026.",
+    "summary": "The Indian Council of Agricultural Research (ICAR) released its year-end review for 2026, highlighting major scientific milestones including India's first indigenous H5N1 vaccine for poultry, the world's first telomere-to-telomere reference genome for pigeonpea variety 'Asha', and 386 improved crop varieties across 44 crops. The review also highlighted the SEHAT Mission launched in May 2026 in partnership with ICMR to link agricultural research with nutrition, alongside significant agricultural economic returns.",
+    "points": [
+     "India's first indigenous H5N1 vaccine for poultry was developed in 2026.",
+     "ICAR developed 386 improved varieties across 44 crops during 2025-26, with 94% being climate-resilient.",
+     "The SEHAT Mission was launched jointly by ICAR and ICMR in May 2026.",
+     "Agricultural research and education returns ₹13.85 for every rupee invested."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which pigeonpea variety's genome became India's first telomere-to-telomere crop genome in 2026?",
+      "options": [
+       "Kufri Jamunia",
+       "Asha",
+       "Kufri Neelkanth",
+       "Badri"
+      ],
+      "explanation": "Pigeonpea variety 'Asha' became India's first telomere-to-telomere crop genome."
+     },
+     {
+      "question": "Which bodies jointly launched the SEHAT Mission in May 2026?",
+      "options": [
+       "ICAR and ICMR",
+       "ICAR and CSIR",
+       "DARE and NITI Aayog",
+       "ICMR and CSIR"
+      ],
+      "explanation": "The SEHAT Mission was launched jointly by ICAR and the Indian Council of Medical Research (ICMR) in May 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইসিএআর (ICAR) ২০২৬ সালের বছর শেষের পর্যালোচনায় কৃষি উদ্ভাবনগুলিকে তুলে ধরেছে",
+    "one_liner": "আইসিএআর (ICAR) ভারতের প্রথম আদিবাসী H5N1 পোল্ট্রি ভ্যাকসিন তৈরি করেছে এবং ২০২৬ সালে ৩৮৬টি উন্নত ফসলের জাত প্রকাশ করেছে।",
+    "summary": "ভারতীয় কৃষি গবেষণা পরিষদ (ICAR) ২০২৬ সালের জন্য তার বছর শেষের পর্যালোচনা প্রকাশ করেছে, যেখানে প্রধান বৈজ্ঞানিক মাইলফলকগুলি তুলে ধরা হয়েছে যার মধ্যে রয়েছে পোল্ট্রির জন্য ভারতের প্রথম দেশীয় H5N1 ভ্যাকসিন, অড়হর বা তুয়র জাত 'আশা'-র জন্য বিশ্বের প্রথম টেলোমেয়ার-টু-টেলোমেয়ার রেফারেন্স জিনোম এবং ৪৪টি ফসল জুড়ে ৩৮৬টি উন্নত ফসলের জাত। পর্যালোচনাটিতে পুষ্টির সাথে কৃষি গবেষণাকে যুক্ত করার জন্য ICMR-এর অংশীদারিত্বে ২০২৬ সালের মে মাসে চালু করা সেহাত মিশন (SEHAT Mission)-এর পাশাপাশি উল্লেখযোগ্য কৃষি অর্থনৈতিক রিটার্নগুলিও তুলে ধরা হয়েছে।",
+    "points": [
+     "পোল্ট্রির জন্য ভারতের প্রথম দেশীয় H5N1 ভ্যাকসিন ২০২৬ সালে তৈরি করা হয়েছিল।",
+     "ICAR ২০২৫-২৬ সালের মধ্যে ৪৪টি ফসল জুড়ে ৩৮৬টি উন্নত জাত তৈরি করেছে, যার ৯৪ শতাংশ জলবায়ু-সহনশীল।",
+     "সেহাত মিশন (SEHAT Mission) ২০২৬ সালের মে মাসে ICAR এবং ICMR যৌথভাবে চালু করেছিল।",
+     "বিনিয়োগ করা প্রতি টাকার জন্য কৃষি গবেষণা এবং শিক্ষা ১৩.৮৫ টাকা ফেরত দেয়।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "২০২৬ সালে কোন অড়হর বা তুয়র জাতের জিনোম ভারতের প্রথম টেলোমেয়ার-টু-টেলোমেয়ার ফসলের জিনোম হয়ে উঠেছে?",
+      "options": [
+       "কুফরি জামুনিয়া",
+       "আশা",
+       "কুফরি নীলকণ্ঠ",
+       "বদ্রি"
+      ],
+      "explanation": "অড়হর বা তুয়র জাতের 'আশা' ভারতের প্রথম টেলোমেয়ার-টু-টেলোমেয়ার ফসলের জিনোম হয়ে উঠেছে।"
+     },
+     {
+      "question": "কোন সংস্থাগুলি যৌথভাবে ২০২৬ সালের মে মাসে সেহাত মিশন (SEHAT Mission) চালু করেছে?",
+      "options": [
+       "ICAR এবং ICMR",
+       "ICAR এবং CSIR",
+       "DARE এবং নীতি আয়োগ (NITI Aayog)",
+       "ICMR এবং CSIR"
+      ],
+      "explanation": "সেহাত মিশন (SEHAT Mission) যৌথভাবে ICAR এবং ইন্ডিয়ান কাউন্সিল অফ মেডিকেল রিসার্চ (ICMR) দ্বারা ২০২৬ সালের মে মাসে চালু করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "ICAR की वर्ष-अंत समीक्षा 2026 में कृषि नवाचारों पर प्रकाश डाला गया",
+    "one_liner": "ICAR ने 2026 में भारत का पहला स्वदेशी H5N1 पोल्ट्री टीका विकसित किया और 386 उन्नत फसल किस्में जारी कीं।",
+    "summary": "भारतीय कृषि अनुसंधान परिषद (ICAR) ने 2026 के लिए अपनी वर्ष-अंत समीक्षा जारी की, जिसमें प्रमुख वैज्ञानिक मील के पत्थर पर प्रकाश डाला गया, जिसमें पोल्ट्री के लिए भारत का पहला स्वदेशी H5N1 टीका, अरहर (pigeonpea) की किस्म 'आशा' के लिए दुनिया का पहला टेलोमेरे-से-टेलोमेरे संदर्भ जीनोम, और 44 फसलों में 386 उन्नत फसल किस्में शामिल हैं। समीक्षा में महत्वपूर्ण कृषि आर्थिक रिटर्न के साथ-साथ पोषण के साथ कृषि अनुसंधान को जोड़ने के लिए ICMR की साझेदारी में मई 2026 में शुरू किए गए SEHAT मिशन पर भी प्रकाश डाला गया।",
+    "points": [
+     "2026 में पोल्ट्री के लिए भारत का पहला स्वदेशी H5N1 टीका विकसित किया गया था।",
+     "ICAR ने 2025-26 के दौरान 44 फसलों में 386 उन्नत किस्में विकसित कीं, जिनमें से 94% जलवायु-अनुकूल थीं।",
+     "SEHAT मिशन ICAR और ICMR द्वारा संयुक्त रूप से मई 2026 में शुरू किया गया था।",
+     "कृषि अनुसंधान और शिक्षा निवेश किए गए प्रत्येक रुपये पर ₹13.85 का रिटर्न देती है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "2026 में किस अरहर (pigeonpea) की किस्म का जीनोम भारत का पहला टेलोमेरे-से-टेलोमेरे फसल जीनोम बन गया?",
+      "options": [
+       "कुफरी जामुनिया",
+       "आशा",
+       "कुफरी नीलकंठ",
+       "बद्री"
+      ],
+      "explanation": "अरहर की किस्म 'आशा' भारत का पहला टेलोमेरे-से-टेलोमेरे फसल जीनोम बन गई।"
+     },
+     {
+      "question": "किन निकायों ने संयुक्त रूप से मई 2026 में SEHAT मिशन शुरू किया?",
+      "options": [
+       "ICAR और ICMR",
+       "ICAR और CSIR",
+       "DARE और NITI Aayog",
+       "ICMR और CSIR"
+      ],
+      "explanation": "SEHAT मिशन मई 2026 में ICAR और भारतीय आयुर्विज्ञान अनुसंधान परिषद (ICMR) द्वारा संयुक्त रूप से शुरू किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "ICAR चा वर्षअखेरचा आढावा 2026 मध्ये कृषी नवोपक्रमांवर प्रकाश",
+    "one_liner": "ICAR ने 2026 मध्ये भारताची पहिली स्वदेशी H5N1 कुक्कुटपालन लस विकसित केली आणि 386 सुधारित पीक जाती वितरीत केल्या.",
+    "summary": "भारतीय कृषी संशोधन परिषदेने (ICAR) 2026 साठीचा वर्षअखेरचा आढावा जाहीर केला, ज्यामध्ये भारताची पहिली स्वदेशी H5N1 कुक्कुटपालन लस, तूर जाती 'आशा'साठी जगातील पहिला टेलोमिअर-टू-टेलोमिअर संदर्भ जीनोम आणि 44 पिकांमधील 386 सुधारित पीक जाती यांसारख्या प्रमुख वैज्ञानिक मैलाचे दगड अधोरेखित केले. कृषी संशोधनाला पोषणाशी जोडण्यासाठी ICMR च्या भागीदारीत मे 2026 मध्ये सुरू केलेले सेहत (SEHAT) मिशन आणि महत्त्वपूर्ण कृषी आर्थिक परतावा यावरही आढाव्यात भर देण्यात आला.",
+    "points": [
+     "कुक्कुटपालनासाठी भारताची पहिली स्वदेशी H5N1 लस 2026 मध्ये विकसित करण्यात आली.",
+     "ICAR ने 2025-26 दरम्यान 44 पिकांमध्ये 386 सुधारित जाती विकसित केल्या, ज्यामध्ये 94% हवामान-प्रवण होत्या.",
+     "सेहत (SEHAT) मिशन ICAR आणि ICMR द्वारे संयुक्तपणे मे 2026 मध्ये सुरू करण्यात आले.",
+     "कृषी संशोधन आणि शिक्षणातून गुंतवलेल्या प्रत्येक रुपयामागे रुपये 13.85 परतावा मिळतो."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "2026 मध्ये कोणत्या तुरीच्या जातीचा जीनोम भारताचा पहिला टेलोमिअर-टू-टेलोमिअर पीक जीनोम बनला?",
+      "options": [
+       "कुफ्री जमुनिया",
+       "आशा",
+       "कुफ्री नीलकंठ",
+       "बद्री"
+      ],
+      "explanation": "तूर जात 'आशा' हा भारताचा पहिला टेलोमिअर-टू-टेलोमिअर पीक जीनोम बनला."
+     },
+     {
+      "question": "कोणत्या संस्थांनी संयुक्तपणे मे 2026 मध्ये सेहत (SEHAT) मिशन सुरू केले?",
+      "options": [
+       "ICAR आणि ICMR",
+       "ICAR आणि CSIR",
+       "DARE आणि NITI Aayog",
+       "ICMR आणि CSIR"
+      ],
+      "explanation": "सेहत (SEHAT) मिशन ICAR आणि भारतीय वैद्यकीय संशोधन परिषद (ICMR) द्वारे संयुक्तपणे मे 2026 मध्ये सुरू करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Council of Agricultural Research",
+    "short": "ICAR",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Department of Agricultural Research and Education",
+    "short": "DARE",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "668e7609817d",
+  "date": "2026-12-27",
+  "time": "2026-12-27T13:41+05:30",
+  "region": "andaman_nicobar",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355638",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Vice-President Inaugurates Dweepotsav 2026 in Sri Vijaya Puram",
+    "one_liner": "Vice-President C.P. Radhakrishnan inaugurated the five-day Island Tourism Festival-Dweepotsav 2026 in Sri Vijaya Puram.",
+    "summary": "The Vice-President of India, Shri C.P. Radhakrishnan, inaugurated Dweepotsav 2026, the five-day Island Tourism Festival in Sri Vijaya Puram, Andaman and Nicobar Islands. The festival showcases the islands' cultural heritage, art forms, and local talent. During the event, the Vice-President highlighted the historical significance of the Cellular Jail, Netaji Subhas Chandra Bose hoisting the Tricolour in 1943, and the Sagarmala 2.0 initiative allocating over ₹8,800 crore for maritime and port development in Andaman & Nicobar and Lakshadweep during 2026–2036.",
+    "points": [
+     "Dweepotsav 2026 was inaugurated in Sri Vijaya Puram, Andaman and Nicobar Islands.",
+     "Tourist arrivals in the islands increased from approximately 2.6 lakh in 2013 to over 8 lakh in 2025.",
+     "Sagarmala 2.0 has a budgetary outlay of over ₹8,800 crore for Andaman & Nicobar and Lakshadweep for 2026–2036.",
+     "The event was attended by Lieutenant Governor Prof. (Dr.) Dinesh Sharma and other dignitaries."
+    ],
+    "static_gk": "Sri Vijaya Puram is the capital of the Union Territory of Andaman and Nicobar Islands.",
+    "mcqs": [
+     {
+      "question": "Where was the Island Tourism Festival-Dweepotsav 2026 inaugurated?",
+      "options": [
+       "Port Blair / Sri Vijaya Puram",
+       "Kavaratti",
+       "Kochi",
+       "Panaji"
+      ],
+      "explanation": "Dweepotsav 2026 was inaugurated in Sri Vijaya Puram, Andaman and Nicobar Islands."
+     },
+     {
+      "question": "What is the budgetary outlay for the 18 development projects under Sagarmala 2.0 for Andaman & Nicobar and Lakshadweep for 2026-2036?",
+      "options": [
+       "Over ₹5,400 crore",
+       "Over ₹8,800 crore",
+       "Over ₹10,000 crore",
+       "Over ₹3,200 crore"
+      ],
+      "explanation": "Sagarmala 2.0 drew up 18 projects with a budgetary outlay of over ₹8,800 crore for 2026-2036."
+     }
+    ]
+   },
+   "bn": {
+    "title": "উপরাষ্ট্রপতি শ্রী বিজয় পুরমে দ্বীপোৎসব ২০২৬ এর উদ্বোধন করলেন",
+    "one_liner": "উপরাষ্ট্রপতি সি পি রাধাকৃষ্ণন শ্রী বিজয় পুরমে পাঁচ দিনব্যাপী দ্বীপ পর্যটন উৎসব-দ্বীপোৎসব ২০২৬ উদ্বোধন করেন।",
+    "summary": "ভারতের উপরাষ্ট্রপতি শ্রী সি পি রাধাকৃষ্ণন আন্দামান ও নিকোবর দ্বীপপুঞ্জের শ্রী বিজয় পুরমে পাঁচ দিনব্যাপী দ্বীপ পর্যটন উৎসব দ্বীপোৎসব ২০২৬ উদ্বোধন করেন। উৎসবটিতে দ্বীপগুলির সাংস্কৃতিক ঐতিহ্য, শিল্প ফর্ম এবং স্থানীয় প্রতিভাকে তুলে ধরা হয়। এই ইভেন্টের সময়, উপরাষ্ট্রপতি সেলুলার জেলের ঐতিহাসিক তাৎপর্য, ১৯৪৩ সালে নেতাজি সুভাষচন্দ্র বসুর জাতীয় পতাকা উত্তোলন এবং ২০২৬-২০৩৬ সালের মধ্যে আন্দামান ও নিকোবর এবং লাক্ষাদ্বীপে সামুদ্রিক এবং বন্দর উন্নয়নের জন্য ৮,৮০০ কোটি টাকারও বেশি বরাদ্দ করে সাগরমালা ২.০ (Sagarmala 2.0) উদ্যোগের ওপর আলোকপাত করেন।",
+    "points": [
+     "দ্বীপোৎসব ২০২৬ আন্দামান ও নিকোবর দ্বীপপুঞ্জের শ্রী বিজয় পুরমে উদ্বোধন করা হয়েছিল।",
+     "দ্বীপগুলিতে পর্যটকদের আগমন ২০১৩ সালে প্রায় ২.৬ লক্ষ থেকে বেড়ে ২০২৫ সালে ৮ লক্ষেরও বেশি হয়েছে।",
+     "সাগরমালা ২.০ (Sagarmala 2.0)-এর ২০২৬-২০৩৬ সালের জন্য আন্দামান ও নিকোবর এবং লাক্ষাদ্বীপের জন্য ৮,৮০০ কোটি টাকার বেশি বাজেট বরাদ্দ রয়েছে।",
+     "অনুষ্ঠানে লেফটেন্যান্ট গভর্নর প্রফেসর (ডা.) দিনেশ শর্মা এবং অন্যান্য বিশিষ্ট ব্যক্তিবর্গ উপস্থিত ছিলেন।"
+    ],
+    "static_gk": "শ্রী বিজয় পুরম হল আন্দামান ও নিকোবর দ্বীপপুঞ্জ কেন্দ্রশাসিত অঞ্চলের রাজধানী।",
+    "mcqs": [
+     {
+      "question": "দ্বীপ পর্যটন উৎসব-দ্বীপোৎসব ২০২৬ কোথায় উদ্বোধন করা হয়েছিল?",
+      "options": [
+       "পোর্ট ব্লেয়ার / শ্রী বিজয় পুরম",
+       "কাভারাত্তি",
+       "কোচি",
+       "পানাজি"
+      ],
+      "explanation": "দ্বীপোৎসব ২০২৬ আন্দামান ও নিকোবর দ্বীপপুঞ্জের শ্রী বিজয় পুরমে উদ্বোধন করা হয়েছিল।"
+     },
+     {
+      "question": "২০২৬-২০৩৬ সালের জন্য আন্দামান ও নিকোবর এবং লাক্ষাদ্বীপের সাগরমালা ২.০ (Sagarmala 2.0)-এর অধীনে ১৮টি উন্নয়ন প্রকল্পের জন্য বাজেট বরাদ্দ কত?",
+      "options": [
+       "৫,৪০০ কোটি টাকার বেশি",
+       "৮,৮০০ কোটি টাকার বেশি",
+       "১০,০০০ কোটি টাকার বেশি",
+       "৩,২০০ কোটি টাকার বেশি"
+      ],
+      "explanation": "সাগরমালা ২.০ (Sagarmala 2.0) ২০২৬-২০৩৬ সালের জন্য ৮,৮০০ কোটি টাকারও বেশি বাজেট বরাদ্দ সহ ১৮টি প্রকল্প তৈরি করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "उपराष्ट्रपति ने श्री विजयपुरम में द्वीपोट्सव 2026 का उद्घाटन किया",
+    "one_liner": "उपराष्ट्रपति सी.पी. राधाकृष्णन ने श्री विजयपुरम में पांच दिवसीय द्वीप पर्यटन महोत्सव-द्वीपोट्सव 2026 का उद्घाटन किया।",
+    "summary": "भारत के उपराष्ट्रपति, श्री सी.पी. राधाकृष्णन ने अंडमान और निकोबार द्वीप समूह के श्री विजयपुरम में पांच दिवसीय द्वीप पर्यटन महोत्सव, द्वीपोट्सव 2026 का उद्घाटन किया। यह महोत्सव द्वीपों की सांस्कृतिक विरासत, कला रूपों और स्थानीय प्रतिभा को प्रदर्शित करता है। इस कार्यक्रम के दौरान, उपराष्ट्रपति ने सेल्युलर जेल के ऐतिहासिक महत्व, नेताजी सुभाष चंद्र बोस द्वारा 1943 में तिरंगा फहराने और 2026-2036 के दौरान अंडमान और निकोबार तथा लक्षद्वीप में समुद्री और बंदरगाह विकास के लिए ₹8,800 करोड़ से अधिक आवंटित करने वाली सागरमाला 2.0 पहल पर प्रकाश डाला।",
+    "points": [
+     "द्वीपोट्सव 2026 का उद्घाटन श्री विजयपुरम, अंडमान और निकोबार द्वीप समूह में किया गया था।",
+     "द्वीपों में पर्यटकों का आगमन 2013 में लगभग 2.6 लाख से बढ़कर 2025 में 8 लाख से अधिक हो गया।",
+     "सागरमाला 2.0 के पास 2026-2036 के लिए अंडमान और निकोबार तथा लक्षद्वीप हेतु ₹8,800 करोड़ से अधिक का बजटीय परिव्यय है।",
+     "इस कार्यक्रम में उपराज्यपाल प्रो. (डॉ.) दिनेश शर्मा और अन्य गणमान्य व्यक्ति उपस्थित थे।"
+    ],
+    "static_gk": "श्री विजयपुरम, अंडमान और निकोबार द्वीप समूह केंद्र शासित प्रदेश की राजधानी है।",
+    "mcqs": [
+     {
+      "question": "द्वीप पर्यटन महोत्सव-द्वीपोट्सव 2026 का उद्घाटन कहाँ किया गया था?",
+      "options": [
+       "पोर्ट ब्लेयर / श्री विजयपुरम",
+       "कवारत्ती",
+       "कोच्चि",
+       "पणजी"
+      ],
+      "explanation": "द्वीपोट्सव 2026 का उद्घाटन श्री विजयपुरम, अंडमान और निकोबार द्वीप समूह में किया गया था।"
+     },
+     {
+      "question": "2026-2036 के लिए अंडमान और निकोबार तथा लक्षद्वीप हेतु सागरमाला 2.0 के तहत 18 विकास परियोजनाओं के लिए बजटीय परिव्यय क्या है?",
+      "options": [
+       "₹5,400 करोड़ से अधिक",
+       "₹8,800 करोड़ से अधिक",
+       "₹10,000 करोड़ से अधिक",
+       "₹3,200 करोड़ से अधिक"
+      ],
+      "explanation": "सागरमाला 2.0 ने 2026-2036 के लिए ₹8,800 करोड़ से अधिक के बजटीय परिव्यय के साथ 18 परियोजनाएँ तैयार कीं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "उपराष्ट्रपतींनी श्री विजयपुरम येथे द्वीपउत्सव 2026 चे उद्घाटन केले",
+    "one_liner": "उपराष्ट्रपती सी. पी. राधाकृष्णन यांनी श्री विजयपुरम येथे पाच दिवसीय द्वीप पर्यटन महोत्सव-द्वीपउत्सव 2026 चे उद्घाटन केले.",
+    "summary": "भारताचे उपराष्ट्रपती श्री सी. पी. राधाकृष्णन यांनींदमान आणि निकोबार बेटांमधील श्री विजयपुरम येथे पाच दिवसीय द्वीप पर्यटन महोत्सव असलेल्या द्वीपउत्सव 2026 चे उद्घाटन केले. हा महोत्सव बेटांचा सांस्कृतिक वारसा, कला प्रकार आणि स्थानिक प्रतिभा यांचे प्रदर्शन घडवतो. या कार्यक्रमादरम्यान, उपराष्ट्रपतींनी सेल्युलर जेलचे ऐतिहासिक महत्त्व, नेताजी सुभाष चंद्र बोस यांनी 1943 मध्ये तिरंगा फडकवणे आणि 2026-2036 दरम्यान अंदमान आणि निकोबार आणि लक्षद्वीपमधील सागरी व बंदर विकासासाठी रुपये 8,800 कोटींहून अधिक तरतूद करणाऱ्या सागरमाला 2.0 (Sagarmala 2.0) उपक्रमावर प्रकाश टाकला.",
+    "points": [
+     "द्वीपउत्सव 2026 चे उद्घाटन अंदमान आणि निकोबार बेटांमधील श्री विजयपुरम येथे झाले.",
+     "बेटांवर पर्यटकांचे आगमन 2013 मधील अंदाजे 2.6 लाखांवरून 2025 मध्ये 8 लाखांहून अधिक झाले.",
+     "सागरमाला 2.0 कडे 2026-2036 साठी अंदमान आणि निकोबार आणि लक्षद्वीपसाठी रुपये 8,800 कोटींहून अधिक बजेट तरतूद आहे.",
+     "या कार्यक्रमाला लेफ्टनंट गव्हर्नर प्रा. (डॉ.) दिनेश शर्मा आणि इतर मान्यवर उपस्थित होते."
+    ],
+    "static_gk": "श्री विजयपुरम ही अंदमान आणि निकोबार या केंद्रशासित प्रदेशाची राजधानी आहे.",
+    "mcqs": [
+     {
+      "question": "द्वीप पर्यटन महोत्सव-द्वीपउत्सव 2026 कुठे उद्घाटित करण्यात आला?",
+      "options": [
+       "पोर्ट ब्लेअर / श्री विजयपुरम",
+       "कवरत्ती",
+       "कोची",
+       "पणजी"
+      ],
+      "explanation": "द्वीपउत्सव 2026 चे उद्घाटन अंदमान आणि निकोबार बेटांमधील श्री विजयपुरम येथे झाले."
+     },
+     {
+      "question": "2026-2036 साठी अंदमान आणि निकोबार आणि लक्षद्वीपच्या सागरमाला 2.0 मधील 18 विकास प्रकल्पांसाठी बजेट तरतूद किती आहे?",
+      "options": [
+       "रुपये 5,400 कोटींहून अधिक",
+       "रुपये 8,800 कोटींहून अधिक",
+       "रुपये 10,000 कोटींहून अधिक",
+       "रुपये 3,200 कोटींहून अधिक"
+      ],
+      "explanation": "सागरमाला 2.0 ने 2026-2036 साठी रुपये 8,800 कोटींहून अधिक बजेट तरतुदीसह 18 प्रकल्प तयार केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Andaman and Nicobar Islands",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Andaman and Nicobar Islands: Srivijayapuram",
+    "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ-এর রাজধানী: শ্রীবিজয়পুরম",
+    "hi": "अण्डमान और निकोबार द्वीपसमूह की राजधानी: श्री विजयपुरम",
+    "mr": "अंदमान आणि निकोबार ची राजधानी: श्री विजयपुरम"
+   }
+  ]
+ },
+ {
+  "id": "9bde55278161",
+  "date": "2026-12-27",
+  "time": "2026-12-27T13:41+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355636",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Legal Metrology Reforms Strengthen Consumer Protection and Business Compliance",
+    "one_liner": "The Department of Consumer Affairs notified Legal Metrology (Indian Standard Time) Rules, 2026 and introduced Jan Vishwas reforms to decriminalize specified provisions.",
+    "summary": "The Department of Consumer Affairs undertook significant Legal Metrology reforms during 2026 to strengthen consumer protection and ease of doing business. Key initiatives include notifying the Legal Metrology (Indian Standard Time) Rules, 2026 to establish a traceable national time reference using White Rabbit technology developed with CSIR-NPL and ISRO. Additionally, Jan Vishwas reforms decriminalized offences across 13 provisions and introduced improvement notices for first-time lapses to support MSMEs.",
+    "points": [
+     "The Legal Metrology (Indian Standard Time) Rules, 2026 were notified on 27 August 2026.",
+     "White Rabbit technology-based time dissemination network was established by CSIR-NPL and ISRO.",
+     "Jan Vishwas reforms decriminalized offences across 13 provisions of the Legal Metrology Act.",
+     "Renewal fee for GATC network was reduced to ₹10,000."
+    ],
+    "static_gk": "CSIR-National Physical Laboratory is located in New Delhi.",
+    "mcqs": [
+     {
+      "question": "Which rules establish a common, traceable time reference for legal and commercial purposes as part of 2026 reforms?",
+      "options": [
+       "Legal Metrology (Indian Standard Time) Rules, 2026",
+       "Legal Metrology (Packaged Commodities) Rules, 2026",
+       "National Time Dissemination Rules, 2025",
+       "Standard Time and Weights Rules, 2026"
+      ],
+      "explanation": "The Department of Consumer Affairs notified the Legal Metrology (Indian Standard Time) Rules, 2026 on 27 August 2026."
+     },
+     {
+      "question": "Which technology was used for precise time dissemination by CSIR-NPL and ISRO?",
+      "options": [
+       "Quantum Key Distribution",
+       "White Rabbit technology",
+       "Atomic Grid Protocol",
+       "Precision UTC Network"
+      ],
+      "explanation": "CSIR-NPL and ISRO established a White Rabbit technology-based time dissemination network for secure time transmission."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইনি মেট্রোলজি সংস্কার ভোক্তা সুরক্ষা এবং ব্যবসায়িক অনুপালন জোরদার করে (Legal Metrology Reforms Strengthen Consumer Protection and Business Compliance)",
+    "one_liner": "ভোক্তা বিষয়ক মন্ত্রক লিগ্যাল মেট্রোলজি (ইন্ডিয়ান স্ট্যান্ডার্ড টাইম) রুলস, ২০২৬ (Legal Metrology (Indian Standard Time) Rules, 2026) বিজ্ঞপ্তি জারি করেছে এবং নির্দিষ্ট বিধানগুলিকে অপরাধমুক্ত করতে জন বিশ্বাস সংস্কার প্রবর্তন করেছে।",
+    "summary": "ভোক্তা সুরক্ষা এবং ব্যবসা সহজীকরণ জোরদার করতে ভোক্তা বিষয়ক মন্ত্রক ২০২৬ সালের মধ্যে উল্লেখযোগ্য লিগ্যাল মেট্রোলজি সংস্কার করেছে। প্রধান উদ্যোগগুলির মধ্যে রয়েছে CSIR-NPL এবং ISRO-এর সহযোগিতায় বিকশিত হোয়াইট র‍্যাবিট প্রযুক্তি ব্যবহার করে একটি ট্রেসেবল জাতীয় সময় নির্দেশিকা স্থাপন করার জন্য লিগ্যাল মেট্রোলজি (ইন্ডিয়ান স্ট্যান্ডার্ড টাইম) রুলস, ২০২৬ (Legal Metrology (Indian Standard Time) Rules, 2026) বিজ্ঞপ্তি জারি করা। উপরন্তু, জন বিশ্বাস সংস্কার ১৩টি বিধান জুড়ে অপরাধগুলিকে অপরাধমুক্ত করেছে এবং মাইক্রো, স্মল অ্যান্ড মিডিয়াম এন্টারপ্রাইজগুলিকে (MSMEs) সমর্থন করার জন্য প্রথমবার ভুলের জন্য উন্নতির নোটিশ প্রবর্তন করেছে।",
+    "points": [
+     "লিগ্যাল মেট্রোলজি (ইন্ডিয়ান স্ট্যান্ডার্ড টাইম) রুলস, ২০২৬ (Legal Metrology (Indian Standard Time) Rules, 2026) ২০২৬ সালের ২৭ আগস্ট বিজ্ঞপ্তি জারি করা হয়েছিল।",
+     "হোয়াইট র‍্যাবিট প্রযুক্তি-ভিত্তিক সময় প্রচার নেটওয়ার্ক CSIR-NPL এবং ISRO দ্বারা প্রতিষ্ঠিত হয়েছিল।",
+     "জন বিশ্বাস সংস্কার লিগ্যাল মেট্রোলজি আইনের ১৩টি বিধান জুড়ে অপরাধগুলিকে অপরাধমুক্ত করেছে।",
+     "GATC নেটওয়ার্কের নবায়ন ফি কমিয়ে ১০,০০০ টাকা করা হয়েছে।"
+    ],
+    "static_gk": "CSIR-ন্যাশনাল ফিজিক্যাল ল্যাবরেটরি নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "২০২৬ সালের সংস্কারের অংশ হিসাবে কোন নিয়মগুলি আইনি এবং বাণিজ্যিক উদ্দেশ্যে একটি সাধারণ, ট্রেসেবল সময়ের নির্দেশিকা স্থাপন করে?",
+      "options": [
+       "লিগ্যাল মেট্রোলজি (ইন্ডিয়ান স্ট্যান্ডার্ড টাইম) রুলস, ২০২৬ (Legal Metrology (Indian Standard Time) Rules, 2026)",
+       "লিগ্যাল মেট্রোলজি (প্যাকেজড কমোডিটিস) রুলস, ২০২৬ (Legal Metrology (Packaged Commodities) Rules, 2026)",
+       "ন্যাশনাল টাইম ডিসেমিনেশন রুলস, ২০২৫ (National Time Dissemination Rules, 2025)",
+       "স্ট্যান্ডার্ড টাইম অ্যান্ড ওয়েটস রুলস, ২০২৬ (Standard Time and Weights Rules, 2026)"
+      ],
+      "explanation": "ভোক্তা বিষয়ক মন্ত্রক ২০২৬ সালের ২৭ আগস্ট লিগ্যাল মেট্রোলজি (ইন্ডিয়ান স্ট্যান্ডার্ড টাইম) রুলস, ২০২৬ (Legal Metrology (Indian Standard Time) Rules, 2026) বিজ্ঞপ্তি জারি করেছে।"
+     },
+     {
+      "question": "CSIR-NPL এবং ISRO দ্বারা সঠিক সময় প্রচারের জন্য কোন প্রযুক্তি ব্যবহার করা হয়েছিল?",
+      "options": [
+       "কোয়ান্টাম কি ডিস্ট্রিবিউশন",
+       "হোয়াইট র‍্যাবিট প্রযুক্তি",
+       "অ্যাটমিক গ্রিড প্রোটোকল",
+       "প্রিসিশন ইউটিসি নেটওয়ার্ক"
+      ],
+      "explanation": "CSIR-NPL এবং ISRO নিরাপদ সময় প্রেরণের জন্য একটি হোয়াইট র‍্যাবিট প্রযুক্তি-ভিত্তিক সময় প্রচার নেটওয়ার্ক স্থাপন করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "कानूनी माप विज्ञान सुधारों से उपभोक्ता संरक्षण और व्यापार अनुपालन मजबूत",
+    "one_liner": "उपभोक्ता मामले विभाग ने लीगल मेट्रोलॉजी (भारतीय मानक समय) नियम, 2026 को अधिसूचित किया और निर्दिष्ट प्रावधानों को अपराध मुक्त करने के लिए जन विश्वास सुधार पेश किए।",
+    "summary": "उपभोक्ता संरक्षण और व्यापार करने में सुगमता को मजबूत करने के लिए उपभोक्ता मामले विभाग ने 2026 के दौरान महत्वपूर्ण कानूनी माप विज्ञान (Legal Metrology) सुधार किए। प्रमुख पहलों में CSIR-NPL और ISRO के साथ विकसित व्हाइट रैबिट (White Rabbit) तकनीक का उपयोग करके एक ट्रेसेबल राष्ट्रीय समय संदर्भ स्थापित करने के लिए लीगल मेट्रोलॉजी (भारतीय मानक समय) नियम, 2026 को अधिसूचित करना शामिल है। इसके अतिरिक्त, जन विश्वास सुधारों ने 13 प्रावधानों में अपराधों को अपराध मुक्त कर दिया और MSME का समर्थन करने के लिए पहली बार की गई चूकों के लिए सुधार नोटिस पेश किए।",
+    "points": [
+     "लीगल मेट्रोलॉजी (भारतीय मानक समय) नियम, 2026 को 27 अगस्त 2026 को अधिसूचित किया गया था।",
+     "CSIR-NPL और ISRO द्वारा व्हाइट रैबिट तकनीक-आधारित समय प्रसार नेटवर्क स्थापित किया गया था।",
+     "जन विश्वास सुधारों ने लीगल मेट्रोलॉजी अधिनियम के 13 प्रावधानों में अपराधों को अपराध मुक्त कर दिया।",
+     "GATC नेटवर्क के नवीनीकरण शुल्क को घटाकर ₹10,000 कर दिया गया।"
+    ],
+    "static_gk": "CSIR-राष्ट्रीय भौतिक प्रयोगशाला (CSIR-National Physical Laboratory) नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "2026 के सुधारों के हिस्से के रूप में कौन से नियम कानूनी और व्यावसायिक उद्देश्यों के लिए एक सामान्य, सुराग योग्य समय संदर्भ स्थापित करते हैं?",
+      "options": [
+       "लीगल मेट्रोलॉजी (भारतीय मानक समय) नियम, 2026 (Legal Metrology (Indian Standard Time) Rules, 2026)",
+       "लीगल मेट्रोलॉजी (पैकेज्ड कमोडिटीज) नियम, 2026 (Legal Metrology (Packaged Commodities) Rules, 2026)",
+       "राष्ट्रीय समय प्रसार नियम, 2025 (National Time Dissemination Rules, 2025)",
+       "मानक समय और भार नियम, 2026 (Standard Time and Weights Rules, 2026)"
+      ],
+      "explanation": "उपभोक्ता मामले विभाग ने 27 अगस्त 2026 को लीगल मेट्रोलॉजी (भारतीय मानक समय) नियम, 2026 को अधिसूचित किया।"
+     },
+     {
+      "question": "CSIR-NPL और ISRO द्वारा सटीक समय प्रसार के लिए किस तकनीक का उपयोग किया गया था?",
+      "options": [
+       "क्वांटम की वितरण (Quantum Key Distribution)",
+       "व्हाइट रैबिट तकनीक (White Rabbit technology)",
+       "परमाणु ग्रिड प्रोटोकॉल (Atomic Grid Protocol)",
+       "परिशुद्धता UTC नेटवर्क (Precision UTC Network)"
+      ],
+      "explanation": "सुरक्षित समय संचरण के लिए CSIR-NPL और ISRO ने व्हाइट रैबिट तकनीक-आधारित समय प्रसार नेटवर्क स्थापित किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "कायदेशीर मापशास्त्र सुधारणा ग्राहकांचे संरक्षण आणि व्यवसाय सुलभता मजबूत करतात",
+    "one_liner": "ग्राहक व्यवहार विभागाने लीगल मेट्रोलॉजी (इंडियन स्टँडर्ड टाइम) नियम, 2026 अधिसूचित केले आणि विशिष्ट तरतुदी गुन्हेमुक्त करण्यासाठी जन विश्वास सुधारणा आणल्या.",
+    "summary": "ग्राहक संरक्षण आणि व्यवसाय सुलभता मजबूत करण्यासाठी ग्राहक व्यवहार विभागाने 2026 दरम्यान महत्त्वपूर्ण कायदेशीर मापशास्त्र (Legal Metrology) सुधारणा हाती घेतल्या. CSIR-NPL आणि ISRO च्या सहकार्याने विकसित केलेल्या व्हाईट रॅबिट (White Rabbit) तंत्रज्ञानाचा वापर करून ट्रेसेबल राष्ट्रीय वेळ संदर्भ स्थापित करण्यासाठी लीगल मेट्रोलॉजी (इंडियन स्टँडर्ड टाइम) नियम, 2026 अधिसूचित करणे हा यातील प्रमुख उपक्रम आहे. याशिवाय, जन विश्वास सुधारणांमुळे 13 तरतुदींमधील गुन्हे गुन्हेमुक्त केले गेले आणि सूक्ष्म, लघु आणि मध्यम उद्योगांना (MSME) मदत करण्यासाठी पहिल्यांदाच चूक झाल्यास सुधारणा नोटीस देण्याची तरतूद करण्यात आली.",
+    "points": [
+     "लीगल मेट्रोलॉजी (इंडियन स्टँडर्ड टाइम) नियम, 2026 हे 27 ऑगस्ट 2026 रोजी अधिसूचित केले गेले.",
+     "CSIR-NPL आणि ISRO द्वारे व्हाईट रॅबिट तंत्रज्ञानावर आधारित वेळ प्रसार नेटवर्क स्थापित केले गेले.",
+     "जन विश्वास सुधारणांमुळे लीगल मेट्रोलॉजी कायद्याच्या 13 तरतुदींमधील गुन्हे गुन्हेमुक्त केले गेले.",
+     "GATC नेटवर्कचे नूतनीकरण शुल्क ₹10,000 पर्यंत कमी करण्यात आले."
+    ],
+    "static_gk": "CSIR-नॅशनल फिजिकल लॅबोरेटरी नवी दिल्ली येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "2026 च्या सुधारणांचा एक भाग म्हणून कायदेशीर आणि व्यावसायिक उद्देशांसाठी सामान्य, ट्रेसेबल वेळ संदर्भ कोणते नियम स्थापित करतात?",
+      "options": [
+       "लीगल मेट्रोलॉजी (इंडियन स्टँडर्ड टाइम) नियम, 2026",
+       "लीगल मेट्रोलॉजी (पॅकेज्ड कमोडिटीज) नियम, 2026",
+       "नॅशनल टाईम डिसिमिनेशन रूल्स, 2025",
+       "स्टँडर्ड टाईम अँड वेट्स रूल्स, 2026"
+      ],
+      "explanation": "ग्राहक व्यवहार विभागाने 27 ऑगस्ट 2026 रोजी लीगल मेट्रोलॉजी (इंडियन स्टँडर्ड टाइम) नियम, 2026 अधिसूचित केले."
+     },
+     {
+      "question": "CSIR-NPL आणि ISRO द्वारे अचूक वेळ प्रसारासाठी कोणत्या तंत्रज्ञानाचा वापर करण्यात आला?",
+      "options": [
+       "क्वांटम की डिस्ट्रीब्यूशन",
+       "व्हाईट रॅबिट तंत्रज्ञान",
+       "अॅटॉमिक ग्रीड प्रोटोकॉल",
+       "प्रिसिजन युटीसी नेटवर्क"
+      ],
+      "explanation": "सुरक्षित वेळ प्रसारणासाठी CSIR-NPL आणि ISRO ने व्हाईट रॅबिट तंत्रज्ञानावर आधारित वेळ प्रसार नेटवर्क स्थापित केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Consumer Affairs, Food and Public Distribution",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "CSIR-National Physical Laboratory",
+    "short": "CSIR-NPL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Space Research Organisation",
+    "short": "ISRO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Stock Exchange",
+    "short": "NSE",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Consumer Affairs, Food and Public Distribution: New Delhi",
+    "hi": "कृषि, उपभोक्त मामले, खाद्य एवं सार्वजनिक वितरण राज्यमंत्री, भारत सरकार का मुख्यालय: नई दिल्ली",
+    "mr": "ग्राहक व्यवहार, अन्न आणि सार्वजनिक वितरण मंत्रालय चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Ministry of Consumer Affairs, Food and Public Distribution was established in 1946",
+    "hi": "कृषि, उपभोक्त मामले, खाद्य एवं सार्वजनिक वितरण राज्यमंत्री, भारत सरकार की स्थापना: 1946",
+    "mr": "ग्राहक व्यवहार, अन्न आणि सार्वजनिक वितरण मंत्रालय ची स्थापना: 1946"
+   },
+   {
+    "en": "Headquarters of Indian Space Research Organisation: Bengaluru",
+    "bn": "ভারতীয় মহাকাশ গবেষণা সংস্থা-এর সদর দপ্তর: বেঙ্গালুরু",
+    "hi": "भारतीय अंतरिक्ष अनुसंधान संगठन का मुख्यालय: बेंगलुरु",
+    "mr": "भारतीय अंतराळ संशोधन संस्था चे मुख्यालय: बंगळूर"
+   },
+   {
+    "en": "Indian Space Research Organisation was established in 1969",
+    "bn": "ভারতীয় মহাকাশ গবেষণা সংস্থা প্রতিষ্ঠিত হয় 1969 সালে",
+    "hi": "भारतीय अंतरिक्ष अनुसंधान संगठन की स्थापना: 1969",
+    "mr": "भारतीय अंतराळ संशोधन संस्था ची स्थापना: 1969"
+   }
+  ]
+ },
+ {
+  "id": "63e34c22015f",
+  "date": "2026-12-27",
+  "time": "2026-12-27T13:41+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355646",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Consultation Paper Proposes Strict Online Safety Safeguards for Children",
+    "one_liner": "Union Minister Ashwini Vaishnaw highlighted child safety online, proposing age-appropriate access, parental controls, and a ban on tracking children for ads.",
+    "summary": "Union Minister for Electronics & Information Technology Shri Ashwini Vaishnaw emphasized that child safety online is the highest priority. A released consultation paper proposes age-appropriate access using age estimation, robust parental controls, prohibition of tracking children for targeted advertisements, and independent expert audits of recommendation algorithms. Comments on the proposals are invited until 31 January 2027.",
+    "points": [
+     "Consultation paper proposes age-appropriate access and adequate parental controls for minors online.",
+     "Proposes ending tracking of children for targeted advertising and opting out of algorithms.",
+     "Independent non-government experts are proposed to audit platform algorithms transparently.",
+     "Last date for public comments on the consultation paper is 31 January 2027."
+    ],
+    "static_gk": "The national helpline number for children in distress is 1098.",
+    "mcqs": [
+     {
+      "question": "What is the deadline for submitting comments on the Consultation Paper on Online Safety of Children?",
+      "options": [
+       "31 January 2027",
+       "24 December 2026",
+       "15 February 2027",
+       "31 March 2027"
+      ],
+      "explanation": "Citizens and stakeholders are invited to send comments by 31 January 2027 through the MyGov portal or email."
+     },
+     {
+      "question": "What is the dedicated national helpline number for children in distress?",
+      "options": [
+       "1930",
+       "1098",
+       "112",
+       "181"
+      ],
+      "explanation": "The Child Helpline number for children in distress is 1098."
+     }
+    ]
+   },
+   "bn": {
+    "title": "পরামর্শপত্র শিশুদের জন্য কঠোর অনলাইন নিরাপত্তা সুরক্ষা প্রস্তাব করে (Consultation Paper Proposes Strict Online Safety Safeguards for Children)",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী অশ্বিনী বৈষ্ণব অনলাইনে শিশুদের সুরক্ষার ওপর জোর দিয়েছেন, বয়সোপযোগী প্রবেশাধিকার, অভিভাবকীয় নিয়ন্ত্রণ এবং বিজ্ঞাপনের জন্য শিশুদের ট্র্যাক করার ওপর নিষেধাজ্ঞা প্রস্তাব করেছেন।",
+    "summary": "ইলেকট্রনিক্স ও তথ্যপ্রযুক্তি মন্ত্রী শ্রী অশ্বিনী বৈষ্ণব জোর দিয়ে বলেছেন যে অনলাইনে শিশুদের সুরক্ষাই সর্বোচ্চ অগ্রাধিকার। প্রকাশিত একটি পরামর্শপত্রে বয়স অনুমান ব্যবহার করে বয়সোপযোগী প্রবেশাধিকার, শক্তিশালী অভিভাবকীয় নিয়ন্ত্রণ, লক্ষ্যযুক্ত বিজ্ঞাপনের জন্য শিশুদের ট্র্যাক করার নিষেধাজ্ঞা এবং সুপারিশ অ্যালগরিদমের স্বাধীন বিশেষজ্ঞ অডিটের প্রস্তাব করা হয়েছে। প্রস্তাবগুলির উপর মতামত ২০২৭ সালের ৩১ জানুয়ারি পর্যন্ত আমন্ত্রিত করা হয়েছে।",
+    "points": [
+     "পরামর্শপত্রে অনলাইনে অপ্রাপ্তবয়স্কদের জন্য বয়সোপযোগী প্রবেশাধিকার এবং পর্যাপ্ত অভিভাবকীয় নিয়ন্ত্রণের প্রস্তাব করা হয়েছে।",
+     "লক্ষ্যযুক্ত বিজ্ঞাপনের জন্য শিশুদের ট্র্যাক করা শেষ করা এবং অ্যালগরিদম থেকে অপ্ট আউট করার প্রস্তাব করা হয়েছে।",
+     "স্বচ্ছভাবে প্ল্যাটফর্ম অ্যালগরিদম অডিট করার জন্য স্বাধীন অ-সরকার বিশেষজ্ঞদের প্রস্তাব করা হয়েছে।",
+     "পরামর্শপত্রের ওপর জনমতের শেষ তারিখ ২০২৭ সালের ৩১ জানুয়ারি।"
+    ],
+    "static_gk": "বিপদে থাকা শিশুদের জন্য জাতীয় হেল্পলাইন নম্বরটি হল ১০৯৮।",
+    "mcqs": [
+     {
+      "question": "শিশুদের অনলাইন নিরাপত্তা সংক্রান্ত পরামর্শপত্রে (Consultation Paper on Online Safety of Children) মন্তব্য জমা দেওয়ার শেষ তারিখ কী?",
+      "options": [
+       "২০২৭ সালের ৩১ জানুয়ারি",
+       "২০২৬ সালের ২৪ ডিসেম্বর",
+       "২০২৭ সালের ১৫ ফেব্রুয়ারি",
+       "২০২৭ সালের ৩১ মার্চ"
+      ],
+      "explanation": "নাগরিক এবং স্টেকহোল্ডারদের মাইগভ পোর্টাল (MyGov portal) বা ইমেলের মাধ্যমে ২০২৭ সালের ৩১ জানুয়ারির মধ্যে মন্তব্য পাঠাতে আমন্ত্রণ জানানো হয়েছে।"
+     },
+     {
+      "question": "বিপদে থাকা শিশুদের জন্য উৎসর্গীকৃত জাতীয় হেল্পলাইন নম্বরটি কী?",
+      "options": [
+       "১৯৩০",
+       "১০৯৮",
+       "১১২",
+       "১৮১"
+      ],
+      "explanation": "বিপদে থাকা শিশুদের জন্য চাইল্ড হেল্পলাইন নম্বরটি হল ১০৯৮।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "परामर्श पत्र में बच्चों के लिए सख्त ऑनलाइन सुरक्षा सुरक्षा उपायों का प्रस्ताव है",
+    "one_liner": "केंद्रीय मंत्री अश्विनी वैष्णव ने ऑनलाइन बाल सुरक्षा पर प्रकाश डाला, जिसमें आयु-उपयुक्त पहुंच, माता-पिता का नियंत्रण और विज्ञापनों के लिए बच्चों की ट्रैकिंग पर प्रतिबंध लगाने का प्रस्ताव है।",
+    "summary": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी केंद्रीय मंत्री श्री अश्विनी वैष्णव ने इस बात पर जोर दिया कि ऑनलाइन बाल सुरक्षा सर्वोच्च प्राथमिकता है। जारी परामर्श पत्र में आयु अनुमान का उपयोग करके आयु-उपयुक्त पहुंच, मजबूत माता-पिता का नियंत्रण, लक्षित विज्ञापनों के लिए बच्चों की ट्रैकिंग पर प्रतिबंध और सिफारिश एल्गोरिदम के स्वतंत्र विशेषज्ञ ऑडिट का प्रस्ताव है। प्रस्तावों पर 31 जनवरी 2027 तक टिप्पणियां आमंत्रित हैं।",
+    "points": [
+     "परामर्श पत्र ऑनलाइन नाबालिगों के लिए आयु-उपयुक्त पहुंच और पर्याप्त माता-पिता के नियंत्रण का प्रस्ताव करता है।",
+     "लक्षित विज्ञापन के लिए बच्चों की ट्रैकिंग समाप्त करने और एल्गोरिदम से बाहर निकलने का प्रस्ताव करता है।",
+     "स्वतंत्र गैर-सरकारी विशेषज्ञों को पारदर्शी तरीके से प्लेटफॉर्म एल्गोरिदम का ऑडिट करने का प्रस्ताव है।",
+     "परामर्श पत्र पर सार्वजनिक टिप्पणियों की अंतिम तिथि 31 जनवरी 2027 है।"
+    ],
+    "static_gk": "संकट में फंसे बच्चों के लिए राष्ट्रीय हेल्पलाइन नंबर 1098 है।",
+    "mcqs": [
+     {
+      "question": "बच्चों की ऑनलाइन सुरक्षा पर परामर्श पत्र पर टिप्पणियां प्रस्तुत करने की अंतिम तिथि क्या है?",
+      "options": [
+       "31 जनवरी 2027",
+       "24 दिसंबर 2026",
+       "15 फरवरी 2027",
+       "31 मार्च 2027"
+      ],
+      "explanation": "नागरिकों और हितधारकों को MyGov पोर्टल या ईमेल के माध्यम से 31 जनवरी 2027 तक टिप्पणियां भेजने के लिए आमंत्रित किया जाता है।"
+     },
+     {
+      "question": "संकट में फंसे बच्चों के लिए समर्पित राष्ट्रीय हेल्पलाइन नंबर क्या है?",
+      "options": [
+       "1930",
+       "1098",
+       "112",
+       "181"
+      ],
+      "explanation": "संकट में फंसे बच्चों के लिए चाइल्ड हेल्पलाइन नंबर 1098 है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "सल्लामसलत पत्रामध्ये मुलांसाठी कठोर ऑनलाइन सुरक्षितता उपायांचा प्रस्ताव",
+    "one_liner": "केंद्रीय मंत्री अश्विनी वैष्णव यांनी ऑनलाइन बाल सुरक्षेवर भर दिला, वयानुसार योग्य प्रवेश, पालकांच्या नियंत्रणात्मक बाबी आणि जाहिरातींसाठी मुलांचा मागोवा घेण्यास बंदी घालण्याचा प्रस्ताव मांडला.",
+    "summary": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्री श्री अश्विनी वैष्णव यांनी यावर भर दिला की ऑनलाइन बाल सुरक्षा ही सर्वोच्च प्राथमिकता आहे. जारी केलेल्या सल्लामसलत पत्रात वयाचा अंदाज घेऊन वयानुसार योग्य प्रवेश, मजबूत पालकांची नियंत्रणे, लक्ष्यित जाहिरातींसाठी मुलांचा मागोवा घेण्यास बंदी आणि शिफारस अल्गोरिदमचे स्वतंत्र तज्ञांद्वारे ऑडिट यांचा प्रस्ताव आहे. या प्रस्तावांवर 31 जानेवारी 2027 पर्यंत टिप्पण्या मागवण्यात आल्या आहेत.",
+    "points": [
+     "सल्लामसलत पत्रामध्ये अल्पवयीन मुलांसाठी ऑनलाइन वयानुसार योग्य प्रवेश आणि पुरेशा पालकांच्या नियंत्रणांचा प्रस्ताव आहे.",
+     "लक्ष्यित जाहिरातींसाठी मुलांचा मागोवा घेणे संपवणे आणि अल्गोरिदममधून बाहेर पडण्याचा प्रस्ताव आहे.",
+     "प्लॅटफॉर्म अल्गोरिदमचे पारदर्शकपणे ऑडिट करण्यासाठी स्वतंत्र गैर-सरकारी तज्ञांचा प्रस्ताव आहे.",
+     "सल्लामसलत पत्रावर सार्वजनिक टिप्पण्यांची अंतिम तारीख 31 जानेवारी 2027 आहे."
+    ],
+    "static_gk": "संकटात सापडलेल्या मुलांसाठी राष्ट्रीय हेल्पलाइन क्रमांक 1098 आहे.",
+    "mcqs": [
+     {
+      "question": "मुलांच्या ऑनलाइन सुरक्षेवरील सल्लामसलत पत्रावर टिप्पण्या सादर करण्याची अंतिम तारीख काय आहे?",
+      "options": [
+       "31 जानेवारी 2027",
+       "24 डिसेंबर 2026",
+       "15 फेब्रुवारी 2027",
+       "31 मार्च 2027"
+      ],
+      "explanation": "नागरिक आणि भागधारकांना MyGov पोर्टल किंवा ईमेलद्वारे 31 जानेवारी 2027 पर्यंत टिप्पण्या पाठवण्याचे आमंत्रण आहे."
+     },
+     {
+      "question": "संकटात सापडलेल्या मुलांसाठी समर्पित राष्ट्रीय हेल्पलाइन क्रमांक कोणता आहे?",
+      "options": [
+       "1930",
+       "1098",
+       "112",
+       "181"
+      ],
+      "explanation": "संकटात सापडलेल्या मुलांसाठी चाईल्ड हेल्पलाइन क्रमांक 1098 आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "United Nations Children's Fund",
+    "short": "UNICEF",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   },
+   {
+    "en": "Headquarters of UNICEF: New York City",
+    "bn": "ইউনিসেফ-এর সদর দপ্তর: নিউ ইয়র্ক সিটি",
+    "hi": "यूनिसेफ का मुख्यालय: न्यूयॉर्क नगर",
+    "mr": "युनिसेफ चे मुख्यालय: न्यू यॉर्क शहर"
+   },
+   {
+    "en": "UNICEF was established in 1946",
+    "bn": "ইউনিসেফ প্রতিষ্ঠিত হয় 1946 সালে",
+    "hi": "यूनिसेफ की स्थापना: 1946",
+    "mr": "युनिसेफ ची स्थापना: 1946"
+   }
+  ]
+ },
+ {
+  "id": "dfbe47f3d25d",
+  "date": "2026-12-27",
+  "time": "2026-12-27T13:41+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355643",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Consultation Paper Proposes Three-Level Grievance Redressal for Citizens Online",
+    "one_liner": "The Ministry of Electronics and Information Technology released a consultation paper proposing a three-level grievance redressal mechanism for online safety.",
+    "summary": "Union Minister for Electronics & Information Technology Shri Ashwini Vaishnaw highlighted the release of the Consultation Paper on Online Safety of Citizens. The paper outlines a three-tier grievance redressal mechanism comprising platform, State, and independent national body levels to resolve citizen complaints effectively. The framework prioritizes citizen safety over commercial interests and invites public inputs until 31 January 2027.",
+    "points": [
+     "Consultation paper released on 24 December 2026 by the Ministry of Electronics & IT.",
+     "Proposes three-level escalation: platform level, State level, and independent national body.",
+     "Aims to resolve 99% of complaints at the platform level.",
+     "Comments are invited from the public and stakeholders until 31 January 2027."
+    ],
+    "static_gk": "The national cyber financial fraud reporting helpline number is 1930.",
+    "mcqs": [
+     {
+      "question": "How many levels of grievance redressal are proposed in the Consultation Paper on Online Safety of Citizens?",
+      "options": [
+       "Two levels",
+       "Three levels",
+       "Four levels",
+       "Five levels"
+      ],
+      "explanation": "The consultation paper proposes a three-level grievance redressal mechanism: platform level, State level, and an independent national body."
+     },
+     {
+      "question": "What is the helpline number for reporting online financial fraud mentioned in the release?",
+      "options": [
+       "1930",
+       "1098",
+       "181",
+       "112"
+      ],
+      "explanation": "The helpline number for online financial fraud is 1930."
+     }
+    ]
+   },
+   "bn": {
+    "title": "পরামর্শপত্র নাগরিকদের অনলাইনে তিন-স্তরের অভিযোগ প্রতিকারের প্রস্তাব করে (Consultation Paper Proposes Three-Level Grievance Redressal for Citizens Online)",
+    "one_liner": "ইলেকট্রনিক্স এবং তথ্যপ্রযুক্তি মন্ত্রক অনলাইন সুরক্ষার জন্য তিন-স্তরের অভিযোগ প্রতিকার ব্যবস্থা প্রস্তাব করে একটি পরামর্শপত্র প্রকাশ করেছে।",
+    "summary": "ইলেকট্রনিক্স ও তথ্যপ্রযুক্তি মন্ত্রী শ্রী অশ্বিনী বৈষ্ণব নাগরিকদের অনলাইন নিরাপত্তা সংক্রান্ত পরামর্শপত্র প্রকাশের ওপর আলোকপাত করেছেন। কাগজটিতে কার্যকরভাবে নাগরিকদের অভিযোগ সমাধান করার জন্য প্ল্যাটফর্ম, রাজ্য এবং স্বাধীন জাতীয় সংস্থা স্তরের সমন্বয়ে গঠিত একটি ত্রি-স্তরীয় অভিযোগ প্রতিকার ব্যবস্থার রূপরেখা দেওয়া হয়েছে। কাঠামোটি বাণিজ্যিক স্বার্থের চেয়ে নাগরিক সুরক্ষাকে অগ্রাধিকার দেয় এবং ২০২৭ সালের ৩১ জানুয়ারি পর্যন্ত জনসাধারণের ইনপুট আমন্ত্রণ জানায়।",
+    "points": [
+     "ইলেকট্রনিক্স এবং আইটি মন্ত্রক দ্বারা ২০২৬ সালের ২৪ ডিসেম্বর পরামর্শপত্র প্রকাশিত হয়েছে।",
+     "তিন-স্তরের বৃদ্ধির প্রস্তাব করে: প্ল্যাটফর্ম স্তর, রাজ্য স্তর এবং স্বাধীন জাতীয় সংস্থা।",
+     "প্ল্যাটফর্ম স্তরে ৯৯% অভিযোগ সমাধান করার লক্ষ্য।",
+     "২০২৭ সালের ৩১ জানুয়ারি পর্যন্ত জনসাধারণ এবং স্টেকহোল্ডারদের কাছ থেকে মন্তব্য আমন্ত্রণ জানানো হয়।"
+    ],
+    "static_gk": "জাতীয় সাইবার আর্থিক জালিয়াতি রিপোর্টিং হেল্পলাইন নম্বরটি হল ১৯৩০।",
+    "mcqs": [
+     {
+      "question": "নাগরিকদের অনলাইন নিরাপত্তা সংক্রান্ত পরামর্শপত্রে (Consultation Paper on Online Safety of Citizens) কয়টি স্তরের অভিযোগ প্রতিকার প্রস্তাব করা হয়েছে?",
+      "options": [
+       "দুটি স্তর",
+       "তিনটি স্তর",
+       "চারটি স্তর",
+       "পাঁচটি স্তর"
+      ],
+      "explanation": "পরামর্শপত্রে একটি তিন-স্তরের অভিযোগ প্রতিকার ব্যবস্থার প্রস্তাব করা হয়েছে: প্ল্যাটফর্ম স্তর, রাজ্য স্তর এবং একটি স্বাধীন জাতীয় সংস্থা।"
+     },
+     {
+      "question": "বিজ্ঞপ্তিতে উল্লিখিত অনলাইন আর্থিক জালিয়াতি রিপোর্ট করার জন্য হেল্পলাইন নম্বরটি কী?",
+      "options": [
+       "১৯৩০",
+       "১০৯৮",
+       "১৮১",
+       "১১২"
+      ],
+      "explanation": "অনলাইন আর্থিক জালিয়াতির জন্য হেল্পলাইন নম্বরটি হল ১৯৩০।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "परामर्श पत्र नागरिकों के लिए ऑनलाइन त्रि-स्तरीय शिकायत निवारण का प्रस्ताव करता है",
+    "one_liner": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय ने ऑनलाइन सुरक्षा के लिए त्रि-स्तरीय शिकायत निवारण तंत्र का प्रस्ताव करते हुए एक परामर्श पत्र जारी किया।",
+    "summary": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी केंद्रीय मंत्री श्री अश्विनी वैष्णव ने नागरिकों की ऑनलाइन सुरक्षा पर परामर्श पत्र जारी करने पर प्रकाश डाला। यह पत्र नागरिक शिकायतों को प्रभावी ढंग से हल करने के लिए मंच, राज्य और स्वतंत्र राष्ट्रीय निकाय स्तरों को शामिल करते हुए एक त्रि-स्तरीय शिकायत निवारण तंत्र की रूपरेखा तैयार करता है। यह ढांचा वाणिज्यिक हितों की तुलना में नागरिक सुरक्षा को प्राथमिकता देता है और 31 जनवरी 2027 तक सार्वजनिक इनपुट आमंत्रित करता है।",
+    "points": [
+     "इलेक्ट्रॉनिक्स और आईटी मंत्रालय द्वारा 24 दिसंबर 2026 को परामर्श पत्र जारी किया गया।",
+     "त्रि-स्तरीय वृद्धि का प्रस्ताव करता है: मंच स्तर, राज्य स्तर और स्वतंत्र राष्ट्रीय निकाय।",
+     "मंच स्तर पर 99% शिकायतों को हल करने का लक्ष्य है।",
+     "सार्वजनिक और हितधारकों से 31 जनवरी 2027 तक टिप्पणियां आमंत्रित हैं।"
+    ],
+    "static_gk": "राष्ट्रीय साइबर वित्तीय धोखाधड़ी रिपोर्टिंग हेल्पलाइन नंबर 1930 है।",
+    "mcqs": [
+     {
+      "question": "नागरिकों की ऑनलाइन सुरक्षा पर परामर्श पत्र में शिकायत निवारण के कितने स्तरों का प्रस्ताव है?",
+      "options": [
+       "दो स्तर",
+       "तीन स्तर",
+       "चार स्तर",
+       "पाँच स्तर"
+      ],
+      "explanation": "परामर्श पत्र एक त्रि-स्तरीय शिकायत निवारण तंत्र का प्रस्ताव करता है: मंच स्तर, राज्य स्तर और एक स्वतंत्र राष्ट्रीय निकाय।"
+     },
+     {
+      "question": "विमोचन में उल्लिखित ऑनलाइन वित्तीय धोखाधड़ी की रिपोर्टिंग के लिए हेल्पलाइन नंबर क्या है?",
+      "options": [
+       "1930",
+       "1098",
+       "181",
+       "112"
+      ],
+      "explanation": "ऑनलाइन वित्तीय धोखाधड़ी के लिए हेल्पलाइन नंबर 1930 है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "सल्लामसलत पत्र नागरिकांसाठी ऑनलाइन त्रिस्तरीय तक्रार निवारणाचा प्रस्ताव मांडते",
+    "one_liner": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालयाने ऑनलाइन सुरक्षेसाठी त्रिस्तरीय तक्रार निवारण यंत्रणेचा प्रस्ताव देणारे सल्लामसलत पत्र जारी केले.",
+    "summary": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्री श्री अश्विनी वैष्णव यांनी नागरिकांच्या ऑनलाइन सुरक्षेवरील सल्लामसलत पत्र जारी करण्याबाबत माहिती दिली. नागरिकांच्या तक्रारी प्रभावीपणे सोडवण्यासाठी प्लॅटफॉर्म, राज्य आणि स्वतंत्र राष्ट्रीय संस्था अशा तीन स्तरांच्या तक्रार निवारण यंत्रणेची रूपरेषा या पत्रात दिली आहे. या आराखड्यात व्यावसायिक हितांपेक्षा नागरिकांच्या सुरक्षेला प्राधान्य देण्यात आले आहे आणि 31 जानेवारी 2027 पर्यंत लोकांच्या मते मागवण्यात आली आहेत.",
+    "points": [
+     "इलेक्ट्रॉनिक्स आणि आयटी मंत्रालयाद्वारे 24 डिसेंबर 2026 रोजी सल्लामसलत पत्र जारी केले गेले.",
+     "त्रिस्तरीय पताराचा प्रस्ताव: प्लॅटफॉर्म स्तर, राज्य स्तर आणि स्वतंत्र राष्ट्रीय संस्था.",
+     "प्लॅटफॉर्म स्तरावर 99% तक्रारी सोडवण्याचे ध्येय आहे.",
+     "जनता आणि भागधारकांकडून 31 जानेवारी 2027 पर्यंत टिप्पण्या मागवण्यात आल्या आहेत."
+    ],
+    "static_gk": "राष्ट्रीय सायबर आर्थिक फसवणूक तक्रार हेल्पलाइन क्रमांक 1930 आहे.",
+    "mcqs": [
+     {
+      "question": "नागरिकांच्या ऑनलाइन सुरक्षेवरील सल्लामसलत पत्रामध्ये तक्रार निवारणाच्या किती स्तरांचा प्रस्ताव आहे?",
+      "options": [
+       "दोन स्तर",
+       "तीन स्तर",
+       "चार स्तर",
+       "पाच स्तर"
+      ],
+      "explanation": "सल्लामसलत पत्रामध्ये त्रिस्तरीय तक्रार निवारण यंत्रणेचा प्रस्ताव आहे: प्लॅटफॉर्म स्तर, राज्य स्तर आणि एक स्वतंत्र राष्ट्रीय संस्था."
+     },
+     {
+      "question": "प्रसारणात नमूद केलेल्या ऑनलाइन आर्थिक फसवणुकीची तक्रार करण्यासाठी हेल्पलाइन क्रमांक कोणता आहे?",
+      "options": [
+       "1930",
+       "1098",
+       "181",
+       "112"
+      ],
+      "explanation": "ऑनलाइन आर्थिक फसवणुकीसाठी हेल्पलाइन क्रमांक 1930 आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   }
+  ]
+ },
+ {
   "id": "c53c4c19dab1",
   "date": "2026-12-26",
   "time": "2026-12-26T22:55+05:30",

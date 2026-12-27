@@ -2,6 +2,549 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "id": "749c6f6934ae",
+     "date": "2026-12-27",
+     "time": "2026-12-27T13:41+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355607",
+     "text": {
+      "title": "India's Total Exports Reach US$ 862.8 Billion in FY 2025-26",
+      "one_liner": "India recorded its highest-ever annual exports of US$ 862.8 billion in FY 2025-26, marking five consecutive years of record growth.",
+      "summary": "India's export sector achieved a record performance in FY 2025-26, with total exports touching an all-time high of US$ 862.8 billion, comprising US$ 441.5 billion in merchandise and US$ 421.3 billion in services. This marked the fifth consecutive financial year of record exports. The positive momentum continued into FY 2026-27, with total exports reaching US$ 645.07 billion during April-November, registering a 15.26% growth over the corresponding period. Major drivers included robust growth in electronic goods, engineering goods, and agricultural commodities.",
+      "key_points": [
+       "Total exports reached an all-time high of US$ 862.8 billion in FY 2025-26.",
+       "Merchandise exports in FY 2025-26 stood at US$ 441.5 billion, and services exports at US$ 421.3 billion.",
+       "Total exports during April-November FY 2026-27 were US$ 645.07 billion, registering 15.26% growth.",
+       "Electronic goods exports during April-November 2026-27 grew by 46.65% to US$ 45.59 billion."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was India's total export value in the financial year 2025-26?",
+       "options": [
+        "US$ 645.07 billion",
+        "US$ 862.8 billion",
+        "US$ 441.5 billion",
+        "US$ 421.3 billion"
+       ],
+       "answer": 1,
+       "explanation": "India's total exports reached an all-time high of US$ 862.8 billion in FY 2025-26."
+      },
+      {
+       "question": "How much growth was registered in total exports during April-November of FY 2026-27 compared to the previous year?",
+       "options": [
+        "10.22%",
+        "15.26%",
+        "20.47%",
+        "46.65%"
+       ],
+       "answer": 1,
+       "explanation": "Total exports during April-November FY 2026-27 registered 15.26% growth over the corresponding period."
+      }
+     ],
+     "mcq": {
+      "question": "What was India's total export value in the financial year 2025-26?",
+      "options": [
+       "US$ 645.07 billion",
+       "US$ 862.8 billion",
+       "US$ 441.5 billion",
+       "US$ 421.3 billion"
+      ],
+      "answer": 1,
+      "explanation": "India's total exports reached an all-time high of US$ 862.8 billion in FY 2025-26."
+     },
+     "gk": [],
+     "importance": 9,
+     "en": {
+      "title": "India's Total Exports Reach US$ 862.8 Billion in FY 2025-26",
+      "one_liner": "India recorded its highest-ever annual exports of US$ 862.8 billion in FY 2025-26, marking five consecutive years of record growth.",
+      "summary": "India's export sector achieved a record performance in FY 2025-26, with total exports touching an all-time high of US$ 862.8 billion, comprising US$ 441.5 billion in merchandise and US$ 421.3 billion in services. This marked the fifth consecutive financial year of record exports. The positive momentum continued into FY 2026-27, with total exports reaching US$ 645.07 billion during April-November, registering a 15.26% growth over the corresponding period. Major drivers included robust growth in electronic goods, engineering goods, and agricultural commodities.",
+      "key_points": [
+       "Total exports reached an all-time high of US$ 862.8 billion in FY 2025-26.",
+       "Merchandise exports in FY 2025-26 stood at US$ 441.5 billion, and services exports at US$ 421.3 billion.",
+       "Total exports during April-November FY 2026-27 were US$ 645.07 billion, registering 15.26% growth.",
+       "Electronic goods exports during April-November 2026-27 grew by 46.65% to US$ 45.59 billion."
+      ]
+     }
+    },
+    {
+     "id": "5be351f37f46",
+     "date": "2026-12-27",
+     "time": "2026-12-27T13:41+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355606",
+     "text": {
+      "title": "Three New Dedicated Chemical Parks Under BHAVYA Rasayan",
+      "one_liner": "Three new dedicated chemical parks will be established under the Bharat Audyogik Vikas Yojana Rasayan scheme.",
+      "summary": "The Department of Chemicals and Petrochemicals announced the establishment of three new dedicated chemical parks under the Bharat Audyogik Vikas Yojana Rasayan (BHAVYA Rasayan) based on proposals received from State Governments. Additionally, advanced chemicals, petrochemicals, and material technologies were included under the Research, Development and Innovation (RDI) Scheme to support indigenous technology development in specialty chemicals and semiconductor-grade chemicals. Procurement through Government E-Marketplace (GeM) reached Rs. 323.17 lakh between April and November 2026.",
+      "key_points": [
+       "Three new dedicated chemical parks are proposed under Bharat Audyogik Vikas Yojana Rasayan (BHAVYA Rasayan).",
+       "Advanced chemicals and petrochemicals were included under the Research, Development and Innovation (RDI) Scheme.",
+       "IPFT is an autonomous institute under the DCPC located in Gurugram.",
+       "GeM procurement value for the Department reached Rs. 323.17 lakh from April to November 2026."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Under which scheme are the three new dedicated chemical parks proposed to be established?",
+       "options": [
+        "BHAVYA Rasayan",
+        "RDI Scheme",
+        "SEHAT Mission",
+        "Sagarmala 2.0"
+       ],
+       "answer": 0,
+       "explanation": "Proposals have been received to establish three new dedicated chemical parks under Bharat Audyogik Vikas Yojana Rasayan (BHAVYA Rasayan)."
+      },
+      {
+       "question": "Where is the Institute of Pesticide Formulation Technology (IPFT) located?",
+       "options": [
+        "New Delhi",
+        "Gurugram",
+        "Bengaluru",
+        "Mumbai"
+       ],
+       "answer": 1,
+       "explanation": "IPFT is an autonomous institute under DCPC located in Gurugram."
+      }
+     ],
+     "mcq": {
+      "question": "Under which scheme are the three new dedicated chemical parks proposed to be established?",
+      "options": [
+       "BHAVYA Rasayan",
+       "RDI Scheme",
+       "SEHAT Mission",
+       "Sagarmala 2.0"
+      ],
+      "answer": 0,
+      "explanation": "Proposals have been received to establish three new dedicated chemical parks under Bharat Audyogik Vikas Yojana Rasayan (BHAVYA Rasayan)."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "Three New Dedicated Chemical Parks Under BHAVYA Rasayan",
+      "one_liner": "Three new dedicated chemical parks will be established under the Bharat Audyogik Vikas Yojana Rasayan scheme.",
+      "summary": "The Department of Chemicals and Petrochemicals announced the establishment of three new dedicated chemical parks under the Bharat Audyogik Vikas Yojana Rasayan (BHAVYA Rasayan) based on proposals received from State Governments. Additionally, advanced chemicals, petrochemicals, and material technologies were included under the Research, Development and Innovation (RDI) Scheme to support indigenous technology development in specialty chemicals and semiconductor-grade chemicals. Procurement through Government E-Marketplace (GeM) reached Rs. 323.17 lakh between April and November 2026.",
+      "key_points": [
+       "Three new dedicated chemical parks are proposed under Bharat Audyogik Vikas Yojana Rasayan (BHAVYA Rasayan).",
+       "Advanced chemicals and petrochemicals were included under the Research, Development and Innovation (RDI) Scheme.",
+       "IPFT is an autonomous institute under the DCPC located in Gurugram.",
+       "GeM procurement value for the Department reached Rs. 323.17 lakh from April to November 2026."
+      ]
+     }
+    },
+    {
+     "id": "9abc70d2f598",
+     "date": "2026-12-27",
+     "time": "2026-12-27T13:41+05:30",
+     "category": "science",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355616",
+     "text": {
+      "title": "ICAR Year-End Review 2026 Highlights Agricultural Innovations",
+      "one_liner": "ICAR developed India's first indigenous H5N1 poultry vaccine and released 386 improved crop varieties in 2026.",
+      "summary": "The Indian Council of Agricultural Research (ICAR) released its year-end review for 2026, highlighting major scientific milestones including India's first indigenous H5N1 vaccine for poultry, the world's first telomere-to-telomere reference genome for pigeonpea variety 'Asha', and 386 improved crop varieties across 44 crops. The review also highlighted the SEHAT Mission launched in May 2026 in partnership with ICMR to link agricultural research with nutrition, alongside significant agricultural economic returns.",
+      "key_points": [
+       "India's first indigenous H5N1 vaccine for poultry was developed in 2026.",
+       "ICAR developed 386 improved varieties across 44 crops during 2025-26, with 94% being climate-resilient.",
+       "The SEHAT Mission was launched jointly by ICAR and ICMR in May 2026.",
+       "Agricultural research and education returns ₹13.85 for every rupee invested."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which pigeonpea variety's genome became India's first telomere-to-telomere crop genome in 2026?",
+       "options": [
+        "Kufri Jamunia",
+        "Asha",
+        "Kufri Neelkanth",
+        "Badri"
+       ],
+       "answer": 1,
+       "explanation": "Pigeonpea variety 'Asha' became India's first telomere-to-telomere crop genome."
+      },
+      {
+       "question": "Which bodies jointly launched the SEHAT Mission in May 2026?",
+       "options": [
+        "ICAR and ICMR",
+        "ICAR and CSIR",
+        "DARE and NITI Aayog",
+        "ICMR and CSIR"
+       ],
+       "answer": 0,
+       "explanation": "The SEHAT Mission was launched jointly by ICAR and the Indian Council of Medical Research (ICMR) in May 2026."
+      }
+     ],
+     "mcq": {
+      "question": "Which pigeonpea variety's genome became India's first telomere-to-telomere crop genome in 2026?",
+      "options": [
+       "Kufri Jamunia",
+       "Asha",
+       "Kufri Neelkanth",
+       "Badri"
+      ],
+      "answer": 1,
+      "explanation": "Pigeonpea variety 'Asha' became India's first telomere-to-telomere crop genome."
+     },
+     "gk": [],
+     "importance": 9,
+     "en": {
+      "title": "ICAR Year-End Review 2026 Highlights Agricultural Innovations",
+      "one_liner": "ICAR developed India's first indigenous H5N1 poultry vaccine and released 386 improved crop varieties in 2026.",
+      "summary": "The Indian Council of Agricultural Research (ICAR) released its year-end review for 2026, highlighting major scientific milestones including India's first indigenous H5N1 vaccine for poultry, the world's first telomere-to-telomere reference genome for pigeonpea variety 'Asha', and 386 improved crop varieties across 44 crops. The review also highlighted the SEHAT Mission launched in May 2026 in partnership with ICMR to link agricultural research with nutrition, alongside significant agricultural economic returns.",
+      "key_points": [
+       "India's first indigenous H5N1 vaccine for poultry was developed in 2026.",
+       "ICAR developed 386 improved varieties across 44 crops during 2025-26, with 94% being climate-resilient.",
+       "The SEHAT Mission was launched jointly by ICAR and ICMR in May 2026.",
+       "Agricultural research and education returns ₹13.85 for every rupee invested."
+      ]
+     }
+    },
+    {
+     "id": "668e7609817d",
+     "date": "2026-12-27",
+     "time": "2026-12-27T13:41+05:30",
+     "category": "culture",
+     "region": "andaman_nicobar",
+     "state": "Andaman and Nicobar Islands",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355638",
+     "text": {
+      "title": "Vice-President Inaugurates Dweepotsav 2026 in Sri Vijaya Puram",
+      "one_liner": "Vice-President C.P. Radhakrishnan inaugurated the five-day Island Tourism Festival-Dweepotsav 2026 in Sri Vijaya Puram.",
+      "summary": "The Vice-President of India, Shri C.P. Radhakrishnan, inaugurated Dweepotsav 2026, the five-day Island Tourism Festival in Sri Vijaya Puram, Andaman and Nicobar Islands. The festival showcases the islands' cultural heritage, art forms, and local talent. During the event, the Vice-President highlighted the historical significance of the Cellular Jail, Netaji Subhas Chandra Bose hoisting the Tricolour in 1943, and the Sagarmala 2.0 initiative allocating over ₹8,800 crore for maritime and port development in Andaman & Nicobar and Lakshadweep during 2026–2036.",
+      "key_points": [
+       "Dweepotsav 2026 was inaugurated in Sri Vijaya Puram, Andaman and Nicobar Islands.",
+       "Tourist arrivals in the islands increased from approximately 2.6 lakh in 2013 to over 8 lakh in 2025.",
+       "Sagarmala 2.0 has a budgetary outlay of over ₹8,800 crore for Andaman & Nicobar and Lakshadweep for 2026–2036.",
+       "The event was attended by Lieutenant Governor Prof. (Dr.) Dinesh Sharma and other dignitaries."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where was the Island Tourism Festival-Dweepotsav 2026 inaugurated?",
+       "options": [
+        "Port Blair / Sri Vijaya Puram",
+        "Kavaratti",
+        "Kochi",
+        "Panaji"
+       ],
+       "answer": 0,
+       "explanation": "Dweepotsav 2026 was inaugurated in Sri Vijaya Puram, Andaman and Nicobar Islands."
+      },
+      {
+       "question": "What is the budgetary outlay for the 18 development projects under Sagarmala 2.0 for Andaman & Nicobar and Lakshadweep for 2026-2036?",
+       "options": [
+        "Over ₹5,400 crore",
+        "Over ₹8,800 crore",
+        "Over ₹10,000 crore",
+        "Over ₹3,200 crore"
+       ],
+       "answer": 1,
+       "explanation": "Sagarmala 2.0 drew up 18 projects with a budgetary outlay of over ₹8,800 crore for 2026-2036."
+      }
+     ],
+     "mcq": {
+      "question": "Where was the Island Tourism Festival-Dweepotsav 2026 inaugurated?",
+      "options": [
+       "Port Blair / Sri Vijaya Puram",
+       "Kavaratti",
+       "Kochi",
+       "Panaji"
+      ],
+      "answer": 0,
+      "explanation": "Dweepotsav 2026 was inaugurated in Sri Vijaya Puram, Andaman and Nicobar Islands."
+     },
+     "gk": [
+      "Capital of Andaman and Nicobar Islands: Srivijayapuram"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Vice-President Inaugurates Dweepotsav 2026 in Sri Vijaya Puram",
+      "one_liner": "Vice-President C.P. Radhakrishnan inaugurated the five-day Island Tourism Festival-Dweepotsav 2026 in Sri Vijaya Puram.",
+      "summary": "The Vice-President of India, Shri C.P. Radhakrishnan, inaugurated Dweepotsav 2026, the five-day Island Tourism Festival in Sri Vijaya Puram, Andaman and Nicobar Islands. The festival showcases the islands' cultural heritage, art forms, and local talent. During the event, the Vice-President highlighted the historical significance of the Cellular Jail, Netaji Subhas Chandra Bose hoisting the Tricolour in 1943, and the Sagarmala 2.0 initiative allocating over ₹8,800 crore for maritime and port development in Andaman & Nicobar and Lakshadweep during 2026–2036.",
+      "key_points": [
+       "Dweepotsav 2026 was inaugurated in Sri Vijaya Puram, Andaman and Nicobar Islands.",
+       "Tourist arrivals in the islands increased from approximately 2.6 lakh in 2013 to over 8 lakh in 2025.",
+       "Sagarmala 2.0 has a budgetary outlay of over ₹8,800 crore for Andaman & Nicobar and Lakshadweep for 2026–2036.",
+       "The event was attended by Lieutenant Governor Prof. (Dr.) Dinesh Sharma and other dignitaries."
+      ]
+     }
+    },
+    {
+     "id": "9bde55278161",
+     "date": "2026-12-27",
+     "time": "2026-12-27T13:41+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Bank"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355636",
+     "text": {
+      "title": "Legal Metrology Reforms Strengthen Consumer Protection and Business Compliance",
+      "one_liner": "The Department of Consumer Affairs notified Legal Metrology (Indian Standard Time) Rules, 2026 and introduced Jan Vishwas reforms to decriminalize specified provisions.",
+      "summary": "The Department of Consumer Affairs undertook significant Legal Metrology reforms during 2026 to strengthen consumer protection and ease of doing business. Key initiatives include notifying the Legal Metrology (Indian Standard Time) Rules, 2026 to establish a traceable national time reference using White Rabbit technology developed with CSIR-NPL and ISRO. Additionally, Jan Vishwas reforms decriminalized offences across 13 provisions and introduced improvement notices for first-time lapses to support MSMEs.",
+      "key_points": [
+       "The Legal Metrology (Indian Standard Time) Rules, 2026 were notified on 27 August 2026.",
+       "White Rabbit technology-based time dissemination network was established by CSIR-NPL and ISRO.",
+       "Jan Vishwas reforms decriminalized offences across 13 provisions of the Legal Metrology Act.",
+       "Renewal fee for GATC network was reduced to ₹10,000."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which rules establish a common, traceable time reference for legal and commercial purposes as part of 2026 reforms?",
+       "options": [
+        "Legal Metrology (Indian Standard Time) Rules, 2026",
+        "Legal Metrology (Packaged Commodities) Rules, 2026",
+        "National Time Dissemination Rules, 2025",
+        "Standard Time and Weights Rules, 2026"
+       ],
+       "answer": 0,
+       "explanation": "The Department of Consumer Affairs notified the Legal Metrology (Indian Standard Time) Rules, 2026 on 27 August 2026."
+      },
+      {
+       "question": "Which technology was used for precise time dissemination by CSIR-NPL and ISRO?",
+       "options": [
+        "Quantum Key Distribution",
+        "White Rabbit technology",
+        "Atomic Grid Protocol",
+        "Precision UTC Network"
+       ],
+       "answer": 1,
+       "explanation": "CSIR-NPL and ISRO established a White Rabbit technology-based time dissemination network for secure time transmission."
+      }
+     ],
+     "mcq": {
+      "question": "Which rules establish a common, traceable time reference for legal and commercial purposes as part of 2026 reforms?",
+      "options": [
+       "Legal Metrology (Indian Standard Time) Rules, 2026",
+       "Legal Metrology (Packaged Commodities) Rules, 2026",
+       "National Time Dissemination Rules, 2025",
+       "Standard Time and Weights Rules, 2026"
+      ],
+      "answer": 0,
+      "explanation": "The Department of Consumer Affairs notified the Legal Metrology (Indian Standard Time) Rules, 2026 on 27 August 2026."
+     },
+     "gk": [
+      "Headquarters of Ministry of Consumer Affairs, Food and Public Distribution: New Delhi",
+      "Ministry of Consumer Affairs, Food and Public Distribution was established in 1946",
+      "Headquarters of Indian Space Research Organisation: Bengaluru",
+      "Indian Space Research Organisation was established in 1969"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Legal Metrology Reforms Strengthen Consumer Protection and Business Compliance",
+      "one_liner": "The Department of Consumer Affairs notified Legal Metrology (Indian Standard Time) Rules, 2026 and introduced Jan Vishwas reforms to decriminalize specified provisions.",
+      "summary": "The Department of Consumer Affairs undertook significant Legal Metrology reforms during 2026 to strengthen consumer protection and ease of doing business. Key initiatives include notifying the Legal Metrology (Indian Standard Time) Rules, 2026 to establish a traceable national time reference using White Rabbit technology developed with CSIR-NPL and ISRO. Additionally, Jan Vishwas reforms decriminalized offences across 13 provisions and introduced improvement notices for first-time lapses to support MSMEs.",
+      "key_points": [
+       "The Legal Metrology (Indian Standard Time) Rules, 2026 were notified on 27 August 2026.",
+       "White Rabbit technology-based time dissemination network was established by CSIR-NPL and ISRO.",
+       "Jan Vishwas reforms decriminalized offences across 13 provisions of the Legal Metrology Act.",
+       "Renewal fee for GATC network was reduced to ₹10,000."
+      ]
+     }
+    },
+    {
+     "id": "63e34c22015f",
+     "date": "2026-12-27",
+     "time": "2026-12-27T13:41+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355646",
+     "text": {
+      "title": "Consultation Paper Proposes Strict Online Safety Safeguards for Children",
+      "one_liner": "Union Minister Ashwini Vaishnaw highlighted child safety online, proposing age-appropriate access, parental controls, and a ban on tracking children for ads.",
+      "summary": "Union Minister for Electronics & Information Technology Shri Ashwini Vaishnaw emphasized that child safety online is the highest priority. A released consultation paper proposes age-appropriate access using age estimation, robust parental controls, prohibition of tracking children for targeted advertisements, and independent expert audits of recommendation algorithms. Comments on the proposals are invited until 31 January 2027.",
+      "key_points": [
+       "Consultation paper proposes age-appropriate access and adequate parental controls for minors online.",
+       "Proposes ending tracking of children for targeted advertising and opting out of algorithms.",
+       "Independent non-government experts are proposed to audit platform algorithms transparently.",
+       "Last date for public comments on the consultation paper is 31 January 2027."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the deadline for submitting comments on the Consultation Paper on Online Safety of Children?",
+       "options": [
+        "31 January 2027",
+        "24 December 2026",
+        "15 February 2027",
+        "31 March 2027"
+       ],
+       "answer": 0,
+       "explanation": "Citizens and stakeholders are invited to send comments by 31 January 2027 through the MyGov portal or email."
+      },
+      {
+       "question": "What is the dedicated national helpline number for children in distress?",
+       "options": [
+        "1930",
+        "1098",
+        "112",
+        "181"
+       ],
+       "answer": 1,
+       "explanation": "The Child Helpline number for children in distress is 1098."
+      }
+     ],
+     "mcq": {
+      "question": "What is the deadline for submitting comments on the Consultation Paper on Online Safety of Children?",
+      "options": [
+       "31 January 2027",
+       "24 December 2026",
+       "15 February 2027",
+       "31 March 2027"
+      ],
+      "answer": 0,
+      "explanation": "Citizens and stakeholders are invited to send comments by 31 January 2027 through the MyGov portal or email."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016",
+      "Headquarters of UNICEF: New York City",
+      "UNICEF was established in 1946"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Consultation Paper Proposes Strict Online Safety Safeguards for Children",
+      "one_liner": "Union Minister Ashwini Vaishnaw highlighted child safety online, proposing age-appropriate access, parental controls, and a ban on tracking children for ads.",
+      "summary": "Union Minister for Electronics & Information Technology Shri Ashwini Vaishnaw emphasized that child safety online is the highest priority. A released consultation paper proposes age-appropriate access using age estimation, robust parental controls, prohibition of tracking children for targeted advertisements, and independent expert audits of recommendation algorithms. Comments on the proposals are invited until 31 January 2027.",
+      "key_points": [
+       "Consultation paper proposes age-appropriate access and adequate parental controls for minors online.",
+       "Proposes ending tracking of children for targeted advertising and opting out of algorithms.",
+       "Independent non-government experts are proposed to audit platform algorithms transparently.",
+       "Last date for public comments on the consultation paper is 31 January 2027."
+      ]
+     }
+    },
+    {
+     "id": "dfbe47f3d25d",
+     "date": "2026-12-27",
+     "time": "2026-12-27T13:41+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355643",
+     "text": {
+      "title": "Consultation Paper Proposes Three-Level Grievance Redressal for Citizens Online",
+      "one_liner": "The Ministry of Electronics and Information Technology released a consultation paper proposing a three-level grievance redressal mechanism for online safety.",
+      "summary": "Union Minister for Electronics & Information Technology Shri Ashwini Vaishnaw highlighted the release of the Consultation Paper on Online Safety of Citizens. The paper outlines a three-tier grievance redressal mechanism comprising platform, State, and independent national body levels to resolve citizen complaints effectively. The framework prioritizes citizen safety over commercial interests and invites public inputs until 31 January 2027.",
+      "key_points": [
+       "Consultation paper released on 24 December 2026 by the Ministry of Electronics & IT.",
+       "Proposes three-level escalation: platform level, State level, and independent national body.",
+       "Aims to resolve 99% of complaints at the platform level.",
+       "Comments are invited from the public and stakeholders until 31 January 2027."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many levels of grievance redressal are proposed in the Consultation Paper on Online Safety of Citizens?",
+       "options": [
+        "Two levels",
+        "Three levels",
+        "Four levels",
+        "Five levels"
+       ],
+       "answer": 1,
+       "explanation": "The consultation paper proposes a three-level grievance redressal mechanism: platform level, State level, and an independent national body."
+      },
+      {
+       "question": "What is the helpline number for reporting online financial fraud mentioned in the release?",
+       "options": [
+        "1930",
+        "1098",
+        "181",
+        "112"
+       ],
+       "answer": 0,
+       "explanation": "The helpline number for online financial fraud is 1930."
+      }
+     ],
+     "mcq": {
+      "question": "How many levels of grievance redressal are proposed in the Consultation Paper on Online Safety of Citizens?",
+      "options": [
+       "Two levels",
+       "Three levels",
+       "Four levels",
+       "Five levels"
+      ],
+      "answer": 1,
+      "explanation": "The consultation paper proposes a three-level grievance redressal mechanism: platform level, State level, and an independent national body."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Consultation Paper Proposes Three-Level Grievance Redressal for Citizens Online",
+      "one_liner": "The Ministry of Electronics and Information Technology released a consultation paper proposing a three-level grievance redressal mechanism for online safety.",
+      "summary": "Union Minister for Electronics & Information Technology Shri Ashwini Vaishnaw highlighted the release of the Consultation Paper on Online Safety of Citizens. The paper outlines a three-tier grievance redressal mechanism comprising platform, State, and independent national body levels to resolve citizen complaints effectively. The framework prioritizes citizen safety over commercial interests and invites public inputs until 31 January 2027.",
+      "key_points": [
+       "Consultation paper released on 24 December 2026 by the Ministry of Electronics & IT.",
+       "Proposes three-level escalation: platform level, State level, and independent national body.",
+       "Aims to resolve 99% of complaints at the platform level.",
+       "Comments are invited from the public and stakeholders until 31 January 2027."
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "items": [
     {
