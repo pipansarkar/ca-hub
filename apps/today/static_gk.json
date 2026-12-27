@@ -3447,6 +3447,20 @@
    "source_url": "https://www.wikidata.org/wiki/Q191"
   },
   {
+   "id": "a05fd9bccf",
+   "topic": "country_capital",
+   "question": "What is the capital of Norway?",
+   "options": [
+    "Brussels",
+    "Majuro",
+    "Windhoek",
+    "Oslo"
+   ],
+   "answer": 3,
+   "fact": "What is the capital of Norway? Answer: Oslo.",
+   "source_url": "https://www.wikidata.org/wiki/Q20"
+  },
+  {
    "id": "e285667211",
    "topic": "country_capital",
    "question": "What is the capital of Latvia?",
@@ -3454,7 +3468,7 @@
     "Juba",
     "Riga",
     "Buenos Aires",
-    "Ankara"
+    "Oslo"
    ],
    "answer": 1,
    "fact": "What is the capital of Latvia? Answer: Riga.",
@@ -3606,7 +3620,7 @@
    "question": "What is the capital of Croatia?",
    "options": [
     "Apia",
-    "Tallinn",
+    "Oslo",
     "Zagreb",
     "Nouakchott"
    ],
@@ -3855,7 +3869,7 @@
   {
    "id": "18b3f7cd2c",
    "topic": "country_capital",
-   "question": "What is the capital of Ireland?",
+   "question": "What is the capital of Republic of Ireland?",
    "options": [
     "Nukuʻalofa",
     "Andorra la Vella",
@@ -3863,7 +3877,7 @@
     "Dublin"
    ],
    "answer": 3,
-   "fact": "What is the capital of Ireland? Answer: Dublin.",
+   "fact": "What is the capital of Republic of Ireland? Answer: Dublin.",
    "source_url": "https://www.wikidata.org/wiki/Q27"
   },
   {
@@ -4952,7 +4966,7 @@
     "Mexico City",
     "Kuwait City",
     "Bissau",
-    "Vienna"
+    "Oslo"
    ],
    "answer": 1,
    "fact": "What is the capital of Kuwait? Answer: Kuwait City.",
@@ -5243,7 +5257,7 @@
    "topic": "country_capital",
    "question": "What is the capital of Mali?",
    "options": [
-    "Managua",
+    "Oslo",
     "Antananarivo",
     "Chișinău",
     "Bamako"
@@ -5251,6 +5265,20 @@
    "answer": 3,
    "fact": "What is the capital of Mali? Answer: Bamako.",
    "source_url": "https://www.wikidata.org/wiki/Q912"
+  },
+  {
+   "id": "e1310c33d5",
+   "topic": "country_capital",
+   "question": "What is the capital of Angola?",
+   "options": [
+    "Bangkok",
+    "South Tarawa",
+    "Luanda",
+    "Tirana"
+   ],
+   "answer": 2,
+   "fact": "What is the capital of Angola? Answer: Luanda.",
+   "source_url": "https://www.wikidata.org/wiki/Q916"
   },
   {
    "id": "8f0e01dee9",
@@ -5539,7 +5567,7 @@
    "options": [
     "Tallinn",
     "Phnom Penh",
-    "Khartoum",
+    "Oslo",
     "Asmara"
    ],
    "answer": 3,
@@ -5551,10 +5579,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Gabon?",
    "options": [
-    "forint",
-    "Australian dollar",
+    "Congolese franc",
+    "Eastern Caribbean dollar",
     "Central African CFA franc",
-    "Korean mun"
+    "Russian ruble"
    ],
    "answer": 2,
    "fact": "What is the currency of Gabon? Answer: Central African CFA franc.",
@@ -5565,10 +5593,10 @@
    "topic": "country_currency",
    "question": "What is the currency of The Gambia?",
    "options": [
-    "Djiboutian franc",
+    "Sri Lankan rupee",
     "dalasi",
-    "Brunei dollar",
-    "leone"
+    "Qatari riyal",
+    "Tanzanian shilling"
    ],
    "answer": 1,
    "fact": "What is the currency of The Gambia? Answer: dalasi.",
@@ -5579,12 +5607,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Guinea?",
    "options": [
-    "bir",
     "Guinean franc",
-    "Lebanese pound",
-    "Argentine convertible peso"
+    "Algerian dinar",
+    "Brunei dollar",
+    "Surinamese dollar"
    ],
-   "answer": 1,
+   "answer": 0,
    "fact": "What is the currency of Guinea? Answer: Guinean franc.",
    "source_url": "https://www.wikidata.org/wiki/Q1006"
   },
@@ -5593,10 +5621,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Guinea-Bissau?",
    "options": [
-    "Guyanese dollar",
-    "Kyrgyz som",
+    "Guinean franc",
+    "renminbi",
     "West African CFA franc",
-    "Kiribati dollar"
+    "North Korean won"
    ],
    "answer": 2,
    "fact": "What is the currency of Guinea-Bissau? Answer: West African CFA franc.",
@@ -5607,9 +5635,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Ivory Coast?",
    "options": [
-    "boliviano",
-    "Chilean peso",
-    "Argentine convertible peso",
+    "Mozambican metical",
+    "Lao kip",
+    "Algerian dinar",
     "West African CFA franc"
    ],
    "answer": 3,
@@ -5622,9 +5650,9 @@
    "question": "What is the currency of Cameroon?",
    "options": [
     "Central African CFA franc",
-    "Bangladeshi taka",
-    "hryvnia",
-    "ariary"
+    "Egyptian pound",
+    "SOV",
+    "Samoan tālā"
    ],
    "answer": 0,
    "fact": "What is the currency of Cameroon? Answer: Central African CFA franc.",
@@ -5635,9 +5663,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Cape Verde?",
    "options": [
-    "Uzbek som",
-    "Tunisian dinar",
-    "Argentine convertible peso",
+    "United States dollar",
+    "Georgian lari",
+    "Algerian dinar",
     "Cape Verdean escudo"
    ],
    "answer": 3,
@@ -5649,9 +5677,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Lesotho?",
    "options": [
-    "lilangeni",
-    "Omani rial",
-    "hryvnia",
+    "Turkmenistan new manat",
+    "Belize dollar",
+    "West African CFA franc",
     "rand"
    ],
    "answer": 3,
@@ -5663,9 +5691,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Liberia?",
    "options": [
-    "Maldivian rufiyaa",
-    "Mauritian rupee",
-    "Ugandan shilling",
+    "Mauritanian ouguiya",
+    "Guyanese dollar",
+    "Somali shilling",
     "Liberian dollar"
    ],
    "answer": 3,
@@ -5677,10 +5705,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Libya?",
    "options": [
-    "Turkmenistan new manat",
+    "euro",
     "Libyan dinar",
-    "Danish krone",
-    "Ugandan shilling"
+    "Australian dollar",
+    "Somali shilling"
    ],
    "answer": 1,
    "fact": "What is the currency of Libya? Answer: Libyan dinar.",
@@ -5691,9 +5719,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Madagascar?",
    "options": [
-    "Mongolian tögrög",
-    "euro",
-    "Egyptian pound",
+    "Ghana cedi",
+    "sovereign bolivar",
+    "afghani",
     "ariary"
    ],
    "answer": 3,
@@ -5706,9 +5734,9 @@
    "question": "What is the currency of Malawi?",
    "options": [
     "Malawian kwacha",
-    "Malaysian ringgit",
-    "ariary",
-    "Guyanese dollar"
+    "nakfa",
+    "Samoan tālā",
+    "Guinean franc"
    ],
    "answer": 0,
    "fact": "What is the currency of Malawi? Answer: Malawian kwacha.",
@@ -5720,9 +5748,9 @@
    "question": "What is the currency of Mauritania?",
    "options": [
     "Mauritanian ouguiya",
-    "Icelandic króna",
-    "kyat",
-    "Panamanian balboa"
+    "Romanian leu",
+    "Lebanese pound",
+    "Malawian kwacha"
    ],
    "answer": 0,
    "fact": "What is the currency of Mauritania? Answer: Mauritanian ouguiya.",
@@ -5733,10 +5761,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Mauritius?",
    "options": [
-    "Turkmenistan new manat",
+    "euro",
     "Mauritian rupee",
-    "Armenian dram",
-    "Belarusian ruble"
+    "Czech koruna",
+    "Aruban florin"
    ],
    "answer": 1,
    "fact": "What is the currency of Mauritius? Answer: Mauritian rupee.",
@@ -5748,9 +5776,9 @@
    "question": "What is the currency of Morocco?",
    "options": [
     "Moroccan dirham",
-    "Czech koruna",
-    "Moldovan leu",
-    "Pakistani rupee"
+    "new shekel",
+    "rand",
+    "Iranian rial"
    ],
    "answer": 0,
    "fact": "What is the currency of Morocco? Answer: Moroccan dirham.",
@@ -5761,10 +5789,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Mozambique?",
    "options": [
-    "Honduran lempira",
+    "peso",
     "Mozambican metical",
-    "Namibian dollar",
-    "pound sterling"
+    "Kenyan shilling",
+    "Swiss franc"
    ],
    "answer": 1,
    "fact": "What is the currency of Mozambique? Answer: Mozambican metical.",
@@ -5776,9 +5804,9 @@
    "question": "What is the currency of Namibia?",
    "options": [
     "rand",
-    "Russian ruble",
-    "Central African CFA franc",
-    "Swedish krona"
+    "Tuvaluan dollar",
+    "SOV",
+    "złoty"
    ],
    "answer": 0,
    "fact": "What is the currency of Namibia? Answer: rand.",
@@ -5790,9 +5818,9 @@
    "question": "What is the currency of Niger?",
    "options": [
     "West African CFA franc",
+    "Iraqi dinar",
     "Vietnamese đồng",
-    "Faroese króna",
-    "quetzal"
+    "Paraguayan guaraní"
    ],
    "answer": 0,
    "fact": "What is the currency of Niger? Answer: West African CFA franc.",
@@ -5804,9 +5832,9 @@
    "question": "What is the currency of Nigeria?",
    "options": [
     "naira",
-    "Iraqi dinar",
-    "Mongolian tögrög",
-    "Canadian dollar"
+    "Kuwaiti dinar",
+    "Ghana cedi",
+    "Swedish krona"
    ],
    "answer": 0,
    "fact": "What is the currency of Nigeria? Answer: naira.",
@@ -5817,10 +5845,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Uganda?",
    "options": [
-    "Guinean franc",
-    "Chilean peso",
+    "CFP Franc",
+    "Lao kip",
     "Ugandan shilling",
-    "Aruban florin"
+    "Burundian franc"
    ],
    "answer": 2,
    "fact": "What is the currency of Uganda? Answer: Ugandan shilling.",
@@ -5831,10 +5859,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Rwanda?",
    "options": [
-    "Sri Lankan rupee",
-    "Ghana cedi",
+    "Ugandan shilling",
+    "Botswana pula",
     "Rwandan franc",
-    "Mozambican metical"
+    "kina"
    ],
    "answer": 2,
    "fact": "What is the currency of Rwanda? Answer: Rwandan franc.",
@@ -5846,9 +5874,9 @@
    "question": "What is the currency of São Tomé and Príncipe?",
    "options": [
     "São Tomé and Príncipe dobra",
-    "quetzal",
-    "rand",
-    "Botswana pula"
+    "Paraguayan guaraní",
+    "Mongolian tögrög",
+    "Pakistani rupee"
    ],
    "answer": 0,
    "fact": "What is the currency of São Tomé and Príncipe? Answer: São Tomé and Príncipe dobra.",
@@ -5859,10 +5887,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Senegal?",
    "options": [
-    "Syrian pound",
-    "Malawian kwacha",
+    "Yemeni rial",
+    "Mauritian rupee",
     "West African CFA franc",
-    "Djiboutian franc"
+    "Sri Lankan rupee"
    ],
    "answer": 2,
    "fact": "What is the currency of Senegal? Answer: West African CFA franc.",
@@ -5874,9 +5902,9 @@
    "question": "What is the currency of Seychelles?",
    "options": [
     "Seychellois rupee",
-    "Chilean peso",
-    "forint",
-    "Djiboutian franc"
+    "Lao kip",
+    "Solomon Islands dollar",
+    "Congolese franc"
    ],
    "answer": 0,
    "fact": "What is the currency of Seychelles? Answer: Seychellois rupee.",
@@ -5887,9 +5915,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Sierra Leone?",
    "options": [
-    "Dominican peso",
-    "Uruguayan peso",
-    "Qatari riyal",
+    "Liberian dollar",
+    "Jamaican dollar",
+    "Maldivian rufiyaa",
     "leone"
    ],
    "answer": 3,
@@ -5902,9 +5930,9 @@
    "question": "What is the currency of Somalia?",
    "options": [
     "Somali shilling",
-    "Namibian dollar",
-    "naira",
-    "baht"
+    "Kenyan shilling",
+    "Jordanian dinar",
+    "convertible mark"
    ],
    "answer": 0,
    "fact": "What is the currency of Somalia? Answer: Somali shilling.",
@@ -5915,10 +5943,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Sudan?",
    "options": [
-    "Syrian pound",
-    "Cuban peso",
+    "Yemeni rial",
+    "ngultrum",
     "Sudanese pound",
-    "Iranian rial"
+    "Libyan dinar"
    ],
    "answer": 2,
    "fact": "What is the currency of Sudan? Answer: Sudanese pound.",
@@ -5929,12 +5957,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Eswatini?",
    "options": [
-    "São Tomé and Príncipe dobra",
-    "Canadian dollar",
     "lilangeni",
-    "Brazilian cruzeiro"
+    "Korean mun",
+    "Swedish krona",
+    "Bahamian dollar"
    ],
-   "answer": 2,
+   "answer": 0,
    "fact": "What is the currency of Eswatini? Answer: lilangeni.",
    "source_url": "https://www.wikidata.org/wiki/Q1050"
   },
@@ -5943,10 +5971,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Kenya?",
    "options": [
-    "złoty",
-    "Liberian dollar",
+    "Zimbabwe ZiG",
+    "South Sudanese pound",
     "Kenyan shilling",
-    "South Sudanese pound"
+    "Colombian peso"
    ],
    "answer": 2,
    "fact": "What is the currency of Kenya? Answer: Kenyan shilling.",
@@ -5957,12 +5985,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Ethiopia?",
    "options": [
-    "bir",
-    "Nuevo sol",
-    "Tunisian dinar",
-    "pound sterling"
+    "Swiss franc",
+    "riel",
+    "Georgian lari",
+    "bir"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "What is the currency of Ethiopia? Answer: bir.",
    "source_url": "https://www.wikidata.org/wiki/Q115"
   },
@@ -5971,10 +5999,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Ghana?",
    "options": [
-    "Tuvaluan dollar",
+    "leone",
     "Ghana cedi",
-    "pound sterling",
-    "Saudi riyal"
+    "Swiss franc",
+    "Tajikistani somoni"
    ],
    "answer": 1,
    "fact": "What is the currency of Ghana? Answer: Ghana cedi.",
@@ -5986,9 +6014,9 @@
    "question": "What is the currency of Kosovo?",
    "options": [
     "euro",
-    "Norwegian krone",
-    "Kyrgyz som",
-    "Tunisian dinar"
+    "New Zealand dollar",
+    "renminbi",
+    "Georgian lari"
    ],
    "answer": 0,
    "fact": "What is the currency of Kosovo? Answer: euro.",
@@ -5999,9 +6027,9 @@
    "topic": "country_currency",
    "question": "What is the currency of France?",
    "options": [
-    "United Arab Emirates dirham",
-    "Guyanese dollar",
-    "Nepalese rupee",
+    "kwanza",
+    "Guinean franc",
+    "naira",
     "CFP Franc"
    ],
    "answer": 3,
@@ -6014,9 +6042,9 @@
    "question": "What is the currency of United Kingdom?",
    "options": [
     "pound sterling",
-    "rand",
-    "Lebanese pound",
-    "Russian ruble"
+    "Mongolian tögrög",
+    "Surinamese dollar",
+    "Tuvaluan dollar"
    ],
    "answer": 0,
    "fact": "What is the currency of United Kingdom? Answer: pound sterling.",
@@ -6027,10 +6055,10 @@
    "topic": "country_currency",
    "question": "What is the currency of People's Republic of China?",
    "options": [
-    "euro",
-    "Seychellois rupee",
+    "sovereign bolivar",
+    "Solomon Islands dollar",
     "renminbi",
-    "Surinamese dollar"
+    "won"
    ],
    "answer": 2,
    "fact": "What is the currency of People's Republic of China? Answer: renminbi.",
@@ -6041,9 +6069,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Brazil?",
    "options": [
-    "yen",
-    "Sri Lankan rupee",
-    "Zimbabwe ZiG",
+    "Central African CFA franc",
+    "Ugandan shilling",
+    "Albanian lek",
     "Brazilian real"
    ],
    "answer": 3,
@@ -6055,9 +6083,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Russia?",
    "options": [
-    "Seychellois rupee",
-    "dalasi",
-    "Australian dollar",
+    "Solomon Islands dollar",
+    "Nepalese rupee",
+    "Eastern Caribbean dollar",
     "Russian ruble"
    ],
    "answer": 3,
@@ -6069,9 +6097,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Canada?",
    "options": [
-    "Dominican peso",
-    "naira",
-    "Samoan tālā",
+    "Liberian dollar",
+    "Jordanian dinar",
+    "Cape Verdean escudo",
     "Canadian dollar"
    ],
    "answer": 3,
@@ -6083,10 +6111,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Japan?",
    "options": [
-    "Kenyan shilling",
+    "dalasi",
     "yen",
-    "Russian ruble",
-    "United Arab Emirates dirham"
+    "Tuvaluan dollar",
+    "kwanza"
    ],
    "answer": 1,
    "fact": "What is the currency of Japan? Answer: yen.",
@@ -6097,12 +6125,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Germany?",
    "options": [
-    "New Zealand dollar",
     "euro",
-    "Macedonian denar",
-    "Brazilian real"
+    "Kazakhstani tenge",
+    "Malaysian ringgit",
+    "baht"
    ],
-   "answer": 1,
+   "answer": 0,
    "fact": "What is the currency of Germany? Answer: euro.",
    "source_url": "https://www.wikidata.org/wiki/Q183"
   },
@@ -6112,9 +6140,9 @@
    "question": "What is the currency of Belarus?",
    "options": [
     "Belarusian ruble",
-    "Lebanese pound",
-    "Fijian dollar",
-    "baht"
+    "Surinamese dollar",
+    "Seychellois rupee",
+    "convertible mark"
    ],
    "answer": 0,
    "fact": "What is the currency of Belarus? Answer: Belarusian ruble.",
@@ -6125,9 +6153,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Iceland?",
    "options": [
-    "Tajikistani somoni",
-    "Colombian peso",
-    "Argentine convertible peso",
+    "Chilean peso",
+    "pound sterling",
+    "Algerian dinar",
     "Icelandic króna"
    ],
    "answer": 3,
@@ -6139,12 +6167,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Estonia?",
    "options": [
+    "quetzal",
     "euro",
-    "Iranian rial",
-    "Turkmenistan new manat",
-    "Nicaraguan córdoba"
+    "United States dollar",
+    "Libyan dinar"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "What is the currency of Estonia? Answer: euro.",
    "source_url": "https://www.wikidata.org/wiki/Q191"
   },
@@ -6153,12 +6181,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Norway?",
    "options": [
-    "Russian ruble",
-    "Cape Verdean escudo",
-    "SOV",
-    "Norwegian krone"
+    "Tuvaluan dollar",
+    "Mongolian tögrög",
+    "Norwegian krone",
+    "Djiboutian franc"
    ],
-   "answer": 3,
+   "answer": 2,
    "fact": "What is the currency of Norway? Answer: Norwegian krone.",
    "source_url": "https://www.wikidata.org/wiki/Q20"
   },
@@ -6167,9 +6195,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Latvia?",
    "options": [
-    "Cuban peso",
-    "quetzal",
-    "bir",
+    "ngultrum",
+    "Paraguayan guaraní",
+    "Brunei dollar",
     "euro"
    ],
    "answer": 3,
@@ -6182,9 +6210,9 @@
    "question": "What is the currency of Ukraine?",
    "options": [
     "hryvnia",
-    "Honduran lempira",
-    "Czech koruna",
-    "Zambian Kwacha"
+    "peso",
+    "new shekel",
+    "Indian rupee"
    ],
    "answer": 0,
    "fact": "What is the currency of Ukraine? Answer: hryvnia.",
@@ -6195,9 +6223,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Czech Republic?",
    "options": [
-    "Trinidad and Tobago dollar",
-    "Kuwaiti dinar",
-    "Congolese franc",
+    "Costa Rican colón",
+    "São Tomé and Príncipe dobra",
+    "lilangeni",
     "Czech koruna"
    ],
    "answer": 3,
@@ -6209,12 +6237,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Slovakia?",
    "options": [
-    "Eastern Caribbean dollar",
-    "West African CFA franc",
+    "Libyan dinar",
     "euro",
-    "Iranian rial"
+    "Georgian lari",
+    "Comorian franc"
    ],
-   "answer": 2,
+   "answer": 1,
    "fact": "What is the currency of Slovakia? Answer: euro.",
    "source_url": "https://www.wikidata.org/wiki/Q214"
   },
@@ -6223,9 +6251,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Slovenia?",
    "options": [
-    "Honduran lempira",
-    "Ugandan shilling",
-    "Omani rial",
+    "peso",
+    "Somali shilling",
+    "Belize dollar",
     "euro"
    ],
    "answer": 3,
@@ -6238,9 +6266,9 @@
    "question": "What is the currency of Moldova?",
    "options": [
     "Moldovan leu",
+    "Dominican peso",
     "Costa Rican colón",
-    "Trinidad and Tobago dollar",
-    "Chilean peso"
+    "Lao kip"
    ],
    "answer": 0,
    "fact": "What is the currency of Moldova? Answer: Moldovan leu.",
@@ -6251,10 +6279,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Romania?",
    "options": [
-    "Nuevo sol",
-    "Guyanese dollar",
+    "riel",
+    "Guinean franc",
     "Romanian leu",
-    "lilangeni"
+    "Turkmenistan new manat"
    ],
    "answer": 2,
    "fact": "What is the currency of Romania? Answer: Romanian leu.",
@@ -6265,9 +6293,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Bulgaria?",
    "options": [
-    "dalasi",
-    "Mauritanian ouguiya",
-    "Serbian dinar",
+    "Nepalese rupee",
+    "Nicaraguan córdoba",
+    "Turkish lira",
     "euro"
    ],
    "answer": 3,
@@ -6279,10 +6307,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Palestine?",
    "options": [
-    "won",
+    "Namibian dollar",
     "new shekel",
-    "United States dollar",
-    "Trinidad and Tobago dollar"
+    "East Timor centavo coins",
+    "Costa Rican colón"
    ],
    "answer": 1,
    "fact": "What is the currency of Palestine? Answer: new shekel.",
@@ -6293,10 +6321,10 @@
    "topic": "country_currency",
    "question": "What is the currency of North Macedonia?",
    "options": [
-    "Czech koruna",
-    "Eastern Caribbean dollar",
+    "new shekel",
+    "Comorian franc",
     "Macedonian denar",
-    "Bahraini dinar"
+    "kyat"
    ],
    "answer": 2,
    "fact": "What is the currency of North Macedonia? Answer: Macedonian denar.",
@@ -6307,10 +6335,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Albania?",
    "options": [
-    "Kuwaiti dinar",
-    "sovereign bolivar",
+    "United Arab Emirates dirham",
+    "Zambian Kwacha",
     "Albanian lek",
-    "Moroccan dirham"
+    "São Tomé and Príncipe dobra"
    ],
    "answer": 2,
    "fact": "What is the currency of Albania? Answer: Albanian lek.",
@@ -6321,9 +6349,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Croatia?",
    "options": [
-    "Jamaican dollar",
-    "New Zealand dollar",
-    "dalasi",
+    "Panamanian balboa",
+    "Malaysian ringgit",
+    "Nepalese rupee",
     "euro"
    ],
    "answer": 3,
@@ -6336,9 +6364,9 @@
    "question": "What is the currency of Bosnia and Herzegovina?",
    "options": [
     "convertible mark",
-    "Turkmenistan new manat",
-    "quetzal",
-    "East Timor centavo coins"
+    "euro",
+    "Paraguayan guaraní",
+    "Caribbean guilder"
    ],
    "answer": 0,
    "fact": "What is the currency of Bosnia and Herzegovina? Answer: convertible mark.",
@@ -6349,9 +6377,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Azerbaijan?",
    "options": [
-    "złoty",
-    "Korean mun",
-    "sovereign bolivar",
+    "Zimbabwe ZiG",
+    "Russian ruble",
+    "Zambian Kwacha",
     "Azerbaijani manat"
    ],
    "answer": 3,
@@ -6363,10 +6391,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Andorra?",
    "options": [
-    "Rwandan franc",
+    "Azerbaijani manat",
     "euro",
-    "Guinean franc",
-    "Malaysian ringgit"
+    "CFP Franc",
+    "nakfa"
    ],
    "answer": 1,
    "fact": "What is the currency of Andorra? Answer: euro.",
@@ -6377,10 +6405,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Cyprus?",
    "options": [
-    "Mauritanian ouguiya",
-    "Kazakhstani tenge",
+    "Nicaraguan córdoba",
+    "Macedonian denar",
     "euro",
-    "Tajikistani somoni"
+    "Chilean peso"
    ],
    "answer": 2,
    "fact": "What is the currency of Cyprus? Answer: euro.",
@@ -6391,10 +6419,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Georgia?",
    "options": [
-    "Belarusian ruble",
-    "afghani",
+    "Aruban florin",
+    "Argentine convertible peso",
     "Georgian lari",
-    "Russian ruble"
+    "Tuvaluan dollar"
    ],
    "answer": 2,
    "fact": "What is the currency of Georgia? Answer: Georgian lari.",
@@ -6405,9 +6433,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Kazakhstan?",
    "options": [
-    "Belarusian ruble",
-    "Syrian pound",
-    "Georgian lari",
+    "Aruban florin",
+    "Yemeni rial",
+    "Honduran lempira",
     "Kazakhstani tenge"
    ],
    "answer": 3,
@@ -6419,10 +6447,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Malta?",
    "options": [
-    "ngultrum",
-    "Maldivian rufiyaa",
+    "Bahraini dinar",
+    "Mauritanian ouguiya",
     "euro",
-    "Iranian rial"
+    "Libyan dinar"
    ],
    "answer": 2,
    "fact": "What is the currency of Malta? Answer: euro.",
@@ -6433,10 +6461,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Monaco?",
    "options": [
-    "Sudanese pound",
-    "Serbian dinar",
+    "Omani rial",
+    "Turkish lira",
     "euro",
-    "Saudi riyal"
+    "Tajikistani somoni"
    ],
    "answer": 2,
    "fact": "What is the currency of Monaco? Answer: euro.",
@@ -6447,10 +6475,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Montenegro?",
    "options": [
-    "Brunei dollar",
-    "Egyptian pound",
+    "Qatari riyal",
+    "afghani",
     "euro",
-    "Tuvaluan dollar"
+    "leone"
    ],
    "answer": 2,
    "fact": "What is the currency of Montenegro? Answer: euro.",
@@ -6461,10 +6489,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Vatican City?",
    "options": [
-    "Trinidad and Tobago dollar",
+    "Costa Rican colón",
     "euro",
-    "Sri Lankan rupee",
-    "Zambian Kwacha"
+    "Ugandan shilling",
+    "Indian rupee"
    ],
    "answer": 1,
    "fact": "What is the currency of Vatican City? Answer: euro.",
@@ -6476,9 +6504,9 @@
    "question": "What is the currency of San Marino?",
    "options": [
     "euro",
-    "hryvnia",
-    "CFP Franc",
-    "East Timor centavo coins"
+    "West African CFA franc",
+    "Belarusian ruble",
+    "Caribbean guilder"
    ],
    "answer": 0,
    "fact": "What is the currency of San Marino? Answer: euro.",
@@ -6490,9 +6518,9 @@
    "question": "What is the currency of Cuba?",
    "options": [
     "Cuban peso",
-    "Zimbabwe ZiG",
-    "Belarusian ruble",
-    "new shekel"
+    "Albanian lek",
+    "Aruban florin",
+    "Icelandic króna"
    ],
    "answer": 0,
    "fact": "What is the currency of Cuba? Answer: Cuban peso.",
@@ -6503,10 +6531,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Belize?",
    "options": [
-    "Iraqi dinar",
-    "Caribbean guilder",
+    "Kuwaiti dinar",
+    "yen",
     "Belize dollar",
-    "Belarusian ruble"
+    "Aruban florin"
    ],
    "answer": 2,
    "fact": "What is the currency of Belize? Answer: Belize dollar.",
@@ -6517,10 +6545,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Barbados?",
    "options": [
-    "pound sterling",
-    "Indian rupee",
+    "Swiss franc",
+    "hryvnia",
     "Barbadian dollar",
-    "Eastern Caribbean dollar"
+    "Comorian franc"
    ],
    "answer": 2,
    "fact": "What is the currency of Barbados? Answer: Barbadian dollar.",
@@ -6531,12 +6559,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Indonesia?",
    "options": [
-    "baht",
-    "Lebanese pound",
     "rupiah",
-    "Tanzanian shilling"
+    "Surinamese dollar",
+    "Fijian dollar",
+    "convertible mark"
    ],
-   "answer": 2,
+   "answer": 0,
    "fact": "What is the currency of Indonesia? Answer: rupiah.",
    "source_url": "https://www.wikidata.org/wiki/Q252"
   },
@@ -6545,9 +6573,9 @@
    "topic": "country_currency",
    "question": "What is the currency of South Africa?",
    "options": [
-    "Zambian Kwacha",
-    "Icelandic króna",
-    "North Korean won",
+    "Indian rupee",
+    "Romanian leu",
+    "Canadian dollar",
     "rand"
    ],
    "answer": 3,
@@ -6559,12 +6587,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Algeria?",
    "options": [
-    "Solomon Islands dollar",
-    "Barbadian dollar",
-    "Jordanian dinar",
-    "Algerian dinar"
+    "Algerian dinar",
+    "Bangladeshi taka",
+    "Tunisian dinar",
+    "gourde"
    ],
-   "answer": 3,
+   "answer": 0,
    "fact": "What is the currency of Algeria? Answer: Algerian dinar.",
    "source_url": "https://www.wikidata.org/wiki/Q262"
   },
@@ -6573,9 +6601,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Uzbekistan?",
    "options": [
-    "Iraqi dinar",
-    "Tongan paʻanga",
-    "złoty",
+    "Kuwaiti dinar",
+    "forint",
+    "Zimbabwe ZiG",
     "Uzbek som"
    ],
    "answer": 3,
@@ -6587,9 +6615,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Republic of Ireland?",
    "options": [
-    "new shekel",
-    "rupiah",
-    "Zambian Kwacha",
+    "Icelandic króna",
+    "ariary",
+    "Indian rupee",
     "euro"
    ],
    "answer": 3,
@@ -6601,10 +6629,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Hungary?",
    "options": [
-    "Vanuatu vatus",
+    "loti",
     "forint",
-    "Uruguayan peso",
-    "Guyanese dollar"
+    "Jamaican dollar",
+    "Guinean franc"
    ],
    "answer": 1,
    "fact": "What is the currency of Hungary? Answer: forint.",
@@ -6615,9 +6643,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Spain?",
    "options": [
-    "Ghana cedi",
-    "Nepalese rupee",
-    "Serbian dinar",
+    "Botswana pula",
+    "naira",
+    "Turkish lira",
     "euro"
    ],
    "answer": 3,
@@ -6625,28 +6653,14 @@
    "source_url": "https://www.wikidata.org/wiki/Q29"
   },
   {
-   "id": "7673cd92f1",
-   "topic": "country_currency",
-   "question": "What is the currency of history of Brazil since 1985?",
-   "options": [
-    "Brazilian real",
-    "Brazilian cruzeiro",
-    "Uruguayan peso",
-    "Mauritian rupee"
-   ],
-   "answer": 0,
-   "fact": "What is the currency of history of Brazil since 1985? Answer: Brazilian real.",
-   "source_url": "https://www.wikidata.org/wiki/Q2920526"
-  },
-  {
    "id": "95c72fea74",
    "topic": "country_currency",
    "question": "What is the currency of Chile?",
    "options": [
-    "Kiribati dollar",
+    "North Korean won",
     "Chilean peso",
-    "Maldivian rufiyaa",
-    "Rwandan franc"
+    "Mauritanian ouguiya",
+    "Azerbaijani manat"
    ],
    "answer": 1,
    "fact": "What is the currency of Chile? Answer: Chilean peso.",
@@ -6657,10 +6671,10 @@
    "topic": "country_currency",
    "question": "What is the currency of United States?",
    "options": [
-    "Barbadian dollar",
-    "Malaysian ringgit",
+    "Bangladeshi taka",
+    "nakfa",
     "United States dollar",
-    "Dominican peso"
+    "Liberian dollar"
    ],
    "answer": 2,
    "fact": "What is the currency of United States? Answer: United States dollar.",
@@ -6671,10 +6685,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Belgium?",
    "options": [
-    "Panamanian balboa",
+    "Malawian kwacha",
     "euro",
-    "kyat",
-    "Moroccan dirham"
+    "Lebanese pound",
+    "United Arab Emirates dirham"
    ],
    "answer": 1,
    "fact": "What is the currency of Belgium? Answer: euro.",
@@ -6686,9 +6700,9 @@
    "question": "What is the currency of Luxembourg?",
    "options": [
     "euro",
-    "Albanian lek",
-    "New Taiwan dollar",
-    "won"
+    "Armenian dram",
+    "Uruguayan peso",
+    "Namibian dollar"
    ],
    "answer": 0,
    "fact": "What is the currency of Luxembourg? Answer: euro.",
@@ -6699,9 +6713,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Finland?",
    "options": [
-    "Faroese króna",
-    "Brunei dollar",
-    "ngultrum",
+    "Vietnamese đồng",
+    "Qatari riyal",
+    "Bahraini dinar",
     "euro"
    ],
    "answer": 3,
@@ -6713,10 +6727,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Singapore?",
    "options": [
-    "Iraqi dinar",
+    "Kuwaiti dinar",
     "Singapore dollar",
-    "złoty",
-    "Trinidad and Tobago dollar"
+    "Zimbabwe ZiG",
+    "Costa Rican colón"
    ],
    "answer": 1,
    "fact": "What is the currency of Singapore? Answer: Singapore dollar.",
@@ -6728,9 +6742,9 @@
    "question": "What is the currency of Sweden?",
    "options": [
     "Swedish krona",
-    "Sudanese pound",
-    "ngultrum",
-    "renminbi"
+    "Omani rial",
+    "Bahraini dinar",
+    "rupiah"
    ],
    "answer": 0,
    "fact": "What is the currency of Sweden? Answer: Swedish krona.",
@@ -6741,10 +6755,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Liechtenstein?",
    "options": [
-    "Lao kip",
+    "Moroccan dirham",
     "Swiss franc",
-    "Australian dollar",
-    "Brazilian cruzeiro"
+    "Eastern Caribbean dollar",
+    "Korean mun"
    ],
    "answer": 1,
    "fact": "What is the currency of Liechtenstein? Answer: Swiss franc.",
@@ -6755,9 +6769,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Poland?",
    "options": [
-    "Belize dollar",
-    "Romanian leu",
-    "ariary",
+    "Kyrgyz som",
+    "Bitcoin",
+    "Samoan tālā",
     "złoty"
    ],
    "answer": 3,
@@ -6769,10 +6783,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Lithuania?",
    "options": [
-    "Cape Verdean escudo",
+    "Djiboutian franc",
     "euro",
-    "Solomon Islands dollar",
-    "Syrian pound"
+    "Tunisian dinar",
+    "Yemeni rial"
    ],
    "answer": 1,
    "fact": "What is the currency of Lithuania? Answer: euro.",
@@ -6783,10 +6797,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Italy?",
    "options": [
-    "ariary",
-    "Sri Lankan rupee",
+    "Samoan tālā",
+    "Ugandan shilling",
     "euro",
-    "naira"
+    "Jordanian dinar"
    ],
    "answer": 2,
    "fact": "What is the currency of Italy? Answer: euro.",
@@ -6797,10 +6811,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Switzerland?",
    "options": [
-    "Mongolian tögrög",
+    "Ghana cedi",
     "Swiss franc",
-    "Jordanian dinar",
-    "loti"
+    "gourde",
+    "New Taiwan dollar"
    ],
    "answer": 1,
    "fact": "What is the currency of Switzerland? Answer: Swiss franc.",
@@ -6811,9 +6825,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Bahrain?",
    "options": [
-    "Vanuatu vatus",
-    "Kiribati dollar",
-    "Guyanese dollar",
+    "loti",
+    "North Korean won",
+    "Guinean franc",
     "Bahraini dinar"
    ],
    "answer": 3,
@@ -6825,9 +6839,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Armenia?",
    "options": [
-    "Sudanese pound",
-    "Qatari riyal",
     "Omani rial",
+    "Maldivian rufiyaa",
+    "Belize dollar",
     "Armenian dram"
    ],
    "answer": 3,
@@ -6839,10 +6853,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Austria?",
    "options": [
-    "Algerian dinar",
-    "Zimbabwe ZiG",
+    "Saudi riyal",
+    "Albanian lek",
     "euro",
-    "Tunisian dinar"
+    "Georgian lari"
    ],
    "answer": 2,
    "fact": "What is the currency of Austria? Answer: euro.",
@@ -6854,9 +6868,9 @@
    "question": "What is the currency of Serbia?",
    "options": [
     "Serbian dinar",
-    "Sri Lankan rupee",
-    "North Korean won",
-    "Moldovan leu"
+    "Ugandan shilling",
+    "Canadian dollar",
+    "rand"
    ],
    "answer": 0,
    "fact": "What is the currency of Serbia? Answer: Serbian dinar.",
@@ -6867,12 +6881,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Australia?",
    "options": [
-    "Philippine peso",
     "Australian dollar",
-    "Namibian dollar",
-    "São Tomé and Príncipe dobra"
+    "Serbian dinar",
+    "Kenyan shilling",
+    "Bahamian dollar"
    ],
-   "answer": 1,
+   "answer": 0,
    "fact": "What is the currency of Australia? Answer: Australian dollar.",
    "source_url": "https://www.wikidata.org/wiki/Q408"
   },
@@ -6881,12 +6895,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Greece?",
    "options": [
-    "euro",
-    "Vanuatu vatus",
-    "Omani rial",
-    "Mauritanian ouguiya"
+    "Nicaraguan córdoba",
+    "loti",
+    "Belize dollar",
+    "euro"
    ],
-   "answer": 0,
+   "answer": 3,
    "fact": "What is the currency of Greece? Answer: euro.",
    "source_url": "https://www.wikidata.org/wiki/Q41"
   },
@@ -6895,9 +6909,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Argentina?",
    "options": [
-    "Colombian peso",
-    "Australian dollar",
-    "Jordanian dinar",
+    "pound sterling",
+    "Eastern Caribbean dollar",
+    "gourde",
     "Argentine convertible peso"
    ],
    "answer": 3,
@@ -6910,9 +6924,9 @@
    "question": "What is the currency of Peru?",
    "options": [
     "Nuevo sol",
-    "Syrian pound",
-    "Swedish krona",
-    "Georgian lari"
+    "Yemeni rial",
+    "złoty",
+    "Honduran lempira"
    ],
    "answer": 0,
    "fact": "What is the currency of Peru? Answer: Nuevo sol.",
@@ -6923,10 +6937,10 @@
    "topic": "country_currency",
    "question": "What is the currency of North Korea?",
    "options": [
-    "Zimbabwe ZiG",
-    "bir",
+    "Albanian lek",
+    "Brunei dollar",
     "North Korean won",
-    "Bangladeshi taka"
+    "Egyptian pound"
    ],
    "answer": 2,
    "fact": "What is the currency of North Korea? Answer: North Korean won.",
@@ -6937,10 +6951,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Cambodia?",
    "options": [
-    "Trinidad and Tobago dollar",
+    "Costa Rican colón",
     "riel",
-    "kwanza",
-    "Azerbaijani manat"
+    "boliviano",
+    "Uzbek som"
    ],
    "answer": 1,
    "fact": "What is the currency of Cambodia? Answer: riel.",
@@ -6951,10 +6965,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Turkey?",
    "options": [
-    "Danish krone",
+    "Australian dollar",
     "Turkish lira",
-    "Jamaican dollar",
-    "yen"
+    "Panamanian balboa",
+    "Central African CFA franc"
    ],
    "answer": 1,
    "fact": "What is the currency of Turkey? Answer: Turkish lira.",
@@ -6965,38 +6979,24 @@
    "topic": "country_currency",
    "question": "What is the currency of Portugal?",
    "options": [
+    "pound sterling",
     "euro",
-    "Colombian peso",
-    "Guinean franc",
-    "kyat"
+    "CFP Franc",
+    "Lebanese pound"
    ],
-   "answer": 0,
+   "answer": 1,
    "fact": "What is the currency of Portugal? Answer: euro.",
    "source_url": "https://www.wikidata.org/wiki/Q45"
-  },
-  {
-   "id": "20eb3ae7bd",
-   "topic": "country_currency",
-   "question": "What is the currency of Vargas era?",
-   "options": [
-    "Brazilian réis",
-    "Egyptian pound",
-    "Nepalese rupee",
-    "lilangeni"
-   ],
-   "answer": 0,
-   "fact": "What is the currency of Vargas era? Answer: Brazilian réis.",
-   "source_url": "https://www.wikidata.org/wiki/Q4532311"
   },
   {
    "id": "31d94f5571",
    "topic": "country_currency",
    "question": "What is the currency of Timor-Leste?",
    "options": [
-    "Cape Verdean escudo",
+    "Djiboutian franc",
     "United States dollar",
-    "Libyan dinar",
-    "afghani"
+    "Singapore dollar",
+    "Argentine convertible peso"
    ],
    "answer": 1,
    "fact": "What is the currency of Timor-Leste? Answer: United States dollar.",
@@ -7008,9 +7008,9 @@
    "question": "What is the currency of Chad?",
    "options": [
     "Central African CFA franc",
-    "Belarusian ruble",
-    "Panamanian balboa",
-    "Jamaican dollar"
+    "Aruban florin",
+    "Malawian kwacha",
+    "Panamanian balboa"
    ],
    "answer": 0,
    "fact": "What is the currency of Chad? Answer: Central African CFA franc.",
@@ -7022,9 +7022,9 @@
    "question": "What is the currency of New Zealand?",
    "options": [
     "New Zealand dollar",
-    "Macedonian denar",
-    "Fijian dollar",
-    "Tuvaluan dollar"
+    "Seychellois rupee",
+    "leone",
+    "baht"
    ],
    "answer": 0,
    "fact": "What is the currency of New Zealand? Answer: New Zealand dollar.",
@@ -7036,9 +7036,9 @@
    "question": "What is the currency of India?",
    "options": [
     "Indian rupee",
-    "Belarusian ruble",
-    "United Arab Emirates dirham",
-    "Egyptian pound"
+    "Aruban florin",
+    "kwanza",
+    "afghani"
    ],
    "answer": 0,
    "fact": "What is the currency of India? Answer: Indian rupee.",
@@ -7049,10 +7049,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Tuvalu?",
    "options": [
-    "Turkish lira",
-    "Omani rial",
+    "Brazilian real",
+    "Belize dollar",
     "Australian dollar",
-    "Zambian Kwacha"
+    "Indian rupee"
    ],
    "answer": 2,
    "fact": "What is the currency of Tuvalu? Answer: Australian dollar.",
@@ -7063,10 +7063,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Tonga?",
    "options": [
-    "Mongolian tögrög",
-    "Botswana pula",
+    "Ghana cedi",
+    "Pakistani rupee",
     "Tongan paʻanga",
-    "Aruban florin"
+    "Burundian franc"
    ],
    "answer": 2,
    "fact": "What is the currency of Tonga? Answer: Tongan paʻanga.",
@@ -7077,10 +7077,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Samoa?",
    "options": [
-    "Egyptian pound",
+    "afghani",
     "Samoan tālā",
-    "Argentine convertible peso",
-    "Turkmenistan new manat"
+    "Algerian dinar",
+    "euro"
    ],
    "answer": 1,
    "fact": "What is the currency of Samoa? Answer: Samoan tālā.",
@@ -7091,10 +7091,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Solomon Islands?",
    "options": [
-    "euro",
-    "Central African CFA franc",
+    "sovereign bolivar",
+    "SOV",
     "Solomon Islands dollar",
-    "Paraguayan guaraní"
+    "Vanuatu vatus"
    ],
    "answer": 2,
    "fact": "What is the currency of Solomon Islands? Answer: Solomon Islands dollar.",
@@ -7105,9 +7105,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Vanuatu?",
    "options": [
-    "Romanian leu",
-    "Honduran lempira",
-    "SOV",
+    "West African CFA franc",
+    "Bitcoin",
+    "peso",
     "Vanuatu vatus"
    ],
    "answer": 3,
@@ -7119,10 +7119,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Papua New Guinea?",
    "options": [
-    "Brazilian real",
-    "Saudi riyal",
+    "Kazakhstani tenge",
+    "Tajikistani somoni",
     "kina",
-    "Canadian dollar"
+    "Swedish krona"
    ],
    "answer": 2,
    "fact": "What is the currency of Papua New Guinea? Answer: kina.",
@@ -7134,9 +7134,9 @@
    "question": "What is the currency of Palau?",
    "options": [
     "United States dollar",
-    "East Timor centavo coins",
-    "Norwegian krone",
-    "Icelandic króna"
+    "Caribbean guilder",
+    "New Zealand dollar",
+    "Romanian leu"
    ],
    "answer": 0,
    "fact": "What is the currency of Palau? Answer: United States dollar.",
@@ -7148,9 +7148,9 @@
    "question": "What is the currency of Nauru?",
    "options": [
     "Australian dollar",
-    "Honduran lempira",
-    "Armenian dram",
-    "Algerian dinar"
+    "peso",
+    "Czech koruna",
+    "Saudi riyal"
    ],
    "answer": 0,
    "fact": "What is the currency of Nauru? Answer: Australian dollar.",
@@ -7161,10 +7161,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Federated States of Micronesia?",
    "options": [
-    "Somali shilling",
-    "Philippine peso",
+    "Tongan paʻanga",
+    "Serbian dinar",
     "United States dollar",
-    "Russian ruble"
+    "Tuvaluan dollar"
    ],
    "answer": 2,
    "fact": "What is the currency of Federated States of Micronesia? Answer: United States dollar.",
@@ -7176,9 +7176,9 @@
    "question": "What is the currency of Marshall Islands?",
    "options": [
     "United States dollar",
-    "Canadian dollar",
-    "Barbadian dollar",
-    "Fijian dollar"
+    "Swedish krona",
+    "Bangladeshi taka",
+    "Seychellois rupee"
    ],
    "answer": 0,
    "fact": "What is the currency of Marshall Islands? Answer: United States dollar.",
@@ -7190,9 +7190,9 @@
    "question": "What is the currency of Kiribati?",
    "options": [
     "Kiribati dollar",
-    "Barbadian dollar",
-    "Singapore dollar",
-    "leone"
+    "Bangladeshi taka",
+    "Faroese króna",
+    "Tanzanian shilling"
    ],
    "answer": 0,
    "fact": "What is the currency of Kiribati? Answer: Kiribati dollar.",
@@ -7203,10 +7203,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Mongolia?",
    "options": [
-    "Mozambican metical",
-    "lilangeni",
+    "kina",
+    "Turkmenistan new manat",
     "Mongolian tögrög",
-    "ariary"
+    "Samoan tālā"
    ],
    "answer": 2,
    "fact": "What is the currency of Mongolia? Answer: Mongolian tögrög.",
@@ -7217,10 +7217,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Fiji?",
    "options": [
-    "Comorian franc",
+    "Sudanese pound",
     "Fijian dollar",
-    "quetzal",
-    "Cape Verdean escudo"
+    "Paraguayan guaraní",
+    "Seychellois rupee"
    ],
    "answer": 1,
    "fact": "What is the currency of Fiji? Answer: Fijian dollar.",
@@ -7231,10 +7231,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Venezuela?",
    "options": [
-    "afghani",
-    "Central African CFA franc",
+    "Argentine convertible peso",
+    "SOV",
     "sovereign bolivar",
-    "New Taiwan dollar"
+    "Uruguayan peso"
    ],
    "answer": 2,
    "fact": "What is the currency of Venezuela? Answer: sovereign bolivar.",
@@ -7246,9 +7246,9 @@
    "question": "What is the currency of Suriname?",
    "options": [
     "Surinamese dollar",
-    "Liberian dollar",
-    "East Timor centavo coins",
-    "Vietnamese đồng"
+    "South Sudanese pound",
+    "Caribbean guilder",
+    "Iraqi dinar"
    ],
    "answer": 0,
    "fact": "What is the currency of Suriname? Answer: Surinamese dollar.",
@@ -7260,9 +7260,9 @@
    "question": "What is the currency of Paraguay?",
    "options": [
     "Paraguayan guaraní",
-    "Canadian dollar",
-    "Rwandan franc",
-    "Djiboutian franc"
+    "Swedish krona",
+    "Azerbaijani manat",
+    "Sri Lankan rupee"
    ],
    "answer": 0,
    "fact": "What is the currency of Paraguay? Answer: Paraguayan guaraní.",
@@ -7273,10 +7273,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Guyana?",
    "options": [
-    "forint",
-    "Egyptian pound",
+    "Congolese franc",
+    "afghani",
     "Guyanese dollar",
-    "Belize dollar"
+    "Kyrgyz som"
    ],
    "answer": 2,
    "fact": "What is the currency of Guyana? Answer: Guyanese dollar.",
@@ -7287,10 +7287,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Ecuador?",
    "options": [
-    "boliviano",
-    "Saudi riyal",
+    "Mozambican metical",
+    "Tajikistani somoni",
     "United States dollar",
-    "Libyan dinar"
+    "Singapore dollar"
    ],
    "answer": 2,
    "fact": "What is the currency of Ecuador? Answer: United States dollar.",
@@ -7301,10 +7301,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Colombia?",
    "options": [
-    "Australian dollar",
-    "Czech koruna",
+    "Eastern Caribbean dollar",
+    "new shekel",
     "Colombian peso",
-    "Argentine convertible peso"
+    "Algerian dinar"
    ],
    "answer": 2,
    "fact": "What is the currency of Colombia? Answer: Colombian peso.",
@@ -7316,9 +7316,9 @@
    "question": "What is the currency of Bolivia?",
    "options": [
     "boliviano",
-    "Chilean peso",
-    "nakfa",
-    "Jamaican dollar"
+    "Lao kip",
+    "Philippine peso",
+    "Panamanian balboa"
    ],
    "answer": 0,
    "fact": "What is the currency of Bolivia? Answer: boliviano.",
@@ -7329,9 +7329,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Trinidad and Tobago?",
    "options": [
-    "Tongan paʻanga",
-    "Swedish krona",
-    "bir",
+    "forint",
+    "złoty",
+    "Brunei dollar",
     "Trinidad and Tobago dollar"
    ],
    "answer": 3,
@@ -7344,9 +7344,9 @@
    "question": "What is the currency of Kingdom of Denmark?",
    "options": [
     "Faroese króna",
-    "United Arab Emirates dirham",
-    "New Zealand dollar",
-    "leone"
+    "kwanza",
+    "Malaysian ringgit",
+    "Tanzanian shilling"
    ],
    "answer": 0,
    "fact": "What is the currency of Kingdom of Denmark? Answer: Faroese króna.",
@@ -7357,9 +7357,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Saint Vincent and the Grenadines?",
    "options": [
-    "Brazilian cruzeiro",
-    "Aruban florin",
-    "Omani rial",
+    "Korean mun",
+    "Burundian franc",
+    "Belize dollar",
     "Eastern Caribbean dollar"
    ],
    "answer": 3,
@@ -7371,10 +7371,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Saint Lucia?",
    "options": [
-    "Sri Lankan rupee",
-    "Mauritian rupee",
+    "Ugandan shilling",
+    "Guyanese dollar",
     "Eastern Caribbean dollar",
-    "Somali shilling"
+    "Tongan paʻanga"
    ],
    "answer": 2,
    "fact": "What is the currency of Saint Lucia? Answer: Eastern Caribbean dollar.",
@@ -7385,10 +7385,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Saint Kitts and Nevis?",
    "options": [
-    "Botswana pula",
+    "Pakistani rupee",
     "Eastern Caribbean dollar",
-    "Jamaican dollar",
-    "convertible mark"
+    "Panamanian balboa",
+    "Moldovan leu"
    ],
    "answer": 1,
    "fact": "What is the currency of Saint Kitts and Nevis? Answer: Eastern Caribbean dollar.",
@@ -7399,12 +7399,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Jamaica?",
    "options": [
-    "Seychellois rupee",
-    "kina",
-    "Belize dollar",
-    "Jamaican dollar"
+    "Jamaican dollar",
+    "Cuban peso",
+    "Solomon Islands dollar",
+    "Kyrgyz som"
    ],
-   "answer": 3,
+   "answer": 0,
    "fact": "What is the currency of Jamaica? Answer: Jamaican dollar.",
    "source_url": "https://www.wikidata.org/wiki/Q766"
   },
@@ -7413,10 +7413,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Grenada?",
    "options": [
-    "Paraguayan guaraní",
-    "boliviano",
+    "Vanuatu vatus",
+    "Mozambican metical",
     "Eastern Caribbean dollar",
-    "peso"
+    "Rwandan franc"
    ],
    "answer": 2,
    "fact": "What is the currency of Grenada? Answer: Eastern Caribbean dollar.",
@@ -7428,9 +7428,9 @@
    "question": "What is the currency of Uruguay?",
    "options": [
     "Uruguayan peso",
-    "Korean mun",
-    "afghani",
-    "peso"
+    "Russian ruble",
+    "Argentine convertible peso",
+    "Rwandan franc"
    ],
    "answer": 0,
    "fact": "What is the currency of Uruguay? Answer: Uruguayan peso.",
@@ -7442,9 +7442,9 @@
    "question": "What is the currency of Guatemala?",
    "options": [
     "quetzal",
-    "Indian rupee",
-    "new shekel",
-    "Czech koruna"
+    "hryvnia",
+    "Icelandic króna",
+    "new shekel"
    ],
    "answer": 0,
    "fact": "What is the currency of Guatemala? Answer: quetzal.",
@@ -7455,9 +7455,9 @@
    "topic": "country_currency",
    "question": "What is the currency of The Bahamas?",
    "options": [
-    "naira",
-    "Liberian dollar",
-    "Kuwaiti dinar",
+    "Jordanian dinar",
+    "South Sudanese pound",
+    "São Tomé and Príncipe dobra",
     "Bahamian dollar"
    ],
    "answer": 3,
@@ -7469,10 +7469,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Antigua and Barbuda?",
    "options": [
-    "Brazilian cruzeiro",
-    "Colombian peso",
+    "Korean mun",
+    "pound sterling",
     "Eastern Caribbean dollar",
-    "Cuban peso"
+    "ngultrum"
    ],
    "answer": 2,
    "fact": "What is the currency of Antigua and Barbuda? Answer: Eastern Caribbean dollar.",
@@ -7484,9 +7484,9 @@
    "question": "What is the currency of Honduras?",
    "options": [
     "Honduran lempira",
-    "Kazakhstani tenge",
-    "Guyanese dollar",
-    "Tunisian dinar"
+    "Macedonian denar",
+    "Guinean franc",
+    "Georgian lari"
    ],
    "answer": 0,
    "fact": "What is the currency of Honduras? Answer: Honduran lempira.",
@@ -7497,10 +7497,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Dominica?",
    "options": [
-    "Panamanian balboa",
+    "Kyrgyz som",
     "Eastern Caribbean dollar",
-    "Lebanese pound",
-    "Belize dollar"
+    "Surinamese dollar",
+    "Malawian kwacha"
    ],
    "answer": 1,
    "fact": "What is the currency of Dominica? Answer: Eastern Caribbean dollar.",
@@ -7511,10 +7511,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Dominican Republic?",
    "options": [
-    "dalasi",
-    "Canadian dollar",
+    "Nepalese rupee",
+    "Swedish krona",
     "Dominican peso",
-    "Uzbek som"
+    "United States dollar"
    ],
    "answer": 2,
    "fact": "What is the currency of Dominican Republic? Answer: Dominican peso.",
@@ -7525,10 +7525,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Egypt?",
    "options": [
-    "kina",
-    "New Taiwan dollar",
+    "Cuban peso",
+    "Uruguayan peso",
     "Egyptian pound",
-    "Icelandic króna"
+    "Romanian leu"
    ],
    "answer": 2,
    "fact": "What is the currency of Egypt? Answer: Egyptian pound.",
@@ -7539,12 +7539,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Haiti?",
    "options": [
-    "Comorian franc",
-    "Moldovan leu",
-    "bir",
-    "gourde"
+    "Brunei dollar",
+    "Sudanese pound",
+    "gourde",
+    "rand"
    ],
-   "answer": 3,
+   "answer": 2,
    "fact": "What is the currency of Haiti? Answer: gourde.",
    "source_url": "https://www.wikidata.org/wiki/Q790"
   },
@@ -7554,9 +7554,9 @@
    "question": "What is the currency of El Salvador?",
    "options": [
     "Bitcoin",
-    "Ugandan shilling",
-    "Pakistani rupee",
-    "pound sterling"
+    "Somali shilling",
+    "Iranian rial",
+    "Swiss franc"
    ],
    "answer": 0,
    "fact": "What is the currency of El Salvador? Answer: Bitcoin.",
@@ -7567,12 +7567,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Iran?",
    "options": [
-    "Moroccan dirham",
+    "złoty",
+    "Cuban peso",
     "Iranian rial",
-    "Swedish krona",
-    "kina"
+    "United Arab Emirates dirham"
    ],
-   "answer": 1,
+   "answer": 2,
    "fact": "What is the currency of Iran? Answer: Iranian rial.",
    "source_url": "https://www.wikidata.org/wiki/Q794"
   },
@@ -7581,10 +7581,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Iraq?",
    "options": [
-    "Georgian lari",
+    "Honduran lempira",
     "Iraqi dinar",
-    "Somali shilling",
-    "Swiss franc"
+    "Tongan paʻanga",
+    "Danish krone"
    ],
    "answer": 1,
    "fact": "What is the currency of Iraq? Answer: Iraqi dinar.",
@@ -7595,9 +7595,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Costa Rica?",
    "options": [
-    "kina",
-    "Rwandan franc",
-    "Swiss franc",
+    "Cuban peso",
+    "Azerbaijani manat",
+    "Danish krone",
     "Costa Rican colón"
    ],
    "answer": 3,
@@ -7609,12 +7609,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Israel?",
    "options": [
-    "nakfa",
-    "new shekel",
-    "rand",
-    "Bangladeshi taka"
+    "Mongolian tögrög",
+    "Egyptian pound",
+    "Philippine peso",
+    "new shekel"
    ],
-   "answer": 1,
+   "answer": 3,
    "fact": "What is the currency of Israel? Answer: new shekel.",
    "source_url": "https://www.wikidata.org/wiki/Q801"
   },
@@ -7623,10 +7623,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Panama?",
    "options": [
-    "New Taiwan dollar",
+    "Uruguayan peso",
     "Panamanian balboa",
-    "Canadian dollar",
-    "Iranian rial"
+    "Swedish krona",
+    "Libyan dinar"
    ],
    "answer": 1,
    "fact": "What is the currency of Panama? Answer: Panamanian balboa.",
@@ -7638,9 +7638,9 @@
    "question": "What is the currency of Yemen?",
    "options": [
     "Yemeni rial",
-    "Indian rupee",
-    "boliviano",
-    "Armenian dram"
+    "hryvnia",
+    "Mozambican metical",
+    "Czech koruna"
    ],
    "answer": 0,
    "fact": "What is the currency of Yemen? Answer: Yemeni rial.",
@@ -7651,10 +7651,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Jordan?",
    "options": [
-    "Qatari riyal",
+    "Maldivian rufiyaa",
     "Jordanian dinar",
-    "Azerbaijani manat",
-    "Tuvaluan dollar"
+    "Uzbek som",
+    "leone"
    ],
    "answer": 1,
    "fact": "What is the currency of Jordan? Answer: Jordanian dinar.",
@@ -7665,10 +7665,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Nicaragua?",
    "options": [
-    "ariary",
+    "Samoan tālā",
     "Nicaraguan córdoba",
-    "Maldivian rufiyaa",
-    "Belarusian ruble"
+    "Mauritanian ouguiya",
+    "Aruban florin"
    ],
    "answer": 1,
    "fact": "What is the currency of Nicaragua? Answer: Nicaraguan córdoba.",
@@ -7679,12 +7679,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Kyrgyzstan?",
    "options": [
-    "sovereign bolivar",
     "Kyrgyz som",
-    "ariary",
-    "Moroccan dirham"
+    "Samoan tālā",
+    "Zambian Kwacha",
+    "United Arab Emirates dirham"
    ],
-   "answer": 1,
+   "answer": 0,
    "fact": "What is the currency of Kyrgyzstan? Answer: Kyrgyz som.",
    "source_url": "https://www.wikidata.org/wiki/Q813"
   },
@@ -7693,9 +7693,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Kuwait?",
    "options": [
-    "Malawian kwacha",
-    "Brazilian réis",
-    "Bahraini dinar",
+    "Mauritian rupee",
+    "Kiribati dollar",
+    "kyat",
     "Kuwaiti dinar"
    ],
    "answer": 3,
@@ -7707,10 +7707,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Laos?",
    "options": [
-    "Kenyan shilling",
-    "Qatari riyal",
+    "dalasi",
+    "Maldivian rufiyaa",
     "Lao kip",
-    "Brunei dollar"
+    "Qatari riyal"
    ],
    "answer": 2,
    "fact": "What is the currency of Laos? Answer: Lao kip.",
@@ -7721,10 +7721,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Lebanon?",
    "options": [
-    "kina",
-    "Somali shilling",
+    "Cuban peso",
+    "Tongan paʻanga",
     "Lebanese pound",
-    "Bitcoin"
+    "Norwegian krone"
    ],
    "answer": 2,
    "fact": "What is the currency of Lebanon? Answer: Lebanese pound.",
@@ -7735,9 +7735,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Maldives?",
    "options": [
-    "Mauritanian ouguiya",
-    "Brunei dollar",
-    "East Timor centavo coins",
+    "Nicaraguan córdoba",
+    "Qatari riyal",
+    "Caribbean guilder",
     "Maldivian rufiyaa"
    ],
    "answer": 3,
@@ -7749,10 +7749,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Malaysia?",
    "options": [
-    "Swiss franc",
-    "Bahraini dinar",
+    "Danish krone",
+    "kyat",
     "Malaysian ringgit",
-    "euro"
+    "sovereign bolivar"
    ],
    "answer": 2,
    "fact": "What is the currency of Malaysia? Answer: Malaysian ringgit.",
@@ -7764,9 +7764,9 @@
    "question": "What is the currency of Myanmar?",
    "options": [
     "kyat",
-    "sovereign bolivar",
-    "Iraqi dinar",
-    "Macedonian denar"
+    "Zambian Kwacha",
+    "Kuwaiti dinar",
+    "baht"
    ],
    "answer": 0,
    "fact": "What is the currency of Myanmar? Answer: kyat.",
@@ -7777,10 +7777,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Nepal?",
    "options": [
-    "pound sterling",
+    "Swiss franc",
     "Nepalese rupee",
-    "Singapore dollar",
-    "euro"
+    "Faroese króna",
+    "sovereign bolivar"
    ],
    "answer": 1,
    "fact": "What is the currency of Nepal? Answer: Nepalese rupee.",
@@ -7792,9 +7792,9 @@
    "question": "What is the currency of Oman?",
    "options": [
     "Omani rial",
-    "Panamanian balboa",
-    "Bahamian dollar",
-    "Kenyan shilling"
+    "Malawian kwacha",
+    "Barbadian dollar",
+    "dalasi"
    ],
    "answer": 0,
    "fact": "What is the currency of Oman? Answer: Omani rial.",
@@ -7806,9 +7806,9 @@
    "question": "What is the currency of Pakistan?",
    "options": [
     "Pakistani rupee",
-    "yen",
-    "renminbi",
-    "Saudi riyal"
+    "Central African CFA franc",
+    "rupiah",
+    "Tajikistani somoni"
    ],
    "answer": 0,
    "fact": "What is the currency of Pakistan? Answer: Pakistani rupee.",
@@ -7819,10 +7819,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Saudi Arabia?",
    "options": [
-    "Kiribati dollar",
+    "North Korean won",
     "Saudi riyal",
-    "peso",
-    "won"
+    "Rwandan franc",
+    "Namibian dollar"
    ],
    "answer": 1,
    "fact": "What is the currency of Saudi Arabia? Answer: Saudi riyal.",
@@ -7833,9 +7833,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Sri Lanka?",
    "options": [
-    "boliviano",
-    "Trinidad and Tobago dollar",
-    "sovereign bolivar",
+    "Mozambican metical",
+    "Zambian Kwacha",
+    "Costa Rican colón",
     "Sri Lankan rupee"
    ],
    "answer": 3,
@@ -7848,9 +7848,9 @@
    "question": "What is the currency of Syria?",
    "options": [
     "Syrian pound",
-    "Guyanese dollar",
-    "Colombian peso",
-    "Uzbek som"
+    "Guinean franc",
+    "pound sterling",
+    "United States dollar"
    ],
    "answer": 0,
    "fact": "What is the currency of Syria? Answer: Syrian pound.",
@@ -7861,9 +7861,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Tajikistan?",
    "options": [
+    "Iranian rial",
     "Pakistani rupee",
-    "Botswana pula",
-    "Nicaraguan córdoba",
+    "quetzal",
     "Tajikistani somoni"
    ],
    "answer": 3,
@@ -7875,10 +7875,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Taiwan?",
    "options": [
-    "leone",
-    "Bahamian dollar",
+    "Tanzanian shilling",
+    "Barbadian dollar",
     "New Taiwan dollar",
-    "quetzal"
+    "Paraguayan guaraní"
    ],
    "answer": 2,
    "fact": "What is the currency of Taiwan? Answer: New Taiwan dollar.",
@@ -7889,10 +7889,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Thailand?",
    "options": [
-    "Solomon Islands dollar",
+    "Tunisian dinar",
     "baht",
-    "Liberian dollar",
-    "Swedish krona"
+    "South Sudanese pound",
+    "złoty"
    ],
    "answer": 1,
    "fact": "What is the currency of Thailand? Answer: baht.",
@@ -7903,9 +7903,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Turkmenistan?",
    "options": [
-    "Serbian dinar",
     "Turkish lira",
-    "Swiss franc",
+    "Brazilian real",
+    "Danish krone",
     "Turkmenistan new manat"
    ],
    "answer": 3,
@@ -7917,12 +7917,12 @@
    "topic": "country_currency",
    "question": "What is the currency of United Arab Emirates?",
    "options": [
-    "Ghana cedi",
     "United Arab Emirates dirham",
-    "Fijian dollar",
-    "Honduran lempira"
+    "Seychellois rupee",
+    "peso",
+    "Botswana pula"
    ],
-   "answer": 1,
+   "answer": 0,
    "fact": "What is the currency of United Arab Emirates? Answer: United Arab Emirates dirham.",
    "source_url": "https://www.wikidata.org/wiki/Q878"
   },
@@ -7931,9 +7931,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Vietnam?",
    "options": [
-    "Jamaican dollar",
-    "Tajikistani somoni",
-    "Indian rupee",
+    "Panamanian balboa",
+    "Chilean peso",
+    "hryvnia",
     "Vietnamese đồng"
    ],
    "answer": 3,
@@ -7946,9 +7946,9 @@
    "question": "What is the currency of South Korea?",
    "options": [
     "won",
-    "forint",
-    "Aruban florin",
-    "Vietnamese đồng"
+    "Congolese franc",
+    "Burundian franc",
+    "Iraqi dinar"
    ],
    "answer": 0,
    "fact": "What is the currency of South Korea? Answer: won.",
@@ -7960,9 +7960,9 @@
    "question": "What is the currency of Afghanistan?",
    "options": [
     "afghani",
-    "lilangeni",
-    "baht",
-    "Tuvaluan dollar"
+    "Turkmenistan new manat",
+    "convertible mark",
+    "leone"
    ],
    "answer": 0,
    "fact": "What is the currency of Afghanistan? Answer: afghani.",
@@ -7973,12 +7973,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Bangladesh?",
    "options": [
-    "Egyptian pound",
-    "Brazilian real",
-    "kyat",
-    "Bangladeshi taka"
+    "afghani",
+    "Kazakhstani tenge",
+    "Bangladeshi taka",
+    "Lebanese pound"
    ],
-   "answer": 3,
+   "answer": 2,
    "fact": "What is the currency of Bangladesh? Answer: Bangladeshi taka.",
    "source_url": "https://www.wikidata.org/wiki/Q902"
   },
@@ -7987,9 +7987,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Mali?",
    "options": [
-    "North Korean won",
-    "ariary",
-    "Azerbaijani manat",
+    "Canadian dollar",
+    "Samoan tālā",
+    "Uzbek som",
     "West African CFA franc"
    ],
    "answer": 3,
@@ -8001,10 +8001,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Angola?",
    "options": [
-    "dalasi",
-    "Argentine convertible peso",
+    "Nepalese rupee",
+    "Algerian dinar",
     "kwanza",
-    "United Arab Emirates dirham"
+    "boliviano"
    ],
    "answer": 2,
    "fact": "What is the currency of Angola? Answer: kwanza.",
@@ -8016,9 +8016,9 @@
    "question": "What is the currency of Bhutan?",
    "options": [
     "ngultrum",
-    "Saudi riyal",
-    "bir",
-    "Guinean franc"
+    "Tajikistani somoni",
+    "Brunei dollar",
+    "CFP Franc"
    ],
    "answer": 0,
    "fact": "What is the currency of Bhutan? Answer: ngultrum.",
@@ -8029,10 +8029,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Brunei?",
    "options": [
-    "Tongan paʻanga",
-    "Rwandan franc",
+    "forint",
+    "Azerbaijani manat",
     "Brunei dollar",
-    "Georgian lari"
+    "Honduran lempira"
    ],
    "answer": 2,
    "fact": "What is the currency of Brunei? Answer: Brunei dollar.",
@@ -8043,12 +8043,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Tanzania?",
    "options": [
-    "riel",
-    "Tanzanian shilling",
-    "boliviano",
-    "Qatari riyal"
+    "Mozambican metical",
+    "Maldivian rufiyaa",
+    "bir",
+    "Tanzanian shilling"
    ],
-   "answer": 1,
+   "answer": 3,
    "fact": "What is the currency of Tanzania? Answer: Tanzanian shilling.",
    "source_url": "https://www.wikidata.org/wiki/Q924"
   },
@@ -8057,10 +8057,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Philippines?",
    "options": [
-    "Congolese franc",
+    "lilangeni",
     "Philippine peso",
-    "Ghana cedi",
-    "Central African CFA franc"
+    "Botswana pula",
+    "SOV"
    ],
    "answer": 1,
    "fact": "What is the currency of Philippines? Answer: Philippine peso.",
@@ -8071,9 +8071,9 @@
    "topic": "country_currency",
    "question": "What is the currency of Central African Republic?",
    "options": [
-    "Egyptian pound",
     "afghani",
-    "Uzbek som",
+    "Argentine convertible peso",
+    "United States dollar",
     "Central African CFA franc"
    ],
    "answer": 3,
@@ -8085,10 +8085,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Togo?",
    "options": [
-    "Dominican peso",
+    "Liberian dollar",
     "West African CFA franc",
-    "pound sterling",
-    "Bahraini dinar"
+    "Swiss franc",
+    "kyat"
    ],
    "answer": 1,
    "fact": "What is the currency of Togo? Answer: West African CFA franc.",
@@ -8099,10 +8099,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Tunisia?",
    "options": [
-    "Bitcoin",
-    "Tongan paʻanga",
+    "Norwegian krone",
+    "forint",
     "Tunisian dinar",
-    "Barbadian dollar"
+    "Bangladeshi taka"
    ],
    "answer": 2,
    "fact": "What is the currency of Tunisia? Answer: Tunisian dinar.",
@@ -8113,10 +8113,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Zambia?",
    "options": [
-    "Singapore dollar",
-    "Swedish krona",
+    "Faroese króna",
+    "złoty",
     "Zambian Kwacha",
-    "Central African CFA franc"
+    "SOV"
    ],
    "answer": 2,
    "fact": "What is the currency of Zambia? Answer: Zambian Kwacha.",
@@ -8127,10 +8127,10 @@
    "topic": "country_currency",
    "question": "What is the currency of South Sudan?",
    "options": [
-    "São Tomé and Príncipe dobra",
+    "Bahamian dollar",
     "South Sudanese pound",
-    "Qatari riyal",
-    "afghani"
+    "Maldivian rufiyaa",
+    "Argentine convertible peso"
    ],
    "answer": 1,
    "fact": "What is the currency of South Sudan? Answer: South Sudanese pound.",
@@ -8142,9 +8142,9 @@
    "question": "What is the currency of Mexico?",
    "options": [
     "peso",
-    "Australian dollar",
-    "New Taiwan dollar",
-    "bir"
+    "Eastern Caribbean dollar",
+    "Uruguayan peso",
+    "Brunei dollar"
    ],
    "answer": 0,
    "fact": "What is the currency of Mexico? Answer: peso.",
@@ -8155,10 +8155,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Benin?",
    "options": [
-    "Zambian Kwacha",
+    "Indian rupee",
     "West African CFA franc",
-    "Serbian dinar",
-    "Qatari riyal"
+    "Turkish lira",
+    "Maldivian rufiyaa"
    ],
    "answer": 1,
    "fact": "What is the currency of Benin? Answer: West African CFA franc.",
@@ -8169,10 +8169,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Botswana?",
    "options": [
-    "Syrian pound",
+    "Yemeni rial",
     "Botswana pula",
-    "Argentine convertible peso",
-    "Serbian dinar"
+    "Algerian dinar",
+    "Turkish lira"
    ],
    "answer": 1,
    "fact": "What is the currency of Botswana? Answer: Botswana pula.",
@@ -8183,12 +8183,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Burkina Faso?",
    "options": [
-    "Russian ruble",
-    "West African CFA franc",
-    "bir",
-    "Albanian lek"
+    "Armenian dram",
+    "Brunei dollar",
+    "Tuvaluan dollar",
+    "West African CFA franc"
    ],
-   "answer": 1,
+   "answer": 3,
    "fact": "What is the currency of Burkina Faso? Answer: West African CFA franc.",
    "source_url": "https://www.wikidata.org/wiki/Q965"
   },
@@ -8197,10 +8197,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Burundi?",
    "options": [
-    "Brunei dollar",
-    "Norwegian krone",
+    "Qatari riyal",
+    "New Zealand dollar",
     "Burundian franc",
-    "forint"
+    "Congolese franc"
    ],
    "answer": 2,
    "fact": "What is the currency of Burundi? Answer: Burundian franc.",
@@ -8212,9 +8212,9 @@
    "question": "What is the currency of Comoros?",
    "options": [
     "Comorian franc",
-    "Surinamese dollar",
-    "peso",
-    "Tunisian dinar"
+    "won",
+    "Rwandan franc",
+    "Georgian lari"
    ],
    "answer": 0,
    "fact": "What is the currency of Comoros? Answer: Comorian franc.",
@@ -8225,10 +8225,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Republic of the Congo?",
    "options": [
-    "Guinean franc",
+    "CFP Franc",
     "Central African CFA franc",
-    "Namibian dollar",
-    "Bahamian dollar"
+    "Kenyan shilling",
+    "Barbadian dollar"
    ],
    "answer": 1,
    "fact": "What is the currency of Republic of the Congo? Answer: Central African CFA franc.",
@@ -8239,10 +8239,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Democratic Republic of the Congo?",
    "options": [
-    "Albanian lek",
-    "Bahraini dinar",
+    "Armenian dram",
+    "kyat",
     "Congolese franc",
-    "Czech koruna"
+    "new shekel"
    ],
    "answer": 2,
    "fact": "What is the currency of Democratic Republic of the Congo? Answer: Congolese franc.",
@@ -8253,12 +8253,12 @@
    "topic": "country_currency",
    "question": "What is the currency of Djibouti?",
    "options": [
-    "Turkmenistan new manat",
-    "Algerian dinar",
+    "Namibian dollar",
     "Djiboutian franc",
-    "won"
+    "Saudi riyal",
+    "euro"
    ],
-   "answer": 2,
+   "answer": 1,
    "fact": "What is the currency of Djibouti? Answer: Djiboutian franc.",
    "source_url": "https://www.wikidata.org/wiki/Q977"
   },
@@ -8267,10 +8267,10 @@
    "topic": "country_currency",
    "question": "What is the currency of Equatorial Guinea?",
    "options": [
-    "South Sudanese pound",
-    "Algerian dinar",
+    "Colombian peso",
+    "Saudi riyal",
     "Central African CFA franc",
-    "New Taiwan dollar"
+    "Uruguayan peso"
    ],
    "answer": 2,
    "fact": "What is the currency of Equatorial Guinea? Answer: Central African CFA franc.",
@@ -8282,9 +8282,9 @@
    "question": "What is the currency of Eritrea?",
    "options": [
     "nakfa",
-    "Swedish krona",
-    "Congolese franc",
-    "Tongan paʻanga"
+    "złoty",
+    "lilangeni",
+    "forint"
    ],
    "answer": 0,
    "fact": "What is the currency of Eritrea? Answer: nakfa.",
@@ -11980,7 +11980,7 @@
     "National Council",
     "Parliament of Kazakhstan",
     "National Assembly of Armenia",
-    "The Knesset"
+    "Knesset"
    ],
    "answer": 0,
    "fact": "What is the parliament of Monaco called? Answer: National Council.",
@@ -12218,7 +12218,7 @@
     "Parliament of Albania",
     "National Parliament",
     "National Assembly of Seychelles",
-    "The Knesset"
+    "Knesset"
    ],
    "answer": 1,
    "fact": "What is the parliament of Timor-Leste called? Answer: National Parliament.",
@@ -12273,7 +12273,7 @@
    "options": [
     "Jatiya Sangsad",
     "National Assembly",
-    "The Knesset",
+    "Knesset",
     "National Assembly of Nigeria"
    ],
    "answer": 1,
@@ -12343,7 +12343,7 @@
    "options": [
     "House of Representatives",
     "Islamic Consultative Assembly",
-    "The Knesset",
+    "Knesset",
     "Parliament of Kenya"
    ],
    "answer": 1,
@@ -12355,13 +12355,13 @@
    "topic": "country_legislature",
    "question": "What is the parliament of Israel called?",
    "options": [
-    "The Knesset",
+    "Knesset",
     "Bundesrat",
     "Parliament of Bhutan",
     "Parliament of Cambodia"
    ],
    "answer": 0,
-   "fact": "What is the parliament of Israel called? Answer: The Knesset.",
+   "fact": "What is the parliament of Israel called? Answer: Knesset.",
    "source_url": "https://www.wikidata.org/wiki/Q801"
   },
   {
