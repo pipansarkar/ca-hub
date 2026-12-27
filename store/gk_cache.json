@@ -365,7 +365,7 @@
 "facts": []
 },
 "organisation:True:department of posts": {
-"at": "2026-11-26",
+"at": "2026-12-27",
 "facts": [
 {
 "en": "Headquarters of India Post: New Delhi",
@@ -672,7 +672,7 @@
 ]
 },
 "state:True:gujarat": {
-"at": "2026-11-26",
+"at": "2026-12-27",
 "facts": [
 {
 "en": "Capital of Gujarat: Gandhinagar",
@@ -5848,6 +5848,10 @@
 "facts": []
 },
 "organisation:True:national stock exchange": {
+"at": "2026-12-27",
+"facts": []
+},
+"organisation:True:ahmedabad municipal corporation": {
 "at": "2026-12-27",
 "facts": []
 }
