@@ -5,6 +5,161 @@
    "date": "2026-12-27",
    "items": [
     {
+     "id": "236dcfb8ca57",
+     "date": "2026-12-27",
+     "time": "2026-12-27T17:37+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "MEA",
+     "source_url": "https://www.mea.gov.in/press-releases?dtl/42085/Prime_Minister_calls_on_His_Majesty_King_Philippe_of_Belgium",
+     "text": {
+      "title": "Prime Minister Modi meets King Philippe of Belgium in Brussels",
+      "one_liner": "Prime Minister Shri Narendra Modi met His Majesty King Philippe of Belgium at the Castle of Laeken on 17 December 2026.",
+      "summary": "Prime Minister Shri Narendra Modi called on His Majesty King Philippe, King of the Belgians at the Castle of Laeken on 17 December 2026. Both leaders discussed bilateral relations, trade, ports, connectivity, clean energy, defence, research, and innovation. They highlighted the India-Belgium Strategic Partnership. The nations will mark 80 years of diplomatic relations in 2027.",
+      "key_points": [
+       "Date of meeting: 17 December 2026",
+       "Venue: Castle of Laeken, Brussels",
+       "Leaders involved: Prime Minister Shri Narendra Modi and King Philippe of Belgium",
+       "Milestone: 80 years of diplomatic relations to be marked in 2027"
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where did Prime Minister Narendra Modi meet King Philippe of Belgium on 17 December 2026?",
+       "options": [
+        "Royal Palace of Brussels",
+        "Castle of Laeken",
+        "Binnenhof",
+        "Grand Place"
+       ],
+       "answer": 1,
+       "explanation": "Prime Minister Narendra Modi called on King Philippe at the Castle of Laeken on 17 December 2026."
+      },
+      {
+       "question": "In which year will India and Belgium mark 80 years of diplomatic relations?",
+       "options": [
+        "2026",
+        "2027",
+        "2028",
+        "2030"
+       ],
+       "answer": 1,
+       "explanation": "The release notes that India and Belgium will mark 80 years of diplomatic relations in 2027."
+      }
+     ],
+     "mcq": {
+      "question": "Where did Prime Minister Narendra Modi meet King Philippe of Belgium on 17 December 2026?",
+      "options": [
+       "Royal Palace of Brussels",
+       "Castle of Laeken",
+       "Binnenhof",
+       "Grand Place"
+      ],
+      "answer": 1,
+      "explanation": "Prime Minister Narendra Modi called on King Philippe at the Castle of Laeken on 17 December 2026."
+     },
+     "gk": [
+      "Capital of Belgium: Brussels",
+      "Currency of Belgium: euro"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Prime Minister Modi meets King Philippe of Belgium in Brussels",
+      "one_liner": "Prime Minister Shri Narendra Modi met His Majesty King Philippe of Belgium at the Castle of Laeken on 17 December 2026.",
+      "summary": "Prime Minister Shri Narendra Modi called on His Majesty King Philippe, King of the Belgians at the Castle of Laeken on 17 December 2026. Both leaders discussed bilateral relations, trade, ports, connectivity, clean energy, defence, research, and innovation. They highlighted the India-Belgium Strategic Partnership. The nations will mark 80 years of diplomatic relations in 2027.",
+      "key_points": [
+       "Date of meeting: 17 December 2026",
+       "Venue: Castle of Laeken, Brussels",
+       "Leaders involved: Prime Minister Shri Narendra Modi and King Philippe of Belgium",
+       "Milestone: 80 years of diplomatic relations to be marked in 2027"
+      ]
+     }
+    },
+    {
+     "id": "ee8798db56fb",
+     "date": "2026-12-27",
+     "time": "2026-12-27T17:37+05:30",
+     "category": "national",
+     "region": "jammu_kashmir",
+     "state": "Jammu and Kashmir",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "Railways",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355669",
+     "text": {
+      "title": "Final Location Survey sanctioned for Bilawar-Basohli-Bani-Bhaderwah Rail Line",
+      "one_liner": "Union Minister Dr. Jitendra Singh discussed the proposed Bilawar-Basoli-Bani-Bhaderwah railway line with Railway Minister Ashwini Vaishnaw.",
+      "summary": "Union Minister Dr. Jitendra Singh took up the railway connectivity proposal for the Bilawar-Basoli-Bani-Bhaderwah belt of Jammu & Kashmir with Railway Minister Ashwini Vaishnaw. The proposed lines include Azizpur-Kathua-Bilawar-Manwal and Bilawar-Basohli-Bani-Bhaderwah. The Final Location Survey (FLS) for these proposed new lines is being sanctioned. Dr. Singh highlighted the unprecedented expansion of railway infrastructure in Jammu & Kashmir.",
+      "key_points": [
+       "Proposed rail routes: Azizpur-Kathua-Bilawar-Manwal and Bilawar-Basohli-Bani-Bhaderwah",
+       "Action taken: Final Location Survey (FLS) is being sanctioned",
+       "Ministers involved: Dr. Jitendra Singh and Ashwini Vaishnaw",
+       "Region: Jammu & Kashmir"
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which railway line proposal was discussed by Dr. Jitendra Singh with the Railway Minister?",
+       "options": [
+        "Bilawar-Basohli-Bani-Bhaderwah New Line",
+        "Baramulla-Kulgam New Line",
+        "Anantnag-Poonch New Line",
+        "Jammu-Rajouri New Line"
+       ],
+       "answer": 0,
+       "explanation": "Dr. Jitendra Singh took up the proposal for the Bilawar-Basoli-Bani-Bhaderwah railway connectivity with the Railway Minister."
+      },
+      {
+       "question": "What key survey is being sanctioned for the proposed new railway lines in the J&K belt?",
+       "options": [
+        "Preliminary Engineering Survey",
+        "Final Location Survey (FLS)",
+        "Traffic Feasibility Survey",
+        "Environmental Impact Survey"
+       ],
+       "answer": 1,
+       "explanation": "The text states that the Final Location Survey (FLS) for these proposed new railway lines is being sanctioned."
+      }
+     ],
+     "mcq": {
+      "question": "Which railway line proposal was discussed by Dr. Jitendra Singh with the Railway Minister?",
+      "options": [
+       "Bilawar-Basohli-Bani-Bhaderwah New Line",
+       "Baramulla-Kulgam New Line",
+       "Anantnag-Poonch New Line",
+       "Jammu-Rajouri New Line"
+      ],
+      "answer": 0,
+      "explanation": "Dr. Jitendra Singh took up the proposal for the Bilawar-Basoli-Bani-Bhaderwah railway connectivity with the Railway Minister."
+     },
+     "gk": [
+      "Headquarters of Ministry of Science and Technology: New Delhi",
+      "Ministry of Science and Technology was established in 1971",
+      "Capital of Jammu and Kashmir: Srinagar"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Final Location Survey sanctioned for Bilawar-Basohli-Bani-Bhaderwah Rail Line",
+      "one_liner": "Union Minister Dr. Jitendra Singh discussed the proposed Bilawar-Basoli-Bani-Bhaderwah railway line with Railway Minister Ashwini Vaishnaw.",
+      "summary": "Union Minister Dr. Jitendra Singh took up the railway connectivity proposal for the Bilawar-Basoli-Bani-Bhaderwah belt of Jammu & Kashmir with Railway Minister Ashwini Vaishnaw. The proposed lines include Azizpur-Kathua-Bilawar-Manwal and Bilawar-Basohli-Bani-Bhaderwah. The Final Location Survey (FLS) for these proposed new lines is being sanctioned. Dr. Singh highlighted the unprecedented expansion of railway infrastructure in Jammu & Kashmir.",
+      "key_points": [
+       "Proposed rail routes: Azizpur-Kathua-Bilawar-Manwal and Bilawar-Basohli-Bani-Bhaderwah",
+       "Action taken: Final Location Survey (FLS) is being sanctioned",
+       "Ministers involved: Dr. Jitendra Singh and Ashwini Vaishnaw",
+       "Region: Jammu & Kashmir"
+      ]
+     }
+    },
+    {
      "id": "749c6f6934ae",
      "date": "2026-12-27",
      "time": "2026-12-27T13:41+05:30",
@@ -21245,82 +21400,6 @@
        "First institution in Eastern India to use ID-NAT technology.",
        "Detects HIV, Hepatitis B, and Hepatitis C.",
        "Benefits patients with Thalassemia, Sickle Cell, and oncology needs."
-      ]
-     }
-    },
-    {
-     "id": "236dcfb8ca57",
-     "date": "2026-12-17",
-     "time": "2026-12-17T15:26+05:30",
-     "category": "international",
-     "region": "national",
-     "state": "",
-     "tags": [
-      "UPSC",
-      "SSC"
-     ],
-     "source_name": "MEA",
-     "source_url": "https://www.mea.gov.in/press-releases?dtl/42085/Prime_Minister_calls_on_His_Majesty_King_Philippe_of_Belgium",
-     "text": {
-      "title": "Prime Minister Meets King Philippe of Belgium",
-      "one_liner": "Prime Minister Narendra Modi met King Philippe of Belgium to discuss strengthening bilateral relations and strategic cooperation.",
-      "summary": "Prime Minister Shri Narendra Modi met His Majesty King Philippe of Belgium at the Castle of Laeken on 17 December 2026. The leaders reviewed the friendly relations between India and Belgium, focusing on trade, ports, connectivity, clean energy, defence, and innovation. They highlighted the importance of the India-Belgium Strategic Partnership. The meeting precedes the 80th anniversary of diplomatic relations between the two nations, which will be marked in 2027.",
-      "key_points": [
-       "Meeting held at the Castle of Laeken.",
-       "Date of meeting: 17 December 2026.",
-       "Focus areas: Clean energy, defence, research, and innovation.",
-       "80 years of diplomatic relations to be marked in 2027."
-      ]
-     },
-     "mcqs": [
-      {
-       "question": "Where did the meeting between the Prime Minister and King Philippe take place?",
-       "options": [
-        "New Delhi",
-        "Brussels",
-        "Castle of Laeken",
-        "Antwerp"
-       ],
-       "answer": 2,
-       "explanation": "The meeting took place at the Castle of Laeken."
-      },
-      {
-       "question": "In which year will India and Belgium mark 80 years of diplomatic relations?",
-       "options": [
-        "2026",
-        "2027",
-        "2028",
-        "2029"
-       ],
-       "answer": 1,
-       "explanation": "The two countries will mark 80 years of diplomatic relations in 2027."
-      }
-     ],
-     "mcq": {
-      "question": "Where did the meeting between the Prime Minister and King Philippe take place?",
-      "options": [
-       "New Delhi",
-       "Brussels",
-       "Castle of Laeken",
-       "Antwerp"
-      ],
-      "answer": 2,
-      "explanation": "The meeting took place at the Castle of Laeken."
-     },
-     "gk": [
-      "Capital of Belgium: Brussels",
-      "Currency of Belgium: euro"
-     ],
-     "importance": 5,
-     "en": {
-      "title": "Prime Minister Meets King Philippe of Belgium",
-      "one_liner": "Prime Minister Narendra Modi met King Philippe of Belgium to discuss strengthening bilateral relations and strategic cooperation.",
-      "summary": "Prime Minister Shri Narendra Modi met His Majesty King Philippe of Belgium at the Castle of Laeken on 17 December 2026. The leaders reviewed the friendly relations between India and Belgium, focusing on trade, ports, connectivity, clean energy, defence, and innovation. They highlighted the importance of the India-Belgium Strategic Partnership. The meeting precedes the 80th anniversary of diplomatic relations between the two nations, which will be marked in 2027.",
-      "key_points": [
-       "Meeting held at the Castle of Laeken.",
-       "Date of meeting: 17 December 2026.",
-       "Focus areas: Clean energy, defence, research, and innovation.",
-       "80 years of diplomatic relations to be marked in 2027."
       ]
      }
     },
