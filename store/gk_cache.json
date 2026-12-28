@@ -472,7 +472,7 @@
 "facts": []
 },
 "organisation:True:national bank for agriculture and rural development": {
-"at": "2026-11-26",
+"at": "2026-12-28",
 "facts": [
 {
 "en": "Headquarters of National Bank for Agriculture and Rural Development: Mumbai",
@@ -505,7 +505,7 @@
 ]
 },
 "organisation:True:ministry of statistics and programme implementation": {
-"at": "2026-11-26",
+"at": "2026-12-28",
 "facts": []
 },
 "organisation:True:data security council of india": {
@@ -777,7 +777,7 @@
 "facts": []
 },
 "organisation:True:department of administrative reforms and public grievances": {
-"at": "2026-11-26",
+"at": "2026-12-28",
 "facts": []
 },
 "organisation:True:national highways authority of india": {
@@ -785,7 +785,7 @@
 "facts": []
 },
 "organisation:True:ministry of road transport and highways": {
-"at": "2026-11-26",
+"at": "2026-12-28",
 "facts": []
 },
 "organisation:True:csir-indian institute of integrative medicine": {
@@ -878,7 +878,7 @@
 "facts": []
 },
 "organisation:True:reserve bank of india": {
-"at": "2026-11-26",
+"at": "2026-12-28",
 "facts": [
 {
 "en": "Headquarters of Reserve Bank of India: Mumbai",
@@ -923,7 +923,7 @@
 "facts": []
 },
 "organisation:True:ministry of commerce and industry": {
-"at": "2026-11-27",
+"at": "2026-12-28",
 "facts": []
 },
 "organisation:True:competition commission of india": {
@@ -5882,5 +5882,46 @@
 "organisation:True:credit guarantee fund trust for micro and small enterprises": {
 "at": "2026-12-28",
 "facts": []
+},
+"organisation:True:deendayal port authority": {
+"at": "2026-12-28",
+"facts": []
+},
+"organisation:True:essar ports limited": {
+"at": "2026-12-28",
+"facts": []
+},
+"organisation:True:all india institute of medical sciences jodhpur": {
+"at": "2026-12-28",
+"facts": []
+},
+"organisation:True:allahabad district co-operative bank ltd.": {
+"at": "2026-12-28",
+"facts": []
+},
+"organisation:True:wardha district central co-operative bank ltd.": {
+"at": "2026-12-28",
+"facts": []
+},
+"organisation:True:up money limited": {
+"at": "2026-12-28",
+"facts": []
+},
+"organisation:True:vishwakalyan sahakara bank niyamit co-operative bank limited": {
+"at": "2026-12-28",
+"facts": []
+},
+"organisation:False:world intellectual property organization": {
+"at": "2026-12-28",
+"facts": [
+{
+"en": "Headquarters of World Intellectual Property Organization: Geneva",
+"bn": "বিশ্ব মেধাসম্পদ সংস্থা-এর সদর দপ্তর: জেনেভা"
+},
+{
+"en": "World Intellectual Property Organization was established in 1967",
+"bn": "বিশ্ব মেধাসম্পদ সংস্থা প্রতিষ্ঠিত হয় 1967 সালে"
+}
+]
 }
 }

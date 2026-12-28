@@ -2,6 +2,83 @@
  "date": "2026-12-27",
  "items": [
   {
+   "id": "d0913b5bb860",
+   "date": "2026-12-27",
+   "time": "2026-12-28T19:14+05:30",
+   "category": "culture",
+   "region": "sikkim",
+   "state": "Sikkim",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "WBCS",
+    "SSC"
+   ],
+   "source_name": "PIB Gangtok",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355935",
+   "text": {
+    "title": "PM Modi Highlights Sikkim’s Dalle Khursani in Mann Ki Baat",
+    "one_liner": "Prime Minister Narendra Modi highlighted Sikkim’s GI-tagged Dalle Khursani chilli in the 141st episode of Mann Ki Baat.",
+    "summary": "Prime Minister Narendra Modi spotlighted Sikkim's indigenous Dalle Khursani chilli during the 141st episode of Mann Ki Baat. Known for its intense pungency, Scoville Heat Units ranging from 1,00,000 to 3,50,000, and fruity flavor, Dalle Khursani received a Geographical Indication tag in 2020. The Prime Minister emphasized its export potential and the growing popularity of value-added products like chilli sauces, encouraging citizens to embrace local products and support farmers.",
+    "key_points": [
+     "Highlighted in the 141st episode of Mann Ki Baat.",
+     "Dalle Khursani received its Geographical Indication tag in the year 2020.",
+     "Scoville Heat Units of Dalle Khursani range from 1,00,000 to 3,50,000.",
+     "First-ever export of GI-tagged Dalle Chilly from Sikkim went to the Solomon Islands in March 2025."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "In which year did Sikkim's Dalle Chilly receive its Geographical Indication (GI) tag?",
+     "options": [
+      "2018",
+      "2020",
+      "2022",
+      "2024"
+     ],
+     "answer": 1,
+     "explanation": "Dalle Chilly received the Geographical Indication tag in 2020 from the Department for Promotion of Industry and Internal Trade."
+    },
+    {
+     "question": "What is the approximate Scoville Heat Units (SHU) range of Dalle Khursani?",
+     "options": [
+      "10,000 to 50,000",
+      "1,00,000 to 3,50,000",
+      "5,00,000 to 8,00,000",
+      "10,00,000 to 15,00,000"
+     ],
+     "answer": 1,
+     "explanation": "The Scoville Heat Units of Dalle Khursani range from 1,00,000 to 3,50,000."
+    }
+   ],
+   "mcq": {
+    "question": "In which year did Sikkim's Dalle Chilly receive its Geographical Indication (GI) tag?",
+    "options": [
+     "2018",
+     "2020",
+     "2022",
+     "2024"
+    ],
+    "answer": 1,
+    "explanation": "Dalle Chilly received the Geographical Indication tag in 2020 from the Department for Promotion of Industry and Internal Trade."
+   },
+   "gk": [
+    "Capital of Sikkim: Gangtok"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "PM Modi Highlights Sikkim’s Dalle Khursani in Mann Ki Baat",
+    "one_liner": "Prime Minister Narendra Modi highlighted Sikkim’s GI-tagged Dalle Khursani chilli in the 141st episode of Mann Ki Baat.",
+    "summary": "Prime Minister Narendra Modi spotlighted Sikkim's indigenous Dalle Khursani chilli during the 141st episode of Mann Ki Baat. Known for its intense pungency, Scoville Heat Units ranging from 1,00,000 to 3,50,000, and fruity flavor, Dalle Khursani received a Geographical Indication tag in 2020. The Prime Minister emphasized its export potential and the growing popularity of value-added products like chilli sauces, encouraging citizens to embrace local products and support farmers.",
+    "key_points": [
+     "Highlighted in the 141st episode of Mann Ki Baat.",
+     "Dalle Khursani received its Geographical Indication tag in the year 2020.",
+     "Scoville Heat Units of Dalle Khursani range from 1,00,000 to 3,50,000.",
+     "First-ever export of GI-tagged Dalle Chilly from Sikkim went to the Solomon Islands in March 2025."
+    ]
+   }
+  },
+  {
    "id": "c8f86632d919",
    "date": "2026-12-27",
    "time": "2026-12-27T21:34+05:30",
