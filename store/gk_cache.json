@@ -239,7 +239,7 @@
 ]
 },
 "organisation:False:united states navy": {
-"at": "2026-11-26",
+"at": "2026-12-28",
 "facts": [
 {
 "en": "Headquarters of United States Navy: The Pentagon",
@@ -1047,7 +1047,7 @@
 "facts": []
 },
 "organisation:True:small industries development bank of india": {
-"at": "2026-11-27",
+"at": "2026-12-28",
 "facts": []
 },
 "organisation:False:united nations": {
@@ -5864,6 +5864,22 @@
 "facts": []
 },
 "place:True:gauhati university": {
+"at": "2026-12-28",
+"facts": []
+},
+"organisation:True:national compensatory afforestation fund management and planning authority": {
+"at": "2026-12-28",
+"facts": []
+},
+"organisation:True:khadi and village industries commission": {
+"at": "2026-12-28",
+"facts": []
+},
+"organisation:True:rajya sabha": {
+"at": "2026-12-28",
+"facts": []
+},
+"organisation:True:credit guarantee fund trust for micro and small enterprises": {
 "at": "2026-12-28",
 "facts": []
 }
