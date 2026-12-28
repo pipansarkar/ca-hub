@@ -2,6 +2,159 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "54ec763eca16",
+   "date": "2026-12-28",
+   "time": "2026-12-28T11:56+05:30",
+   "category": "schemes",
+   "region": "gujarat",
+   "state": "Gujarat",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Ahmedabad",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355785",
+   "text": {
+    "title": "Fit India Experience Zone Engages Visitors at Kankaria Carnival 2026",
+    "one_liner": "Around 3,200 visitors engaged with workouts and fitness challenges at the Fit India Experience Zone during Kankaria Carnival 2026 in Ahmedabad.",
+    "summary": "The Fit India Experience Zone at Kankaria Carnival 2026 drew approximately 3,200 visitors, including players, families, students, and walkers at Kankaria Lakefront. Organised under the Sports Authority of India Regional Centre Gandhinagar and the Ministry of Youth Affairs and Sports, the activation featured workouts, fitness challenges, and awareness stations. Kankaria Carnival is Ahmedabad's flagship year-end festival launched in 2008 by the Ahmedabad Municipal Corporation, held annually from 25 to 31 December.",
+    "key_points": [
+     "Around 3,200 visitors engaged with the Fit India Experience Zone at Kankaria Carnival 2026.",
+     "Organised by the Sports Authority of India Regional Centre Gandhinagar and the Ministry of Youth Affairs and Sports.",
+     "Kankaria Carnival is Ahmedabad's flagship annual festival held from 25 to 31 December, launched in 2008 by the Ahmedabad Municipal Corporation.",
+     "Fit India Movement was launched by Prime Minister Shri Narendra Modi on 29 August 2019."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many visitors approximately engaged with the Fit India Experience Zone at Kankaria Carnival 2026?",
+     "options": [
+      "1,500",
+      "3,200",
+      "5,000",
+      "10,000"
+     ],
+     "answer": 1,
+     "explanation": "The Fit India Experience Zone drew roughly 3,200 visitors at the Kankaria Carnival 2026."
+    },
+    {
+     "question": "In which year was the Kankaria Carnival launched?",
+     "options": [
+      "2005",
+      "2008",
+      "2014",
+      "2019"
+     ],
+     "answer": 1,
+     "explanation": "The Kankaria Carnival was launched in 2008 when the redeveloped Kankaria Lakefront opened to the public."
+    }
+   ],
+   "mcq": {
+    "question": "How many visitors approximately engaged with the Fit India Experience Zone at Kankaria Carnival 2026?",
+    "options": [
+     "1,500",
+     "3,200",
+     "5,000",
+     "10,000"
+    ],
+    "answer": 1,
+    "explanation": "The Fit India Experience Zone drew roughly 3,200 visitors at the Kankaria Carnival 2026."
+   },
+   "gk": [],
+   "importance": 6,
+   "en": {
+    "title": "Fit India Experience Zone Engages Visitors at Kankaria Carnival 2026",
+    "one_liner": "Around 3,200 visitors engaged with workouts and fitness challenges at the Fit India Experience Zone during Kankaria Carnival 2026 in Ahmedabad.",
+    "summary": "The Fit India Experience Zone at Kankaria Carnival 2026 drew approximately 3,200 visitors, including players, families, students, and walkers at Kankaria Lakefront. Organised under the Sports Authority of India Regional Centre Gandhinagar and the Ministry of Youth Affairs and Sports, the activation featured workouts, fitness challenges, and awareness stations. Kankaria Carnival is Ahmedabad's flagship year-end festival launched in 2008 by the Ahmedabad Municipal Corporation, held annually from 25 to 31 December.",
+    "key_points": [
+     "Around 3,200 visitors engaged with the Fit India Experience Zone at Kankaria Carnival 2026.",
+     "Organised by the Sports Authority of India Regional Centre Gandhinagar and the Ministry of Youth Affairs and Sports.",
+     "Kankaria Carnival is Ahmedabad's flagship annual festival held from 25 to 31 December, launched in 2008 by the Ahmedabad Municipal Corporation.",
+     "Fit India Movement was launched by Prime Minister Shri Narendra Modi on 29 August 2019."
+    ]
+   }
+  },
+  {
+   "id": "5c3ac1c32b39",
+   "date": "2026-12-28",
+   "time": "2026-12-28T11:56+05:30",
+   "category": "science",
+   "region": "assam",
+   "state": "Assam",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "WBCS",
+    "TPSC"
+   ],
+   "source_name": "PIB Guwahati",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2355804",
+   "text": {
+    "title": "BHASHINI Participates in ICON 2026 at Gauhati University, Guwahati",
+    "one_liner": "The Digital India BHASHINI Division showcased language technology research and institutional collaboration at the 22nd ICON 2026 held at Gauhati University.",
+    "summary": "The Digital India BHASHINI Division participated in the 22nd International Conference on Natural Language Processing (ICON 2026) held at Gauhati University, Guwahati, from 20 to 23 December 2026. The engagement highlighted India's multilingual AI ecosystem, institutional collaborations, and initiatives under the National Hub for Language Technology. BHASHINI currently supports 36 Indian text languages, 24 Indian voice languages, and 35 international languages.",
+    "key_points": [
+     "The 22nd ICON 2026 was held at Gauhati University, Guwahati, from 20 to 23 December 2026.",
+     "Shri Shailendra Pal Singh conducted a dedicated session on the National Hub for Language Technology.",
+     "Dr. Ranoj Pegu, Minister of Education and IT for Assam, visited the BHASHINI stall.",
+     "BHASHINI supports 36 Indian text languages, 24 Indian voice languages, and 35 international languages."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Where was the 22nd International Conference on Natural Language Processing (ICON 2026) held?",
+     "options": [
+      "IIT Delhi",
+      "Gauhati University",
+      "IISc Bangalore",
+      "JNU New Delhi"
+     ],
+     "answer": 1,
+     "explanation": "ICON 2026 was held at Gauhati University, Guwahati, from 20 to 23 December 2026."
+    },
+    {
+     "question": "How many Indian text languages does BHASHINI support?",
+     "options": [
+      "22",
+      "24",
+      "35",
+      "36"
+     ],
+     "answer": 3,
+     "explanation": "BHASHINI supports 36 Indian text languages, 24 Indian voice languages, and 35 international languages."
+    }
+   ],
+   "mcq": {
+    "question": "Where was the 22nd International Conference on Natural Language Processing (ICON 2026) held?",
+    "options": [
+     "IIT Delhi",
+     "Gauhati University",
+     "IISc Bangalore",
+     "JNU New Delhi"
+    ],
+    "answer": 1,
+    "explanation": "ICON 2026 was held at Gauhati University, Guwahati, from 20 to 23 December 2026."
+   },
+   "gk": [
+    "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "Ministry of Electronics and Information Technology was established in 2016"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "BHASHINI Participates in ICON 2026 at Gauhati University, Guwahati",
+    "one_liner": "The Digital India BHASHINI Division showcased language technology research and institutional collaboration at the 22nd ICON 2026 held at Gauhati University.",
+    "summary": "The Digital India BHASHINI Division participated in the 22nd International Conference on Natural Language Processing (ICON 2026) held at Gauhati University, Guwahati, from 20 to 23 December 2026. The engagement highlighted India's multilingual AI ecosystem, institutional collaborations, and initiatives under the National Hub for Language Technology. BHASHINI currently supports 36 Indian text languages, 24 Indian voice languages, and 35 international languages.",
+    "key_points": [
+     "The 22nd ICON 2026 was held at Gauhati University, Guwahati, from 20 to 23 December 2026.",
+     "Shri Shailendra Pal Singh conducted a dedicated session on the National Hub for Language Technology.",
+     "Dr. Ranoj Pegu, Minister of Education and IT for Assam, visited the BHASHINI stall.",
+     "BHASHINI supports 36 Indian text languages, 24 Indian voice languages, and 35 international languages."
+    ]
+   }
+  },
+  {
    "id": "1d7c4017a171",
    "date": "2026-12-28",
    "time": "2026-12-28T01:15+05:30",
