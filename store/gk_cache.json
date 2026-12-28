@@ -732,7 +732,7 @@
 ]
 },
 "organisation:True:ministry of defence": {
-"at": "2026-11-26",
+"at": "2026-12-28",
 "facts": [
 {
 "en": "Ministry of Defence was established in 1776",
@@ -5921,6 +5921,27 @@
 {
 "en": "World Intellectual Property Organization was established in 1967",
 "bn": "বিশ্ব মেধাসম্পদ সংস্থা প্রতিষ্ঠিত হয় 1967 সালে"
+}
+]
+},
+"place:True:national defence academy": {
+"at": "2026-12-28",
+"facts": []
+},
+"country:False:pakistan": {
+"at": "2026-12-28",
+"facts": [
+{
+"en": "Capital of Pakistan: Islamabad",
+"bn": "পাকিস্তান-এর রাজধানী: ইসলামাবাদ",
+"hi": "पाकिस्तान की राजधानी: इस्लामाबाद",
+"mr": "पाकिस्तान ची राजधानी: इस्लामाबाद"
+},
+{
+"en": "Currency of Pakistan: Pakistani rupee",
+"bn": "পাকিস্তান-এর মুদ্রা: পাকিস্তানি রুপি",
+"hi": "पाकिस्तान की मुद्रा: पाकिस्तानी रुपया",
+"mr": "पाकिस्तान चे चलन: पाकिस्तानी रूपया"
 }
 ]
 }

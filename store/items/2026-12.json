@@ -1,5 +1,586 @@
 [
  {
+  "id": "375191daab8a",
+  "date": "2026-12-28",
+  "time": "2026-12-28T23:10+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356170",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Union Home Minister Chairs Inter-State Meeting on Mahanadi Water Sharing",
+    "one_liner": "Union Home Minister Amit Shah chaired a high-level meeting with the Chief Ministers of Odisha and Chhattisgarh regarding Mahanadi river water sharing.",
+    "summary": "Union Home Minister and Minister of Cooperation Shri Amit Shah chaired a high-level meeting on the sharing of Mahanadi waters, attended by Union Minister of Jal Shakti C. R. Patil, Chief Minister of Odisha Mohan Charan Majhi, and Chief Minister of Chhattisgarh Vishnu Deo Sai. Both states expressed confidence in the Mahanadi Water Disputes Tribunal. Discussions focused on optimal utilization of Mahanadi basin water resources guided by Central Water Commission scientific assessments.",
+    "points": [
+     "Chaired by Union Home Minister Amit Shah alongside Union Jal Shakti Minister C.R. Patil.",
+     "Attended by Odisha Chief Minister Mohan Charan Majhi and Chhattisgarh Chief Minister Vishnu Deo Sai.",
+     "Deliberations focused on scientific assessments by the Central Water Commission for the Mahanadi basin.",
+     "Both states reposed confidence in the ongoing Mahanadi Water Disputes Tribunal proceedings."
+    ],
+    "static_gk": "The Mahanadi River originates from the Highlands of Chhattisgarh (Sihawa in Dhamtari district) and flows through Chhattisgarh and Odisha before draining into the Bay of Bengal.",
+    "mcqs": [
+     {
+      "question": "Who chaired the inter-state meeting on the sharing of Mahanadi river waters held in December 2026?",
+      "options": [
+       "Union Minister of Jal Shakti Shri C. R. Patil",
+       "Chief Minister of Odisha Shri Mohan Charan Majhi",
+       "Union Home Minister Shri Amit Shah",
+       "Chief Minister of Chhattisgarh Shri Vishnu Deo Sai"
+      ],
+      "explanation": "Union Home Minister and Minister of Cooperation Shri Amit Shah chaired the meeting on the sharing of Mahanadi waters."
+     },
+     {
+      "question": "The scientific assessments for optimal utilization of the Mahanadi basin water resources presented at the meeting were undertaken by which body?",
+      "options": [
+       "National Water Development Agency",
+       "Central Water Commission",
+       "Central Groundwater Board",
+       "NITI Aayog"
+      ],
+      "explanation": "The discussions were informed by the scientific assessments undertaken by the Central Water Commission."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মহানদী জলবণ্টন সংক্রান্ত আন্তঃরাজ্য বৈঠকের সভাপতিত্ব করলেন কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী",
+    "one_liner": "মহানদী নদীর জলবণ্টন সংক্রান্ত বিষয়ে ওড়িশা এবং ছত্তিশগড়ের মুখ্যমন্ত্রীদের সঙ্গে একটি উচ্চপর্যায়ের বৈঠকের সভাপতিত্ব করেন কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী অমিত শাহ।",
+    "summary": "কেন্দ্রীয় স্বরাষ্ট্র ও সমবায় মন্ত্রী শ্রী অমিত শাহ মহানদীর জলবণ্টন নিয়ে একটি উচ্চপর্যায়ের বৈঠকের সভাপতিত্ব করেন, যেখানে উপস্থিত ছিলেন কেন্দ্রীয় জল শক্তি মন্ত্রী সি. আর. পাটিল, ওড়িশার মুখ্যমন্ত্রী মোহন চরণ মাজি এবং ছত্তিশগড়ের মুখ্যমন্ত্রী বিষ্ণু দেও সাই। উভয় রাজ্যই মহানদী জল বিবাদ ট্রাইব্যুনালের (Mahanadi Water Disputes Tribunal) প্রতি আস্থা প্রকাশ করেছে। কেন্দ্রীয় জল কমিশনের (Central Water Commission) বৈজ্ঞানিক মূল্যায়নের ভিত্তিতে মহানদী অববাহিকা জলসম্পদের সর্বোত্তম ব্যবহার নিয়ে আলোচনা করা হয়।",
+    "points": [
+     "কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী অমিত শাহ এবং কেন্দ্রীয় জল শক্তি মন্ত্রী সি. আর. পাটিলের যৌথ সভাপতিত্বে সভা অনুষ্ঠিত হয়।",
+     "ওড়িশার মুখ্যমন্ত্রী মোহন চরণ মাজি এবং ছত্তিশগড়ের মুখ্যমন্ত্রী বিষ্ণু দেও সাই সভায় উপস্থিত ছিলেন।",
+     "মহানদী অববাহিকার জন্য কেন্দ্রীয় জল কমিশনের বৈজ্ঞানিক মূল্যায়নের ওপর আলোচনা কেন্দ্রীভূত ছিল।",
+     "উভয় রাজ্যই চলমান মহানদী জল বিবাদ ট্রাইব্যুনাল কার্যধারার প্রতি আস্থা পুনর্ব্যক্ত করেছে।"
+    ],
+    "static_gk": "মহানদী ছত্তিশগড়ের উচ্চভূমি (ধামতরি জেলার সিহাওয়া) থেকে উৎপন্ন হয়েছে এবং বঙ্গোপসাগরে পড়ার আগে ছত্তিশগড় ও ওড়িশার ওপর দিয়ে প্রবাহিত হয়েছে।",
+    "mcqs": [
+     {
+      "question": "২০২৬ সালের ডিসেম্বরে অনুষ্ঠিত মহানদী নদীর জলবণ্টন সংক্রান্ত আন্তঃরাজ্য বৈঠকের সভাপতিত্ব কে করেছেন?",
+      "options": [
+       "কেন্দ্রীয় জল শক্তি মন্ত্রী শ্রী সি. আর. পাটিল",
+       "ওড়িশার মুখ্যমন্ত্রী শ্রী মোহন চরণ মাজি",
+       "কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী শ্রী অমিত শাহ",
+       "ছত্তিশগড়ের মুখ্যমন্ত্রী শ্রী বিষ্ণু দেও সাই"
+      ],
+      "explanation": "কেন্দ্রীয় স্বরাষ্ট্র ও সমবায় মন্ত্রী শ্রী অমিত শাহ মহানদীর জলবণ্টন সংক্রান্ত বৈঠকের সভাপতিত্ব করেন।"
+     },
+     {
+      "question": "সভায় উপস্থাপিত মহানদী অববাহিকা জলসম্পদের সর্বোত্তম ব্যবহারের জন্য বৈজ্ঞানিক মূল্যায়ন কোন সংস্থা দ্বারা পরিচালিত হয়েছিল?",
+      "options": [
+       "জাতীয় জল উন্নয়ন সংস্থা (National Water Development Agency)",
+       "কেন্দ্রীয় জল কমিশন (Central Water Commission)",
+       "কেন্দ্রীয় ভূগর্ভস্থ জল পর্ষদ (Central Groundwater Board)",
+       "নীতি আয়োগ (NITI Aayog)"
+      ],
+      "explanation": "কেন্দ্রীয় জল কমিশন কর্তৃক পরিচালিত বৈজ্ঞানিক মূল্যায়নের ওপর ভিত্তি করে আলোচনা করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय गृह मंत्री ने महानदी जल बंटवारे पर अंतर-राज्यीय बैठक की अध्यक्षता की",
+    "one_liner": "केंद्रीय गृह मंत्री अमित शाह ने महानदी नदी जल बंटवारे को लेकर ओडिशा और छत्तीसगढ़ के मुख्यमंत्रियों के साथ एक उच्च स्तरीय बैठक की अध्यक्षता की।",
+    "summary": "केंद्रीय गृह मंत्री और सहकारिता मंत्री श्री अमित शाह ने महानदी के पानी के बंटवारे पर एक उच्च स्तरीय बैठक की अध्यक्षता की, जिसमें केंद्रीय जल शक्ति मंत्री सी. आर. पाटिल, ओडिशा के मुख्यमंत्री मोहन चरण माझी और छत्तीसगढ़ के मुख्यमंत्री विष्णु देव साय शामिल हुए। दोनों राज्यों ने महानदी जल विवाद न्यायाधिकरण (Mahanadi Water Disputes Tribunal) पर भरोसा जताया। चर्चा केंद्रीय जल आयोग (Central Water Commission) के वैज्ञानिक आकलनों से निर्देशित महानदी बेसिन जल संसाधनों के इष्टतम उपयोग पर केंद्रित थी।",
+    "points": [
+     "केंद्रीय गृह मंत्री अमित शाह और केंद्रीय जल शक्ति मंत्री सी. आर. पाटिल द्वारा अध्यक्षता की गई।",
+     "ओडिशा के मुख्यमंत्री मोहन चरण माझी और छत्तीसगढ़ के मुख्यमंत्री विष्णु देव साय शामिल हुए।",
+     "विचार-विमर्श महानदी बेसिन के लिए केंद्रीय जल आयोग के वैज्ञानिक आकलनों पर केंद्रित था।",
+     "दोनों राज्यों ने चल रही महानदी जल विवाद न्यायाधिकरण की कार्यवाही में विश्वास व्यक्त किया।"
+    ],
+    "static_gk": "महानदी नदी छत्तीसगढ़ के उच्चभूमि (धमतरी जिले में सिहावा) से निकलती है और बंगाल की खाड़ी में गिरने से पहले छत्तीसगढ़ तथा ओडिशा में बहती है।",
+    "mcqs": [
+     {
+      "question": "दिसंबर 2026 में आयोजित महानदी नदी के पानी के बंटवारे पर अंतर-राज्यीय बैठक की अध्यक्षता किसने की?",
+      "options": [
+       "केंद्रीय जल शक्ति मंत्री श्री सी. आर. पाटिल",
+       "ओडिशा के मुख्यमंत्री श्री मोहन चरण माझी",
+       "केंद्रीय गृह मंत्री श्री अमित शाह",
+       "छत्तीसगढ़ के मुख्यमंत्री श्री विष्णु देव साय"
+      ],
+      "explanation": "केंद्रीय गृह मंत्री और सहकारिता मंत्री श्री अमित शाह ने महानदी के पानी के बंटवारे पर बैठक की अध्यक्षता की।"
+     },
+     {
+      "question": "बैठक में प्रस्तुत महानदी बेसिन जल संसाधनों के इष्टतम उपयोग के लिए वैज्ञानिक आकलन किस निकाय द्वारा किए गए थे?",
+      "options": [
+       "राष्ट्रीय जल विकास एजेंसी",
+       "केंद्रीय जल आयोग",
+       "केंद्रीय भूजल बोर्ड",
+       "नीति आयोग"
+      ],
+      "explanation": "चर्चा केंद्रीय जल आयोग द्वारा किए गए वैज्ञानिक आकलनों पर आधारित थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्रीय गृह मंत्र्यांच्या अध्यक्षतेखाली महानदी पाणी वाटपाबाबत आंतरराज्य बैठक",
+    "one_liner": "केंद्रीय गृहमंत्री अमित शहा यांनी ओडिसा आणि छत्तीसगडच्या मुख्यमंत्र्यांसोबत महानदी नदीच्या पाणी वाटपाबाबत उच्चस्तरीय बैठकीचे अध्यक्षपद भूषवले.",
+    "summary": "केंद्रीय गृह आणि सहकार मंत्री अमित शहा यांनी महानदी पाणी वाटपाबाबत उच्चस्तरीय बैठकीचे अध्यक्षपद भूषवले. या बैठकीला केंद्रीय जलशक्ती मंत्री सी. आर. पाटील, ओडिसाचे मुख्यमंत्री मोहन चरण माझी आणि छत्तीसगडचे मुख्यमंत्री विष्णू देव साई उपस्थित होते. दोन्ही राज्यांनी महानदी जल विवाद लवादावर (Mahanadi Water Disputes Tribunal) विश्वास व्यक्त केला. केंद्रीय जल आयोगाच्या (Central Water Commission) वैज्ञानिक मूल्यांकनांच्या मार्गदर्शनाखाली महानदी खोऱ्यातील जलसंपत्तीचा इष्टतम वापर करण्यावर चर्चा केंद्रित होती.",
+    "points": [
+     "केंद्रीय गृहमंत्री अमित शहा आणि केंद्रीय जलशक्ती मंत्री सी. आर. पाटील यांच्या अध्यक्षतेखाली बैठक पार पडली.",
+     "ओडिसाचे मुख्यमंत्री मोहन चरण माझी आणि छत्तीसगडचे मुख्यमंत्री विष्णू देव साई उपस्थित होते.",
+     "महानदी खोऱ्यासाठी केंद्रीय जल आयोगाच्या वैज्ञानिक मूल्यांकनांवर चर्चा केंद्रित होती.",
+     "दोन्ही राज्यांनी सुरू असलेल्या महानदी जल विवाद लवादाच्या कामकाजावर विश्वास व्यक्त केला."
+    ],
+    "static_gk": "महानदी नदीचा उगम छत्तीसगडमधील डोंगराळ भागातून (धमतरी जिल्ह्यातील सिहावा) होतो आणि ती छत्तीसगड व ओडिशामधून वाहून बंगालच्या उपसागराला मिळते.",
+    "mcqs": [
+     {
+      "question": "डिसेंबर 2026 मध्ये झालेल्या महानदी नदीच्या पाणी वाटपाबाबतच्या आंतरराज्य बैठकीचे अध्यक्षपद कोणी भूषवले?",
+      "options": [
+       "केंद्रीय जलशक्ती मंत्री श्री सी. आर. पाटील",
+       "ओडिसाचे मुख्यमंत्री श्री मोहन चरण माझी",
+       "केंद्रीय गृहमंत्री श्री अमित शहा",
+       "छत्तीसगडचे मुख्यमंत्री श्री विष्णू देव साई"
+      ],
+      "explanation": "केंद्रीय गृह आणि सहकार मंत्री श्री अमित शहा यांनी महानदी पाणी वाटपाबाबतच्या बैठकीचे अध्यक्षपद भूषवले."
+     },
+     {
+      "question": "बैठकीत सादर करण्यात आलेली महानदी खोऱ्यातील जलसंपत्तीच्या इष्टतम वापरासाठीची वैज्ञानिक मूल्यमापने कोणत्या संस्थेद्वारे करण्यात आली होती?",
+      "options": [
+       "नॅशनल वॉटर डेव्हलपमेंट एजन्सी",
+       "केंद्रीय जल आयोग",
+       "केंद्रीय भूजल मंडळ",
+       "नीती आयोग"
+      ],
+      "explanation": "चर्चा केंद्रीय जल आयोगाद्वारे केलेल्या वैज्ञानिक मूल्यांकनांवर आधारित होती."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Home Affairs",
+    "short": "MHA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Jal Shakti",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Odisha",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Chhattisgarh",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Odisha: Bhubaneswar",
+    "bn": "ওড়িশা-এর রাজধানী: ভুবনেশ্বর",
+    "hi": "ओडिशा की राजधानी: भुवनेश्वर",
+    "mr": "ओडिशा ची राजधानी: भुवनेश्वर"
+   },
+   {
+    "en": "Capital of Chhattisgarh: Raipur",
+    "bn": "ছত্তিশগড়-এর রাজধানী: রায়পুর, ভারত",
+    "hi": "छत्तीसगढ़ की राजधानी: रायपुर",
+    "mr": "छत्तीसगड ची राजधानी: रायपूर"
+   }
+  ]
+ },
+ {
+  "id": "b5a59754f1ac",
+  "date": "2026-12-28",
+  "time": "2026-12-28T23:10+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356151",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Rs 91.46 Crore Disbursed Under NAMASTE Scheme in 2026",
+    "one_liner": "The Ministry of Social Justice and Empowerment disbursed Rs 91.46 crore under the NAMASTE Scheme in 2026 to empower sanitation workers.",
+    "summary": "The Ministry of Social Justice and Empowerment disbursed Rs 91.46 crore under the National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme in 2026. Over 2.33 lakh waste pickers were profiled and validated, with 1.79 lakh receiving Ayushman Bharat healthcare coverage. The scheme expanded its scope to include Sewage Treatment Plant workers, Faecal Sludge Treatment Plant workers, and drain cleaners, while extending sewer worker coverage to rural areas.",
+    "points": [
+     "Rs 91.46 crore disbursed under the NAMASTE Scheme during 2026.",
+     "2,33,944 waste pickers profiled and validated, with over 1.79 lakh given Ayushman Bharat coverage.",
+     "8,731 Sewer and Septic Tank Workers received occupational safety training.",
+     "Scheme expanded to cover STP workers, FSTP workers, drain cleaners, and rural SSWs."
+    ],
+    "static_gk": "The NAMASTE scheme is a joint initiative of the Ministry of Social Justice and Empowerment and the Ministry of Housing and Urban Affairs.",
+    "mcqs": [
+     {
+      "question": "How much amount was disbursed under the NAMASTE Scheme during the year 2026?",
+      "options": [
+       "Rs 50.00 crore",
+       "Rs 75.20 crore",
+       "Rs 91.46 crore",
+       "Rs 105.80 crore"
+      ],
+      "explanation": "During 2026, Rs 91.46 crore was disbursed under various components of the NAMASTE Scheme."
+     },
+     {
+      "question": "Which new categories of workers were included under the expanded scope of the NAMASTE Scheme in 2026?",
+      "options": [
+       "Sewage Treatment Plant, Faecal Sludge Treatment Plant workers, and drain cleaners",
+       "Construction workers and street vendors",
+       "Agricultural labourers and plantation workers",
+       "Mining workers and factory labourers"
+      ],
+      "explanation": "Coverage was expanded to Sewage Treatment Plant workers, Faecal Sludge Treatment Plant workers, and drain cleaners."
+     }
+    ]
+   },
+   "bn": {
+    "title": "২০২৬ সালে নামস্তে (NAMASTE) প্রকল্পের আওতায় ৯১.৪৬ কোটি টাকা প্রদান করা হয়েছে",
+    "one_liner": "পরিচ্ছন্নতাকর্মীদের ক্ষমতায়নের জন্য সামাজিক বিচার ও ক্ষমতাায়ন মন্ত্রক ২০২৬ সালে নামস্তে (NAMASTE) প্রকল্পের আওতায় ৯১.৪৬ কোটি টাকা বিতরণ করেছে।",
+    "summary": "সামাজিক বিচার ও ক্ষমতাায়ন মন্ত্রক ২০২৬ সালে মেকানাইজড স্যানিটেশন ইকোসিস্টেমের জন্য জাতীয় পদক্ষেপ (National Action for Mechanised Sanitation Ecosystem বা NAMASTE) প্রকল্পের আওতায় ৯১.৪৬ কোটি টাকা বিতরণ করেছে। ২.৩৩ লক্ষেরও বেশি আবর্জনা সংগ্রহকারীকে তালিকাভুক্ত ও যাচাই করা হয়েছে, যার মধ্যে ১.৭৯ লক্ষেরও বেশি আয়ুষ্মান ভারত স্বাস্থ্যসেবা কভারেজ পেয়েছে। এই প্রকল্পের পরিধি বাড়িয়ে নিকাশি শোধনাগার কর্মী (Sewage Treatment Plant workers), মানববর্জ্য শোধনাগার কর্মী (Faecal Sludge Treatment Plant workers) এবং নর্দমা পরিষ্কারকদের অন্তর্ভুক্ত করা হয়েছে এবং গ্রামীণ এলাকাগুলিতেও নর্দমা কর্মীদের কভারেজ বাড়ানো হয়েছে।",
+    "points": [
+     "২০২৬ সালের মধ্যে নামস্তে (NAMASTE) প্রকল্পের আওতায় ৯১.৪৬ কোটি টাকা বিতরণ করা হয়েছে।",
+     "২,৩৩,৯৪৪ জন আবর্জনা সংগ্রহকারীকে তালিকাভুক্ত এবং যাচাই করা হয়েছে, যার মধ্যে ১.৭৯ লক্ষেরও বেশি আয়ুষ্মান ভারত কভারেজ পেয়েছে।",
+     "৮,৭৩১ জন নিকাশি ও সেপটিক ট্যাঙ্ক কর্মী পেশাগত নিরাপত্তা প্রশিক্ষণ পেয়েছেন।",
+     "এসটিপি (STP) কর্মী, এফএসটিপি (FSTP) কর্মী, ড্রেন ক্লিনার এবং গ্রামীণ এসএসডব্লিউ (SSW) কভার করার জন্য প্রকল্পটির পরিধি প্রসারিত করা হয়েছে।"
+    ],
+    "static_gk": "নামস্তে (NAMASTE) স্কিমটি সামাজিক বিচার ও ক্ষমতাায়ন মন্ত্রক এবং আবাসন ও শহুরে বিষয়ক মন্ত্রকের একটি যৌথ উদ্যোগ।",
+    "mcqs": [
+     {
+      "question": "২০২৬ সালের মধ্যে নামস্তে (NAMASTE) প্রকল্পের আওতায় কত পরিমাণ অর্থ বিতরণ করা হয়েছিল?",
+      "options": [
+       "৫০.০০ কোটি টাকা",
+       "৭৫.২০ কোটি টাকা",
+       "৯১.৪৬ কোটি টাকা",
+       "১০৫.৮০ কোটি টাকা"
+      ],
+      "explanation": "২০২৬ সালের মধ্যে নামস্তে (NAMASTE) প্রকল্পের বিভিন্ন উপাদানের অধীনে ৯১.৪৬ কোটি টাকা বিতরণ করা হয়েছিল।"
+     },
+     {
+      "question": "২০২৬ সালে নামস্তে (NAMASTE) প্রকল্পের বর্ধিত পরিধির আওতায় কোন নতুন শ্রেণীর কর্মীদের অন্তর্ভুক্ত করা হয়েছিল?",
+      "options": [
+       "নিকাশি শোধনাগার কর্মী, মানববর্জ্য শোধনাগার কর্মী এবং নর্দমা পরিষ্কারক",
+       "নির্মাণ শ্রমিক এবং পথ বিক্রেতা",
+       "কৃষি শ্রমিক এবং বাগান শ্রমিক",
+       "খনি শ্রমিক এবং কারখানার শ্রমিক"
+      ],
+      "explanation": "নিকাশি শোধনাগার কর্মী, মানববর্জ্য শোধনাগার কর্মী এবং নর্দমা পরিষ্কারকদের কভারেজের অন্তর্ভুক্ত করার জন্য পরিধি প্রসারিত করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "वर्ष 2026 में NAMASTE योजना के तहत 91.46 करोड़ रुपये वितरित किए गए",
+    "one_liner": "सफाई कर्मचारियों को सशक्त बनाने के लिए सामाजिक न्याय और अधिकारिता मंत्रालय ने 2026 में NAMASTE योजना के तहत 91.46 करोड़ रुपये वितरित किए।",
+    "summary": "सामाजिक न्याय और अधिकारिता मंत्रालय ने 2026 में राष्ट्रीय यांत्रिक स्वच्छता पारिस्थितिकी तंत्र (National Action for Mechanised Sanitation Ecosystem - NAMASTE) योजना के तहत 91.46 करोड़ रुपये वितरित किए। 2.33 लाख से अधिक कचरा बीनने वालों की प्रोफाइलिंग और सत्यापन किया गया, जिनमें से 1.79 लाख को आयुष्मान भारत स्वास्थ्य कवरेज प्राप्त हुआ। योजना के दायरे का विस्तार करके इसमें सीवेज ट्रीटमेंट प्लांट (STP) श्रमिकों, मल कीचड़ उपचार संयंत्र (FSTP) श्रमिकों और नाली साफ करने वालों को शामिल किया गया, साथ ही सीवर श्रमिकों के कवरेज को ग्रामीण क्षेत्रों तक बढ़ाया गया।",
+    "points": [
+     "वर्ष 2026 के दौरान NAMASTE योजना के तहत 91.46 करोड़ रुपये वितरित किए गए।",
+     "2,33,944 कचरा बीनने वालों की प्रोफाइलिंग और सत्यापन किया गया, और 1.79 लाख से अधिक को आयुष्मान भारत कवरेज दिया गया।",
+     "8,731 सीवर और सेप्टिक टैंक श्रमिकों (SSW) को व्यावसायिक सुरक्षा प्रशिक्षण प्राप्त हुआ।",
+     "एसटीपी (STP) श्रमिकों, एफएसटीपी (FSTP) श्रमिकों, नाली साफ करने वालों और ग्रामीण एसएसडब्ल्यू (SSW) को कवर करने के लिए योजना का विस्तार किया गया।"
+    ],
+    "static_gk": "NAMASTE योजना सामाजिक न्याय और अधिकारिता मंत्रालय और आवासन और शहरी कार्य मंत्रालय की एक संयुक्त पहल है।",
+    "mcqs": [
+     {
+      "question": "वर्ष 2026 के दौरान NAMASTE योजना के तहत कितनी राशि वितरित की गई?",
+      "options": [
+       "50.00 करोड़ रुपये",
+       "75.20 करोड़ रुपये",
+       "91.46 करोड़ रुपये",
+       "105.80 करोड़ रुपये"
+      ],
+      "explanation": "वर्ष 2026 के दौरान NAMASTE योजना के विभिन्न घटकों के तहत 91.46 करोड़ रुपये वितरित किए गए।"
+     },
+     {
+      "question": "वर्ष 2026 में NAMASTE योजना के विस्तारित दायरे के तहत श्रमिकों की किन नई श्रेणियों को शामिल किया गया था?",
+      "options": [
+       "सीवेज ट्रीटमेंट प्लांट, मल कीचड़ उपचार संयंत्र के कार्यकर्ता, और नाली साफ करने वाले",
+       "निर्माण श्रमिक और सड़क विक्रेता",
+       "खेतिहर मजदूर और बागान श्रमिक",
+       "खनन श्रमिक और कारखाने के मजदूर"
+      ],
+      "explanation": "कवरेज का विस्तार सीवेज ट्रीटमेंट प्लांट श्रमिकों, मल कीचड़ उपचार संयंत्र श्रमिकों और नाली साफ करने वालों तक किया गया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "2026 मध्ये NAMASTE योजनेअंतर्गत 91.46 कोटी रुपयांचे वाटप",
+    "one_liner": "सामाजिक न्याय आणि सक्षमीकरण मंत्रालयाने 2026 मध्ये स्वच्छता कामगारांच्या सक्षमीकरणासाठी NAMASTE योजनेअंतर्गत 91.46 कोटी रुपयांचे वाटप केले.",
+    "summary": "सामाजिक न्याय आणि सक्षमीकरण मंत्रालयाने 2026 मध्ये नॅशनल ॲक्शन फॉर मेकॅनाइज्ड सॅनिटेशन इकोसिस्टम (NAMASTE) योजनेअंतर्गत 91.46 कोटी रुपयांचे वाटप केले. 2.33 लाखांहून अधिक कचरा वेचणाऱ्यांची नोंदणी आणि पडताळणी करण्यात आली असून, 1.79 लाख जणांना आयुष्मान भारत आरोग्य विमा संरक्षण देण्यात आले आहे. या योजनेची व्याप्ती वाढवून त्यात सांडपाणी प्रक्रिया प्रकल्प (STP) कामगार, मलमूत्र प्रक्रिया प्रकल्प (FSTP) कामगार आणि गटार साफ करणाऱ्यांचा समावेश करण्यात आला आहे, तसेच ग्रामीण भागातील गटार कामगारांनाही यात समाविष्ट केले आहे.",
+    "points": [
+     "2026 मध्ये NAMASTE योजनेअंतर्गत 91.46 कोटी रुपयांचे वाटप करण्यात आले.",
+     "2,33,944 कचरा वेचणाऱ्यांची नोंदणी आणि पडताळणी झाली, त्यापैकी 1.79 लाखांहून अधिक जणांना आयुष्मान भारत संरक्षण मिळाले.",
+     "8,731 गटार आणि सेप्टिक टँक कामगारांना व्यावसायिक सुरक्षा प्रशिक्षण देण्यात आले.",
+     "योजनेची व्याप्ती STP कामगार, FSTP कामगार, गटार साफ करणारे आणि ग्रामीण गटार कामगारांपर्यंत वाढवण्यात आली."
+    ],
+    "static_gk": "NAMASTE योजना हा सामाजिक न्याय आणि सक्षमीकरण मंत्रालय आणि गृहनिर्माण व शहरी व्यवहार मंत्रालय यांचा संयुक्त उपक्रम आहे.",
+    "mcqs": [
+     {
+      "question": "2026 या वर्षात NAMASTE योजनेअंतर्गत किती रक्कम वितरित करण्यात आली?",
+      "options": [
+       "50.00 कोटी रुपये",
+       "75.20 कोटी रुपये",
+       "91.46 कोटी रुपये",
+       "105.80 कोटी रुपये"
+      ],
+      "explanation": "2026 मध्ये NAMASTE योजनेच्या विविध घटकांअंतर्गत 91.46 कोटी रुपयांचे वाटप करण्यात आले."
+     },
+     {
+      "question": "2026 मध्ये NAMASTE योजनेच्या विस्तारित व्याप्तीमध्ये कामगारांच्या कोणत्या नवीन श्रेणींचा समावेश करण्यात आला?",
+      "options": [
+       "सांडपाणी प्रक्रिया प्रकल्प, मलमूत्र प्रक्रिया प्रकल्प कामगार आणि गटार साफ करणारे",
+       "बांधकाम कामगार आणि पथविक्रेते",
+       "शेतमजूर आणि बागायत कामगार",
+       "खाण कामगार आणि कारखान्यातील मजूर"
+      ],
+      "explanation": "या योजनेत सांडपाणी प्रक्रिया प्रकल्प कामगार, मलमूत्र प्रक्रिया प्रकल्प कामगार आणि गटार साफ करणाऱ्यांचा समावेश करण्यात आला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Social Justice and Empowerment",
+    "short": "MoSJE",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "5d64d4eae4de",
+  "date": "2026-12-28",
+  "time": "2026-12-28T23:10+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356119",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Vice Admiral Rahul Vilas Gokhale Assumes Charge as CPS",
+    "one_liner": "Vice Admiral Rahul Vilas Gokhale assumed charge as the Controller Personnel Services on 28 December 2026.",
+    "summary": "Vice Admiral Rahul Vilas Gokhale assumed charge as the Controller Personnel Services on 28 December 2026. An alumnus of the National Defence Academy and a navigation specialist, he has held prominent commands including INS Khukri and INS Kolkata, served as Naval Advisor in Islamabad, and commanded the Western Fleet during Operation Sindoor. Prior to this appointment, he served as Chief of Staff, Western Naval Command.",
+    "points": [
+     "Vice Admiral Rahul Vilas Gokhale assumed charge as Controller Personnel Services on 28 Dec 2026.",
+     "He is an alumnus of the National Defence Academy, Khadakwasla.",
+     "He commanded the Western Fleet of the Indian Navy during Operation Sindoor.",
+     "Previously, he served as Chief of Staff, Western Naval Command."
+    ],
+    "static_gk": "The headquarters of the Indian Navy is located in New Delhi.",
+    "mcqs": [
+     {
+      "question": "Who assumed charge as the Controller Personnel Services on 28 Dec 2026?",
+      "options": [
+       "Vice Admiral Rahul Vilas Gokhale",
+       "Admiral R. Hari Kumar",
+       "Vice Admiral Sanjeev Kumar",
+       "Admiral Dinesh K Tripathi"
+      ],
+      "explanation": "Vice Admiral Rahul Vilas Gokhale assumed charge as the Controller Personnel Services on 28 Dec 2026."
+     },
+     {
+      "question": "Which fleet did Vice Admiral Rahul Vilas Gokhale command during Operation Sindoor?",
+      "options": [
+       "Eastern Fleet",
+       "Western Fleet",
+       "Southern Fleet",
+       "Far Eastern Naval Command"
+      ],
+      "explanation": "He commanded the Western Fleet, the 'Sword Arm' of the Indian Navy, during Operation Sindoor."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভাইস অ্যাডমিরাল রাহুল বিলাস গোখলে CPS হিসেবে দায়িত্ব গ্রহণ করলেন",
+    "one_liner": "ভাইস অ্যাডমিরাল রাহুল বিলাস গোখলে ২৮ ডিসেম্বর ২০২৬-এ কন্ট্রোলার পার্সোনেল সার্ভিসেস হিসেবে দায়িত্ব গ্রহণ করেছেন।",
+    "summary": "ভাইস অ্যাডমিরাল রাহুল বিলাস গোখলে ২৮ ডিসেম্বর ২০২৬-এ কন্ট্রোলার পার্সোনেল সার্ভিসেস (Controller Personnel Services) হিসেবে দায়িত্ব গ্রহণ করেছেন। ন্যাশনাল ডিফেন্স একাডেমি (National Defence Academy)-র একজন প্রাক্তনী এবং নেভিগেশন বিশেষজ্ঞ হিসেবে, তিনি INS খুকরি ও INS কলকাতা সহ প্রধান প্রধান কমান্ডের দায়িত্ব সামলেছেন, ইসলামাবাদে নৌ উপদেষ্টা হিসেবে কাজ করেছেন এবং অপারেশন সিঁদুরের সময় ওয়েস্টার্ন ফ্লিটের নেতৃত্ব দিয়েছেন। এই নিয়োগের আগে, তিনি ওয়েস্টার্ন নেভাল কমান্ডের চিফ অফ স্টাফ হিসেবে দায়িত্ব পালন করেন।",
+    "points": [
+     "ভাইস অ্যাডমিরাল রাহুল বিলাস গোখলে ২৮ ডিসেম্বর ২০২৬-এ কন্ট্রোলার পার্সোনেল সার্ভিসেস হিসেবে দায়িত্ব গ্রহণ করেন।",
+     "তিনি খড়কভাসলার ন্যাশনাল ডিফেন্স অ্যাকাডেমির একজন প্রাক্তনী।",
+     "তিনি অপারেশন সিঁদুরের সময় ভারতীয় নৌবাহিনীর ওয়েস্টার্ন ফ্লিটের নেতৃত্ব দিয়েছিলেন।",
+     "এর আগে, তিনি ওয়েস্টার্ন নেভাল কমান্ডের চিফ অফ স্টাফ হিসেবে দায়িত্ব পালন করেছেন।"
+    ],
+    "static_gk": "ভারতীয় নৌবাহিনীর সদর দপ্তর নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "২৮ ডিসেম্বর ২০২৬-এ কে কন্ট্রোলার পার্সোনেল সার্ভিসেস হিসেবে দায়িত্ব গ্রহণ করেছেন?",
+      "options": [
+       "ভাইস অ্যাডমিরাল রাহুল বিলাস গোখলে",
+       "অ্যাডমিরাল আর. হরি কুমার",
+       "ভাইস অ্যাডমিরাল সঞ্জীব কুমার",
+       "অ্যাডমিরাল দিনেশ কে ত্রিপাঠী"
+      ],
+      "explanation": "ভাইস অ্যাডমিরাল রাহুল বিলাস গোখলে ২৮ ডিসেম্বর ২০২৬-এ কন্ট্রোলার পার্সোনেল সার্ভিসেস হিসেবে দায়িত্ব গ্রহণ করেছেন।"
+     },
+     {
+      "question": "অপারেশন সিঁদুরের সময় ভাইস অ্যাডমিরাল রাহুল বিলাস গোখলে কোন ফ্লিটের নেতৃত্ব দিয়েছিলেন?",
+      "options": [
+       "ইস্টার্ন ফ্লিট",
+       "ওয়েস্টার্ন ফ্লিট",
+       "সাউদার্ন ফ্লিট",
+       "ফার ইস্টার্ন নেভাল কমান্ড"
+      ],
+      "explanation": "তিনি অপারেশন সিঁদুরের সময় ভারতীয় নৌবাহিনীর 'সোর্ড আর্ম' ওয়েস্টার্ন ফ্লিটের নেতৃত্ব দিয়েছিলেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "वाइस एडमिरल राहुल विलास गोखले ने सीपीएस (CPS) के रूप में कार्यभार संभाला",
+    "one_liner": "वाइस एडमिरल राहुल विलास गोखले ने 28 दिसंबर 2026 को कंट्रोलर पर्सनल सर्विसेज (Controller Personnel Services) के रूप में कार्यभार संभाला।",
+    "summary": "वाइस एडमिरल राहुल विलास गोखले ने 28 दिसंबर 2026 को कंट्रोलर पर्सनल सर्विसेज के रूप में कार्यभार संभाला। नेशनल डिफेंस एकेडमी (National Defence Academy) के पूर्व छात्र और नेविगेशन विशेषज्ञ, उन्होंने आईएनएस खुखरी (INS Khukri) और आईएनएस कोलकाता (INS Kolkata) सहित प्रमुख कमान संभाली हैं, इस्लामाबाद में नौसेना सलाहकार के रूप में कार्य किया है, और ऑपरेशन सिंदूर के दौरान पश्चिमी बेड़े की कमान संभाली है। इस नियुक्ति से पहले, उन्होंने पश्चिमी नौसेना कमान के चीफ ऑफ स्टाफ के रूप में कार्य किया।",
+    "points": [
+     "वाइस एडमिरल राहुल विलास गोखले ने 28 दिसंबर 2026 को कंट्रोलर पर्सनल सर्विसेज के रूप में कार्यभार संभाला।",
+     "वे नेशनल डिफेंस एकेडमी, खड़कवासला के पूर्व छात्र हैं।",
+     "उन्होंने ऑपरेशन सिंदूर के दौरान भारतीय नौसेना के पश्चिमी बेड़े की कमान संभाली।",
+     "इससे पहले, उन्होंने पश्चिमी नौसेना कमान के चीफ ऑफ स्टाफ के रूप में कार्य किया।"
+    ],
+    "static_gk": "भारतीय नौसेना का मुख्यालय नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "28 दिसंबर 2026 को कंट्रोलर पर्सनल सर्विसेज के रूप में किसने कार्यभार संभाला?",
+      "options": [
+       "वाइस एडमिरल राहुल विलास गोखले",
+       "एडमिरल आर. हरि कुमार",
+       "वाइस एडमिरल संजीव कुमार",
+       "एडमिरल दिनेश के त्रिपाठी"
+      ],
+      "explanation": "वाइस एडमिरल राहुल विलास गोखले ने 28 दिसंबर 2026 को कंट्रोलर पर्सनल सर्विसेज के रूप में कार्यभार संभाला।"
+     },
+     {
+      "question": "ऑपरेशन सिंदूर के दौरान वाइस एडमिरल राहुल विलास गोखले ने किस बेड़े की कमान संभाली थी?",
+      "options": [
+       "पूर्वी बेड़ा",
+       "पश्चिमी बेड़ा",
+       "दक्षिणी बेड़ा",
+       "सुदूर पूर्वी नौसेना कमान"
+      ],
+      "explanation": "उन्होंने ऑपरेशन सिंदूर के दौरान भारतीय नौसेना के 'स्वॉर्ड आर्म' यानी पश्चिमी बेड़े की कमान संभाली थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "व्हाईस Admiral राहुल विलास गोखले यांनी CPS पदाचा पदभार स्वीकारला",
+    "one_liner": "व्हाईस Admiral राहुल विलास गोखले यांनी 28 डिसेंबर 2026 रोजी Controller Personnel Services (CPS) पदाचा पदभार स्वीकारला.",
+    "summary": "व्हाईस Admiral राहुल विलास गोखले यांनी 28 डिसेंबर 2026 रोजी Controller Personnel Services (CPS) पदाचा पदभार स्वीकारला. राष्ट्रीय संरक्षण प्रबोधिनीचे (National Defence Academy) माजी विद्यार्थी आणि नौवहन (navigation) तज्ज्ञ असलेले ते, INS खुखुरी आणि INS कोलकाता यांसारख्या प्रमुख कमांड्स सांभाळल्या आहेत, इस्लामाबाद येथे नौदल सल्लागार (Naval Advisor) म्हणून काम केले आहे, आणि ऑपरेशन सिंदूर (Operation Sindoor) दरम्यान पश्चिम फ्लीटचे (Western Fleet) नेतृत्व केले आहे. या नियुक्तीपूर्वी त्यांनी पश्चिम नौदल कमांडचे (Western Naval Command) चीफ ऑफ स्टाफ म्हणून काम केले.",
+    "points": [
+     "व्हाईस Admiral राहुल विलास गोखले यांनी 28 डिसेंबर 2026 रोजी Controller Personnel Services पदाचा पदभार स्वीकारला.",
+     "ते राष्ट्रीय संरक्षण प्रबोधिनी, खडकवासला यांचे माजी विद्यार्थी आहेत.",
+     "त्यांनी ऑपरेशन सिंदूर दरम्यान भारतीय नौदलाच्या पश्चिम फ्लीटचे नेतृत्व केले.",
+     "यापूर्वी, त्यांनी पश्चिम नौदल कमांडचे चीफ ऑफ स्टाफ म्हणून काम केले."
+    ],
+    "static_gk": "भारतीय नौदलाचे मुख्यालय नवी दिल्ली येथे आहे.",
+    "mcqs": [
+     {
+      "question": "28 डिसेंबर 2026 रोजी Controller Personnel Services पदाचा पदभार कोणी स्वीकारला?",
+      "options": [
+       "व्हाईस Admiral राहुल विलास गोखले",
+       "Admiral आर. हरी कुमार",
+       "व्हाईस Admiral संजीव कुमार",
+       "Admiral दिनेश के त्रिपाठी"
+      ],
+      "explanation": "व्हाईस Admiral राहुल विलास गोखले यांनी 28 डिसेंबर 2026 रोजी Controller Personnel Services पदाचा पदभार स्वीकारला."
+     },
+     {
+      "question": "ऑपरेशन सिंदूर दरम्यान व्हाईस Admiral राहुल विलास गोखले यांनी कोणत्या फ्लीटचे नेतृत्व केले?",
+      "options": [
+       "पूर्व फ्लीट (Eastern Fleet)",
+       "पश्चिम फ्लीट (Western Fleet)",
+       "दक्षिण फ्लीट (Southern Fleet)",
+       "सुदूर पूर्व नौदल कमांड (Far Eastern Naval Command)"
+      ],
+      "explanation": "त्यांनी ऑपरेशन सिंदूर दरम्यान भारतीय नौदलाची 'स्वॉर्ड आर्म' मानल्या जाणाऱ्या पश्चिम फ्लीटचे नेतृत्व केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Defence",
+    "short": "MoD",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Navy",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Defence Academy",
+    "short": "NDA",
+    "kind": "place",
+    "indian": true
+   },
+   {
+    "name": "Pakistan",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   },
+   {
+    "en": "Headquarters of Indian Navy: New Delhi",
+    "bn": "ভারতীয় নৌবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय नौसेना का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय नौदल चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Navy was established in 1612",
+    "bn": "ভারতীয় নৌবাহিনী প্রতিষ্ঠিত হয় 1612 সালে",
+    "hi": "भारतीय नौसेना की स्थापना: 1612",
+    "mr": "भारतीय नौदल ची स्थापना: 1612"
+   },
+   {
+    "en": "Capital of Pakistan: Islamabad",
+    "bn": "পাকিস্তান-এর রাজধানী: ইসলামাবাদ",
+    "hi": "पाकिस्तान की राजधानी: इस्लामाबाद",
+    "mr": "पाकिस्तान ची राजधानी: इस्लामाबाद"
+   },
+   {
+    "en": "Currency of Pakistan: Pakistani rupee",
+    "bn": "পাকিস্তান-এর মুদ্রা: পাকিস্তানি রুপি",
+    "hi": "पाकिस्तान की मुद्रा: पाकिस्तानी रुपया",
+    "mr": "पाकिस्तान चे चलन: पाकिस्तानी रूपया"
+   }
+  ]
+ },
+ {
   "id": "1eb5efd0f01e",
   "date": "2026-12-28",
   "time": "2026-12-28T19:14+05:30",
