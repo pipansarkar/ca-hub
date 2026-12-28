@@ -2,6 +2,89 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "id": "e159e982fdb5",
+     "date": "2026-12-29",
+     "time": "2026-12-29T03:06+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Railways"
+     ],
+     "source_name": "MEA",
+     "source_url": "https://www.mea.gov.in/press-releases?dtl/42091/PM_speaks_with_Prime_Minister_of_Israel",
+     "text": {
+      "title": "Prime Minister Modi speaks with Israeli Prime Minister Gadi Eisenkot",
+      "one_liner": "Prime Minister Narendra Modi held a telephone conversation with Israeli Prime Minister Gadi Eisenkot to discuss bilateral ties and regional security.",
+      "summary": "Prime Minister Shri Narendra Modi received a telephone call from Israel Prime Minister H.E. Mr. Gadi Eisenkot on 19 December 2026. PM Modi congratulated him on his election. Both leaders reaffirmed their commitment to the India-Israel Special Strategic Partnership, discussing bilateral cooperation in trade, investment, defence, security, agriculture, technology, and innovation. They also exchanged views on the situation in West Asia.",
+      "key_points": [
+       "Prime Minister Shri Narendra Modi received a call from Israel Prime Minister Gadi Eisenkot on 19 December 2026.",
+       "PM Modi congratulated H.E. Mr. Gadi Eisenkot on his election as Prime Minister of Israel.",
+       "Both leaders discussed strengthening cooperation in trade, investment, defence, security, agriculture, technology, and innovation.",
+       "The leaders also exchanged views on the evolving situation in West Asia."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Who is the Prime Minister of Israel who spoke with PM Narendra Modi in December 2026?",
+       "options": [
+        "Benjamin Netanyahu",
+        "Gadi Eisenkot",
+        "Yair Lapid",
+        "Naftali Bennett"
+       ],
+       "answer": 1,
+       "explanation": "H.E. Mr. Gadi Eisenkot is the Prime Minister of Israel who received a congratulatory call from PM Narendra Modi on 19 December 2026."
+      },
+      {
+       "question": "On which date did Prime Minister Modi speak with the Prime Minister of Israel in December 2026?",
+       "options": [
+        "15 December 2026",
+        "19 December 2026",
+        "21 December 2026",
+        "10 December 2026"
+       ],
+       "answer": 1,
+       "explanation": "The phone call between PM Modi and the Prime Minister of Israel took place on 19 December 2026."
+      }
+     ],
+     "mcq": {
+      "question": "Who is the Prime Minister of Israel who spoke with PM Narendra Modi in December 2026?",
+      "options": [
+       "Benjamin Netanyahu",
+       "Gadi Eisenkot",
+       "Yair Lapid",
+       "Naftali Bennett"
+      ],
+      "answer": 1,
+      "explanation": "H.E. Mr. Gadi Eisenkot is the Prime Minister of Israel who received a congratulatory call from PM Narendra Modi on 19 December 2026."
+     },
+     "gk": [
+      "Capital of Israel: Jerusalem",
+      "Currency of Israel: new shekel"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "Prime Minister Modi speaks with Israeli Prime Minister Gadi Eisenkot",
+      "one_liner": "Prime Minister Narendra Modi held a telephone conversation with Israeli Prime Minister Gadi Eisenkot to discuss bilateral ties and regional security.",
+      "summary": "Prime Minister Shri Narendra Modi received a telephone call from Israel Prime Minister H.E. Mr. Gadi Eisenkot on 19 December 2026. PM Modi congratulated him on his election. Both leaders reaffirmed their commitment to the India-Israel Special Strategic Partnership, discussing bilateral cooperation in trade, investment, defence, security, agriculture, technology, and innovation. They also exchanged views on the situation in West Asia.",
+      "key_points": [
+       "Prime Minister Shri Narendra Modi received a call from Israel Prime Minister Gadi Eisenkot on 19 December 2026.",
+       "PM Modi congratulated H.E. Mr. Gadi Eisenkot on his election as Prime Minister of Israel.",
+       "Both leaders discussed strengthening cooperation in trade, investment, defence, security, agriculture, technology, and innovation.",
+       "The leaders also exchanged views on the evolving situation in West Asia."
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "items": [
     {
