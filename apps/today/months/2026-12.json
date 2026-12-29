@@ -2,8 +2,173 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "id": "302ba5446010",
+     "date": "2026-12-30",
+     "time": "2026-12-30T02:44+05:30",
+     "category": "international",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Bank"
+     ],
+     "source_name": "MEA",
+     "source_url": "https://www.mea.gov.in/press-releases?dtl/42121/State_Visit_of_Their_Royal_Highnesses_Grand_Duke_Guillaume_and_Grand_Duchess_Stphanie_of_Luxembourg_to_India_January_0611_2027",
+     "text": {
+      "title": "Luxembourg Royalty to Undertake First State Visit to India",
+      "one_liner": "Grand Duke Guillaume and Grand Duchess Stéphanie of Luxembourg will pay the first-ever bilateral State visit to India in January 2027.",
+      "summary": "Their Royal Highnesses Grand Duke Guillaume and Grand Duchess Stéphanie of Luxembourg will undertake a State visit to India from 6 to 11 January 2027 at the invitation of Prime Minister Narendra Modi. Marking the first-ever bilateral State visit from Luxembourg to India, the delegation will participate in bilateral talks, meet President Droupadi Murmu, and attend the Vibrant Gujarat Global Summit to enhance cooperation in trade, investment, finance, and technology.",
+      "key_points": [
+       "Grand Duke Guillaume and Grand Duchess Stéphanie of Luxembourg to visit India from 6 to 11 January 2027.",
+       "Marks the first-ever bilateral State visit from the Grand Duchy of Luxembourg to India.",
+       "Discussions with Prime Minister Narendra Modi to cover trade, finance, innovation, and bilateral ties.",
+       "Grand Duke Guillaume will also attend the Vibrant Gujarat Global Summit."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "From 6 to 11 January 2027, the royal leaders of which country will undertake their first-ever bilateral State visit to India?",
+       "options": [
+        "Monaco",
+        "Belgium",
+        "Liechtenstein",
+        "Luxembourg"
+       ],
+       "answer": 3,
+       "explanation": "Grand Duke Guillaume and Grand Duchess Stéphanie of Luxembourg will undertake the first-ever bilateral State visit from Luxembourg to India."
+      },
+      {
+       "question": "Which major business and investment summit will Grand Duke Guillaume of Luxembourg attend during his visit to India?",
+       "options": [
+        "Vibrant Gujarat Global Summit",
+        "Bengal Global Business Summit",
+        "Global Investors Meet Tamil Nadu",
+        "Rising Rajasthan Summit"
+       ],
+       "answer": 0,
+       "explanation": "Grand Duke Guillaume will attend the Vibrant Gujarat Global Summit during his State visit to India."
+      }
+     ],
+     "mcq": {
+      "question": "From 6 to 11 January 2027, the royal leaders of which country will undertake their first-ever bilateral State visit to India?",
+      "options": [
+       "Monaco",
+       "Belgium",
+       "Liechtenstein",
+       "Luxembourg"
+      ],
+      "answer": 3,
+      "explanation": "Grand Duke Guillaume and Grand Duchess Stéphanie of Luxembourg will undertake the first-ever bilateral State visit from Luxembourg to India."
+     },
+     "gk": [
+      "Capital of Luxembourg: Luxembourg",
+      "Currency of Luxembourg: euro",
+      "Ministry of External Affairs was established in 1946"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Luxembourg Royalty to Undertake First State Visit to India",
+      "one_liner": "Grand Duke Guillaume and Grand Duchess Stéphanie of Luxembourg will pay the first-ever bilateral State visit to India in January 2027.",
+      "summary": "Their Royal Highnesses Grand Duke Guillaume and Grand Duchess Stéphanie of Luxembourg will undertake a State visit to India from 6 to 11 January 2027 at the invitation of Prime Minister Narendra Modi. Marking the first-ever bilateral State visit from Luxembourg to India, the delegation will participate in bilateral talks, meet President Droupadi Murmu, and attend the Vibrant Gujarat Global Summit to enhance cooperation in trade, investment, finance, and technology.",
+      "key_points": [
+       "Grand Duke Guillaume and Grand Duchess Stéphanie of Luxembourg to visit India from 6 to 11 January 2027.",
+       "Marks the first-ever bilateral State visit from the Grand Duchy of Luxembourg to India.",
+       "Discussions with Prime Minister Narendra Modi to cover trade, finance, innovation, and bilateral ties.",
+       "Grand Duke Guillaume will also attend the Vibrant Gujarat Global Summit."
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "items": [
+    {
+     "id": "17b7ce7063de",
+     "date": "2026-12-29",
+     "time": "2026-12-30T02:44+05:30",
+     "category": "defence",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Railways",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356832",
+     "text": {
+      "title": "ICG Ships Parakram and Prashast Launched at MDL Mumbai",
+      "one_liner": "Mazagon Dock Shipbuilders Limited launched two Fast Patrol Vessels, Parakram and Prashast, for the Indian Coast Guard in Mumbai.",
+      "summary": "Mazagon Dock Shipbuilders Limited (MDL) launched Parakram and Prashast, the first two of 14 Fast Patrol Vessels (FPVs) being built for the Indian Coast Guard in Mumbai. Designed and constructed indigenously, these vessels feature an AI-based Predictive Maintenance System to assess machinery health and optimise schedules. The ships will conduct coastal patrolling, fisheries protection, anti-piracy operations, search and rescue, and surveillance across India's Exclusive Economic Zone, advancing self-reliance in defence manufacturing.",
+      "key_points": [
+       "First two of 14 Fast Patrol Vessels launched for Indian Coast Guard at MDL, Mumbai.",
+       "Christened Parakram and Prashast, launched by Smt Manmeen on 29 December 2026.",
+       "First ICG Fast Patrol Vessels equipped with an indigenous AI-based Predictive Maintenance System.",
+       "Chief Guest for the launch ceremony was ADG Donny Michael, Coast Guard Commander (Eastern Seaboard)."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What are Parakram and Prashast, recently launched at Mazagon Dock Shipbuilders Limited?",
+       "options": [
+        "Fast Patrol Vessels",
+        "Nuclear Submarines",
+        "Guided Missile Destroyers",
+        "Fleet Tankers"
+       ],
+       "answer": 0,
+       "explanation": "Parakram and Prashast are the first two of 14 indigenously built Fast Patrol Vessels launched for the Indian Coast Guard."
+      },
+      {
+       "question": "Which innovative technology is integrated into the newly launched Fast Patrol Vessels Parakram and Prashast?",
+       "options": [
+        "Quantum encryption communication suite",
+        "AI-based Predictive Maintenance System",
+        "Hydrogen-fuel propulsion engine",
+        "Hypersonic missile interceptor system"
+       ],
+       "answer": 1,
+       "explanation": "The vessels are the first Fast Patrol Vessels of the Indian Coast Guard to incorporate an indigenously developed AI-based Predictive Maintenance System."
+      }
+     ],
+     "mcq": {
+      "question": "What are Parakram and Prashast, recently launched at Mazagon Dock Shipbuilders Limited?",
+      "options": [
+       "Fast Patrol Vessels",
+       "Nuclear Submarines",
+       "Guided Missile Destroyers",
+       "Fleet Tankers"
+      ],
+      "answer": 0,
+      "explanation": "Parakram and Prashast are the first two of 14 indigenously built Fast Patrol Vessels launched for the Indian Coast Guard."
+     },
+     "gk": [
+      "Headquarters of Indian Coast Guard: New Delhi",
+      "Indian Coast Guard was established in 1978",
+      "Headquarters of Mazagon Dock Shipbuilders: Mumbai",
+      "Mazagon Dock Shipbuilders was established in 1934",
+      "Ministry of Defence was established in 1776"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "ICG Ships Parakram and Prashast Launched at MDL Mumbai",
+      "one_liner": "Mazagon Dock Shipbuilders Limited launched two Fast Patrol Vessels, Parakram and Prashast, for the Indian Coast Guard in Mumbai.",
+      "summary": "Mazagon Dock Shipbuilders Limited (MDL) launched Parakram and Prashast, the first two of 14 Fast Patrol Vessels (FPVs) being built for the Indian Coast Guard in Mumbai. Designed and constructed indigenously, these vessels feature an AI-based Predictive Maintenance System to assess machinery health and optimise schedules. The ships will conduct coastal patrolling, fisheries protection, anti-piracy operations, search and rescue, and surveillance across India's Exclusive Economic Zone, advancing self-reliance in defence manufacturing.",
+      "key_points": [
+       "First two of 14 Fast Patrol Vessels launched for Indian Coast Guard at MDL, Mumbai.",
+       "Christened Parakram and Prashast, launched by Smt Manmeen on 29 December 2026.",
+       "First ICG Fast Patrol Vessels equipped with an indigenous AI-based Predictive Maintenance System.",
+       "Chief Guest for the launch ceremony was ADG Donny Michael, Coast Guard Commander (Eastern Seaboard)."
+      ]
+     }
+    },
     {
      "id": "711f0856a55d",
      "date": "2026-12-29",

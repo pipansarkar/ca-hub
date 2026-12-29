@@ -105,7 +105,7 @@
 ]
 },
 "organisation:True:ministry of external affairs": {
-"at": "2026-11-26",
+"at": "2026-12-29",
 "facts": [
 {
 "en": "Ministry of External Affairs was established in 1946",
@@ -6030,5 +6030,39 @@
 "organisation:True:the belagavi district central co-operative bank ltd.": {
 "at": "2026-12-29",
 "facts": []
+},
+"organisation:True:mazagon dock shipbuilders limited": {
+"at": "2026-12-29",
+"facts": [
+{
+"en": "Headquarters of Mazagon Dock Shipbuilders: Mumbai",
+"bn": "মাজাগাঁও ডক শিপবিল্ডার্স লিমিটেড-এর সদর দপ্তর: মুম্বই",
+"hi": "माझगाव डॉक शिपबिल्डर्स लिमिटेड का मुख्यालय: मुम्बई",
+"mr": "माझगाव डॉक्स लिमिटेड चे मुख्यालय: मुंबई"
+},
+{
+"en": "Mazagon Dock Shipbuilders was established in 1934",
+"bn": "মাজাগাঁও ডক শিপবিল্ডার্স লিমিটেড প্রতিষ্ঠিত হয় 1934 সালে",
+"hi": "माझगाव डॉक शिपबिल्डर्स लिमिटेड की स्थापना: 1934",
+"mr": "माझगाव डॉक्स लिमिटेड ची स्थापना: 1934"
+}
+]
+},
+"country:False:luxembourg": {
+"at": "2026-12-29",
+"facts": [
+{
+"en": "Capital of Luxembourg: Luxembourg",
+"bn": "লুক্সেমবার্গ-এর রাজধানী: লুক্সেমবুর্গ শহর",
+"hi": "लक्ज़मबर्ग की राजधानी: लक्ज़मबर्ग नगर",
+"mr": "लक्झेंबर्ग ची राजधानी: लक्झेंबर्ग"
+},
+{
+"en": "Currency of Luxembourg: euro",
+"bn": "লুক্সেমবার্গ-এর মুদ্রা: ইউরো",
+"hi": "लक्ज़मबर्ग की मुद्रा: यूरो",
+"mr": "लक्झेंबर्ग चे चलन: युरो"
+}
+]
 }
 }

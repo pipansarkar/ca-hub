@@ -1,5 +1,407 @@
 [
  {
+  "id": "17b7ce7063de",
+  "date": "2026-12-29",
+  "time": "2026-12-30T02:44+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Railways",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356832",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "ICG Ships Parakram and Prashast Launched at MDL Mumbai",
+    "one_liner": "Mazagon Dock Shipbuilders Limited launched two Fast Patrol Vessels, Parakram and Prashast, for the Indian Coast Guard in Mumbai.",
+    "summary": "Mazagon Dock Shipbuilders Limited (MDL) launched Parakram and Prashast, the first two of 14 Fast Patrol Vessels (FPVs) being built for the Indian Coast Guard in Mumbai. Designed and constructed indigenously, these vessels feature an AI-based Predictive Maintenance System to assess machinery health and optimise schedules. The ships will conduct coastal patrolling, fisheries protection, anti-piracy operations, search and rescue, and surveillance across India's Exclusive Economic Zone, advancing self-reliance in defence manufacturing.",
+    "points": [
+     "First two of 14 Fast Patrol Vessels launched for Indian Coast Guard at MDL, Mumbai.",
+     "Christened Parakram and Prashast, launched by Smt Manmeen on 29 December 2026.",
+     "First ICG Fast Patrol Vessels equipped with an indigenous AI-based Predictive Maintenance System.",
+     "Chief Guest for the launch ceremony was ADG Donny Michael, Coast Guard Commander (Eastern Seaboard)."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What are Parakram and Prashast, recently launched at Mazagon Dock Shipbuilders Limited?",
+      "options": [
+       "Fast Patrol Vessels",
+       "Nuclear Submarines",
+       "Guided Missile Destroyers",
+       "Fleet Tankers"
+      ],
+      "explanation": "Parakram and Prashast are the first two of 14 indigenously built Fast Patrol Vessels launched for the Indian Coast Guard."
+     },
+     {
+      "question": "Which innovative technology is integrated into the newly launched Fast Patrol Vessels Parakram and Prashast?",
+      "options": [
+       "Quantum encryption communication suite",
+       "AI-based Predictive Maintenance System",
+       "Hydrogen-fuel propulsion engine",
+       "Hypersonic missile interceptor system"
+      ],
+      "explanation": "The vessels are the first Fast Patrol Vessels of the Indian Coast Guard to incorporate an indigenously developed AI-based Predictive Maintenance System."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এমডিএল মুম্বাইতে আইসিজি জাহাজ পরাক্রম এবং প্রশস্ত চালু করা হয়েছে",
+    "one_liner": "মাজাগাঁও ডক শিপবিল্ডার্স লিমিটেড মুম্বাইতে ভারতীয় কোস্ট গার্ডের জন্য পরাক্রম এবং প্রশস্ত নামে দুটি ফাস্ট পেট্রোল ভেসেল চালু করেছে।",
+    "summary": "মাজাগাঁও ডক শিপবিল্ডার্স লিমিটেড (MDL) মুম্বাইতে ভারতীয় কোস্ট গার্ডের (Indian Coast Guard) জন্য নির্মিত হতে যাওয়া ১৪টি ফাস্ট পেট্রোল ভেসেলের (FPV) প্রথম দুটি, পরাক্রম এবং প্রশস্ত চালু করেছে। দেশীয় প্রযুক্তিতে ডিজাইন ও নির্মিত এই জাহাজগুলিতে যন্ত্রপাতির স্বাস্থ্য মূল্যায়ন এবং সময়সূচী অপ্টিমাইজ করার জন্য একটি এআই (AI)-ভিত্তিক প্রিডিক্টিভ মেইনটেন্যান্স সিস্টেম রয়েছে। জাহাজগুলি ভারতের একচেটিয়া অর্থনৈতিক অঞ্চল (EEZ) জুড়ে উপকূলীয় টহল, মৎস্য সম্পদ রক্ষা, জলদস্যুতা বিরোধী অভিযান, অনুসন্ধান ও উদ্ধার এবং নজরদারি পরিচালনা করবে, যা প্রতিরক্ষা উৎপাদনে স্বনির্ভরতাকে এগিয়ে নিয়ে যাবে।",
+    "points": [
+     "মুম্বাইয়ের এমডিএলে ভারতীয় কোস্ট গার্ডের জন্য ১৪টি ফাস্ট পেট্রোল ভেসেলের প্রথম দুটি চালু করা হয়েছে।",
+     "পরাক্রম এবং প্রশস্ত নামে নামকরণ করা এই জাহাজ দুটি ২০২৬ সালের ২৯ ডিসেম্বর শ্রীমতী মনমীন চালু করেন।",
+     "দেশীয় এআই-ভিত্তিক প্রিডিক্টিভ মেইনটেন্যান্স সিস্টেম সহ সজ্জিত প্রথম আইসিজি ফাস্ট পেট্রোল ভেসেল।",
+     "উদ্বোধনী অনুষ্ঠানে প্রধান অতিথি ছিলেন কোস্ট গার্ড কমান্ডার (ইস্টার্ন সিবোর্ড) এডিজি ডনি মাইকেল।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "সম্প্রতি মাজাগাঁও ডক শিপবিল্ডার্স লিমিটেডে চালু হওয়া পরাক্রম এবং প্রশস্ত কী?",
+      "options": [
+       "ফাস্ট পেট্রোল ভেসেল",
+       "পারমাণবিক সাবমেরিন",
+       "গাইডেড মিসাইল ডেস্ট্রয়ার",
+       "ফ্লিট ট্যাঙ্কার"
+      ],
+      "explanation": "পরাক্রম এবং প্রশস্ত হলো ভারতীয় কোস্ট গার্ডের জন্য নির্মিত ১৪টি দেশীয় ফাস্ট পেট্রোল ভেসেলের মধ্যে প্রথম দুটি।"
+     },
+     {
+      "question": "নতুন চালু হওয়া ফাস্ট পেট্রোল ভেসেল পরাক্রম এবং প্রশস্ত-তে কোন উদ্ভাবনী প্রযুক্তি যুক্ত করা হয়েছে?",
+      "options": [
+       "কোয়ান্টাম এনক্রিপশন কমিউনিকেশন স্যুট",
+       "এআই-ভিত্তিক প্রিডিক্টিভ মেইনটেন্যান্স সিস্টেম",
+       "হাইড্রোজেন-জ্বালানি চালিত প্রপালশন ইঞ্জিন",
+       "হাইপারসনিক মিসাইল ইন্টারসেপ্টর সিস্টেম"
+      ],
+      "explanation": "এই জাহাজগুলি ভারতীয় কোস্ট গার্ডের প্রথম ফাস্ট পেট্রোল ভেসেল যাতে দেশীয়ভাবে তৈরি এআই-ভিত্তিক প্রিডিক্টিভ মেইনটেন্যান্স সিস্টেম অন্তর্ভুক্ত রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "MDL मुंबई में ICG जहाज पराक्रम और प्रशस्त लॉन्च किए गए",
+    "one_liner": "मझगांव डॉक शिपबिल्डर्स लिमिटेड (MDL) ने मुंबई में भारतीय तटरक्षक बल (ICG) के लिए दो फास्ट पेट्रोल वेसल्स (FPV), पराक्रम और प्रशस्त लॉन्च किए।",
+    "summary": "मझगांव डॉक शिपबिल्डर्स लिमिटेड (MDL) ने मुंबई में भारतीय तटरक्षक बल (ICG) के लिए बनाए जा रहे 14 फास्ट पेट्रोल वेसल्स (FPV) में से पहले दो, पराक्रम और प्रशस्त को लॉन्च किया। स्वदेशी रूप से डिजाइन और निर्मित, इन जहाजों में मशीनरी के स्वास्थ्य का आकलन करने और शेड्यूल को अनुकूलित करने के लिए AI-आधारित प्रेडिक्टिव मेंटेनेंस सिस्टम की सुविधा है। ये जहाज भारत के विशेष आर्थिक क्षेत्र (EEZ) में तटीय गश्त, मत्स्य पालन सुरक्षा, समुद्री डकैती विरोधी अभियान, खोज और बचाव, और निगरानी का कार्य करेंगे, जिससे रक्षा विनिर्माण में आत्मनिर्भरता को बढ़ावा मिलेगा।",
+    "points": [
+     "MDL, मुंबई में भारतीय तटरक्षक बल के लिए 14 फास्ट पेट्रोल वेसल्स में से पहले दो लॉन्च किए गए।",
+     "पराक्रम और प्रशस्त नाम दिया गया, जिसे 29 दिसंबर 2026 को श्रीमती मनमीन द्वारा लॉन्च किया गया।",
+     "स्वदेशी AI-आधारित प्रेडिक्टिव मेंटेनेंस सिस्टम से लैस पहले ICG फास्ट पेट्रोल वेसल्स।",
+     "लॉन्च समारोह के मुख्य अतिथि ADG डॉनी माइकल, तटरक्षक कमांडर (पूर्वी समुद्री तट) थे।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "मझगांव डॉक शिपबिल्डर्स लिमिटेड में हाल ही में लॉन्च किए गए पराक्रम और प्रशस्त क्या हैं?",
+      "options": [
+       "फास्ट पेट्रोल वेसल्स",
+       "परमाणु पनडुब्बियां",
+       "गाइडेड मिसाइल विध्वंसक",
+       "फ्लीट टैंकर"
+      ],
+      "explanation": "पराक्रम और प्रशस्त भारतीय तटरक्षक बल के लिए स्वदेशी रूप से निर्मित 14 फास्ट पेट्रोल वेसल्स में से पहले दो हैं।"
+     },
+     {
+      "question": "हाल ही में लॉन्च किए गए फास्ट पेट्रोल वेसल्स पराक्रम और प्रशस्त में कौन सी नवीन तकनीक एकीकृत की गई है?",
+      "options": [
+       "क्वांटम एन्क्रिप्शन संचार सूट",
+       "AI-आधारित प्रेडिक्टिव मेंटेनेंस सिस्टम",
+       "हाइड्रोजन-ईंधन प्रणोदन इंजन",
+       "हाइपरसोनिक मिसाइल इंटरसेप्टर सिस्टम"
+      ],
+      "explanation": "ये जहाज भारतीय तटरक्षक बल के पहले फास्ट पेट्रोल वेसल्स हैं जिनमें स्वदेशी रूप से विकसित AI-आधारित प्रेडिक्टिव मेंटेनेंस सिस्टम शामिल है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एमडीएल (MDL) मुंबई येथे आयसीजी (ICG) जहाजे 'पराक्रम' आणि 'प्रशस्त' यांचे जळवेतर / जलावतरण",
+    "one_liner": "माझगाव डक शिपबिल्डर्स लिमिटेडने मुंबईत भारतीय तटरक्षक दलासाठी (Indian Coast Guard) 'पराक्रम' आणि 'प्रशस्त' या दोन वेगवान गस्त घालणाऱ्या बोटींचे (Fast Patrol Vessels) जलावतरण केले.",
+    "summary": "माझगाव डक शिपबिल्डर्स लिमिटेडने (MDL) मुंबईत भारतीय तटरक्षक दलासाठी (Indian Coast Guard) बांधल्या जात असलेल्या १४ वेगवान गस्त घालणाऱ्या बोटींपैकी (FPVs) पहिल्या दोन असलेल्या 'पराक्रम' आणि 'प्रशस्त' यांचे जलावतरण केले. स्वदेशी बनावटीच्या डिझाइन आणि बांधणीसह, या जहाजांमध्ये यंत्रसामग्रीच्या आरोग्याचे मूल्यमापन करण्यासाठी आणि वेळापत्रक अनुकूल करण्यासाठी कृत्रिम बुद्धिमत्ता (AI)-आधारित भविष्यसूचक देखभाल प्रणाली (Predictive Maintenance System) समाविष्ट आहे. ही जहाजे किनारपट्टी गस्त, मत्स्यव्यवसाय संरक्षण, चाचेगिरीविरोधी ಕಾರ्ये, शोध आणि बचाव आणि भारताच्या अनन्य आर्थिक क्षेत्रात (Exclusive Economic Zone) पाळत ठेवण्याचे काम करतील, ज्यामुळे संरक्षण उत्पादनात स्वावलंबन वाढेल.",
+    "points": [
+     "एमडीएल (MDL), मुंबई येथे भारतीय तटरक्षक दलासाठी (Indian Coast Guard) १४ वेगवान गस्त घालणाऱ्या बोटींपैकी (Fast Patrol Vessels) पहिल्या दोन बोटींचे जलावतरण.",
+     "२९ डिसेंबर २०२६ रोजी सौ. मनमीत यांच्या हस्ते 'पराक्रम' आणि 'प्रशस्त' असे नामकरण करून जलावतरण करण्यात आले.",
+     "स्वदेशी कृत्रिम बुद्धिमत्ता (AI)-आधारित भविष्यसूचक देखभाल प्रणालीने (Predictive Maintenance System) सुसज्ज असलेली पहिली आयसीजी (ICG) वेगवान गस्त घालणारी जहाजे.",
+     "जलावतरण सोहळ्याचे प्रमुख पाहुणे तटरक्षक कमांडर (पूर्व समुद्रकिनारा) एडीजी (ADG) डॅनी मायकेल हे होते."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "माझगाव डक शिपबिल्डर्स लिमिटेड येथे नुकतीच जलावतरण केलेली 'पराक्रम' आणि 'प्रशस्त' ही जहाजे काय आहेत?",
+      "options": [
+       "वेगवान गस्त घालणाऱ्या बोटी (Fast Patrol Vessels)",
+       "अणुऊर्जा पाणबुड्या (Nuclear Submarines)",
+       "मार्गदर्शित क्षेपणास्त्र विध्वंसक (Guided Missile Destroyers)",
+       "फ्लिट टँकर्स (Fleet Tankers)"
+      ],
+      "explanation": "'पराक्रम' आणि 'प्रशस्त' या भारतीय तटरक्षक दलासाठी स्वदेशी पद्धतीने बांधलेल्या १४ वेगवान गस्त घालणाऱ्या बोटींपैकी पहिल्या दोन बोटी आहेत."
+     },
+     {
+      "question": "नुकत्याच जलावतरण केलेल्या 'पराक्रम' आणि 'प्रशस्त' या वेगवान गस्त घालणाऱ्या बोटींमध्ये कोणती नाविन्यपूर्ण तंत्रज्ञान प्रणाली समाविष्ट केली आहे?",
+      "options": [
+       "क्वांटम एन्क्रिप्शन कम्युनिकेशन सुइट",
+       "कृत्रिम बुद्धिमत्ता (AI)-आधारित भविष्यसूचक देखभाल प्रणाली (Predictive Maintenance System)",
+       "हायड्रोजन-इंधन प्रणोदन इंजिन",
+       "हायपरसोनीक क्षेपणास्त्र इंटरसेप्टर सिस्टम"
+      ],
+      "explanation": "या जहाजांमध्ये स्वदेशी विकसित कृत्रिम बुद्धिमत्ता (AI)-आधारित भविष्यसूचक देखभाल प्रणालीचा समावेश करणारी ही भारतीय तटरक्षक दलाची पहिली वेगवान गस्त घालणारी जहाजे आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Coast Guard",
+    "short": "ICG",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Mazagon Dock Shipbuilders Limited",
+    "short": "MDL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Defence",
+    "short": "MoD",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Indian Coast Guard: New Delhi",
+    "bn": "ভারতীয় উপকূলরক্ষী বাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय तटरक्षक का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय तटरक्षक चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Coast Guard was established in 1978",
+    "bn": "ভারতীয় উপকূলরক্ষী বাহিনী প্রতিষ্ঠিত হয় 1978 সালে",
+    "hi": "भारतीय तटरक्षक की स्थापना: 1978",
+    "mr": "भारतीय तटरक्षक ची स्थापना: 1978"
+   },
+   {
+    "en": "Headquarters of Mazagon Dock Shipbuilders: Mumbai",
+    "bn": "মাজাগাঁও ডক শিপবিল্ডার্স লিমিটেড-এর সদর দপ্তর: মুম্বই",
+    "hi": "माझगाव डॉक शिपबिल्डर्स लिमिटेड का मुख्यालय: मुम्बई",
+    "mr": "माझगाव डॉक्स लिमिटेड चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Mazagon Dock Shipbuilders was established in 1934",
+    "bn": "মাজাগাঁও ডক শিপবিল্ডার্স লিমিটেড প্রতিষ্ঠিত হয় 1934 সালে",
+    "hi": "माझगाव डॉक शिपबिल्डर्स लिमिटेड की स्थापना: 1934",
+    "mr": "माझगाव डॉक्स लिमिटेड ची स्थापना: 1934"
+   },
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   }
+  ]
+ },
+ {
+  "id": "302ba5446010",
+  "date": "2026-12-30",
+  "time": "2026-12-30T02:44+05:30",
+  "region": "national",
+  "category": "international",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "MEA",
+  "source_url": "https://www.mea.gov.in/press-releases?dtl/42121/State_Visit_of_Their_Royal_Highnesses_Grand_Duke_Guillaume_and_Grand_Duchess_Stphanie_of_Luxembourg_to_India_January_0611_2027",
+  "answers": [
+   3,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Luxembourg Royalty to Undertake First State Visit to India",
+    "one_liner": "Grand Duke Guillaume and Grand Duchess Stéphanie of Luxembourg will pay the first-ever bilateral State visit to India in January 2027.",
+    "summary": "Their Royal Highnesses Grand Duke Guillaume and Grand Duchess Stéphanie of Luxembourg will undertake a State visit to India from 6 to 11 January 2027 at the invitation of Prime Minister Narendra Modi. Marking the first-ever bilateral State visit from Luxembourg to India, the delegation will participate in bilateral talks, meet President Droupadi Murmu, and attend the Vibrant Gujarat Global Summit to enhance cooperation in trade, investment, finance, and technology.",
+    "points": [
+     "Grand Duke Guillaume and Grand Duchess Stéphanie of Luxembourg to visit India from 6 to 11 January 2027.",
+     "Marks the first-ever bilateral State visit from the Grand Duchy of Luxembourg to India.",
+     "Discussions with Prime Minister Narendra Modi to cover trade, finance, innovation, and bilateral ties.",
+     "Grand Duke Guillaume will also attend the Vibrant Gujarat Global Summit."
+    ],
+    "static_gk": "Luxembourg is a landlocked European country bordered by Belgium, France, and Germany, with its capital at Luxembourg City.",
+    "mcqs": [
+     {
+      "question": "From 6 to 11 January 2027, the royal leaders of which country will undertake their first-ever bilateral State visit to India?",
+      "options": [
+       "Monaco",
+       "Belgium",
+       "Liechtenstein",
+       "Luxembourg"
+      ],
+      "explanation": "Grand Duke Guillaume and Grand Duchess Stéphanie of Luxembourg will undertake the first-ever bilateral State visit from Luxembourg to India."
+     },
+     {
+      "question": "Which major business and investment summit will Grand Duke Guillaume of Luxembourg attend during his visit to India?",
+      "options": [
+       "Vibrant Gujarat Global Summit",
+       "Bengal Global Business Summit",
+       "Global Investors Meet Tamil Nadu",
+       "Rising Rajasthan Summit"
+      ],
+      "explanation": "Grand Duke Guillaume will attend the Vibrant Gujarat Global Summit during his State visit to India."
+     }
+    ]
+   },
+   "bn": {
+    "title": "লাক্সেমবার্গের রাজপরিবার ভারতে প্রথম রাষ্ট্রীয় সফর করবে",
+    "one_liner": "লাক্সেমবার্গের গ্র্যান্ড ডিউক গুইলোম এবং গ্র্যান্ড ডাচেস স্টেফানি ২০২৭ সালের জানুয়ারিতে ভারতে প্রথম দ্বিপাক্ষিক রাষ্ট্রীয় সফর করবেন।",
+    "summary": "প্রধানমন্ত্রী নরেন্দ্র মোদীর আমন্ত্রণে লাক্সেমবার্গের মহামান্য গ্র্যান্ড ডিউক গুইলোম এবং গ্র্যান্ড ডাচেস স্টেফানি ২০২৭ সালের ৬ থেকে ১১ জানুয়ারি পর্যন্ত ভারতে রাষ্ট্রীয় সফর করবেন। লাক্সেমবার্গ থেকে ভারতে এটি প্রথম দ্বিপাক্ষিক রাষ্ট্রীয় সফর। প্রতিনিধি দলটি দ্বিপাক্ষিক আলোচনায় অংশ নেবে, রাষ্ট্রপতি দ্রৌপদী মুর্মুর সাথে সাক্ষাৎ করবে এবং বাণিজ্য, বিনিয়োগ, অর্থ ও প্রযুক্তিতে সহযোগিতা বৃদ্ধি করতে ভাইব্র্যান্ট গুজরাট গ্লোবাল সামিটে (Vibrant Gujarat Global Summit) যোগ দেবে।",
+    "points": [
+     "লাক্সেমবার্গের গ্র্যান্ড ডিউক গুইলোম এবং গ্র্যান্ড ডাচেস স্টেফানি ২০২৭ সালের ৬ থেকে ১১ জানুয়ারি পর্যন্ত ভারত সফর করবেন।",
+     "এটি গ্র্যান্ড ডাচি অব লাক্সেমবার্গ থেকে ভারতে প্রথম দ্বিপাক্ষিক রাষ্ট্রীয় সফর।",
+     "প্রধানমন্ত্রী নরেন্দ্র মোদীর সাথে আলোচনায় বাণিজ্য, অর্থ, উদ্ভাবন এবং দ্বিপাক্ষিক সম্পর্ক অন্তর্ভুক্ত থাকবে।",
+     "গ্র্যান্ড ডিউক গুইলোম ভাইব্র্যান্ট গুজরাট গ্লোবাল সামিটেও যোগ দেবেন।"
+    ],
+    "static_gk": "লাক্সেমবার্গ হলো বেলজিয়াম, ফ্রান্স এবং জার্মানি সীমানা বেষ্টিত একটি ল্যান্ডলকড ইউরোপীয় দেশ, যার রাজধানী লাক্সেমবার্গ সিটি।",
+    "mcqs": [
+     {
+      "question": "২০২৭ সালের ৬ থেকে ১১ জানুয়ারি পর্যন্ত কোন দেশের রাজপরিবারের নেতারা ভারতে তাঁদের প্রথম দ্বিপাক্ষিক রাষ্ট্রীয় সফর করবেন?",
+      "options": [
+       "মোনাকো",
+       "বেলজিয়াম",
+       "লিশটেনস্টাইন",
+       "লাক্সেমবার্গ"
+      ],
+      "explanation": "লাক্সেমবার্গের গ্র্যান্ড ডিউক গুইলোম এবং গ্র্যান্ড ডাচেস স্টেফানি লাক্সেমবার্গ থেকে ভারতে প্রথম দ্বিপাক্ষিক রাষ্ট্রীয় সফর করবেন।"
+     },
+     {
+      "question": "ভারত সফরকালে লাক্সেমবার্গের গ্র্যান্ড ডিউক গুইলোম কোন প্রধান ব্যবসা ও বিনিয়োগ সম্মেলনে যোগ দেবেন?",
+      "options": [
+       "ভাইব্র্যান্ট গুজরাট গ্লোবাল সামিট",
+       "বেঙ্গল গ্লোবাল বিজনেস সামিট",
+       "গ্লোবাল ইনভেস্টরস মিট তামিলনাড়ু",
+       "রাইজিং রাজস্থান সামিট"
+      ],
+      "explanation": "গ্র্যান্ড ডিউক গুইলোম তাঁর ভারত রাষ্ট্রীয় সফরকালে ভাইব্র্যান্ট গুজরাট গ্লোবাল সামিটে অংশ নেবেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "लक्जमबर्ग का शाही परिवार भारत की पहली राजकीय यात्रा करेगा",
+    "one_liner": "लक्जमबर्ग के ग्रैंड ड्यूक गुइलाम और ग्रैंड डचेस स्टेफनी जनवरी 2027 में भारत की पहली द्विपक्षीय राजकीय यात्रा करेंगे।",
+    "summary": "लक्जमबर्ग के महामहिम ग्रैंड ड्यूक गुइलाम और ग्रैंड डचेस स्टेफनी प्रधानमंत्री नरेंद्र मोदी के निमंत्रण पर 6 से 11 जनवरी 2027 तक भारत की राजकीय यात्रा करेंगे। लक्जमबर्ग से भारत की पहली द्विपक्षीय राजकीय यात्रा को चिह्नित करते हुए, प्रतिनिधिमंडल द्विपक्षीय वार्ता में भाग लेगा, राष्ट्रपति द्रौपदी मुर्मू से मुलाकात करेगा और व्यापार, निवेश, वित्त और प्रौद्योगिकी में सहयोग बढ़ाने के लिए वाइब्रेंट गुजरात ग्लोबल समिट में भाग लेगा।",
+    "points": [
+     "लक्जमबर्ग के ग्रैंड ड्यूक गुइलाम और ग्रैंड डचेस स्टेफनी 6 से 11 जनवरी 2027 तक भारत का दौरा करेंगे।",
+     "यह लक्जमबर्ग के ग्रैंड डची से भारत की पहली द्विपक्षीय राजकीय यात्रा है।",
+     "प्रधानमंत्री नरेंद्र मोदी के साथ चर्चा में व्यापार, वित्त, नवाचार और द्विपक्षीय संबंध शामिल होंगे।",
+     "ग्रैंड ड्यूक गुइलाम वाइब्रेंट गुजरात ग्लोबल समिट में भी भाग लेंगे।"
+    ],
+    "static_gk": "लक्जमबर्ग एक लैंडलॉक यूरोपीय देश है जो बेल्जियम, फ्रांस और जर्मनी से घिरा हुआ है, जिसकी राजधानी लक्जमबर्ग सिटी है।",
+    "mcqs": [
+     {
+      "question": "6 से 11 जनवरी 2027 तक, किस देश के शाही नेता भारत की अपनी पहली द्विपक्षीय राजकीय यात्रा करेंगे?",
+      "options": [
+       "मोनाको",
+       "बेल्जियम",
+       "लिकटेंस्टीन",
+       "लक्जमबर्ग"
+      ],
+      "explanation": "लक्जमबर्ग के ग्रैंड ड्यूक गुइलाम और ग्रैंड डचेस स्टेफनी लक्जमबर्ग से भारत की पहली द्विपक्षीय राजकीय यात्रा करेंगे।"
+     },
+     {
+      "question": "लक्जमबर्ग के ग्रैंड ड्यूक गुइलाम अपनी भारत यात्रा के दौरान किस प्रमुख व्यापार और निवेश शिखर सम्मेलन में भाग लेंगे?",
+      "options": [
+       "वाइब्रेंट गुजरात ग्लोबल समिट",
+       "बंगाल ग्लोबल बिजनेस समिट",
+       "ग्लोबल इन्वेस्टर्स मीट तमिलनाडु",
+       "राइजिंग राजस्थान समिट"
+      ],
+      "explanation": "ग्रैंड ड्यूक गुइलाम भारत की अपनी राजकीय यात्रा के दौरान वाइब्रेंट गुजरात ग्लोबल समिट में भाग लेंगे।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "लक्झमबर्गचे राजघराणे भारताच्या पहिल्या अधिकृत राज्य भेटीवर येणार",
+    "one_liner": "लक्झमबर्गचे ग्रँड ड्यूक गुइलाउम आणि ग्रँड डचेस स्टेफनी जानेवारी २०२७ मध्ये भारताच्या पहिल्याच द्विपक्षीय राज्य भेटीवर येणार आहेत.",
+    "summary": "पंतप्रधान नरेंद्र मोदी यांच्या निमंत्रणावरून लक्झमबर्गचे महामहीम ग्रँड ड्यूक गुइलाउम आणि ग्रँड डचेस स्टेफनी ६ ते ११ जानेवारी २०२७ दरम्यान भारताच्या अधिकृत राज्य भेटीवर येणार आहेत. लक्झमबर्गकडून भारताची ही पहिलीच द्विपक्षीय राज्य भेट असून, हा शिष्टमंडळ द्विपक्षीय चर्चांमध्ये सहभागी होईल, राष्ट्रपती द्रौपदी मुर्मू यांची भेट घेईल आणि व्यापार, गुंतवणूक, वित्त आणि तंत्रज्ञान या क्षेत्राlard cooperation वाढवण्यासाठी व्हायब्रंट गुजरात ग्लोबल समिटला (Vibrant Gujarat Global Summit) उपस्थित राहील.",
+    "points": [
+     "लक्झमबर्गचे ग्रँड ड्यूक गुइलाउम आणि ग्रँड डचेस स्टेफनी ६ ते ११ जानेवारी २०२७ दरम्यान भारताला भेट देणार आहेत.",
+     "ग्रँड डची ऑफ लक्झमबर्गकडून (Grand Duchy of Luxembourg) भारताची ही पहिलीच द्विपक्षीय राज्य भेट आहे.",
+     "व्यापार, वित्त, नवोपक्रम आणि द्विपक्षीय संबंधांवर चर्चा करण्यासाठी पंतप्रधान नरेंद्र मोदी यांच्याशी बैठक.",
+     "ग्रँड ड्यूक गुइलाउम हे व्हायब्रंट गुजरात ग्लोबल समिटलाही (Vibrant Gujarat Global Summit) उपस्थित राहणार आहेत."
+    ],
+    "static_gk": "लक्झमबर्ग हा युरोपीय भूवेष्टिथ (landlocked) देश आहे, ज्याच्या सीमा बेल्जियम, फ्रान्स आणि जर्मनीसोबत लागून आहेत आणि लक्झमबर्ग सिटी ही त्याची राजधानी आहे.",
+    "mcqs": [
+     {
+      "question": "६ ते ११ जानेवारी २०२७ दरम्यान, कोणत्या देशाचे राजकीय नेते भारताच्या पहिल्याच द्विपक्षीय राज्य भेटीवर येणार आहेत?",
+      "options": [
+       "मोनॅको",
+       "बेल्जियम",
+       "लिश्टनस्टाइन",
+       "लक्झमबर्ग"
+      ],
+      "explanation": "लक्झमबर्गचे ग्रँड ड्यूक गुइलाउम आणि ग्रँड डचेस स्टेफनी लक्झमबर्गकडून भारताच्या पहिल्याच द्विपक्षीय राज्य भेटीवर येणार आहेत."
+     },
+     {
+      "question": "लक्झमबर्गचे ग्रँड ड्यूक गुइलाउम हे भारताच्या भेटीदरम्यान कोणत्या प्रमुख व्यावसायिक आणि गुंतवणूक शिखर परिषदेला उपस्थित राहणार आहेत?",
+      "options": [
+       "व्हायब्रंट गुजरात ग्लोबल समिट (Vibrant Gujarat Global Summit)",
+       "बंगाल ग्लोबल बिझनेस समिट",
+       "ग्लोबल इन्व्हेस्टर्स मीट तामिळनाडू",
+       "रायझिंग राजस्थान समिट"
+      ],
+      "explanation": "ग्रँड ड्यूक गुइलाउम हे भारताच्या राज्य भेटीदरम्यान व्हायब्रंट गुजरात ग्लोबल समिटला (Vibrant Gujarat Global Summit) उपस्थित राहणार आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Luxembourg",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   },
+   {
+    "name": "Ministry of External Affairs",
+    "short": "MEA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Luxembourg: Luxembourg",
+    "bn": "লুক্সেমবার্গ-এর রাজধানী: লুক্সেমবুর্গ শহর",
+    "hi": "लक्ज़मबर्ग की राजधानी: लक्ज़मबर्ग नगर",
+    "mr": "लक्झेंबर्ग ची राजधानी: लक्झेंबर्ग"
+   },
+   {
+    "en": "Currency of Luxembourg: euro",
+    "bn": "লুক্সেমবার্গ-এর মুদ্রা: ইউরো",
+    "hi": "लक्ज़मबर्ग की मुद्रा: यूरो",
+    "mr": "लक्झेंबर्ग चे चलन: युरो"
+   },
+   {
+    "en": "Ministry of External Affairs was established in 1946",
+    "bn": "বিদেশ মন্ত্রক প্রতিষ্ঠিত হয় 1946 সালে",
+    "hi": "विदेश मन्त्रालय की स्थापना: 1946",
+    "mr": "परराष्ट्र मंत्रालय (भारत) ची स्थापना: 1946"
+   }
+  ]
+ },
+ {
   "id": "711f0856a55d",
   "date": "2026-12-29",
   "time": "2026-12-29T22:48+05:30",
