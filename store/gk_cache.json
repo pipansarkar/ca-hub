@@ -520,7 +520,7 @@
 ]
 },
 "state:True:tamil nadu": {
-"at": "2026-11-26",
+"at": "2026-12-29",
 "facts": [
 {
 "en": "Capital of Tamil Nadu: Chennai",
@@ -542,7 +542,7 @@
 ]
 },
 "state:True:uttar pradesh": {
-"at": "2026-11-26",
+"at": "2026-12-29",
 "facts": [
 {
 "en": "Capital of Uttar Pradesh: Lucknow",
@@ -651,7 +651,7 @@
 "facts": []
 },
 "organisation:True:ministry of finance": {
-"at": "2026-11-26",
+"at": "2026-12-29",
 "facts": []
 },
 "organisation:True:indian army": {
@@ -846,7 +846,7 @@
 ]
 },
 "organisation:True:national institute of technology rourkela": {
-"at": "2026-11-26",
+"at": "2026-12-29",
 "facts": []
 },
 "organisation:False:royal society of chemistry": {
@@ -940,7 +940,7 @@
 ]
 },
 "organisation:True:ministry of ayush": {
-"at": "2026-11-27",
+"at": "2026-12-29",
 "facts": []
 },
 "organisation:True:india international trade fair": {
@@ -1161,7 +1161,7 @@
 "facts": []
 },
 "organisation:True:ministry of social justice and empowerment": {
-"at": "2026-11-28",
+"at": "2026-12-29",
 "facts": []
 },
 "organisation:True:ministry of textiles": {
@@ -1199,7 +1199,7 @@
 ]
 },
 "organisation:True:ministry of education": {
-"at": "2026-11-28",
+"at": "2026-12-29",
 "facts": []
 },
 "organisation:True:ministry of micro, small and medium enterprises": {
@@ -5944,5 +5944,30 @@
 "mr": "पाकिस्तान चे चलन: पाकिस्तानी रूपया"
 }
 ]
+},
+"organisation:True:all india council for technical education": {
+"at": "2026-12-29",
+"facts": []
+},
+"organisation:False:international chess federation": {
+"at": "2026-12-29",
+"facts": [
+{
+"en": "Headquarters of FIDE: Lausanne",
+"bn": "ফিদে-এর সদর দপ্তর: লোজান",
+"hi": "फाइड का मुख्यालय: लोज़ान",
+"mr": "जागतिक बुद्धिबळ महासंघ चे मुख्यालय: लोझान"
+},
+{
+"en": "FIDE was established in 1924",
+"bn": "ফিদে প্রতিষ্ঠিত হয় 1924 সালে",
+"hi": "फाइड की स्थापना: 1924",
+"mr": "जागतिक बुद्धिबळ महासंघ ची स्थापना: 1924"
+}
+]
+},
+"organisation:True:pharmacopoeia commission for indian medicine & homoeopathy": {
+"at": "2026-12-29",
+"facts": []
 }
 }
