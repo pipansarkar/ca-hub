@@ -386,8 +386,13 @@
 "facts": []
 },
 "organisation:True:ministry of heavy industries": {
-"at": "2026-11-26",
-"facts": []
+"at": "2026-12-29",
+"facts": [
+{
+"en": "Headquarters of Ministry of Heavy Industries: New Delhi",
+"hi": "भारी उद्योग एवं सार्वजनिक उद्यम मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली"
+}
+]
 },
 "country:True:india": {
 "at": "2026-12-27",
@@ -810,7 +815,7 @@
 ]
 },
 "organisation:True:indian institute of technology madras": {
-"at": "2026-11-26",
+"at": "2026-12-29",
 "facts": []
 },
 "organisation:True:national internet exchange of india": {
@@ -948,7 +953,7 @@
 "facts": []
 },
 "organisation:True:ministry of railways": {
-"at": "2026-11-27",
+"at": "2026-12-29",
 "facts": [
 {
 "en": "Ministry of Railways was established in 1905",
@@ -959,7 +964,7 @@
 ]
 },
 "state:True:uttarakhand": {
-"at": "2026-11-27",
+"at": "2026-12-29",
 "facts": [
 {
 "en": "Capital of Uttarakhand: Dehradun",
@@ -995,7 +1000,7 @@
 "facts": []
 },
 "organisation:True:confederation of indian industry": {
-"at": "2026-11-27",
+"at": "2026-12-29",
 "facts": [
 {
 "en": "Headquarters of Confederation of Indian Industry: New Delhi",
@@ -1010,7 +1015,7 @@
 ]
 },
 "organisation:True:department of science and technology": {
-"at": "2026-11-27",
+"at": "2026-12-29",
 "facts": []
 },
 "organisation:True:indian institute of technology delhi": {
@@ -1182,7 +1187,7 @@
 ]
 },
 "organisation:True:niti aayog": {
-"at": "2026-11-28",
+"at": "2026-12-29",
 "facts": [
 {
 "en": "Headquarters of Niti Aayog: New Delhi",
@@ -5967,6 +5972,34 @@
 ]
 },
 "organisation:True:pharmacopoeia commission for indian medicine & homoeopathy": {
+"at": "2026-12-29",
+"facts": []
+},
+"organisation:True:incredible devices private limited": {
+"at": "2026-12-29",
+"facts": []
+},
+"organisation:True:acc energy storage pvt. ltd.": {
+"at": "2026-12-29",
+"facts": []
+},
+"organisation:True:ola cell technologies pvt. ltd.": {
+"at": "2026-12-29",
+"facts": []
+},
+"organisation:True:indian institute of foreign trade": {
+"at": "2026-12-29",
+"facts": []
+},
+"organisation:True:department of commerce": {
+"at": "2026-12-29",
+"facts": []
+},
+"organisation:True:nmdc steel limited": {
+"at": "2026-12-29",
+"facts": []
+},
+"organisation:True:national mineral development corporation": {
 "at": "2026-12-29",
 "facts": []
 }

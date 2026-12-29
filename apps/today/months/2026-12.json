@@ -5,6 +5,692 @@
    "date": "2026-12-29",
    "items": [
     {
+     "id": "1dda78446972",
+     "date": "2026-12-29",
+     "time": "2026-12-29T18:53+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356412",
+     "text": {
+      "title": "Update on Ayushman Vay Vandana Yojana Healthcare Coverage",
+      "one_liner": "As of November 30, 2026, 1.41 crore Ayushman Vay Vandana cards have been issued to senior citizens aged 70 and above.",
+      "summary": "The Ayushman Vay Vandana scheme, under AB-PMJAY, provides healthcare coverage to senior citizens aged 70 and above. By November 30, 2026, 1.41 crore cards were created, with 25.61 lakh hospital admissions authorized, totaling ₹5,881.43 crore. The scheme includes a dedicated wallet mechanism offering an additional ₹5 lakh top-up cover for eligible seniors. The National Health Authority is utilizing extensive outreach strategies and the Ayushman App to ensure simplified enrollment and increased awareness among beneficiaries.",
+      "key_points": [
+       "1.41 crore Ayushman Vay Vandana cards created by 30 November 2026.",
+       "25.61 lakh hospital admissions authorized worth ₹5,881.43 crore.",
+       "Senior citizens receive an additional shared top-up cover of up to ₹5 lakh.",
+       "Ayushman App facilitates self-verification and card creation."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the additional health cover provided to senior citizens aged 70 and above under the Ayushman Vay Vandana scheme?",
+       "options": [
+        "₹2 lakh",
+        "₹5 lakh",
+        "₹10 lakh",
+        "₹3 lakh"
+       ],
+       "answer": 1,
+       "explanation": "The scheme provides an additional shared top-up cover of up to ₹5 lakh per year for senior citizens aged 70 and above."
+      },
+      {
+       "question": "As of 30 November 2026, how many Ayushman Vay Vandana cards have been created?",
+       "options": [
+        "1.41 crore",
+        "25.61 lakh",
+        "5.67 lakh",
+        "1.08 crore"
+       ],
+       "answer": 0,
+       "explanation": "The government reported that 1.41 crore Ayushman Vay Vandana cards have been created as of 30 November 2026."
+      }
+     ],
+     "mcq": {
+      "question": "What is the additional health cover provided to senior citizens aged 70 and above under the Ayushman Vay Vandana scheme?",
+      "options": [
+       "₹2 lakh",
+       "₹5 lakh",
+       "₹10 lakh",
+       "₹3 lakh"
+      ],
+      "answer": 1,
+      "explanation": "The scheme provides an additional shared top-up cover of up to ₹5 lakh per year for senior citizens aged 70 and above."
+     },
+     "gk": [
+      "Ministry of Health and Family Welfare was established in 1976"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "Update on Ayushman Vay Vandana Yojana Healthcare Coverage",
+      "one_liner": "As of November 30, 2026, 1.41 crore Ayushman Vay Vandana cards have been issued to senior citizens aged 70 and above.",
+      "summary": "The Ayushman Vay Vandana scheme, under AB-PMJAY, provides healthcare coverage to senior citizens aged 70 and above. By November 30, 2026, 1.41 crore cards were created, with 25.61 lakh hospital admissions authorized, totaling ₹5,881.43 crore. The scheme includes a dedicated wallet mechanism offering an additional ₹5 lakh top-up cover for eligible seniors. The National Health Authority is utilizing extensive outreach strategies and the Ayushman App to ensure simplified enrollment and increased awareness among beneficiaries.",
+      "key_points": [
+       "1.41 crore Ayushman Vay Vandana cards created by 30 November 2026.",
+       "25.61 lakh hospital admissions authorized worth ₹5,881.43 crore.",
+       "Senior citizens receive an additional shared top-up cover of up to ₹5 lakh.",
+       "Ayushman App facilitates self-verification and card creation."
+      ]
+     }
+    },
+    {
+     "id": "813cc7832c53",
+     "date": "2026-12-29",
+     "time": "2026-12-29T18:53+05:30",
+     "category": "reports_indices",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356447",
+     "text": {
+      "title": "MoSPI Releases Trial Index of Services Production for October 2026",
+      "one_liner": "The Index of Services Production (ISP) recorded a 9.9% growth in October 2026 compared to October 2025.",
+      "summary": "The Ministry of Statistics and Programme Implementation (MoSPI) released the trial Index of Services Production (ISP) for October 2026 with a base year of 2024–25. The overall ISP grew by 9.9% year-on-year. Among 22 sub-sectors, 20 showed positive growth, with Administrative and support services leading at 20.8%. The trial series aims to assess data quality and gather stakeholder feedback for future refinements in service sector monitoring.",
+      "key_points": [
+       "Overall ISP growth recorded at 9.9% in October 2026.",
+       "Administrative and support services reported the highest growth at 20.8%.",
+       "14 out of 22 sub-sectors achieved double-digit growth.",
+       "The ISP series uses 2024–25 as the base year."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was the growth rate of the overall Index of Services Production (ISP) in October 2026?",
+       "options": [
+        "8.4%",
+        "9.9%",
+        "10.7%",
+        "20.8%"
+       ],
+       "answer": 1,
+       "explanation": "The overall Index of Services Production recorded a growth of 9.9% in October 2026 over October 2025."
+      },
+      {
+       "question": "Which sub-sector recorded the highest growth in the October 2026 ISP report?",
+       "options": [
+        "Real Estate",
+        "Water Transport",
+        "Administrative and support services",
+        "Road Transport"
+       ],
+       "answer": 2,
+       "explanation": "Administrative and support services reported the highest growth at 20.8% in October 2026."
+      }
+     ],
+     "mcq": {
+      "question": "What was the growth rate of the overall Index of Services Production (ISP) in October 2026?",
+      "options": [
+       "8.4%",
+       "9.9%",
+       "10.7%",
+       "20.8%"
+      ],
+      "answer": 1,
+      "explanation": "The overall Index of Services Production recorded a growth of 9.9% in October 2026 over October 2025."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "MoSPI Releases Trial Index of Services Production for October 2026",
+      "one_liner": "The Index of Services Production (ISP) recorded a 9.9% growth in October 2026 compared to October 2025.",
+      "summary": "The Ministry of Statistics and Programme Implementation (MoSPI) released the trial Index of Services Production (ISP) for October 2026 with a base year of 2024–25. The overall ISP grew by 9.9% year-on-year. Among 22 sub-sectors, 20 showed positive growth, with Administrative and support services leading at 20.8%. The trial series aims to assess data quality and gather stakeholder feedback for future refinements in service sector monitoring.",
+      "key_points": [
+       "Overall ISP growth recorded at 9.9% in October 2026.",
+       "Administrative and support services reported the highest growth at 20.8%.",
+       "14 out of 22 sub-sectors achieved double-digit growth.",
+       "The ISP series uses 2024–25 as the base year."
+      ]
+     }
+    },
+    {
+     "id": "e2236c3a644d",
+     "date": "2026-12-29",
+     "time": "2026-12-29T18:53+05:30",
+     "category": "national",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356591",
+     "text": {
+      "title": "Ministry of Railways and NITI Aayog Partner for Heritage Promotion",
+      "one_liner": "Ministry of Railways and NITI Aayog signed a Statement of Intent to leverage railway heritage for economic growth.",
+      "summary": "The Ministry of Railways and NITI Aayog signed a Joint Statement of Intent on December 21, 2026, to develop a framework for using railway-built heritage as an economic driver. The collaboration focuses on conservation, adaptive reuse of heritage structures, sustainable financing models, and local community development. By restoring and repurposing historic railway assets, the initiative aims to boost tourism, generate employment, and stimulate local economies while preserving India's architectural legacy.",
+      "key_points": [
+       "Agreement signed on 21 December 2026.",
+       "Focuses on conservation, adaptive reuse, and sustainable financing.",
+       "Aims to use heritage sites to stimulate local economies.",
+       "Partnership between Ministry of Railways and NITI Aayog."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When was the Statement of Intent between the Ministry of Railways and NITI Aayog signed?",
+       "options": [
+        "29 December 2026",
+        "21 December 2026",
+        "15 December 2026",
+        "1 January 2027"
+       ],
+       "answer": 1,
+       "explanation": "The Joint Statement of Intent was signed on 21 December 2026."
+      },
+      {
+       "question": "What is the primary objective of the partnership between the Ministry of Railways and NITI Aayog?",
+       "options": [
+        "Expanding high-speed rail networks",
+        "Promoting railway heritage as an economic growth driver",
+        "Privatizing railway stations",
+        "Reducing railway ticket prices"
+       ],
+       "answer": 1,
+       "explanation": "The partnership aims to develop a framework for positioning railway-built heritage as a driver of economic growth."
+      }
+     ],
+     "mcq": {
+      "question": "When was the Statement of Intent between the Ministry of Railways and NITI Aayog signed?",
+      "options": [
+       "29 December 2026",
+       "21 December 2026",
+       "15 December 2026",
+       "1 January 2027"
+      ],
+      "answer": 1,
+      "explanation": "The Joint Statement of Intent was signed on 21 December 2026."
+     },
+     "gk": [
+      "Ministry of Railways was established in 1905",
+      "Headquarters of Niti Aayog: New Delhi",
+      "Niti Aayog was established in 2015"
+     ],
+     "importance": 5,
+     "en": {
+      "title": "Ministry of Railways and NITI Aayog Partner for Heritage Promotion",
+      "one_liner": "Ministry of Railways and NITI Aayog signed a Statement of Intent to leverage railway heritage for economic growth.",
+      "summary": "The Ministry of Railways and NITI Aayog signed a Joint Statement of Intent on December 21, 2026, to develop a framework for using railway-built heritage as an economic driver. The collaboration focuses on conservation, adaptive reuse of heritage structures, sustainable financing models, and local community development. By restoring and repurposing historic railway assets, the initiative aims to boost tourism, generate employment, and stimulate local economies while preserving India's architectural legacy.",
+      "key_points": [
+       "Agreement signed on 21 December 2026.",
+       "Focuses on conservation, adaptive reuse, and sustainable financing.",
+       "Aims to use heritage sites to stimulate local economies.",
+       "Partnership between Ministry of Railways and NITI Aayog."
+      ]
+     }
+    },
+    {
+     "id": "81d37224cc8a",
+     "date": "2026-12-29",
+     "time": "2026-12-29T18:53+05:30",
+     "category": "awards",
+     "region": "lakshadweep",
+     "state": "Lakshadweep",
+     "tags": [
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Thiruvananthapuram",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356625",
+     "text": {
+      "title": "Lakshadweep Wins Second Prize at 7th National Water Awards",
+      "one_liner": "Lakshadweep was awarded the second prize in the 'Best State – Jal Jeevan Mission' category at the 7th National Water Awards.",
+      "summary": "The Union Territory of Lakshadweep received the second prize in the 'Best State – Jal Jeevan Mission' category at the 7th National Water Awards (2025). The award, presented by the President of India, recognizes the UT's efforts in ensuring sustainable drinking water supply despite geographical challenges. The selection involved a rigorous process including application scrutiny and ground-level verification by the Central Water Commission and the Central Ground Water Board.",
+      "key_points": [
+       "Lakshadweep secured the second prize in the Best State – Jal Jeevan Mission category.",
+       "Tamil Nadu won the first prize, and Haryana won the third prize.",
+       "The 7th National Water Awards were presented by the President of India.",
+       "Awards were instituted by the Ministry of Jal Shakti in 2018."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which state/UT secured the first prize in the 'Best State – Jal Jeevan Mission' category at the 7th National Water Awards?",
+       "options": [
+        "Lakshadweep",
+        "Haryana",
+        "Tamil Nadu",
+        "Kerala"
+       ],
+       "answer": 2,
+       "explanation": "Tamil Nadu was awarded the first prize in the 'Best State – Jal Jeevan Mission' category."
+      },
+      {
+       "question": "In which year were the National Water Awards instituted by the Ministry of Jal Shakti?",
+       "options": [
+        "2015",
+        "2018",
+        "2020",
+        "2025"
+       ],
+       "answer": 1,
+       "explanation": "The National Water Awards were instituted by the Ministry of Jal Shakti in 2018."
+      }
+     ],
+     "mcq": {
+      "question": "Which state/UT secured the first prize in the 'Best State – Jal Jeevan Mission' category at the 7th National Water Awards?",
+      "options": [
+       "Lakshadweep",
+       "Haryana",
+       "Tamil Nadu",
+       "Kerala"
+      ],
+      "answer": 2,
+      "explanation": "Tamil Nadu was awarded the first prize in the 'Best State – Jal Jeevan Mission' category."
+     },
+     "gk": [
+      "Capital of Lakshadweep: Kavaratti"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "Lakshadweep Wins Second Prize at 7th National Water Awards",
+      "one_liner": "Lakshadweep was awarded the second prize in the 'Best State – Jal Jeevan Mission' category at the 7th National Water Awards.",
+      "summary": "The Union Territory of Lakshadweep received the second prize in the 'Best State – Jal Jeevan Mission' category at the 7th National Water Awards (2025). The award, presented by the President of India, recognizes the UT's efforts in ensuring sustainable drinking water supply despite geographical challenges. The selection involved a rigorous process including application scrutiny and ground-level verification by the Central Water Commission and the Central Ground Water Board.",
+      "key_points": [
+       "Lakshadweep secured the second prize in the Best State – Jal Jeevan Mission category.",
+       "Tamil Nadu won the first prize, and Haryana won the third prize.",
+       "The 7th National Water Awards were presented by the President of India.",
+       "Awards were instituted by the Ministry of Jal Shakti in 2018."
+      ]
+     }
+    },
+    {
+     "id": "ca59bfa5c477",
+     "date": "2026-12-29",
+     "time": "2026-12-29T18:53+05:30",
+     "category": "science",
+     "region": "uttar_pradesh",
+     "state": "Uttar Pradesh",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356434",
+     "text": {
+      "title": "TDB-DST Supports Noida Firm for Indigenous Megasonic Washer",
+      "one_liner": "TDB and DST have extended financial support to Noida-based Incredible Devices Pvt. Ltd. to commercialize its indigenous Megasonic Washer.",
+      "summary": "The Technology Development Board (TDB), Department of Science & Technology (DST), has provided financial backing to M/s Incredible Devices Private Limited in Noida. The project focuses on commercializing an indigenously developed Megasonic Washer for cleaning complex medical and surgical instruments. The washer uses tri-frequency megasonic technology at 40 kHz, 80 kHz, and 120 kHz, alongside AI-enabled anti-pitting features, to enhance hospital infection control and reduce reliance on imported technologies.",
+      "key_points": [
+       "Financial support extended by TDB, DST to M/s Incredible Devices Private Limited, Noida.",
+       "The project commercializes an indigenously developed Megasonic Washer for cleaning reusable medical instruments.",
+       "The washer operates on tri-frequency megasonic technology at 40 kHz, 80 kHz, and 120 kHz.",
+       "The company previously received support for its Catheter Balloon Reprocessing System."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which company received financial support from TDB for the commercialisation of the Megasonic Washer?",
+       "options": [
+        "Incredible Devices Private Limited",
+        "Allianz Europe B.V.",
+        "ACC Energy Storage Pvt. Ltd.",
+        "Ola Cell Technologies Pvt. Ltd."
+       ],
+       "answer": 0,
+       "explanation": "TDB extended financial support to M/s Incredible Devices Private Limited, Noida for the Megasonic Washer."
+      },
+      {
+       "question": "What frequencies are incorporated in the tri-frequency megasonic technology of the washer?",
+       "options": [
+        "10 kHz, 20 kHz and 30 kHz",
+        "40 kHz, 80 kHz and 120 kHz",
+        "50 kHz, 100 kHz and 150 kHz",
+        "20 kHz, 40 kHz and 60 kHz"
+       ],
+       "answer": 1,
+       "explanation": "The Megasonic Washer incorporates tri-frequency megasonic technology operating at 40 kHz, 80 kHz and 120 kHz."
+      }
+     ],
+     "mcq": {
+      "question": "Which company received financial support from TDB for the commercialisation of the Megasonic Washer?",
+      "options": [
+       "Incredible Devices Private Limited",
+       "Allianz Europe B.V.",
+       "ACC Energy Storage Pvt. Ltd.",
+       "Ola Cell Technologies Pvt. Ltd."
+      ],
+      "answer": 0,
+      "explanation": "TDB extended financial support to M/s Incredible Devices Private Limited, Noida for the Megasonic Washer."
+     },
+     "gk": [
+      "Headquarters of Travancore Devaswom Board: Thiruvananthapuram"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "TDB-DST Supports Noida Firm for Indigenous Megasonic Washer",
+      "one_liner": "TDB and DST have extended financial support to Noida-based Incredible Devices Pvt. Ltd. to commercialize its indigenous Megasonic Washer.",
+      "summary": "The Technology Development Board (TDB), Department of Science & Technology (DST), has provided financial backing to M/s Incredible Devices Private Limited in Noida. The project focuses on commercializing an indigenously developed Megasonic Washer for cleaning complex medical and surgical instruments. The washer uses tri-frequency megasonic technology at 40 kHz, 80 kHz, and 120 kHz, alongside AI-enabled anti-pitting features, to enhance hospital infection control and reduce reliance on imported technologies.",
+      "key_points": [
+       "Financial support extended by TDB, DST to M/s Incredible Devices Private Limited, Noida.",
+       "The project commercializes an indigenously developed Megasonic Washer for cleaning reusable medical instruments.",
+       "The washer operates on tri-frequency megasonic technology at 40 kHz, 80 kHz, and 120 kHz.",
+       "The company previously received support for its Catheter Balloon Reprocessing System."
+      ]
+     }
+    },
+    {
+     "id": "c853b026eb97",
+     "date": "2026-12-29",
+     "time": "2026-12-29T18:53+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Bank",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356570",
+     "text": {
+      "title": "PLI ACC Scheme Awards 40 GWh Capacity to Four Beneficiaries",
+      "one_liner": "Under the PLI ACC Scheme, 40 GWh out of the 50 GWh targeted capacity has been awarded to four beneficiary firms.",
+      "summary": "The Ministry of Heavy Industries reported that under the Production Linked Incentive Scheme for Advanced Chemistry Cell Battery Storage (PLI ACC), 40 GWh out of the targeted 50 GWh capacity has been awarded to four beneficiary firms. Among them, Ola Cell Technologies Pvt. Ltd. in Krishnagiri, Tamil Nadu, has commissioned 1.4 GWh of capacity. The other beneficiaries are ACC Energy Storage Pvt. Ltd. (Karnataka) and Reliance New Energy companies (Gujarat).",
+      "key_points": [
+       "Out of 50 GWh targeted capacity, 40 GWh has been awarded to four beneficiary firms under PLI ACC.",
+       "Ola Cell Technologies Pvt. Ltd. in Krishnagiri, Tamil Nadu, commissioned 1.4 GWh capacity.",
+       "Other beneficiaries include ACC Energy Storage Pvt. Ltd. (Dharwad, Karnataka) and Reliance New Energy units (Jamnagar, Gujarat).",
+       "India's annual battery demand in 2027 is projected at approximately 92 GWh."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the total capacity awarded to beneficiary firms under the PLI ACC scheme out of the 50 GWh target?",
+       "options": [
+        "20 GWh",
+        "30 GWh",
+        "40 GWh",
+        "50 GWh"
+       ],
+       "answer": 2,
+       "explanation": "Out of the targeted capacity of 50 GWh, 40 GWh has been awarded to four beneficiary firms."
+      },
+      {
+       "question": "Which beneficiary firm has commissioned 1.4 GWh of ACC manufacturing capacity in Krishnagiri, Tamil Nadu?",
+       "options": [
+        "ACC Energy Storage Pvt. Ltd.",
+        "Ola Cell Technologies Pvt. Ltd.",
+        "Reliance New Energy Battery Storage Ltd.",
+        "Reliance New Energy Battery Ltd."
+       ],
+       "answer": 1,
+       "explanation": "Ola Cell Technologies Pvt. Ltd. located in Krishnagiri, Tamil Nadu has commissioned 1.4 GWh of ACC capacity."
+      }
+     ],
+     "mcq": {
+      "question": "What is the total capacity awarded to beneficiary firms under the PLI ACC scheme out of the 50 GWh target?",
+      "options": [
+       "20 GWh",
+       "30 GWh",
+       "40 GWh",
+       "50 GWh"
+      ],
+      "answer": 2,
+      "explanation": "Out of the targeted capacity of 50 GWh, 40 GWh has been awarded to four beneficiary firms."
+     },
+     "gk": [
+      "Headquarters of Ministry of Heavy Industries: New Delhi"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "PLI ACC Scheme Awards 40 GWh Capacity to Four Beneficiaries",
+      "one_liner": "Under the PLI ACC Scheme, 40 GWh out of the 50 GWh targeted capacity has been awarded to four beneficiary firms.",
+      "summary": "The Ministry of Heavy Industries reported that under the Production Linked Incentive Scheme for Advanced Chemistry Cell Battery Storage (PLI ACC), 40 GWh out of the targeted 50 GWh capacity has been awarded to four beneficiary firms. Among them, Ola Cell Technologies Pvt. Ltd. in Krishnagiri, Tamil Nadu, has commissioned 1.4 GWh of capacity. The other beneficiaries are ACC Energy Storage Pvt. Ltd. (Karnataka) and Reliance New Energy companies (Gujarat).",
+      "key_points": [
+       "Out of 50 GWh targeted capacity, 40 GWh has been awarded to four beneficiary firms under PLI ACC.",
+       "Ola Cell Technologies Pvt. Ltd. in Krishnagiri, Tamil Nadu, commissioned 1.4 GWh capacity.",
+       "Other beneficiaries include ACC Energy Storage Pvt. Ltd. (Dharwad, Karnataka) and Reliance New Energy units (Jamnagar, Gujarat).",
+       "India's annual battery demand in 2027 is projected at approximately 92 GWh."
+      ]
+     }
+    },
+    {
+     "id": "8a1dd8337986",
+     "date": "2026-12-29",
+     "time": "2026-12-29T18:53+05:30",
+     "category": "culture",
+     "region": "uttarakhand",
+     "state": "Uttarakhand",
+     "tags": [
+      "State PSC",
+      "SSC",
+      "Railways",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356595",
+     "text": {
+      "title": "President of India Inaugurates Rashtrapati Udyan at Dehradun",
+      "one_liner": "President Droupadi Murmu inaugurated the Rashtrapati Udyan at Dehradun, which will open to the public from January 1, 2027.",
+      "summary": "President Droupadi Murmu inaugurated the Rashtrapati Udyan in Dehradun, Uttarakhand, on December 29, 2026. Spanning approximately 132 acres, the Udyan will open to the public from January 1, 2027, with an entry fee of Rs 20 per person. The space features theme gardens, water bodies, a Miyawaki forest, fitness and yoga areas, a sports zone, and a butterfly park, designed to promote ecological conservation and community recreation.",
+      "key_points": [
+       "Inaugurated by President Droupadi Murmu on December 29, 2026, in Dehradun, Uttarakhand.",
+       "Opens to the public from January 1, 2027, with an entry ticket price of Rs 20 per person.",
+       "Spread over an area of about 132 acres.",
+       "Features include nine theme gardens, a Miyawaki forest, water bodies, sports zone, and fitness areas."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where is the newly inaugurated Rashtrapati Udyan located?",
+       "options": [
+        "New Delhi",
+        "Dehradun, Uttarakhand",
+        "Shimla, Himachal Pradesh",
+        "Jaipur, Rajasthan"
+       ],
+       "answer": 1,
+       "explanation": "The President of India inaugurated the Rashtrapati Udyan at Dehradun, Uttarakhand on December 29, 2026."
+      },
+      {
+       "question": "What is the area covered by the Rashtrapati Udyan in Dehradun?",
+       "options": [
+        "About 50 acres",
+        "About 100 acres",
+        "About 132 acres",
+        "About 200 acres"
+       ],
+       "answer": 2,
+       "explanation": "The Rashtrapati Udyan is spread over an area of about 132 acres."
+      }
+     ],
+     "mcq": {
+      "question": "Where is the newly inaugurated Rashtrapati Udyan located?",
+      "options": [
+       "New Delhi",
+       "Dehradun, Uttarakhand",
+       "Shimla, Himachal Pradesh",
+       "Jaipur, Rajasthan"
+      ],
+      "answer": 1,
+      "explanation": "The President of India inaugurated the Rashtrapati Udyan at Dehradun, Uttarakhand on December 29, 2026."
+     },
+     "gk": [
+      "Capital of Uttarakhand: Dehradun"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "President of India Inaugurates Rashtrapati Udyan at Dehradun",
+      "one_liner": "President Droupadi Murmu inaugurated the Rashtrapati Udyan at Dehradun, which will open to the public from January 1, 2027.",
+      "summary": "President Droupadi Murmu inaugurated the Rashtrapati Udyan in Dehradun, Uttarakhand, on December 29, 2026. Spanning approximately 132 acres, the Udyan will open to the public from January 1, 2027, with an entry fee of Rs 20 per person. The space features theme gardens, water bodies, a Miyawaki forest, fitness and yoga areas, a sports zone, and a butterfly park, designed to promote ecological conservation and community recreation.",
+      "key_points": [
+       "Inaugurated by President Droupadi Murmu on December 29, 2026, in Dehradun, Uttarakhand.",
+       "Opens to the public from January 1, 2027, with an entry ticket price of Rs 20 per person.",
+       "Spread over an area of about 132 acres.",
+       "Features include nine theme gardens, a Miyawaki forest, water bodies, sports zone, and fitness areas."
+      ]
+     }
+    },
+    {
+     "id": "9e4ea5391465",
+     "date": "2026-12-29",
+     "time": "2026-12-29T18:53+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356612",
+     "text": {
+      "title": "FTA Utilisation Manual Launched to Help Indian Businesses Leverage Market Access",
+      "one_liner": "The Confederation of Indian Industry launched the FTA Utilisation Manual to help Indian businesses and MSMEs leverage Free Trade Agreements.",
+      "summary": "The Confederation of Indian Industry, in collaboration with the Centre for Trade and Investment Law and the Centre for WTO Studies, launched the FTA Utilisation Manual for Indian Industry in New Delhi. Released by Additional Secretary Shri Nitin Kumar Yadav, the manual aims to assist MSMEs and emerging exporters in understanding tariff benefits, Rules of Origin, and leveraging India's expanding network of Free Trade Agreements.",
+      "key_points": [
+       "Launched by Shri Nitin Kumar Yadav, Additional Secretary, Department of Commerce in New Delhi.",
+       "Created by CII in collaboration with CTIL and CWS, IIFT.",
+       "Aims to help MSMEs, women entrepreneurs, artisans, and exporters utilise Free Trade Agreements.",
+       "Organised into four parts covering fundamentals, practical guidance, industry opportunities, and integration."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Who launched the FTA Utilisation Manual for Indian Industry?",
+       "options": [
+        "Shri Nitin Kumar Yadav",
+        "Shri Sumanta Chaudhuri",
+        "Dr. Pritam Bannerjee",
+        "Mr. Chandrajit Banerjee"
+       ],
+       "answer": 0,
+       "explanation": "Shri Nitin Kumar Yadav, Additional Secretary, Department of Commerce, launched the FTA Utilisation Manual."
+      },
+      {
+       "question": "Which organization developed the FTA Utilisation Manual alongside CTIL and CWS?",
+       "options": [
+        "Federation of Indian Chambers of Commerce & Industry",
+        "Confederation of Indian Industry",
+        "Associated Chambers of Commerce and Industry of India",
+        "NITI Aayog"
+       ],
+       "answer": 1,
+       "explanation": "The manual was developed by CII's Trade Policy Team in collaboration with CTIL and CWS, IIFT."
+      }
+     ],
+     "mcq": {
+      "question": "Who launched the FTA Utilisation Manual for Indian Industry?",
+      "options": [
+       "Shri Nitin Kumar Yadav",
+       "Shri Sumanta Chaudhuri",
+       "Dr. Pritam Bannerjee",
+       "Mr. Chandrajit Banerjee"
+      ],
+      "answer": 0,
+      "explanation": "Shri Nitin Kumar Yadav, Additional Secretary, Department of Commerce, launched the FTA Utilisation Manual."
+     },
+     "gk": [
+      "Headquarters of Confederation of Indian Industry: New Delhi",
+      "Confederation of Indian Industry was established in 1895"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "FTA Utilisation Manual Launched to Help Indian Businesses Leverage Market Access",
+      "one_liner": "The Confederation of Indian Industry launched the FTA Utilisation Manual to help Indian businesses and MSMEs leverage Free Trade Agreements.",
+      "summary": "The Confederation of Indian Industry, in collaboration with the Centre for Trade and Investment Law and the Centre for WTO Studies, launched the FTA Utilisation Manual for Indian Industry in New Delhi. Released by Additional Secretary Shri Nitin Kumar Yadav, the manual aims to assist MSMEs and emerging exporters in understanding tariff benefits, Rules of Origin, and leveraging India's expanding network of Free Trade Agreements.",
+      "key_points": [
+       "Launched by Shri Nitin Kumar Yadav, Additional Secretary, Department of Commerce in New Delhi.",
+       "Created by CII in collaboration with CTIL and CWS, IIFT.",
+       "Aims to help MSMEs, women entrepreneurs, artisans, and exporters utilise Free Trade Agreements.",
+       "Organised into four parts covering fundamentals, practical guidance, industry opportunities, and integration."
+      ]
+     }
+    },
+    {
+     "id": "2846e2afacb0",
+     "date": "2026-12-29",
+     "time": "2026-12-29T18:53+05:30",
+     "category": "economy",
+     "region": "chhattisgarh",
+     "state": "Chhattisgarh",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Railways"
+     ],
+     "source_name": "PIB Raipur",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356639",
+     "text": {
+      "title": "NSL Lights Up First Lime Kiln at Nagarnar Steel Plant",
+      "one_liner": "NMDC Steel Limited successfully lit up Lime Kiln-1 at its Lime and Dolomite Calcination Plant in Nagarnar Steel Plant, Chhattisgarh.",
+      "summary": "NMDC Steel Limited successfully lit up Lime Kiln-1 at the Lime and Dolomite Calcination Plant of the Nagarnar Steel Plant in Chhattisgarh. Led by CMD Shri Amitava Mukherjee, this milestone marks a step towards indigenous production of calcined lime and reduces reliance on expensive imports. The facility includes two 500-tonne-per-day lime kilns and a 300-tonne-per-day dolomite kiln.",
+      "key_points": [
+       "Lime Kiln-1 lit up at the Lime and Dolomite Calcination Plant in Nagarnar Steel Plant, Chhattisgarh.",
+       "Facility features two 500-tonne-per-day lime kilns and one 300-tonne-per-day dolomite kiln.",
+       "Aims to eliminate dependence on costly imported calcined lime used in steelmaking.",
+       "Nagarnar Steel Plant is operated by NMDC Steel Limited."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "At which steel plant was Lime Kiln-1 successfully lit up recently?",
+       "options": [
+        "Bhilai Steel Plant",
+        "Nagarnar Steel Plant",
+        "Rourkela Steel Plant",
+        "Bokaro Steel Plant"
+       ],
+       "answer": 1,
+       "explanation": "NMDC Steel Limited lit up Lime Kiln-1 at the Nagarnar Steel Plant in Chhattisgarh."
+      },
+      {
+       "question": "What is the daily production capacity of each lime kiln at the newly lit LDCP complex?",
+       "options": [
+        "300 tonnes",
+        "400 tonnes",
+        "500 tonnes",
+        "600 tonnes"
+       ],
+       "answer": 2,
+       "explanation": "The LDCP complex comprises two lime kilns, each with a production capacity of 500 tonnes per day."
+      }
+     ],
+     "mcq": {
+      "question": "At which steel plant was Lime Kiln-1 successfully lit up recently?",
+      "options": [
+       "Bhilai Steel Plant",
+       "Nagarnar Steel Plant",
+       "Rourkela Steel Plant",
+       "Bokaro Steel Plant"
+      ],
+      "answer": 1,
+      "explanation": "NMDC Steel Limited lit up Lime Kiln-1 at the Nagarnar Steel Plant in Chhattisgarh."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "NSL Lights Up First Lime Kiln at Nagarnar Steel Plant",
+      "one_liner": "NMDC Steel Limited successfully lit up Lime Kiln-1 at its Lime and Dolomite Calcination Plant in Nagarnar Steel Plant, Chhattisgarh.",
+      "summary": "NMDC Steel Limited successfully lit up Lime Kiln-1 at the Lime and Dolomite Calcination Plant of the Nagarnar Steel Plant in Chhattisgarh. Led by CMD Shri Amitava Mukherjee, this milestone marks a step towards indigenous production of calcined lime and reduces reliance on expensive imports. The facility includes two 500-tonne-per-day lime kilns and a 300-tonne-per-day dolomite kiln.",
+      "key_points": [
+       "Lime Kiln-1 lit up at the Lime and Dolomite Calcination Plant in Nagarnar Steel Plant, Chhattisgarh.",
+       "Facility features two 500-tonne-per-day lime kilns and one 300-tonne-per-day dolomite kiln.",
+       "Aims to eliminate dependence on costly imported calcined lime used in steelmaking.",
+       "Nagarnar Steel Plant is operated by NMDC Steel Limited."
+      ]
+     }
+    },
+    {
      "id": "691437845339",
      "date": "2026-12-29",
      "time": "2026-12-29T14:56+05:30",

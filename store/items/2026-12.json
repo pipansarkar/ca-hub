@@ -1,5 +1,1641 @@
 [
  {
+  "id": "1dda78446972",
+  "date": "2026-12-29",
+  "time": "2026-12-29T18:53+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356412",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Update on Ayushman Vay Vandana Yojana Healthcare Coverage",
+    "one_liner": "As of November 30, 2026, 1.41 crore Ayushman Vay Vandana cards have been issued to senior citizens aged 70 and above.",
+    "summary": "The Ayushman Vay Vandana scheme, under AB-PMJAY, provides healthcare coverage to senior citizens aged 70 and above. By November 30, 2026, 1.41 crore cards were created, with 25.61 lakh hospital admissions authorized, totaling ₹5,881.43 crore. The scheme includes a dedicated wallet mechanism offering an additional ₹5 lakh top-up cover for eligible seniors. The National Health Authority is utilizing extensive outreach strategies and the Ayushman App to ensure simplified enrollment and increased awareness among beneficiaries.",
+    "points": [
+     "1.41 crore Ayushman Vay Vandana cards created by 30 November 2026.",
+     "25.61 lakh hospital admissions authorized worth ₹5,881.43 crore.",
+     "Senior citizens receive an additional shared top-up cover of up to ₹5 lakh.",
+     "Ayushman App facilitates self-verification and card creation."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the additional health cover provided to senior citizens aged 70 and above under the Ayushman Vay Vandana scheme?",
+      "options": [
+       "₹2 lakh",
+       "₹5 lakh",
+       "₹10 lakh",
+       "₹3 lakh"
+      ],
+      "explanation": "The scheme provides an additional shared top-up cover of up to ₹5 lakh per year for senior citizens aged 70 and above."
+     },
+     {
+      "question": "As of 30 November 2026, how many Ayushman Vay Vandana cards have been created?",
+      "options": [
+       "1.41 crore",
+       "25.61 lakh",
+       "5.67 lakh",
+       "1.08 crore"
+      ],
+      "explanation": "The government reported that 1.41 crore Ayushman Vay Vandana cards have been created as of 30 November 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আয়ুষ্মান বয় বন্দনা যোজনা (Ayushman Vay Vandana Yojana) স্বাস্থ্য কভারেজ আপডেট",
+    "one_liner": "২০২৬ সালের ৩০ নভেম্বর পর্যন্ত ৭০ বছর বা তার বেশি বয়সের প্রবীণ নাগরিকদের ১.৪১ কোটি আয়ুষ্মান বয় বন্দনা কার্ড ইস্যু করা হয়েছে।",
+    "summary": "এবি-পিএমজেওয়াই (AB-PMJAY)-এর অধীনে আয়ুষ্মান বয় বন্দনা স্কিমটি ৭০ বছর বা তার বেশি বয়সের প্রবীণ নাগরিকদের স্বাস্থ্য কভারেজ প্রদান করে। ২০২৬ সালের ৩০ নভেম্বরের মধ্যে ১.৪১ কোটি কার্ড তৈরি করা হয়েছে এবং ২৫.৬১ লক্ষ হাসপাতাল ভর্তির অনুমোদন দেওয়া হয়েছে, যার মোট মূল্য ৫,৮৮১.৪৩ কোটি টাকা। এই স্কিমটিতে একটি নির্দিষ্ট ওয়ালেট ব্যবস্থা রয়েছে যা যোগ্য প্রবীণদের জন্য অতিরিক্ত ৫ লক্ষ টাকার টপ-আপ কভার প্রদান করে। সুবিধাভোগীদের মধ্যে সরলীকৃত নামভুক্তি এবং সচেতনতা বৃদ্ধির জন্য ন্যাশনাল হেলথ অথরিটি ব্যাপক প্রচারের কৌশল এবং আয়ুষ্মান অ্যাপ ব্যবহার করছে।",
+    "points": [
+     "২০২৬ সালের ৩০ নভেম্বর পর্যন্ত ১.৪১ কোটি আয়ুষ্মান বয় বন্দনা কার্ড তৈরি করা হয়েছে।",
+     "৫,৮৮১.৪৩ কোটি টাকা মূল্যের ২৫.৬১ লক্ষ হাসপাতাল ভর্তির অনুমোদন দেওয়া হয়েছে।",
+     "প্রবীণ নাগরিকরা অতিরিক্ত ৫ লক্ষ টাকা পর্যন্ত যৌথ টপ-আপ কভার পান।",
+     "আয়ুষ্মান অ্যাপ স্বয়ংক্রিয় যাচাইকরণ এবং কার্ড তৈরিতে সহায়তা করে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "আয়ুষ্মান বয় বন্দনা স্কিমের অধীনে ৭০ বছর বা তার বেশি বয়সের প্রবীণ নাগরিকদের কী অতিরিক্ত স্বাস্থ্য কভার প্রদান করা হয়?",
+      "options": [
+       "২ লক্ষ টাকা",
+       "৫ লক্ষ টাকা",
+       "১০ লক্ষ টাকা",
+       "৩ লক্ষ টাকা"
+      ],
+      "explanation": "এই স্কিমটি ৭০ বছর বা তার বেশি বয়সের প্রবীণ নাগরিকদের প্রতি বছর অতিরিক্ত ৫ লক্ষ টাকা পর্যন্ত যৌথ টপ-আপ কভার প্রদান করে।"
+     },
+     {
+      "question": "২০২৬ সালের ৩০ নভেম্বর পর্যন্ত কতগুলি আয়ুষ্মান বয় বন্দনা কার্ড তৈরি করা হয়েছে?",
+      "options": [
+       "১.৪১ কোটি",
+       "২৫.৬১ লক্ষ",
+       "৫.৬৭ লক্ষ",
+       "১.০৮ কোটি"
+      ],
+      "explanation": "সরকারের পক্ষ থেকে জানানো হয়েছে যে ২০২৬ সালের ৩০ নভেম্বর পর্যন্ত ১.৪১ কোটি আয়ুষ্মান বয় বন্দনা কার্ড তৈরি করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आयुष्मान वय वंदना योजना (Ayushman Vay Vandana Yojana) स्वास्थ्य कवरेज पर अपडेट",
+    "one_liner": "30 नवंबर 2026 तक 70 वर्ष और उससे अधिक आयु के वरिष्ठ नागरिकों को 1.41 करोड़ आयुष्मान वय वंदना कार्ड जारी किए गए हैं।",
+    "summary": "AB-PMJAY के तहत आयुष्मान वय वंदना योजना 70 वर्ष और उससे अधिक आयु के वरिष्ठ नागरिकों को स्वास्थ्य कवरेज प्रदान करती है। 30 नवंबर 2026 तक 1.41 करोड़ कार्ड बनाए गए, जिसमें 25.61 लाख अस्पताल में प्रवेश (एडमिशन) स्वीकृत किए गए, जिनका कुल मूल्य ₹5,881.43 करोड़ है। इस योजना में एक समर्पित वॉलेट तंत्र शामिल है जो पात्र वरिष्ठ नागरिकों के लिए अतिरिक्त ₹5 लाख का टॉप-अप कवर प्रदान करता है। राष्ट्रीय स्वास्थ्य प्राधिकरण (National Health Authority) लाभार्थियों में सरलीकृत नामांकन और बढ़ी हुई जागरूकता सुनिश्चित करने के लिए व्यापक पहुँच रणनीतियों और आयुष्मान ऐप (Ayushman App) का उपयोग कर रहा है।",
+    "points": [
+     "30 नवंबर 2026 तक 1.41 करोड़ आयुष्मान वय वंदना कार्ड बनाए गए।",
+     "₹5,881.43 करोड़ मूल्य के 25.61 लाख अस्पताल प्रवेश (एडमिशन) अधिकृत किए गए।",
+     "वरिष्ठ नागरिकों को ₹5 लाख तक का अतिरिक्त साझा टॉप-अप कवर मिलता है।",
+     "आयुष्मान ऐप (Ayushman App) स्व-सत्यापन और कार्ड निर्माण को सुगम बनाता है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "आयुष्मान वय वंदना योजना के तहत 70 वर्ष और उससे अधिक आयु के वरिष्ठ नागरिकों को प्रदान किया जाने वाला अतिरिक्त स्वास्थ्य कवर क्या है?",
+      "options": [
+       "₹2 लाख",
+       "₹5 लाख",
+       "₹10 लाख",
+       "₹3 लाख"
+      ],
+      "explanation": "यह योजना 70 वर्ष और उससे अधिक आयु के वरिष्ठ नागरिकों के लिए प्रति वर्ष ₹5 लाख तक का अतिरिक्त साझा टॉप-अप कवर प्रदान करती है।"
+     },
+     {
+      "question": "30 नवंबर 2026 तक कितने आयुष्मान वय वंदना कार्ड बनाए जा चुके हैं?",
+      "options": [
+       "1.41 करोड़",
+       "25.61 लाख",
+       "5.67 लाख",
+       "1.08 करोड़"
+      ],
+      "explanation": "सरकार ने रिपोर्ट किया कि 30 नवंबर 2026 तक 1.41 करोड़ आयुष्मान वय वंदना कार्ड बनाए जा चुके हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आयुष्मान वय वंदना योजनेच्या आरोग्य संरक्षणाबाबत अपडेट",
+    "one_liner": "३० नोव्हेंबर २०२६ पर्यंत ७० वर्षे आणि त्याहून अधिक वयाच्या ज्येष्ठ नागरिकांना १.४१ कोटी आयुष्मान वय वंदना कार्ड जारी करण्यात आले आहेत.",
+    "summary": "एबी-पीएमजेवाय (AB-PMJAY) अंतर्गत आयुष्मान वय वंदना योजना ७० वर्षे आणि त्याहून अधिक वयाच्या ज्येष्ठ नागरिकांना आरोग्य संरक्षण पुरवते. ३० नोव्हेंबर २०२६ पर्यंत १.४१ कोटी कार्डे तयार करण्यात आली असून, ५,८८१.४३ कोटी रुपयांच्या मूल्याची २५.६१ लाख रुग्णालयात दाखल होण्याची मंजुरी देण्यात आली आहे. या योजनेत पात्र ज्येष्ठांसाठी अतिरिक्त ५ लाख रुपयांचे टॉप-अप कव्हर देणारी समर्पित वॉलेट यंत्रणा समाविष्ट आहे. नॅशनल हेल्थ अथॉरिटी (NHA) लाभार्थ्यांमध्ये सुलभ नोंदणी आणि वाढती जागरूकता सुनिश्चित करण्यासाठी व्यापक पोहोच धोरणे आणि आयुष्मान ॲपचा वापर करत आहे.",
+    "points": [
+     "३० नोव्हेंबर २०२६ पर्यंत १.४१ कोटी आयुष्मान वय वंदना कार्डे तयार करण्यात आली.",
+     "५,८८१.४३ कोटी रुपयांच्या मूल्याची २५.६१ लाख रुग्णालयात दाखल होण्याची मंजुरी देण्यात आली.",
+     "ज्येष्ठ नागरिकांना ५ लाख रुपयांपर्यंतचे अतिरिक्त सामायिक टॉप-अप कव्हर मिळते.",
+     "आयुष्मान ॲप स्वयंचलित पडताळणी आणि कार्ड तयार करण्यास सुलभता देते."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "आयुष्मान वय वंदना योजनेअंतर्गत ७० वर्षे आणि त्याहून अधिक वयाच्या ज्येष्ठ नागरिकांना प्रदान केलेले अतिरिक्त आरोग्य कव्हर किती आहे?",
+      "options": [
+       "₹२ लाख",
+       "₹५ लाख",
+       "₹१० लाख",
+       "₹३ लाख"
+      ],
+      "explanation": "ही योजना ७० वर्षे आणि त्याहून अधिक वयाच्या ज्येष्ठ नागरिकांसाठी दरवर्षी ५ लाख रुपयांपर्यंतचे अतिरिक्त सामायिक टॉप-अप कव्हर प्रदान करते."
+     },
+     {
+      "question": "३० नोव्हेंबर २०२६ पर्यंत किती आयुष्मान वय वंदना कार्डे तयार करण्यात आली आहेत?",
+      "options": [
+       "१.४१ कोटी",
+       "२५.६१ लाख",
+       "५.६७ लाख",
+       "१.०८ कोटी"
+      ],
+      "explanation": "सरकारने अहवाल दिला आहे की ३० नोव्हेंबर २०२६ पर्यंत १.४१ कोटी आयुष्मान वय वंदना कार्डे तयार करण्यात आली आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Health and Family Welfare",
+    "short": "MoHFW",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Health Authority",
+    "short": "NHA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Ministry of Health and Family Welfare was established in 1976",
+    "bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রক (ভারত) প্রতিষ্ঠিত হয় 1976 সালে",
+    "hi": "स्वास्थ्य एवं परिवार कल्याण मन्त्रालय, भारत सरकार की स्थापना: 1976",
+    "mr": "आरोग्य व कुटुंब कल्याण मंत्रालय ची स्थापना: 1976"
+   }
+  ]
+ },
+ {
+  "id": "813cc7832c53",
+  "date": "2026-12-29",
+  "time": "2026-12-29T18:53+05:30",
+  "region": "national",
+  "category": "reports_indices",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356447",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "MoSPI Releases Trial Index of Services Production for October 2026",
+    "one_liner": "The Index of Services Production (ISP) recorded a 9.9% growth in October 2026 compared to October 2025.",
+    "summary": "The Ministry of Statistics and Programme Implementation (MoSPI) released the trial Index of Services Production (ISP) for October 2026 with a base year of 2024–25. The overall ISP grew by 9.9% year-on-year. Among 22 sub-sectors, 20 showed positive growth, with Administrative and support services leading at 20.8%. The trial series aims to assess data quality and gather stakeholder feedback for future refinements in service sector monitoring.",
+    "points": [
+     "Overall ISP growth recorded at 9.9% in October 2026.",
+     "Administrative and support services reported the highest growth at 20.8%.",
+     "14 out of 22 sub-sectors achieved double-digit growth.",
+     "The ISP series uses 2024–25 as the base year."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What was the growth rate of the overall Index of Services Production (ISP) in October 2026?",
+      "options": [
+       "8.4%",
+       "9.9%",
+       "10.7%",
+       "20.8%"
+      ],
+      "explanation": "The overall Index of Services Production recorded a growth of 9.9% in October 2026 over October 2025."
+     },
+     {
+      "question": "Which sub-sector recorded the highest growth in the October 2026 ISP report?",
+      "options": [
+       "Real Estate",
+       "Water Transport",
+       "Administrative and support services",
+       "Road Transport"
+      ],
+      "explanation": "Administrative and support services reported the highest growth at 20.8% in October 2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মোস্পি (MoSPI) ২০২৬ সালের অক্টোবরের জন্য ট্রায়াল ইনডেক্স অফ সার্ভিসেস প্রোডাকশন প্রকাশ করেছে",
+    "one_liner": "২০২৫ সালের অক্টোবরের তুলনায় ২০২৬ সালের অক্টোবরে ইনডেক্স অফ সার্ভিসেস প্রোডাকশন (ISP)-এ ৯.৯% বৃদ্ধি রেকর্ড করা হয়েছে।",
+    "summary": "পরিসংখ্যান ও কর্মসূচি রূপায়ন মন্ত্রক (MoSPI) ২০২৪-২৫ ভিত্তি বছর ধরে ২০২৬ সালের অক্টোবরের জন্য ট্রায়াল ইনডেক্স অফ সার্ভিসেস প্রোডাকশন (ISP) প্রকাশ করেছে। সামগ্রিক আইএসপি (ISP) বছরে ৯.৯% বৃদ্ধি পেয়েছে। ২২টি উপ-খাতের মধ্যে ২০টিতে ইতিবাচক প্রবৃদ্ধি দেখা গেছে, যার মধ্যে প্রশাসনিক এবং সহায়তা পরিষেবাগুলি ২০.৮% নিয়ে শীর্ষে রয়েছে। ট্রায়াল সিরিজটির উদ্দেশ্য হল ডেটার মান মূল্যায়ন করা এবং পরিষেবা খাত পর্যবেক্ষণে ভবিষ্যতের পরিমার্জনের জন্য স্টেকহোল্ডারদের মতামত সংগ্রহ করা।",
+    "points": [
+     "২০২৬ সালের অক্টোবরে সামগ্রিক আইএসপি (ISP)-এর প্রবৃদ্ধি ৯.৯% রেকর্ড করা হয়েছে।",
+     "প্রশাসনিক এবং সহায়তা পরিষেবাগুলিতে সর্বোচ্চ ২০.৮% প্রবৃদ্ধি রিপোর্ট করা হয়েছে।",
+     "২২টি উপ-খাতের মধ্যে ১৪টি দ্বিমুখী (ডাবল-ডিজিট) প্রবৃদ্ধি অর্জন করেছে।",
+     "আইএসপি (ISP) সিরিজে ভিত্তি বছর হিসেবে ২০২৪-২৫ ব্যবহার করা হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "২০২৬ সালের অক্টোবরে সামগ্রিক ইনডেক্স অফ সার্ভিসেস প্রোডাকশন (ISP)-এর প্রবৃদ্ধির হার কত ছিল?",
+      "options": [
+       "৮.৪%",
+       "৯.৯%",
+       "১০.৭%",
+       "২০.৮%"
+      ],
+      "explanation": "২০২৫ সালের অক্টোবরের তুলনায় ২০২৬ সালের অক্টোবরে সামগ্রিক ইনডেক্স অফ সার্ভিসেস প্রোডাকশন ৯.৯% প্রবৃদ্ধি রেকর্ড করেছে।"
+     },
+     {
+      "question": "২০২৬ সালের অক্টোবরের আইএসপি (ISP) রিপোর্টে কোন উপ-খাতটি সর্বোচ্চ প্রবৃদ্ধি রেকর্ড করেছে?",
+      "options": [
+       "রিয়েল এস্টেট",
+       "জল পরিবহন",
+       "প্রশাসনিক এবং সহায়তা পরিষেবা",
+       "সড়ক পরিবহন"
+      ],
+      "explanation": "২০২৬ সালের অক্টোবরে প্রশাসনিক এবং সহায়তা পরিষেবাগুলিতে ২০.৮% সর্বোচ্চ প্রবৃদ্ধি রিপোর্ট করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "MoSPI ने अक्टूबर 2026 के लिए सेवा उत्पादन का प्रायोगिक सूचकांक जारी किया",
+    "one_liner": "अक्टूबर 2025 की तुलना में अक्टूबर 2026 में सेवा उत्पादन सूचकांक (ISP) में 9.9% की वृद्धि दर्ज की गई।",
+    "summary": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) ने 2024-25 के आधार वर्ष के साथ अक्टूबर 2026 के लिए सेवा उत्पादन सूचकांक (ISP - Index of Services Production) का प्रायोगिक संस्करण जारी किया। समग्र ISP में साल-दर-साल 9.9% की वृद्धि हुई। 22 उप-क्षेत्रों में से 20 ने सकारात्मक वृद्धि दिखाई, जिसमें प्रशासनिक और सहायता सेवाएँ (Administrative and support services) 20.8% के साथ सबसे आगे रहीं। प्रायोगिक श्रृंखला का उद्देश्य सेवा क्षेत्र की निगरानी में भविष्य के सुधारों के लिए डेटा गुणवत्ता का आकलन करना और हितधारकों की प्रतिक्रिया एकत्र करना है।",
+    "points": [
+     "अक्टूबर 2026 में समग्र ISP वृद्धि 9.9% दर्ज की गई।",
+     "प्रशासनिक और सहायता सेवाओं (Administrative and support services) ने 20.8% की उच्चतम वृद्धि दर्ज की।",
+     "22 में से 14 उप-क्षेत्रों ने दो अंकों में वृद्धि हासिल की।",
+     "ISP श्रृंखला 2024-25 को आधार वर्ष के रूप में उपयोग करती है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "अक्टूबर 2026 में समग्र सेवा उत्पादन सूचकांक (ISP) की वृद्धि दर क्या थी?",
+      "options": [
+       "8.4%",
+       "9.9%",
+       "10.7%",
+       "20.8%"
+      ],
+      "explanation": "अक्टूबर 2025 की तुलना में अक्टूबर 2026 में समग्र सेवा उत्पादन सूचकांक ने 9.9% की वृद्धि दर्ज की।"
+     },
+     {
+      "question": "अक्टूबर 2026 की ISP रिपोर्ट में किस उप-क्षेत्र ने सबसे अधिक वृद्धि दर्ज की?",
+      "options": [
+       "रियल एस्टेट (Real Estate)",
+       "जल परिवहन (Water Transport)",
+       "प्रशासनिक और सहायता सेवाएँ (Administrative and support services)",
+       "सड़क परिवहन (Road Transport)"
+      ],
+      "explanation": "प्रशासनिक और सहायता सेवाओं (Administrative and support services) ने अक्टूबर 2026 में 20.8% की उच्चतम वृद्धि दर्ज की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "मोस्मी (MoSPI) द्वारे ऑक्टोबर २०२६ चा सेवा उत्पादन चाचणी निर्देशांक जारी",
+    "one_liner": "ऑक्टोबर २०२५ च्या तुलनेत ऑक्टोबर २०२६ मध्ये सेवा उत्पादन निर्देशांक (ISP) ने ९.९% वाढ नोंदवली.",
+    "summary": "सांख्यिकी आणि कार्यक्रम अंमलबजावणी मंत्रालयाने (MoSPI) २०२४-२५ हे मूळ वर्ष म्हणून घेऊन ऑक्टोबर २०२६ साठी सेवा उत्पादन चाचणी निर्देशांक (ISP) जारी केला. एकूण आयएसपी (ISP) मध्ये वर्षभरात ९.९% वाढ झाली. २२ उप-क्षेत्रांपैकी २० क्षेत्रांनी सकारात्मक वाढ दर्शवली, ज्यामध्ये प्रशासकीय आणि सहाय्यक सेवा २०.८% सह आघाडीवर आहेत. चाचणी मालिकेचा उद्देश सेवा क्षेत्र मॉनिटरिंगमधील भविष्यातील सुधारणांसाठी डेटा गुणवत्तेचे मूल्यांकन करणे आणि भागधारकांचा अभिप्राय गोळा करणे हा आहे.",
+    "points": [
+     "ऑक्टोबर २०२६ मध्ये एकूण आयएसपी (ISP) वाढ ९.९% नोंदवली गेली.",
+     "प्रशासकीय आणि सहाय्यक सेवांनी २०.८% सह सर्वोच्च वाढ नोंदवली.",
+     "२२ पैकी १४ उप-क्षेत्रांनी दुहेरी अंकी वाढ साध्य केली.",
+     "आयएसपी (ISP) मालिका २०२४-२५ हे मूळ वर्ष म्हणून वापरते."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ऑक्टोबर २०२६ मध्ये एकूण सेवा उत्पादन निर्देशांकाचा (ISP) वाढीचा दर किती होता?",
+      "options": [
+       "८.४%",
+       "९.९%",
+       "१०.७%",
+       "२०.८%"
+      ],
+      "explanation": "ऑक्टोबर २०२५ च्या तुलनेत ऑक्टोबर २०२६ मध्ये एकूण सेवा उत्पादन निर्देशांकाने ९.९% वाढ नोंदवली."
+     },
+     {
+      "question": "ऑक्टोबर २०२६ च्या आयएसपी (ISP) अहवालात कोणत्या उप-क्षेत्राने सर्वाधिक वाढ नोंदवली?",
+      "options": [
+       "रिअल इस्टेट",
+       "जल वाहतूक",
+       "प्रशासकीय आणि सहाय्यक सेवा",
+       "रस्ते वाहतूक"
+      ],
+      "explanation": "ऑक्टोबर २०२६ मध्ये प्रशासकीय आणि सहाय्यक सेवांनी २०.८% सह सर्वाधिक वाढ नोंदवली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Statistics and Programme Implementation",
+    "short": "MoSPI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "e2236c3a644d",
+  "date": "2026-12-29",
+  "time": "2026-12-29T18:53+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356591",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Ministry of Railways and NITI Aayog Partner for Heritage Promotion",
+    "one_liner": "Ministry of Railways and NITI Aayog signed a Statement of Intent to leverage railway heritage for economic growth.",
+    "summary": "The Ministry of Railways and NITI Aayog signed a Joint Statement of Intent on December 21, 2026, to develop a framework for using railway-built heritage as an economic driver. The collaboration focuses on conservation, adaptive reuse of heritage structures, sustainable financing models, and local community development. By restoring and repurposing historic railway assets, the initiative aims to boost tourism, generate employment, and stimulate local economies while preserving India's architectural legacy.",
+    "points": [
+     "Agreement signed on 21 December 2026.",
+     "Focuses on conservation, adaptive reuse, and sustainable financing.",
+     "Aims to use heritage sites to stimulate local economies.",
+     "Partnership between Ministry of Railways and NITI Aayog."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "When was the Statement of Intent between the Ministry of Railways and NITI Aayog signed?",
+      "options": [
+       "29 December 2026",
+       "21 December 2026",
+       "15 December 2026",
+       "1 January 2027"
+      ],
+      "explanation": "The Joint Statement of Intent was signed on 21 December 2026."
+     },
+     {
+      "question": "What is the primary objective of the partnership between the Ministry of Railways and NITI Aayog?",
+      "options": [
+       "Expanding high-speed rail networks",
+       "Promoting railway heritage as an economic growth driver",
+       "Privatizing railway stations",
+       "Reducing railway ticket prices"
+      ],
+      "explanation": "The partnership aims to develop a framework for positioning railway-built heritage as a driver of economic growth."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ঐতিহ্য প্রচারে রেল মন্ত্রক এবং নীতি আয়োগের (NITI Aayog) অংশীদারিত্ব",
+    "one_liner": "অর্থনৈতিক প্রবৃদ্ধির জন্য রেলওয়ে ঐতিহ্যকে কাজে লাগাতে রেল মন্ত্রক এবং নীতি আয়োগ (NITI Aayog) একটি অভিপ্রায়পত্র স্বাক্ষর করেছে।",
+    "summary": "রেলওয়ে-নির্মিত ঐতিহ্যকে অর্থনৈতিক চালিকাশক্তি হিসেবে ব্যবহার করার জন্য একটি রূপরেখা তৈরি করতে ২০২৬ সালের ২১ ডিসেম্বর রেল মন্ত্রক এবং নীতি আয়োগ (NITI Aayog) একটি যৌথ অভিপ্রায়পত্র স্বাক্ষর করেছে। এই সহযোগিতায় সংরক্ষণ, ঐতিহ্যবাহী কাঠামোর অভিযোজিত পুনരുপযোগ, টেকসই অর্থায়ন মডেল এবং স্থানীয় সম্প্রদায়ের উন্নয়নের ওপর জোর দেওয়া হয়েছে। ঐতিহাসিক রেলওয়েকে পুনরুদ্ধার এবং পুনরুদ্দেশ্য সাধনের মাধ্যমে, ভারতের স্থাপত্যের উত্তরাধিকার সংরক্ষণ করার পাশাপাশি এই উদ্যোগটি পর্যটন বৃদ্ধি, কর্মসংস্থান সৃষ্টি এবং স্থানীয় অর্থনীতিকে উদ্দীপিত করার লক্ষ্য রাখে।",
+    "points": [
+     "২০২৬ সালের ২১ ডিসেম্বর চুক্তি স্বাক্ষরিত হয়।",
+     "সংরক্ষণ, অভিযোজিত পুনরুপযোগ এবং টেকসই অর্থায়নের ওপর দৃষ্টি নিবদ্ধ করে।",
+     "স্থানীয় অর্থনীতিকে উদ্দীপিত করতে ঐতিহ্যবাহী সাইটগুলি ব্যবহার করার লক্ষ্য রাখে।",
+     "রেল মন্ত্রক এবং নীতি আয়োগ (NITI Aayog)-এর মধ্যে অংশীদারিত্ব।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "রেল মন্ত্রক এবং নীতি আয়োগ (NITI Aayog)-এর মধ্যে অভিপ্রায়পত্র কবে স্বাক্ষরিত হয়েছিল?",
+      "options": [
+       "২৯ ডিসেম্বর ২০২৬",
+       "২১ ডিসেম্বর ২০২৬",
+       "১৫ ডিসেম্বর ২০২৬",
+       "১ জানুয়ারি ২০২৭"
+      ],
+      "explanation": "যৌথ অভিপ্রায়পত্রটি ২০২৬ সালের ২১ ডিসেম্বর স্বাক্ষরিত হয়েছিল।"
+     },
+     {
+      "question": "রেল মন্ত্রক এবং নীতি আয়োগ (NITI Aayog)-এর অংশীদারিত্বের প্রাথমিক উদ্দেশ্য কী?",
+      "options": [
+       "হাই-স্পিড রেল নেটওয়ার্ক সম্প্রসারণ",
+       "অর্থনৈতিক প্রবৃদ্ধির চালিকাশক্তি হিসেবে রেলওয়ে ঐতিহ্য প্রচার করা",
+       "রেলওয়ে স্টেশনগুলির বেসরকারিভীকরণ",
+       "রেলওয়ের টিকিটের দাম কমানো"
+      ],
+      "explanation": "এই অংশীদারিত্বের লক্ষ্য হল রেলওয়ে-নির্মিত ঐতিহ্যকে অর্থনৈতিক প্রবৃদ্ধির চালিকাশক্তি হিসেবে প্রতিষ্ঠা করার জন্য একটি রূপরেখা তৈরি করা।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "रेल मंत्रालय और NITI Aayog ने विरासत संवर्धन के लिए साझेदारी की",
+    "one_liner": "रेल मंत्रालय और NITI Aayog ने आर्थिक विकास के लिए रेलवे विरासत का लाभ उठाने हेतु आशय का एक वक्तव्य (Statement of Intent) पर हस्ताक्षर किए।",
+    "summary": "रेल मंत्रालय और NITI Aayog ने रेलवे द्वारा निर्मित विरासत को आर्थिक चालक के रूप में उपयोग करने के लिए एक ढांचा विकसित करने हेतु 21 दिसंबर 2026 को एक संयुक्त आशय वक्तव्य (Joint Statement of Intent) पर हस्ताक्षर किए। यह सहयोग संरक्षण, विरासत संरचनाओं के अनुकूली पुनरुपयोग, टिकाऊ वित्तपोषण मॉडल और स्थानीय समुदाय के विकास पर केंद्रित है। ऐतिहासिक रेलवे संपत्तियों को बहाल करके और उन्हें पुनर्जीवित करके, इस पहल का उद्देश्य भारत की वास्तुशिल्प विरासत को संरक्षित करते हुए पर्यटन को बढ़ावा देना, रोजगार पैदा करना और स्थानीय अर्थव्यवस्थाओं को प्रोत्साहित करना है।",
+    "points": [
+     "21 दिसंबर 2026 को समझौता हस्ताक्षरित हुआ।",
+     "संरक्षण, अनुकूली पुनरुपयोग और टिकाऊ वित्तपोषण पर केंद्रित है।",
+     "स्थानीय अर्थव्यवस्थाओं को प्रोत्साहित करने के लिए विरासत स्थलों का उपयोग करना इसका उद्देश्य है।",
+     "रेल मंत्रालय और NITI Aayog के बीच साझेदारी।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "रेल मंत्रालय और NITI Aayog के बीच आशय का वक्तव्य (Statement of Intent) कब हस्ताक्षरित हुआ था?",
+      "options": [
+       "29 दिसंबर 2026",
+       "21 दिसंबर 2026",
+       "15 दिसंबर 2026",
+       "1 जनवरी 2027"
+      ],
+      "explanation": "संयुक्त आशय वक्तव्य 21 दिसंबर 2026 को हस्ताक्षरित किया गया था।"
+     },
+     {
+      "question": "रेल मंत्रालय और NITI Aayog के बीच साझेदारी का प्राथमिक उद्देश्य क्या है?",
+      "options": [
+       "हाई-स्पीड रेल नेटवर्क का विस्तार करना",
+       "आर्थिक विकास चालक के रूप में रेलवे विरासत को बढ़ावा देना",
+       "रेलवे स्टेशनों का निजीकरण करना",
+       "रेलवे टिकट की कीमतों को कम करना"
+      ],
+      "explanation": "साझेदारी का उद्देश्य रेलवे द्वारा निर्मित विरासत को आर्थिक विकास के चालक के रूप में स्थापित करने के लिए एक ढांचा विकसित करना है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "रेल्वे मंत्रालय आणि निती आयोगाची (NITI Aayog) वारसा संवर्धनासाठी भागीदारी",
+    "one_liner": "रेल्वे मंत्रालय आणि निती आयोगाने (NITI Aayog) आर्थिक वृद्धीसाठी रेल्वे वारशाचा फायदा घेण्यासाठी आशय पत्रावर (Statement of Intent) स्वाक्षरी केली.",
+    "summary": "आर्थिक चालक म्हणून रेल्वे-निर्मित वारशाचा वापर करण्यासाठी फ्रेमवर्क विकसित करण्यासाठी रेल्वे मंत्रालय आणि निती आयोगाने (NITI Aayog) २१ डिसेंबर २०२६ रोजी संयुक्त आशय पत्रावर स्वाक्षरी केली. हे सहकार्य संवर्धन, वारसा संरचनांचा अनुकूल पुनर्वापर, शाश्वत वित्तपुरवठा मॉडेल आणि स्थानिक समुदाय विकासावर केंद्रित आहे. ऐतिहासिक रेल्वे मालमत्तेचे पुनरुत्थान आणि पुनर्उद्देशन करून, हा उपक्रम भारताचा वास्तुकला वारसा जतन करताना पर्यटन वाढवणे, रोजगार निर्माण करणे आणि स्थानिक अर्थव्यवस्थांना चालना देण्याचे उद्दिष्ट ठेवतो.",
+    "points": [
+     "२१ डिसेंबर २०२६ रोजी करारावर स्वाक्षरी करण्यात आली.",
+     "संवर्धन, अनुकूल पुनर्वापर आणि शाश्वत वित्तपुरवठ्यावर केंद्रित आहे.",
+     "स्थानिक अर्थव्यवस्थांना चालना देण्यासाठी वारसा स्थळांचा वापर करण्याचे उद्दिष्ट आहे.",
+     "रेल्वे मंत्रालय आणि निती आयोगामधील भागीदारी."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "रेल्वे मंत्रालय आणि निती आयोगादरम्यान (NITI Aayog) आशय पत्रावर स्वाक्षरी कधी करण्यात आली?",
+      "options": [
+       "२९ डिसेंबर २०२६",
+       "२१ डिसेंबर २०२६",
+       "१५ डिसेंबर २०२६",
+       "१ जानेवारी २०२७"
+      ],
+      "explanation": "संयुक्त आशय पत्रावर २१ डिसेंबर २०२६ रोजी स्वाक्षरी करण्यात आली."
+     },
+     {
+      "question": "रेल्वे मंत्रालय आणि निती आयोगाच्या (NITI Aayog) भागीदारीचे प्राथमिक उद्दिष्ट काय आहे?",
+      "options": [
+       "हाय-स्पीड रेल्वे नेटवर्कचा विस्तार करणे",
+       "आर्थिक वृद्धीचे चालक म्हणून रेल्वे वारशाचा प्रसार करणे",
+       "रेल्वे स्थानकांचे खाजगीकरण करणे",
+       "रेल्वे तिकीट दर कमी करणे"
+      ],
+      "explanation": "या भागीदारीचे उद्दिष्ट आर्थिक वृद्धीचे चालक म्हणून रेल्वे-निर्मित वारशाची स्थिती निश्चित करण्यासाठी फ्रेमवर्क विकसित करणे आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Railways",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "NITI Aayog",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": [
+   {
+    "en": "Ministry of Railways was established in 1905",
+    "bn": "রেল মন্ত্রক প্রতিষ্ঠিত হয় 1905 সালে",
+    "hi": "रेल मंत्रालय की स्थापना: 1905",
+    "mr": "भारतीय रेल्वे मंत्रालय ची स्थापना: 1905"
+   },
+   {
+    "en": "Headquarters of Niti Aayog: New Delhi",
+    "bn": "নীতি আয়োগ-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "नीति आयोग का मुख्यालय: नई दिल्ली",
+    "mr": "नीती आयोग चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Niti Aayog was established in 2015",
+    "bn": "নীতি আয়োগ প্রতিষ্ঠিত হয় 2015 সালে",
+    "hi": "नीति आयोग की स्थापना: 2015",
+    "mr": "नीती आयोग ची स्थापना: 2015"
+   }
+  ]
+ },
+ {
+  "id": "81d37224cc8a",
+  "date": "2026-12-29",
+  "time": "2026-12-29T18:53+05:30",
+  "region": "lakshadweep",
+  "category": "awards",
+  "tags": [
+   "UPSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Thiruvananthapuram",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356625",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Lakshadweep Wins Second Prize at 7th National Water Awards",
+    "one_liner": "Lakshadweep was awarded the second prize in the 'Best State – Jal Jeevan Mission' category at the 7th National Water Awards.",
+    "summary": "The Union Territory of Lakshadweep received the second prize in the 'Best State – Jal Jeevan Mission' category at the 7th National Water Awards (2025). The award, presented by the President of India, recognizes the UT's efforts in ensuring sustainable drinking water supply despite geographical challenges. The selection involved a rigorous process including application scrutiny and ground-level verification by the Central Water Commission and the Central Ground Water Board.",
+    "points": [
+     "Lakshadweep secured the second prize in the Best State – Jal Jeevan Mission category.",
+     "Tamil Nadu won the first prize, and Haryana won the third prize.",
+     "The 7th National Water Awards were presented by the President of India.",
+     "Awards were instituted by the Ministry of Jal Shakti in 2018."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which state/UT secured the first prize in the 'Best State – Jal Jeevan Mission' category at the 7th National Water Awards?",
+      "options": [
+       "Lakshadweep",
+       "Haryana",
+       "Tamil Nadu",
+       "Kerala"
+      ],
+      "explanation": "Tamil Nadu was awarded the first prize in the 'Best State – Jal Jeevan Mission' category."
+     },
+     {
+      "question": "In which year were the National Water Awards instituted by the Ministry of Jal Shakti?",
+      "options": [
+       "2015",
+       "2018",
+       "2020",
+       "2025"
+      ],
+      "explanation": "The National Water Awards were instituted by the Ministry of Jal Shakti in 2018."
+     }
+    ]
+   },
+   "bn": {
+    "title": "লক্ষ্মীদ্বীপ ৭ম জাতীয় জল পুরস্কারে দ্বিতীয় পুরস্কার জিতেছে",
+    "one_liner": "৭ম জাতীয় জল পুরস্কারে 'শ্রেষ্ঠ রাজ্য – জল জীবন মিশন' বিভাগে লক্ষ্মীদ্বীপ দ্বিতীয় পুরস্কারে ভূষিত হয়েছে।",
+    "summary": "কেন্দ্রশাসিত অঞ্চল লক্ষ্মীদ্বীপ ৭ম জাতীয় জল পুরস্কার (২০২৫)-এ 'শ্রেষ্ঠ রাজ্য – জল জীবন মিশন' বিভাগে দ্বিতীয় পুরস্কার লাভ করেছে। ভৌগোলিক চ্যালেঞ্জ সত্ত্বেও টেকসই পানীয় জলের সরবরাহ নিশ্চিত করার ক্ষেত্রে কেন্দ্রশাসিত অঞ্চলের প্রচেষ্টার স্বীকৃতিস্বরূপ ভারতের রাষ্ট্রপতি এই পুরস্কার প্রদান করেন। কেন্দ্রীয় জল কমিশন এবং কেন্দ্রীয় ভূগর্ভস্থ জল পর্ষদ দ্বারা আবেদন যাচাইকরণ এবং মাঠ পর্যায়ের যাচাইকরণসহ একটি কঠোর প্রক্রিয়ার মাধ্যমে নির্বাচন সম্পন্ন হয়েছিল।",
+    "points": [
+     "লক্ষ্মীদ্বীপ 'শ্রেষ্ঠ রাজ্য – জল জীবন মিশন' বিভাগে দ্বিতীয় পুরস্কার অর্জন করেছে।",
+     "তামিলনাড়ু প্রথম পুরস্কার এবং হরিয়ানা তৃতীয় পুরস্কার জিতেছে।",
+     "৭ম জাতীয় জল পুরস্কার ভারতের রাষ্ট্রপতি কর্তৃক প্রদান করা হয়।",
+     "২০১৮ সালে জল শক্তি মন্ত্রক দ্বারা পুরস্কারগুলি প্রবর্তিত হয়েছিল।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "৭ম জাতীয় জল পুরস্কারে 'শ্রেষ্ঠ রাজ্য – জল জীবন মিশন' বিভাগে কোন রাজ্য/কেন্দ্রশাসিত অঞ্চল প্রথম পুরস্কার অর্জন করেছে?",
+      "options": [
+       "লক্ষ্মীদ্বীপ",
+       "হরিয়ানা",
+       "তামিলনাড়ু",
+       "কেরল"
+      ],
+      "explanation": "'শ্রেষ্ঠ রাজ্য – জল জীবন মিশন' বিভাগে তামিলনাড়ুকে প্রথম পুরস্কার প্রদান করা হয়েছে।"
+     },
+     {
+      "question": "জল শক্তি মন্ত্রক কোন সালে জাতীয় জল পুরস্কার প্রবর্তন করেছিল?",
+      "options": [
+       "২০১৫",
+       "২০১৮",
+       "২০২০",
+       "২০২৫"
+      ],
+      "explanation": "২০১৮ সালে জল শক্তি মন্ত্রক দ্বারা জাতীয় জল পুরস্কার প্রবর্তিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "लक्षद्वीप ने 7वें राष्ट्रीय जल पुरस्कार में दूसरा पुरस्कार जीता",
+    "one_liner": "लक्षद्वीप को 7वें राष्ट्रीय जल पुरस्कार में 'सर्वश्रेष्ठ राज्य - जल जीवन मिशन' श्रेणी में दूसरा पुरस्कार प्रदान किया गया।",
+    "summary": "केंद्र शासित प्रदेश लक्षद्वीप को 7वें राष्ट्रीय जल पुरस्कार (2025) में 'सर्वश्रेष्ठ राज्य - जल जीवन मिशन' श्रेणी में दूसरा पुरस्कार प्राप्त हुआ। भारत के राष्ट्रपति द्वारा प्रदान किया गया यह पुरस्कार भौगोलिक चुनौतियों के बावजूद टिकाऊ पेयजल आपूर्ति सुनिश्चित करने में केंद्र शासित प्रदेश के प्रयासों को मान्यता देता है। इस चयन प्रक्रिया में केंद्रीय जल आयोग और केंद्रीय भूजल बोर्ड द्वारा आवेदन की सूक्ष्म जाँच और जमीनी स्तर पर सत्यापन सहित एक कठोर प्रक्रिया शामिल थी।",
+    "points": [
+     "लक्षद्वीप ने सर्वश्रेष्ठ राज्य - जल जीवन मिशन श्रेणी में दूसरा पुरस्कार हासिल किया।",
+     "तमिलनाडु ने पहला पुरस्कार जीता, और हरियाणा ने तीसरा पुरस्कार जीता।",
+     "7वें राष्ट्रीय जल पुरस्कार भारत के राष्ट्रपति द्वारा प्रदान किए गए।",
+     "जल शक्ति मंत्रालय द्वारा 2018 में पुरस्कारों की शुरुआत की गई थी।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "7वें राष्ट्रीय जल पुरस्कार में 'सर्वश्रेष्ठ राज्य - जल जीवन मिशन' श्रेणी में किस राज्य/केंद्र शासित प्रदेश ने प्रथम पुरस्कार हासिल किया?",
+      "options": [
+       "लक्षद्वीप",
+       "हरियाणा",
+       "तमिलनाडु",
+       "केरल"
+      ],
+      "explanation": "तमिलनाडु को 'सर्वश्रेष्ठ राज्य - जल जीवन मिशन' श्रेणी में प्रथम पुरस्कार से सम्मानित किया गया था।"
+     },
+     {
+      "question": "जल शक्ति मंत्रालय द्वारा राष्ट्रीय जल पुरस्कार किस वर्ष शुरू किए गए थे?",
+      "options": [
+       "2015",
+       "2018",
+       "2020",
+       "2025"
+      ],
+      "explanation": "राष्ट्रीय जल पुरस्कारों की शुरुआत जल शक्ति मंत्रालय द्वारा 2018 में की गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "लक्षद्वीपला ७ व्या राष्ट्रीय जल पुरस्कारामध्ये दुसरे पारितोषिक मिळाले",
+    "one_liner": "७ व्या राष्ट्रीय जल पुरस्कारामध्ये 'सर्वोत्तम राज्य - जल जीवन मिशन' श्रेणीत लक्षद्वीपला दुसरे पारितोषिक देण्यात आले.",
+    "summary": "केंद्रशासित प्रदेश लक्षद्वीपला ७ व्या राष्ट्रीय जल पुरस्कारांमध्ये (२०२५) 'सर्वोत्तम राज्य - जल जीवन मिशन' श्रेणीत दुसरे पारितोषिक मिळाले. भारताच्या राष्ट्रपतींच्या हस्ते प्रदान करण्यात आलेला हा पुरस्कार भौगोलिक आव्हानाঁवर मात करून शाश्वत पिण्याच्या पाण्याचे पुरवठा सुनिश्चित करण्याच्या केंद्रशासित प्रदेशाच्या प्रयत्नांना मान्यता देतो. या निवडीमध्ये केंद्रीय जल आयोग आणि केंद्रीय भूजल बोर्डाद्वारे अर्ज छाननी आणि जमिनीवरील पडताळणीसह कठोर प्रक्रियेचा समावेश होता.",
+    "points": [
+     "लक्षद्वीपने सर्वोत्तम राज्य - जल जीवन मिशन श्रेणीत दुसरे पारितोषिक पटकावले.",
+     "तमिळनाडूने प्रथम पारितोषिक जिंकले आणि हरियाणाने तिसरे पारितोषिक जिंकले.",
+     "७ वे राष्ट्रीय जल पुरस्कार भारताच्या राष्ट्रपतींच्या हस्ते प्रदान करण्यात आले.",
+     "जल शक्ती मंत्रालयाद्वारे २०१८ मध्ये पुरस्कार सुरू करण्यात आले."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "७ व्या राष्ट्रीय जल पुरस्कारामध्ये 'सर्वोत्तम राज्य - जल जीवन मिशन' श्रेणीत कोणत्या राज्य/केंद्रशासित प्रदेशाने प्रथम पारितोषिक पटकावले?",
+      "options": [
+       "लक्षद्वीप",
+       "हरियाणा",
+       "तमिळनाडू",
+       "केरळ"
+      ],
+      "explanation": "तमिळनाडूला 'सर्वोत्तम राज्य - जल जीवन मिशन' श्रेणीत प्रथम पारितोषिक देण्यात आले."
+     },
+     {
+      "question": "जल शक्ती मंत्रालयाद्वारे राष्ट्रीय जल पुरस्कार कोणत्या वर्षी सुरू करण्यात आले?",
+      "options": [
+       "२०१५",
+       "२०१८",
+       "२०२०",
+       "२०२५"
+      ],
+      "explanation": "राष्ट्रीय जल पुरस्कार जल शक्ती मंत्रालयाद्वारे २०१८ मध्ये सुरू करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Lakshadweep",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Jal Shakti",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Capital of Lakshadweep: Kavaratti",
+    "bn": "লাক্ষাদ্বীপ-এর রাজধানী: কাবারাত্তি",
+    "hi": "लक्षद्वीप की राजधानी: कवरत्ती",
+    "mr": "लक्षद्वीप ची राजधानी: कवरत्ती"
+   }
+  ]
+ },
+ {
+  "id": "ca59bfa5c477",
+  "date": "2026-12-29",
+  "time": "2026-12-29T18:53+05:30",
+  "region": "uttar_pradesh",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356434",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "TDB-DST Supports Noida Firm for Indigenous Megasonic Washer",
+    "one_liner": "TDB and DST have extended financial support to Noida-based Incredible Devices Pvt. Ltd. to commercialize its indigenous Megasonic Washer.",
+    "summary": "The Technology Development Board (TDB), Department of Science & Technology (DST), has provided financial backing to M/s Incredible Devices Private Limited in Noida. The project focuses on commercializing an indigenously developed Megasonic Washer for cleaning complex medical and surgical instruments. The washer uses tri-frequency megasonic technology at 40 kHz, 80 kHz, and 120 kHz, alongside AI-enabled anti-pitting features, to enhance hospital infection control and reduce reliance on imported technologies.",
+    "points": [
+     "Financial support extended by TDB, DST to M/s Incredible Devices Private Limited, Noida.",
+     "The project commercializes an indigenously developed Megasonic Washer for cleaning reusable medical instruments.",
+     "The washer operates on tri-frequency megasonic technology at 40 kHz, 80 kHz, and 120 kHz.",
+     "The company previously received support for its Catheter Balloon Reprocessing System."
+    ],
+    "static_gk": "The Technology Development Board (TDB) is a statutory body under the Ministry of Science and Technology, Government of India.",
+    "mcqs": [
+     {
+      "question": "Which company received financial support from TDB for the commercialisation of the Megasonic Washer?",
+      "options": [
+       "Incredible Devices Private Limited",
+       "Allianz Europe B.V.",
+       "ACC Energy Storage Pvt. Ltd.",
+       "Ola Cell Technologies Pvt. Ltd."
+      ],
+      "explanation": "TDB extended financial support to M/s Incredible Devices Private Limited, Noida for the Megasonic Washer."
+     },
+     {
+      "question": "What frequencies are incorporated in the tri-frequency megasonic technology of the washer?",
+      "options": [
+       "10 kHz, 20 kHz and 30 kHz",
+       "40 kHz, 80 kHz and 120 kHz",
+       "50 kHz, 100 kHz and 150 kHz",
+       "20 kHz, 40 kHz and 60 kHz"
+      ],
+      "explanation": "The Megasonic Washer incorporates tri-frequency megasonic technology operating at 40 kHz, 80 kHz and 120 kHz."
+     }
+    ]
+   },
+   "bn": {
+    "title": "টিডিবি-ডিএসটি (TDB-DST) দেশীয় মেগাসনিক ওয়াশারের জন্য নোইডা সংস্থাকে সহায়তা প্রদান করেছে",
+    "one_liner": "টিডিবি (TDB) এবং ডিএসটি (DST) তাদের দেশীয় মেগাসনিক ওয়াশার বাণিজ্যিকীকরণের জন্য নোইডা ভিত্তিক ইনক্রেডিবল ডিভাইসেস প্রাইভেট লিমিটেডকে আর্থিক সহায়তা প্রদান করেছে।",
+    "summary": "টেকনোলজি ডেভেলপমেন্ট বোর্ড (TDB) এবং ডিপার্টমেন্ট অব সায়েন্স অ্যান্ড টেকনোলজি (DST), নোইডার এম/এস ইনক্রেডিবল ডিভাইসেস প্রাইভেট লিমিটেডকে আর্থিক সহায়তা প্রদান করেছে। এই প্রকল্পের লক্ষ্য জটিল চিকিৎসা ও অস্ত্রোপচারের যন্ত্রপাতি পরিষ্কার করার জন্য একটি দেশীয়ভাবে বিকশিত মেগাসনিক ওয়াশার বাণিজ্যিকীকরণ করা। ওয়াশারটি হাসপাতাল সংক্রমণ নিয়ন্ত্রণ উন্নত করতে এবং আমদানিকৃত প্রযুক্তির উপর নির্ভরতা কমাতে ৪০ কিলোহার্জ, ৮০ কিলোহার্জ এবং ১২০ কিলোহার্জ-এ ট্রাই-ফ্রিকোয়েন্সি মেগাসনিক প্রযুক্তি ব্যবহার করে, যার সাথে এআই-সক্ষম (AI-enabled) অ্যান্টি-পিটিং বৈশিষ্ট্য রয়েছে।",
+    "points": [
+     "এম/এস ইনক্রেডিবল ডিভাইসেস প্রাইভেট লিমিটেড, নোইডা-কে টিডিবি (TDB) এবং ডিএসটি (DST) দ্বারা আর্থিক সহায়তা প্রদান করা হয়েছে।",
+     "প্রকল্পটি পুনঃব্যবহারযোগ্য চিকিৎসা সরঞ্জাম পরিষ্কার করার জন্য দেশীয়ভাবে বিকশিত মেগাসনিক ওয়াশার বাণিজ্যিকীকরণ করে।",
+     "ওয়াশারটি ৪০ কিলোহার্জ, ৮০ কিলোহার্জ এবং ১২০ কিলোহার্জ-এ ট্রাই-ফ্রিকোয়েন্সি মেগাসনিক প্রযুক্তিতে কাজ করে।",
+     "কোম্পানিটি পূর্বে এর ক্যাথেটার বেলুন রিপ্রসেসিং সিস্টেমের জন্য সহায়তা পেয়েছিল।"
+    ],
+    "static_gk": "টেকনোলজি ডেভেলপমেন্ট বোর্ড (TDB) হল ভারত সরকারের বিজ্ঞান ও প্রযুক্তি মন্ত্রকের অধীনস্থ একটি আইনগত সংস্থা।",
+    "mcqs": [
+     {
+      "question": "মেগাসনিক ওয়াশারের বাণিজ্যিকীকরণের জন্য কোন কোম্পানি টিডিবি (TDB) থেকে আর্থিক সহায়তা পেয়েছে?",
+      "options": [
+       "ইনক্রেডিবল ডিভাইসেস প্রাইভেট লিমিটেড",
+       "অ্যালিয়াঞ্জ ইউরোপ বি.ভি.",
+       "এসিসি এনার্জি স্টোরেজ প্রাইভেট লিমিটেড",
+       "ওলা সেল টেকনোলজিস প্রাইভেট লিমিটেড"
+      ],
+      "explanation": "টিডিবি (TDB) মেগাসনিক ওয়াশারের জন্য নোইডার এম/এস ইনক্রেডিবল ডিভাইসেস প্রাইভেট লিমিটেডকে আর্থিক সহায়তা প্রদান করেছে।"
+     },
+     {
+      "question": "ওয়াশারের ট্রাই-ফ্রিকোয়েন্সি মেগাসনিক প্রযুক্তিতে কোন ফ্রিকোয়েন্সিগুলি অন্তর্ভুক্ত রয়েছে?",
+      "options": [
+       "১০ কিলোহার্জ, ২০ কিলোহার্জ এবং ৩০ কিলোহার্জ",
+       "৪০ কিলোহার্জ, ৮০ কিলোহার্জ এবং ১২০ কিলোহার্জ",
+       "৫০ কিলোহার্জ, ১০০ কিলোহার্জ এবং ১৫০ কিলোহার্জ",
+       "২০ কিলোহার্জ, ৪০ কিলোহার্জ এবং ৬০ কিলোহার্জ"
+      ],
+      "explanation": "মেগাসনিক ওয়াশারে ৪০ কিলোহার্জ, ৮০ কিলোহার্জ এবং ১২০ কিলোহার্জ-এ কাজ করা ট্রাই-ফ্রিকোয়েন্সি মেগাসনিক প্রযুক্তি অন্তর্ভুক্ত রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "TDB-DST ने स्वदेशी मेगासोनिक वॉशर के लिए नोएडा की फर्म को समर्थन दिया",
+    "one_liner": "TDB और DST ने अपने स्वदेशी मेगासोनिक वॉशर का व्यावसायीकरण करने के लिए नोएडा स्थित इनक्रेडिबल डिवाइसेस प्राइवेट लिमिटेड (Incredible Devices Pvt. Ltd.) को वित्तीय सहायता प्रदान की है।",
+    "summary": "प्रौद्योगिकी विकास बोर्ड (Technology Development Board - TDB), विज्ञान और प्रौद्योगिकी विभाग (Department of Science & Technology - DST) ने नोएडा में मैसर्स इनक्रेडिबल डिवाइसेस प्राइवेट लिमिटेड (M/s Incredible Devices Private Limited) को वित्तीय सहायता प्रदान की है। यह परियोजना जटिल चिकित्सा और सर्जिकल उपकरणों की सफाई के लिए स्वदेशी रूप से विकसित मेगासोनिक वॉशर के व्यावसायीकरण पर केंद्रित है। यह वॉशर अस्पताल में संक्रमण नियंत्रण को बेहतर बनाने और आयातित तकनीकों पर निर्भरता को कम करने के लिए 40 kHz, 80 kHz और 120 kHz पर एआई-सक्षम एंटी-पिटिंग सुविधाओं के साथ त्रि-आवृत्ति (tri-frequency) मेगासोनिक तकनीक का उपयोग करता है।",
+    "points": [
+     "TDB, DST द्वारा मैसर्स इनक्रेडिबल डिवाइसेस प्राइवेट लिमिटेड, नोएडा को वित्तीय सहायता प्रदान की गई।",
+     "यह परियोजना पुनर्चक्रण योग्य चिकित्सा उपकरणों की सफाई के लिए स्वदेशी रूप से विकसित मेगासोनिक वॉशर का व्यावсаयीकरण करती है।",
+     "यह वॉशर 40 kHz, 80 kHz और 120 kHz पर त्रि-आवृत्ति मेगासोनिक तकनीक पर काम करता है।",
+     "कंपनी को पहले अपने कैथेटर बैलून रीप्रोसेसिंग सिस्टम के लिए सहायता प्राप्त हुई थी।"
+    ],
+    "static_gk": "प्रौद्योगिकी विकास बोर्ड (TDB) भारत सरकार के विज्ञान और प्रौद्योगिकी मंत्रालय के अधीन एक सांविधिक निकाय है।",
+    "mcqs": [
+     {
+      "question": "मेगासोनिक वॉशर के व्यावसायीकरण के लिए किस कंपनी को TDB से वित्तीय सहायता प्राप्त हुई?",
+      "options": [
+       "इनक्रेडिबल डिवाइसेस प्राइवेट लिमिटेड",
+       "एलियांज यूरोप बी.वी.",
+       "एसीसी एनर्जी स्टोरेज प्राइवेट लिमिटेड",
+       "ओला सेल टेक्नोलॉजीज प्राइवेट लिमिटेड"
+      ],
+      "explanation": "TDB ने मेगासोनिक वॉशर के लिए मैसर्स इनक्रेडिबल डिवाइसेस प्राइवेट लिमिटेड, नोएडा को वित्तीय सहायता प्रदान की।"
+     },
+     {
+      "question": "वॉशर की त्रि-आवृत्ति मेगासोनिक तकनीक में कौन सी आवृत्तियाँ शामिल हैं?",
+      "options": [
+       "10 kHz, 20 kHz और 30 kHz",
+       "40 kHz, 80 kHz और 120 kHz",
+       "50 kHz, 100 kHz और 150 kHz",
+       "20 kHz, 40 kHz और 60 kHz"
+      ],
+      "explanation": "मेगासोनिक वॉशर में 40 kHz, 80 kHz और 120 kHz पर काम करने वाली त्रि-आवृत्ति मेगासोनिक तकनीक शामिल है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "TDB-DST कडून स्वदेशी मेगासॉनिक वॉशरसाठी नॉयडातील कंपनीला पाठबळ",
+    "one_liner": "TDB आणि DST ने नॉयडा येथील इनक्रेडेबल डिव्हाइसेस प्रायव्हेट लिमिटेडला त्यांच्या स्वदेशी मेगासॉनिक वॉशरच्या व्यापारीकरणासाठी आर्थिक सहाय्य दिले आहे.",
+    "summary": "विज्ञान आणि तंत्रज्ञान विभागाच्या (DST) अंतर्गत येणाऱ्या तंत्रज्ञान विकास मंडळाने (TDB - Technology Development Board) नॉयडा येथील मेसर्स इनक्रेडेबल डिव्हाइसेस प्रायव्हेट लिमिटेडला आर्थिक सहाय्य दिले आहे. हा प्रकल्प गुंतागुंतीच्या वैद्यकीय आणि शस्त्रक्रियेच्या उपकरणांची स्वच्छता करण्यासाठी स्वदेशी विकसित मेगासॉनिक वॉशरच्या व्यापारीकरणावर लक्ष केंद्रित करतो. हा वॉशर 40 kHz, 80 kHz आणि 120 kHz अशा त्रि-वारंवारता (tri-frequency) मेगासॉनिक तंत्रज्ञानाचा वापर करतो, तसेच रुग्णालयातील संसर्ग नियंत्रणात सुधारणा करण्यासाठी आणि आयात तंत्रज्ञानावरील अवलंबित्व कमी करण्यासाठी यामध्ये AI-सक्षम अँटी-पिटिंग वैशिष्ट्ये आहेत.",
+    "points": [
+     "TDB, DST द्वारे मेसर्स इनक्रेडेबल डिव्हाइसेस प्रायव्हेट लिमिटेड, नॉयडा यांना आर्थिक सहाय्य दिले गेले.",
+     "हा प्रकल्प पुन्हा वापरता येण्याजोग्या वैद्यकीय उपकरणांच्या स्वच्छतेसाठी स्वदेशी विकसित मेगासॉनिक वॉशरचे व्यापारीकरण करतो.",
+     "हा वॉशर 40 kHz, 80 kHz आणि 120 kHz वरील त्रि-वारंवारता मेगासॉनिक तंत्रज्ञानावर कार्य करतो.",
+     "या कंपनीला यापूर्वी तिच्या कॅथेटर बलून रीप्रोसेसिंग सिस्टीमसाठी सहाय्य मिळाले होते."
+    ],
+    "static_gk": "तंत्रज्ञान विकास मंडळ (TDB - Technology Development Board) ही भारत सरकारच्या विज्ञान आणि तंत्रज्ञान मंत्रालयाअंतर्गत एक वैधानिक संस्था आहे.",
+    "mcqs": [
+     {
+      "question": "मेगासॉनिक वॉशरच्या व्यापारीकरणासाठी TDB कडून कोणत्या कंपनीला आर्थिक सहाय्य मिळाले आहे?",
+      "options": [
+       "इनक्रेडेबल डिव्हाइसेस प्रायव्हेट लिमिटेड",
+       "अलियान्झ युरोप बी.व्ही.",
+       "एसीसी एनर्जी स्टोरेज प्रायव्हेट लिमिटेड",
+       "ओला सेल टेक्नॉलॉजीज प्रायव्हेट लिमिटेड"
+      ],
+      "explanation": "TDB ने मेगासॉनिक वॉशरसाठी नॉयडा येथील मेसर्स इनक्रेडेबल डिव्हाइसेस प्रायव्हेट लिमिटेडला आर्थिक सहाय्य दिले आहे."
+     },
+     {
+      "question": "वॉशरच्या त्रि-वारंवारता मेगासॉनिक तंत्रज्ञानामध्ये कोणत्या फ्रिक्वेन्सींचा (वारंवारता) समावेश आहे?",
+      "options": [
+       "10 kHz, 20 kHz आणि 30 kHz",
+       "40 kHz, 80 kHz आणि 120 kHz",
+       "50 kHz, 100 kHz आणि 150 kHz",
+       "20 kHz, 40 kHz आणि 60 kHz"
+      ],
+      "explanation": "मेगासॉनिक वॉशरमध्ये 40 kHz, 80 kHz आणि 120 kHz वर कार्य करणाऱ्या त्रि-वारंवारता मेगासॉनिक तंत्रज्ञानाचा समावेश आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Technology Development Board",
+    "short": "TDB",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Department of Science and Technology",
+    "short": "DST",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Incredible Devices Private Limited",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Travancore Devaswom Board: Thiruvananthapuram",
+    "hi": "ट्रावणकोर देवस्वोम बोर्ड का मुख्यालय: तिरुवनन्तपुरम"
+   }
+  ]
+ },
+ {
+  "id": "c853b026eb97",
+  "date": "2026-12-29",
+  "time": "2026-12-29T18:53+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Bank",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356570",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "PLI ACC Scheme Awards 40 GWh Capacity to Four Beneficiaries",
+    "one_liner": "Under the PLI ACC Scheme, 40 GWh out of the 50 GWh targeted capacity has been awarded to four beneficiary firms.",
+    "summary": "The Ministry of Heavy Industries reported that under the Production Linked Incentive Scheme for Advanced Chemistry Cell Battery Storage (PLI ACC), 40 GWh out of the targeted 50 GWh capacity has been awarded to four beneficiary firms. Among them, Ola Cell Technologies Pvt. Ltd. in Krishnagiri, Tamil Nadu, has commissioned 1.4 GWh of capacity. The other beneficiaries are ACC Energy Storage Pvt. Ltd. (Karnataka) and Reliance New Energy companies (Gujarat).",
+    "points": [
+     "Out of 50 GWh targeted capacity, 40 GWh has been awarded to four beneficiary firms under PLI ACC.",
+     "Ola Cell Technologies Pvt. Ltd. in Krishnagiri, Tamil Nadu, commissioned 1.4 GWh capacity.",
+     "Other beneficiaries include ACC Energy Storage Pvt. Ltd. (Dharwad, Karnataka) and Reliance New Energy units (Jamnagar, Gujarat).",
+     "India's annual battery demand in 2027 is projected at approximately 92 GWh."
+    ],
+    "static_gk": "The Ministry of Heavy Industries administers the Production Linked Incentive (PLI) scheme for Advanced Chemistry Cell (ACC) Battery Storage.",
+    "mcqs": [
+     {
+      "question": "What is the total capacity awarded to beneficiary firms under the PLI ACC scheme out of the 50 GWh target?",
+      "options": [
+       "20 GWh",
+       "30 GWh",
+       "40 GWh",
+       "50 GWh"
+      ],
+      "explanation": "Out of the targeted capacity of 50 GWh, 40 GWh has been awarded to four beneficiary firms."
+     },
+     {
+      "question": "Which beneficiary firm has commissioned 1.4 GWh of ACC manufacturing capacity in Krishnagiri, Tamil Nadu?",
+      "options": [
+       "ACC Energy Storage Pvt. Ltd.",
+       "Ola Cell Technologies Pvt. Ltd.",
+       "Reliance New Energy Battery Storage Ltd.",
+       "Reliance New Energy Battery Ltd."
+      ],
+      "explanation": "Ola Cell Technologies Pvt. Ltd. located in Krishnagiri, Tamil Nadu has commissioned 1.4 GWh of ACC capacity."
+     }
+    ]
+   },
+   "bn": {
+    "title": "পিএলআই এসিসি (PLI ACC) স্কিম চার সুবিধাভোগীকে ৪০ গিগাওয়াট ঘন্টা ক্ষমতা প্রদান করেছে",
+    "one_liner": "পিএলআই এসিসি (PLI ACC) স্কিমের অধীনে ৫০ গিগাওয়াট ঘন্টার লক্ষ্যমাত্রা ক্ষমতার মধ্যে ৪০ গিগাওয়াট ঘন্টা চারটি সুবিধাভোগী সংস্থাকে প্রদান করা হয়েছে।",
+    "summary": "ভারী শিল্প মন্ত্রক জানিয়েছে যে অ্যাডভান্সড কেমিস্ট্রি সেল ব্যাটারি স্টোরেজের জন্য প্রোডাকশন লিংকড ইনসেন্টিভ স্কিমের (PLI ACC) অধীনে, নির্ধারিত ৫০ গিগাওয়াট ঘন্টা ক্ষমতার মধ্যে ৪০ গিগাওয়াট ঘন্টা চারটি সুবিধাভোগী সংস্থাকে প্রদান করা হয়েছে। এর মধ্যে তামিলনাড়ুর কৃষ্ণগিরিতে ওলা সেল টেকনোলজিস প্রাইভেট লিমিটেড ১.৪ গিগাওয়াট ঘন্টা ক্ষমতা চালু করেছে। অন্যান্য সুবিধাভোগীরা হল এসিসি এনার্জি স্টোরেজ প্রাইভেট লিমিটেড (কর্ণাটক) এবং রিলায়েন্স নিউ এনার্জি কোম্পানিগুলি (গুজরাট)।",
+    "points": [
+     "৫০ গিগাওয়াট ঘন্টা লক্ষ্যমাত্রা ক্ষমতার মধ্যে, পিএলআই এসিসি (PLI ACC)-র অধীনে ৪০ গিগাওয়াট ঘন্টা চারটি সুবিধাভোগী সংস্থাকে প্রদান করা হয়েছে।",
+     "তামিলনাড়ুর কৃষ্ণগিরিতে অবস্থিত ওলা সেল টেকনোলজিস প্রাইভেট লিমিটেড ১.৪ গিগাওয়াট ঘন্টা ক্ষমতা চালু করেছে।",
+     "অন্যান্য সুবিধাভোগীদের মধ্যে রয়েছে এসিসি এনার্জি স্টোরেজ প্রাইভেট লিমিটেড (ধারওয়াড়, কর্ণাটক) এবং রিলায়েন্স নিউ এনার্জি ইউনিটগুলি (জামনগর, গুজরাট)।",
+     "২০২৭ সালে ভারতের বার্ষিক ব্যাটারির চাহিদা প্রায় ৯২ গিগাওয়াট ঘন্টা অনুমান করা হয়েছে।"
+    ],
+    "static_gk": "ভারী শিল্প মন্ত্রক অ্যাডভান্সড কেমিস্ট্রি সেল (ACC) ব্যাটারি স্টোরেজের জন্য প্রোডাকশন লিংকড ইনসেন্টিভ (PLI) স্কিম পরিচালনা করে।",
+    "mcqs": [
+     {
+      "question": "৫০ গিগাওয়াট ঘন্টা লক্ষ্যের মধ্যে পিএলআই এসিসি (PLI ACC) স্কিমের অধীনে সুবিধাভোগী সংস্থাগুলিকে মোট কত ক্ষমতা প্রদান করা হয়েছে?",
+      "options": [
+       "২০ গিগাওয়াট ঘন্টা",
+       "৩০ গিগাওয়াট ঘন্টা",
+       "৪০ গিগাওয়াট ঘন্টা",
+       "৫০ গিগাওয়াট ঘন্টা"
+      ],
+      "explanation": "৫০ গিগাওয়াট ঘন্টা লক্ষ্যমাত্রা ক্ষমতার মধ্যে, ৪০ গিগাওয়াট ঘন্টা চারটি সুবিধাভোগী সংস্থাকে প্রদান করা হয়েছে।"
+     },
+     {
+      "question": "তামিলনাড়ুর কৃষ্ণগিরিতে কোন সুবিধাভোগী সংস্থা ১.৪ গিগাওয়াট ঘন্টা এসিসি (ACC) উৎপাদন ক্ষমতা চালু করেছে?",
+      "options": [
+       "এসিসি এনার্জি স্টোরেজ প্রাইভেট লিমিটেড",
+       "ওলা সেল টেকনোলজিস প্রাইভেট লিমিটেড",
+       "রিলায়েন্স নিউ এনার্জি ব্যাটারি স্টোরেজ লিমিটেড",
+       "রিলায়েন্স নিউ এনার্জি ব্যাটারি লিমিটেড"
+      ],
+      "explanation": "তামিলনাড়ুর কৃষ্ণগিরিতে অবস্থিত ওলা সেল টেকনোলজিস প্রাইভেট লিমিটেড ১.৪ গিগাওয়াট ঘন্টা এসিসি (ACC) ক্ষমতা চালু করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "PLI ACC योजना के तहत चार लाभार्थियों को 40 GWh क्षमता आवंटित",
+    "one_liner": "PLI ACC योजना के तहत 50 GWh की लक्षित क्षमता में से 40 GWh चार लाभार्थी फर्मों को आवंटित की गई है।",
+    "summary": "भारी उद्योग मंत्रालय ने बताया कि एडवांस्ड केमिस्ट्री सेल बैटरी स्टोरेज के लिए प्रोडक्शन लिंक्ड इंसेंटिव योजना (PLI ACC) के तहत 50 GWh की लक्षित क्षमता में से 40 GWh चार लाभार्थी फर्मों को आवंटित की गई है। इनमें से, तमिलनाडु के कृष्णगिरि में ओला सेल टेक्नोलॉजीज प्राइवेट लिमिटेड (Ola Cell Technologies Pvt. Ltd.) ने 1.4 GWh क्षमता शुरू की है। अन्य लाभार्थी एसीसी एनर्जी स्टोरेज प्राइवेट लिमिटेड (ACC Energy Storage Pvt. Ltd.) (कर्नाटक) और रिलायंस न्यू एनर्जी कंपनियां (गुजरात) हैं।",
+    "points": [
+     "50 GWh लक्षित क्षमता में से, PLI ACC के तहत चार लाभार्थी फर्मों को 40 GWh आवंटित किया गया है।",
+     "तमिलनाडु के कृष्णगिरि में ओला सेल टेक्नोलॉजीज प्राइवेट लिमिटेड ने 1.4 GWh क्षमता शुरू की।",
+     "अन्य लाभार्थियों में एसीसी एनर्जी स्टोरेज प्राइवेट लिमिटेड (धारवाड़, कर्नाटक) और रिलायंस न्यू एनर्जी यूनिट्स (जामनगर, गुजरात) शामिल हैं।",
+     "वर्ष 2027 में भारत की वार्षिक बैटरी मांग लगभग 92 GWh होने का अनुमान है।"
+    ],
+    "static_gk": "भारी उद्योग मंत्रालय एडवांस्ड केमिस्ट्री सेल (ACC) बैटरी स्टोरेज के लिए प्रोडक्शन लिंक्ड इंसेंटिव (PLI) योजना का प्रशासन करता है।",
+    "mcqs": [
+     {
+      "question": "50 GWh के लक्ष्य में से PLI ACC योजना के तहत लाभार्थी फर्मों को कुल कितनी क्षमता आवंटित की गई है?",
+      "options": [
+       "20 GWh",
+       "30 GWh",
+       "40 GWh",
+       "50 GWh"
+      ],
+      "explanation": "50 GWh की लक्षित क्षमता में से, 40 GWh चार लाभार्थी फर्मों को आवंटित की गई है।"
+     },
+     {
+      "question": "किस लाभार्थी फर्म ने कृष्णगिरि, तमिलनाडु में 1.4 GWh ACC विनिर्माण क्षमता शुरू की है?",
+      "options": [
+       "एसीसी एनर्जी स्टोरेज प्राइवेट लिमिटेड",
+       "ओला सेल टेक्नोलॉजीज प्राइवेट लिमिटेड",
+       "रिलायंस न्यू एनर्जी बैटरी स्टोरेज लिमिटेड",
+       "रिलायंस न्यू एनर्जी बैटरी लिमिटेड"
+      ],
+      "explanation": "कृष्णगिरि, तमिलनाडु में स्थित ओला सेल टेक्नोलॉजीज प्राइवेट लिमिटेड ने 1.4 GWh ACC क्षमता शुरू की है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "PLI ACC योजनेअंतर्गत चार लाभार्थी कंपन्यांना 40 GWh क्षमता मंजूर",
+    "one_liner": "PLI ACC योजनेअंतर्गत 50 GWh च्या लक्ष्यित क्षमतेपैकी 40 GWh क्षमता चार लाभार्थी कंपन्यांना मंजूर करण्यात आली आहे.",
+    "summary": "अवजड उद्योग मंत्रालयाने माहिती दिली की प्रगत रसायनशास्त्र सेल बॅटरी साठवणुकीसाठीच्या उत्पादन संलग्न प्रोत्साहन योजनेअंतर्गत (PLI ACC - Production Linked Incentive Scheme for Advanced Chemistry Cell Battery Storage) 50 GWh च्या लक्ष्यित क्षमतेपैकी 40 GWh क्षमता चार लाभार्थी कंपन्यांना मंजूर करण्यात आली आहे. त्यापैकी तामिळनाडूतील कृष्णागिरी येथील ओला सेल टेक्नॉलॉजीज प्रायव्हेट लिमिटेडने 1.4 GWh क्षमतेचे युनिट सुरू केले आहे. इतर लाभार्थ्यांमध्ये एसीसी एनर्जी स्टोरेज प्रायव्हेट लिमिटेड (कर्नाटक) आणि रिलायन्स न्यू एनर्जी कंपन्या (गुजरात) यांचा समावेश आहे.",
+    "points": [
+     "PLI ACC अंतर्गत 50 GWh च्या लक्ष्यित क्षमतेपैकी 40 GWh क्षमता चार लाभार्थी कंपन्यांना मंजूर करण्यात आली आहे.",
+     "कृष्णागिरी, तामिळनाडू येथील ओला सेल टेक्नॉलॉजीज प्रायव्हेट लिमिटेडने 1.4 GWh क्षमता कार्यान्वित केली.",
+     "इतर लाभार्थ्यांमध्ये एसीसी एनर्जी स्टोरेज प्रायव्हेट लिमिटेड (धारवाड, कर्नाटक) आणि रिलायन्स न्यू एनर्जी युनिट्स (जामनगर, गुजरात) यांचा समावेश आहे.",
+     "2027 मध्ये भारताची वार्षिक बॅटरी मागणी अंदाजे 92 GWh असण्याचा अंदाज आहे."
+    ],
+    "static_gk": "अवजड उद्योग मंत्रालय ॲडव्हान्स्ड केमिस्ट्री सेल (ACC) बॅटरी स्टोरेजसाठी उत्पादन संलग्न प्रोत्साहन (PLI) योजना प्रशासित करते.",
+    "mcqs": [
+     {
+      "question": "PLI ACC योजनेअंतर्गत 50 GWh लक्ष्यापैकी लाभार्थी कंपन्यांना एकूण किती क्षमता मंजूर करण्यात आली आहे?",
+      "options": [
+       "20 GWh",
+       "30 GWh",
+       "40 GWh",
+       "50 GWh"
+      ],
+      "explanation": "50 GWh च्या लक्ष्यित क्षमतेपैकी 40 GWh क्षमता चार लाभार्थी कंपन्यांना मंजूर करण्यात आली आहे."
+     },
+     {
+      "question": "तामिळनाडूतील कृष्णागिरी येथे कोणत्या लाभार्थी कंपनीने 1.4 GWh ची ACC निर्मिती क्षमता कार्यान्वित केली आहे?",
+      "options": [
+       "एसीसी एनर्जी स्टोरेज प्रायव्हेट लिमिटेड",
+       "ओला सेल टेक्नॉलॉजीज प्रायव्हेट लिमिटेड",
+       "रिलायन्स न्यू एनर्जी बॅटरी स्टोरेज लिमिटेड",
+       "रिलायन्स न्यू एनर्जी बॅटरी लिमिटेड"
+      ],
+      "explanation": "कृष्णागिरी, तामिळनाडू येथे स्थित ओला सेल टेक्नॉलॉजीज प्रायव्हेट लिमिटेडने 1.4 GWh ची ACC क्षमता कार्यान्वित केली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Heavy Industries",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "ACC Energy Storage Pvt. Ltd.",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ola Cell Technologies Pvt. Ltd.",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Institute of Technology Madras",
+    "short": "IIT Madras",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Heavy Industries: New Delhi",
+    "hi": "भारी उद्योग एवं सार्वजनिक उद्यम मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली"
+   }
+  ]
+ },
+ {
+  "id": "8a1dd8337986",
+  "date": "2026-12-29",
+  "time": "2026-12-29T18:53+05:30",
+  "region": "uttarakhand",
+  "category": "culture",
+  "tags": [
+   "State PSC",
+   "SSC",
+   "Railways",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356595",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "President of India Inaugurates Rashtrapati Udyan at Dehradun",
+    "one_liner": "President Droupadi Murmu inaugurated the Rashtrapati Udyan at Dehradun, which will open to the public from January 1, 2027.",
+    "summary": "President Droupadi Murmu inaugurated the Rashtrapati Udyan in Dehradun, Uttarakhand, on December 29, 2026. Spanning approximately 132 acres, the Udyan will open to the public from January 1, 2027, with an entry fee of Rs 20 per person. The space features theme gardens, water bodies, a Miyawaki forest, fitness and yoga areas, a sports zone, and a butterfly park, designed to promote ecological conservation and community recreation.",
+    "points": [
+     "Inaugurated by President Droupadi Murmu on December 29, 2026, in Dehradun, Uttarakhand.",
+     "Opens to the public from January 1, 2027, with an entry ticket price of Rs 20 per person.",
+     "Spread over an area of about 132 acres.",
+     "Features include nine theme gardens, a Miyawaki forest, water bodies, sports zone, and fitness areas."
+    ],
+    "static_gk": "Dehradun is the winter capital of the Indian state of Uttarakhand.",
+    "mcqs": [
+     {
+      "question": "Where is the newly inaugurated Rashtrapati Udyan located?",
+      "options": [
+       "New Delhi",
+       "Dehradun, Uttarakhand",
+       "Shimla, Himachal Pradesh",
+       "Jaipur, Rajasthan"
+      ],
+      "explanation": "The President of India inaugurated the Rashtrapati Udyan at Dehradun, Uttarakhand on December 29, 2026."
+     },
+     {
+      "question": "What is the area covered by the Rashtrapati Udyan in Dehradun?",
+      "options": [
+       "About 50 acres",
+       "About 100 acres",
+       "About 132 acres",
+       "About 200 acres"
+      ],
+      "explanation": "The Rashtrapati Udyan is spread over an area of about 132 acres."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারতের রাষ্ট্রপতি দেরাদুনে রাষ্ট্রীয় উদ্যান উদ্বোধন করেছেন",
+    "one_liner": "রাষ্ট্রপতি দ্রৌপদী মুর্মু দেরাদুনে রাষ্ট্রীয় উদ্যান উদ্বোধন করেছেন, যা ১ জানুয়ারি, ২০২৭ থেকে জনগণের জন্য উন্মুক্ত হবে।",
+    "summary": "রাষ্ট্রপতি দ্রৌপদী মুর্মু ২৯ ডিসেম্বর, ২০২৬ তারিখে উত্তরাখণ্ডের দেরাদুনে রাষ্ট্রীয় উদ্যান উদ্বোধন করেন। প্রায় ১৩২ একর জুড়ে বিস্তৃত এই উদ্যানটি প্রতি ব্যক্তি ২০ টাকা প্রবেশমূল্যে ১ জানুয়ারি, ২০২৭ থেকে জনগণের জন্য উন্মুক্ত হবে। পরিবেশগত সংরক্ষণ এবং সম্প্রদায় বিনোদন প্রচারের জন্য নকশা করা এই স্থানটিতে থিম বাগান, জলাশয়, মিয়াওয়াকি বন, ফিটনেস ও যোগাসন এলাকা, ক্রীড়া জোন এবং একটি প্রজাপতি উদ্যান রয়েছে।",
+    "points": [
+     "২৯ ডিসেম্বর, ২০২৬ তারিখে উত্তরাখণ্ডের দেরাদুনে রাষ্ট্রপতি দ্রৌপদী মুর্মু এটি উদ্বোধন করেন।",
+     "প্রতি ব্যক্তি ২০ টাকা প্রবেশ টিকিট মূল্যে ১ জানুয়ারি, ২০২৭ থেকে জনগণের জন্য উন্মুক্ত হয়।",
+     "প্রায় ১৩২ একর এলাকা জুড়ে বিস্তৃত।",
+     "বৈশিষ্ট্যগুলির মধ্যে রয়েছে নয়টি থিম বাগান, একটি মিয়াওয়াকি বন, জলাশয়, ক্রীড়া জোন এবং ফিটনেস এলাকা।"
+    ],
+    "static_gk": "দেরাদুন হল ভারতীয় রাজ্য উত্তরাখণ্ডের শীতকালীন রাজধানী।",
+    "mcqs": [
+     {
+      "question": "নবউদ্বোধিত রাষ্ট্রীয় উদ্যানটি কোথায় অবস্থিত?",
+      "options": [
+       "নয়াদিল্লি",
+       "দেরাদুন, উত্তরাখণ্ড",
+       "শিমলা, হিমাচল প্রদেশ",
+       "জয়পুর, রাজস্থান"
+      ],
+      "explanation": "ভারতের রাষ্ট্রপতি ২৯ ডিসেম্বর, ২০২৬ তারিখে উত্তরাখণ্ডের দেরাদুনে রাষ্ট্রীয় উদ্যান উদ্বোধন করেন।"
+     },
+     {
+      "question": "দেরাদুনের রাষ্ট্রীয় উদ্যানটি কত এলাকা জুড়ে অবস্থিত?",
+      "options": [
+       "প্রায় ৫০ একর",
+       "প্রায় ১০০ একর",
+       "প্রায় ১৩২ একর",
+       "প্রায় ২০০ একর"
+      ],
+      "explanation": "রাষ্ট্রীয় উদ্যানটি প্রায় ১৩২ একর এলাকা জুড়ে বিস্তৃত।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत के राष्ट्रपति ने देहरादून में राष्ट्रपति उद्यान का उद्घाटन किया",
+    "one_liner": "राष्ट्रपति द्रौपदी मुर्मू ने देहरादून में राष्ट्रपति उद्यान का उद्घाटन किया, जो 1 जनवरी 2027 से जनता के लिए खुलेगा।",
+    "summary": "राष्ट्रपति द्रौपदी मुर्मू ने 29 दिसंबर 2026 को देहरादून, उत्तराखंड में राष्ट्रपति उद्यान का उद्घाटन किया। लगभग 132 एकड़ में फैला यह उद्यान 1 जनवरी 2027 से 20 रुपये प्रति व्यक्ति के प्रवेश शुल्क के साथ जनता के लिए खुलेगा। इस परिसर में पारिस्थितिक संरक्षण और सामुदायिक मनोरंजन को बढ़ावा देने के लिए डिज़ाइन किए गए थीम गार्डन, जल निकाय, मियावाकी वन (Miyawaki forest), फिटनेस और योग क्षेत्र, खेल क्षेत्र और एक तितली पार्क (butterfly park) शामिल हैं।",
+    "points": [
+     "राष्ट्रपति द्रौपदी मुर्मू द्वारा 29 दिसंबर 2026 को देहरादून, उत्तराखंड में उद्घाटन किया गया।",
+     "1 जनवरी 2027 से 20 रुपये प्रति व्यक्ति के प्रवेश टिकट मूल्य के साथ जनता के लिए खुलेगा।",
+     "लगभग 132 एकड़ क्षेत्र में फैला हुआ है।",
+     "विशेषताओं में नौ थीम गार्डन, मियावाकी वन, जल निकाय, खेल क्षेत्र और फिटनेस क्षेत्र शामिल हैं।"
+    ],
+    "static_gk": "देहरादून भारतीय राज्य उत्तराखंड की शीतकालीन राजधानी है।",
+    "mcqs": [
+     {
+      "question": "नवनिर्वाचित राष्ट्रपति उद्यान कहाँ स्थित है?",
+      "options": [
+       "नई दिल्ली",
+       "देहरादून, उत्तराखंड",
+       "शिमला, हिमाचल प्रदेश",
+       "जयपुर, राजस्थान"
+      ],
+      "explanation": "भारत के राष्ट्रपति ने 29 दिसंबर 2026 को देहरादून, उत्तराखंड में राष्ट्रपति उद्यान का उद्घाटन किया।"
+     },
+     {
+      "question": "देहरादून में राष्ट्रपति उद्यान द्वारा कवर किया गया क्षेत्रफल कितना है?",
+      "options": [
+       "लगभग 50 एकड़",
+       "लगभग 100 एकड़",
+       "लगभग 132 एकड़",
+       "लगभग 200 एकड़"
+      ],
+      "explanation": "राष्ट्रपति उद्यान लगभग 132 एकड़ क्षेत्र में फैला हुआ है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारताच्या राष्ट्रपतींच्या हस्ते डेहराडून येथे राष्ट्रपती उद्यानाचे उद्घाटन",
+    "one_liner": "राष्ट्रपती द्रौपदी मुर्मू यांनी डेहराडून येथे राष्ट्रपती उद्यानाचे उद्घाटन केले, जे 1 जानेवारी 2027 पासून लोकांसाठी खुले होईल.",
+    "summary": "राष्ट्रपती द्रौपदी मुर्मू यांनी 29 डिसेंबर 2026 रोजी उत्तराखंडमधील डेहराडून येथे राष्ट्रपती उद्यानाचे उद्घाटन केले. अंदाजे 132 एकर जागेवर पसरलेले हे उद्यान 1 जानेवारी 2027 पासून प्रति व्यक्ती 20 रुपये प्रवेश शुल्कासह लोकांसाठी खुले केले जाईल. या जागेमध्ये थीम गार्डन्स, जलस्रोत, मियावाकी जंगल, फिटनेस आणि योग क्षेत्रे, क्रीडा क्षेत्र आणि फुलपाखरू उद्यान यांचा समावेश आहे, ज्याची रचना पर्यावरणीय संवर्धन आणि सार्वजनिक मनोरंजनाला प्रोत्साहन देण्यासाठी करण्यात आली आहे.",
+    "points": [
+     "29 डिसेंबर 2026 रोजी डेहराडून, उत्तराखंड येथे राष्ट्रपती द्रौपदी मुर्मू यांच्या हस्ते उद्घाटन करण्यात आले.",
+     "1 जानेवारी 2027 पासून प्रति व्यक्ती 20 रुपये तिकीट दराने लोकांसाठी खुले होईल.",
+     "सुमारे 132 एकर क्षेत्रावर पसरलेले आहे.",
+     "यामध्ये नऊ थीम गार्डन्स, मियावाकी जंगल, जलस्रोत, क्रीडा क्षेत्र आणि फिटनेस क्षेत्रांचा समावेश आहे."
+    ],
+    "static_gk": "डेहराडून ही उत्तराखंड या भारतीय राज्याची हिवाळी राजधानी आहे.",
+    "mcqs": [
+     {
+      "question": "नुकतेच उद्घाटन झालेले राष्ट्रपती उद्यान कोठे आहे?",
+      "options": [
+       "नवी दिल्ली",
+       "डेहराडून, उत्तराखंड",
+       "शिमला, हिमाचल प्रदेश",
+       "जयपूर, राजस्थान"
+      ],
+      "explanation": "भारताच्या राष्ट्रपतींनी 29 डिसेंबर 2026 रोजी डेहराडून, उत्तराखंड येथे राष्ट्रपती उद्यानाचे उद्घाटन केले."
+     },
+     {
+      "question": "डेहराडूनमधील राष्ट्रपती उद्यानाने किती क्षेत्र व्यापले आहे?",
+      "options": [
+       "सुमारे 50 एकर",
+       "सुमारे 100 एकर",
+       "सुमारे 132 एकर",
+       "सुमारे 200 एकर"
+      ],
+      "explanation": "राष्ट्रपती उद्यान सुमारे 132 एकर क्षेत्रावर पसरलेले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "President's Secretariat",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Dehradun",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   },
+   {
+    "name": "Uttarakhand",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Uttarakhand: Dehradun",
+    "bn": "উত্তরাখণ্ড-এর রাজধানী: দেরাদুন",
+    "hi": "उत्तराखण्ड की राजधानी: देहरादून",
+    "mr": "उत्तराखंड ची राजधानी: देहरादून"
+   }
+  ]
+ },
+ {
+  "id": "9e4ea5391465",
+  "date": "2026-12-29",
+  "time": "2026-12-29T18:53+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356612",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "FTA Utilisation Manual Launched to Help Indian Businesses Leverage Market Access",
+    "one_liner": "The Confederation of Indian Industry launched the FTA Utilisation Manual to help Indian businesses and MSMEs leverage Free Trade Agreements.",
+    "summary": "The Confederation of Indian Industry, in collaboration with the Centre for Trade and Investment Law and the Centre for WTO Studies, launched the FTA Utilisation Manual for Indian Industry in New Delhi. Released by Additional Secretary Shri Nitin Kumar Yadav, the manual aims to assist MSMEs and emerging exporters in understanding tariff benefits, Rules of Origin, and leveraging India's expanding network of Free Trade Agreements.",
+    "points": [
+     "Launched by Shri Nitin Kumar Yadav, Additional Secretary, Department of Commerce in New Delhi.",
+     "Created by CII in collaboration with CTIL and CWS, IIFT.",
+     "Aims to help MSMEs, women entrepreneurs, artisans, and exporters utilise Free Trade Agreements.",
+     "Organised into four parts covering fundamentals, practical guidance, industry opportunities, and integration."
+    ],
+    "static_gk": "The Confederation of Indian Industry has its headquarters in New Delhi.",
+    "mcqs": [
+     {
+      "question": "Who launched the FTA Utilisation Manual for Indian Industry?",
+      "options": [
+       "Shri Nitin Kumar Yadav",
+       "Shri Sumanta Chaudhuri",
+       "Dr. Pritam Bannerjee",
+       "Mr. Chandrajit Banerjee"
+      ],
+      "explanation": "Shri Nitin Kumar Yadav, Additional Secretary, Department of Commerce, launched the FTA Utilisation Manual."
+     },
+     {
+      "question": "Which organization developed the FTA Utilisation Manual alongside CTIL and CWS?",
+      "options": [
+       "Federation of Indian Chambers of Commerce & Industry",
+       "Confederation of Indian Industry",
+       "Associated Chambers of Commerce and Industry of India",
+       "NITI Aayog"
+      ],
+      "explanation": "The manual was developed by CII's Trade Policy Team in collaboration with CTIL and CWS, IIFT."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারতীয় ব্যবসায়ীদের বাজার সুবিধা নিতে সাহায্য করার জন্য এফটিএ ইউটিলাইজেশন ম্যানুয়াল চালু",
+    "one_liner": "কনফেডারেশন অফ ইন্ডিয়ান ইন্ডাস্ট্রি (CII) ভারতীয় ব্যবসা এবং এমএসএমই-দের ফ্রি ট্রেড এগ্রিমেন্ট বা মুক্ত বাণিজ্য চুক্তির সুবিধা নিতে সাহায্য করার জন্য এফটিএ ইউটিলাইজেশন ম্যানুয়াল চালু করেছে।",
+    "summary": "কনফেডারেশন অফ ইন্ডিয়ান ইন্ডাস্ট্রি (CII), সেন্টার ফর ট্রেড অ্যান্ড ইনভেস্টমেন্ট ল (CTIL) এবং সেন্টার ফর ডব্লিউটিও স্টাডিজ (CWS)-এর সহযোগিতায় নতুন দিল্লিতে ভারতীয় শিল্পের জন্য এফটিএ ইউটিলাইজেশন ম্যানুয়াল চালু করেছে। অতিরিক্ত সচিব শ্রী নীতিন কুমার যাদব কর্তৃক প্রকাশিত এই ম্যানুয়ালের লক্ষ্য হলো এমএসএমই এবং উদীয়মান রপ্তানিকারকদের শুল্ক সুবিধা, রুলস অফ অরিজিন এবং ভারতের ক্রমবর্ধমান মুক্ত বাণিজ্য চুক্তির নেটওয়ার্কের সুবিধা বুঝতে সাহায্য করা।",
+    "points": [
+     "নতুন দিল্লিতে বাণিজ্য বিভাগের অতিরিক্ত সচিব শ্রী নীতিন কুমার যাদব এটি চালু করেছেন।",
+     "এটি CII, CTIL এবং IIFT-এর CWS-এর সহযোগিতায় তৈরি করা হয়েছে।",
+     "এর লক্ষ্য হলো এমএসএমই, নারী উদ্যোক্তা, কারিগর এবং রপ্তানিকারকদের মুক্ত বাণিজ্য চুক্তি ব্যবহারে সাহায্য করা।",
+     "এটি চারটি অংশে বিভক্ত, যার মধ্যে মৌলিক বিষয়, ব্যবহারিক নির্দেশিকা, শিল্পের সুযোগ এবং একীকরণ অন্তর্ভুক্ত রয়েছে।"
+    ],
+    "static_gk": "কনফেডারেশন অফ ইন্ডিয়ান ইন্ডাস্ট্রি (CII)-এর সদর দপ্তর নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "ভারতীয় শিল্পের জন্য এফটিএ ইউটিলাইজেশন ম্যানুয়াল কে চালু করেছেন?",
+      "options": [
+       "শ্রী নীতিন কুমার যাদব",
+       "শ্রী সুমন্ত চৌধুরী",
+       "ডঃ প্রীতম ব্যানার্জি",
+       "মিঃ চন্দ্রজিৎ ব্যানার্জি"
+      ],
+      "explanation": "বাণিজ্য বিভাগের অতিরিক্ত সচিব শ্রী নীতিন কুমার যাদব এফটিএ ইউটিলাইজেশন ম্যানুয়াল চালু করেছেন।"
+     },
+     {
+      "question": "কোন সংস্থা CTIL এবং CWS-এর পাশাপাশি এফটিএ ইউটিলাইজেশন ম্যানুয়াল তৈরি করেছে?",
+      "options": [
+       "ফেডারেশন অফ ইন্ডিয়ান চেম্বারস অফ কমার্স অ্যান্ড ইন্ডাস্ট্রি (FICCI)",
+       "কনফেডারেশন অফ ইন্ডিয়ান ইন্ডাস্ট্রি (CII)",
+       "অ্যাসোসিয়েটেড চেম্বারস অফ কমার্স অ্যান্ড ইন্ডাস্ট্রি অফ ইন্ডিয়া (ASSOCHAM)",
+       "নীতি আয়োগ"
+      ],
+      "explanation": "এই ম্যানুয়ালটি CII-এর ট্রেড পলিসি টিম, CTIL এবং IIFT-এর CWS-এর সহযোগিতায় তৈরি করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारतीय businesses को market access का लाभ उठाने में मदद के लिए FTA Utilisation Manual लॉन्च किया गया",
+    "one_liner": "भारतीय businesses और MSMEs को Free Trade Agreements (मुक्त व्यापार समझौतों) का लाभ उठाने में मदद के लिए Confederation of Indian Industry (भारतीय उद्योग परिसंघ - CII) ने FTA Utilisation Manual लॉन्च किया।",
+    "summary": "Confederation of Indian Industry (CII) ने Centre for Trade and Investment Law और Centre for WTO Studies के सहयोग से नई दिल्ली में भारतीय उद्योग के लिए FTA Utilisation Manual लॉन्च किया। अतिरिक्त सचिव श्री नितिन कुमार यादव द्वारा जारी इस मैनुअल का उद्देश्य MSMEs और उभरते हुए निर्यातकों को टैरिफ लाभों, मूल नियमों (Rules of Origin) को समझने तथा भारत के बढ़ते Free Trade Agreements (FTA) नेटवर्क का लाभ उठाने में सहायता करना है।",
+    "points": [
+     "वाणिज्य विभाग के अतिरिक्त सचिव श्री नितिन कुमार यादव द्वारा नई दिल्ली में लॉन्च किया गया।",
+     "CTIL और CWS, IIFT के सहयोग से CII द्वारा बनाया गया।",
+     "MSMEs, महिला उद्यमियों, कारीगरों और निर्यातकों को Free Trade Agreements (FTA) का उपयोग करने में मदद करने का उद्देश्य है।",
+     "इसे मूल बातें, व्यावहारिक मार्गदर्शन, उद्योग के अवसरों और एकीकरण को कवर करने वाले चार भागों में व्यवस्थित किया गया है।"
+    ],
+    "static_gk": "Confederation of Indian Industry (CII) का मुख्यालय नई दिल्ली में है।",
+    "mcqs": [
+     {
+      "question": "भारतीय उद्योग के लिए FTA Utilisation Manual किसने लॉन्च किया?",
+      "options": [
+       "श्री नितिन कुमार यादव",
+       "श्री सुमंत चौधरी",
+       "डॉ. प्रीतम बनर्जी",
+       "श्री चंद्रजीत बनर्जी"
+      ],
+      "explanation": "वाणिज्य विभाग के अतिरिक्त सचिव श्री नितिन कुमार यादव ने FTA Utilisation Manual लॉन्च किया।"
+     },
+     {
+      "question": "CTIL और CWS के साथ किस संगठन ने FTA Utilisation Manual विकसित किया?",
+      "options": [
+       "Federation of Indian Chambers of Commerce & Industry",
+       "Confederation of Indian Industry",
+       "Associated Chambers of Commerce and Industry of India",
+       "NITI Aayog"
+      ],
+      "explanation": "यह मैनुअल CII की ट्रेड पॉलिसी टीम द्वारा CTIL और CWS, IIFT के सहयोग से विकसित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारतीय व्यवसायांना बाजारात प्रवेश मिळवून देण्यासाठी 'एफटीए युटिलायझेशन मॅन्युअल' (FTA Utilisation Manual) लॉन्च",
+    "one_liner": "भारतीय व्यवसायांना आणि एमएसएमईंना (MSME) मुक्त व्यापार करारांचा लाभ घेण्यासाठी भारतीय उद्योग महासंघाने एफटीए युटिलायझेशन मॅन्युअल लॉन्च केले.",
+    "summary": "भारतीय उद्योग महासंघाने (CII - Confederation of Indian Industry), सेंटर फॉर ट्रेड अँड इन्व्हेस्टमेंट लॉ (CTIL) आणि सेंटर फॉर डब्ल्यूटीओ स्टडीजच्या (CWS) सहकार्याने नवी दिल्ली येथे 'एफटीए युटिलायझेशन मॅन्युअल फॉर इंडियन इंडस्ट्री' लॉन्च केले. अतिरिक्त सचिव श्री. नितीन कुमार यादव यांच्या हस्ते हे मॅन्युअल प्रसिद्ध करण्यात आले. या मॅन्युअलचा उद्देश एमएसएमई (MSME) आणि उदयोन्मुख निर्यातदारांना जकात लाभ (tariff benefits), उत्पत्तीचे नियम (Rules of Origin) समजून घेण्यास आणि भारताच्या वाढत्या मुक्त व्यापार करारांच्या नेटवर्कचा फायदा करून देण्यात मदत करणे हा आहे.",
+    "points": [
+     "नवी दिल्ली येथे वाणिज्य विभागाचे अतिरिक्त सचिव श्री. नितीन कुमार यादव यांच्या हस्ते लॉन्च.",
+     "सीआयआय (CII) द्वारे सीटीआयएल (CTIL) आणि सीडब्ल्यूएस (CWS), IIFT च्या सहकार्याने तयार केले.",
+     "एमएसएमई (MSME), महिला उद्योजक, कारागीर आणि निर्यातदारांना मुक्त व्यापार करारांचा वापर करण्यास मदत करणे हा उद्देश.",
+     "मूलभूत बाबी, व्यावहारिक मार्गदर्शन, उद्योग संधी आणि एकात्मता या चार भागांमध्ये विभागलेले."
+    ],
+    "static_gk": "भारतीय उद्योग महासंघाचे (CII) मुख्यालय नवी दिल्ली येथे आहे.",
+    "mcqs": [
+     {
+      "question": "भारतीय उद्योगासाठी 'एफटीए युटिलायझेशन मॅन्युअल' कोणी लॉन्च केले?",
+      "options": [
+       "श्री. नितीन कुमार यादव",
+       "श्री. सुमंत चौधरी",
+       "डॉ. प्रितम बॅनर्जी",
+       "श्री. चंद्रजित बॅनर्जी"
+      ],
+      "explanation": "वाणिज्य विभागाचे अतिरिक्त सचिव श्री. नितीन कुमार यादव यांनी एफटीए युटिलायझेशन मॅन्युअल लॉन्च केले."
+     },
+     {
+      "question": "सीटीआयएल (CTIL) आणि सीडब्ल्यूएस (CWS) सोबत कोणत्या संस्थेने एफटीए युटिलायझेशन मॅन्युअल विकसित केले?",
+      "options": [
+       "फेडरेशन ऑफ इंडियन चेंबर्स ऑफ कॉमर्स अँड इंडस्ट्री",
+       "भारतीय उद्योग महासंघ (CII)",
+       "असोिएटेड चेंबर्स ऑफ कॉमर्स अँड इंडस्ट्री ऑफ इंडिया",
+       "नीती आयोग"
+      ],
+      "explanation": "हे मॅन्युअल सीआयआयच्या (CII) ट्रेड पॉलिसी टीमने सीटीआयएल (CTIL) आणि सीडब्ल्यूएस, IIFT च्या सहकार्याने विकसित केले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Confederation of Indian Industry",
+    "short": "CII",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Institute of Foreign Trade",
+    "short": "IIFT",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Department of Commerce",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Confederation of Indian Industry: New Delhi",
+    "bn": "কনফেডারেশন অফ ইন্ডিয়ান ইন্ডাস্ট্রি-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "कॉन्फेडरेशन ऑफ इंडियन इंडस्ट्री का मुख्यालय: नई दिल्ली"
+   },
+   {
+    "en": "Confederation of Indian Industry was established in 1895",
+    "bn": "কনফেডারেশন অফ ইন্ডিয়ান ইন্ডাস্ট্রি প্রতিষ্ঠিত হয় 1895 সালে",
+    "hi": "कॉन्फेडरेशन ऑफ इंडियन इंडस्ट्री की स्थापना: 1895"
+   }
+  ]
+ },
+ {
+  "id": "2846e2afacb0",
+  "date": "2026-12-29",
+  "time": "2026-12-29T18:53+05:30",
+  "region": "chhattisgarh",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Raipur",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356639",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "NSL Lights Up First Lime Kiln at Nagarnar Steel Plant",
+    "one_liner": "NMDC Steel Limited successfully lit up Lime Kiln-1 at its Lime and Dolomite Calcination Plant in Nagarnar Steel Plant, Chhattisgarh.",
+    "summary": "NMDC Steel Limited successfully lit up Lime Kiln-1 at the Lime and Dolomite Calcination Plant of the Nagarnar Steel Plant in Chhattisgarh. Led by CMD Shri Amitava Mukherjee, this milestone marks a step towards indigenous production of calcined lime and reduces reliance on expensive imports. The facility includes two 500-tonne-per-day lime kilns and a 300-tonne-per-day dolomite kiln.",
+    "points": [
+     "Lime Kiln-1 lit up at the Lime and Dolomite Calcination Plant in Nagarnar Steel Plant, Chhattisgarh.",
+     "Facility features two 500-tonne-per-day lime kilns and one 300-tonne-per-day dolomite kiln.",
+     "Aims to eliminate dependence on costly imported calcined lime used in steelmaking.",
+     "Nagarnar Steel Plant is operated by NMDC Steel Limited."
+    ],
+    "static_gk": "Nagarnar Steel Plant is located in the state of Chhattisgarh.",
+    "mcqs": [
+     {
+      "question": "At which steel plant was Lime Kiln-1 successfully lit up recently?",
+      "options": [
+       "Bhilai Steel Plant",
+       "Nagarnar Steel Plant",
+       "Rourkela Steel Plant",
+       "Bokaro Steel Plant"
+      ],
+      "explanation": "NMDC Steel Limited lit up Lime Kiln-1 at the Nagarnar Steel Plant in Chhattisgarh."
+     },
+     {
+      "question": "What is the daily production capacity of each lime kiln at the newly lit LDCP complex?",
+      "options": [
+       "300 tonnes",
+       "400 tonnes",
+       "500 tonnes",
+       "600 tonnes"
+      ],
+      "explanation": "The LDCP complex comprises two lime kilns, each with a production capacity of 500 tonnes per day."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নাগনার স্টিল প্ল্যান্টে প্রথম লাইম কিলন চালু",
+    "one_liner": "এনএমডিসি স্টিল লিমিটেড (NSL) ছত্তিশগড়ের নাগনার স্টিল প্ল্যান্টে তাদের লাইম অ্যান্ড ডলোমাইট ক্যালসিনেশন প্ল্যান্টে লাইম কিলন-১ সফলভাবে চালু করেছে।",
+    "summary": "এনএমডিসি স্টিল লিমিটেড ছত্তিশগড়ের নাগনার স্টিল প্ল্যান্টের লাইম অ্যান্ড ডলোমাইট ক্যালসিনেশন প্ল্যান্টে লাইম কিলন-১ সফলভাবে চালু করেছে। সিএমডি শ্রী অমিতাভ মুখার্জির নেতৃত্বে, এই মাইলফলকটি ক্যালসিলড লাইমের দেশীয় উৎপাদনের দিকে একটি পদক্ষেপ এবং ব্যয়বহুল আমদানির ওপর নির্ভরতা হ্রাস করবে। এই সুবিধায় দুটি ৫০০-টন-প্রতি-দিন ক্ষমতার লাইম কিলন এবং একটি ৩০০-টন-প্রতি-দিন ক্ষমতার ডলোমাইট কিলন রয়েছে।",
+    "points": [
+     "ছত্তিশগড়ের নাগনার স্টিল প্ল্যান্টের লাইম অ্যান্ড ডলোমাইট ক্যালসিনেশন প্ল্যান্টে লাইম কিলন-১ চালু করা হয়েছে।",
+     "এই সুবিধায় দুটি ৫০০-টন-প্রতি-দিন ক্ষমতার লাইম কিলন এবং একটি ৩০০-টন-প্রতি-দিন ক্ষমতার ডলোমাইট কিলন রয়েছে।",
+     "এর লক্ষ্য হলো ইস্পাত তৈরিতে ব্যবহৃত ব্যয়বহুল আমদানিকৃত ক্যালসিলড লাইমের ওপর নির্ভরতা দূর করা।",
+     "নাগনার স্টিল প্ল্যান্ট এনএমডিসি স্টিল লিমিটেড (NSL) দ্বারা পরিচালিত হয়।"
+    ],
+    "static_gk": "নাগনার স্টিল প্ল্যান্ট ছত্তিশগড় রাজ্যে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "সম্প্রতি কোন স্টিল প্ল্যান্টে লাইম কিলন-১ সফলভাবে চালু করা হয়েছে?",
+      "options": [
+       "ভিলাই স্টিল প্ল্যান্ট",
+       "নাগনার স্টিল প্ল্যান্ট",
+       "রাউরকেলা স্টিল প্ল্যান্ট",
+       "বোকারো স্টিল প্ল্যান্ট"
+      ],
+      "explanation": "এনএমডিসি স্টিল লিমিটেড ছত্তিশগড়ের নাগনার স্টিল প্ল্যান্টে লাইম কিলন-১ চালু করেছে।"
+     },
+     {
+      "question": "নতুন চালু হওয়া এলডিপিসি (LDCP) কমপ্লেক্সে প্রতিটি লাইম কিলনের দৈনিক উৎপাদন ক্ষমতা কত?",
+      "options": [
+       "৩০০ টন",
+       "৪০০ টন",
+       "৫০০ টন",
+       "৬০০ টন"
+      ],
+      "explanation": "এলডিপিসি কমপ্লেক্সে দুটি লাইম কিলন রয়েছে, যার প্রতিটির উৎপাদন ক্ষমতা প্রতিদিন ৫০০ টন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NSL ने नगर्णार स्टील प्लांट में पहली लाइम भट्टी (Lime Kiln) को रोशन किया",
+    "one_liner": "NMDC Steel Limited ने छत्तीसगढ़ के नगर्णार स्टील प्लांट में अपने लाइम एंड डोलोमाइट कैल्सीनेशन प्लांट में Lime Kiln-1 को सफलतापूर्वक रोशन किया।",
+    "summary": "NMDC Steel Limited ने छत्तीसगढ़ के नगर्णार स्टील प्लांट के लाइम एंड डोलोमाइट कैल्सीनेशन प्लांट में Lime Kiln-1 को सफलतापूर्वक रोशन किया। CMD श्री अमिताभ मुखर्जी के नेतृत्व में, यह मील का पत्थर कैल्cinated चूने के स्वदेशी उत्पादन की दिशा में एक कदम है और महंगे आयात पर निर्भरता को कम करता है। इस सुविधा में दो 500-टन-प्रति-दिन की लाइम भट्टी और एक 300-टन-प्रति-दिन की डोलोमाइट भट्टी शामिल हैं।",
+    "points": [
+     "छत्तीसगढ़ के नगर्णार स्टील प्लांट में लाइम एंड डोलोमाइट कैल्सीनेशन प्लांट में Lime Kiln-1 को रोशन किया गया।",
+     "इस सुविधा में दो 500-टन-प्रति-दिन की लाइम भट्ठियां और एक 300-टन-प्रति-दिन की डोलोमाइट भट्टी शामिल हैं।",
+     "इस्पात निर्माण में उपयोग किए जाने वाले महंगे आयातित कैल्cinated चूने पर निर्भरता को समाप्त करना उद्देश्य है।",
+     "नगर्णार स्टील प्लांट NMDC Steel Limited द्वारा संचालित किया जाता है।"
+    ],
+    "static_gk": "नगर्णार स्टील प्लांट छत्तीसगढ़ राज्य में स्थित है।",
+    "mcqs": [
+     {
+      "question": "हाल ही में किस स्टील प्लांट में Lime Kiln-1 को सफलतापूर्वक रोशन किया गया?",
+      "options": [
+       "भिलाई स्टील प्लांट",
+       "नगर्णार स्टील प्लांट",
+       "राउरकेला स्टील प्लांट",
+       "बोकारो स्टील प्लांट"
+      ],
+      "explanation": "NMDC Steel Limited ने छत्तीसगढ़ के नगर्णार स्टील प्लांट में Lime Kiln-1 को रोशन किया।"
+     },
+     {
+      "question": "नये रोशन LDCP कॉम्प्लेक्स में प्रत्येक लाइम भट्टी की दैनिक उत्पादन क्षमता क्या है?",
+      "options": [
+       "300 टन",
+       "400 टन",
+       "500 टन",
+       "600 टन"
+      ],
+      "explanation": "LDCP कॉम्प्लेक्स में दो लाइम भट्ठियां शामिल हैं, जिनमें से प्रत्येक की उत्पादन क्षमता 500 टन प्रति दिन है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एनएसएलने (NSL) नगरनार स्टील प्लांटमध्ये पहिल्या चुना भट्टीचे (Lime Kiln) ज्वलन केले",
+    "one_liner": "एनएमडीसी स्टील लिमिटेडने छत्तीसगडमधील नगरनार स्टील प्लांटमधील चुना आणि डोलोमाइट कॅल्सीनेशन प्लांटमधील चुना भट्टी-1 (Lime Kiln-1) चे यशस्वीपणे ज्वलन केले.",
+    "summary": "एनएमडीसी स्टील लिमिटेडने (NSL) छत्तीसगडमधील नगरनार स्टील प्लांटमधील चुना आणि डोलोमाइट कॅल्सीनेशन प्लांटमधील चुना भट्टी-1 चे यशस्वीपणे ज्वलन केले. सीएमडी श्री. अमिताभ मुखर्जी यांच्या नेतृत्वाखालील हा टप्पा कॅल्सीफाइड चुना स्वदेशी उत्पादनाच्या दिशेने एक पाऊल आहे आणि महागड्या आयातीवरील अवलंबित्व कमी करतो. या सुविधेत दररोज ५०० टन क्षमतेच्या दोन चुना भट्ट्या आणि दररोज ३०० टन क्षमतेची एक डोलोमाइट भट्टी समाविष्ट आहे.",
+    "points": [
+     "छत्तीसगडमधील नगरनार स्टील प्लांटमधील चुना आणि डोलोमाइट कॅल्सीनेशन प्लांटमध्ये चुना भट्टी-1 चे ज्वलन.",
+     "या सुविधेत दररोज ५०० टन क्षमतेच्या दोन चुना भट्ट्या आणि दररोज ३०० टन क्षमतेची एक डोलोमाइट भट्टी समाविष्ट आहे.",
+     "पोलाद निर्मितीमध्ये वापरल्या जाणाऱ्या महागड्या आयात केलेल्या कॅल्सीफाइड चुन्यावरील अवलंबित्व संपवणे हा उद्देश.",
+     "नगरनार स्टील प्लांट एनएमडीसी स्टील लिमिटेडद्वारे चालवला जातो."
+    ],
+    "static_gk": "नगरनार स्टील प्लांट छत्तीसगड राज्यात स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "अलीकडेच कोणत्या स्टील प्लांटमध्ये चुना भट्टी-1 चे यशस्वीपणे ज्वलन करण्यात आले?",
+      "options": [
+       "भिलाई स्टील प्लांट",
+       "नगरनार स्टील प्लांट",
+       "राउरकेला स्टील प्लांट",
+       "बोकारो स्टील प्लांट"
+      ],
+      "explanation": "एनएमडीसी स्टील लिमिटेडने छत्तीसगडमधील नगरनार स्टील प्लांटमध्ये चुना भट्टी-1 चे ज्वलन केले."
+     },
+     {
+      "question": "नवीन सुरू झालेल्या एलडीसीपी (LDCP) संकुलातील प्रत्येक चुना भट्टीची दैनिक उत्पादन क्षमता किती आहे?",
+      "options": [
+       "३०० टन",
+       "४०० टन",
+       "५०० टन",
+       "६०० टन"
+      ],
+      "explanation": "एलडीसीपी (LDCP) संकुलात दोन चुना भट्ट्या आहेत, प्रत्येक भट्टीची उत्पादन क्षमता दररोज ५०० टन आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "NMDC Steel Limited",
+    "short": "NSL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Mineral Development Corporation",
+    "short": "NMDC",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
   "id": "691437845339",
   "date": "2026-12-29",
   "time": "2026-12-29T14:56+05:30",
