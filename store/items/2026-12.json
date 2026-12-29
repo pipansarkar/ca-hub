@@ -1,5 +1,2020 @@
 [
  {
+  "id": "711f0856a55d",
+  "date": "2026-12-29",
+  "time": "2026-12-29T22:48+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356694",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Lok Sabha Speaker Releases Postage Stamp Honouring K. R. Malkani",
+    "one_liner": "Lok Sabha Speaker Om Birla released a commemorative postage stamp honoring veteran journalist and former Rajya Sabha MP Shri K. R. Malkani.",
+    "summary": "Lok Sabha Speaker Om Birla released a commemorative postage stamp honoring eminent thinker, journalist, and former Rajya Sabha Member Shri K. R. Malkani at Parliament House. Organised by the Federation of Associations of Sindhis, Thane, the event paid tribute to Malkani's contribution to journalism and public life. Born in 1921, Malkani served as a Rajya Sabha MP from 1994 to 2000 and Lieutenant Governor of Puducherry, authoring books like 'The Midnight Knock' and 'The Sindh Story'.",
+    "points": [
+     "Lok Sabha Speaker Om Birla released a commemorative postage stamp in memory of Shri K. R. Malkani at Parliament House.",
+     "The event was organized by the Federation of Associations of Sindhis, Thane, and the Sindhi community.",
+     "Shri K. R. Malkani (1921–2003) served as a Rajya Sabha Member from 1994 to 2000 and as Lieutenant Governor of Puducherry.",
+     "His notable written works include 'The Midnight Knock' and 'The Sindh Story'."
+    ],
+    "static_gk": "Shri K. R. Malkani authored 'The Midnight Knock' and 'The Sindh Story'.",
+    "mcqs": [
+     {
+      "question": "Which notable book was authored by former Rajya Sabha Member and Lieutenant Governor of Puducherry Shri K. R. Malkani?",
+      "options": [
+       "The Midnight Knock",
+       "The Discovery of India",
+       "My Experiments with Truth",
+       "India Divided"
+      ],
+      "explanation": "Shri K. R. Malkani authored notable works including 'The Midnight Knock' and 'The Sindh Story'."
+     },
+     {
+      "question": "Who among the following served as the Lieutenant Governor of Puducherry and was a Rajya Sabha MP from 1994 to 2000?",
+      "options": [
+       "Shankar Lalwani",
+       "K. R. Malkani",
+       "Sunil Ambekar",
+       "Avinash Joshi"
+      ],
+      "explanation": "Shri K. R. Malkani served as a Rajya Sabha MP from 1994 to 2000 and later as the Lieutenant Governor of Puducherry."
+     }
+    ]
+   },
+   "bn": {
+    "title": "লোকসভার স্পিকার কে. আর. মালকানির সম্মানে স্মারক ডাকটিকিট প্রকাশ করলেন",
+    "one_liner": "লোকসভার স্পিকার ওম বিড়লা প্রবীণ সাংবাদিক এবং প্রাক্তন রাজ্যসভার সাংসদ শ্রী কে. আর. মালকানির সম্মানে একটি স্মারক ডাকটিকিট প্রকাশ করেছেন।",
+    "summary": "লোকসভার স্পিকার ওম বিড়লা সংসদ ভবনে বিশিষ্ট চিন্তাবিদ, সাংবাদিক এবং প্রাক্তন রাজ্যসভা সদস্য শ্রী কে. আর. মালকানির (K. R. Malkani) সম্মানে একটি স্মারক ডাকটিকিট প্রকাশ করেছেন। ফেডারেশন অফ অ্যাসোসিয়েশনস অফ সিন্ধিস (Federation of Associations of Sindhis), থানে দ্বারা আয়োজিত এই অনুষ্ঠানে সাংবাদিকতা ও জনজীবনে মালকানির অবদানের প্রতি শ্রদ্ধা জানানো হয়। ১৯২১ সালে জন্মগ্রহণকারী মালকানি ১৯৯৪ থেকে ২০০০ সাল পর্যন্ত রাজ্যসভার সাংসদ এবং পুদুচেরির উপরাজ্যপাল হিসেবে দায়িত্ব পালন করেন। তিনি 'দ্য মিডনাইট নক' ('The Midnight Knock') এবং 'দ্য সিন্ধ স্টোরি' ('The Sindh Story')-র মতো বই রচনা করেছেন।",
+    "points": [
+     "লোকসভার স্পিকার ওম বিড়লা সংসদ ভবনে শ্রী কে. আর. মালকানির স্মৃতিতে একটি স্মারক ডাকটিকিট প্রকাশ করেছেন।",
+     "অনুষ্ঠানটি ফেডারেশন অফ অ্যাসোসিয়েশনস অফ সিন্ধিস, থানে এবং সিন্ধি সম্প্রদায়ের দ্বারা আয়োজিত হয়েছিল।",
+     "শ্রী কে. আর. মালকানি (১৯২১–২০০৩) ১৯৯৪ থেকে ২০০০ সাল পর্যন্ত রাজ্যসভার সদস্য এবং পুদুচেরির উপরাজ্যপাল হিসেবে দায়িত্ব পালন করেছেন।",
+     "তাঁর উল্লেখযোগ্য লিখিত কর্মের মধ্যে রয়েছে 'দ্য মিডনাইট নক' এবং 'দ্য সিন্ধ স্টোরি'।"
+    ],
+    "static_gk": "শ্রী কে. আর. মালকানি 'দ্য মিডনাইট নক' এবং 'দ্য সিন্ধ স্টোরি' বই দুটি রচনা করেছেন।",
+    "mcqs": [
+     {
+      "question": "প্রাক্তন রাজ্যসভা সদস্য এবং পুদুচেরির উপরাজ্যপাল শ্রী কে. আর. মালকানি কোন উল্লেখযোগ্য বইটি রচনা করেছিলেন?",
+      "options": [
+       "দ্য মিডনাইট নক (The Midnight Knock)",
+       "দ্য ডিসকভারি অফ ইন্ডিয়া (The Discovery of India)",
+       "মাই এক্সপেরিমেন্টস উইথ ট্রুথ (My Experiments with Truth)",
+       "ইন্ডিয়া ডিভাইডেড (India Divided)"
+      ],
+      "explanation": "শ্রী কে. আর. মালকানি 'দ্য মিডনাইট নক' এবং 'দ্য সিন্ধ স্টোরি' সহ একাধিক উল্লেখযোগ্য গ্রন্থ রচনা করেছেন।"
+     },
+     {
+      "question": "নিম্নলিখিতদের মধ্যে কে পুদুচেরির উপরাজ্যপাল হিসেবে দায়িত্ব পালন করেছিলেন এবং ১৯৯৪ থেকে ২০০০ সাল পর্যন্ত রাজ্যসভার সাংসদ ছিলেন?",
+      "options": [
+       "শঙ্কর লালওয়ানি",
+       "কে. আর. মালকানি",
+       "সুনীল আম্বেকর",
+       "অবিনাশ জোশী"
+      ],
+      "explanation": "শ্রী কে. আর. মালকানি ১৯৯৪ থেকে ২০০০ সাল পর্যন্ত রাজ্যসভার সাংসদ এবং পরবর্তীতে পুদুচেরির উপরাজ্যপাল হিসেবে দায়িত্ব পালন করেছিলেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "लोकसभा अध्यक्ष ने के. आर. मलकानी के सम्मान में डाक टिकट जारी किया",
+    "one_liner": "लोकसभा अध्यक्ष ओम बिरला ने वरिष्ठ पत्रकार और पूर्व राज्यसभा सांसद श्री के. आर. मलकानी के सम्मान में एक स्मारक डाक टिकट जारी किया।",
+    "summary": "लोकसभा अध्यक्ष ओम बिरला ने संसद भवन में प्रख्यात विचारक, पत्रकार और पूर्व राज्यसभा सदस्य श्री के. आर. मलकानी के सम्मान में एक स्मारक डाक टिकट जारी किया। फेडरेशन ऑफ एसोसिएशंस ऑफ सिंधीज, ठाणे द्वारा आयोजित इस कार्यक्रम में मलकानी के पत्रकारिता और सार्वजनिक जीवन में योगदान को श्रद्धांजलि दी गई। 1921 में जन्मे, मलकानी ने 1994 से 2000 तक राज्यसभा सांसद के रूप में कार्य किया और पुडुचेरी के उपराज्यपाल रहे। उन्होंने 'द मिडनाइट नॉक' (The Midnight Knock) और 'द सिंध स्टोरी' (The Sindh Story) जैसी पुस्तकें लिखीं।",
+    "points": [
+     "लोकसभा अध्यक्ष ओम बिरला ने संसद भवन में श्री के. आर. मलकानी की स्मृति में एक स्मारक डाक टिकट जारी किया।",
+     "यह कार्यक्रम फेडरेशन ऑफ एसोसिएशंस ऑफ सिंधीज, ठाणे और सिंधी समुदाय द्वारा आयोजित किया गया था।",
+     "श्री के. आर. मलकानी (1921-2003) ने 1994 से 2000 तक राज्यसभा सदस्य और पुडुचेरी के उपराज्यपाल के रूप में कार्य किया।",
+     "उनकी उल्लेखनीय लिखित कृतियों में 'द मिडनाइट नॉक' और 'द सिंध स्टोरी' शामिल हैं।"
+    ],
+    "static_gk": "श्री के. आर. मलकानी ने 'द मिडनाइट नॉक' और 'द सिंध स्टोरी' पुस्तकें लिखीं।",
+    "mcqs": [
+     {
+      "question": "पूर्व राज्यसभा सदस्य और पुडुचेरी के उपराज्यपाल श्री के. आर. मलकानी द्वारा कौन सी उल्लेखनीय पुस्तक लिखी गई थी?",
+      "options": [
+       "द मिडनाइट नॉक",
+       "द डिस्कवरी ऑफ इंडिया",
+       "माई एक्सपेरिमेंट्स विद ट्रुथ",
+       "इंडिया डिवाइडेड"
+      ],
+      "explanation": "श्री के. आर. मलकानी ने 'द मिडनाइट नॉक' और 'द सिंध स्टोरी' सहित उल्लेखनीय कृतियाँ लिखीं।"
+     },
+     {
+      "question": "निम्नलिखित में से किसने पुडुचेरी के उपराज्यपाल के रूप में कार्य किया और 1994 से 2000 तक राज्यसभा सांसद थे?",
+      "options": [
+       "शंकर लालवानी",
+       "के. आर. मलकानी",
+       "सुनील आंबेकर",
+       "अविनाश जोशी"
+      ],
+      "explanation": "श्री के. आर. मलकानी ने 1994 से 2000 तक राज्यसभा सांसद और बाद में पुडुचेरी के उपराज्यपाल के रूप में कार्य किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "लोकसभा अध्यक्षांनी के. आर. मलकाणी यांच्या स्मरणार्थ टपाल तिकीट जारी केले",
+    "one_liner": "लोकसभा अध्यक्ष ओम बिर्ला यांनी ज्येष्ठ पत्रकार आणि माजी राज्यसभा खासदार श्री. के. आर. मलकाणी यांच्या सन्मानार्थ एक स्मरणीय टपाल तिकीट जारी केले.",
+    "summary": "लोकसभा अध्यक्ष ओम बिर्ला यांनी संसद भवनात प्रख्यात विचारवंत, पत्रकार आणि माजी राज्यसभा सदस्य श्री. के. आर. मलकाणी यांच्या सन्मानार्थ स्मरणीय टपाल तिकीट जारी केले. फेडरेशन ऑफ असोसिएशन ऑफ सिंधीज, ठाणे (Federation of Associations of Sindhis, Thane) द्वारे आयोजित या कार्यक्रमात मलकाणी यांच्या पत्रकारिता आणि सार्वजनिक जीवनातील योगदानाला आदरांजली वाहण्यात आली. १९२१ मध्ये जन्मलेले मलकाणी यांनी १९९४ ते २००० पर्यंत राज्यसभा खासदार आणि पुद्दुचेरीचे नायब राज्यपाल म्हणून काम केले होते. त्यांनी 'द मिडनाईट नॉट' (The Midnight Knock) आणि 'द सिंध स्टोरी' (The Sindh Story) यांसारखी पुस्तके लिहिली.",
+    "points": [
+     "लोकसभा अध्यक्ष ओम बिर्ला यांनी संसद भवनात श्री. के. आर. मलकाणी यांच्या स्मरणार्थ स्मरणीय टपाल तिकीट जारी केले.",
+     "हा कार्यक्रम फेडरेशन ऑफ असोसिएशन ऑफ सिंधीज, ठाणे (Federation of Associations of Sindhis, Thane) आणि सिंधी समुदायाने आयोजित केला होता.",
+     "श्री. के. आर. मलकाणी (१९२१-२००३) यांनी १९९४ ते २००० पर्यंत राज्यसभा सदस्य म्हणून आणि पुद्दुचेरीचे नायब राज्यपाल म्हणून काम केले.",
+     "त्यांच्या उल्लेखनीय ग्रंथलेखनात 'द मिडनाईट नॉट' (The Midnight Knock) आणि 'द सिंध स्टोरी' (The Sindh Story) यांचा समावेश आहे."
+    ],
+    "static_gk": "श्री. के. आर. मलकाणी यांनी 'द मिडनाईट नॉट' (The Midnight Knock) आणि 'द सिंध स्टोरी' (The Sindh Story) या पुस्तकांचे लेखन केले आहे.",
+    "mcqs": [
+     {
+      "question": "माजी राज्यसभा सदस्य आणि पुद्दुचेरीचे नायब राज्यपाल श्री. के. आर. मलकाणी यांनी कोणते उल्लेखनीय पुस्तक लिहिले?",
+      "options": [
+       "द मिडनाईट नॉट (The Midnight Knock)",
+       "द डिस्कव्हरी ऑफ इंडिया (The Discovery of India)",
+       "माय एक्सपेरिमेंट्स विथ ट्रूथ (My Experiments with Truth)",
+       "इंडिया डिवाइडेड (India Divided)"
+      ],
+      "explanation": "श्री. के. आर. मलकाणी यांनी 'द मिडनाईट नॉट' (The Midnight Knock) आणि 'द सिंध स्टोरी' (The Sindh Story) सह उल्लेखनीय कामांचे लेखन केले आहे."
+     },
+     {
+      "question": "खालीलपैकी कोणी पुद्दुचेरीचे नायब राज्यपाल म्हणून काम केले आणि १९९४ ते २००० पर्यंत राज्यसभा खासदार होते?",
+      "options": [
+       "शंकर लालवानी",
+       "के. आर. मलकाणी",
+       "सुनील आंबेकर",
+       "अविनाश जोशी"
+      ],
+      "explanation": "श्री. के. आर. मलकाणी यांनी १९९४ ते २००० पर्यंत राज्यसभा खासदार आणि नंतर पुद्दुचेरीचे नायब राज्यपाल म्हणून काम केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Lok Sabha Secretariat",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Puducherry",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": []
+ },
+ {
+  "id": "6ea64eca3a5e",
+  "date": "2026-12-29",
+  "time": "2026-12-29T22:48+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356678",
+  "answers": [
+   0,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "NIFTEM-Kundli Partners Bikaji Foods for Food Processing Skill Development",
+    "one_liner": "NIFTEM-Kundli and Bikaji Foods launched a skill training program in traditional sweets and savouries to boost food sector employability.",
+    "summary": "NIFTEM-Kundli collaborated with Bikaji Foods International Limited to launch the 'Shiv Ratan Agrawal Training on Traditional Sweet and Savoury Products' program. Inaugurated by MoFPI Secretary Avinash Joshi, the initiative offers a 240-hour NSQF-aligned course followed by 6–12 months of NAPS apprenticeship. The program aims to create direct employment pathways at Bikaji Foods. MoFPI directed NIFTEM to aim for training 5,000 youth annually and expand centres across states.",
+    "points": [
+     "NIFTEM-Kundli launched training on traditional sweet and savoury products with Bikaji Foods International Limited.",
+     "Ministry of Food Processing Industries Secretary Avinash Joshi inaugurated the Skill Development Centre at NIFTEM-Kundli.",
+     "The program includes 240 hours of training based on NSQF job role FIC/Q8504 and 6–12 months of NAPS apprenticeship.",
+     "NIFTEM has been urged to target training 5,000 youth annually and establish new centres in states like UP and AP."
+    ],
+    "static_gk": "National Institute of Food Technology Entrepreneurship and Management (NIFTEM) is located in Kundli, Haryana.",
+    "mcqs": [
+     {
+      "question": "Which institute launched the 'Shiv Ratan Agrawal Training on Traditional Sweet and Savoury Products' program in collaboration with Bikaji Foods?",
+      "options": [
+       "NIFTEM-Kundli",
+       "CFTRI Mysore",
+       "NIN Hyderabad",
+       "IARI New Delhi"
+      ],
+      "explanation": "NIFTEM-Kundli launched the training program in partnership with Bikaji Foods International Limited."
+     },
+     {
+      "question": "Under the training program launched at NIFTEM-Kundli, how many hours of structured NSQF-aligned training are prescribed?",
+      "options": [
+       "120 hours",
+       "180 hours",
+       "240 hours",
+       "300 hours"
+      ],
+      "explanation": "The program envisages a structured training of 240 hours based on the NSQF-aligned job role FIC/Q8504."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ফুড প্রসেসিং স্কিল ডেভেলপমেন্টের জন্য বিকাশ জি ফুডসের সাথে অংশীদারিত্ব করল NIFTEM-কুন্ডলি",
+    "one_liner": "খাদ্য খাতে কর্মসংস্থান বৃদ্ধি করতে NIFTEM-কুন্ডলি এবং বিকাশ জি ফুডস ঐতিহ্যবাহী মিষ্টি এবং নোনতা খাবারের ওপর একটি দক্ষতা প্রশিক্ষণ কর্মসূচি চালু করেছে।",
+    "summary": "NIFTEM-কুন্ডলি 'শিব রতন আগরওয়াল ট্রেইনিং অন ট্র্যাডিশনাল সুইট অ্যান্ড সেভরি প্রোডাক্টস' কর্মসূচি চালু করতে বিকাশ জি ফুডস ইন্টারন্যাশনাল লিমিটেড (Bikaji Foods International Limited)-এর সাথে সহযোগিতা করেছে। খাদ্য প্রক্রিয়াকরণ শিল্প মন্ত্রক (MoFPI)-এর সচিব অবিনাশ জোশী দ্বারা উদ্বোধন করা এই উদ্যোগে ২৪০ ঘণ্টার NSQF-অনুমোদিত কোর্স এবং এর পরে ৬–১২ মাসের NAPS শিক্ষানবিশি (apprenticeship) প্রদান করা হয়। এই কর্মসূচির লক্ষ্য বিকাশ জি ফুডসে সরাসরি কর্মসংস্থানের পথ তৈরি করা। MoFPI প্রতি বছর ৫,০০০ যুবক-যুবতীকে প্রশিক্ষণ দেওয়ার লক্ষ্য নির্ধারণ করতে এবং বিভিন্ন রাজ্যে কেন্দ্র সম্প্রসারণ করতে NIFTEM-কে নির্দেশ দিয়েছে।",
+    "points": [
+     "NIFTEM-কুন্ডলি বিকাশ জি ফুডস ইন্টারন্যাশনাল লিমিটেডের সাথে যৌথভাবে ঐতিহ্যবাহী মিষ্টি ও নোনতা পণ্যের ওপর প্রশিক্ষণ চালু করেছে।",
+     "খাদ্য প্রক্রিয়াকরণ শিল্প মন্ত্রকের (MoFPI) সচিব অবিনাশ জোশী NIFTEM-কুন্ডলিতে দক্ষতা উন্নয়ন কেন্দ্রটির উদ্বোধন করেন।",
+     "এই কর্মসূচিতে NSQF জব রোল FIC/Q8504-এর ওপর ভিত্তি করে ২৪০ ঘণ্টার প্রশিক্ষণ এবং ৬–১২ মাসের NAPS শিক্ষানবিশি অন্তর্ভুক্ত রয়েছে।",
+     "NIFTEM-কে প্রতি বছর ৫,০০০ যুবক-যুবতীকে প্রশিক্ষণ দেওয়ার লক্ষ্যমাত্রা নির্ধারণ করতে এবং ইউপি (UP) ও এপি (AP)-র মতো রাজ্যগুলোতে নতুন কেন্দ্র স্থাপন করতে অনুরোধ করা হয়েছে।"
+    ],
+    "static_gk": "ন্যাশনাল ইনস্টিটিউট অফ ফুড টেকনোলজি এন্টারপ্রেনারশিপ অ্যান্ড ম্যানেজমেন্ট (NIFTEM) হরিয়ানার কুন্ডলিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "বিকাশ জি ফুডসের সাথে সহযোগিতায় কোন প্রতিষ্ঠান 'শিব রতন আগরওয়াল ট্রেইনিং অন ট্র্যাডিশনাল সুইট অ্যান্ড সেভরি প্রোডাক্টস' কর্মসূচি চালু করেছে?",
+      "options": [
+       "NIFTEM-কুন্ডলি",
+       "CFTRI মহীশূর",
+       "NIN হায়দ্রাবাদ",
+       "IARI নতুন দিল্লি"
+      ],
+      "explanation": "NIFTEM-কুন্ডলি বিকাশ জি ফুডস ইন্টারন্যাশনাল লিমিটেডের সাথে অংশীদারিত্বে এই প্রশিক্ষণ কর্মসূচি চালু করেছে।"
+     },
+     {
+      "question": "NIFTEM-কুন্ডলিতে চালু হওয়া প্রশিক্ষণ কর্মসূচির অধীনে কত ঘণ্টার নির্ধারিত NSQF-অনুমোদিত প্রশিক্ষণের কথা বলা হয়েছে?",
+      "options": [
+       "১২০ ঘণ্টা",
+       "১৮০ ঘণ্টা",
+       "২৪০ ঘণ্টা",
+       "৩০০ ঘণ্টা"
+      ],
+      "explanation": "কর্মসূচিটিতে NSQF-অনুমোদিত জব রোল FIC/Q8504-এর ওপর ভিত্তি করে ২৪০ ঘণ্টার কাঠামোগত প্রশিক্ষণের পরিকল্পনা করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NIFTEM-कुंडली ने खाद्य प्रसंस्करण कौशल विकास के लिए बीकाजी फूड्स के साथ साझेदारी की",
+    "one_liner": "NIFTEM-कुंडली और बीकाजी फूड्स ने खाद्य क्षेत्र में रोजगार क्षमता बढ़ाने के लिए पारंपरिक मिठाइयों और नमकीन में कौशल प्रशिक्षण कार्यक्रम शुरू किया।",
+    "summary": "NIFTEM-कुंडली ने 'पारंपरिक मिठाई और नमकीन उत्पादों पर शिव रतन अग्रवाल प्रशिक्षण' कार्यक्रम शुरू करने के लिए बीकाजी फूड्स इंटरनेशनल लिमिटेड के साथ सहयोग किया। MoFPI सचिव अविनाश जोशी द्वारा उद्घाटन की गई इस पहल में 240 घंटे का NSQF-संरेखित पाठ्यक्रम और उसके बाद 6-12 महीने की NAPS अप्रेंटिसशिप शामिल है। कार्यक्रम का उद्देश्य बीकाजी फूड्स में प्रत्यक्ष रोजगार के अवसर पैदा करना है। MoFPI ने NIFTEM को प्रतिवर्ष 5,000 युवाओं को प्रशिक्षित करने और राज्यों में केंद्रों का विस्तार करने का लक्ष्य रखने का निर्देश दिया है।",
+    "points": [
+     "NIFTEM-कुंडली ने बीकाजी फूड्स इंटरनेशनल लिमिटेड के साथ पारंपरिक मिठाई और नमकीन उत्पादों पर प्रशिक्षण शुरू किया।",
+     "खाद्य प्रसंस्करण उद्योग मंत्रालय (MoFPI) के सचिव अविनाश जोशी ने NIFTEM-कुंडली में कौशल विकास केंद्र का उद्घाटन किया।",
+     "कार्यक्रम में NSQF जॉब रोल FIC/Q8504 पर आधारित 240 घंटे का प्रशिक्षण और 6-12 महीने की NAPS अप्रेंटिसशिप शामिल है।",
+     "NIFTEM को प्रतिवर्ष 5,000 युवाओं को प्रशिक्षित करने और यूपी और एपी जैसे राज्यों में नए केंद्र स्थापित करने का लक्ष्य रखने का आग्रह किया गया है।"
+    ],
+    "static_gk": "नेशनल इंस्टीट्यूट ऑफ फूड टेक्नोलॉजी एंटरप्रेन्योरशिप एंड मैनेजमेंट (NIFTEM) कुंडली, हरियाणा में स्थित है।",
+    "mcqs": [
+     {
+      "question": "किस संस्थान ने बीकाजी फूड्स के सहयोग से 'पारंपरिक मिठाई और नमकीन उत्पादों पर शिव रतन अग्रवाल प्रशिक्षण' कार्यक्रम शुरू किया?",
+      "options": [
+       "NIFTEM-कुंडली",
+       "CFTRI मैसूर",
+       "NIN हैदराबाद",
+       "IARI नई दिल्ली"
+      ],
+      "explanation": "NIFTEM-कुंडली ने बीकाजी फूड्स इंटरनेशनल लिमिटेड के साथ साझेदारी में प्रशिक्षण कार्यक्रम शुरू किया।"
+     },
+     {
+      "question": "NIFTEM-कुंडली में शुरू किए गए प्रशिक्षण कार्यक्रम के तहत, कितने घंटे का संरचित NSQF-संरेखित प्रशिक्षण निर्धारित है?",
+      "options": [
+       "120 घंटे",
+       "180 घंटे",
+       "240 घंटे",
+       "300 घंटे"
+      ],
+      "explanation": "कार्यक्रम में NSQF-संरेखित जॉब रोल FIC/Q8504 पर आधारित 240 घंटे का संरचित प्रशिक्षण निर्धारित है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "अन्न प्रक्रिया कौशल्य विकासासाठी निफ्टम-कुंदलीची बिकाजी फूड्ससोबत भागीदारी",
+    "one_liner": "निफ्टम-कुंदली (NIFTEM-Kundli) आणि बिकाजी फूड्सने अन्न क्षेत्रातील रोजगार वाढवण्यासाठी पारंपारिक मिठाई आणि नमकीन पदार्थांवर कौशल्य प्रशिक्षण कार्यक्रम सुरू केला.",
+    "summary": "निफ्टम-कुंदली (NIFTEM-Kundli) ने 'शिव रतन अग्रवाल ट्रेनिंग ऑन ट्रॅडिशनल स्वीट अँड सॅव्हरी प्रॉडक्ट्स' कार्यक्रम सुरू करण्यासाठी बिकाजी फूड्स इंटरनॅशनल लिमिटेड (Bikaji Foods International Limited) सोबत सहकार्य केले. अन्न प्रक्रिया उद्योग मंत्रालयाचे (MoFPI) सचिव अविनाश जोशी यांच्या हस्ते उद्घाटन झालेल्या या उपक्रमांतर्गत २४० तासांचा एनक्यूएसएफ (NSQF) सुसंगत अभ्यासक्रम आणि त्यानंतर ६ ते १२ महिन्यांची नॅप्स (NAPS) अप्रेंटिसशिप दिली जाते. या कार्यक्रमाचा उद्देश बिकाजी फूड्समध्ये थेट रोजगाराचे मार्ग निर्माण करणे हा आहे. MoFPI ने निफ्टम यांना दरवर्षी ५,००० तरुणांना प्रशिक्षण देण्याचे आणि राज्यांमध्ये केंद्रे विस्तारण्याचे निर्देश दिले आहेत.",
+    "points": [
+     "निफ्टम-कुंदली (NIFTEM-Kundli) ने बिकाजी फूड्स इंटरनॅशनल लिमिटेड (Bikaji Foods International Limited) सोबत पारंपारिक मिठाई आणि नमकीन उत्पादनांवरील प्रशिक्षणाचा शुभारंभ केला.",
+     "अन्न प्रक्रिया उद्योग मंत्रालय (MoFPI) सचिव अविनाश जोशी यांनी निफ्टम-कुंदली (NIFTEM-Kundli) येथे कौशल्य विकास केंद्राचे उद्घाटन केले.",
+     "या कार्यक्रमात एनक्यूएसएफ (NSQF) जॉब रोल FIC/Q8504 वर आधारित २४० तासांचे प्रशिक्षण आणि ६ ते १२ महिन्यांची नॅप्स (NAPS) अप्रेंटिसशिप समाविष्ट आहे.",
+     "निफ्टम यांना दरवर्षी ५,००० तरुणांना प्रशिक्षण देण्याचे आणि उत्तर प्रदेश व आंध्र प्रदेश सारख्या राज्यांमध्ये नवीन केंद्रे स्थापन करण्याचे उद्दिष्ट ठेवण्यास सांगण्यात आले आहे."
+    ],
+    "static_gk": "नॅशनल इन्स्टिट्यूट ऑफ फूड टेक्नॉलॉजी आंत्रप्रेनुरशिप अँड मॅनेजमेंट (NIFTEM) कुंदली, हरियाणा येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "बिकाजी फूड्सच्या सहकार्याने कोणत्या संस्थेने 'शिव रतन अग्रवाल ट्रेनिंग ऑन ट्रॅडिशनल स्वीट अँड सॅव्हरी प्रॉडक्ट्स' कार्यक्रम सुरू केला?",
+      "options": [
+       "निफ्टम-कुंदली (NIFTEM-Kundli)",
+       "सीएफटीआरआय म्हैसूर (CFTRI Mysore)",
+       "एनआयएन हैदराबाद (NIN Hyderabad)",
+       "आयएआरआय नवी दिल्ली (IARI New Delhi)"
+      ],
+      "explanation": "निफ्टम-कुंदली (NIFTEM-Kundli) ने बिकाजी फूड्स इंटरनॅशनल लिमिटेड (Bikaji Foods International Limited) च्या भागीदारीत प्रशिक्षण कार्यक्रम सुरू केला."
+     },
+     {
+      "question": "निफ्टम-कुंदली (NIFTEM-Kundli) येथे सुरू केलेल्या प्रशिक्षण कार्यक्रमांतर्गत, एनक्यूएसएफ (NSQF) सुसंगत प्रशिक्षणाचे किती तास निर्धारित केले आहेत?",
+      "options": [
+       "१२० तास",
+       "१८० तास",
+       "२४० तास",
+       "३०० तास"
+      ],
+      "explanation": "या कार्यक्रमात एनक्यूएसएफ (NSQF) सुसंगत जॉब रोल FIC/Q8504 वर आधारित २४० तासांच्या संरचित प्रशिक्षणाची कल्पना केली आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Food Processing Industries",
+    "short": "MoFPI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Institute of Food Technology Entrepreneurship and Management",
+    "short": "NIFTEM-Kundli",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Food Processing Industries: New Delhi",
+    "hi": "खाद्य प्रसंस्कृत उद्योग मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+    "mr": "अन्न प्रक्रिया उद्योग मंत्रालय (भारत) चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Ministry of Food Processing Industries was established in 1988",
+    "hi": "खाद्य प्रसंस्कृत उद्योग मंत्रालय, भारत सरकार की स्थापना: 1988",
+    "mr": "अन्न प्रक्रिया उद्योग मंत्रालय (भारत) ची स्थापना: 1988"
+   }
+  ]
+ },
+ {
+  "id": "28285e6bc1d8",
+  "date": "2026-12-29",
+  "time": "2026-12-29T22:48+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356692",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "NAPDDR Covers Over 29.87 Lakh Beneficiaries in Five Years",
+    "one_liner": "Over 29.87 lakh beneficiaries were covered by NAPDDR-supported de-addiction centres between FY 2021–22 and FY 2025–26, registering 214% annual growth.",
+    "summary": "The Union Ministry of Social Justice and Empowerment reported that de-addiction centres under the National Action Plan for Drug Demand Reduction covered over 29.87 lakh beneficiaries from FY 2021–22 to FY 2025–26. Annual coverage grew by over 214 per cent, reaching 9,11,804 in FY 2025–26. The Ministry supports 816 facilities nationwide, offering 9,105 beds across 669 centres and implementing awareness under the Nasha Mukt Bharat Abhiyaan.",
+    "points": [
+     "Over 29.87 lakh beneficiaries covered under NAPDDR from FY 2021–22 to FY 2025–26.",
+     "Annual beneficiary coverage grew by over 214 percent to 9,11,804 in FY 2025–26.",
+     "Ministry supports 816 facilities, providing 9,105 beds across 669 centres nationwide.",
+     "Operational facilities include 127 Addiction Treatment Facilities in government hospitals."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "How many total de-addiction and rehabilitation facilities are being supported under the NAPDDR scheme?",
+      "options": [
+       "669",
+       "816",
+       "345",
+       "155"
+      ],
+      "explanation": "Under the NAPDDR scheme, the Ministry supports 816 de-addiction and rehabilitation facilities across the country."
+     },
+     {
+      "question": "Which institute conducted the National Survey on Extent and Pattern of Substance Use in India for the Ministry?",
+      "options": [
+       "PGIMER Chandigarh",
+       "NIMHANS Bengaluru",
+       "AIIMS New Delhi",
+       "ICMR New Delhi"
+      ],
+      "explanation": "The Ministry conducted the national survey through the National Drug Dependence Treatment Centre (NDDTC) at AIIMS, New Delhi."
+     }
+    ]
+   },
+   "bn": {
+    "title": "NAPDDR পাঁচ বছরে ২৯.৮৭ লক্ষেরও বেশি সুবিধাপ্রাপ্তকে কভার করেছে",
+    "one_liner": "FY 2021-22 এবং FY 2025-26 এর মধ্যে NAPDDR-সমর্থিত নেশামুক্তি কেন্দ্রগুলির দ্বারা ২৯.৮৭ লক্ষেরও বেশি সুবিধাপ্রাপ্তকে কভার করা হয়েছে, যা ২১৪% বার্ষিক বৃদ্ধি নথিভুক্ত করেছে।",
+    "summary": "কেন্দ্রীয় সামাজিক ন্যায়বিচার ও ক্ষমতায়ন মন্ত্রক জানিয়েছে যে মাদক চাহিদা হ্রাস সংক্রান্ত জাতীয় কার্যপরিকল্পনা (National Action Plan for Drug Demand Reduction বা NAPDDR) এর অধীনে নেশামুক্তি কেন্দ্রগুলি FY 2021-22 থেকে FY 2025-26 পর্যন্ত ২৯.৮৭ লক্ষেরও বেশি সুবিধাপ্রাপ্তকে কভার করেছে। বার্ষিক কভারেজ ২১৪ শতাংশেরও বেশি বৃদ্ধি পেয়ে FY 2025-26 এ ৯,১১,৮০৪ এ পৌঁছেছে। মন্ত্রক দেশব্যাপী ৮১৬টি সুবিধাকে সমর্থন করে, যেখানে ৬৬৯টি কেন্দ্রের মাধ্যমে ৯,১০৫টি বিছানা অফার করা হয় এবং নেশা মুক্ত ভারত অভিযান (Nasha Mukt Bharat Abhiyaan) এর অধীনে সচেতনতা বাস্তবায়ন করা হয়।",
+    "points": [
+     "FY 2021-22 থেকে FY 2025-26 পর্যন্ত NAPDDR এর অধীনে ২৯.৮৭ লক্ষেরও বেশি সুবিধাপ্রাপ্তকে কভার করা হয়েছে।",
+     "FY 2025-26 এ বার্ষিক সুবিধাপ্রাপ্তের কভারেজ ২১৪ শতাংশেরও বেশি বৃদ্ধি পেয়ে ৯,১১,৮০৪ হয়েছে।",
+     "মন্ত্রক ৮১৬টি সুবিধাকে সমর্থন করে, যা দেশব্যাপী ৬৬৯টি কেন্দ্র জুড়ে ৯,১০৫টি বিছানা প্রদান করে।",
+     "কার্যকর সুবিধাগুলির মধ্যে সরকারি হাসপাতালের ১২৭টি অ্যাডিকশন ট্রিটমেন্ট ফ্যাসিলিটি অন্তর্ভুক্ত রয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "NAPDDR স্কিমের অধীনে মোট কতটি নেশামুক্তি এবং পুনর্বাসন সুবিধাকে সমর্থন করা হচ্ছে?",
+      "options": [
+       "669",
+       "816",
+       "345",
+       "155"
+      ],
+      "explanation": "NAPDDR স্কিমের অধীনে, মন্ত্রক দেশজুড়ে ৮১৬টি নেশামুক্তি এবং পুনর্বাসন সুবিধাকে সমর্থন করে।"
+     },
+     {
+      "question": "কোন ইনস্টিটিউট মন্ত্রকের জন্য ভারতে মাদক ব্যবহারের ব্যাপ্তি এবং প্যাটার্ন সম্পর্কিত জাতীয় সমীক্ষা পরিচালনা করেছে?",
+      "options": [
+       "PGIMER চণ্ডীগড়",
+       "NIMHANS বেঙ্গালুরু",
+       "AIIMS নতুন দিল্লি",
+       "ICMR নতুন দিল্লি"
+      ],
+      "explanation": "মন্ত্রক নতুন দিল্লির AIIMS-এর ন্যাশনাল ড্রাগ ডিপেন্ডেন্স ট্রিটমেন্ট সেন্টার (NDDTC)-এর মাধ্যমে জাতীয় সমীক্ষাটি পরিচালনা করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "NAPDDR ने पांच वर्षों में 29.87 लाख से अधिक लाभार्थियों को कवर किया",
+    "one_liner": "वित्त वर्ष 2021-22 और वित्त वर्ष 2025-26 के बीच NAPDDR-समर्थित नशा मुक्ति केंद्रों द्वारा 29.87 लाख से अधिक लाभार्थियों को कवर किया गया, जिसने 214% की वार्षिक वृद्धि दर्ज की।",
+    "summary": "केंद्रीय सामाजिक न्याय और अधिकारिता मंत्रालय ने रिपोर्ट दी कि नशीली दवाओं की मांग में कमी के लिए राष्ट्रीय कार्य योजना (National Action Plan for Drug Demand Reduction - NAPDDR) के तहत नशा मुक्ति केंद्रों ने वित्त वर्ष 2021-22 से वित्त वर्ष 2025-26 तक 29.87 लाख से अधिक लाभार्थियों को कवर किया। वार्षिक कवरेज में 214 प्रतिशत से अधिक की वृद्धि हुई, जो वित्त वर्ष 2025-26 में 9,11,804 तक पहुंच गई। मंत्रालय देश भर में 816 सुविधाओं का समर्थन करता है, जो 669 केंद्रों में 9,105 बिस्तर प्रदान करती हैं और नशा मुक्त भारत अभियान के तहत जागरूकता लागू करती हैं।",
+    "points": [
+     "वित्त वर्ष 2021-22 से वित्त वर्ष 2025-26 तक NAPDDR के तहत 29.87 लाख से अधिक लाभार्थियों को कवर किया गया।",
+     "वार्षिक लाभार्थी कवरेज 214 प्रतिशत से अधिक बढ़कर वित्त वर्ष 2025-26 में 9,11,804 हो गया।",
+     "मंत्रालय देश भर के 669 केंद्रों में 9,105 बिस्तर प्रदान करते हुए 816 सुविधाओं का समर्थन करता है।",
+     "परिचालन सुविधाओं में सरकारी अस्पतालों में 127 व्यसन उपचार सुविधाएं (Addiction Treatment Facilities) शामिल हैं।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "NAPDDR योजना के तहत कुल कितनी नशा मुक्ति और पुनर्वास सुविधाओं का समर्थन किया जा रहा है?",
+      "options": [
+       "669",
+       "816",
+       "345",
+       "155"
+      ],
+      "explanation": "NAPDDR योजना के तहत, मंत्रालय देश भर में 816 नशा मुक्ति और पुनर्वास सुविधाओं का समर्थन करता है।"
+     },
+     {
+      "question": "किस संस्थान ने मंत्रालय के लिए भारत में मादक पदार्थों के उपयोग की सीमा और पैटर्न पर राष्ट्रीय सर्वेक्षण आयोजित किया?",
+      "options": [
+       "PGIMER चंडीगढ़",
+       "NIMHANS बेंगलुरु",
+       "AIIMS नई दिल्ली",
+       "ICMR नई दिल्ली"
+      ],
+      "explanation": "मंत्रालय ने AIIMS, नई दिल्ली स्थित राष्ट्रीय नशा निर्भरता उपचार केंद्र (NDDTC) के माध्यम से राष्ट्रीय सर्वेक्षण आयोजित किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "NAPDDR ने पाच वर्षांत २९.८७ लाखांहून अधिक लाभार्थ्यांना दिला लाभ",
+    "one_liner": "आर्थिक वर्ष २०२१-२२ ते आर्थिक वर्ष २०२५-२६ दरम्यान NAPDDR-समर्थित व्यसनमुक्ती केंद्रांद्वारे २९.८७ लाखांहून अधिक लाभार्थ्यांना समाविष्ट करण्यात आले, ज्यामध्ये २१४% वार्षिक वाढ नोंदवली गेली.",
+    "summary": "केंद्रीय सामाजिक न्याय आणि सक्षमीकरण मंत्रालयाने (Ministry of Social Justice and Empowerment) दिलेल्या माहितीनुसार, 'ड्रग्सच्या मागणीत घट करण्यासाठीची राष्ट्रीय कार्ययोजना' (National Action Plan for Drug Demand Reduction - NAPDDR) अंतर्गत व्यसनमुक्ती केंद्रांनी आर्थिक वर्ष २०२१-२२ ते २०२५-२६ दरम्यान २९.८७ लाखांहून अधिक लाभार्थ्यांना लाभ दिला. वार्षिक लाभार्थी संख्येत २१४ टक्क्यांहून अधिक वाढ झाली असून, आर्थिक वर्ष २०२५-२६ मध्ये ती ९,११,८०४ वर पोहोचली. हे मंत्रालय देशभरात ८१६ सुविधांना पाठबळ देते, ज्यामध्ये ६६९ केंद्रांमध्ये ९,१०५ खाटांची सोय उपलब्ध आहे आणि 'नशा मुक्त भारत अभियान' (Nasha Mukt Bharat Abhiyaan) अंतर्गत जनजागृती राबवली जात आहे.",
+    "points": [
+     "आर्थिक वर्ष २०२१-२२ ते आर्थिक वर्ष २०२५-२६ दरम्यान NAPDDR अंतर्गत २९.८७ लाखांहून अधिक लाभार्थ्यांना समाविष्ट करण्यात आले.",
+     "वार्षिक लाभार्थी संख्या २१४ टक्क्यांहून अधिक वाढून आर्थिक वर्ष २०२५-२६ मध्ये ९,११,८०४ झाली.",
+     "मंत्रालय देशभरात ८१६ सुविधांना सहाय्य करते, ज्याद्वारे ६६९ केंद्रांमध्ये ९,१०५ खाटा उपलब्ध करून दिल्या जातात.",
+     "कार्यरत सुविधांमध्ये सरकारी रुग्णालयांमधील १२७ व्यसन उपचार सुविधांचा (Addiction Treatment Facilities) समावेश आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "NAPDDR योजनेअंतर्गत एकूण किती व्यसनमुक्ती आणि पुनर्वसन सुविधांना पाठबळ दिले जात आहे?",
+      "options": [
+       "६६९",
+       "८१६",
+       "३४५",
+       "१५५"
+      ],
+      "explanation": "NAPDDR योजनेअंतर्गत, मंत्रालय देशभरातील ८१६ व्यसनमुक्ती आणि पुनर्वसन सुविधांना सहाय्य करते."
+     },
+     {
+      "question": "मंत्रालयासाठी भारतातील अमली पदार्थांच्या वापराचे प्रमाण आणि स्वरूप यावरील राष्ट्रीय सर्वेक्षण कोणत्या संस्थेने आयोजित केले होते?",
+      "options": [
+       "PGIMER चंदीगड",
+       "NIMHANS बेंगळुरू",
+       "AIIMS नवी दिल्ली",
+       "ICMR नवी दिल्ली"
+      ],
+      "explanation": "मंत्रालयाने एम्स (AIIMS), नवी दिल्ली येथील नॅशनल ड्रग डिपेंडन्स ट्रीटमेंट सेंटर (NDDTC) द्वारे हे राष्ट्रीय सर्वेक्षण आयोजित केले होते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Social Justice and Empowerment",
+    "short": "MSJE",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "All India Institute of Medical Sciences",
+    "short": "AIIMS",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": []
+ },
+ {
+  "id": "61ff51f93ab1",
+  "date": "2026-12-29",
+  "time": "2026-12-29T22:48+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356667",
+  "answers": [
+   0,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Parliament Passes National Anti-Doping Amendment Bill 2026",
+    "one_liner": "Parliament passed the National Anti-Doping (Amendment) Bill, 2026, criminalising doping enablers while exempting self-administering athletes from criminal liability.",
+    "summary": "Parliament passed the National Anti-Doping (Amendment) Bill, 2026, introducing criminal penalties for coaches, suppliers, and support personnel who enable doping in sports. Athletes who self-administer banned substances remain exempt from criminal charges, staying under sporting sanctions. The legislation makes offences cognizable and non-bailable, tried by a Court of Session, and aligns Indian law with the revised World Anti-Doping Code taking effect in January 2027.",
+    "points": [
+     "Criminalises coaches, suppliers, and support staff enabling doping in sports.",
+     "Athletes self-administering banned substances are exempt from criminal liability.",
+     "Offences are cognizable, non-bailable, and triable by a Court of Session.",
+     "Legislation aligns India's anti-doping framework with the WADA Code effective January 2027."
+    ],
+    "static_gk": "The World Anti-Doping Agency (WADA) is headquartered in Montreal, Canada.",
+    "mcqs": [
+     {
+      "question": "Under the National Anti-Doping (Amendment) Bill, 2026, who among the following will face criminal penalties?",
+      "options": [
+       "Coaches and suppliers enabling doping",
+       "Athletes self-administering substances",
+       "Spectators at sporting events",
+       "Sports journalists covering events"
+      ],
+      "explanation": "The amendment introduces criminal penalties specifically for coaches, support personnel, suppliers, and others who enable athletes to dope."
+     },
+     {
+      "question": "Under the National Anti-Doping (Amendment) Bill, 2026, offences under the Act will be tried by which court?",
+      "options": [
+       "Magistrate Court",
+       "High Court",
+       "Court of Session",
+       "Supreme Court"
+      ],
+      "explanation": "Offences under the amended Act will be cognizable, non-bailable, and tried by a Court of Session."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সংসদ জাতীয় অ্যান্টি-ডোপিং সংশোধন বিল ২০২৬ পাস করেছে",
+    "one_liner": "সংসদ জাতীয় অ্যান্টি-ডোপিং (সংশোধন) বিল, ২০২৬ পাস করেছে, যা স্বয়ং সেবনকারী ক্রীড়াবিদদের ফৌজদারি দায় থেকে অব্যাহতি দিয়ে ডোপিং প্ররোচকদের অপরাধ হিসেবে গণ্য করে।",
+    "summary": "সংসদ জাতীয় অ্যান্টি-ডোপিং (সংশোধন) বিল, ২০২৬ পাস করেছে, যা খেলাধুলায় ডোপিং সক্ষমকারী কোচ, সরবরাহকারী এবং সহায়তা কর্মীদের জন্য ফৌজদারি জরিমানা প্রবর্তন করে। যে সমস্ত ক্রীড়াবিদরা নিষিদ্ধ পদার্থ নিজেরা গ্রহণ করেন তারা ফৌজদারি অভিযোগ থেকে অব্যাহতি পান এবং ক্রীড়া সংক্রান্ত নিষেধাজ্ঞার অধীনে থাকেন। এই আইনটি অপরাধগুলিকে আমলযোগ্য এবং জামিন অযোগ্য করে তোলে, যার বিচার দায়রা আদালত দ্বারা করা হয় এবং ভারতীয় আইনকে জানুয়ারি ২০২৭ থেকে কার্যকর হওয়া সংশোধিত বিশ্ব অ্যান্টি-ডোপিং কোডের সাথে সামঞ্জস্যপূর্ণ করে তোলে।",
+    "points": [
+     "খেলাধুলায় ডোপিং সক্ষমকারী কোচ, সরবরাহকারী এবং সহায়তা কর্মীদের অপরাধী হিসেবে চিহ্নিত করে।",
+     "নিষিদ্ধ পদার্থ নিজেরা গ্রহণকারী ক্রীড়াবিদরা ফৌজদারি দায় থেকে অব্যাহতি পান।",
+     "অপরাধগুলি আমলযোগ্য, জামিন অযোগ্য এবং দায়রা আদালত দ্বারা বিচারযোগ্য।",
+     "আইনটি জানুয়ারি ২০২৭ থেকে কার্যকর WADA কোডের সাথে ভারতের অ্যান্টি-ডোপিং কাঠামোকে সারিবদ্ধ করে।"
+    ],
+    "static_gk": "ওয়ার্ল্ড অ্যান্টি-ডোপিং এজেন্সির (WADA) সদর দপ্তর কানাডার মন্ট্রিলে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "জাতীয় অ্যান্টি-ডোপিং (সংশোধন) বিল, ২০২৬ এর অধীনে, নিম্নলিখিতগুলির মধ্যে কে ফৌজদারি জরিমানার মুখোমুখি হবেন?",
+      "options": [
+       "কোচ এবং সরবরাহকারী যারা ডোপিং সক্ষম করে",
+       "ক্রীড়াবিদরা যারা নিজেরা পদার্থ সেবন করে",
+       "ক্রীড়া ইভেন্টে দর্শক",
+       "ইভেন্ট কভারকারী ক্রীড়া সাংবাদিক"
+      ],
+      "explanation": "সংশোধনীটি বিশেষভাবে কোচ, সহায়তা কর্মী, সরবরাহকারী এবং অন্যান্যদের জন্য ফৌজদারি জরিমানা প্রবর্তন করে যারা ক্রীড়াবিদদের ডোপ নিতে সাহায্য করে।"
+     },
+     {
+      "question": "জাতীয় অ্যান্টি-ডোপিং (সংশোধন) বিল, ২০২৬ এর অধীনে, এই আইনের অধীনে অপরাধগুলির বিচার কোন আদালত দ্বারা করা হবে?",
+      "options": [
+       "ম্যাজিস্ট্রেট আদালত",
+       "উচ্চ আদালত",
+       "দায়রা আদালত",
+       "সুপ্রিম কোর্ট"
+      ],
+      "explanation": "সংশোধিত আইনের অধীনে অপরাধগুলি আমলযোগ্য, জামিন অযোগ্য হবে এবং দায়রা আদালত দ্বারা বিচার করা হবে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "संसद ने राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक 2026 पारित किया",
+    "one_liner": "संसद ने राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026 पारित किया, जिसमें डोपिंग को बढ़ावा देने वालों को अपराध की श्रेणी में लाया गया है, जबकि खुद डोपिंग करने वाले एथलीटों को आपराधिक दायित्व से छूट दी गई है।",
+    "summary": "संसद ने राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026 (National Anti-Doping (Amendment) Bill, 2026) पारित किया, जिसमें खेलों में डोपिंग को बढ़ावा देने वाले प्रशिक्षकों (कोचों), आपूर्तिकर्ताओं और सहायता कर्मियों के लिए आपराधिक दंड की शुरुआत की गई है। प्रतिबंधित पदार्थों का स्वयं सेवन करने वाले एथलीट आपराधिक आरोपों से मुक्त रहेंगे और केवल खेल प्रतिबंधों के तहत रहेंगे। यह कानून अपराधों को संज्ञेय और गैर-जमानती बनाता है, जिनकी सुनवाई सत्र न्यायालय (Court of Session) द्वारा की जाएगी, और भारतीय कानून को जनवरी 2027 से लागू होने वाले संशोधित विश्व डोपिंग रोधी संहिता के अनुरूप बनाता है।",
+    "points": [
+     "खेलों में डोपिंग को बढ़ावा देने वाले प्रशिक्षकों (कोचों), आपूर्तिकर्ताओं और सहायता कर्मचारियों को अपराधी ठहराता है।",
+     "प्रतिबंधित पदार्थों का स्वयं सेवन करने वाले एथलीट आपराधिक दायित्व से मुक्त हैं।",
+     "अपराध संज्ञेय, गैर-जमानती और सत्र न्यायालय द्वारा विचारणीय हैं।",
+     "यह कानून भारत के डोपिंग रोधी ढांचे को जनवरी 2027 से प्रभावी होने वाले WADA कोड के अनुरूप बनाता है।"
+    ],
+    "static_gk": "विश्व डोपिंग रोधी एजेंसी (World Anti-Doping Agency - WADA) का मुख्यालय मॉन्ट्रियल, कनाडा में स्थित है।",
+    "mcqs": [
+     {
+      "question": "राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026 के तहत, निम्नलिखित में से किसे आपराधिक दंड का सामना करना पड़ेगा?",
+      "options": [
+       "डोपिंग को बढ़ावा देने वाले कोच और आपूर्तिकर्ता",
+       "स्वयं पदार्थों का सेवन करने वाले एथलीट",
+       "खेल आयोजनों में दर्शक",
+       "आयोजनों को कवर करने वाले खेल पत्रकार"
+      ],
+      "explanation": "यह संशोधन विशेष रूप से उन कोचों, सहायता कर्मियों, आपूर्तिकर्ताओं और अन्य लोगों के लिए आपराधिक दंड का प्रावधान करता है जो एथलीटों को डोपिंग करने में मदद करते हैं।"
+     },
+     {
+      "question": "राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026 के तहत, अधिनियम के तहत अपराधों की सुनवाई किस अदालत द्वारा की जाएगी?",
+      "options": [
+       "मजिस्ट्रेट कोर्ट",
+       "हाई कोर्ट",
+       "सत्र न्यायालय (Court of Session)",
+       "सुप्रीम कोर्ट"
+      ],
+      "explanation": "संशोधित अधिनियम के तहत अपराध संज्ञेय, गैर-जमानती होंगे और इनकी सुनवाई सत्र न्यायालय (Court of Session) द्वारा की जाएगी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "संसदेत 'राष्ट्रीय अँटी-डोपिंग (सुधारणा) विधेयक, २०२६' मंजूर",
+    "one_liner": "संसदेने 'राष्ट्रीय अँटी-डोपिंग (सुधारणा) विधेयक, २०२६' मंजूर केले असून, डोपिंगला प्रोत्साहन देणाऱ्यांवर गुन्हेगारी कारवाईची तरतूद केली आहे, तर स्वतः अमली पदार्थ सेवन करणाऱ्या खेळाडूंना गुन्हेगारी जबाबदारीतून सूट दिली आहे.",
+    "summary": "संसदेने 'राष्ट्रीय अँटी-डोपिंग (सुधारणा) विधेयक, २०२६' (National Anti-Doping (Amendment) Bill, 2026) मंजूर केले आहे. यामध्ये क्रीडाक्षेत्रात डोपिंगला प्रोत्साहन देणारे प्रशिक्षक (coaches), पुरवठादार आणि सहाय्यक कर्मचाऱ्यांसाठी फौजदारी दंडाची तरतूद करण्यात आली आहे. स्वतः बंदी घातलेले पदार्थ सेवन करणारे खेळाडू फौजदारी आरोपांपासून मुक्त राहतील आणि त्यांच्यावर क्रीडाविषयक निर्बंध कायम राहतील. हा कायदा गुन्ह्यांना दखलपात्र (cognizable) आणि जामीनपात्र नसलेले (non-bailable) बनवतो, ज्यांची सुनावणी सत्र न्यायालयात (Court of Session) होईल. तसेच, हा कायदा जानेवारी २०२७ पासून लागू होणाऱ्या सुधारित 'जागतिक अँटी-डोपिंग कोड'शी (WADA Code) भारतीय कायदा सुसंगत करतो.",
+    "points": [
+     "खेळांमध्ये डोपिंगला मदत करणाऱ्या प्रशिक्षक, पुरवठादार आणि सहाय्यक कर्मचाऱ्यांना गुन्हेगार ठरवते.",
+     "स्वतः बंदी घातलेल्या पदार्थांचे सेवन करणाऱ्या खेळाडूंना गुन्हेगारी जबाबदारीतून सूट देण्यात आली आहे.",
+     "हे गुन्हे दखलपात्र, बिगरजामीनपात्र आणि सत्र न्यायालयाद्वारे चालवले जाण्याजोगे आहेत.",
+     "हा कायदा भारताची अँटी-डोपिंग रचना जानेवारी २०२७ पासून लागू होणाऱ्या WADA कोडशी सुसंगत करतो."
+    ],
+    "static_gk": "जागतिक अँटी-डोपिंग एजन्सीचे (WADA) मुख्यालय मॉन्ट्रियल, कॅनडा येथे आहे.",
+    "mcqs": [
+     {
+      "question": "राष्ट्रीय अँटी-डोपिंग (सुधारणा) विधेयक, २०२६ अंतर्गत, खालीलपैकी कोणावर फौजदारी दंडात्मक कारवाई होईल?",
+      "options": [
+       "डोपिंगला प्रोत्साहन देणारे प्रशिक्षक आणि पुरवठादार",
+       "स्वतः पदार्थांचे सेवन करणारे खेळाडू",
+       "क्रीडा स्पर्धांमधील प्रेक्षक",
+       "स्पर्धांचे वृत्तांकन करणारे क्रीडा पत्रकार"
+      ],
+      "explanation": "या सुधारणेत विशेषतः प्रशिक्षक, सहाय्यक कर्मचारी, पुरवठादार आणि खेळाडूंना डोपिंगसाठी मदत करणाऱ्या इतरांसाठी फौजदारी दंडाची तरतूद केली आहे."
+     },
+     {
+      "question": "राष्ट्रीय अँटी-डोपिंग (सुधारणा) विधेयक, २०२६ अंतर्गत, या कायद्याखालील गुन्ह्यांची सुनावणी कोणत्या न्यायालयात होईल?",
+      "options": [
+       "मॅजिस्ट्रेट कोर्ट",
+       "हायकोर्ट (उच्च न्यायालय)",
+       "कोर्ट ऑफ सेशन (सत्र न्यायालय)",
+       "सुप्रीम कोर्ट (सर्वोच्च न्यायालय)"
+      ],
+      "explanation": "सुधारित कायद्यांतर्गत गुन्हे दखलपात्र, बिगरजामीनपात्र असतील आणि त्यांची सुनावणी सत्र न्यायालयात (Court of Session) होईल."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Youth Affairs and Sports",
+    "short": "MYAS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "United Nations Educational Scientific and Cultural Organization",
+    "short": "UNESCO",
+    "kind": "organisation",
+    "indian": false
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of UNESCO: Paris",
+    "bn": "জাতিসংঘ শিক্ষা, বিজ্ঞান ও সংস্কৃতি সংস্থা-এর সদর দপ্তর: প্যারিস",
+    "hi": "संयुक्त राष्ट्र शैक्षिक, वैज्ञानिक और सांस्कृतिक संगठन का मुख्यालय: पेरिस",
+    "mr": "युनेस्को चे मुख्यालय: पॅरिस"
+   },
+   {
+    "en": "UNESCO was established in 1945",
+    "bn": "জাতিসংঘ শিক্ষা, বিজ্ঞান ও সংস্কৃতি সংস্থা প্রতিষ্ঠিত হয় 1945 সালে",
+    "hi": "संयुक्त राष्ट्र शैक्षिक, वैज्ञानिक और सांस्कृतिक संगठन की स्थापना: 1945",
+    "mr": "युनेस्को ची स्थापना: 1945"
+   }
+  ]
+ },
+ {
+  "id": "ed6b6de5d908",
+  "date": "2026-12-29",
+  "time": "2026-12-29T22:48+05:30",
+  "region": "gujarat",
+  "category": "national",
+  "tags": [
+   "Railways",
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Ahmedabad",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356710",
+  "answers": [
+   2,
+   3
+  ],
+  "langs": {
+   "en": {
+    "title": "Mumbai-Ahmedabad Bullet Train Project Achieves Major Milestones in 2026",
+    "one_liner": "The 508-km Mumbai–Ahmedabad Bullet Train project completed 379 km of viaduct and energized the Surat–Bilimora electrification section in 2026.",
+    "summary": "The Ministry of Railways highlighted key achievements of the 508-km Mumbai–Ahmedabad Bullet Train project in 2026. Achievements included 379 km of viaduct construction, 135 km of track works, 18 river bridges, and energisation of the Surat–Bilimora overhead electrification system. India also advanced manufacturing of its indigenous 8-car Bullet Train, designed for operating speeds up to 249 km/h, while the Sabarmati Multimodal Transport Hub received an IGBC Gold rating.",
+    "points": [
+     "Completed 379 km of viaduct and 135 km of track works on the 508-km corridor.",
+     "Surat–Bilimora section OHE system energised on 20 November 2026 using 2x25 kV traction.",
+     "Indigenous 8-car Bullet Train designed for maximum operating speed of 249 km/h.",
+     "Sabarmati Multimodal Transport Hub awarded the IGBC Gold rating for sustainability."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the maximum operating speed designed for India's indigenously developed Bullet Train?",
+      "options": [
+       "220 km/h",
+       "300 km/h",
+       "249 km/h",
+       "320 km/h"
+      ],
+      "explanation": "The indigenously developed train is designed for a maximum operating speed of up to 249 km/h, with a test speed of 280 km/h."
+     },
+     {
+      "question": "The 21-km Mumbai–Shilphata tunnel includes an undersea section beneath which body of water?",
+      "options": [
+       "Gulf of Khambhat",
+       "Malad Creek",
+       "Vasai Creek",
+       "Thane Creek"
+      ],
+      "explanation": "The 21-km Mumbai–Shilphata tunnel includes a 7-km undersea section beneath Thane Creek."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মুম্বাই-আহমেদাবাদ বুলেট ট্রেন প্রকল্প ২০২৬ সালে প্রধান মাইলফলক অর্জন করেছে",
+    "one_liner": "৫০৮ কিমি মুম্বাই-আহমেদাবাদ বুলেট ট্রেন প্রকল্প ২০২৬ সালে ৩৭৯ কিমি ভায়াডাক্ট সম্পন্ন করেছে এবং সুরাট-বিলিমোরা ইলেকট্রিফিকেশন সেকশনে বিদ্যুৎ সংযোগ দিয়েছে।",
+    "summary": "রেল মন্ত্রক ২০২৬ সালে ৫০৮ কিমি মুম্বাই-আহমেদাবাদ বুলেট ট্রেন প্রকল্পের মূল অর্জনগুলি তুলে ধরেছে। অর্জনগুলির মধ্যে রয়েছে ৩৭৯ কিমি ভায়াডাক্ট নির্মাণ, ১৩৫ কিমি ট্র্যাক কাজ, ১৮টি নদীর সেতু এবং সুরাট-বিলিমোরা ওভারহেড ইলেকট্রিফিকেশন সিস্টেমের বিদ্যুতায়ন। ভারত তার দেশীয় ৮-কার বুলেট ট্রেন তৈরি করাও এগিয়ে নিয়েছে, যা ২৪৯ কিমি/ঘণ্টা পর্যন্ত অপারেটিং গতির জন্য ডিজাইন করা হয়েছে, অন্যদিকে সবরমতি মাল্টিমোডাল ট্রান্সপোর্ট হাব আইজিবিসি গোল্ড রেটিং পেয়েছে।",
+    "points": [
+     "৫০৮ কিমি করিডোরে ৩৭৯ কিমি ভায়াডাক্ট এবং ১৩৫ কিমি ট্র্যাক কাজ সম্পন্ন হয়েছে।",
+     "২০ নভেম্বর ২০২৬ তারিখে ২x২৫ কেভি ট্র্যাকশন ব্যবহার করে সুরাট-বিলিমোরা সেকশন OHE সিস্টেমে বিদ্যুৎ দেওয়া হয়েছে।",
+     "দেশীয়ভাবে তৈরি ৮-কার বুলেট ট্রেন যার সর্বোচ্চ অপারেটিং গতি ২৪৯ কিমি/ঘণ্টা।",
+     "স্থায়িত্বের জন্য সবরমতি মাল্টিমোডাল ট্রান্সপোর্ট হাব আইজিবিসি গোল্ড রেটিং প্রদান করা হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ভারতের দেশীয়ভাবে বিকশিত বুলেট ট্রেনের জন্য সর্বোচ্চ অপারেটিং গতি কত ডিজাইন করা হয়েছে?",
+      "options": [
+       "220 কিমি/ঘণ্টা",
+       "300 কিমি/ঘণ্টা",
+       "249 কিমি/ঘণ্টা",
+       "320 কিমি/ঘণ্টা"
+      ],
+      "explanation": "দেশীয়ভাবে বিকশিত ট্রেনটি ২৮০ কিমি/ঘণ্টা পরীক্ষার গতি সহ ২৪৯ কিমি/ঘণ্টা পর্যন্ত সর্বোচ্চ অপারেটিং গতির জন্য ডিজাইন করা হয়েছে।"
+     },
+     {
+      "question": "২১ কিমি মুম্বাই-শিল্পাটা সুড়ঙ্গটি কোন জলের দেহের নিচে একটি সমুদ্রের তলদেশের অংশ অন্তর্ভুক্ত করে?",
+      "options": [
+       "খাম্বাত উপসাগর",
+       "মালাদ ক্রিক",
+       "ভাসাই ক্রিক",
+       "থানে ক্রিক"
+      ],
+      "explanation": "২১ কিমি মুম্বাই-শিল্পাটা সুড়ঙ্গটিতে থানে ক্রিকের নিচে ৭ কিমি সমুদ্রের তলদেশের অংশ রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मुंबई-अहमदाबाद बुलेट ट्रेन परियोजना ने 2026 में प्रमुख उपलब्धियां हासिल कीं",
+    "one_liner": "508 किमी लंबी मुंबई-अहमदाबाद बुलेट ट्रेन परियोजना ने 379 किमी वायाडक्ट का काम पूरा किया और 2026 में सूरत-बिलिमोरा विद्युतीकरण खंड को ऊर्जान्वित किया।",
+    "summary": "रेल मंत्रालय ने 2026 में 508 किमी लंबी मुंबई-अहमदाबाद बुलेट ट्रेन परियोजना की प्रमुख उपलब्धियों पर प्रकाश डाला। उपलब्धियों में 379 किमी वायाडक्ट निर्माण, 135 किमी ट्रैक कार्य, 18 नदी पुल और सूरत-बिलिमोरा ओवरहेड विद्युतीकरण प्रणाली का ऊर्जान्वयन शामिल था। भारत ने अपनी स्वदेशी 8-कार बुलेट ट्रेन के निर्माण को भी आगे बढ़ाया, जिसे 249 किमी/घंटा तक की परिचालन गति के लिए डिज़ाइन किया गया है, जबकि साबरमती मल्टीमॉडल ट्रांसपोर्ट हब को IGBC गोल्ड रेटिंग प्राप्त हुई।",
+    "points": [
+     "508 किमी के गलियारे पर 379 किमी वायाडक्ट और 135 किमी ट्रैक का काम पूरा किया।",
+     "सूरत-बिलिमोरा खंड OHE प्रणाली को 20 नवंबर 2026 को 2x25 kV ट्रैक्शन का उपयोग करके ऊर्जान्वित किया गया।",
+     "249 किमी/घंटा की अधिकतम परिचालन गति के लिए डिज़ाइन की गई स्वदेशी 8-कार बुलेट ट्रेन।",
+     "साबरमती मल्टीमॉडल ट्रांसपोर्ट हब को स्थिरता के लिए IGBC गोल्ड रेटिंग से सम्मानित किया गया।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "भारत की स्वदेशी रूप से विकसित बुलेट ट्रेन के लिए अधिकतम परिचालन गति कितनी डिज़ाइन की गई है?",
+      "options": [
+       "220 किमी/घंटा",
+       "300 किमी/घंटा",
+       "249 किमी/घंटा",
+       "320 किमी/घंटा"
+      ],
+      "explanation": "स्वदेशी रूप से विकसित ट्रेन को 249 किमी/घंटा तक की अधिकतम परिचालन गति के लिए डिज़ाइन किया गया है, जिसकी परीक्षण गति 280 किमी/घंटा है।"
+     },
+     {
+      "question": "21 किमी लंबी मुंबई-शिल्फाटा सुरंग में किस जल निकाय के नीचे एक समुद्र के नीचे का खंड शामिल है?",
+      "options": [
+       "खंभात की खाड़ी",
+       "मलाड क्रीक",
+       "वसई क्रीक",
+       "ठाणे क्रीक"
+      ],
+      "explanation": "21 किमी लंबी मुंबई-शिल्फाटा सुरंग में ठाणे क्रीक के नीचे 7 किमी का समुद्र के नीचे का खंड शामिल है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "मुंबई-अहमदाबाद बुलेट ट्रेन प्रकल्पाने २०२६ मध्ये गाठले महत्त्वाचे टप्पे",
+    "one_liner": "५०८ किमी लांबीच्या मुंबई-अहमदाबाद बुलेट ट्रेन प्रकल्पाने २०२६ मध्ये ३७९ किमीचे बायडक्ट (viaduct) पूर्ण केले आणि सुरत-बिलिमोरा विद्युतीकरण टप्पा कार्यान्वित केला.",
+    "summary": "रेल्वे मंत्रालयाने २०२६ मध्ये ५०८ किमीच्या मुंबई-अहमदाबाद बुलेट ट्रेन प्रकल्पाच्या प्रमुख यशोगाथांवर प्रकाश टाकला. यामध्ये ३७९ किमी व्हायडक्ट (viaduct) बांधकाम, १३५ किमी ट्रॅकचे काम, १८ नदीवरील पूल आणि सुरत-बिलिमोरा ओव्हरहेड विद्युतीकरण यंत्रणा कार्यान्वित करणे समाविष्ट होते. भारताने ताशी २४९ किमी वेगाने धावण्यासाठी डिझाइन केलेल्या स्वदेशी ८-कार बुलेट ट्रेनच्या निर्मितीतही प्रगती केली, तर साबरमती मल्टीमोडल ट्रान्सपोर्ट हबला IGBC गोल्ड रेटिंग मिळाले.",
+    "points": [
+     "५०८ किमीच्या कॉरिडॉरवर ३७९ किमी व्हायडक्ट आणि १३५ किमी ट्रॅकचे काम पूर्ण केले.",
+     "२० नोव्हेंबर २०२६ रोजी २x२५ kV ट्रॅक्शनचा वापर करून सुरत-बिलिमोरा विभागातील OHE प्रणाली ऊर्जान्वित केली.",
+     "स्वदेशी ८-कार बुलेट ट्रेन ताशी २४९ किमीच्या कमाल वेगासाठी डिझाइन केली आहे.",
+     "साबरमती मल्टीमोडल ट्रान्सपोर्ट हबला शाश्वततेसाठी IGBC गोल्ड रेटिंग प्रदान करण्यात आले."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "भारताने स्वदेशी बनावटीच्या बुलेट ट्रेनसाठी कमाल कार्यगती (operating speed) किती डिझाइन केली आहे?",
+      "options": [
+       "२२० किमी/तास",
+       "३०० किमी/तास",
+       "२४९ किमी/तास",
+       "३२० किमी/तास"
+      ],
+      "explanation": "स्वदेशी विकसित केलेली ट्रेन ताशी २४९ किमीच्या कमाल कार्यगतीसाठी डिझाइन केली आहे, ज्याची चाचणी गती ताशी २८० किमी आहे."
+     },
+     {
+      "question": "२१ किमी लांबीच्या मुंबई-शिळफाटा बोगद्यात कोणत्या जलाशयाखालील सागरी बोगद्याचा (undersea section) समावेश आहे?",
+      "options": [
+       "खंबातचे आखात (Gulf of Khambhat)",
+       "मालाड खाडी (Malad Creek)",
+       "वसई खाडी (Vasai Creek)",
+       "ठाणे खाडी (Thane Creek)"
+      ],
+      "explanation": "२१ किमीच्या मुंबई-शिळफाटा बोगद्यात ठाणे खाडीखालील ७ किमीच्या सागरी बोगद्याचा (undersea section) समावेश आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Railways",
+    "short": "MoR",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Ministry of Railways was established in 1905",
+    "bn": "রেল মন্ত্রক প্রতিষ্ঠিত হয় 1905 সালে",
+    "hi": "रेल मंत्रालय की स्थापना: 1905",
+    "mr": "भारतीय रेल्वे मंत्रालय ची स्थापना: 1905"
+   }
+  ]
+ },
+ {
+  "id": "6c284f10ff40",
+  "date": "2026-12-29",
+  "time": "2026-12-29T22:48+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "RBI",
+  "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "RBI Imposes ₹15 Lakh Penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank",
+    "one_liner": "The RBI imposed a monetary penalty of ₹15 lakh on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Karnataka.",
+    "summary": "The Reserve Bank of India imposed a monetary penalty of ₹15 lakh on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka, via an order dated December 24, 2026. The action was taken under Section 47A(1)(c) of the Banking Regulation Act, 1949. The bank failed to submit copies of its financial accounts, balance sheet, and auditor's report for FY 2025-26 within the stipulated timeline.",
+    "points": [
+     "RBI penalised Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith ₹15 lakh on December 24, 2026.",
+     "The bank violated Section 31 read with Section 56 of the Banking Regulation Act, 1949.",
+     "The bank failed to submit its FY 2025-26 balance sheet and auditor's report within the prescribed timeline.",
+     "Action was taken in exercise of powers under Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What monetary penalty was imposed by the RBI on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga?",
+      "options": [
+       "₹10 lakh",
+       "₹15 lakh",
+       "₹20 lakh",
+       "₹35 lakh"
+      ],
+      "explanation": "The RBI imposed a monetary penalty of ₹15 lakh on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka."
+     },
+     {
+      "question": "Under which statutory provisions was the penalty imposed on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith for delayed submission of FY 2025-26 accounts?",
+      "options": [
+       "Section 20 read with Section 56 of BR Act",
+       "Section 31 read with Section 56 of BR Act",
+       "Section 35A of BR Act",
+       "Section 42 of RBI Act"
+      ],
+      "explanation": "The bank was penalised for contravention of Section 31 read with Section 56 of the Banking Regulation Act, 1949."
+     }
+    ]
+   },
+   "bn": {
+    "title": "শ্রী ছত্রপতি শিবাজী মহারাজ সমবায় ব্যাঙ্কের ওপর ১৫ লক্ষ টাকা জরিমানা করল RBI",
+    "one_liner": "কর্ণাটকের শ্রী ছত্রপতি শিবাজী মহারাজ সমবায় ব্যাঙ্ক নিয়ামিতের ওপর ১৫ লক্ষ টাকার আর্থিক জরিমানা আরোপ করল RBI।",
+    "summary": "রিজার্ভ ব্যাঙ্ক অফ ইন্ডিয়া (RBI) ২০২৬ সালের ২৪ ডিসেম্বর তারিখের একটি আদেশের মাধ্যমে কর্ণাটকের গুলবার্গের শ্রী ছত্রপতি শিবাজী মহারাজ সমবায় ব্যাঙ্ক নিয়ামিতের ওপর ১৫ লক্ষ টাকার আর্থিক জরিমানা আরোপ করেছে। ১৯৪৯ সালের ব্যাঙ্কিং রেগুলেশন অ্যাক্টের ৪৭এ(১)(সি) ধারার অধীনে এই ব্যবস্থা নেওয়া হয়েছে। ব্যাঙ্কটি নির্ধারিত সময়ের মধ্যে ২০২৫-২৬ অর্থবর্ষের আর্থিক অ্যাকাউন্ট, ব্যালেন্স শিট এবং ঋণদাতার বা অডিটর রিপোর্ট জমা দিতে ব্যর্থ হয়েছে।",
+    "points": [
+     "RBI ২০২৬ সালের ২৪ ডিসেম্বর শ্রী ছত্রপতি শিবাজী মহারাজ সমবায় ব্যাঙ্ক নিয়ামিতকে ১৫ লক্ষ টাকা জরিমানা করেছে।",
+     "ব্যাঙ্কটি ১৯৪৯ সালের ব্যাঙ্কিং রেগুলেশন অ্যাক্টের ৫৬ ধারার সাথে পঠিত ৩১ ধারা লঙ্ঘন করেছে।",
+     "ব্যাঙ্কটি নির্ধারিত সময়সীমার মধ্যে তার ২০২৫-২৬ অর্থবর্ষের ব্যালেন্স শিট এবং অডিটর রিপোর্ট জমা দিতে ব্যর্থ হয়েছে।",
+     "বিআর (BR) অ্যাক্টের ৪৬(৪)(আই) এবং ৫৬ ধারার সাথে পঠিত ৪৭এ(১)(সি) ধারার অধীনে প্রদত্ত ক্ষমতা প্রয়োগ করে এই ব্যবস্থা নেওয়া হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "গুলবার্গের শ্রী ছত্রপতি শিবাজী মহারাজ সমবায় ব্যাঙ্ক নিয়ামিতের ওপর RBI কী পরিমাণ আর্থিক জরিমানা আরোপ করেছে?",
+      "options": [
+       "১০ লক্ষ টাকা",
+       "১৫ লক্ষ টাকা",
+       "২০ লক্ষ টাকা",
+       "৩৫ লক্ষ টাকা"
+      ],
+      "explanation": "RBI কর্ণাটকের গুলবার্গের শ্রী ছত্রপতি শিবাজী মহারাজ সমবায় ব্যাঙ্ক নিয়ামিতের ওপর ১৫ লক্ষ টাকার আর্থিক জরিমানা আরোপ করেছে।"
+     },
+     {
+      "question": "২০২৫-২৬ অর্থবর্ষের অ্যাকাউন্ট দেরিতে জমা দেওয়ার কারণে কোন আইনি বিধানের অধীনে শ্রী ছত্রপতি শিবাজী মহারাজ সমবায় ব্যাঙ্ক নিয়ামিতের ওপর জরিমানা আরোপ করা হয়েছিল?",
+      "options": [
+       "বিআর অ্যাক্টের ৫৬ ধারার সাথে পঠিত ২০ ধারা",
+       "বিআর অ্যাক্টের ৫৬ ধারার সাথে পঠিত ৩১ ধারা",
+       "বিআর অ্যাক্টের ৩৫এ ধারা",
+       "RBI অ্যাক্টের ৪২ ধারা"
+      ],
+      "explanation": "১৯৪৯ সালের ব্যাঙ্কিং রেগুলেশন অ্যাক্টের ৫৬ ধারার সাথে পঠিত ৩১ ধারা লঙ্ঘনের জন্য ব্যাঙ্কটিকে জরিমানা করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आरबीआई ने श्री छत्रपति शिवाजी महाराज सहकारी बैंक पर 15 लाख रुपये का जुर्माना लगाया",
+    "one_liner": "आरबीआई ने कर्नाटक के श्री छत्रपति शिवाजी महाराज सहकारी बैंक नियमीत पर 15 लाख रुपये का मौद्रिक जुर्माना लगाया।",
+    "summary": "भारतीय रिजर्व बैंक (RBI) ने 24 दिसंबर 2026 के एक आदेश के माध्यम से गुलबर्गा, कर्नाटक के श्री छत्रपति शिवाजी महाराज सहकारी बैंक नियमीत पर 15 लाख रुपये का मौद्रिक जुर्माना लगाया। यह कार्रवाई बैंकिंग विनियमन अधिनियम, 1949 की धारा 47A(1)(c) के तहत की गई। यह बैंक वित्त वर्ष 2025-26 के लिए अपने वित्तीय खातों, बैलेंस शीट और ऑडिटर की रिपोर्ट की प्रतियां निर्धारित समय सीमा के भीतर जमा करने में विफल रहा था।",
+    "points": [
+     "आरबीआई ने 24 दिसंबर 2026 को श्री छत्रपति शिवाजी महाराज सहकारी बैंक नियमीत पर 15 लाख रुपये का जुर्माना लगाया।",
+     "बैंक ने बैंकिंग विनियमन अधिनियम, 1949 की धारा 56 के साथ पठित धारा 31 का उल्लंघन किया।",
+     "बैंक निर्धारित समय सीमा के भीतर अपनी वित्त वर्ष 2025-26 की बैलेंस शीट और ऑडिटर की रिपोर्ट जमा करने में विफल रहा।",
+     "यह कार्रवाई बीआर (BR) अधिनियम की धाराओं 46(4)(i) और 56 के साथ पठित धारा 47A(1)(c) के तहत प्रद शक्तियों का उपयोग करके की गई।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "आरबीआई द्वारा गुलबर्गा के श्री छत्रपति शिवाजी महाराज सहकारी बैंक नियमीत पर कितना मौद्रिक जुर्माना लगाया गया?",
+      "options": [
+       "10 लाख रुपये",
+       "15 लाख रुपये",
+       "20 लाख रुपये",
+       "35 लाख रुपये"
+      ],
+      "explanation": "आरबीआई ने गुलबर्गा, कर्नाटक के श्री छत्रपति शिवाजी महाराज सहकारी बैंक नियमीत पर 15 लाख रुपये का मौद्रिक जुर्माना लगाया।"
+     },
+     {
+      "question": "वित्त वर्ष 2025-26 के खातों को प्रस्तुत करने में देरी के लिए श्री छत्रपति शिवाजी महाराज सहकारी बैंक नियमीत पर किस विधिक प्रावधान के तहत जुर्माना लगाया गया?",
+      "options": [
+       "बीआर अधिनियम की धारा 56 के साथ पठित धारा 20",
+       "बीआर अधिनियम की धारा 56 के साथ पठित धारा 31",
+       "बीआर अधिनियम की धारा 35A",
+       "आरबीआई अधिनियम की धारा 42"
+      ],
+      "explanation": "बैंक को बैंकिंग विनियमन अधिनियम, 1949 की धारा 56 के साथ पठित धारा 31 के उल्लंघन के लिए दंडित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "RBI कडून श्री छत्रपती शिवाजी महाराज सहकारी बँकेवर १५ लाख रुपयांचा दंड",
+    "one_liner": "RBI ने श्री छत्रपती शिवाजी महाराज सहकारी बँक नियमित, कर्नाटक यांच्यावर १५ लाख रुपयांचा आर्थिक दंड ठोठावला आहे.",
+    "summary": "भारतीय रिझर्व्ह बँकेने (Reserve Bank of India - RBI) २४ डिसेंबर २०२६ रोजीच्या आदेशाद्वारे श्री छत्रपती शिवाजी महाराज सहकारी बँक नियमित, गुलबर्गा, कर्नाटक यांच्यावर १५ लाख रुपयांचा आर्थिक दंड ठोठावला. ही कारवाई बँकिंग नियमन कायदा, १९४९ च्या कलम ४७A(१)(c) अंतर्गत करण्यात आली. बँकेने आर्थिक वर्ष २०२५-२६ साठी आपले आर्थिक खाते, ताळेबंद (balance sheet) आणि लेखापरीक्षक अहवालाच्या (auditor's report) प्रती विहित मुदतीत सादर केल्या नाहीत.",
+    "points": [
+     "RBI ने २४ डिसेंबर २०२६ रोजी श्री छत्रपती शिवाजी महाराज सहकारी बँक नियमित यांच्यावर १५ लाख रुपयांचा दंड ठोठावला.",
+     "बँकेने बँकिंग नियमन कायदा, १९४९ च्या कलम ५६ सह वाचल्या जाणाऱ्या कलम ३१ चे उल्लंघन केले.",
+     "बँकेने आर्थिक वर्ष २०२५-२६ चा ताळेबंद आणि लेखापरीक्षक अहवाल विहित मुदतीत सादर केला नाही.",
+     "बँकिंग नियमन कायद्याच्या कलम ४६(४)(i) आणि ५६ सह वाचल्या जाणाऱ्या कलम ४७A(१)(c) अंतर्गत मिळालेल्या अधिकारांचा वापर करून ही कारवाई करण्यात आली."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "RBI ने श्री छत्रपती शिवाजी महाराज सहकारी बँक नियमित, गुलबर्गा यांच्यावर किती आर्थिक दंड ठोठावला?",
+      "options": [
+       "१० लाख रुपये",
+       "१५ लाख रुपये",
+       "२० लाख रुपये",
+       "३५ लाख रुपये"
+      ],
+      "explanation": "RBI ने श्री छत्रपती शिवाजी महाराज सहकारी बँक नियमित, गुलबर्गा, कर्नाटक यांच्यावर १५ लाख रुपयांचा आर्थिक दंड ठोठावला."
+     },
+     {
+      "question": "आर्थिक वर्ष २०२५-२६ चे हिशोब सादर करण्यास उशीर केल्याबद्दल श्री छत्रपती शिवाजी महाराज सहकारी बँक नियमित यांच्यावर कोणत्या वैधानिक कलमांनुसार दंड ठोठावण्यात आला?",
+      "options": [
+       "बँकिंग नियमन कायद्याचे कलम ५६ सह कलम २०",
+       "बँकिंग नियमन कायद्याचे कलम ५६ सह कलम ३१",
+       "बँकिंग नियमन कायद्याचे कलम ३५A",
+       "RBI कायद्याचे कलम ४२"
+      ],
+      "explanation": "बँकिंग नियमन कायदा, १९४९ च्या कलम ५६ सह वाचल्या जाणाऱ्या कलम ३१ चे उल्लंघन केल्याबद्दल बँकेला दंड ठोठावण्यात आला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Reserve Bank of India",
+    "short": "RBI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": [
+   {
+    "en": "Headquarters of Reserve Bank of India: Mumbai",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক-এর সদর দপ্তর: মুম্বই",
+    "hi": "भारतीय रिज़र्व बैंक का मुख्यालय: मुम्बई",
+    "mr": "भारतीय रिझर्व्ह बँक चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Reserve Bank of India was established in 1935",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক প্রতিষ্ঠিত হয় 1935 সালে",
+    "hi": "भारतीय रिज़र्व बैंक की स्थापना: 1935",
+    "mr": "भारतीय रिझर्व्ह बँक ची स्थापना: 1935"
+   }
+  ]
+ },
+ {
+  "id": "d9e1334079c2",
+  "date": "2026-12-29",
+  "time": "2026-12-29T22:48+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "RBI",
+  "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "RBI Penalises Sree Harihareshwara Urban Co-operative Bank ₹10 Lakh",
+    "one_liner": "RBI imposed a monetary penalty of ₹10 lakh on Sree Harihareshwara Urban Co-operative Bank Limited, Karnataka.",
+    "summary": "The Reserve Bank of India issued an order on December 24, 2026, imposing a monetary penalty of ₹10 lakh on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka. The penalty was enforced for contravention of Section 31 read with Section 56 of the Banking Regulation Act, 1949, as the bank failed to submit its accounts, balance sheet, and auditor's report for FY 2025-26 on time.",
+    "points": [
+     "Monetary penalty of ₹10 lakh imposed on Sree Harihareshwara Urban Co-operative Bank Limited.",
+     "Penalty order was issued by RBI on December 24, 2026.",
+     "The bank contravened Section 31 read with Section 56 of the Banking Regulation Act, 1949.",
+     "Bank failed to submit FY 2025-26 accounts and auditor's report within prescribed timeline."
+    ],
+    "static_gk": "The Banking Regulation Act was enacted in 1949 and governs the functioning of commercial and co-operative banks in India.",
+    "mcqs": [
+     {
+      "question": "How much penalty was levied by RBI on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar?",
+      "options": [
+       "₹5 lakh",
+       "₹10 lakh",
+       "₹15 lakh",
+       "₹35 lakh"
+      ],
+      "explanation": "RBI imposed a monetary penalty of ₹10 lakh on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka."
+     },
+     {
+      "question": "Sree Harihareshwara Urban Co-operative Bank Limited was penalised for failing to submit which documents for FY 2025-26?",
+      "options": [
+       "KYC compliance certificates",
+       "Risk assessment reports",
+       "Accounts, balance sheet, and auditor's report",
+       "Priority sector lending statements"
+      ],
+      "explanation": "The bank failed to submit copies of its accounts and balance sheet together with the auditor's report for FY 2025-26 within the prescribed timeline."
+     }
+    ]
+   },
+   "bn": {
+    "title": "শ্রী হরিহরেশ্বর আরবান কো-অপারেটিভ ব্যাঙ্ককে ১০ লক্ষ টাকা জরিমানা করল RBI",
+    "one_liner": "RBI কর্ণাটকের শ্রী হরিহরেশ্বর আরবান কো-অপারেটিভ ব্যাঙ্ক লিমিটেডের ওপর ১০ লক্ষ টাকার আর্থিক জরিমানা আরোপ করেছে।",
+    "summary": "রিজার্ভ ব্যাঙ্ক অফ ইন্ডিয়া ২০২৬ সালের ২৪ ডিসেম্বর একটি আদেশ জারি করে কর্ণাটকের হরিহরের শ্রী হরিহরেশ্বর আরবান কো-অপারেটিভ ব্যাঙ্ক লিমিটেডের ওপর ১০ লক্ষ টাকার আর্থিক জরিমানা আরোপ করেছে। ১৯৪৯ সালের ব্যাঙ্কিং রেগুলেশন অ্যাক্টের ৫৬ ধারার সাথে পঠিত ৩১ ধারা লঙ্ঘনের জন্য এই জরিমানা কার্যকর করা হয়, কারণ ব্যাঙ্কটি সময়মতো তার অ্যাকাউন্ট, ব্যালেন্স শিট এবং ২০২৫-২৬ অর্থবর্ষের অডিটর রিপোর্ট জমা দিতে ব্যর্থ হয়েছিল।",
+    "points": [
+     "শ্রী হরিহরেশ্বর আরবান কো-অপারেটিভ ব্যাঙ্ক লিমিটেডের ওপর ১০ লক্ষ টাকার আর্থিক জরিমানা আরোপ করা হয়েছে।",
+     "RBI দ্বারা ২০২৬ সালের ২৪ ডিসেম্বর জরিমানার আদেশ জারি করা হয়েছিল।",
+     "ব্যাঙ্কটি ১৯৪৯ সালের ব্যাঙ্কিং রেগুলেশন অ্যাক্টের ৫৬ ধারার সাথে পঠিত ৩১ ধারা লঙ্ঘন করেছে।",
+     "ব্যাঙ্কটি নির্ধারিত সময়সীমার মধ্যে ২০২৫-২৬ অর্থবর্ষের অ্যাকাউন্ট এবং অডিটর রিপোর্ট জমা দিতে ব্যর্থ হয়েছে।"
+    ],
+    "static_gk": "ব্যাঙ্কিং রেগুলেশন অ্যাক্ট ১৯৪৯ সালে প্রণীত হয় এবং ভারতে বাণিজ্যিক ও সমবায় ব্যাঙ্কগুলির কার্যকারিতা নিয়ন্ত্রণ করে।",
+    "mcqs": [
+     {
+      "question": "হরিহরের শ্রী হরিহরেশ্বর আরবান কো-অপারেটিভ ব্যাঙ্ক লিমিটেডকে RBI কত টাকা জরিমানা করেছে?",
+      "options": [
+       "৫ লক্ষ টাকা",
+       "১০ লক্ষ টাকা",
+       "১৫ লক্ষ টাকা",
+       "৩৫ লক্ষ টাকা"
+      ],
+      "explanation": "RBI কর্ণাটকের হরিহরের শ্রী হরিহরেশ্বর আরবান কো-অপারেটিভ ব্যাঙ্ক লিমিটেডের ওপর ১০ লক্ষ টাকার আর্থিক জরিমানা আরোপ করেছে।"
+     },
+     {
+      "question": "২০২৫-২৬ অর্থবর্ষের জন্য কোন নথি জমা দিতে ব্যর্থ হওয়ার কারণে শ্রী হরিহরেশ্বর আরবান কো-অপারেটিভ ব্যাঙ্ক লিমিটেডকে জরিমানা করা হয়েছিল?",
+      "options": [
+       "KYC কমপ্লায়েন্স সার্টিফিকেট",
+       "ঝুঁকি মূল্যায়ন প্রতিবেদন",
+       "অ্যাকাউন্ট, ব্যালেন্স শিট এবং অডিটর রিপোর্ট",
+       "অগ্রাধিকার প্রাপ্ত ক্ষেত্র ঋণদান বা প্রাইওরিটি সেক্টর লেন্ডিং বিবৃতি"
+      ],
+      "explanation": "ব্যাঙ্কটি নির্ধারিত সময়সীমার মধ্যে অডিটর রিপোর্টের সাথে তার অ্যাকাউন্ট এবং ব্যালেন্স শিটের অনুলিপি জমা দিতে ব্যর্থ হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आरबीआई ने श्री हरिहरेश्वर अर्बन को-ऑपरेटिव बैंक पर 10 लाख रुपये का जुर्माना लगाया",
+    "one_liner": "आरबीआई ने कर्नाटक के श्री हरिहरेश्वर अर्बन को-ऑपरेटिव बैंक लिमिटेड पर 10 लाख रुपये का मौद्रिक जुर्माना लगाया।",
+    "summary": "भारतीय रिजर्व बैंक ने 24 दिसंबर 2026 को एक आदेश जारी कर हरिहर, कर्नाटक के श्री हरिहरेश्वर अर्बन को-ऑपरेटिव बैंक लिमिटेड पर 10 लाख रुपये का मौद्रिक जुर्माना लगाया। यह जुर्माना बैंकिंग विनियमन अधिनियम, 1949 की धारा 56 के साथ पठित धारा 31 के उल्लंघन के लिए लगाया गया, क्योंकि बैंक अपने खाते, बैलेंस शीट और वित्त वर्ष 2025-26 के लिए ऑडिटर की रिपोर्ट समय पर जमा करने में विफल रहा था।",
+    "points": [
+     "श्री हरिहरेश्वर अर्बन को-ऑपरेटिव बैंक लिमिटेड पर 10 लाख रुपये का मौद्रिक जुर्माना लगाया गया।",
+     "जुर्माने का आदेश आरबीआई द्वारा 24 दिसंबर 2026 को जारी किया गया था।",
+     "बैंक ने बैंकिंग विनियमन अधिनियम, 1949 की धारा 56 के साथ पठित धारा 31 का उल्लंघन किया।",
+     "बैंक निर्धारित समय सीमा के भीतर वित्त वर्ष 2025-26 के खाते और ऑडिटर की रिपोर्ट जमा करने में विफल रहा।"
+    ],
+    "static_gk": "बैंकिंग विनियमन अधिनियम 1949 में अधिनियमित किया गया था और यह भारत में वाणिज्यिक और सहकारी बैंकों के कामकाज को नियंत्रित करता है।",
+    "mcqs": [
+     {
+      "question": "हरिहर के श्री हरिहरेश्वर अर्बन को-ऑपरेटिव बैंक लिमिटेड पर आरबीआई द्वारा कितना जुर्माना लगाया गया?",
+      "options": [
+       "5 लाख रुपये",
+       "10 लाख रुपये",
+       "15 लाख रुपये",
+       "35 लाख रुपये"
+      ],
+      "explanation": "आरबीआई ने हरिहर, कर्नाटक के श्री हरिहरेश्वर अर्बन को-ऑपरेटिव बैंक लिमिटेड पर 10 लाख रुपये का मौद्रिक जुर्माना लगाया।"
+     },
+     {
+      "question": "श्री हरिहरेश्वर अर्बन को-ऑपरेटिव बैंक लिमिटेड को वित्त वर्ष 2025-26 के लिए कौन से दस्तावेज प्रस्तुत करने में विफल रहने पर दंडित किया गया?",
+      "options": [
+       "केवाईसी (KYC) अनुपालन प्रमाण पत्र",
+       "जोखिम मूल्यांकन रिपोर्ट",
+       "खाते, बैलेंस शीट और ऑडिटर की रिपोर्ट",
+       "प्राथमिकता प्राप्त क्षेत्र को ऋण (Priority Sector Lending) विवरण"
+      ],
+      "explanation": "बैंक निर्धारित समय सीमा के भीतर वित्त वर्ष 2025-26 के लिए ऑडिटर की रिपोर्ट के साथ अपने खातों और बैलेंस शीट की प्रतियां जमा करने में विफल रहा।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "RBI कडून श्री हरिहरेश्वर अर्बन को-ऑपरेटिव्ह बँकेला १० लाख रुपयांचा दंड",
+    "one_liner": "RBI ने श्री हरिहरेश्वर अर्बन को-ऑपरेटिव्ह बँक लिमिटेड, कर्नाटक यांच्यावर १० लाख रुपयांचा आर्थिक दंड ठोठावला.",
+    "summary": "रिझर्व्ह बँक ऑफ इंडियाने २४ डिसेंबर २०२६ रोजी आदेश जारी करून श्री हरिहरेश्वर अर्बन को-ऑपरेटिव्ह बँक लिमिटेड, हरिहर, कर्नाटक यांच्यावर १० लाख रुपयांचा आर्थिक दंड ठोठावला. बँकेने आर्थिक वर्ष २०२५-२६ चे हिशोब, ताळेबंद आणि लेखापरीक्षक अहवाल वेळेवर सादर न केल्यामुळे बँकिंग नियमन कायदा, १९४९ च्या कलम ५६ सह वाचल्या जाणाऱ्या कलम ३१ च्या उल्लंघनासाठी हा दंड लागू करण्यात आला.",
+    "points": [
+     "श्री हरिहरेश्वर अर्बन को-ऑपरेटिव्ह बँक लिमिटेडवर १० लाख रुपयांचा आर्थिक दंड ठोठावण्यात आला.",
+     "RBI ने २४ डिसेंबर २०२६ रोजी दंडाचा आदेश जारी केला.",
+     "बँकेने बँकिंग नियमन कायदा, १९४९ च्या कलम ५६ सह वाचल्या जाणाऱ्या कलम ३१ चे उल्लंघन केले.",
+     "बँक आर्थिक वर्ष २०२५-२६ चे हिशोब आणि लेखापरीक्षक अहवाल विहित मुदतीत सादर करण्यात अपयशी ठरली."
+    ],
+    "static_gk": "बँकिंग नियमन कायदा १९४९ मध्ये संमत करण्यात आला होता आणि तो भारतातील व्यावसायिक आणि सहकारी बँकांच्या कामकाजाचे नियंत्रण करतो.",
+    "mcqs": [
+     {
+      "question": "RBI ने श्री हरिहरेश्वर अर्बन को-ऑपरेटिव्ह बँक लिमिटेड, हरिहर यांच्यावर किती दंड ठोठावला?",
+      "options": [
+       "५ लाख रुपये",
+       "१० लाख रुपये",
+       "१५ लाख रुपये",
+       "३५ लाख रुपये"
+      ],
+      "explanation": "RBI ने श्री हरिहरेश्वर अर्बन को-ऑपरेटिव्ह बँक लिमिटेड, हरिहर, कर्नाटक यांच्यावर १० लाख रुपयांचा आर्थिक दंड ठोठावला."
+     },
+     {
+      "question": "श्री हरिहरेश्वर अर्बन को-ऑपरेटिव्ह बँक लिमिटेडला आर्थिक वर्ष २०२५-२६ साठी कोणती कागदपत्रे सादर न केल्याबद्दल दंड ठोठावण्यात आला?",
+      "options": [
+       "केवायसी (KYC) अनुपालन प्रमाणपत्रे",
+       "जोखीम मूल्यांकन अहवाल",
+       "खाती, ताळेबंद आणि लेखापरीक्षक अहवाल",
+       "प्राधान्य क्षेत्र कर्ज विवरणे"
+      ],
+      "explanation": "बँकेने आर्थिक वर्ष २०२५-२६ साठी आपल्या खात्यांच्या आणि ताळेबंदाच्या प्रती लेखापरीक्षक अहवालासह विहित मुदतीत सादर केल्या नाहीत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Reserve Bank of India",
+    "short": "RBI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Sree Harihareshwara Urban Co-operative Bank Limited",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": [
+   {
+    "en": "Headquarters of Reserve Bank of India: Mumbai",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক-এর সদর দপ্তর: মুম্বই",
+    "hi": "भारतीय रिज़र्व बैंक का मुख्यालय: मुम्बई",
+    "mr": "भारतीय रिझर्व्ह बँक चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Reserve Bank of India was established in 1935",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক প্রতিষ্ঠিত হয় 1935 সালে",
+    "hi": "भारतीय रिज़र्व बैंक की स्थापना: 1935",
+    "mr": "भारतीय रिझर्व्ह बँक ची स्थापना: 1935"
+   }
+  ]
+ },
+ {
+  "id": "e22d67f784ba",
+  "date": "2026-12-29",
+  "time": "2026-12-29T22:48+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "RBI",
+  "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "RBI Penalises Aroodh Jyoti Pattana Sahakara Bank ₹5 Lakh",
+    "one_liner": "The RBI imposed a monetary penalty of ₹5 lakh on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Karnataka.",
+    "summary": "The Reserve Bank of India imposed a monetary penalty of ₹5 lakh on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka, by an order dated December 24, 2026. The action was taken under Section 47A(1)(c) of the Banking Regulation Act, 1949, due to non-compliance with Section 31 read with Section 56. The bank failed to submit its balance sheet and auditor report for FY 2025-26 in time.",
+    "points": [
+     "RBI penalised Aroodh Jyoti Pattana Sahakara Bank Niyamitha ₹5 lakh on December 24, 2026.",
+     "Action was taken for contravening Section 31 read with Section 56 of the Banking Regulation Act, 1949.",
+     "The bank failed to submit its financial statements and auditor report for FY 2025-26 within prescribed timeline.",
+     "Penalty was imposed under powers granted by Section 47A(1)(c) of the BR Act."
+    ],
+    "static_gk": "Co-operative banks in India are supervised by the RBI under the Banking Regulation Act, 1949 (As Applicable to Co-operative Societies).",
+    "mcqs": [
+     {
+      "question": "What is the monetary penalty imposed by RBI on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani?",
+      "options": [
+       "₹5 lakh",
+       "₹10 lakh",
+       "₹15 lakh",
+       "₹35 lakh"
+      ],
+      "explanation": "RBI imposed a monetary penalty of ₹5 lakh on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka."
+     },
+     {
+      "question": "Which provision of the Banking Regulation Act, 1949, was contravened by Aroodh Jyoti Pattana Sahakara Bank Niyamitha?",
+      "options": [
+       "Section 20 read with Section 56",
+       "Section 31 read with Section 56",
+       "Section 45ZA",
+       "Section 11(1)"
+      ],
+      "explanation": "The penalty was imposed for contravention of Section 31 read with Section 56 of the Banking Regulation Act, 1949."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আরোঢ় জ্যোতি পট্টনা সহকার ব্যাঙ্ককে ৫ লক্ষ টাকা জরিমানা করল RBI",
+    "one_liner": "RBI কর্ণাটকের আরোঢ় জ্যোতি পট্টনা সহকার ব্যাঙ্ক নিয়ামিতার ওপর ৫ লক্ষ টাকার আর্থিক জরিমানা আরোপ করেছে।",
+    "summary": "রিজার্ভ ব্যাঙ্ক অফ ইন্ডিয়া ২০২৬ সালের ২৪ ডিসেম্বরের একটি আদেশের মাধ্যমে কর্ণাটকের আথানির আরোঢ় জ্যোতি পট্টনা সহকার ব্যাঙ্ক নিয়ামিতার ওপর ৫ লক্ষ টাকার আর্থিক জরিমানা আরোপ করেছে। ৫৬ ধারার সাথে পঠিত ৩১ ধারা মেনে না চলার কারণে ১৯৪৯ সালের ব্যাঙ্কিং রেগুলেশন অ্যাক্টের ৪৭এ(১)(সি) ধারার অধীনে এই ব্যবস্থা নেওয়া হয়েছে। ব্যাঙ্কটি সময়মতো ২০২৫-২৬ অর্থবর্ষের ব্যালেন্স শিট এবং অডিটর রিপোর্ট জমা দিতে ব্যর্থ হয়েছে।",
+    "points": [
+     "RBI ২০২৬ সালের ২৪ ডিসেম্বর আরোঢ় জ্যোতি পট্টনা সহকার ব্যাঙ্ক নিয়ামিতাকে ৫ লক্ষ টাকা জরিমানা করেছে।",
+     "১৯৪৯ সালের ব্যাঙ্কিং রেগুলেশন অ্যাক্টের ৫৬ ধারার সাথে পঠিত ৩১ ধারা লঙ্ঘনের জন্য এই ব্যবস্থা নেওয়া হয়েছে।",
+     "ব্যাঙ্কটি নির্ধারিত সময়সীমার মধ্যে ২০২৫-২৬ অর্থবর্ষের আর্থিক বিবৃতি এবং অডিটর রিপোর্ট জমা দিতে ব্যর্থ হয়েছে।",
+     "বিআর অ্যাক্টের ৪৭এ(১)(সি) ধারা দ্বারা প্রদত্ত ক্ষমতা প্রয়োগ করে জরিমানা আরোপ করা হয়েছিল।"
+    ],
+    "static_gk": "ব্যাঙ্কিং রেগুলেশন অ্যাক্ট, ১৯৪৯ (সমবায় সমিতির ক্ষেত্রে প্রযোজ্য) এর অধীনে ভারতে সমবায় ব্যাঙ্কগুলি RBI দ্বারা নিয়ন্ত্রিত হয়।",
+    "mcqs": [
+     {
+      "question": "আথানির আরোঢ় জ্যোতি পট্টনা সহকার ব্যাঙ্ক নিয়ামিতাকে RBI দ্বারা কী পরিমাণ আর্থিক জরিমানা করা হয়েছে?",
+      "options": [
+       "৫ লক্ষ টাকা",
+       "১০ লক্ষ টাকা",
+       "১৫ লক্ষ টাকা",
+       "৩৫ লক্ষ টাকা"
+      ],
+      "explanation": "RBI কর্ণাটকের আথানির আরোঢ় জ্যোতি পট্টনা সহকার ব্যাঙ্ক নিয়ামিতাকে ৫ লক্ষ টাকার আর্থিক জরিমানা করেছে।"
+     },
+     {
+      "question": "ব্যাঙ্কিং রেগুলেশন অ্যাক্ট, ১৯৪৯-এর কোন বিধানটি আরোঢ় জ্যোতি পট্টনা সহকার ব্যাঙ্ক নিয়ামিত দ্বারা লঙ্ঘিত হয়েছিল?",
+      "options": [
+       "৫৬ ধারার সাথে পঠিত ২০ ধারা",
+       "৫৬ ধারার সাথে পঠিত ৩১ ধারা",
+       "৪৫জেডএ ধারা",
+       "১১(১) ধারা"
+      ],
+      "explanation": "১৯৪৯ সালের ব্যাঙ্কিং রেগুলেশন অ্যাক্টের ৫৬ ধারার সাথে পঠিত ৩১ ধারা লঙ্ঘনের জন্য জরিমানা আরোপ করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आरबीआई ने आढ़ ज्योति पट्टाना सहकारा बैंक पर 5 लाख रुपये का जुर्माना लगाया",
+    "one_liner": "आरबीआई ने कर्नाटक के आढ़ ज्योति पट्टाना सहकारा बैंक नियमीथा पर 5 लाख रुपये का मौद्रिक जुर्माना लगाया।",
+    "summary": "भारतीय रिजर्व बैंक ने 24 दिसंबर 2026 के आदेश द्वारा अथानी, कर्नाटक के आढ़ ज्योति पट्टाना सहकारा बैंक नियमीथा पर 5 लाख रुपये का मौद्रिक जुर्माना लगाया। यह कार्रवाई धारा 56 के साथ पठित धारा 31 का पालन न करने के कारण बैंकिंग विनियमन अधिनियम, 1949 की धारा 47A(1)(c) के तहत की गई। बैंक वित्त वर्ष 2025-26 के लिए अपनी बैलेंस शीट और ऑडिटर रिपोर्ट समय पर जमा करने में विफल रहा था।",
+    "points": [
+     "आरबीआई ने 24 दिसंबर 2026 को आढ़ ज्योति पट्टाना सहकारा बैंक नियमीथा पर 5 लाख रुपये का जुर्माना लगाया।",
+     "यह कार्रवाई बैंकिंग विनियमन अधिनियम, 1949 की धारा 56 के साथ पठित धारा 31 का उल्लंघन करने के लिए की गई।",
+     "बैंक निर्धारित समय सीमा के भीतर वित्त वर्ष 2025-26 के लिए अपने वित्तीय विवरण और ऑडिटर रिपोर्ट जमा करने में विफल रहा।",
+     "बीआर (BR) अधिनियम की धारा 47A(1)(c) द्वारा प्रदत्त शक्तियों के तहत जुर्माना लगाया गया।"
+    ],
+    "static_gk": "भारत में सहकारी बैंकों को बैंकिंग विनियमन अधिनियम, 1949 (सहकारी समितियों पर यथालागू) के तहत आरबीआई द्वारा पर्यवेक्षित किया जाता है।",
+    "mcqs": [
+     {
+      "question": "अथानी के आढ़ ज्योति पट्टाना सहकारा बैंक नियमीथा पर आरबीआई द्वारा लगाया गया मौद्रिक जुर्माना कितना है?",
+      "options": [
+       "5 लाख रुपये",
+       "10 लाख रुपये",
+       "15 लाख रुपये",
+       "35 लाख रुपये"
+      ],
+      "explanation": "आरबीआई ने अथानी, कर्नाटक के आढ़ ज्योति पट्टाना सहकारा बैंक नियमीथा पर 5 लाख रुपये का मौद्रिक जुर्माना लगाया।"
+     },
+     {
+      "question": "बैंकिंग विनियमन अधिनियम, 1949 के किस प्रावधान का उल्लंघन आढ़ ज्योति पट्टाना सहकारा बैंक नियमीथा द्वारा किया गया था?",
+      "options": [
+       "धारा 56 के साथ पठित धारा 20",
+       "धारा 56 के साथ पठित धारा 31",
+       "धारा 45ZA",
+       "धारा 11(1)"
+      ],
+      "explanation": "यह जुर्माना बैंकिंग विनियमन अधिनियम, 1949 की धारा 56 के साथ पठित धारा 31 के उल्लंघन के लिए लगाया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "RBI कडून आरूढ ज्योती पट्टण सहकार बँकेला ५ लाख रुपयांचा दंड",
+    "one_liner": "RBI ने आरूढ ज्योती पट्टण सहकार बँक नियमित, कर्नाटक यांच्यावर ५ लाख रुपयांचा आर्थिक दंड ठोठावला.",
+    "summary": "रिझर्व्ह बँक ऑफ इंडियाने २४ डिसेंबर २०२६ रोजीच्या आदेशाद्वारे आरूढ ज्योती पट्टण सहकार बँक नियमित, अथाणी, कर्नाटक यांच्यावर ५ लाख रुपयांचा आर्थिक दंड ठोठावला. कलम ५६ सह वाचल्या जाणाऱ्या कलम ३१ चे पालन न केल्यामुळे बँकिंग नियमन कायदा, १९४९ च्या कलम ४७A(१)(c) अंतर्गत ही कारवाई करण्यात आली. बँक आर्थिक वर्ष २०२५-२६ चा ताळेबंद आणि लेखापरीक्षक अहवाल वेळेवर सादर करण्यात अपयशी ठरली.",
+    "points": [
+     "RBI ने २४ डिसेंबर २०२६ रोजी आरूढ ज्योती पट्टण सहकार बँक नियमित वर ५ लाख रुपयांचा दंड ठोठावला.",
+     "बँकिंग नियमन कायदा, १९४९ च्या कलम ५६ सह वाचल्या जाणाऱ्या कलम ३१ चे उल्लंघन केल्याबद्दल कारवाई करण्यात आली.",
+     "बँक आर्थिक वर्ष २०२५-२६ चे आर्थिक विवरणपत्रे आणि लेखापरीक्षक अहवाल विहित मुदतीत सादर करण्यात अपयशी ठरली.",
+     "बँकिंग नियमन कायद्याच्या कलम ४७A(१)(c) द्वारे मिळालेल्या अधिकारांनुसार हा दंड ठोठावण्यात आला."
+    ],
+    "static_gk": "भारतातील सहकारी बँकांचे पर्यवेक्षण RBI द्वारे बँकिंग नियमन कायदा, १९४९ (सहकारी संस्थांना लागू असल्यानुसार) अंतर्गत केले जाते.",
+    "mcqs": [
+     {
+      "question": "RBI ने आरूढ ज्योती पट्टण सहकार बँक नियमित, अथाणी यांच्यावर किती आर्थिक दंड ठोठावला आहे?",
+      "options": [
+       "५ लाख रुपये",
+       "१० लाख रुपये",
+       "१५ लाख रुपये",
+       "३५ लाख रुपये"
+      ],
+      "explanation": "RBI ने आरूढ ज्योती पट्टण सहकार बँक नियमित, अथाणी, कर्नाटक यांच्यावर ५ लाख रुपयांचा आर्थिक दंड ठोठावला."
+     },
+     {
+      "question": "आरूढ ज्योती पट्टण सहकार बँक नियमित द्वारे बँकिंग नियमन कायदा, १९४९ च्या कोणत्या तरतुदीचे उल्लंघन करण्यात आले?",
+      "options": [
+       "कलम ५६ सह वाचले जाणारे कलम २०",
+       "कलम ५६ सह वाचले जाणारे कलम ३१",
+       "कलम ४५ZA",
+       "कलम ११(१)"
+      ],
+      "explanation": "बँकिंग नियमन कायदा, १९४९ च्या कलम ५६ सह वाचल्या जाणाऱ्या कलम ३१ च्या उल्लंघनासाठी हा दंड ठोठावण्यात आला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Reserve Bank of India",
+    "short": "RBI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Aroodh Jyoti Pattana Sahakara Bank Niyamitha",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": [
+   {
+    "en": "Headquarters of Reserve Bank of India: Mumbai",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক-এর সদর দপ্তর: মুম্বই",
+    "hi": "भारतीय रिज़र्व बैंक का मुख्यालय: मुम्बई",
+    "mr": "भारतीय रिझर्व्ह बँक चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Reserve Bank of India was established in 1935",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক প্রতিষ্ঠিত হয় 1935 সালে",
+    "hi": "भारतीय रिज़र्व बैंक की स्थापना: 1935",
+    "mr": "भारतीय रिझर्व्ह बँक ची स्थापना: 1935"
+   }
+  ]
+ },
+ {
+  "id": "c86798f2d896",
+  "date": "2026-12-29",
+  "time": "2026-12-29T22:48+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "RBI",
+  "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279",
+  "answers": [
+   1,
+   3
+  ],
+  "langs": {
+   "en": {
+    "title": "RBI Penalises The Belagavi District Central Co-op Bank ₹35 Lakh",
+    "one_liner": "RBI imposed a monetary penalty of ₹35 lakh on The Belagavi District Central Co-operative Bank Ltd., Karnataka.",
+    "summary": "The Reserve Bank of India imposed a monetary penalty of ₹35 lakh on The Belagavi District Central Co-operative Bank Ltd., Karnataka, on December 24, 2026. The penalty follows contravention of Section 20 read with Section 56 of the Banking Regulation Act, 1949, and non-compliance with directions on 'Exposure to Commercial Real Estate'. Statutory inspection by NABARD revealed that the bank sanctioned director-related loans and loans to a non-residential commercial real estate project.",
+    "points": [
+     "RBI imposed ₹35 lakh penalty on The Belagavi District Central Co-operative Bank Ltd. on December 24, 2026.",
+     "Bank violated Section 20 read with Section 56 of BR Act, 1949, and commercial real estate exposure directions.",
+     "Statutory inspection was conducted by NABARD with reference to financial position as on March 31, 2026.",
+     "Sustained charges include sanctioning director-related loans and non-residential commercial real estate project loans."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which institution conducted the statutory inspection of The Belagavi District Central Co-operative Bank Ltd. with reference to its position as on March 31, 2026?",
+      "options": [
+       "RBI",
+       "NABARD",
+       "SEBI",
+       "SIDBI"
+      ],
+      "explanation": "The statutory inspection of the bank was conducted by NABARD with reference to its financial position as on March 31, 2026."
+     },
+     {
+      "question": "What penalty was imposed on The Belagavi District Central Co-operative Bank Ltd. by RBI for sanctioning director-related loans?",
+      "options": [
+       "₹10 lakh",
+       "₹15 lakh",
+       "₹25 lakh",
+       "₹35 lakh"
+      ],
+      "explanation": "RBI imposed a monetary penalty of ₹35 lakh on The Belagavi District Central Co-operative Bank Ltd."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বেলগাভি জেলা সেন্ট্রাল কো-অপারেটিভ ব্যাঙ্ককে ৩৫ লক্ষ টাকা জরিমানা করল RBI",
+    "one_liner": "RBI কর্ণাটকের দ্য বেলগাভি জেলা সেন্ট্রাল কো-অপারেটিভ ব্যাঙ্ক লিমিটেডের ওপর ৩৫ লক্ষ টাকার আর্থিক জরিমানা আরোপ করেছে।",
+    "summary": "রিজার্ভ ব্যাঙ্ক অফ ইন্ডিয়া ২০২৬ সালের ২৪ ডিসেম্বর কর্ণাটকের দ্য বেলগাভি জেলা সেন্ট্রাল কো-অপারেটিভ ব্যাঙ্ক লিমিটেডের ওপর ৩৫ লক্ষ টাকার আর্থিক জরিমানা আরোপ করেছে। ১৯৪৯ সালের ব্যাঙ্কিং রেগুলেশন অ্যাক্টের ৫৬ ধারার সাথে পঠিত ২০ ধারা লঙ্ঘন এবং 'বাণিজ্যিক রিয়েল এস্টেটে এক্সপোজার' সংক্রান্ত নির্দেশিকা অমান্য করার ফলে এই জরিমানা করা হয়েছে। NABARD-এর দ্বারা সংবিধিবদ্ধ পরিদর্শনে প্রকাশ পায় যে ব্যাঙ্কটি ডিরেক্টর-সম্পর্কিত ঋণ এবং একটি অ-আবাসিক বাণিজ্যিক রিয়েল এস্টেট প্রকল্পের জন্য ঋণ অনুমোদন করেছে।",
+    "points": [
+     "RBI ২০২৬ সালের ২৪ ডিসেম্বর দ্য বেলগাভি জেলা সেন্ট্রাল কো-অপারেটিভ ব্যাঙ্ক লিমিটেডকে ৩৫ লক্ষ টাকা জরিমানা করেছে।",
+     "ব্যাঙ্কটি ১৯৪৯ সালের বিআর অ্যাক্টের ৫৬ ধারার সাথে পঠিত ২০ ধারা এবং বাণিজ্যিক রিয়েল এস্টেট এক্সপোজার নির্দেশিকা লঙ্ঘন করেছে।",
+     "২০২৬ সালের ৩১ মার্চ তারিখের আর্থিক অবস্থার প্রেক্ষিতে NABARD দ্বারা সংবিধিবদ্ধ পরিদর্শন পরিচালিত হয়েছিল।",
+     "স্থায়ী চার্জগুলির মধ্যে রয়েছে ডিরেক্টর-সম্পর্কিত ঋণ এবং অ-আবাসিক বাণিজ্যিক রিয়েল এস্টেট প্রকল্প ঋণ অনুমোদন করা।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "কোন প্রতিষ্ঠানটি ২০২৬ সালের ৩১ মার্চ তারিখের অবস্থার প্রেক্ষিতে দ্য বেলগাভি জেলা সেন্ট্রাল কো-অপারেটিভ ব্যাঙ্ক লিমিটেডের সংবিধিবদ্ধ পরিদর্শন পরিচালনা করেছিল?",
+      "options": [
+       "RBI",
+       "NABARD",
+       "SEBI",
+       "SIDBI"
+      ],
+      "explanation": "২০২৬ সালের ৩১ মার্চ তারিখের আর্থিক অবস্থার প্রেক্ষিতে ব্যাঙ্কের সংবিধিবদ্ধ পরিদর্শন NABARD দ্বারা পরিচালিত হয়েছিল।"
+     },
+     {
+      "question": "ডিরেক্টর-সম্পর্কিত ঋণ মঞ্জুর করার জন্য RBI দ্য বেলগাভি জেলা সেন্ট্রাল কো-অপারেটিভ ব্যাঙ্ক লিমিটেডের ওপর কী জরিমানা আরোপ করেছিল?",
+      "options": [
+       "১০ লক্ষ টাকা",
+       "১৫ লক্ষ টাকা",
+       "২৫ লক্ষ টাকা",
+       "৩৫ লক্ষ টাকা"
+      ],
+      "explanation": "RBI দ্য বেলগাভি জেলা সেন্ট্রাল কো-অপারেটিভ ব্যাঙ্ক লিমিটেডের ওপর ৩৫ লক্ষ টাকার আর্থিক জরিমানা আরোপ করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आरबीआई ने द बेलगावी डिस्ट्रिक्ट सेंट्रल को-ऑप बैंक पर 35 लाख रुपये का जुर्माना लगाया",
+    "one_liner": "आरबीआई ने कर्नाटक के द बेलगावी डिस्ट्रिक्ट सेंट्रल को-ऑपरेटिव बैंक लिमिटेड पर 35 लाख रुपये का मौद्रिक जुर्माना लगाया।",
+    "summary": "भारतीय रिजर्व बैंक ने 24 दिसंबर 2026 को द बेलगावी डिस्ट्रिक्ट सेंट्रल को-ऑपरेटिव बैंक लिमिटेड, कर्नाटक पर 35 लाख रुपये का मौद्रिक जुर्माना लगाया। यह जुर्माना बैंकिंग विनियमन अधिनियम, 1949 की धारा 56 के साथ पठित धारा 20 के उल्लंघन और 'वाणिज्यिक रियल एस्टेट के प्रति एक्सपोजर' पर दिए गए निर्देशों का पालन न करने के कारण लगाया गया। नाबार्ड (NABARD) द्वारा की गई सांविधिक निरीक्षण से पता चला कि बैंक ने निदेशक से संबंधित ऋण और एक गैर-आवासीय वाणिज्यिक रियल एस्टेट परियोजना को ऋण स्वीकृत किया था।",
+    "points": [
+     "आरबीआई ने 24 दिसंबर 2026 को द बेलगावी डिस्ट्रिक्ट सेंट्रल को-ऑपरेटिव बैंक लिमिटेड पर 35 लाख रुपये का जुर्माना लगाया।",
+     "बैंक ने बीआर अधिनियम, 1949 की धारा 56 के साथ पठित धारा 20 और वाणिज्यिक रियल एस्टेट एक्सपोजर निर्देशों का उल्लंघन किया।",
+     "31 मार्च 2026 की वित्तीय स्थिति के संदर्भ में नाबार्ड द्वारा सांविधिक निरीक्षण किया गया था।",
+     "पुष्ट किए गए आरोपों में निदेशक से संबंधित ऋण और गैर-आवासीय वाणिज्यिक रियल एस्टेट परियोजना ऋण स्वीकृत करना शामिल है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "31 मार्च 2026 की स्थिति के संदर्भ में किस संस्था ने द बेलगावी डिस्ट्रिक्ट सेंट्रल को-ऑपरेटिव बैंक लिमिटेड का सांविधिक निरीक्षण किया था?",
+      "options": [
+       "RBI",
+       "NABARD",
+       "SEBI",
+       "SIDBI"
+      ],
+      "explanation": "बैंक का सांविधिक निरीक्षण 31 मार्च 2026 की इसकी वित्तीय स्थिति के संदर्भ में नाबार्ड द्वारा किया गया था।"
+     },
+     {
+      "question": "निदेशक से संबंधित ऋण स्वीकृत करने के लिए आरबीआई द्वारा द बेलगावी डिस्ट्रिक्ट सेंट्रल को-ऑपरेटिव बैंक लिमिटेड पर क्या जुर्माना लगाया गया?",
+      "options": [
+       "10 लाख रुपये",
+       "15 लाख रुपये",
+       "25 लाख रुपये",
+       "35 लाख रुपये"
+      ],
+      "explanation": "आरबीआई ने द बेलगावी डिस्ट्रिक्ट सेंट्रल को-ऑपरेटिव बैंक लिमिटेड पर 35 लाख रुपये का मौद्रिक जुर्माना लगाया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "RBI कडून द बेळगाव डिस्ट्रिक्ट सेंट्रल को-ऑप बँकेला ३५ लाख रुपयांचा दंड",
+    "one_liner": "RBI ने द बेळगाव डिस्ट्रिक्ट सेंट्रल को-ऑपरेटिव्ह बँक लिमिटेड, कर्नाटक यांच्यावर ३५ लाख रुपयांचा आर्थिक दंड ठोठावला.",
+    "summary": "रिझर्व्ह बँक ऑफ इंडियाने २४ डिसेंबर २०२६ रोजी द बेळगाव डिस्ट्रिक्ट सेंट्रल को-ऑपरेटिव्ह बँक लिमिटेड, कर्नाटक यांच्यावर ३५ लाख रुपयांचा आर्थिक दंड ठोठावला. बँकिंग नियमन कायदा, १९४९ च्या कलम ५६ सह वाचल्या जाणाऱ्या कलम २० चे उल्लंघन आणि 'व्यावसायिक रिअल इस्टेटमधील जोखीम' (Exposure to Commercial Real Estate) बाबतच्या निर्देशांचे पालन न केल्यामुळे हा दंड ठोठावण्यात आला. नाबार्डने (NABARD) केलेल्या वैधानिक तपासणीत असे दिसून आले की बँकेने संचालकांशी संबंधित कर्जे आणि बिगर-निवासी व्यावसायिक रिअल इस्टेट प्रकल्पाला कर्जे मंजूर केली होती.",
+    "points": [
+     "RBI ने २४ डिसेंबर २०२६ रोजी द बेळगाव डिस्ट्रिक्ट सेंट्रल को-ऑपरेटिव्ह बँक लिमिटेडवर ३५ लाख रुपयांचा दंड ठोठावला.",
+     "बँकेने बँकिंग नियमन कायदा, १९४९ च्या कलम ५६ सह वाचल्या जाणाऱ्या कलम २० चे आणि व्यावसायिक रिअल इस्टेट एक्सपोजर निर्देशांचे उल्लंघन केले.",
+     "३१ मार्च २०२६ रोजीच्या आर्थिक स्थितीच्या संदर्भात नाबार्डने (NABARD) वैधानिक तपासणी केली होती.",
+     "सिद्ध झालेल्या आरोपांमध्ये संचालकांशी संबंधित कर्जे आणि बिगर-निवासी व्यावसायिक रिअल इस्टेट प्रकल्पासाठी कर्जे मंजूर करणे समाविष्ट आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "३१ मार्च २०२६ पर्यंतच्या स्थितीच्या संदर्भात द बेळगाव डिस्ट्रिक्ट सेंट्रल को-ऑपरेटिव्ह बँक लिमिटेडची वैधानिक तपासणी कोणत्या संस्थेने केली?",
+      "options": [
+       "RBI",
+       "NABARD",
+       "SEBI",
+       "SIDBI"
+      ],
+      "explanation": "बँकेची वैधानिक तपासणी ३१ मार्च २०२६ रोजीच्या आर्थिक स्थितीच्या संदर्भात नाबार्डने (NABARD) केली होती."
+     },
+     {
+      "question": "संचालकांशी संबंधित कर्जे मंजूर केल्याबद्दल RBI द्वारे द बेळगाव डिस्ट्रिक्ट सेंट्रल को-ऑपरेटिव्ह बँक लिमिटेडवर कोणता दंड ठोकण्यात आला?",
+      "options": [
+       "१० लाख रुपये",
+       "१५ लाख रुपये",
+       "२५ लाख रुपये",
+       "३५ लाख रुपये"
+      ],
+      "explanation": "RBI ने द बेळगाव डिस्ट्रिक्ट सेंट्रल को-ऑपरेटिव्ह बँक लिमिटेडवर ३५ लाख रुपयांचा आर्थिक दंड ठोठावला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Reserve Bank of India",
+    "short": "RBI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Bank for Agriculture and Rural Development",
+    "short": "NABARD",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "The Belagavi District Central Co-operative Bank Ltd.",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Headquarters of Reserve Bank of India: Mumbai",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক-এর সদর দপ্তর: মুম্বই",
+    "hi": "भारतीय रिज़र्व बैंक का मुख्यालय: मुम्बई",
+    "mr": "भारतीय रिझर्व्ह बँक चे मुख्यालय: मुंबई"
+   },
+   {
+    "en": "Reserve Bank of India was established in 1935",
+    "bn": "ভারতীয় রিজার্ভ ব্যাংক প্রতিষ্ঠিত হয় 1935 সালে",
+    "hi": "भारतीय रिज़र्व बैंक की स्थापना: 1935",
+    "mr": "भारतीय रिझर्व्ह बँक ची स्थापना: 1935"
+   },
+   {
+    "en": "Headquarters of National Bank for Agriculture and Rural Development: Mumbai",
+    "bn": "ন্যাশনাল ব্যাংক ফর এগ্রিকালচার অ্যান্ড রুরাল ডেভেলপমেন্ট-এর সদর দপ্তর: মুম্বই",
+    "hi": "राष्ट्रीय कृषि और ग्रामीण विकास बैंक का मुख्यालय: मुम्बई",
+    "mr": "राष्ट्रीय शेती व ग्रामीण विकास बँक चे मुख्यालय: मुंबई"
+   }
+  ]
+ },
+ {
+  "id": "5d04425c3a4f",
+  "date": "2026-12-29",
+  "time": "2026-12-29T22:48+05:30",
+  "region": "odisha",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Railways",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356769",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "DRDO Successfully Flight-Tests Advanced Pinaka Long Range Guided Rocket",
+    "one_liner": "DRDO successfully flight-tested the advanced Pinaka Long Range Guided Rocket from Chandipur, Odisha, meeting the Indian Army's PSQR requirements.",
+    "summary": "The Defence Research and Development Organisation (DRDO) successfully flight-tested an advanced version of the Pinaka Long Range Guided Rocket (LRGR) from the Integrated Test Range in Chandipur, Odisha, on December 29, 2026. The rocket met the Indian Army's Provisional Staff Qualitative Requirements by accurately hitting its target. Designed by the Armament Research and Development Establishment alongside other laboratories, this milestone strengthens India's indigenous defence capabilities and long-range deep-striking precision.",
+    "points": [
+     "Test conducted on December 29, 2026, at the Integrated Test Range in Chandipur, Odisha.",
+     "Met the Indian Army's Provisional Staff Qualitative Requirements (PSQR).",
+     "Designed by Armament Research and Development Establishment with multiple DRDO labs.",
+     "Demonstrated textbook precision and met maximum range goals using niche guidance technology."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Where was the advanced version of the Pinaka Long Range Guided Rocket flight-tested?",
+      "options": [
+       "Pokhran Test Range, Rajasthan",
+       "Integrated Test Range, Chandipur, Odisha",
+       "Wheeler Island, Odisha",
+       "Sriharikota, Andhra Pradesh"
+      ],
+      "explanation": "The test was conducted from the Integrated Test Range, Chandipur in Odisha."
+     },
+     {
+      "question": "Which organization designed the Pinaka LRGR in association with other labs?",
+      "options": [
+       "Indian Space Research Organisation",
+       "Armament Research and Development Establishment",
+       "Hindustan Aeronautics Limited",
+       "Bharat Dynamics Limited"
+      ],
+      "explanation": "The Pinaka LRGR is designed by the Armament Research and Development Establishment in association with other partner laboratories."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ডিআরডিও (DRDO) সফলভাবে উন্নত পিনাকা লং রেঞ্জ গাইডেড রকেটের পরীক্ষামূলক উড়ান সম্পন্ন করল",
+    "one_liner": "ডিআরডিও (DRDO) ওড়িশার চান্দিপুর থেকে সফলভাবে উন্নত পিনাকা লং রেঞ্জ গাইডেড রকেটের পরীক্ষামূলক উড়ান সম্পন্ন করেছে, যা ভারতীয় সেনাবাহিনীর পিএসকিউআর (PSQR) প্রয়োজনীয়তা পূরণ করেছে।",
+    "summary": "ডিফেন্স রিসার্চ অ্যান্ড ডেভেলপমেন্ট অর্গানাইজেশন (DRDO) বা প্রতিরক্ষা গবেষণা ও উন্নয়ন সংস্থা ২০২৬ সালের ২৯ ডিসেম্বর ওড়িশার চান্দিপুরের ইন্টিগ্রেটেড টেস্ট রেঞ্জ থেকে পিনাকা লং রেঞ্জ গাইডেড রকেটের (LRGR) একটি উন্নত সংস্করণের সফল পরীক্ষামূলক উড়ান সম্পন্ন করেছে। রকেটটি নিখুঁতভাবে তার লক্ষ্যে আঘাত হেনে ভারতীয় সেনাবাহিনীর প্রোভিশনাল স্টাফ কোয়ালিটেটিভ প্রয়োজনীয়তা পূরণ করেছে। আর্মামেন্ট রিসার্চ অ্যান্ড ডেভেলপমেন্ট এস্টাবলিশমেন্ট এবং অন্যান্য ল্যাবরেটরির যৌথ উদ্যোগে ডিজাইন করা এই মাইলফলক ভারতের দেশীয় প্রতিরক্ষা সক্ষমতা এবং দীর্ঘ দূরত্বের নিখুঁত আঘাত হানার ক্ষমতাকে শক্তিশালী করে।",
+    "points": [
+     "পরীক্ষাটি ২০২৬ সালের ২৯ ডিসেম্বর ওড়িশার চান্দিপুরের ইন্টিগ্রেটেড টেস্ট রেঞ্জে অনুষ্ঠিত হয়।",
+     "ভারতীয় সেনাবাহিনীর প্রোভিশনাল স্টাফ কোয়ালিটেটিভ প্রয়োজনীয়তা (PSQR) পূরণ করেছে।",
+     "এআরডিই (ARDE) এবং একাধিক ডিআরডিও (DRDO) ল্যাবরেটরির যৌথ উদ্যোগে ডিজাইন করা হয়েছে।",
+     "বিশেষ নির্দেশিকা প্রযুক্তি ব্যবহার করে নিখুঁত নির্ভুলতা প্রদর্শন করেছে এবং সর্বাধিক দূরত্বের লক্ষ্য অর্জন করেছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "পিনাকা লং রেঞ্জ গাইডেড রকেটের উন্নত সংস্করণের পরীক্ষামূলক উড়ান কোথায় সম্পন্ন হয়েছিল?",
+      "options": [
+       "পোখরান টেস্ট রেঞ্জ, রাজস্থান",
+       "ইন্টিগ্রেটেড টেস্ট রেঞ্জ, চান্দিপুর, ওড়িশা",
+       "হুইলার দ্বীপ, ওড়িশা",
+       "শ্রীহরিকোটা, অন্ধ্রপ্রদেশ"
+      ],
+      "explanation": "পরীক্ষাটি ওড়িশার চান্দিপুরের ইন্টিগ্রেটেড টেস্ট রেঞ্জ থেকে পরিচালিত হয়েছিল।"
+     },
+     {
+      "question": "অন্যান্য ল্যাবরেটরির সঙ্গে যৌথভাবে কোন সংস্থা পিনাকা এলআরজিআর (LRGR) ডিজাইন করেছে?",
+      "options": [
+       "ভারতীয় মহাকাশ গবেষণা সংস্থা",
+       "আর্মামেন্ট রিসার্চ অ্যান্ড ডেভেলপমেন্ট এস্টাবলিশমেন্ট",
+       "হিন্দুস্তান অ্যারোনটিক্স লিমিটেড",
+       "ভারত ডায়নামিক্স লিমিটেড"
+      ],
+      "explanation": "পিনাকা এলআরজিআর (LRGR) অন্যান্য অংশীদার ল্যাবরেটরিগুলির সহযোগিতায় আর্মামেন্ট রিসার্চ অ্যান্ড ডেভেলপমেন্ট এস্টাবলিশমেন্ট দ্বারা ডিজাইন করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "DRDO ने उन्नत पिनाका लॉन्ग रेंज गाइडेड रॉकेट (Pinaka Long Range Guided Rocket) का सफल उड़ान परीक्षण किया",
+    "one_liner": "DRDO ने ओडिशा के चांदीपुर से उन्नत पिनाका लॉन्ग रेंज गाइडेड रॉकेट का सफल उड़ान परीक्षण किया, जिसने भारतीय सेना की PSQR आवश्यकताओं को पूरा किया।",
+    "summary": "रक्षा अनुसंधान एवं विकास संगठन (DRDO - Defence Research and Development Organisation) ने 29 दिसंबर 2026 को चांदीपुर, ओडिशा स्थित एकीकृत परीक्षण रेंज (Integrated Test Range) से पिनाका लॉन्ग रेंज गाइडेड रॉकेट (LRGR) के एक उन्नत संस्करण का सफल उड़ान परीक्षण किया। इस रॉकेट ने अपने लक्ष्य पर सटीक निशाना साधकर भारतीय सेना की प्रोविजनल स्टाफ क्वालिटेटिव रिक्वायरमेंट्स (PSQR) को पूरा किया। आर्मामेंट रिसर्च एंड डेवलपमेंट एस्टेब्लिशमेंट (Armament Research and Development Establishment) और अन्य प्रयोगशालाओं द्वारा डिजाइन किया गया यह मील का पत्थर भारत की स्वदेशी रक्षा क्षमताओं और लंबी दूरी की सटीक प्रहार क्षमता को मजबूत करता है।",
+    "points": [
+     "29 दिसंबर 2026 को चांदीपुर, ओडिशा में एकीकृत परीक्षण रेंज में परीक्षण आयोजित किया गया।",
+     "भारतीय सेना की प्रोविजनल स्टाफ क्वालिटेटिव रिक्वायरमेंट्स (PSQR) को पूरा किया।",
+     "आर्मामेंट रिसर्च एंड डेवलपमेंट एस्टेब्लिशमेंट द्वारा कई DRDO प्रयोगशालाओं के साथ मिलकर डिजाइन किया गया।",
+     "विशिष्ट मार्गदर्शन प्रौद्योगिकी का उपयोग करके सटीक निशानेबाजी का प्रदर्शन किया और अधिकतम सीमा के लक्ष्यों को हासिल किया।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "पिनाका लॉन्ग रेंज गाइडेड रॉकेट के उन्नत संस्करण का उड़ान परीक्षण कहाँ किया गया था?",
+      "options": [
+       "पोखरण परीक्षण रेंज, राजस्थान",
+       "एकीकृत परीक्षण रेंज, चांदीपुर, ओडिशा",
+       "व्हीलर द्वीप, ओडिशा",
+       "श्रीहरिकोटा, आंध्र प्रदेश"
+      ],
+      "explanation": "यह परीक्षण ओडिशा के चांदीपुर स्थित एकीकृत परीक्षण रेंज से आयोजित किया गया था।"
+     },
+     {
+      "question": "किस संगठन ने अन्य प्रयोगशालाओं के सहयोग से पिनाका LRGR को डिजाइन किया?",
+      "options": [
+       "भारतीय अंतरिक्ष अनुसंधान संगठन (Indian Space Research Organisation)",
+       "आर्मामेंट रिसर्च एंड डेवलपमेंट एस्टेब्लिशमेंट (Armament Research and Development Establishment)",
+       "हिंदुस्तान एयरोनॉटिक्स लिमिटेड (Hindustan Aeronautics Limited)",
+       "भारत डायनामिक्स लिमिटेड (Bharat Dynamics Limited)"
+      ],
+      "explanation": "पिनाका LRGR को आर्मामेंट रिसर्च एंड डेवलपमेंट एस्टेब्लिशमेंट द्वारा अन्य भागीदार प्रयोगशालाओं के सहयोग से डिजाइन किया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "DRDO ने प्रगत पिनाका लाँग रेंज गायडेड रॉकेटची यशस्वी चाचणी घेतली",
+    "one_liner": "DRDO ने ओडिशातील चांदीपूर येथून प्रगत पिनाका लाँग रेंज गायडेड रॉकेटची यशस्वी उड्डाण चाचणी घेतली, जी भारतीय लष्कराच्या PSQR निकषांवर खरी उतरली.",
+    "summary": "संरक्षण संशोधन आणि विकास संस्थेने (DRDO) २९ डिसेंबर २०२६ रोजी ओडिशातील चांदीपूर येथील एकात्मिक चाचणी तळावरून पिनाका लाँग रेंज गायडेड रॉकेटच्या (LRGR) प्रगत आवृत्तीची यशस्वी उड्डाण चाचणी घेतली. या रॉकेटने आपल्या लक्ष्याचा अचूक वेध घेऊन भारतीय लष्कराच्या तात्पुरत्या कर्मचारी गुणात्मक आवश्यकता पूर्ण केल्या. आर्ममेंट रिसर्च अँड डेव्हलपमेंट एस्टॅब्लिशमेंट आणि इतर प्रयोगशाळांद्वारे डिझाइन केलेले हे यश भारताच्या स्वदेशी संरक्षण क्षमता आणि लांब पल्ल्याच्या अचूक हल्ल्याच्या ताकदीला बळकट करते.",
+    "points": [
+     "चाचणी २९ डिसेंबर २०२६ रोजी ओडिशातील चांदीपूर येथील एकात्मिक चाचणी तळावर घेण्यात आली.",
+     "भारतीय लष्कराच्या तात्पुरत्या कर्मचारी गुणात्मक आवश्यकता (PSQR) पूर्ण केल्या.",
+     "आर्ममेंट रिसर्च अँड डेव्हलपमेंट एस्टॅब्लिशमेंट आणि अनेक DRDO प्रयोगशाळांद्वारे डिझाइन केलेले.",
+     "पुस्तकी अचूकता दर्शवली आणि विशिष्ट मार्गदर्शन तंत्रज्ञानाचा वापर करून कमाल श्रेणी गाठली."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "पिनाका लाँग रेंज गायडेड रॉकेटच्या प्रगत आवृत्तीची उड्डाण चाचणी कुठे घेण्यात आली?",
+      "options": [
+       "पोखरण चाचणी पट्टा, राजस्थान",
+       "एकात्मिक चाचणी तळ, चांदीपूर, ओडिशा",
+       "व्हीलर बेट, ओडिशा",
+       "श्रीहरिकोटा, आंध्र प्रदेश"
+      ],
+      "explanation": "ही चाचणी ओडिशातील चांदीपूर येथील एकात्मिक चाचणी तळावरून घेण्यात आली."
+     },
+     {
+      "question": "इतर प्रयोगशाळांच्या सहकार्याने पिनाका LRGR कोणत्या संस्थेने डिझाइन केले आहे?",
+      "options": [
+       "भारतीय अंतराळ संशोधन संस्था (ISRO)",
+       "आर्ममेंट रिसर्च अँड डेव्हलपमेंट एस्टॅब्लिशमेंट",
+       "हिंदुस्तान एरोनॉटिक्स लिमिटेड",
+       "भारत डायनॅमिक्स लिमिटेड"
+      ],
+      "explanation": "पिनाका LRGR इतर भागीदार प्रयोगशाळांच्या सहकार्याने आर्ममेंट रिसर्च अँड डेव्हलपमेंट एस्टॅब्लिशमेंटद्वारे डिझाइन केले गेले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Defence Research and Development Organisation",
+    "short": "DRDO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Indian Army",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Defence Research and Development Organisation: New Delhi",
+    "bn": "প্রতিরক্ষা গবেষণা ও উন্নয়ন সংস্থা-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "रक्षा अनुसंधान एवं विकास संगठन का मुख्यालय: नई दिल्ली",
+    "mr": "संरक्षण संशोधन आणि विकास संस्था चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Defence Research and Development Organisation was established in 1958",
+    "bn": "প্রতিরক্ষা গবেষণা ও উন্নয়ন সংস্থা প্রতিষ্ঠিত হয় 1958 সালে",
+    "hi": "रक्षा अनुसंधान एवं विकास संगठन की स्थापना: 1958",
+    "mr": "संरक्षण संशोधन आणि विकास संस्था ची स्थापना: 1958"
+   },
+   {
+    "en": "Headquarters of Indian Army: New Delhi",
+    "bn": "ভারতীয় সেনাবাহিনী-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय थलसेना का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय लष्कर चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Army was established in 1950",
+    "bn": "ভারতীয় সেনাবাহিনী প্রতিষ্ঠিত হয় 1950 সালে",
+    "hi": "भारतीय थलसेना की स्थापना: 1950",
+    "mr": "भारतीय लष्कर ची स्थापना: 1950"
+   }
+  ]
+ },
+ {
+  "id": "75752d846e31",
+  "date": "2026-12-29",
+  "time": "2026-12-29T22:48+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356715",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Atal Pension Yojana Crosses 10 Crore Gross Enrolments Milestone",
+    "one_liner": "Atal Pension Yojana crossed 10 crore total gross enrolments as of December 16, 2026, achieving record female participation.",
+    "summary": "The Atal Pension Yojana (APY), administered by the Pension Fund Regulatory and Development Authority, crossed 10 crore total gross enrolments on December 16, 2026. The voluntary pension scheme achieved its fastest-ever enrolment of 1 crore subscribers in a single financial year during FY 2026-27. Women accounted for 55.35 percent of total gross enrolments during FY 2026-27. Launched on May 9, 2015, the scheme provides a guaranteed minimum pension ranging from ₹1,000 to ₹5,000 per month.",
+    "points": [
+     "Crossed 10 crore total gross enrolments as on December 16, 2026.",
+     "Achieved fastest-ever 1 crore subscriber growth in FY 2026-27.",
+     "Women accounted for 55.35 percent of gross enrolments in FY 2026-27.",
+     "Administered by the Pension Fund Regulatory and Development Authority (PFRDA)."
+    ],
+    "static_gk": "Atal Pension Yojana was launched on May 9, 2015, and is administered by PFRDA.",
+    "mcqs": [
+     {
+      "question": "What percentage of gross enrolments under Atal Pension Yojana were women during FY 2026-27?",
+      "options": [
+       "45.25%",
+       "50.10%",
+       "55.35%",
+       "60.50%"
+      ],
+      "explanation": "Women accounted for 55.35% of total gross enrolments under APY during FY 2026-27."
+     },
+     {
+      "question": "Which authority administers the Atal Pension Yojana scheme?",
+      "options": [
+       "Reserve Bank of India",
+       "Pension Fund Regulatory and Development Authority",
+       "Securities and Exchange Board of India",
+       "Insurance Regulatory and Development Authority"
+      ],
+      "explanation": "Atal Pension Yojana is administered by the Pension Fund Regulatory and Development Authority (PFRDA)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "অটল পেনশন যোজনা (APY) ১০ কোটি মোট এনরোলমেন্টের মাইলফলক স্পর্শ করেছে",
+    "one_liner": "১৬ ডিসেম্বর, ২০২৬ পর্যন্ত অটল পেনশন যোজনা (APY) ১০ কোটি মোট এনরোলমেন্ট অতিক্রম করেছে, যেখানে নারীদের অংশগ্রহণ রেকর্ড গড়েছে।",
+    "summary": "পেনশন ফান্ড রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি (PFRDA) দ্বারা পরিচালিত অটল পেনশন যোজনা (APY), ১৬ ডিসেম্বর, ২০২৬ তারিখে ১০ কোটি মোট এনরোলমেন্টের মাইলফলক স্পর্শ করেছে। এই স্বেচ্ছাসেবী পেনশন প্রকল্পটি ২০২৬-২৭ অর্থবর্ষে এক বছরে ১ কোটি গ্রাহক যুক্ত করার দ্রুততম রেকর্ড অর্জন করেছে। ২০২৬-২৭ অর্থবর্ষে মোট এনরোলমেন্টের ৫৫.৩৫ শতাংশ ছিল নারী। ৯ মে, ২০১৫ তারিখে চালু হওয়া এই প্রকল্পটি প্রতি মাসে ১,০০০ টাকা থেকে ৫,০০০ টাকা পর্যন্ত নিশ্চিত ন্যূনতম পেনশন প্রদান করে।",
+    "points": [
+     "১৬ ডিসেম্বর, ২০২৬ পর্যন্ত মোট ১০ কোটি এনরোলমেন্ট অতিক্রম করেছে।",
+     "২০২৬-২৭ অর্থবর্ষে দ্রুততম ১ কোটি গ্রাহক বৃদ্ধির রেকর্ড অর্জন করেছে।",
+     "২০২৬-২৭ অর্থবর্ষে মোট এনরোলমেন্টের ৫৫.৩৫ শতাংশ ছিল নারী।",
+     "এটি পেনশন ফান্ড রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি (PFRDA) দ্বারা পরিচালিত হয়।"
+    ],
+    "static_gk": "অটল পেনশন যোজনা ৯ মে, ২০১৫ তারিখে চালু হয় এবং এটি PFRDA দ্বারা পরিচালিত হয়।",
+    "mcqs": [
+     {
+      "question": "২০২৬-২৭ অর্থবর্ষে অটল পেনশন যোজনার অধীনে মোট এনরোলমেন্টের কত শতাংশ নারী ছিলেন?",
+      "options": [
+       "৪৫.২৫%",
+       "৫০.১০%",
+       "৫৫.৩৫%",
+       "৬০.৫০%"
+      ],
+      "explanation": "২০২৬-২৭ অর্থবর্ষে APY-এর অধীনে মোট এনরোলমেন্টের ৫৫.৩৫% ছিল নারী।"
+     },
+     {
+      "question": "কোন কর্তৃপক্ষ অটল পেনশন যোজনা প্রকল্পটি পরিচালনা করে?",
+      "options": [
+       "রিজার্ভ ব্যাংক অফ ইন্ডিয়া (RBI)",
+       "পেনশন ফান্ড রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি (PFRDA)",
+       "সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ বোর্ড অফ ইন্ডিয়া (SEBI)",
+       "ইন্স্যুরেন্স রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি (IRDAI)"
+      ],
+      "explanation": "অটল পেনশন যোজনা পেনশন ফান্ড রেগুলেটরি অ্যান্ড ডেভেলপমেন্ট অথরিটি (PFRDA) দ্বারা পরিচালিত হয়।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अटल पेंशन योजना (Atal Pension Yojana) ने 10 करोड़ कुल सकल नामांकन का मील का पत्थर पार किया",
+    "one_liner": "अटल पेंशन योजना (Atal Pension Yojana) ने 16 दिसंबर 2026 तक कुल 10 करोड़ सकल नामांकन पार कर लिए, जिसमें रिकॉर्ड महिला भागीदारी दर्ज की गई।",
+    "summary": "पेंशन फंड नियामक और विकास प्राधिकरण (PFRDA - Pension Fund Regulatory and Development Authority) द्वारा प्रशासित अटल पेंशन योजना (APY - Atal Pension Yojana) ने 16 दिसंबर 2026 को कुल 10 करोड़ सकल नामांकन का आंकड़ा पार कर लिया। इस स्वैच्छिक पेंशन योजना ने वित्तीय वर्ष 2026-27 के दौरान एक ही वित्तीय वर्ष में 1 करोड़ ग्राहकों का सबसे तेज नामांकन हासिल किया। वित्तीय वर्ष 2026-27 के दौरान कुल सकल नामांकन में महिलाओं की हिस्सेदारी 55.35 प्रतिशत रही। 9 मई 2015 को शुरू की गई यह योजना प्रति माह ₹1,000 से ₹5,000 तक की गारंटीकृत न्यूनतम पेंशन प्रदान करती है।",
+    "points": [
+     "16 दिसंबर 2026 तक कुल 10 करोड़ सकल नामांकन पार किए।",
+     "वित्तीय वर्ष 2026-27 में अब तक की सबसे तेज 1 करोड़ ग्राहक वृद्धि हासिल की।",
+     "वित्तीय वर्ष 2026-27 में सकल नामांकन में महिलाओं की हिस्सेदारी 55.35 प्रतिशत रही।",
+     "पेंशन फंड नियामक और विकास प्राधिकरण (PFRDA) द्वारा प्रशासित।"
+    ],
+    "static_gk": "अटल पेंशन योजना (Atal Pension Yojana) 9 मई 2015 को शुरू की गई थी और यह PFRDA द्वारा प्रशासित है।",
+    "mcqs": [
+     {
+      "question": "वित्तीय वर्ष 2026-27 के दौरान अटल पेंशन योजना के तहत सकल नामांकन में महिलाओं का प्रतिशत कितना था?",
+      "options": [
+       "45.25%",
+       "50.10%",
+       "55.35%",
+       "60.50%"
+      ],
+      "explanation": "वित्तीय वर्ष 2026-27 के दौरान APY के तहत कुल सकल नामांकन में महिलाओं की हिस्सेदारी 55.35% थी।"
+     },
+     {
+      "question": "कौन सा प्राधिकरण अटल पेंशन योजना का प्रशासन करता है?",
+      "options": [
+       "भारतीय रिजर्व बैंक (Reserve Bank of India)",
+       "पेंशन फंड नियामक और विकास प्राधिकरण (Pension Fund Regulatory and Development Authority)",
+       "भारतीय प्रतिभूति और विनिमय बोर्ड (Securities and Exchange Board of India)",
+       "बीमा नियामक और विकास प्राधिकरण (Insurance Regulatory and Development Authority)"
+      ],
+      "explanation": "अटल पेंशन योजना पेंशन फंड नियामक और विकास प्राधिकरण (PFRDA) द्वारा प्रशासित है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "अटल पेन्शन योजनेचा १० कोटी एकूण सकल नावनोंदणीचा टप्पा पार",
+    "one_liner": "अटल पेन्शन योजनेने १६ डिसेंबर २०२६ पर्यंत १० कोटी एकूण सकल नावनोंदणी पार केली, ज्यामुळे महिला सहभागात विक्रम प्रस्थापित झाला.",
+    "summary": "पेन्शन फंड रेग्युलेटरी अँड डेव्हलपमेंट अथॉरिटीद्वारे प्रशासित अटल पेन्शन योजना (APY) ने १६ डिसेंबर २०२६ रोजी एकूण १० कोटी सकल नावनोंदणीचा टप्पा ओलांडला. या स्वयंसेवी पेन्शन योजनेने आर्थिक वर्ष २०२६-२७ मध्ये एकाच आर्थिक वर्षात सर्वाधिक जलद १ कोटी वर्गणीदारांची नावनोंदणी साध्य केली. आर्थिक वर्ष २०२६-२७ मध्ये एकूण सकल नावनोंदणीमध्ये महिलांचा वाटा ५५.३५ टक्के होता. ९ मे २०१५ रोजी सुरू झालेल्या या योजनेत दरमहा ₹१,००० ते ₹५,००० पर्यंतची हमी दिलेली किमान पेन्शन मिळते.",
+    "points": [
+     "१६ डिसेंबर २०२६ रोजी १० कोटी एकूण सकल नावनोंदणीचा टप्पा ओलांडला.",
+     "आर्थिक वर्ष २०२६-२७ मध्ये सर्वात जलद १ कोटी वर्गणीदार वाढ साध्य केली.",
+     "आर्थिक वर्ष २०२६-२७ मध्ये सकल नावनोंदणीमध्ये महिलांचा वाटा ५५.३५ टक्के होता.",
+     "पेन्शन फंड रेग्युलेटरी अँड डेव्हलपमेंट अथॉरिटी (PFRDA) द्वारे प्रशासित."
+    ],
+    "static_gk": "अटल पेन्शन योजना ९ मे २०१५ रोजी सुरू करण्यात आली आणि ती PFRDA द्वारे प्रशासित केली जाते.",
+    "mcqs": [
+     {
+      "question": "आर्थिक वर्ष २०२६-२७ मध्ये अटल पेन्शन योजनेअंतर्गत सकल नावनोंदणीमध्ये महिलांची टक्केवारी किती होती?",
+      "options": [
+       "४५.२५%",
+       "५०.१०%",
+       "५५.३५%",
+       "६०.५०%"
+      ],
+      "explanation": "आर्थिक वर्ष २०२६-२७ दरम्यान APY अंतर्गत एकूण सकल नावनोंदणीमध्ये महिलांचा वाटा ५५.३५% होता."
+     },
+     {
+      "question": "अटल पेन्शन योजना कोणत्या प्राधिकरणाद्वारे प्रशासित केली जाते?",
+      "options": [
+       "भारतीय रिझर्व्ह बँक (RBI)",
+       "पेन्शन फंड रेग्युलेटरी अँड डेव्हलपमेंट अथॉरिटी",
+       "भारतीय महसूल आणि विनिमय मंडळ (SEBI)",
+       "विमा नियमन आणि विकास प्राधिकरण (IRDAI)"
+      ],
+      "explanation": "अटल पेन्शन योजना पेन्शन फंड रेग्युलेटरी अँड डेव्हलपमेंट अथॉरिटी (PFRDA) द्वारे प्रशासित केली जाते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Pension Fund Regulatory and Development Authority",
+    "short": "PFRDA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Headquarters of Pension Fund Regulatory and Development Authority: New Delhi",
+    "hi": "पेंशन फंड रेगुलेटरी एंड डेवलपमेंट अथॉरिटी का मुख्यालय: नई दिल्ली"
+   },
+   {
+    "en": "Pension Fund Regulatory and Development Authority was established in 2003",
+    "hi": "पेंशन फंड रेगुलेटरी एंड डेवलपमेंट अथॉरिटी की स्थापना: 2003"
+   }
+  ]
+ },
+ {
   "id": "1dda78446972",
   "date": "2026-12-29",
   "time": "2026-12-29T18:53+05:30",
