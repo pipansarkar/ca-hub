@@ -2,6 +2,84 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "13f15d0e209c",
+   "date": "2026-12-29",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "national",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Bank"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356906",
+   "text": {
+    "title": "Atal Innovation Mission celebrates Guinness World Records recognition and launches SIM",
+    "one_liner": "Atal Innovation Mission celebrated its Guinness World Record recognition and launched the School Innovation Marathon 2026–27.",
+    "summary": "Atal Innovation Mission (AIM), NITI Aayog celebrated the Guinness World Records recognition for the 'Largest Innovation Solution Competition' achieved through the Viksit Bharat Buildathon. The event also marked the launch of School Innovation Marathon (SIM) 2026–27 for students from Classes VI to XII, focusing on five thematic areas including AI and Ethics and Net Zero, along with the unveiling of AIM's new official website.",
+    "key_points": [
+     "Event: Celebration of Guinness World Records recognition for Largest Innovation Solution Competition",
+     "New initiative launched: School Innovation Marathon (SIM) 2026–27",
+     "Target participants for SIM: Classes VI to XII across ATL and non-ATL schools",
+     "Submission deadline for SIM projects: 31 January 2027"
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which initiative was launched by Atal Innovation Mission during the celebratory event?",
+     "options": [
+      "School Innovation Marathon 2026–27",
+      "Viksit Bharat Buildathon 2025",
+      "Atal Tinkering Challenge 2028",
+      "National Startup Mission 2026"
+     ],
+     "answer": 0,
+     "explanation": "The event featured the launch of the School Innovation Marathon (SIM) 2026–27 by Atal Innovation Mission, NITI Aayog."
+    },
+    {
+     "question": "What is the final project submission date for the School Innovation Marathon 2026–27?",
+     "options": [
+      "31 January 2027",
+      "28 February 2027",
+      "31 December 2026",
+      "15 August 2027"
+     ],
+     "answer": 0,
+     "explanation": "Final project submissions for the School Innovation Marathon are scheduled for 31 January 2027."
+    }
+   ],
+   "mcq": {
+    "question": "Which initiative was launched by Atal Innovation Mission during the celebratory event?",
+    "options": [
+     "School Innovation Marathon 2026–27",
+     "Viksit Bharat Buildathon 2025",
+     "Atal Tinkering Challenge 2028",
+     "National Startup Mission 2026"
+    ],
+    "answer": 0,
+    "explanation": "The event featured the launch of the School Innovation Marathon (SIM) 2026–27 by Atal Innovation Mission, NITI Aayog."
+   },
+   "gk": [
+    "Headquarters of Niti Aayog: New Delhi",
+    "Niti Aayog was established in 2015"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "Atal Innovation Mission celebrates Guinness World Records recognition and launches SIM",
+    "one_liner": "Atal Innovation Mission celebrated its Guinness World Record recognition and launched the School Innovation Marathon 2026–27.",
+    "summary": "Atal Innovation Mission (AIM), NITI Aayog celebrated the Guinness World Records recognition for the 'Largest Innovation Solution Competition' achieved through the Viksit Bharat Buildathon. The event also marked the launch of School Innovation Marathon (SIM) 2026–27 for students from Classes VI to XII, focusing on five thematic areas including AI and Ethics and Net Zero, along with the unveiling of AIM's new official website.",
+    "key_points": [
+     "Event: Celebration of Guinness World Records recognition for Largest Innovation Solution Competition",
+     "New initiative launched: School Innovation Marathon (SIM) 2026–27",
+     "Target participants for SIM: Classes VI to XII across ATL and non-ATL schools",
+     "Submission deadline for SIM projects: 31 January 2027"
+    ]
+   }
+  },
+  {
    "id": "17b7ce7063de",
    "date": "2026-12-29",
    "time": "2026-12-30T02:44+05:30",

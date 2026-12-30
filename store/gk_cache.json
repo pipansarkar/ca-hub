@@ -908,7 +908,7 @@
 "facts": []
 },
 "organisation:True:ministry of women and child development": {
-"at": "2026-11-27",
+"at": "2026-12-30",
 "facts": []
 },
 "organisation:True:ministry of skill development and entrepreneurship": {
@@ -1123,7 +1123,7 @@
 ]
 },
 "organisation:True:indian railways": {
-"at": "2026-11-28",
+"at": "2026-12-30",
 "facts": [
 {
 "en": "Headquarters of Indian Railways: New Delhi",
@@ -1170,7 +1170,7 @@
 "facts": []
 },
 "organisation:True:ministry of textiles": {
-"at": "2026-11-28",
+"at": "2026-12-30",
 "facts": []
 },
 "organisation:True:kamarajar port limited": {
@@ -1208,7 +1208,7 @@
 "facts": []
 },
 "organisation:True:ministry of micro, small and medium enterprises": {
-"at": "2026-11-28",
+"at": "2026-12-30",
 "facts": []
 },
 "organisation:True:national defence academy": {
@@ -1249,7 +1249,7 @@
 "facts": []
 },
 "state:True:maharashtra": {
-"at": "2026-11-29",
+"at": "2026-12-30",
 "facts": [
 {
 "en": "Capital of Maharashtra: Mumbai",
@@ -6064,5 +6064,52 @@
 "mr": "लक्झेंबर्ग चे चलन: युरो"
 }
 ]
+},
+"organisation:True:national institute of fashion technology": {
+"at": "2026-12-30",
+"facts": []
+},
+"organisation:True:national skill development corporation": {
+"at": "2026-12-30",
+"facts": [
+{
+"en": "Headquarters of National Skill Development Corporation: New Delhi",
+"mr": "राष्ट्रीय कौशल्य विकास महामंडळ चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "National Skill Development Corporation was established in 2008",
+"mr": "राष्ट्रीय कौशल्य विकास महामंडळ ची स्थापना: 2008"
+}
+]
+},
+"organisation:True:quality council of india": {
+"at": "2026-12-30",
+"facts": [
+{
+"en": "Headquarters of Quality Council of India: New Delhi",
+"hi": "भारतीय गुणता परिषद का मुख्यालय: नई दिल्ली"
+}
+]
+},
+"organisation:True:indian institute of public administration": {
+"at": "2026-12-30",
+"facts": []
+},
+"organisation:False:world economic forum": {
+"at": "2026-12-30",
+"facts": [
+{
+"en": "Headquarters of World Economic Forum: Cologny"
+},
+{
+"en": "World Economic Forum was established in 1971",
+"bn": "বিশ্ব অর্থনৈতিক ফোরাম প্রতিষ্ঠিত হয় 1971 সালে",
+"hi": "विश्व आर्थिक मंच की स्थापना: 1971"
+}
+]
+},
+"organisation:True:central adoption resource authority": {
+"at": "2026-12-30",
+"facts": []
 }
 }

@@ -2,6 +2,1089 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "e6e00cb59ae9",
+   "date": "2026-12-30",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "polity",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Railways",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356852",
+   "text": {
+    "title": "Railways Amendment Bill 2026 Introduced to Modernise Rail Infrastructure",
+    "one_liner": "The Railways (Amendment) Bill, 2026 introduces a new Notified Railway category to facilitate high-speed rail and emerging technologies.",
+    "summary": "The Railways (Amendment) Bill, 2026 proposes legal updates to the Railways Act, 1989. It introduces Section 2C to create a Notified Railway category for high-speed rail, Maglev, Hyperloop, and PPP projects. The bill expands Section 11 to support transit-oriented land development, land pooling, and alternative financing. It also empowers Railway Protection Force officers to address passenger complaints and enforces defined penalties for railway property offences.",
+    "key_points": [
+     "Introduces Section 2C to define Notified Railway for high-speed systems like Maglev and Hyperloop.",
+     "Expands Section 11 of Railways Act to enable transit-oriented land development and pooling.",
+     "Mumbai-Ahmedabad High-Speed Rail corridor spans 508 km with operational speed of 320 kmph.",
+     "IR operated 21,041 trains daily and achieved 1,670 million tonnes freight loading in 2025-26."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What new category of railway does the Railways (Amendment) Bill, 2026 propose to introduce under Section 2C?",
+     "options": [
+      "Private Railway",
+      "Notified Railway",
+      "Modern Railway",
+      "Express Railway"
+     ],
+     "answer": 1,
+     "explanation": "The Railways (Amendment) Bill, 2026 introduces Section 2C to create a third category called 'Notified Railway' for special systems like high-speed rail and PPP projects."
+    },
+    {
+     "question": "What is the designated operational speed of the Mumbai-Ahmedabad High-Speed Rail (MAHSR) Corridor?",
+     "options": [
+      "250 kmph",
+      "300 kmph",
+      "320 kmph",
+      "350 kmph"
+     ],
+     "answer": 2,
+     "explanation": "The 508-km Mumbai-Ahmedabad corridor has a design speed of 350 kmph and an operational speed of 320 kmph."
+    }
+   ],
+   "mcq": {
+    "question": "What new category of railway does the Railways (Amendment) Bill, 2026 propose to introduce under Section 2C?",
+    "options": [
+     "Private Railway",
+     "Notified Railway",
+     "Modern Railway",
+     "Express Railway"
+    ],
+    "answer": 1,
+    "explanation": "The Railways (Amendment) Bill, 2026 introduces Section 2C to create a third category called 'Notified Railway' for special systems like high-speed rail and PPP projects."
+   },
+   "gk": [
+    "Headquarters of Indian Railways: New Delhi",
+    "Indian Railways was established in 1845",
+    "Headquarters of Railway Protection Force: New Delhi",
+    "Railway Protection Force was established in 1984"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Railways Amendment Bill 2026 Introduced to Modernise Rail Infrastructure",
+    "one_liner": "The Railways (Amendment) Bill, 2026 introduces a new Notified Railway category to facilitate high-speed rail and emerging technologies.",
+    "summary": "The Railways (Amendment) Bill, 2026 proposes legal updates to the Railways Act, 1989. It introduces Section 2C to create a Notified Railway category for high-speed rail, Maglev, Hyperloop, and PPP projects. The bill expands Section 11 to support transit-oriented land development, land pooling, and alternative financing. It also empowers Railway Protection Force officers to address passenger complaints and enforces defined penalties for railway property offences.",
+    "key_points": [
+     "Introduces Section 2C to define Notified Railway for high-speed systems like Maglev and Hyperloop.",
+     "Expands Section 11 of Railways Act to enable transit-oriented land development and pooling.",
+     "Mumbai-Ahmedabad High-Speed Rail corridor spans 508 km with operational speed of 320 kmph.",
+     "IR operated 21,041 trains daily and achieved 1,670 million tonnes freight loading in 2025-26."
+    ]
+   }
+  },
+  {
+   "id": "ee79b91f9c13",
+   "date": "2026-12-30",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356866",
+   "text": {
+    "title": "KVIC Records Over 32505 Crore Khadi Sales in 5 Years",
+    "one_liner": "KVIC recorded total Khadi sales of 32,505 crore rupees between 2021-22 and 2025-26 under Khadi Vikas Yojana.",
+    "summary": "The Khadi and Village Industries Commission (KVIC) recorded over 32,505 crore rupees in total Khadi sales between FY 2021-22 and FY 2025-26, with annual sales reaching 7,868.74 crore rupees in 2025-26. Under the Khadi Vikas Yojana, 3,035 registered institutions provide livelihood support to around 5 lakh artisans, nearly 80 per cent of whom are women. Spinner wages were raised from 3.50 to 15 rupees per hank.",
+    "key_points": [
+     "Total Khadi sales reached 32,505 crore rupees from 2021-22 to 2025-26.",
+     "Khadi Vikas Yojana supports around 5 lakh artisans, with nearly 80% being women.",
+     "Khadi spinner wages increased four-fold from 3.50 to 15 rupees per hank.",
+     "Ponduru Khadi received a Geographical Indication (GI) tag on 5 November 2025."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "On which date did Ponduru Khadi receive its Geographical Indication (GI) tag?",
+     "options": [
+      "15 August 2024",
+      "5 November 2025",
+      "17 September 2026",
+      "28 December 2026"
+     ],
+     "answer": 1,
+     "explanation": "Ponduru Khadi received its Geographical Indication (GI) tag on 5 November 2025."
+    },
+    {
+     "question": "Into how many countries has KVIC secured international trademark registration for the Khadi Bharat Logo?",
+     "options": [
+      "24 countries",
+      "35 countries",
+      "53 countries",
+      "101 countries"
+     ],
+     "answer": 2,
+     "explanation": "KVIC secured international trademark registrations for the Khadi Bharat Logo in 53 countries."
+    }
+   ],
+   "mcq": {
+    "question": "On which date did Ponduru Khadi receive its Geographical Indication (GI) tag?",
+    "options": [
+     "15 August 2024",
+     "5 November 2025",
+     "17 September 2026",
+     "28 December 2026"
+    ],
+    "answer": 1,
+    "explanation": "Ponduru Khadi received its Geographical Indication (GI) tag on 5 November 2025."
+   },
+   "gk": [
+    "Headquarters of Indian Institute of Technology Kharagpur: Kharagpur",
+    "Indian Institute of Technology Kharagpur was established in 1951"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "KVIC Records Over 32505 Crore Khadi Sales in 5 Years",
+    "one_liner": "KVIC recorded total Khadi sales of 32,505 crore rupees between 2021-22 and 2025-26 under Khadi Vikas Yojana.",
+    "summary": "The Khadi and Village Industries Commission (KVIC) recorded over 32,505 crore rupees in total Khadi sales between FY 2021-22 and FY 2025-26, with annual sales reaching 7,868.74 crore rupees in 2025-26. Under the Khadi Vikas Yojana, 3,035 registered institutions provide livelihood support to around 5 lakh artisans, nearly 80 per cent of whom are women. Spinner wages were raised from 3.50 to 15 rupees per hank.",
+    "key_points": [
+     "Total Khadi sales reached 32,505 crore rupees from 2021-22 to 2025-26.",
+     "Khadi Vikas Yojana supports around 5 lakh artisans, with nearly 80% being women.",
+     "Khadi spinner wages increased four-fold from 3.50 to 15 rupees per hank.",
+     "Ponduru Khadi received a Geographical Indication (GI) tag on 5 November 2025."
+    ]
+   }
+  },
+  {
+   "id": "a02d1942c1f8",
+   "date": "2026-12-30",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Bank",
+    "Railways",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356904",
+   "text": {
+    "title": "Government extends PLI Scheme for Textiles deadline till 28th February, 2027",
+    "one_liner": "The government has extended the deadline for fresh applications under the PLI Scheme for Textiles to 28th February, 2027.",
+    "summary": "The Ministry of Textiles has extended the deadline for submission of fresh applications and migration of applicants to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles up to 28th February, 2027. The extension aims to encourage wider participation and maximum enrolment. The scheme, notified on 24th September, 2021, promotes MMF Apparel, MMF Fabrics, and Technical Textiles production.",
+    "key_points": [
+     "Extended deadline: 28th February, 2027",
+     "Scheme: Production Linked Incentive (PLI) Scheme for Textiles",
+     "Original notification date: 24th September, 2021",
+     "Application portal: https://pli.texmin.gov.in/"
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the new extended deadline for fresh applications under the PLI Scheme for Textiles?",
+     "options": [
+      "31st January, 2027",
+      "28th February, 2027",
+      "31st March, 2027",
+      "31st December, 2026"
+     ],
+     "answer": 1,
+     "explanation": "The deadline for submission of fresh applications under the PLI Scheme for Textiles has been extended up to 28th February, 2027."
+    },
+    {
+     "question": "When was the PLI Scheme for Textiles originally notified?",
+     "options": [
+      "24th September, 2021",
+      "15th August, 2020",
+      "26th January, 2022",
+      "1st April, 2021"
+     ],
+     "answer": 0,
+     "explanation": "The PLI Scheme for Textiles was notified on 24th September, 2021."
+    }
+   ],
+   "mcq": {
+    "question": "What is the new extended deadline for fresh applications under the PLI Scheme for Textiles?",
+    "options": [
+     "31st January, 2027",
+     "28th February, 2027",
+     "31st March, 2027",
+     "31st December, 2026"
+    ],
+    "answer": 1,
+    "explanation": "The deadline for submission of fresh applications under the PLI Scheme for Textiles has been extended up to 28th February, 2027."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "Government extends PLI Scheme for Textiles deadline till 28th February, 2027",
+    "one_liner": "The government has extended the deadline for fresh applications under the PLI Scheme for Textiles to 28th February, 2027.",
+    "summary": "The Ministry of Textiles has extended the deadline for submission of fresh applications and migration of applicants to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles up to 28th February, 2027. The extension aims to encourage wider participation and maximum enrolment. The scheme, notified on 24th September, 2021, promotes MMF Apparel, MMF Fabrics, and Technical Textiles production.",
+    "key_points": [
+     "Extended deadline: 28th February, 2027",
+     "Scheme: Production Linked Incentive (PLI) Scheme for Textiles",
+     "Original notification date: 24th September, 2021",
+     "Application portal: https://pli.texmin.gov.in/"
+    ]
+   }
+  },
+  {
+   "id": "40b8742294f9",
+   "date": "2026-12-30",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "polity",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Bank",
+    "State PSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356944",
+   "text": {
+    "title": "MeitY Consultation Paper emphasizes legal compliance for online service providers in India",
+    "one_liner": "MeitY's consultation paper proposes strict accountability and legal compliance for all online service providers operating in India.",
+    "summary": "Union Minister Shri Ashwini Vaishnaw stated that all digital services operating in India must obey Indian laws. The Ministry of Electronics and Information Technology (MeitY) released a Consultation Paper on Online Safety on 24 December 2026, proposing legal compliance obligations, transparency in platform policies, and appointment of senior individuals for grievance redressal.",
+    "key_points": [
+     "Consultation paper release date: 24 December 2026",
+     "Cyber fraud helpline number: 1930",
+     "Feedback deadline: 31 January 2027",
+     "Feedback portal: innovateindia.mygov.in/online-safety/"
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the helpline number to report cyber fraud in India as per MeitY releases?",
+     "options": [
+      "1930",
+      "112",
+      "1098",
+      "1800"
+     ],
+     "answer": 0,
+     "explanation": "Citizens can report cyber fraud by calling the dedicated helpline number 1930."
+    },
+    {
+     "question": "When was the Consultation Paper on Online Safety in India released by MeitY?",
+     "options": [
+      "24 December 2026",
+      "30 November 2026",
+      "15 January 2027",
+      "10 October 2026"
+     ],
+     "answer": 0,
+     "explanation": "The Consultation Paper on Online Safety in India was released by MeitY on 24 December 2026."
+    }
+   ],
+   "mcq": {
+    "question": "What is the helpline number to report cyber fraud in India as per MeitY releases?",
+    "options": [
+     "1930",
+     "112",
+     "1098",
+     "1800"
+    ],
+    "answer": 0,
+    "explanation": "Citizens can report cyber fraud by calling the dedicated helpline number 1930."
+   },
+   "gk": [
+    "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "Ministry of Electronics and Information Technology was established in 2016"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "MeitY Consultation Paper emphasizes legal compliance for online service providers in India",
+    "one_liner": "MeitY's consultation paper proposes strict accountability and legal compliance for all online service providers operating in India.",
+    "summary": "Union Minister Shri Ashwini Vaishnaw stated that all digital services operating in India must obey Indian laws. The Ministry of Electronics and Information Technology (MeitY) released a Consultation Paper on Online Safety on 24 December 2026, proposing legal compliance obligations, transparency in platform policies, and appointment of senior individuals for grievance redressal.",
+    "key_points": [
+     "Consultation paper release date: 24 December 2026",
+     "Cyber fraud helpline number: 1930",
+     "Feedback deadline: 31 January 2027",
+     "Feedback portal: innovateindia.mygov.in/online-safety/"
+    ]
+   }
+  },
+  {
+   "id": "3414cf0a61c3",
+   "date": "2026-12-30",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "polity",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Bank",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356942",
+   "text": {
+    "title": "MeitY proposes measures to address harmful use of automated bots online",
+    "one_liner": "MeitY's consultation paper proposes new rules to mandate disclosure and curb harmful inauthentic activities of online bots.",
+    "summary": "Highlighting concerns over coordinated bot networks spreading false information and manufacturing fake public opinion, MeitY's Consultation Paper on Online Safety in India proposes that online service providers must disclose bot-operated accounts and deploy detection tools against harmful inauthentic behaviour. Minister Ashwini Vaishnaw emphasized that human beings must remain more important than bots.",
+    "key_points": [
+     "Core focus: Curbing harmful inauthentic behavior of bots",
+     "Key proposal: Disclosure requirement for bot-operated accounts",
+     "Target: Protection of genuine user participation and digital ecosystem accountability",
+     "Feedback submission deadline: 31 January 2027"
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What primary measure is proposed in MeitY's consultation paper regarding bot accounts?",
+     "options": [
+      "Disclosure of user accounts operated by bots",
+      "Total ban on all chat bots in India",
+      "Mandatory government ownership of all AI bots",
+      "Taxation on automated messaging tools"
+     ],
+     "answer": 0,
+     "explanation": "The consultation paper proposes ensuring that user accounts operated by bots are disclosed as such."
+    },
+    {
+     "question": "What is the deadline for sending views on the MeitY Consultation Paper on Online Safety?",
+     "options": [
+      "31 January 2027",
+      "28 February 2027",
+      "31 March 2027",
+      "15 January 2027"
+     ],
+     "answer": 0,
+     "explanation": "Views on the consultation paper can be submitted by 31 January 2027."
+    }
+   ],
+   "mcq": {
+    "question": "What primary measure is proposed in MeitY's consultation paper regarding bot accounts?",
+    "options": [
+     "Disclosure of user accounts operated by bots",
+     "Total ban on all chat bots in India",
+     "Mandatory government ownership of all AI bots",
+     "Taxation on automated messaging tools"
+    ],
+    "answer": 0,
+    "explanation": "The consultation paper proposes ensuring that user accounts operated by bots are disclosed as such."
+   },
+   "gk": [
+    "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "Ministry of Electronics and Information Technology was established in 2016"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "MeitY proposes measures to address harmful use of automated bots online",
+    "one_liner": "MeitY's consultation paper proposes new rules to mandate disclosure and curb harmful inauthentic activities of online bots.",
+    "summary": "Highlighting concerns over coordinated bot networks spreading false information and manufacturing fake public opinion, MeitY's Consultation Paper on Online Safety in India proposes that online service providers must disclose bot-operated accounts and deploy detection tools against harmful inauthentic behaviour. Minister Ashwini Vaishnaw emphasized that human beings must remain more important than bots.",
+    "key_points": [
+     "Core focus: Curbing harmful inauthentic behavior of bots",
+     "Key proposal: Disclosure requirement for bot-operated accounts",
+     "Target: Protection of genuine user participation and digital ecosystem accountability",
+     "Feedback submission deadline: 31 January 2027"
+    ]
+   }
+  },
+  {
+   "id": "0a25544650de",
+   "date": "2026-12-30",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356941",
+   "text": {
+    "title": "PM VIKAS Scheme Progress: 94,724 Beneficiaries Enrolled Across 64 Projects",
+    "one_liner": "Union Ministry of Minority Affairs reported that 94,724 beneficiaries have been enrolled and 74,504 trained under the PM VIKAS scheme.",
+    "summary": "The Ministry of Minority Affairs reported the progress of the Pradhan Mantri Virasat Ka Samvardhan (PM VIKAS) Central Sector Scheme. As of 15.12.2026, out of a target of 1,66,685 beneficiaries across 64 allocated projects, 94,724 beneficiaries have been enrolled, 74,504 trained, and 12,500 certified. The total sanctioned project cost is Rs. 899.18 crore, with Rs. 179.68 crore utilised by Project Implementing Agencies. Independent monitoring is conducted by QCI and IIMs.",
+    "key_points": [
+     "Scheme name: Pradhan Mantri Virasat Ka Samvardhan (PM VIKAS)",
+     "Beneficiaries enrolled: 94,724 out of 1,66,685 targeted",
+     "Beneficiaries trained: 74,504 and certified: 12,500",
+     "Funds utilized by PIAs: Rs. 179.68 crore"
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many beneficiaries were targeted under the PM VIKAS scheme according to the implementation data?",
+     "options": [
+      "94,724",
+      "1,66,685",
+      "74,504",
+      "12,500"
+     ],
+     "answer": 1,
+     "explanation": "The total beneficiaries targeted under the scheme was 1,66,685."
+    },
+    {
+     "question": "Which institutions are engaged for independent concurrent monitoring of training activities under PM VIKAS?",
+     "options": [
+      "RBI and SEBI",
+      "QCI and IIMs",
+      "NITI Aayog and NSDC",
+      "UPSC and SSC"
+     ],
+     "answer": 1,
+     "explanation": "The Ministry engaged the Quality Council of India (QCI) and Indian Institute of Managements (IIMs) for independent monitoring."
+    }
+   ],
+   "mcq": {
+    "question": "How many beneficiaries were targeted under the PM VIKAS scheme according to the implementation data?",
+    "options": [
+     "94,724",
+     "1,66,685",
+     "74,504",
+     "12,500"
+    ],
+    "answer": 1,
+    "explanation": "The total beneficiaries targeted under the scheme was 1,66,685."
+   },
+   "gk": [
+    "Headquarters of Ministry of Minority Affairs: New Delhi",
+    "Ministry of Minority Affairs was established in 2006",
+    "Headquarters of National Skill Development Corporation: New Delhi",
+    "National Skill Development Corporation was established in 2008",
+    "Headquarters of Quality Council of India: New Delhi"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "PM VIKAS Scheme Progress: 94,724 Beneficiaries Enrolled Across 64 Projects",
+    "one_liner": "Union Ministry of Minority Affairs reported that 94,724 beneficiaries have been enrolled and 74,504 trained under the PM VIKAS scheme.",
+    "summary": "The Ministry of Minority Affairs reported the progress of the Pradhan Mantri Virasat Ka Samvardhan (PM VIKAS) Central Sector Scheme. As of 15.12.2026, out of a target of 1,66,685 beneficiaries across 64 allocated projects, 94,724 beneficiaries have been enrolled, 74,504 trained, and 12,500 certified. The total sanctioned project cost is Rs. 899.18 crore, with Rs. 179.68 crore utilised by Project Implementing Agencies. Independent monitoring is conducted by QCI and IIMs.",
+    "key_points": [
+     "Scheme name: Pradhan Mantri Virasat Ka Samvardhan (PM VIKAS)",
+     "Beneficiaries enrolled: 94,724 out of 1,66,685 targeted",
+     "Beneficiaries trained: 74,504 and certified: 12,500",
+     "Funds utilized by PIAs: Rs. 179.68 crore"
+    ]
+   }
+  },
+  {
+   "id": "2e0e3c6ea461",
+   "date": "2026-12-30",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "schemes",
+   "region": "uttar_pradesh",
+   "state": "Uttar Pradesh",
+   "tags": [
+    "State PSC",
+    "SSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356939",
+   "text": {
+    "title": "Ministry of Minority Affairs Supports Infrastructure Projects in Uttar Pradesh",
+    "one_liner": "Under the PMJVK scheme, infrastructure projects including a Government ITI and Polytechnic were completed in Kasganj and Jaunpur, Uttar Pradesh.",
+    "summary": "The Ministry of Minority Affairs implements the Pradhan Mantri Jan Vikas Karyakram (PMJVK) to build community infrastructure in Minority Concentrated Areas. In Uttar Pradesh, completed projects include a Government ITI at Ganjdundwara in Kasganj (approved cost Rs. 9.45 crore), a Government Polytechnic at Ganjdundwara in Kasganj (Rs. 8.00 crore), and new trades/equipment provision in an ITI in Jaunpur (Rs. 6.79 crore). The Indian Institute of Public Administration (IIPA) evaluated the scheme's impact.",
+    "key_points": [
+     "Scheme: Pradhan Mantri Jan Vikas Karyakram (PMJVK)",
+     "Kasganj projects: Government ITI and Government Polytechnic at Ganjdundwara",
+     "Jaunpur project: Provision of new trades and equipment in ITI",
+     "Evaluating agency: Indian Institute of Public Administration (IIPA)"
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What was the approved cost for the Government ITI at Ganjdundwara in Kasganj district?",
+     "options": [
+      "Rs. 8.00 crore",
+      "Rs. 6.79 crore",
+      "Rs. 9.45 crore",
+      "Rs. 10.50 crore"
+     ],
+     "answer": 2,
+     "explanation": "The approved cost for the Government ITI at Ganjdundwara was Rs. 9.45 crore."
+    },
+    {
+     "question": "Which institution undertook the independent Evaluation-cum-Impact Assessment of PMJVK?",
+     "options": [
+      "Quality Council of India",
+      "Indian Institute of Public Administration",
+      "National Skill Development Corporation",
+      "National Informatics Centre"
+     ],
+     "answer": 1,
+     "explanation": "The Ministry undertook an independent Evaluation-cum-Impact Assessment through the Indian Institute of Public Administration (IIPA)."
+    }
+   ],
+   "mcq": {
+    "question": "What was the approved cost for the Government ITI at Ganjdundwara in Kasganj district?",
+    "options": [
+     "Rs. 8.00 crore",
+     "Rs. 6.79 crore",
+     "Rs. 9.45 crore",
+     "Rs. 10.50 crore"
+    ],
+    "answer": 2,
+    "explanation": "The approved cost for the Government ITI at Ganjdundwara was Rs. 9.45 crore."
+   },
+   "gk": [
+    "Headquarters of Ministry of Minority Affairs: New Delhi",
+    "Ministry of Minority Affairs was established in 2006",
+    "Capital of Uttar Pradesh: Lucknow"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "Ministry of Minority Affairs Supports Infrastructure Projects in Uttar Pradesh",
+    "one_liner": "Under the PMJVK scheme, infrastructure projects including a Government ITI and Polytechnic were completed in Kasganj and Jaunpur, Uttar Pradesh.",
+    "summary": "The Ministry of Minority Affairs implements the Pradhan Mantri Jan Vikas Karyakram (PMJVK) to build community infrastructure in Minority Concentrated Areas. In Uttar Pradesh, completed projects include a Government ITI at Ganjdundwara in Kasganj (approved cost Rs. 9.45 crore), a Government Polytechnic at Ganjdundwara in Kasganj (Rs. 8.00 crore), and new trades/equipment provision in an ITI in Jaunpur (Rs. 6.79 crore). The Indian Institute of Public Administration (IIPA) evaluated the scheme's impact.",
+    "key_points": [
+     "Scheme: Pradhan Mantri Jan Vikas Karyakram (PMJVK)",
+     "Kasganj projects: Government ITI and Government Polytechnic at Ganjdundwara",
+     "Jaunpur project: Provision of new trades and equipment in ITI",
+     "Evaluating agency: Indian Institute of Public Administration (IIPA)"
+    ]
+   }
+  },
+  {
+   "id": "e02e099c4838",
+   "date": "2026-12-30",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "polity",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356927",
+   "text": {
+    "title": "MWCD Strengthens Protection and Rehabilitation Framework Under POCSO Act",
+    "one_liner": "The Ministry of Women and Child Development implements the POCSO Act 2012, Mission Vatsalya, and the Nirbhaya Fund scheme for child victim rehabilitation.",
+    "summary": "The Ministry of Women and Child Development administers the POCSO Act, 2012, and the Juvenile Justice Act, 2015. Since 2023-24, it has operated a centrally funded scheme under the Nirbhaya Fund for care and support to minor pregnant girl child victims under Sections 4 and 6 of the POCSO Act. Additionally, the Centrally Sponsored Scheme 'Mission Vatsalya' provides institutional and non-institutional care through Child Care Institutions (CCIs), while the National Crime Records Bureau (NCRB) compiles crime data on children.",
+    "key_points": [
+     "Nodal Ministry: Ministry of Women and Child Development",
+     "Key Acts administered: POCSO Act, 2012 and Juvenile Justice Act, 2015",
+     "Special Nirbhaya Fund scheme year of introduction: 2023-24",
+     "Data compilation body for crime against children: National Crime Records Bureau (NCRB)"
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "In which year was the Protection of Children from Sexual Offences (POCSO) Act enacted?",
+     "options": [
+      "2012",
+      "2015",
+      "2020",
+      "2023"
+     ],
+     "answer": 0,
+     "explanation": "The POCSO Act was enacted in the year 2012."
+    },
+    {
+     "question": "Which organization compiles and publishes data relating to cases registered under the POCSO Act in 'Crime In India'?",
+     "options": [
+      "NITI Aayog",
+      "National Crime Records Bureau",
+      "Law Commission of India",
+      "National Human Rights Commission"
+     ],
+     "answer": 1,
+     "explanation": "The National Crime Records Bureau (NCRB) compiles and publishes data in its report 'Crime In India'."
+    }
+   ],
+   "mcq": {
+    "question": "In which year was the Protection of Children from Sexual Offences (POCSO) Act enacted?",
+    "options": [
+     "2012",
+     "2015",
+     "2020",
+     "2023"
+    ],
+    "answer": 0,
+    "explanation": "The POCSO Act was enacted in the year 2012."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "MWCD Strengthens Protection and Rehabilitation Framework Under POCSO Act",
+    "one_liner": "The Ministry of Women and Child Development implements the POCSO Act 2012, Mission Vatsalya, and the Nirbhaya Fund scheme for child victim rehabilitation.",
+    "summary": "The Ministry of Women and Child Development administers the POCSO Act, 2012, and the Juvenile Justice Act, 2015. Since 2023-24, it has operated a centrally funded scheme under the Nirbhaya Fund for care and support to minor pregnant girl child victims under Sections 4 and 6 of the POCSO Act. Additionally, the Centrally Sponsored Scheme 'Mission Vatsalya' provides institutional and non-institutional care through Child Care Institutions (CCIs), while the National Crime Records Bureau (NCRB) compiles crime data on children.",
+    "key_points": [
+     "Nodal Ministry: Ministry of Women and Child Development",
+     "Key Acts administered: POCSO Act, 2012 and Juvenile Justice Act, 2015",
+     "Special Nirbhaya Fund scheme year of introduction: 2023-24",
+     "Data compilation body for crime against children: National Crime Records Bureau (NCRB)"
+    ]
+   }
+  },
+  {
+   "id": "58eaffa0c003",
+   "date": "2026-12-30",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356926",
+   "text": {
+    "title": "Over 4,189 Anganwadi-cum-Creches Operational under Palna Scheme",
+    "one_liner": "Palna scheme operationalises 4,189 Anganwadi-cum-Creches across 23 States and UTs, benefitting 63,877 children as of December 2026.",
+    "summary": "The Ministry of Women and Child Development implements the Palna scheme under the Samarthya vertical of Mission Shakti to provide safe day-care, nutrition, and early education. As of 23.12.2026, 4,189 Anganwadi-cum-Creches are operational across 23 States and UTs, benefitting 63,877 children. Additionally, digital reforms including facial recognition and the 1515 helpline have been integrated on the PMMVYSoft portal to streamline Direct Benefit Transfer payments.",
+    "key_points": [
+     "Palna scheme provides day-care, nutrition, and early education for children aged 6 months to 6 years.",
+     "Currently, 4,189 Anganwadi-cum-Creches are operational across 23 States/UTs as of 23.12.2026.",
+     "The scheme benefits 63,877 children.",
+     "PMMVYSoft portal includes facial recognition and toll-free helpline 1515 to eliminate DBT delays."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many Anganwadi-cum-Creches are operational under the Palna Scheme as of December 2026?",
+     "options": [
+      "3,189",
+      "4,189",
+      "5,189",
+      "6,189"
+     ],
+     "answer": 1,
+     "explanation": "As of 23.12.2026, 4,189 Anganwadi-cum-Creches are operational across 23 States/UTs under the Palna scheme."
+    },
+    {
+     "question": "What is the toll-free helpline number introduced on the PMMVY portal to assist beneficiaries?",
+     "options": [
+      "181",
+      "1098",
+      "1515",
+      "112"
+     ],
+     "answer": 2,
+     "explanation": "A multi-lingual, toll-free PMMVY Helpline (1515) tracks payment failures and assists beneficiaries."
+    }
+   ],
+   "mcq": {
+    "question": "How many Anganwadi-cum-Creches are operational under the Palna Scheme as of December 2026?",
+    "options": [
+     "3,189",
+     "4,189",
+     "5,189",
+     "6,189"
+    ],
+    "answer": 1,
+    "explanation": "As of 23.12.2026, 4,189 Anganwadi-cum-Creches are operational across 23 States/UTs under the Palna scheme."
+   },
+   "gk": [
+    "Headquarters of Niti Aayog: New Delhi",
+    "Niti Aayog was established in 2015"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Over 4,189 Anganwadi-cum-Creches Operational under Palna Scheme",
+    "one_liner": "Palna scheme operationalises 4,189 Anganwadi-cum-Creches across 23 States and UTs, benefitting 63,877 children as of December 2026.",
+    "summary": "The Ministry of Women and Child Development implements the Palna scheme under the Samarthya vertical of Mission Shakti to provide safe day-care, nutrition, and early education. As of 23.12.2026, 4,189 Anganwadi-cum-Creches are operational across 23 States and UTs, benefitting 63,877 children. Additionally, digital reforms including facial recognition and the 1515 helpline have been integrated on the PMMVYSoft portal to streamline Direct Benefit Transfer payments.",
+    "key_points": [
+     "Palna scheme provides day-care, nutrition, and early education for children aged 6 months to 6 years.",
+     "Currently, 4,189 Anganwadi-cum-Creches are operational across 23 States/UTs as of 23.12.2026.",
+     "The scheme benefits 63,877 children.",
+     "PMMVYSoft portal includes facial recognition and toll-free helpline 1515 to eliminate DBT delays."
+    ]
+   }
+  },
+  {
+   "id": "c83d34fd3b2e",
+   "date": "2026-12-30",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "schemes",
+   "region": "maharashtra",
+   "state": "Maharashtra",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "MPSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356924",
+   "text": {
+    "title": "Over 16.97 Lakh Women Assisted Through One Stop Centres Since 2015",
+    "one_liner": "A total of 1,002 One Stop Centres across India have assisted over 16.97 lakh women affected by violence since 2015.",
+    "summary": "The One Stop Centre scheme, a component of the Sambal vertical under Mission Shakti, provides integrated support and assistance under one roof to women affected by violence. Since inception on 1st April 2015 up to 30th November 2026, over 16.97 lakh women have been assisted through 1,002 operational OSCs nationwide. The Women Helpline (WHL-181) has supported over 1.09 crore women. In Maharashtra, 68 OSCs have assisted over 50,624 women.",
+    "key_points": [
+     "1,002 One Stop Centres are operational across India under the Sambal vertical of Mission Shakti.",
+     "Over 16.97 lakh women have been assisted through OSCs since 1st April 2015 up to 30th November 2026.",
+     "Women Helpline (WHL-181) has supported over 1.09 crore women nationwide.",
+     "Maharashtra has 68 operational OSCs that have assisted over 50,624 women."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many One Stop Centres have been made operational across India as per the release?",
+     "options": [
+      "802",
+      "902",
+      "1,002",
+      "1,202"
+     ],
+     "answer": 2,
+     "explanation": "So far 1,002 One Stop Centres have been made operational across the country."
+    },
+    {
+     "question": "What is the toll-free number for the Women Helpline mentioned in the release?",
+     "options": [
+      "181",
+      "1098",
+      "1515",
+      "100"
+     ],
+     "answer": 0,
+     "explanation": "Women Helpline (WHL-181) provides 24-hour toll-free telecommunication services to support women."
+    }
+   ],
+   "mcq": {
+    "question": "How many One Stop Centres have been made operational across India as per the release?",
+    "options": [
+     "802",
+     "902",
+     "1,002",
+     "1,202"
+    ],
+    "answer": 2,
+    "explanation": "So far 1,002 One Stop Centres have been made operational across the country."
+   },
+   "gk": [
+    "Capital of Maharashtra: Mumbai"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Over 16.97 Lakh Women Assisted Through One Stop Centres Since 2015",
+    "one_liner": "A total of 1,002 One Stop Centres across India have assisted over 16.97 lakh women affected by violence since 2015.",
+    "summary": "The One Stop Centre scheme, a component of the Sambal vertical under Mission Shakti, provides integrated support and assistance under one roof to women affected by violence. Since inception on 1st April 2015 up to 30th November 2026, over 16.97 lakh women have been assisted through 1,002 operational OSCs nationwide. The Women Helpline (WHL-181) has supported over 1.09 crore women. In Maharashtra, 68 OSCs have assisted over 50,624 women.",
+    "key_points": [
+     "1,002 One Stop Centres are operational across India under the Sambal vertical of Mission Shakti.",
+     "Over 16.97 lakh women have been assisted through OSCs since 1st April 2015 up to 30th November 2026.",
+     "Women Helpline (WHL-181) has supported over 1.09 crore women nationwide.",
+     "Maharashtra has 68 operational OSCs that have assisted over 50,624 women."
+    ]
+   }
+  },
+  {
+   "id": "59669a9f12b9",
+   "date": "2026-12-30",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "reports_indices",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "Bank",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356923",
+   "text": {
+    "title": "Global Gender Gap Index Flawed; PLFS 2025 Shows Female LFPR Rose",
+    "one_liner": "PLFS 2025 data shows India's female Labour Force Participation Rate rose to 40.0%, while the government critiques the Global Gender Gap Index.",
+    "summary": "India has been ranked 131 out of 145 economies in the Global Gender Gap Report 2026 by the World Economic Forum, which the government noted overlooks grassroots representation like Panchayati Raj and informal work. Meanwhile, the Periodic Labour Force Survey (PLFS) 2025 reports that the female Labour Force Participation Rate (LFPR) rose from 33.9% in 2022 to 40.0% in 2025. Additionally, four new labour codes implemented in November 2025 mandate equal wages, 26-week paid maternity leave, and safe night shifts.",
+    "key_points": [
+     "India ranked 131 out of 145 economies in the Global Gender Gap Report 2026.",
+     "Estimated female Labour Force Participation Rate (LFPR) increased from 33.9% in 2022 to 40.0% in 2025.",
+     "Four Labour Codes came into force on 21st November 2025, rationalizing 29 erstwhile labour laws.",
+     "The Code on Social Security, 2020 provides for 26 weeks of paid maternity leave."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is India's rank in the Global Gender Gap Report 2026?",
+     "options": [
+      "115 out of 145",
+      "125 out of 145",
+      "131 out of 145",
+      "140 out of 145"
+     ],
+     "answer": 2,
+     "explanation": "India has been ranked 131 out of 145 economies on the Global Gender Gap Index."
+    },
+    {
+     "question": "According to PLFS 2025, what is the estimated female Labour Force Participation Rate (LFPR)?",
+     "options": [
+      "33.9%",
+      "38.8%",
+      "40.0%",
+      "27.7%"
+     ],
+     "answer": 2,
+     "explanation": "The estimated LFPR on usual status for females of age 15 years and above increased to 40.0% in 2025."
+    }
+   ],
+   "mcq": {
+    "question": "What is India's rank in the Global Gender Gap Report 2026?",
+    "options": [
+     "115 out of 145",
+     "125 out of 145",
+     "131 out of 145",
+     "140 out of 145"
+    ],
+    "answer": 2,
+    "explanation": "India has been ranked 131 out of 145 economies on the Global Gender Gap Index."
+   },
+   "gk": [
+    "Headquarters of World Economic Forum: Cologny",
+    "World Economic Forum was established in 1971"
+   ],
+   "importance": 9,
+   "en": {
+    "title": "Global Gender Gap Index Flawed; PLFS 2025 Shows Female LFPR Rose",
+    "one_liner": "PLFS 2025 data shows India's female Labour Force Participation Rate rose to 40.0%, while the government critiques the Global Gender Gap Index.",
+    "summary": "India has been ranked 131 out of 145 economies in the Global Gender Gap Report 2026 by the World Economic Forum, which the government noted overlooks grassroots representation like Panchayati Raj and informal work. Meanwhile, the Periodic Labour Force Survey (PLFS) 2025 reports that the female Labour Force Participation Rate (LFPR) rose from 33.9% in 2022 to 40.0% in 2025. Additionally, four new labour codes implemented in November 2025 mandate equal wages, 26-week paid maternity leave, and safe night shifts.",
+    "key_points": [
+     "India ranked 131 out of 145 economies in the Global Gender Gap Report 2026.",
+     "Estimated female Labour Force Participation Rate (LFPR) increased from 33.9% in 2022 to 40.0% in 2025.",
+     "Four Labour Codes came into force on 21st November 2025, rationalizing 29 erstwhile labour laws.",
+     "The Code on Social Security, 2020 provides for 26 weeks of paid maternity leave."
+    ]
+   }
+  },
+  {
+   "id": "4d5cc3162238",
+   "date": "2026-12-30",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "polity",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356921",
+   "text": {
+    "title": "MWCD Strengthens Legal Framework for Adoption under JJ Act, 2015",
+    "one_liner": "CARA digitizes the end-to-end adoption process under the Mission Vatsalya portal to ensure transparent and safe adoptions under the JJ Act.",
+    "summary": "The Ministry of Women and Child Development implements the Juvenile Justice (Care and Protection of Children) Act, 2015, providing a uniform legal framework for adoption across India. The Central Adoption Resource Authority (CARA), a statutory body under Section 68 of the Act, promotes in-country adoptions. Sections 80 and 81 prescribe strict penal measures for illegal adoptions and child trafficking. CARA has digitized the process through the Adoption Module on the Mission Vatsalya portal.",
+    "key_points": [
+     "Juvenile Justice Act, 2015 is the primary legislation for child care, protection, and adoption in India.",
+     "Central Adoption Resource Authority (CARA) is constituted under Section 68 of the JJ Act, 2015.",
+     "Sections 80 and 81 of the JJ Act prescribe punishment for illegal adoption, child sale, and procurement.",
+     "CARA has digitized end-to-end adoption processes via the Adoption Module under the Mission Vatsalya portal."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which section of the Juvenile Justice Act, 2015 provides for the constitution of CARA?",
+     "options": [
+      "Section 60",
+      "Section 68",
+      "Section 80",
+      "Section 81"
+     ],
+     "answer": 1,
+     "explanation": "CARA has been constituted as a Statutory body under Section 68 of the Juvenile Justice Act, 2015."
+    },
+    {
+     "question": "Which section of the JJ Act prescribes penal measures for adoption without following prescribed procedures?",
+     "options": [
+      "Section 75",
+      "Section 78",
+      "Section 80",
+      "Section 85"
+     ],
+     "answer": 2,
+     "explanation": "Section 80 of the JJ Act prescribes penal measures for adoption without following the prescribed procedures."
+    }
+   ],
+   "mcq": {
+    "question": "Which section of the Juvenile Justice Act, 2015 provides for the constitution of CARA?",
+    "options": [
+     "Section 60",
+     "Section 68",
+     "Section 80",
+     "Section 81"
+    ],
+    "answer": 1,
+    "explanation": "CARA has been constituted as a Statutory body under Section 68 of the Juvenile Justice Act, 2015."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "MWCD Strengthens Legal Framework for Adoption under JJ Act, 2015",
+    "one_liner": "CARA digitizes the end-to-end adoption process under the Mission Vatsalya portal to ensure transparent and safe adoptions under the JJ Act.",
+    "summary": "The Ministry of Women and Child Development implements the Juvenile Justice (Care and Protection of Children) Act, 2015, providing a uniform legal framework for adoption across India. The Central Adoption Resource Authority (CARA), a statutory body under Section 68 of the Act, promotes in-country adoptions. Sections 80 and 81 prescribe strict penal measures for illegal adoptions and child trafficking. CARA has digitized the process through the Adoption Module on the Mission Vatsalya portal.",
+    "key_points": [
+     "Juvenile Justice Act, 2015 is the primary legislation for child care, protection, and adoption in India.",
+     "Central Adoption Resource Authority (CARA) is constituted under Section 68 of the JJ Act, 2015.",
+     "Sections 80 and 81 of the JJ Act prescribe punishment for illegal adoption, child sale, and procurement.",
+     "CARA has digitized end-to-end adoption processes via the Adoption Module under the Mission Vatsalya portal."
+    ]
+   }
+  },
+  {
+   "id": "a9ff1745c4c5",
+   "date": "2026-12-30",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "schemes",
+   "region": "jammu_kashmir",
+   "state": "Jammu and Kashmir",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356920",
+   "text": {
+    "title": "Four Sakhi Niwas Functional in Jammu and Kashmir",
+    "one_liner": "Four Sakhi Niwas working women hostels are functional in Jammu and Kashmir under Mission Shakti with ₹12.00 lakh sanctioned for 2026-27.",
+    "summary": "Under the centrally sponsored Sakhi Niwas Scheme (Working Women Hostel) of Mission Shakti, four hostels are currently functional in Jammu and Kashmir at Roop Nagar Jammu, Srinagar, Anantnag, and Baramulla. For the financial year 2026-27, a mother sanction of ₹12.00 lakh was issued, out of which ₹8.92 lakh has been utilized. The scheme promotes safe rental accommodation and day care facilities for working women and those pursuing higher education.",
+    "key_points": [
+     "Four Sakhi Niwas hostels are functional in J&K at Roop Nagar Jammu, Srinagar, Anantnag, and Baramulla.",
+     "₹12.00 lakh sanctioned as mother sanction for FY 2026-27.",
+     "₹8.92 lakh has been utilized out of the sanctioned amount so far.",
+     "Construction component has been discontinued under current Sakhi Niwas guidelines, focusing entirely on rental accommodation."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many Sakhi Niwas hostels are currently functional in the Union Territory of Jammu and Kashmir?",
+     "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "answer": 2,
+     "explanation": "At present, four Sakhi Niwas are functional in the UT of J&K, located at Roop Nagar Jammu, Srinagar, Anantnag and Baramulla."
+    },
+    {
+     "question": "What amount was sanctioned as the mother sanction to Jammu and Kashmir under the Sakhi Niwas scheme for FY 2026-27?",
+     "options": [
+      "₹8.92 lakh",
+      "₹10.00 lakh",
+      "₹12.00 lakh",
+      "₹15.00 lakh"
+     ],
+     "answer": 2,
+     "explanation": "During Financial Year 2026-27, a mother sanction amounting to ₹12.00 lakh has been issued to the Union Territory of Jammu and Kashmir."
+    }
+   ],
+   "mcq": {
+    "question": "How many Sakhi Niwas hostels are currently functional in the Union Territory of Jammu and Kashmir?",
+    "options": [
+     "Two",
+     "Three",
+     "Four",
+     "Five"
+    ],
+    "answer": 2,
+    "explanation": "At present, four Sakhi Niwas are functional in the UT of J&K, located at Roop Nagar Jammu, Srinagar, Anantnag and Baramulla."
+   },
+   "gk": [
+    "Capital of Jammu and Kashmir: Srinagar"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "Four Sakhi Niwas Functional in Jammu and Kashmir",
+    "one_liner": "Four Sakhi Niwas working women hostels are functional in Jammu and Kashmir under Mission Shakti with ₹12.00 lakh sanctioned for 2026-27.",
+    "summary": "Under the centrally sponsored Sakhi Niwas Scheme (Working Women Hostel) of Mission Shakti, four hostels are currently functional in Jammu and Kashmir at Roop Nagar Jammu, Srinagar, Anantnag, and Baramulla. For the financial year 2026-27, a mother sanction of ₹12.00 lakh was issued, out of which ₹8.92 lakh has been utilized. The scheme promotes safe rental accommodation and day care facilities for working women and those pursuing higher education.",
+    "key_points": [
+     "Four Sakhi Niwas hostels are functional in J&K at Roop Nagar Jammu, Srinagar, Anantnag, and Baramulla.",
+     "₹12.00 lakh sanctioned as mother sanction for FY 2026-27.",
+     "₹8.92 lakh has been utilized out of the sanctioned amount so far.",
+     "Construction component has been discontinued under current Sakhi Niwas guidelines, focusing entirely on rental accommodation."
+    ]
+   }
+  },
+  {
+   "id": "877a2d3e2928",
+   "date": "2026-12-30",
+   "time": "2026-12-30T14:33+05:30",
+   "category": "national",
+   "region": "gujarat",
+   "state": "Gujarat",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Ahmedabad",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356934",
+   "text": {
+    "title": "IIT Gandhinagar to Help 47 CM Fellows in Gujarat",
+    "one_liner": "IIT Gandhinagar will serve as the knowledge partner for 47 CM Fellows under Gujarat's Good Governance CM Fellowship Programme.",
+    "summary": "IIT Gandhinagar has signed an agreement with the Sardar Patel Institute of Public Administration (SPIPA) to act as the knowledge partner for the 2027-28 and 2028-29 cohorts of the Sardar Patel Good Governance CM Fellowship Programme. Through its PRAG Initiative, IITGN will provide sustained mentorship, training, and research support to 47 young fellows placed across state departments, the Chief Minister's Office, district collector offices, and municipal corporations.",
+    "key_points": [
+     "IIT Gandhinagar partnered with SPIPA as the knowledge partner for 47 CM Fellows.",
+     "Fellows will be trained through IITGN's Policy Research and Analytics for Governance (PRAG) Initiative.",
+     "Trained fellows will be placed in state departments, CMO, eight district collector offices, and eight municipal corporations.",
+     "Agreement was signed during Gujarat's Good Governance Day celebrations on 25 December 2026."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which institute became the knowledge partner for Gujarat's Sardar Patel Good Governance CM Fellowship Programme?",
+     "options": [
+      "IIM Ahmedabad",
+      "IIT Gandhinagar",
+      "SVNIT Surat",
+      "Central University of Gujarat"
+     ],
+     "answer": 1,
+     "explanation": "IIT Gandhinagar will serve as the knowledge partner, providing sustained mentorship to the fellowship cohorts under an agreement with SPIPA."
+    },
+    {
+     "question": "How many CM fellows will be supported by IIT Gandhinagar under the upcoming fellowship cohort?",
+     "options": [
+      "30",
+      "47",
+      "50",
+      "65"
+     ],
+     "answer": 1,
+     "explanation": "The 47 fellows of the upcoming cohort will undergo training, continuous monitoring, and knowledge support through IITGN and its PRAG Initiative."
+    }
+   ],
+   "mcq": {
+    "question": "Which institute became the knowledge partner for Gujarat's Sardar Patel Good Governance CM Fellowship Programme?",
+    "options": [
+     "IIM Ahmedabad",
+     "IIT Gandhinagar",
+     "SVNIT Surat",
+     "Central University of Gujarat"
+    ],
+    "answer": 1,
+    "explanation": "IIT Gandhinagar will serve as the knowledge partner, providing sustained mentorship to the fellowship cohorts under an agreement with SPIPA."
+   },
+   "gk": [
+    "Capital of Gujarat: Gandhinagar"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "IIT Gandhinagar to Help 47 CM Fellows in Gujarat",
+    "one_liner": "IIT Gandhinagar will serve as the knowledge partner for 47 CM Fellows under Gujarat's Good Governance CM Fellowship Programme.",
+    "summary": "IIT Gandhinagar has signed an agreement with the Sardar Patel Institute of Public Administration (SPIPA) to act as the knowledge partner for the 2027-28 and 2028-29 cohorts of the Sardar Patel Good Governance CM Fellowship Programme. Through its PRAG Initiative, IITGN will provide sustained mentorship, training, and research support to 47 young fellows placed across state departments, the Chief Minister's Office, district collector offices, and municipal corporations.",
+    "key_points": [
+     "IIT Gandhinagar partnered with SPIPA as the knowledge partner for 47 CM Fellows.",
+     "Fellows will be trained through IITGN's Policy Research and Analytics for Governance (PRAG) Initiative.",
+     "Trained fellows will be placed in state departments, CMO, eight district collector offices, and eight municipal corporations.",
+     "Agreement was signed during Gujarat's Good Governance Day celebrations on 25 December 2026."
+    ]
+   }
+  },
+  {
    "id": "302ba5446010",
    "date": "2026-12-30",
    "time": "2026-12-30T02:44+05:30",
