@@ -5,6 +5,1000 @@
    "date": "2026-12-30",
    "items": [
     {
+     "id": "51591bb95bdb",
+     "date": "2026-12-30",
+     "time": "2026-12-30T22:25+05:30",
+     "category": "economy",
+     "region": "puducherry",
+     "state": "Puducherry",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357334",
+     "text": {
+      "title": "India and ADB sign $139.55 million loan for Puducherry urban services",
+      "one_liner": "India and ADB signed a $139.55 million loan agreement to enhance resilient water supply, sanitation, and municipal governance in Puducherry.",
+      "summary": "The Government of India and the Asian Development Bank signed a $139.546 million loan on 28th December 2026 for the Puducherry Integrated Urban Livability Improvement Project. The project aims to improve resilient water supply and sanitation, build a new 50 million litres per day sewage treatment plant, upgrade urban public spaces with disability-accessible walkways, and strengthen municipal institutional capacity and financial sustainability.",
+      "key_points": [
+       "Loan amount: $139.546 million signed on 28th December 2026.",
+       "Project name: Puducherry Integrated Urban Livability Improvement Project.",
+       "Key infrastructure: New sewage treatment plant with 50 million litres per day capacity and brackish water reverse osmosis desalination plants.",
+       "Signatories: Shri Saurabh Singh for India and Mr. Kenji Kuronuma for ADB."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the loan amount signed between India and ADB for urban service delivery in Puducherry?",
+       "options": [
+        "$100.50 million",
+        "$139.55 million",
+        "$200.25 million",
+        "$50.80 million"
+       ],
+       "answer": 1,
+       "explanation": "India and ADB signed a loan of $139.546 million (approx $139.55 million) on 28th December 2026."
+      },
+      {
+       "question": "What is the planned capacity of the new sewage treatment plant to be set up under the Puducherry project?",
+       "options": [
+        "20 million litres per day",
+        "35 million litres per day",
+        "50 million litres per day",
+        "100 million litres per day"
+       ],
+       "answer": 2,
+       "explanation": "The project includes setting up a new sewage treatment plant with a capacity of 50 million litres per day."
+      }
+     ],
+     "mcq": {
+      "question": "What is the loan amount signed between India and ADB for urban service delivery in Puducherry?",
+      "options": [
+       "$100.50 million",
+       "$139.55 million",
+       "$200.25 million",
+       "$50.80 million"
+      ],
+      "answer": 1,
+      "explanation": "India and ADB signed a loan of $139.546 million (approx $139.55 million) on 28th December 2026."
+     },
+     "gk": [
+      "Headquarters of Asian Development Bank: Mandaluyong",
+      "Asian Development Bank was established in 1966"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "India and ADB sign $139.55 million loan for Puducherry urban services",
+      "one_liner": "India and ADB signed a $139.55 million loan agreement to enhance resilient water supply, sanitation, and municipal governance in Puducherry.",
+      "summary": "The Government of India and the Asian Development Bank signed a $139.546 million loan on 28th December 2026 for the Puducherry Integrated Urban Livability Improvement Project. The project aims to improve resilient water supply and sanitation, build a new 50 million litres per day sewage treatment plant, upgrade urban public spaces with disability-accessible walkways, and strengthen municipal institutional capacity and financial sustainability.",
+      "key_points": [
+       "Loan amount: $139.546 million signed on 28th December 2026.",
+       "Project name: Puducherry Integrated Urban Livability Improvement Project.",
+       "Key infrastructure: New sewage treatment plant with 50 million litres per day capacity and brackish water reverse osmosis desalination plants.",
+       "Signatories: Shri Saurabh Singh for India and Mr. Kenji Kuronuma for ADB."
+      ]
+     }
+    },
+    {
+     "id": "fa8219aaa43a",
+     "date": "2026-12-30",
+     "time": "2026-12-30T22:25+05:30",
+     "category": "schemes",
+     "region": "punjab",
+     "state": "Punjab",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357329",
+     "text": {
+      "title": "Union Minister to Distribute Benefits under NAMASTE Scheme in Ludhiana",
+      "one_liner": "Union Minister Dr. Virendra Kumar will distribute PPE kits, Ayushman cards, and training certificates under the NAMASTE scheme in Ludhiana.",
+      "summary": "Union Minister for Social Justice and Empowerment Dr. Virendra Kumar will distribute Personal Protective Equipment kits, Ayushman Cards, and Occupational Safety Training Certificates to sanitation workers, Safai Mitras, and waste pickers in Ludhiana, Punjab, on 1st January 2027. The event under the NAMASTE Scheme aims to promote safe working practices, enhance healthcare coverage, and ensure socio-economic empowerment.",
+      "key_points": [
+       "Event date: 1st January 2027 at Guru Nanak Dev Bhawan, Ludhiana, Punjab.",
+       "Dignitary: Union Minister Dr. Virendra Kumar.",
+       "Scheme: National Action for Mechanised Sanitation Ecosystem (NAMASTE), launched in 2023–24.",
+       "Items distributed: PPE kits, Ayushman Cards, and Occupational Safety Training Certificates."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "In which city is the benefit distribution event under the NAMASTE scheme scheduled for January 1st, 2027?",
+       "options": [
+        "Amritsar",
+        "Ludhiana",
+        "Jalandhar",
+        "Patiala"
+       ],
+       "answer": 1,
+       "explanation": "The event is scheduled at Guru Nanak Dev Bhawan in Ludhiana, Punjab."
+      },
+      {
+       "question": "In which year was the NAMASTE scheme launched by the Department of Social Justice and Empowerment?",
+       "options": [
+        "2020–21",
+        "2021–22",
+        "2022–23",
+        "2023–24"
+       ],
+       "answer": 3,
+       "explanation": "The Department of Social Justice and Empowerment launched the NAMASTE Scheme in 2023–24."
+      }
+     ],
+     "mcq": {
+      "question": "In which city is the benefit distribution event under the NAMASTE scheme scheduled for January 1st, 2027?",
+      "options": [
+       "Amritsar",
+       "Ludhiana",
+       "Jalandhar",
+       "Patiala"
+      ],
+      "answer": 1,
+      "explanation": "The event is scheduled at Guru Nanak Dev Bhawan in Ludhiana, Punjab."
+     },
+     "gk": [
+      "Capital of Punjab: Chandigarh"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Union Minister to Distribute Benefits under NAMASTE Scheme in Ludhiana",
+      "one_liner": "Union Minister Dr. Virendra Kumar will distribute PPE kits, Ayushman cards, and training certificates under the NAMASTE scheme in Ludhiana.",
+      "summary": "Union Minister for Social Justice and Empowerment Dr. Virendra Kumar will distribute Personal Protective Equipment kits, Ayushman Cards, and Occupational Safety Training Certificates to sanitation workers, Safai Mitras, and waste pickers in Ludhiana, Punjab, on 1st January 2027. The event under the NAMASTE Scheme aims to promote safe working practices, enhance healthcare coverage, and ensure socio-economic empowerment.",
+      "key_points": [
+       "Event date: 1st January 2027 at Guru Nanak Dev Bhawan, Ludhiana, Punjab.",
+       "Dignitary: Union Minister Dr. Virendra Kumar.",
+       "Scheme: National Action for Mechanised Sanitation Ecosystem (NAMASTE), launched in 2023–24.",
+       "Items distributed: PPE kits, Ayushman Cards, and Occupational Safety Training Certificates."
+      ]
+     }
+    },
+    {
+     "id": "575a963c10ed",
+     "date": "2026-12-30",
+     "time": "2026-12-30T22:25+05:30",
+     "category": "schemes",
+     "region": "punjab",
+     "state": "Punjab",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357277",
+     "text": {
+      "title": "Foundation Stone Laid for Girls Hostel at Punjabi University, Patiala",
+      "one_liner": "Union Minister Dr. Virendra Kumar will lay the foundation stone for a 100-seater SC girls' hostel at Punjabi University under PM-AJAY.",
+      "summary": "Union Minister for Social Justice and Empowerment Dr. Virendra Kumar will lay the foundation stone of a 100-seater Girls' Hostel for Scheduled Caste students at Punjabi University, Patiala, in Punjab. Sanctioned with Rs 3 crore under the Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY) hostel component, this marks the second girls' hostel sanctioned at the university to facilitate access to higher education for SC girl students.",
+      "key_points": [
+       "Location: Punjabi University, Patiala, Punjab.",
+       "Fund sanctioned: Rs 3 crore for the 100-seater hostel.",
+       "Scheme: Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY).",
+       "Target beneficiaries: Scheduled Caste (SC) girl students."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How much financial amount was sanctioned for the construction of the 100-seater Girls' Hostel at Punjabi University, Patiala?",
+       "options": [
+        "Rs 1 crore",
+        "Rs 2 crore",
+        "Rs 3 crore",
+        "Rs 5 crore"
+       ],
+       "answer": 2,
+       "explanation": "The Department of Social Justice and Empowerment sanctioned Rs 3 crore for the construction of the hostel."
+      },
+      {
+       "question": "Under which scheme is the girls' hostel at Punjabi University being constructed?",
+       "options": [
+        "PM-AJAY",
+        "NAMASTE",
+        "PM-DAKSH",
+        "NIMHANS"
+       ],
+       "answer": 0,
+       "explanation": "The hostel is being constructed through the hostel component of Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)."
+      }
+     ],
+     "mcq": {
+      "question": "How much financial amount was sanctioned for the construction of the 100-seater Girls' Hostel at Punjabi University, Patiala?",
+      "options": [
+       "Rs 1 crore",
+       "Rs 2 crore",
+       "Rs 3 crore",
+       "Rs 5 crore"
+      ],
+      "answer": 2,
+      "explanation": "The Department of Social Justice and Empowerment sanctioned Rs 3 crore for the construction of the hostel."
+     },
+     "gk": [
+      "Capital of Punjab: Chandigarh"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Foundation Stone Laid for Girls Hostel at Punjabi University, Patiala",
+      "one_liner": "Union Minister Dr. Virendra Kumar will lay the foundation stone for a 100-seater SC girls' hostel at Punjabi University under PM-AJAY.",
+      "summary": "Union Minister for Social Justice and Empowerment Dr. Virendra Kumar will lay the foundation stone of a 100-seater Girls' Hostel for Scheduled Caste students at Punjabi University, Patiala, in Punjab. Sanctioned with Rs 3 crore under the Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY) hostel component, this marks the second girls' hostel sanctioned at the university to facilitate access to higher education for SC girl students.",
+      "key_points": [
+       "Location: Punjabi University, Patiala, Punjab.",
+       "Fund sanctioned: Rs 3 crore for the 100-seater hostel.",
+       "Scheme: Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY).",
+       "Target beneficiaries: Scheduled Caste (SC) girl students."
+      ]
+     }
+    },
+    {
+     "id": "b803839cd23c",
+     "date": "2026-12-30",
+     "time": "2026-12-30T22:25+05:30",
+     "category": "science",
+     "region": "chhattisgarh",
+     "state": "Chhattisgarh",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Raipur",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357250",
+     "text": {
+      "title": "IIT Bhilai Develops AI-Powered Self-Healing Document Protection Technology",
+      "one_liner": "IIT Bhilai researchers developed Doc-Protector, an AI-powered self-healing framework to detect and restore forged digital documents without external databases.",
+      "summary": "Researchers at IIT Bhilai's Machine Intelligence and Security Technology Laboratory developed 'Doc-Protector', an AI-powered system that detects digital document forgery and automatically restores tampered content. The technology invisibly embeds a compressed digital memory of the original document within itself. If manipulated, the system identifies and repairs the affected regions without requiring external databases or backups. It holds Patent No. 608228 and was published in ICDAR.",
+      "key_points": [
+       "Developed by the Machine Intelligence and Security Technology Laboratory at IIT Bhilai.",
+       "Named 'Doc-Protector', the framework detects and reconstructs tampered digital documents using an embedded digital memory.",
+       "Secured patent under Patent No. 608228 titled 'A System and Method for Detecting and Localizing Digital Document Forgery for Reconstruction of Tamper-Region'.",
+       "Published in the International Conference on Document Analysis and Recognition (ICDAR)."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the name of the AI-powered self-healing technology developed by IIT Bhilai for document security?",
+       "options": [
+        "Doc-Shield",
+        "Doc-Protector",
+        "Doc-Guard",
+        "Doc-Secure"
+       ],
+       "answer": 1,
+       "explanation": "IIT Bhilai developed the Doc-Protector framework to detect and restore forged digital documents."
+      },
+      {
+       "question": "Which laboratory at IIT Bhilai developed the Doc-Protector technology?",
+       "options": [
+        "Machine Intelligence and Security Technology Laboratory",
+        "Artificial Intelligence and Cyber Security Lab",
+        "Advanced Digital Systems Laboratory",
+        "Data Science and Security Hub"
+       ],
+       "answer": 0,
+       "explanation": "The technology was developed by researchers at the Machine Intelligence and Security Technology (MIST) Laboratory of IIT Bhilai."
+      }
+     ],
+     "mcq": {
+      "question": "What is the name of the AI-powered self-healing technology developed by IIT Bhilai for document security?",
+      "options": [
+       "Doc-Shield",
+       "Doc-Protector",
+       "Doc-Guard",
+       "Doc-Secure"
+      ],
+      "answer": 1,
+      "explanation": "IIT Bhilai developed the Doc-Protector framework to detect and restore forged digital documents."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "IIT Bhilai Develops AI-Powered Self-Healing Document Protection Technology",
+      "one_liner": "IIT Bhilai researchers developed Doc-Protector, an AI-powered self-healing framework to detect and restore forged digital documents without external databases.",
+      "summary": "Researchers at IIT Bhilai's Machine Intelligence and Security Technology Laboratory developed 'Doc-Protector', an AI-powered system that detects digital document forgery and automatically restores tampered content. The technology invisibly embeds a compressed digital memory of the original document within itself. If manipulated, the system identifies and repairs the affected regions without requiring external databases or backups. It holds Patent No. 608228 and was published in ICDAR.",
+      "key_points": [
+       "Developed by the Machine Intelligence and Security Technology Laboratory at IIT Bhilai.",
+       "Named 'Doc-Protector', the framework detects and reconstructs tampered digital documents using an embedded digital memory.",
+       "Secured patent under Patent No. 608228 titled 'A System and Method for Detecting and Localizing Digital Document Forgery for Reconstruction of Tamper-Region'.",
+       "Published in the International Conference on Document Analysis and Recognition (ICDAR)."
+      ]
+     }
+    },
+    {
+     "id": "41d921c7cb0d",
+     "date": "2026-12-30",
+     "time": "2026-12-30T22:25+05:30",
+     "category": "national",
+     "region": "chhattisgarh",
+     "state": "Chhattisgarh",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "Railways",
+      "SSC"
+     ],
+     "source_name": "PIB Raipur",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357268",
+     "text": {
+      "title": "Bhilai Steel Plant Expansion Public Hearing Held to Increase Capacity",
+      "one_liner": "A public hearing was held for the Bhilai Steel Plant's expansion project to increase crude steel production capacity to 10.2 million tonnes per annum.",
+      "summary": "A public hearing for the Modernisation-cum-Expansion Project of SAIL's Bhilai Steel Plant was conducted at Bhilai Vidyalaya, Sector-2. Chaired by Additional Collector Virendra Singh, the project proposes raising crude steel production capacity from 8.5 million tonnes to 10.2 million tonnes per annum. The expansion includes a modern Blast Furnace No. 9, coke oven batteries, an 8-million-tonne pellet plant, and a metal recovery plant, while assuring no displacement of existing residential settlements.",
+      "key_points": [
+       "Proposed expansion aims to increase crude steel capacity from 8.5 million tonnes to 10.2 million tonnes per annum.",
+       "Public hearing chaired by Additional Collector Virendra Singh at Bhilai Vidyalaya, Sector-2.",
+       "Includes installation of Blast Furnace No. 9, stamp-charging Coke Oven Batteries, and an 8-million-tonne Pellet Plant.",
+       "Plant management assured that the project will not cause any residential displacement in Bhilai."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the proposed crude steel production capacity of the Bhilai Steel Plant after its expansion project?",
+       "options": [
+        "8.5 million tonnes per annum",
+        "10.2 million tonnes per annum",
+        "12.0 million tonnes per annum",
+        "15.5 million tonnes per annum"
+       ],
+       "answer": 1,
+       "explanation": "The expansion project envisages increasing crude steel production capacity from 8.5 million tonnes to 10.2 million tonnes per annum."
+      },
+      {
+       "question": "Who chaired the public hearing for the Bhilai Steel Plant expansion project?",
+       "options": [
+        "Shri Parminder Pandey",
+        "Shri Devendra Yadav",
+        "Shri Virendra Singh",
+        "Shri Prabir Kumar Sarkar"
+       ],
+       "answer": 2,
+       "explanation": "The public hearing was chaired by Shri Virendra Singh, Additional Collector."
+      }
+     ],
+     "mcq": {
+      "question": "What is the proposed crude steel production capacity of the Bhilai Steel Plant after its expansion project?",
+      "options": [
+       "8.5 million tonnes per annum",
+       "10.2 million tonnes per annum",
+       "12.0 million tonnes per annum",
+       "15.5 million tonnes per annum"
+      ],
+      "answer": 1,
+      "explanation": "The expansion project envisages increasing crude steel production capacity from 8.5 million tonnes to 10.2 million tonnes per annum."
+     },
+     "gk": [
+      "Headquarters of Steel Authority of India Limited: India",
+      "Steel Authority of India Limited was established in 1972",
+      "Headquarters of Bhilai Steel Plant: Bhilai",
+      "Bhilai Steel Plant was established in 1955"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "Bhilai Steel Plant Expansion Public Hearing Held to Increase Capacity",
+      "one_liner": "A public hearing was held for the Bhilai Steel Plant's expansion project to increase crude steel production capacity to 10.2 million tonnes per annum.",
+      "summary": "A public hearing for the Modernisation-cum-Expansion Project of SAIL's Bhilai Steel Plant was conducted at Bhilai Vidyalaya, Sector-2. Chaired by Additional Collector Virendra Singh, the project proposes raising crude steel production capacity from 8.5 million tonnes to 10.2 million tonnes per annum. The expansion includes a modern Blast Furnace No. 9, coke oven batteries, an 8-million-tonne pellet plant, and a metal recovery plant, while assuring no displacement of existing residential settlements.",
+      "key_points": [
+       "Proposed expansion aims to increase crude steel capacity from 8.5 million tonnes to 10.2 million tonnes per annum.",
+       "Public hearing chaired by Additional Collector Virendra Singh at Bhilai Vidyalaya, Sector-2.",
+       "Includes installation of Blast Furnace No. 9, stamp-charging Coke Oven Batteries, and an 8-million-tonne Pellet Plant.",
+       "Plant management assured that the project will not cause any residential displacement in Bhilai."
+      ]
+     }
+    },
+    {
+     "id": "b1a697d81cfe",
+     "date": "2026-12-30",
+     "time": "2026-12-30T22:25+05:30",
+     "category": "economy",
+     "region": "madhya_pradesh",
+     "state": "Madhya Pradesh",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "Railways",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357372",
+     "text": {
+      "title": "DoT Year-End Review 2026 Highlights Major Telecom Sector Reforms",
+      "one_liner": "India's overall tele-density reached 95.52% in September 2026, driven by major telecom reforms, 5G rollouts, and the Telecom Manufacturing Zone in Gwalior.",
+      "summary": "The Department of Telecommunications highlighted landmark achievements in 2026, including an increase in overall tele-density to 95.52% and total telephone connections reaching 1,367.93 million. Internet connections surged to 113.35 crore, and average wireless data cost fell to ₹6.95 per GB. 5G services reached 99.9% of districts with 5.62 lakh BTSs. Key initiatives include establishing a Telecom Manufacturing Zone in Gwalior with ₹493 crore central support, and cybersecurity tools like ASTR and Sanchar Saathi.",
+      "key_points": [
+       "Overall tele-density in India rose to 95.52% with total telephone connections reaching 1,367.93 million in September 2026.",
+       "Internet connections grew to 113.35 crore while average wireless data cost fell to ₹6.95 per GB.",
+       "5G services rolled out across 99.9% of districts with 5.62 lakh BTSs installed.",
+       "Telecom Manufacturing Zone (TMZ) being established at Gwalior, Madhya Pradesh, with ₹493 crore Central Phase-I support."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was India's overall tele-density as of September 2026 according to the DoT review?",
+       "options": [
+        "75.23%",
+        "85.40%",
+        "95.52%",
+        "100.12%"
+       ],
+       "answer": 2,
+       "explanation": "The overall tele-density in India rose to 95.52% in September 2026."
+      },
+      {
+       "question": "In which city is the Telecom Manufacturing Zone (TMZ) being established with central support in Madhya Pradesh?",
+       "options": [
+        "Bhopal",
+        "Indore",
+        "Gwalior",
+        "Jabalpur"
+       ],
+       "answer": 2,
+       "explanation": "The DoT and Government of Madhya Pradesh are advancing the initiative to establish a Telecom Manufacturing Zone at Gwalior."
+      }
+     ],
+     "mcq": {
+      "question": "What was India's overall tele-density as of September 2026 according to the DoT review?",
+      "options": [
+       "75.23%",
+       "85.40%",
+       "95.52%",
+       "100.12%"
+      ],
+      "answer": 2,
+      "explanation": "The overall tele-density in India rose to 95.52% in September 2026."
+     },
+     "gk": [
+      "Headquarters of Department of Telecommunications: New Delhi",
+      "Capital of Madhya Pradesh: Bhopal"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "DoT Year-End Review 2026 Highlights Major Telecom Sector Reforms",
+      "one_liner": "India's overall tele-density reached 95.52% in September 2026, driven by major telecom reforms, 5G rollouts, and the Telecom Manufacturing Zone in Gwalior.",
+      "summary": "The Department of Telecommunications highlighted landmark achievements in 2026, including an increase in overall tele-density to 95.52% and total telephone connections reaching 1,367.93 million. Internet connections surged to 113.35 crore, and average wireless data cost fell to ₹6.95 per GB. 5G services reached 99.9% of districts with 5.62 lakh BTSs. Key initiatives include establishing a Telecom Manufacturing Zone in Gwalior with ₹493 crore central support, and cybersecurity tools like ASTR and Sanchar Saathi.",
+      "key_points": [
+       "Overall tele-density in India rose to 95.52% with total telephone connections reaching 1,367.93 million in September 2026.",
+       "Internet connections grew to 113.35 crore while average wireless data cost fell to ₹6.95 per GB.",
+       "5G services rolled out across 99.9% of districts with 5.62 lakh BTSs installed.",
+       "Telecom Manufacturing Zone (TMZ) being established at Gwalior, Madhya Pradesh, with ₹493 crore Central Phase-I support."
+      ]
+     }
+    },
+    {
+     "id": "3577a8077d0f",
+     "date": "2026-12-30",
+     "time": "2026-12-30T22:25+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "Railways",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357346",
+     "text": {
+      "title": "Department of Posts Year End Review 2026 Reports 16% Revenue Growth",
+      "one_liner": "The Department of Posts recorded a 16% revenue growth to ₹15,296 crore in FY 2025-26 and launched time-definite express delivery and UPI remittances from Qatar.",
+      "summary": "The Department of Posts reviewed its performance for 2026, reporting a 16% revenue growth to ₹15,296 crore in FY 2025-26. Key initiatives included launching 24 Speed Post, 48 Speed Post, and 24 Speed Post Parcel services for time-definite delivery. Export benefits were extended to postal shipments, and the PosTransfer service powered by UPI was introduced for remittances from Qatar to India. Furthermore, H1 FY 2026-27 revenue reached ₹8,212.7 crore, marking a 24% year-on-year growth.",
+      "key_points": [
+       "Department of Posts recorded revenue of ₹15,296 crore in FY 2025-26, a growth of 16%.",
+       "Launched premium time-definite delivery services: 24 Speed Post, 48 Speed Post, and 24 Speed Post Parcel.",
+       "Extended export benefits like Duty Drawback and RoDTEP to postal shipments for MSMEs and small exporters.",
+       "Introduced PosTransfer service powered by UPI enabling direct remittances from Qatar Post outlets to Indian bank accounts."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was the total revenue of the Department of Posts in the financial year 2025-26?",
+       "options": [
+        "₹12,450 crore",
+        "₹15,296 crore",
+        "₹17,546 crore",
+        "₹8,212.7 crore"
+       ],
+       "answer": 1,
+       "explanation": "The Department of Posts recorded revenue of ₹15,296 crore in FY 2025-26, registering a growth of 16%."
+      },
+      {
+       "question": "With which country's postal service did India Post launch the UPI-powered PosTransfer service for remittances?",
+       "options": [
+        "UAE",
+        "Saudi Arabia",
+        "Qatar",
+        "Oman"
+       ],
+       "answer": 2,
+       "explanation": "The PosTransfer service powered by UPI was made available through Qatar Post outlets on 15 August 2026."
+      }
+     ],
+     "mcq": {
+      "question": "What was the total revenue of the Department of Posts in the financial year 2025-26?",
+      "options": [
+       "₹12,450 crore",
+       "₹15,296 crore",
+       "₹17,546 crore",
+       "₹8,212.7 crore"
+      ],
+      "answer": 1,
+      "explanation": "The Department of Posts recorded revenue of ₹15,296 crore in FY 2025-26, registering a growth of 16%."
+     },
+     "gk": [
+      "Headquarters of India Post: New Delhi",
+      "India Post was established in 1854",
+      "Capital of Qatar: Doha",
+      "Currency of Qatar: Qatari riyal"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Department of Posts Year End Review 2026 Reports 16% Revenue Growth",
+      "one_liner": "The Department of Posts recorded a 16% revenue growth to ₹15,296 crore in FY 2025-26 and launched time-definite express delivery and UPI remittances from Qatar.",
+      "summary": "The Department of Posts reviewed its performance for 2026, reporting a 16% revenue growth to ₹15,296 crore in FY 2025-26. Key initiatives included launching 24 Speed Post, 48 Speed Post, and 24 Speed Post Parcel services for time-definite delivery. Export benefits were extended to postal shipments, and the PosTransfer service powered by UPI was introduced for remittances from Qatar to India. Furthermore, H1 FY 2026-27 revenue reached ₹8,212.7 crore, marking a 24% year-on-year growth.",
+      "key_points": [
+       "Department of Posts recorded revenue of ₹15,296 crore in FY 2025-26, a growth of 16%.",
+       "Launched premium time-definite delivery services: 24 Speed Post, 48 Speed Post, and 24 Speed Post Parcel.",
+       "Extended export benefits like Duty Drawback and RoDTEP to postal shipments for MSMEs and small exporters.",
+       "Introduced PosTransfer service powered by UPI enabling direct remittances from Qatar Post outlets to Indian bank accounts."
+      ]
+     }
+    },
+    {
+     "id": "5d532f18bee7",
+     "date": "2026-12-30",
+     "time": "2026-12-30T22:25+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357356",
+     "text": {
+      "title": "Year End Review 2026: Ministry of Panchayati Raj Highlights",
+      "one_liner": "The Ministry of Panchayati Raj launched the Pradhan Mantri Viksit Gram Swaraj Yojana with a ₹7,395.55 crore outlay to strengthen rural local governance.",
+      "summary": "The Ministry of Panchayati Raj's 2026 review highlights the approval of the Pradhan Mantri Viksit Gram Swaraj Yojana (PMVGSY) with a ₹7,395.55 crore outlay. The Sixteenth Finance Commission recommended ₹4.35 lakh crore in grants for Rural Local Bodies for 2026–31. Key achievements include the SVAMITVA scheme completing drone surveys in 3.28 lakh villages and the preparation of 3.48 crore property cards. The ministry continues to focus on digital enablement, financial self-reliance, and capacity building for Panchayats.",
+      "key_points": [
+       "PMVGSY outlay is ₹7,395.55 crore with a 66:34 Centre-State funding ratio.",
+       "Sixteenth Finance Commission recommended ₹4,35,236 crore for Rural Local Bodies.",
+       "SVAMITVA scheme has prepared 3.48 crore property cards as of 15 December 2026.",
+       "PMVGSY implementation period is 2026–27 to 2030–31."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the total outlay for the Pradhan Mantri Viksit Gram Swaraj Yojana?",
+       "options": [
+        "₹4,35,236 crore",
+        "₹7,395.55 crore",
+        "₹2,36,805 crore",
+        "₹2,97,555 crore"
+       ],
+       "answer": 1,
+       "explanation": "The Pradhan Mantri Viksit Gram Swaraj Yojana was approved with an outlay of ₹7,395.55 crore."
+      },
+      {
+       "question": "What is the funding ratio between the Centre and States for the PMVGSY?",
+       "options": [
+        "50:50",
+        "75:25",
+        "66:34",
+        "90:10"
+       ],
+       "answer": 2,
+       "explanation": "The PMVGSY scheme has a Central share of ₹4,869.48 crore and a State share of ₹2,526.07 crore, reflecting a 66:34 ratio."
+      }
+     ],
+     "mcq": {
+      "question": "What is the total outlay for the Pradhan Mantri Viksit Gram Swaraj Yojana?",
+      "options": [
+       "₹4,35,236 crore",
+       "₹7,395.55 crore",
+       "₹2,36,805 crore",
+       "₹2,97,555 crore"
+      ],
+      "answer": 1,
+      "explanation": "The Pradhan Mantri Viksit Gram Swaraj Yojana was approved with an outlay of ₹7,395.55 crore."
+     },
+     "gk": [
+      "Headquarters of Ministry of Panchayati Raj: New Delhi"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "Year End Review 2026: Ministry of Panchayati Raj Highlights",
+      "one_liner": "The Ministry of Panchayati Raj launched the Pradhan Mantri Viksit Gram Swaraj Yojana with a ₹7,395.55 crore outlay to strengthen rural local governance.",
+      "summary": "The Ministry of Panchayati Raj's 2026 review highlights the approval of the Pradhan Mantri Viksit Gram Swaraj Yojana (PMVGSY) with a ₹7,395.55 crore outlay. The Sixteenth Finance Commission recommended ₹4.35 lakh crore in grants for Rural Local Bodies for 2026–31. Key achievements include the SVAMITVA scheme completing drone surveys in 3.28 lakh villages and the preparation of 3.48 crore property cards. The ministry continues to focus on digital enablement, financial self-reliance, and capacity building for Panchayats.",
+      "key_points": [
+       "PMVGSY outlay is ₹7,395.55 crore with a 66:34 Centre-State funding ratio.",
+       "Sixteenth Finance Commission recommended ₹4,35,236 crore for Rural Local Bodies.",
+       "SVAMITVA scheme has prepared 3.48 crore property cards as of 15 December 2026.",
+       "PMVGSY implementation period is 2026–27 to 2030–31."
+      ]
+     }
+    },
+    {
+     "id": "d063899c1c02",
+     "date": "2026-12-30",
+     "time": "2026-12-30T22:25+05:30",
+     "category": "schemes",
+     "region": "puducherry",
+     "state": "Puducherry",
+     "tags": [
+      "State PSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357378",
+     "text": {
+      "title": "SMILE-Beggary Sub-Scheme Implementation in Puducherry",
+      "one_liner": "The Ministry of Social Justice and Empowerment released ₹90.65 lakh for the rehabilitation of persons engaged in begging in Puducherry.",
+      "summary": "Under the SMILE-Beggary sub-scheme, the Ministry of Social Justice and Empowerment has sanctioned ₹90.65 lakh to Puducherry for the rehabilitation of persons engaged in begging. Surveys identified 1,486 individuals in Puducherry and Karaikal. Currently, 100 people are receiving rehabilitation services at two shelter-cum-rehabilitation homes. The initiative includes counselling, skill development, and vocational training to facilitate alternative livelihoods and social reintegration for the beneficiaries.",
+      "key_points": [
+       "1,486 persons engaged in begging identified in Puducherry and Karaikal.",
+       "₹90.65 lakh sanctioned for the sub-scheme in Puducherry.",
+       "Two shelter-cum-rehabilitation homes are operational with a 50-person capacity each.",
+       "100 persons are currently undergoing rehabilitation."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many persons engaged in begging were identified in the Puducherry and Karaikal regions combined?",
+       "options": [
+        "484",
+        "1,002",
+        "1,486",
+        "192"
+       ],
+       "answer": 2,
+       "explanation": "A total of 1,486 persons engaged in begging were identified through surveys in the Union Territory of Puducherry."
+      },
+      {
+       "question": "Which institution collaborated with the National Institute of Social Defence for the training programme?",
+       "options": [
+        "University of Delhi",
+        "Pondicherry University",
+        "Jawaharlal Nehru University",
+        "Madras University"
+       ],
+       "answer": 1,
+       "explanation": "The National Institute of Social Defence (NISD) organised the training programme in association with Pondicherry University."
+      }
+     ],
+     "mcq": {
+      "question": "How many persons engaged in begging were identified in the Puducherry and Karaikal regions combined?",
+      "options": [
+       "484",
+       "1,002",
+       "1,486",
+       "192"
+      ],
+      "answer": 2,
+      "explanation": "A total of 1,486 persons engaged in begging were identified through surveys in the Union Territory of Puducherry."
+     },
+     "gk": [],
+     "importance": 6,
+     "en": {
+      "title": "SMILE-Beggary Sub-Scheme Implementation in Puducherry",
+      "one_liner": "The Ministry of Social Justice and Empowerment released ₹90.65 lakh for the rehabilitation of persons engaged in begging in Puducherry.",
+      "summary": "Under the SMILE-Beggary sub-scheme, the Ministry of Social Justice and Empowerment has sanctioned ₹90.65 lakh to Puducherry for the rehabilitation of persons engaged in begging. Surveys identified 1,486 individuals in Puducherry and Karaikal. Currently, 100 people are receiving rehabilitation services at two shelter-cum-rehabilitation homes. The initiative includes counselling, skill development, and vocational training to facilitate alternative livelihoods and social reintegration for the beneficiaries.",
+      "key_points": [
+       "1,486 persons engaged in begging identified in Puducherry and Karaikal.",
+       "₹90.65 lakh sanctioned for the sub-scheme in Puducherry.",
+       "Two shelter-cum-rehabilitation homes are operational with a 50-person capacity each.",
+       "100 persons are currently undergoing rehabilitation."
+      ]
+     }
+    },
+    {
+     "id": "9dc3acec1ac2",
+     "date": "2026-12-30",
+     "time": "2026-12-30T22:25+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357377",
+     "text": {
+      "title": "Scholarship Disbursement for SC Students: 2023-2026 Review",
+      "one_liner": "Over ₹18,694 crore was released under Pre-Matric and Post-Matric scholarship schemes for SC students over the last three financial years.",
+      "summary": "The Ministry of Social Justice and Empowerment released ₹18,694.58 crore under Pre-Matric and Post-Matric scholarship schemes for Scheduled Caste (SC) students between 2023–24 and 2025–26. These schemes covered approximately 2.13 crore cumulative beneficiaries. The Post-Matric scheme, which is demand-driven, received the bulk of the funding at ₹17,224.65 crore. Scholarships are disbursed via Direct Benefit Transfer (DBT) into Aadhaar-seeded bank accounts to ensure transparency and direct support for educational inclusion.",
+      "key_points": [
+       "Total release: ₹18,694.58 crore over three years.",
+       "Cumulative beneficiaries: Approximately 2.13 crore.",
+       "Post-Matric Scholarship Scheme release: ₹17,224.65 crore.",
+       "Pre-Matric Scholarship Scheme release: ₹1,469.93 crore."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How are the Post-Matric scholarships disbursed to the beneficiaries?",
+       "options": [
+        "Through cheques issued by State Governments",
+        "Via Direct Benefit Transfer into Aadhaar-seeded bank accounts",
+        "Through cash payments at district offices",
+        "Via vouchers redeemable at educational institutions"
+       ],
+       "answer": 1,
+       "explanation": "Scholarships under the Post-Matric scheme are disbursed through Direct Benefit Transfer (DBT) directly into the Aadhaar-seeded bank accounts of beneficiaries."
+      },
+      {
+       "question": "What was the total number of cumulative beneficiaries covered under the two scholarship schemes over the last three years?",
+       "options": [
+        "69.74 lakh",
+        "1.42 crore",
+        "2.13 crore",
+        "2.82 crore"
+       ],
+       "answer": 2,
+       "explanation": "Approximately 2.13 crore cumulative beneficiaries were covered under the two scholarship schemes during the last three financial years."
+      }
+     ],
+     "mcq": {
+      "question": "How are the Post-Matric scholarships disbursed to the beneficiaries?",
+      "options": [
+       "Through cheques issued by State Governments",
+       "Via Direct Benefit Transfer into Aadhaar-seeded bank accounts",
+       "Through cash payments at district offices",
+       "Via vouchers redeemable at educational institutions"
+      ],
+      "answer": 1,
+      "explanation": "Scholarships under the Post-Matric scheme are disbursed through Direct Benefit Transfer (DBT) directly into the Aadhaar-seeded bank accounts of beneficiaries."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "Scholarship Disbursement for SC Students: 2023-2026 Review",
+      "one_liner": "Over ₹18,694 crore was released under Pre-Matric and Post-Matric scholarship schemes for SC students over the last three financial years.",
+      "summary": "The Ministry of Social Justice and Empowerment released ₹18,694.58 crore under Pre-Matric and Post-Matric scholarship schemes for Scheduled Caste (SC) students between 2023–24 and 2025–26. These schemes covered approximately 2.13 crore cumulative beneficiaries. The Post-Matric scheme, which is demand-driven, received the bulk of the funding at ₹17,224.65 crore. Scholarships are disbursed via Direct Benefit Transfer (DBT) into Aadhaar-seeded bank accounts to ensure transparency and direct support for educational inclusion.",
+      "key_points": [
+       "Total release: ₹18,694.58 crore over three years.",
+       "Cumulative beneficiaries: Approximately 2.13 crore.",
+       "Post-Matric Scholarship Scheme release: ₹17,224.65 crore.",
+       "Pre-Matric Scholarship Scheme release: ₹1,469.93 crore."
+      ]
+     }
+    },
+    {
+     "id": "5bc72c2cdb3d",
+     "date": "2026-12-30",
+     "time": "2026-12-30T22:25+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357496",
+     "text": {
+      "title": "CCI approves acquisition of Akna Medical by API Holdings",
+      "one_liner": "The Competition Commission of India has approved the acquisition of shareholding in Akna Medical Pvt. Ltd. by API Holdings Ltd.",
+      "summary": "The Competition Commission of India (CCI) has granted approval for the acquisition of shareholding held by Lightrock Growth Fund I S.A., SICAV-RAIF in Akna Medical Private Limited by API Holdings Limited. The transaction also involves the issuance of shares of API to Lightrock Growth Fund. API Holdings is active in the Indian pharmaceutical and healthcare sectors, including drug distribution, logistics, e-commerce platforms, and diagnostic services.",
+      "key_points": [
+       "CCI approved the acquisition of Akna Medical shareholding by API Holdings.",
+       "Lightrock Growth Fund is a Luxembourg-based reserved alternative investment fund.",
+       "API Holdings operates in pharmaceutical distribution, logistics, and diagnostic services in India."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which entity acquired the shareholding in Akna Medical Pvt. Ltd. as per the recent CCI approval?",
+       "options": [
+        "Lightrock Growth Fund",
+        "API Holdings Ltd.",
+        "SageOne Investment Managers",
+        "TVS Credit Services"
+       ],
+       "answer": 1,
+       "explanation": "The CCI approved the acquisition of shareholding in Akna Medical Pvt. Ltd. by API Holdings Ltd."
+      },
+      {
+       "question": "What is the primary sector of operation for API Holdings Ltd. in India?",
+       "options": [
+        "Automobile manufacturing",
+        "Pharmaceutical and healthcare",
+        "Real estate development",
+        "Agricultural exports"
+       ],
+       "answer": 1,
+       "explanation": "API Holdings is engaged in pharmaceutical and healthcare sectors including drug distribution and diagnostic services."
+      }
+     ],
+     "mcq": {
+      "question": "Which entity acquired the shareholding in Akna Medical Pvt. Ltd. as per the recent CCI approval?",
+      "options": [
+       "Lightrock Growth Fund",
+       "API Holdings Ltd.",
+       "SageOne Investment Managers",
+       "TVS Credit Services"
+      ],
+      "answer": 1,
+      "explanation": "The CCI approved the acquisition of shareholding in Akna Medical Pvt. Ltd. by API Holdings Ltd."
+     },
+     "gk": [
+      "Headquarters of Competition Commission of India: New Delhi",
+      "Competition Commission of India was established in 2003"
+     ],
+     "importance": 5,
+     "en": {
+      "title": "CCI approves acquisition of Akna Medical by API Holdings",
+      "one_liner": "The Competition Commission of India has approved the acquisition of shareholding in Akna Medical Pvt. Ltd. by API Holdings Ltd.",
+      "summary": "The Competition Commission of India (CCI) has granted approval for the acquisition of shareholding held by Lightrock Growth Fund I S.A., SICAV-RAIF in Akna Medical Private Limited by API Holdings Limited. The transaction also involves the issuance of shares of API to Lightrock Growth Fund. API Holdings is active in the Indian pharmaceutical and healthcare sectors, including drug distribution, logistics, e-commerce platforms, and diagnostic services.",
+      "key_points": [
+       "CCI approved the acquisition of Akna Medical shareholding by API Holdings.",
+       "Lightrock Growth Fund is a Luxembourg-based reserved alternative investment fund.",
+       "API Holdings operates in pharmaceutical distribution, logistics, and diagnostic services in India."
+      ]
+     }
+    },
+    {
+     "id": "8286bf0e861a",
+     "date": "2026-12-30",
+     "time": "2026-12-30T22:25+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357497",
+     "text": {
+      "title": "CCI approves acquisition of interest in SageOne by ASK Investment Managers",
+      "one_liner": "CCI approved the acquisition of approximately 100% interest in SageOne Investment Managers LLP by ASK Investment Managers Limited.",
+      "summary": "The Competition Commission of India (CCI) approved the acquisition of a majority interest in SageOne Investment Managers LLP by ASK Investment Managers Limited (ASK IM) through its subsidiary, ASK Asset Management Private Limited. Additionally, the commission approved the acquisition of interest by Mr. Samit Vartak in ASK IM. ASK IM provides portfolio and alternate investment management services, while SageOne is also engaged in portfolio management and alternate investment funds.",
+      "key_points": [
+       "ASK IM is acquiring approximately 100% interest in SageOne.",
+       "The acquisition is executed through ASK Asset Management Private Limited.",
+       "SageOne was founded in 2013 by Mr. Samit Vartak."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Who is the founding partner of SageOne Investment Managers LLP?",
+       "options": [
+        "Mr. Samit Vartak",
+        "Mr. Rajesh Kumar",
+        "Mr. Amit Shah",
+        "Mr. Vijay Sharma"
+       ],
+       "answer": 0,
+       "explanation": "Mr. Samit Vartak is the founding partner and Chief Investment Officer of SageOne."
+      },
+      {
+       "question": "Through which subsidiary is ASK IM acquiring interest in SageOne?",
+       "options": [
+        "TVS Credit Services",
+        "ASK Asset Management Private Limited",
+        "Home Credit India",
+        "STPL Trading"
+       ],
+       "answer": 1,
+       "explanation": "ASK IM is acquiring interest in SageOne through its wholly owned subsidiary, ASK Asset Management Private Limited."
+      }
+     ],
+     "mcq": {
+      "question": "Who is the founding partner of SageOne Investment Managers LLP?",
+      "options": [
+       "Mr. Samit Vartak",
+       "Mr. Rajesh Kumar",
+       "Mr. Amit Shah",
+       "Mr. Vijay Sharma"
+      ],
+      "answer": 0,
+      "explanation": "Mr. Samit Vartak is the founding partner and Chief Investment Officer of SageOne."
+     },
+     "gk": [
+      "Headquarters of Competition Commission of India: New Delhi",
+      "Competition Commission of India was established in 2003"
+     ],
+     "importance": 5,
+     "en": {
+      "title": "CCI approves acquisition of interest in SageOne by ASK Investment Managers",
+      "one_liner": "CCI approved the acquisition of approximately 100% interest in SageOne Investment Managers LLP by ASK Investment Managers Limited.",
+      "summary": "The Competition Commission of India (CCI) approved the acquisition of a majority interest in SageOne Investment Managers LLP by ASK Investment Managers Limited (ASK IM) through its subsidiary, ASK Asset Management Private Limited. Additionally, the commission approved the acquisition of interest by Mr. Samit Vartak in ASK IM. ASK IM provides portfolio and alternate investment management services, while SageOne is also engaged in portfolio management and alternate investment funds.",
+      "key_points": [
+       "ASK IM is acquiring approximately 100% interest in SageOne.",
+       "The acquisition is executed through ASK Asset Management Private Limited.",
+       "SageOne was founded in 2013 by Mr. Samit Vartak."
+      ]
+     }
+    },
+    {
+     "id": "99b61c257ccb",
+     "date": "2026-12-30",
+     "time": "2026-12-30T22:25+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357494",
+     "text": {
+      "title": "CCI approves amalgamation of TVS Credit and Home Credit India",
+      "one_liner": "CCI approved the amalgamation of Home Credit India and other entities into TVS Credit Services Ltd.",
+      "summary": "The Competition Commission of India (CCI) approved the amalgamation of STPL Trading and Services, Home Credit India Finance, and TVS Housing Finance into TVS Credit Services Ltd. The process involves STPL merging into Home Credit, followed by the merger of Home Credit and TVS Housing Finance into TVS Credit. Both Home Credit and TVS Credit are RBI-registered NBFCs. TVS Holdings operates as a core investment company, and TVS Motor manufactures two and three-wheelers.",
+      "key_points": [
+       "Entities involved include TVS Credit, Home Credit, STPL, and TVS Housing Finance.",
+       "Home Credit and TVS Credit are RBI-registered NBFCs.",
+       "TVS Holdings is registered as a core investment company (CIC)."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which of the following entities is a Systematically Important Non-Banking Finance Company (NBFC)?",
+       "options": [
+        "STPL Trading",
+        "TVS Housing Finance",
+        "Home Credit India Finance",
+        "TVS Motor"
+       ],
+       "answer": 2,
+       "explanation": "Home Credit India Finance Pvt. Ltd. is a Systematically Important Non-Banking Finance Company registered with the RBI."
+      },
+      {
+       "question": "What is the primary business of TVS Motor?",
+       "options": [
+        "Retail financing",
+        "Asset management",
+        "Manufacture and sale of two-wheelers and three-wheelers",
+        "Logistics services"
+       ],
+       "answer": 2,
+       "explanation": "TVS Motor is engaged in the manufacture and sale of two-wheelers and three-wheelers in India."
+      }
+     ],
+     "mcq": {
+      "question": "Which of the following entities is a Systematically Important Non-Banking Finance Company (NBFC)?",
+      "options": [
+       "STPL Trading",
+       "TVS Housing Finance",
+       "Home Credit India Finance",
+       "TVS Motor"
+      ],
+      "answer": 2,
+      "explanation": "Home Credit India Finance Pvt. Ltd. is a Systematically Important Non-Banking Finance Company registered with the RBI."
+     },
+     "gk": [
+      "Headquarters of Competition Commission of India: New Delhi",
+      "Competition Commission of India was established in 2003",
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935",
+      "Headquarters of Securities and Exchange Board of India: Mumbai",
+      "Securities and Exchange Board of India was established in 1992"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "CCI approves amalgamation of TVS Credit and Home Credit India",
+      "one_liner": "CCI approved the amalgamation of Home Credit India and other entities into TVS Credit Services Ltd.",
+      "summary": "The Competition Commission of India (CCI) approved the amalgamation of STPL Trading and Services, Home Credit India Finance, and TVS Housing Finance into TVS Credit Services Ltd. The process involves STPL merging into Home Credit, followed by the merger of Home Credit and TVS Housing Finance into TVS Credit. Both Home Credit and TVS Credit are RBI-registered NBFCs. TVS Holdings operates as a core investment company, and TVS Motor manufactures two and three-wheelers.",
+      "key_points": [
+       "Entities involved include TVS Credit, Home Credit, STPL, and TVS Housing Finance.",
+       "Home Credit and TVS Credit are RBI-registered NBFCs.",
+       "TVS Holdings is registered as a core investment company (CIC)."
+      ]
+     }
+    },
+    {
      "id": "fec06db45737",
      "date": "2026-12-30",
      "time": "2026-12-30T18:30+05:30",

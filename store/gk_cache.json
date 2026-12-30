@@ -1,6 +1,6 @@
 {
 "organisation:True:securities and exchange board of india": {
-"at": "2026-11-26",
+"at": "2026-12-30",
 "facts": [
 {
 "en": "Headquarters of Securities and Exchange Board of India: Mumbai",
@@ -44,7 +44,7 @@
 "facts": []
 },
 "organisation:False:asian development bank": {
-"at": "2026-11-26",
+"at": "2026-12-30",
 "facts": [
 {
 "en": "Headquarters of Asian Development Bank: Mandaluyong",
@@ -536,7 +536,7 @@
 ]
 },
 "state:True:punjab": {
-"at": "2026-11-26",
+"at": "2026-12-30",
 "facts": [
 {
 "en": "Capital of Punjab: Chandigarh",
@@ -932,7 +932,7 @@
 "facts": []
 },
 "organisation:True:competition commission of india": {
-"at": "2026-11-27",
+"at": "2026-12-30",
 "facts": [
 {
 "en": "Headquarters of Competition Commission of India: New Delhi",
@@ -6168,6 +6168,37 @@
 ]
 },
 "organisation:True:indian national centre for ocean information services": {
+"at": "2026-12-30",
+"facts": []
+},
+"organisation:True:punjabi university patiala": {
+"at": "2026-12-30",
+"facts": []
+},
+"country:False:qatar": {
+"at": "2026-12-30",
+"facts": [
+{
+"en": "Capital of Qatar: Doha",
+"bn": "কাতার-এর রাজধানী: দোহা",
+"hi": "क़तर की राजधानी: दोहा",
+"mr": "कतार ची राजधानी: दोहा"
+},
+{
+"en": "Currency of Qatar: Qatari riyal",
+"mr": "कतार चे चलन: कतारी रियाल"
+}
+]
+},
+"organisation:True:sixteenth finance commission": {
+"at": "2026-12-30",
+"facts": []
+},
+"organisation:True:api holdings limited": {
+"at": "2026-12-30",
+"facts": []
+},
+"organisation:True:ask investment managers limited": {
 "at": "2026-12-30",
 "facts": []
 }
