@@ -5,6 +5,2125 @@
    "date": "2026-12-30",
    "items": [
     {
+     "id": "fec06db45737",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "RBI",
+     "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+     "text": {
+      "title": "RBI Releases Financial Stability Report December 2026",
+      "one_liner": "The RBI's December 2026 Financial Stability Report highlights the resilience of the Indian financial system despite global geopolitical and cyber-related risks.",
+      "summary": "The Reserve Bank of India released its December 2026 Financial Stability Report (FSR), assessing the resilience of the domestic financial system. While the global economy faces challenges like public debt and AI-related financial risks, India remains strong due to sound corporate balance sheets and a well-capitalised banking sector. Macro stress tests confirm that banks maintain capital ratios above regulatory minima. Non-banking financial intermediaries also remain robust with healthy profitability and low non-performing assets.",
+      "key_points": [
+       "The FSR is prepared by the Sub-Committee of the FSDC.",
+       "Indian banking system shows resilience with adequate capital and liquidity buffers.",
+       "Global risks include geopolitical uncertainty, AI-related financing, and cyber-attacks.",
+       "Non-banking financial companies and insurance firms remain financially sound."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which body prepares the Financial Stability Report (FSR) in India?",
+       "options": [
+        "Ministry of Finance",
+        "Reserve Bank of India",
+        "Securities and Exchange Board of India",
+        "NITI Aayog"
+       ],
+       "answer": 1,
+       "explanation": "The Reserve Bank of India releases the Financial Stability Report."
+      },
+      {
+       "question": "What is the primary finding of the December 2026 FSR regarding the Indian banking system?",
+       "options": [
+        "It is facing a severe liquidity crisis",
+        "It is highly vulnerable to global debt",
+        "It remains resilient with strong capital buffers",
+        "It has seen a sharp decline in profitability"
+       ],
+       "answer": 2,
+       "explanation": "The report reaffirms the banking system's resilience with capital ratios well above regulatory minima."
+      }
+     ],
+     "mcq": {
+      "question": "Which body prepares the Financial Stability Report (FSR) in India?",
+      "options": [
+       "Ministry of Finance",
+       "Reserve Bank of India",
+       "Securities and Exchange Board of India",
+       "NITI Aayog"
+      ],
+      "answer": 1,
+      "explanation": "The Reserve Bank of India releases the Financial Stability Report."
+     },
+     "gk": [
+      "Headquarters of Reserve Bank of India: Mumbai",
+      "Reserve Bank of India was established in 1935"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "RBI Releases Financial Stability Report December 2026",
+      "one_liner": "The RBI's December 2026 Financial Stability Report highlights the resilience of the Indian financial system despite global geopolitical and cyber-related risks.",
+      "summary": "The Reserve Bank of India released its December 2026 Financial Stability Report (FSR), assessing the resilience of the domestic financial system. While the global economy faces challenges like public debt and AI-related financial risks, India remains strong due to sound corporate balance sheets and a well-capitalised banking sector. Macro stress tests confirm that banks maintain capital ratios above regulatory minima. Non-banking financial intermediaries also remain robust with healthy profitability and low non-performing assets.",
+      "key_points": [
+       "The FSR is prepared by the Sub-Committee of the FSDC.",
+       "Indian banking system shows resilience with adequate capital and liquidity buffers.",
+       "Global risks include geopolitical uncertainty, AI-related financing, and cyber-attacks.",
+       "Non-banking financial companies and insurance firms remain financially sound."
+      ]
+     }
+    },
+    {
+     "id": "bb5c41da73a3",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "national",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356968",
+     "text": {
+      "title": "BIS Introduces IS 20328:2026 for Milk Supply Chain Traceability",
+      "one_liner": "BIS launched IS 20328:2026 to establish a farm-to-fork traceability framework for milk and milk products in India.",
+      "summary": "The Bureau of Indian Standards (BIS) introduced IS 20328:2026 to track milk and milk products from collection to retail. This voluntary standard helps in identifying batches for food safety and recalls. It requires dairy plants to maintain records of raw milk, quality checks, and processing. Digital tools like QR codes and GTINs are encouraged for consumer transparency. The standard complements FSSAI regulations and aims to improve the competitiveness of Indian dairy products globally.",
+      "key_points": [
+       "IS 20328:2026 covers the entire dairy supply chain from farm to fork.",
+       "It is a voluntary standard that complements existing FSSAI regulations.",
+       "The standard enables batch tracking using QR codes and digital links.",
+       "It was developed by an expert group including ICAR and DAHD."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the primary purpose of the newly introduced IS 20328:2026 standard?",
+       "options": [
+        "To set minimum milk prices",
+        "To strengthen farm-to-fork traceability in dairy",
+        "To mandate the use of plastic packaging",
+        "To replace FSSAI safety regulations"
+       ],
+       "answer": 1,
+       "explanation": "The standard establishes a framework for tracking milk and milk products across the supply chain."
+      },
+      {
+       "question": "Is the IS 20328:2026 standard mandatory for all dairy units in India?",
+       "options": [
+        "Yes, it is mandatory for all",
+        "No, it is a voluntary standard",
+        "Only for large-scale cooperatives",
+        "Only for international exports"
+       ],
+       "answer": 1,
+       "explanation": "The release states that IS 20328:2026 is a voluntary standard."
+      }
+     ],
+     "mcq": {
+      "question": "What is the primary purpose of the newly introduced IS 20328:2026 standard?",
+      "options": [
+       "To set minimum milk prices",
+       "To strengthen farm-to-fork traceability in dairy",
+       "To mandate the use of plastic packaging",
+       "To replace FSSAI safety regulations"
+      ],
+      "answer": 1,
+      "explanation": "The standard establishes a framework for tracking milk and milk products across the supply chain."
+     },
+     "gk": [
+      "Headquarters of Food Safety and Standards Authority of India: New Delhi",
+      "Food Safety and Standards Authority of India was established in 2011"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "BIS Introduces IS 20328:2026 for Milk Supply Chain Traceability",
+      "one_liner": "BIS launched IS 20328:2026 to establish a farm-to-fork traceability framework for milk and milk products in India.",
+      "summary": "The Bureau of Indian Standards (BIS) introduced IS 20328:2026 to track milk and milk products from collection to retail. This voluntary standard helps in identifying batches for food safety and recalls. It requires dairy plants to maintain records of raw milk, quality checks, and processing. Digital tools like QR codes and GTINs are encouraged for consumer transparency. The standard complements FSSAI regulations and aims to improve the competitiveness of Indian dairy products globally.",
+      "key_points": [
+       "IS 20328:2026 covers the entire dairy supply chain from farm to fork.",
+       "It is a voluntary standard that complements existing FSSAI regulations.",
+       "The standard enables batch tracking using QR codes and digital links.",
+       "It was developed by an expert group including ICAR and DAHD."
+      ]
+     }
+    },
+    {
+     "id": "a24fc1eaafe1",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "polity",
+     "region": "maharashtra",
+     "state": "Maharashtra",
+     "tags": [
+      "State PSC",
+      "MPSC",
+      "UPSC"
+     ],
+     "source_name": "PIB Mumbai",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357155",
+     "text": {
+      "title": "Census 2027 Phase II: Self-Enumeration in Maharashtra Starts January 10",
+      "one_liner": "Maharashtra will conduct Census 2027 Phase II with self-enumeration starting January 10 and house-to-house surveys from January 25, 2027.",
+      "summary": "Population Enumeration (Phase II) for Census 2027 in Maharashtra begins with a self-enumeration window from January 10 to 24, 2027. This will be followed by a house-to-house survey from January 25 to February 28, 2027. The reference date for the census is March 1, 2027. The questionnaire includes 40 questions covering demographics, education, employment, and digital literacy. Residents can use the official web portal to self-enumerate and receive a unique reference ID.",
+      "key_points": [
+       "Self-enumeration period: January 10 to January 24, 2027.",
+       "House-to-house survey period: January 25 to February 28, 2027.",
+       "Reference date for enumeration: 00:00 hours of March 1, 2027.",
+       "The Phase II questionnaire consists of 40 specific questions."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the reference date for the Population Enumeration of Census 2027?",
+       "options": [
+        "1st January 2027",
+        "1st March 2027",
+        "28th February 2027",
+        "10th January 2027"
+       ],
+       "answer": 1,
+       "explanation": "The reference date for Population Enumeration is 00:00 hours of 1st March, 2027."
+      },
+      {
+       "question": "How many questions are included in the Phase-II questionnaire of Census 2027?",
+       "options": [
+        "33",
+        "40",
+        "25",
+        "50"
+       ],
+       "answer": 1,
+       "explanation": "The Phase-II questionnaire comprises 40 questions."
+      }
+     ],
+     "mcq": {
+      "question": "What is the reference date for the Population Enumeration of Census 2027?",
+      "options": [
+       "1st January 2027",
+       "1st March 2027",
+       "28th February 2027",
+       "10th January 2027"
+      ],
+      "answer": 1,
+      "explanation": "The reference date for Population Enumeration is 00:00 hours of 1st March, 2027."
+     },
+     "gk": [
+      "Capital of Maharashtra: Mumbai"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "Census 2027 Phase II: Self-Enumeration in Maharashtra Starts January 10",
+      "one_liner": "Maharashtra will conduct Census 2027 Phase II with self-enumeration starting January 10 and house-to-house surveys from January 25, 2027.",
+      "summary": "Population Enumeration (Phase II) for Census 2027 in Maharashtra begins with a self-enumeration window from January 10 to 24, 2027. This will be followed by a house-to-house survey from January 25 to February 28, 2027. The reference date for the census is March 1, 2027. The questionnaire includes 40 questions covering demographics, education, employment, and digital literacy. Residents can use the official web portal to self-enumerate and receive a unique reference ID.",
+      "key_points": [
+       "Self-enumeration period: January 10 to January 24, 2027.",
+       "House-to-house survey period: January 25 to February 28, 2027.",
+       "Reference date for enumeration: 00:00 hours of March 1, 2027.",
+       "The Phase II questionnaire consists of 40 specific questions."
+      ]
+     }
+    },
+    {
+     "id": "254d5fc4cbcc",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "schemes",
+     "region": "chhattisgarh",
+     "state": "Chhattisgarh",
+     "tags": [
+      "State PSC",
+      "UPSC",
+      "Bank"
+     ],
+     "source_name": "PIB Raipur",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357243",
+     "text": {
+      "title": "PM to Disburse ₹3,894 Crore Under Viksit Bharat Employment Scheme",
+      "one_liner": "Prime Minister will disburse ₹3,894 crore in employment incentives under the PM-VBRY scheme on January 2, 2027.",
+      "summary": "On January 2, 2027, the Government of India will disburse ₹3,894.40 crore as employment-linked incentives under the Prime Minister’s Developed India Employment Scheme (PM-VBRY). Special programmes will be held in four Chhattisgarh districts: Durg, Balodabazar, Raigarh, and Bilaspur. The scheme provides incentives to first-time formal employees and employers for generating additional jobs. Payments are made via Direct Benefit Transfer (DBT) using the Aadhaar Bridge Payment System to ensure transparency and financial discipline.",
+      "key_points": [
+       "Total disbursement of ₹3,894.40 crore in the fifth phase.",
+       "Scheme covers employment generated between August 1, 2025, and July 31, 2027.",
+       "Incentives for employees: up to ₹15,000 in two instalments.",
+       "Incentives for employers: up to ₹3,000 per month per additional employee."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the maximum incentive amount an eligible first-time employee can receive under PM-VBRY?",
+       "options": [
+        "₹5,000",
+        "₹10,000",
+        "₹15,000",
+        "₹20,000"
+       ],
+       "answer": 2,
+       "explanation": "Eligible employees receive an incentive equivalent to one month's salary, subject to a maximum of ₹15,000."
+      },
+      {
+       "question": "Which payment system is used for disbursing incentives to employees under the PM-VBRY scheme?",
+       "options": [
+        "NEFT",
+        "RTGS",
+        "Aadhaar Bridge Payment System (ABPS)",
+        "Cheque payment"
+       ],
+       "answer": 2,
+       "explanation": "All eligible payments are made through Direct Benefit Transfer using the Aadhaar Bridge Payment System (ABPS)."
+      }
+     ],
+     "mcq": {
+      "question": "What is the maximum incentive amount an eligible first-time employee can receive under PM-VBRY?",
+      "options": [
+       "₹5,000",
+       "₹10,000",
+       "₹15,000",
+       "₹20,000"
+      ],
+      "answer": 2,
+      "explanation": "Eligible employees receive an incentive equivalent to one month's salary, subject to a maximum of ₹15,000."
+     },
+     "gk": [
+      "Capital of Chhattisgarh: Raipur"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "PM to Disburse ₹3,894 Crore Under Viksit Bharat Employment Scheme",
+      "one_liner": "Prime Minister will disburse ₹3,894 crore in employment incentives under the PM-VBRY scheme on January 2, 2027.",
+      "summary": "On January 2, 2027, the Government of India will disburse ₹3,894.40 crore as employment-linked incentives under the Prime Minister’s Developed India Employment Scheme (PM-VBRY). Special programmes will be held in four Chhattisgarh districts: Durg, Balodabazar, Raigarh, and Bilaspur. The scheme provides incentives to first-time formal employees and employers for generating additional jobs. Payments are made via Direct Benefit Transfer (DBT) using the Aadhaar Bridge Payment System to ensure transparency and financial discipline.",
+      "key_points": [
+       "Total disbursement of ₹3,894.40 crore in the fifth phase.",
+       "Scheme covers employment generated between August 1, 2025, and July 31, 2027.",
+       "Incentives for employees: up to ₹15,000 in two instalments.",
+       "Incentives for employers: up to ₹3,000 per month per additional employee."
+      ]
+     }
+    },
+    {
+     "id": "7a9b0d3ddc9f",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "defence",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Railways",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357079",
+     "text": {
+      "title": "Indigenous Hydrogen Train Testing Completed on Sonipat-Delhi Section",
+      "one_liner": "Indian Railways completed testing of its indigenous hydrogen train, NaMo Green Rail, on the Sonipat-Delhi section.",
+      "summary": "Indian Railways' first hydrogen train, named \"NaMo Green Rail\", has completed testing on the Sonipat-Delhi section. Launched on 17.07.2026, the 10-coach train has covered 29,946 km on the 89-km Jind-Sonipat section. With a power output of 2,400 kW, it is developed under Atmanirbhar Bharat and emits only water vapour. The matter is placed before the Commissioner of Railway Safety for inspection before operating on the Delhi-Jind route.",
+      "key_points": [
+       "First hydrogen train named NaMo Green Rail launched on 17.07.2026.",
+       "World's longest and most powerful hydrogen train-set with 10 coaches and 2,400 kW power.",
+       "Covered 29,946 km on the 89-km Jind-Sonipat section till 23.12.2026.",
+       "Testing completed on Sonipat-Delhi section and sent for CRS inspection."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the name of India's first hydrogen train launched by Indian Railways?",
+       "options": [
+        "Vande Hydrogen",
+        "NaMo Green Rail",
+        "Bharat Hydro Express",
+        "Atmanirbhar Train"
+       ],
+       "answer": 1,
+       "explanation": "Indian Railways' first hydrogen train has been launched under the name NaMo Green Rail."
+      },
+      {
+       "question": "What is the total power output of the NaMo Green Rail hydrogen train-set?",
+       "options": [
+        "1200 kW",
+        "1800 kW",
+        "2400 kW",
+        "3000 kW"
+       ],
+       "answer": 2,
+       "explanation": "The hydrogen train-set comprises two Driving Power Cars of 1200 kW each, totaling 2400 kW."
+      }
+     ],
+     "mcq": {
+      "question": "What is the name of India's first hydrogen train launched by Indian Railways?",
+      "options": [
+       "Vande Hydrogen",
+       "NaMo Green Rail",
+       "Bharat Hydro Express",
+       "Atmanirbhar Train"
+      ],
+      "answer": 1,
+      "explanation": "Indian Railways' first hydrogen train has been launched under the name NaMo Green Rail."
+     },
+     "gk": [
+      "Ministry of Railways was established in 1905"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Indigenous Hydrogen Train Testing Completed on Sonipat-Delhi Section",
+      "one_liner": "Indian Railways completed testing of its indigenous hydrogen train, NaMo Green Rail, on the Sonipat-Delhi section.",
+      "summary": "Indian Railways' first hydrogen train, named \"NaMo Green Rail\", has completed testing on the Sonipat-Delhi section. Launched on 17.07.2026, the 10-coach train has covered 29,946 km on the 89-km Jind-Sonipat section. With a power output of 2,400 kW, it is developed under Atmanirbhar Bharat and emits only water vapour. The matter is placed before the Commissioner of Railway Safety for inspection before operating on the Delhi-Jind route.",
+      "key_points": [
+       "First hydrogen train named NaMo Green Rail launched on 17.07.2026.",
+       "World's longest and most powerful hydrogen train-set with 10 coaches and 2,400 kW power.",
+       "Covered 29,946 km on the 89-km Jind-Sonipat section till 23.12.2026.",
+       "Testing completed on Sonipat-Delhi section and sent for CRS inspection."
+      ]
+     }
+    },
+    {
+     "id": "7c187becc4f8",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "national",
+     "region": "uttar_pradesh",
+     "state": "Uttar Pradesh",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Railways",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357076",
+     "text": {
+      "title": "354 Railway Stations Redeveloped Under Amrit Bharat Station Scheme",
+      "one_liner": "Union Minister Ashwini Vaishnaw stated that 354 railway stations have been redeveloped nationwide under the Amrit Bharat Station Scheme.",
+      "summary": "The Ministry of Railways has completely redeveloped 354 railway stations across the country under the Amrit Bharat Station Scheme, with 50 stations in Uttar Pradesh. A total of 1,340 stations have been identified nationwide for development, including 157 stations in Uttar Pradesh. The scheme focuses on master planning for long-term passenger amenities, modern building designs, wider foot over bridges, lifts, and sustainable infrastructure.",
+      "key_points": [
+       "354 railway stations redeveloped nationwide under Amrit Bharat Station Scheme.",
+       "50 out of 157 identified stations completed in Uttar Pradesh.",
+       "Scheme includes major stations like Ayodhya Dham, Gomtinagar, and Mirzapur.",
+       "Focuses on modern passenger amenities, lifts, wider foot over bridges, and parking."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many railway stations have been completely redeveloped nationwide under the Amrit Bharat Station Scheme?",
+       "options": [
+        "157",
+        "354",
+        "1,340",
+        "50"
+       ],
+       "answer": 1,
+       "explanation": "354 railway stations have been completely redeveloped across the country under the Amrit Bharat Station Scheme."
+      },
+      {
+       "question": "How many stations have been identified for development under the scheme in Uttar Pradesh?",
+       "options": [
+        "354",
+        "50",
+        "157",
+        "1,340"
+       ],
+       "answer": 2,
+       "explanation": "A total of 157 stations are located and identified in Uttar Pradesh under the Amrit Bharat Station Scheme."
+      }
+     ],
+     "mcq": {
+      "question": "How many railway stations have been completely redeveloped nationwide under the Amrit Bharat Station Scheme?",
+      "options": [
+       "157",
+       "354",
+       "1,340",
+       "50"
+      ],
+      "answer": 1,
+      "explanation": "354 railway stations have been completely redeveloped across the country under the Amrit Bharat Station Scheme."
+     },
+     "gk": [
+      "Ministry of Railways was established in 1905",
+      "Capital of Uttar Pradesh: Lucknow"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "354 Railway Stations Redeveloped Under Amrit Bharat Station Scheme",
+      "one_liner": "Union Minister Ashwini Vaishnaw stated that 354 railway stations have been redeveloped nationwide under the Amrit Bharat Station Scheme.",
+      "summary": "The Ministry of Railways has completely redeveloped 354 railway stations across the country under the Amrit Bharat Station Scheme, with 50 stations in Uttar Pradesh. A total of 1,340 stations have been identified nationwide for development, including 157 stations in Uttar Pradesh. The scheme focuses on master planning for long-term passenger amenities, modern building designs, wider foot over bridges, lifts, and sustainable infrastructure.",
+      "key_points": [
+       "354 railway stations redeveloped nationwide under Amrit Bharat Station Scheme.",
+       "50 out of 157 identified stations completed in Uttar Pradesh.",
+       "Scheme includes major stations like Ayodhya Dham, Gomtinagar, and Mirzapur.",
+       "Focuses on modern passenger amenities, lifts, wider foot over bridges, and parking."
+      ]
+     }
+    },
+    {
+     "id": "74d963dbb766",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "economy",
+     "region": "maharashtra",
+     "state": "Maharashtra",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "MPSC",
+      "Railways"
+     ],
+     "source_name": "PIB Mumbai",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357028",
+     "text": {
+      "title": "Railway Infrastructure Push in Maharashtra with Outlay of ₹23,926 Crore",
+      "one_liner": "Maharashtra received a railway infrastructure outlay of ₹23,926 crore for 2026-27, over 20 times its 2009-14 average.",
+      "summary": "The Government of India has allocated a budget outlay of ₹23,926 crore for railway infrastructure projects in Maharashtra for 2026-27, which is over 20 times the annual average of ₹1,171 crore during 2009-14. Key projects include the 84-km Solapur-Dharashiv New Line Project sanctioned at ₹3,296 crore, the Dharashiv-Beed-Chhatrapati Sambhajinagar Final Location Survey, and the commissioned Daund-Manmad Doubling project.",
+      "key_points": [
+       "Budget outlay for Maharashtra railway projects is ₹23,926 crore for 2026-27.",
+       "Solapur-Dharashiv New Line Project covers 84 km at a sanctioned cost of ₹3,296 crore.",
+       "Average annual railway allocation during 2009-14 was ₹1,171 crore.",
+       "Daund-Manmad Doubling project (236 km) has been commissioned."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the railway budget outlay for Maharashtra for the financial year 2026-27?",
+       "options": [
+        "₹1,171 crore",
+        "₹3,296 crore",
+        "₹23,926 crore",
+        "₹152 crore"
+       ],
+       "answer": 2,
+       "explanation": "The outlay for Maharashtra for 2026-27 is ₹23,926 crore."
+      },
+      {
+       "question": "What is the length of the sanctioned Solapur-Dharashiv New Line Project?",
+       "options": [
+        "84 km",
+        "236 km",
+        "240 km",
+        "261 km"
+       ],
+       "answer": 0,
+       "explanation": "The Solapur-Dharashiv New Line Project covers a distance of 84 km."
+      }
+     ],
+     "mcq": {
+      "question": "What is the railway budget outlay for Maharashtra for the financial year 2026-27?",
+      "options": [
+       "₹1,171 crore",
+       "₹3,296 crore",
+       "₹23,926 crore",
+       "₹152 crore"
+      ],
+      "answer": 2,
+      "explanation": "The outlay for Maharashtra for 2026-27 is ₹23,926 crore."
+     },
+     "gk": [
+      "Ministry of Railways was established in 1905",
+      "Capital of Maharashtra: Mumbai",
+      "Headquarters of Niti Aayog: New Delhi",
+      "Niti Aayog was established in 2015"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Railway Infrastructure Push in Maharashtra with Outlay of ₹23,926 Crore",
+      "one_liner": "Maharashtra received a railway infrastructure outlay of ₹23,926 crore for 2026-27, over 20 times its 2009-14 average.",
+      "summary": "The Government of India has allocated a budget outlay of ₹23,926 crore for railway infrastructure projects in Maharashtra for 2026-27, which is over 20 times the annual average of ₹1,171 crore during 2009-14. Key projects include the 84-km Solapur-Dharashiv New Line Project sanctioned at ₹3,296 crore, the Dharashiv-Beed-Chhatrapati Sambhajinagar Final Location Survey, and the commissioned Daund-Manmad Doubling project.",
+      "key_points": [
+       "Budget outlay for Maharashtra railway projects is ₹23,926 crore for 2026-27.",
+       "Solapur-Dharashiv New Line Project covers 84 km at a sanctioned cost of ₹3,296 crore.",
+       "Average annual railway allocation during 2009-14 was ₹1,171 crore.",
+       "Daund-Manmad Doubling project (236 km) has been commissioned."
+      ]
+     }
+    },
+    {
+     "id": "87e4a68e9f76",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "national",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "MPSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357084",
+     "text": {
+      "title": "281 Akashvani Channels Made Available on NewsOnAir and WAVES OTT",
+      "one_liner": "Government made 281 Akashvani channels available on NewsOnAir and WAVES OTT apps to expand digital access.",
+      "summary": "The Ministry of Information and Broadcasting has made 281 Akashvani channels, including 28 from Maharashtra, available on Prasar Bharati’s digital platforms NewsOnAir mobile App and WAVES OTT. The initiative promotes regional content in Indian languages such as Marathi. Maharashtra currently has 37 functioning Akashvani stations and 63 Community Radio Stations, supporting digital reach beyond terrestrial coverage areas.",
+      "key_points": [
+       "281 Akashvani channels made available on NewsOnAir and WAVES OTT apps.",
+       "Includes 28 Akashvani channels from Maharashtra out of 37 functioning stations in the state.",
+       "Maharashtra has a total of 63 Community Radio Stations (CRSs).",
+       "Platforms support multilingual access including Marathi for local and regional content."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which digital platforms have hosted the 281 Akashvani channels for expanded digital access?",
+       "options": [
+        "YouTube and Spotify",
+        "NewsOnAir and WAVES OTT",
+        "Saavn and Gaana",
+        "MyGov and UMANG"
+       ],
+       "answer": 1,
+       "explanation": "The radio channels are made available on Prasar Bharati’s digital platforms NewsOnAir mobile App and WAVES OTT."
+      },
+      {
+       "question": "How many Akashvani stations are currently functioning in Maharashtra?",
+       "options": [
+        "28",
+        "37",
+        "63",
+        "281"
+       ],
+       "answer": 1,
+       "explanation": "There are 37 Akashvani stations functioning in Maharashtra."
+      }
+     ],
+     "mcq": {
+      "question": "Which digital platforms have hosted the 281 Akashvani channels for expanded digital access?",
+      "options": [
+       "YouTube and Spotify",
+       "NewsOnAir and WAVES OTT",
+       "Saavn and Gaana",
+       "MyGov and UMANG"
+      ],
+      "answer": 1,
+      "explanation": "The radio channels are made available on Prasar Bharati’s digital platforms NewsOnAir mobile App and WAVES OTT."
+     },
+     "gk": [
+      "Headquarters of Prasar Bharati: New Delhi",
+      "Prasar Bharati was established in 1997",
+      "Capital of Maharashtra: Mumbai"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "281 Akashvani Channels Made Available on NewsOnAir and WAVES OTT",
+      "one_liner": "Government made 281 Akashvani channels available on NewsOnAir and WAVES OTT apps to expand digital access.",
+      "summary": "The Ministry of Information and Broadcasting has made 281 Akashvani channels, including 28 from Maharashtra, available on Prasar Bharati’s digital platforms NewsOnAir mobile App and WAVES OTT. The initiative promotes regional content in Indian languages such as Marathi. Maharashtra currently has 37 functioning Akashvani stations and 63 Community Radio Stations, supporting digital reach beyond terrestrial coverage areas.",
+      "key_points": [
+       "281 Akashvani channels made available on NewsOnAir and WAVES OTT apps.",
+       "Includes 28 Akashvani channels from Maharashtra out of 37 functioning stations in the state.",
+       "Maharashtra has a total of 63 Community Radio Stations (CRSs).",
+       "Platforms support multilingual access including Marathi for local and regional content."
+      ]
+     }
+    },
+    {
+     "id": "505c97bc83ab",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "national",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357236",
+     "text": {
+      "title": "NHAI Launches Multi-Lane Free Flow Tolling on Delhi-Agra Section",
+      "one_liner": "NHAI launched India's 10th Multi-Lane Free Flow tolling system at Badarpur Toll Plaza on the Delhi-Agra section of NH-44.",
+      "summary": "The National Highways Authority of India has successfully introduced a Multi-Lane Free Flow tolling system at the Badarpur Toll Plaza on the Delhi-Agra section of NH-44 at the Delhi/Haryana border. This marks the tenth MLFF-enabled toll plaza in the country. Utilizing Automatic Number Plate Recognition and FASTag-based toll collection, the system allows barrier-less travel without stopping, significantly reducing congestion, vehicular emissions, and transit times.",
+      "key_points": [
+       "Launched at Badarpur Toll Plaza on the Delhi-Agra section of NH-44.",
+       "Marks the 10th MLFF-enabled toll plaza in India.",
+       "Uses Automatic Number Plate Recognition and FASTag technology.",
+       "Aims to eliminate stopping, reduce congestion, and lower vehicular emissions."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "At which toll plaza was India's 10th Multi-Lane Free Flow tolling system launched?",
+       "options": [
+        "Chorayasi Toll Plaza",
+        "Badarpur Toll Plaza",
+        "Gharaunda Toll Plaza",
+        "Mundka-Bakkarwala Toll Plaza"
+       ],
+       "answer": 1,
+       "explanation": "The 10th MLFF tolling system was launched at Badarpur Toll Plaza on the Delhi-Agra section of NH-44."
+      },
+      {
+       "question": "What core technologies are leveraged by the newly launched MLFF system?",
+       "options": [
+        "GPS and Bluetooth tracking",
+        "Manual cash collection and barcode scanning",
+        "Automatic Number Plate Recognition and FASTag-based collection",
+        "Radio Frequency Identification with biometric verification"
+       ],
+       "answer": 2,
+       "explanation": "The system leverages Automatic Number Plate Recognition and FASTag-based Electronic Toll Collection."
+      }
+     ],
+     "mcq": {
+      "question": "At which toll plaza was India's 10th Multi-Lane Free Flow tolling system launched?",
+      "options": [
+       "Chorayasi Toll Plaza",
+       "Badarpur Toll Plaza",
+       "Gharaunda Toll Plaza",
+       "Mundka-Bakkarwala Toll Plaza"
+      ],
+      "answer": 1,
+      "explanation": "The 10th MLFF tolling system was launched at Badarpur Toll Plaza on the Delhi-Agra section of NH-44."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "NHAI Launches Multi-Lane Free Flow Tolling on Delhi-Agra Section",
+      "one_liner": "NHAI launched India's 10th Multi-Lane Free Flow tolling system at Badarpur Toll Plaza on the Delhi-Agra section of NH-44.",
+      "summary": "The National Highways Authority of India has successfully introduced a Multi-Lane Free Flow tolling system at the Badarpur Toll Plaza on the Delhi-Agra section of NH-44 at the Delhi/Haryana border. This marks the tenth MLFF-enabled toll plaza in the country. Utilizing Automatic Number Plate Recognition and FASTag-based toll collection, the system allows barrier-less travel without stopping, significantly reducing congestion, vehicular emissions, and transit times.",
+      "key_points": [
+       "Launched at Badarpur Toll Plaza on the Delhi-Agra section of NH-44.",
+       "Marks the 10th MLFF-enabled toll plaza in India.",
+       "Uses Automatic Number Plate Recognition and FASTag technology.",
+       "Aims to eliminate stopping, reduce congestion, and lower vehicular emissions."
+      ]
+     }
+    },
+    {
+     "id": "410d86ce2e94",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "science",
+     "region": "maharashtra",
+     "state": "Maharashtra",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Mumbai",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357068",
+     "text": {
+      "title": "AYJNISHD(D) and C-DAC Sign MoU for Digital Accessibility",
+      "one_liner": "AYJNISHD(D) and C-DAC signed a five-year MoU to advance digital accessibility and assistive technologies for Divyangjan.",
+      "summary": "Ali Yavar Jung National Institute of Speech and Hearing Disabilities (Divyangjan) and C-DAC Mumbai signed a five-year Memorandum of Understanding in Mumbai. The partnership integrates disability rehabilitation expertise with advanced computing, artificial intelligence, and digital accessibility. Key collaborative efforts include AI-based Indian Sign Language recognition systems, indigenous assistive technologies, captioning solutions, accessible digital learning platforms, and capacity-building programs.",
+      "key_points": [
+       "Signed a five-year MoU in Mumbai.",
+       "Involves AYJNISHD(D) and C-DAC Mumbai.",
+       "Aims to develop AI-based Indian Sign Language recognition and translation systems.",
+       "Focuses on indigenous assistive technologies and tele-rehabilitation services for Divyangjan."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the duration of the MoU signed between AYJNISHD(D) and C-DAC?",
+       "options": [
+        "Three years",
+        "Five years",
+        "Seven years",
+        "Ten years"
+       ],
+       "answer": 1,
+       "explanation": "The MoU between AYJNISHD(D) and C-DAC is valid for five years."
+      },
+      {
+       "question": "C-DAC operates under which Union Ministry of the Government of India?",
+       "options": [
+        "Ministry of Social Justice and Empowerment",
+        "Ministry of Electronics and Information Technology",
+        "Ministry of Education",
+        "Ministry of Science and Technology"
+       ],
+       "answer": 1,
+       "explanation": "C-DAC is an autonomous scientific society under the Ministry of Electronics and Information Technology."
+      }
+     ],
+     "mcq": {
+      "question": "What is the duration of the MoU signed between AYJNISHD(D) and C-DAC?",
+      "options": [
+       "Three years",
+       "Five years",
+       "Seven years",
+       "Ten years"
+      ],
+      "answer": 1,
+      "explanation": "The MoU between AYJNISHD(D) and C-DAC is valid for five years."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "AYJNISHD(D) and C-DAC Sign MoU for Digital Accessibility",
+      "one_liner": "AYJNISHD(D) and C-DAC signed a five-year MoU to advance digital accessibility and assistive technologies for Divyangjan.",
+      "summary": "Ali Yavar Jung National Institute of Speech and Hearing Disabilities (Divyangjan) and C-DAC Mumbai signed a five-year Memorandum of Understanding in Mumbai. The partnership integrates disability rehabilitation expertise with advanced computing, artificial intelligence, and digital accessibility. Key collaborative efforts include AI-based Indian Sign Language recognition systems, indigenous assistive technologies, captioning solutions, accessible digital learning platforms, and capacity-building programs.",
+      "key_points": [
+       "Signed a five-year MoU in Mumbai.",
+       "Involves AYJNISHD(D) and C-DAC Mumbai.",
+       "Aims to develop AI-based Indian Sign Language recognition and translation systems.",
+       "Focuses on indigenous assistive technologies and tele-rehabilitation services for Divyangjan."
+      ]
+     }
+    },
+    {
+     "id": "baed080b824e",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "sports",
+     "region": "uttar_pradesh",
+     "state": "Uttar Pradesh",
+     "tags": [
+      "State PSC",
+      "Police Bharti",
+      "Railways"
+     ],
+     "source_name": "PIB Jaipur",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357180",
+     "text": {
+      "title": "Agnik Pakira Wins Gold at Youth National Weightlifting Championship",
+      "one_liner": "Agnik Pakira of SAI STC Jaipur won a gold medal in the 55 kg youth category at the Youth National Weightlifting Championship.",
+      "summary": "Agnik Pakira, representing the Sports Authority of India Training Centre in Jaipur under SAI Regional Centre Gandhinagar, secured a gold medal in the 55 kg youth category by lifting a total of 183 kg at the Youth National Weightlifting Championship held in Modinagar, Uttar Pradesh. This represents the centre's first Youth National gold medal since weightlifting was introduced there in 2015. Additionally, the centre fielded a record contingent of seven athletes.",
+      "key_points": [
+       "Agnik Pakira won gold in the 55 kg youth category.",
+       "Total weight lifted by the athlete was 183 kg.",
+       "Championship held in Modinagar, Uttar Pradesh.",
+       "First Youth National gold for SAI STC Jaipur since 2015."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "In which weight category did Agnik Pakira win the gold medal at the Youth National Weightlifting Championship?",
+       "options": [
+        "50 kg",
+        "55 kg",
+        "60 kg",
+        "65 kg"
+       ],
+       "answer": 1,
+       "explanation": "Agnik Pakira won the gold medal in the 55 kg youth category."
+      },
+      {
+       "question": "What total weight did Agnik Pakira lift to secure the gold medal?",
+       "options": [
+        "173 kg",
+        "180 kg",
+        "183 kg",
+        "190 kg"
+       ],
+       "answer": 2,
+       "explanation": "Agnik Pakira lifted a total of 183 kg at the championship in Modinagar."
+      }
+     ],
+     "mcq": {
+      "question": "In which weight category did Agnik Pakira win the gold medal at the Youth National Weightlifting Championship?",
+      "options": [
+       "50 kg",
+       "55 kg",
+       "60 kg",
+       "65 kg"
+      ],
+      "answer": 1,
+      "explanation": "Agnik Pakira won the gold medal in the 55 kg youth category."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "Agnik Pakira Wins Gold at Youth National Weightlifting Championship",
+      "one_liner": "Agnik Pakira of SAI STC Jaipur won a gold medal in the 55 kg youth category at the Youth National Weightlifting Championship.",
+      "summary": "Agnik Pakira, representing the Sports Authority of India Training Centre in Jaipur under SAI Regional Centre Gandhinagar, secured a gold medal in the 55 kg youth category by lifting a total of 183 kg at the Youth National Weightlifting Championship held in Modinagar, Uttar Pradesh. This represents the centre's first Youth National gold medal since weightlifting was introduced there in 2015. Additionally, the centre fielded a record contingent of seven athletes.",
+      "key_points": [
+       "Agnik Pakira won gold in the 55 kg youth category.",
+       "Total weight lifted by the athlete was 183 kg.",
+       "Championship held in Modinagar, Uttar Pradesh.",
+       "First Youth National gold for SAI STC Jaipur since 2015."
+      ]
+     }
+    },
+    {
+     "id": "d0ac6d4f92f1",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "sports",
+     "region": "gujarat",
+     "state": "Gujarat",
+     "tags": [
+      "State PSC",
+      "SSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Ahmedabad",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357021",
+     "text": {
+      "title": "Fit India Zone Attracts Over 13000 Visitors at Kankaria Carnival",
+      "one_liner": "Over 13000 visitors engaged with the Fit India Experience Zone during the first five days of Kankaria Carnival 2026 in Ahmedabad.",
+      "summary": "The Sports Authority of India Regional Centre Gandhinagar debuted its Fit India Experience Zone at the Kankaria Carnival 2026 in Ahmedabad, drawing over 13,000 visitors across the first five days. Operating in two shifts daily, the zone offered interactive sports challenges, workouts, and fitness games while promoting the Fit India Movement and related government wellness initiatives. The activation aligns with Ahmedabad's long-term readiness for future international sporting events.",
+      "key_points": [
+       "Over 13,000 visitors engaged across the first five days.",
+       "Set up during Kankaria Carnival 2026 in Ahmedabad.",
+       "Organized by SAI Regional Centre Gandhinagar.",
+       "Featured interactive challenges like endurance cycling, archery, and pull-up bars."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many visitors experienced the Fit India Zone across the first five days of Kankaria Carnival 2026?",
+       "options": [
+        "Over 5,000",
+        "Over 10,000",
+        "Over 13,000",
+        "Over 20,000"
+       ],
+       "answer": 2,
+       "explanation": "More than 13,000 visitors engaged with the Fit India Experience Zone across the first five days."
+      },
+      {
+       "question": "Which regional centre of SAI organized the Fit India debut activation at Kankaria Carnival?",
+       "options": [
+        "SAI Regional Centre Gandhinagar",
+        "SAI Regional Centre Bhopal",
+        "SAI Regional Centre Mumbai",
+        "SAI Regional Centre Delhi"
+       ],
+       "answer": 0,
+       "explanation": "The activation was organized by the Sports Authority of India Regional Centre Gandhinagar."
+      }
+     ],
+     "mcq": {
+      "question": "How many visitors experienced the Fit India Zone across the first five days of Kankaria Carnival 2026?",
+      "options": [
+       "Over 5,000",
+       "Over 10,000",
+       "Over 13,000",
+       "Over 20,000"
+      ],
+      "answer": 2,
+      "explanation": "More than 13,000 visitors engaged with the Fit India Experience Zone across the first five days."
+     },
+     "gk": [],
+     "importance": 6,
+     "en": {
+      "title": "Fit India Zone Attracts Over 13000 Visitors at Kankaria Carnival",
+      "one_liner": "Over 13000 visitors engaged with the Fit India Experience Zone during the first five days of Kankaria Carnival 2026 in Ahmedabad.",
+      "summary": "The Sports Authority of India Regional Centre Gandhinagar debuted its Fit India Experience Zone at the Kankaria Carnival 2026 in Ahmedabad, drawing over 13,000 visitors across the first five days. Operating in two shifts daily, the zone offered interactive sports challenges, workouts, and fitness games while promoting the Fit India Movement and related government wellness initiatives. The activation aligns with Ahmedabad's long-term readiness for future international sporting events.",
+      "key_points": [
+       "Over 13,000 visitors engaged across the first five days.",
+       "Set up during Kankaria Carnival 2026 in Ahmedabad.",
+       "Organized by SAI Regional Centre Gandhinagar.",
+       "Featured interactive challenges like endurance cycling, archery, and pull-up bars."
+      ]
+     }
+    },
+    {
+     "id": "61fcaf1e55e3",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "national",
+     "region": "rajasthan",
+     "state": "Rajasthan",
+     "tags": [
+      "SSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Jaipur",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357211",
+     "text": {
+      "title": "CISF Personnel Donate 9,160 Units of Blood in Nationwide Drive",
+      "one_liner": "Nearly 10,000 CISF personnel donated 9,160 units of blood during a seven-month nationwide voluntary campaign ending December 2026.",
+      "summary": "The Central Industrial Security Force (CISF) conducted a seven-month nationwide blood donation campaign from 14 June to 26 December 2026. Nearly 10,000 personnel, including Director General Shri Praveer Ranjan, participated in the drive, collecting 9,160 units of blood. The initiative, coordinated by the CISF Medical Wing in partnership with AIIMS and other hospitals, aimed to support patients across India while demonstrating the force's commitment to social responsibility alongside its security duties at critical infrastructure sites.",
+      "key_points": [
+       "Campaign duration: 14 June 2026 to 26 December 2026.",
+       "Total blood collected: 9,160 units.",
+       "Number of participating personnel: Nearly 10,000.",
+       "Campaign kickoff: 4,221 units collected on World Blood Donor Day."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was the total number of blood units collected by CISF personnel during the seven-month campaign?",
+       "options": [
+        "4,221",
+        "9,160",
+        "1,875",
+        "1,100"
+       ],
+       "answer": 1,
+       "explanation": "The campaign resulted in the collection of 9,160 units of blood across various CISF units."
+      },
+      {
+       "question": "On which day did the CISF nationwide blood donation campaign commence?",
+       "options": [
+        "14 June 2026",
+        "2 September 2026",
+        "26 December 2026",
+        "17 September 2026"
+       ],
+       "answer": 0,
+       "explanation": "The campaign was launched on 14 June 2026, coinciding with World Blood Donor Day."
+      }
+     ],
+     "mcq": {
+      "question": "What was the total number of blood units collected by CISF personnel during the seven-month campaign?",
+      "options": [
+       "4,221",
+       "9,160",
+       "1,875",
+       "1,100"
+      ],
+      "answer": 1,
+      "explanation": "The campaign resulted in the collection of 9,160 units of blood across various CISF units."
+     },
+     "gk": [],
+     "importance": 5,
+     "en": {
+      "title": "CISF Personnel Donate 9,160 Units of Blood in Nationwide Drive",
+      "one_liner": "Nearly 10,000 CISF personnel donated 9,160 units of blood during a seven-month nationwide voluntary campaign ending December 2026.",
+      "summary": "The Central Industrial Security Force (CISF) conducted a seven-month nationwide blood donation campaign from 14 June to 26 December 2026. Nearly 10,000 personnel, including Director General Shri Praveer Ranjan, participated in the drive, collecting 9,160 units of blood. The initiative, coordinated by the CISF Medical Wing in partnership with AIIMS and other hospitals, aimed to support patients across India while demonstrating the force's commitment to social responsibility alongside its security duties at critical infrastructure sites.",
+      "key_points": [
+       "Campaign duration: 14 June 2026 to 26 December 2026.",
+       "Total blood collected: 9,160 units.",
+       "Number of participating personnel: Nearly 10,000.",
+       "Campaign kickoff: 4,221 units collected on World Blood Donor Day."
+      ]
+     }
+    },
+    {
+     "id": "5dbb36a327f4",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "appointments",
+     "region": "tamil_nadu",
+     "state": "Tamil Nadu",
+     "tags": [
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Chennai",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357077",
+     "text": {
+      "title": "Shri V. Palanichamy Appointed Director General, PIB South Zone",
+      "one_liner": "1995-batch Indian Information Service officer Shri V. Palanichamy has assumed charge as Director General of the Press Information Bureau, South Zone.",
+      "summary": "Shri V. Palanichamy, a 1995-batch Indian Information Service (IIS) officer, has taken charge as the Director General of the Press Information Bureau (PIB), South Zone, based in Chennai. Previously serving as Additional Director General in Thiruvananthapuram, he brings over three decades of experience in media relations and public administration. His career includes roles in the Prime Minister's Office, All India Radio, and the Central Board of Film Certification, alongside a commitment to mentoring civil service aspirants.",
+      "key_points": [
+       "Appointed as: Director General, PIB South Zone, Chennai.",
+       "Service batch: 1995-batch Indian Information Service (IIS).",
+       "Previous role: Additional Director General, PIB, Thiruvananthapuram.",
+       "Educational background: Agriculture graduate with a Master's in Public Administration."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Shri V. Palanichamy belongs to which civil service batch?",
+       "options": [
+        "1990",
+        "1995",
+        "2000",
+        "1992"
+       ],
+       "answer": 1,
+       "explanation": "Shri V. Palanichamy is a 1995-batch officer of the Indian Information Service."
+      },
+      {
+       "question": "Where is the headquarters of the PIB South Zone located?",
+       "options": [
+        "Thiruvananthapuram",
+        "Bangalore",
+        "Chennai",
+        "Madurai"
+       ],
+       "answer": 2,
+       "explanation": "Shri V. Palanichamy assumed charge as Director General, PIB, South Zone, which is located in Chennai."
+      }
+     ],
+     "mcq": {
+      "question": "Shri V. Palanichamy belongs to which civil service batch?",
+      "options": [
+       "1990",
+       "1995",
+       "2000",
+       "1992"
+      ],
+      "answer": 1,
+      "explanation": "Shri V. Palanichamy is a 1995-batch officer of the Indian Information Service."
+     },
+     "gk": [
+      "Headquarters of Press Information Bureau: National Media Centre, New Delhi",
+      "Press Information Bureau was established in 1919",
+      "Capital of Tamil Nadu: Chennai"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "Shri V. Palanichamy Appointed Director General, PIB South Zone",
+      "one_liner": "1995-batch Indian Information Service officer Shri V. Palanichamy has assumed charge as Director General of the Press Information Bureau, South Zone.",
+      "summary": "Shri V. Palanichamy, a 1995-batch Indian Information Service (IIS) officer, has taken charge as the Director General of the Press Information Bureau (PIB), South Zone, based in Chennai. Previously serving as Additional Director General in Thiruvananthapuram, he brings over three decades of experience in media relations and public administration. His career includes roles in the Prime Minister's Office, All India Radio, and the Central Board of Film Certification, alongside a commitment to mentoring civil service aspirants.",
+      "key_points": [
+       "Appointed as: Director General, PIB South Zone, Chennai.",
+       "Service batch: 1995-batch Indian Information Service (IIS).",
+       "Previous role: Additional Director General, PIB, Thiruvananthapuram.",
+       "Educational background: Agriculture graduate with a Master's in Public Administration."
+      ]
+     }
+    },
+    {
+     "id": "04b965fde346",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "national",
+     "region": "madhya_pradesh",
+     "state": "Madhya Pradesh",
+     "tags": [
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Bhopal",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357215",
+     "text": {
+      "title": "BIS Organizes Stakeholders' Meet on Cattle Feed Quality in Bhopal",
+      "one_liner": "The Bureau of Indian Standards and Madhya Pradesh government held a meet to discuss quality control orders for cattle feed.",
+      "summary": "The Bureau of Indian Standards (BIS), Bhopal, in collaboration with the Madhya Pradesh Department of Animal Husbandry and Dairy, organized a stakeholders' meet to discuss Quality Control Orders (QCOs) for cattle feed. The event featured a 'Manak Manthan' session on IS 2052:2023, the fifth revision of specifications for compounded cattle feed. The meeting aimed to enhance awareness regarding regulatory compliance, quality assurance, and standardization among manufacturers and industry stakeholders to ensure the safety and reliability of animal feed.",
+      "key_points": [
+       "Event location: Kamdhenu Bhawan, Bhopal.",
+       "Key standard discussed: IS 2052:2023 (Compounded Feeds for Cattle).",
+       "Participants: Approximately 40 stakeholders from government, industry, and academia.",
+       "Organizers: BIS Bhopal and MP Department of Animal Husbandry and Dairy."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which Indian Standard was discussed during the 'Manak Manthan' session in Bhopal?",
+       "options": [
+        "IS 1050:2020",
+        "IS 2052:2023",
+        "IS 3045:2021",
+        "IS 4025:2022"
+       ],
+       "answer": 1,
+       "explanation": "The session focused on IS 2052:2023, which specifies requirements for compounded feeds for cattle."
+      },
+      {
+       "question": "The stakeholders' meet in Bhopal focused on quality control orders for which sector?",
+       "options": [
+        "Steel plants",
+        "Cattle feed and feed ingredients",
+        "Fertilizer units",
+        "Coal mining"
+       ],
+       "answer": 1,
+       "explanation": "The meeting was specifically organized to discuss Quality Control Orders relating to cattle feed and feed ingredients."
+      }
+     ],
+     "mcq": {
+      "question": "Which Indian Standard was discussed during the 'Manak Manthan' session in Bhopal?",
+      "options": [
+       "IS 1050:2020",
+       "IS 2052:2023",
+       "IS 3045:2021",
+       "IS 4025:2022"
+      ],
+      "answer": 1,
+      "explanation": "The session focused on IS 2052:2023, which specifies requirements for compounded feeds for cattle."
+     },
+     "gk": [
+      "Capital of Madhya Pradesh: Bhopal"
+     ],
+     "importance": 4,
+     "en": {
+      "title": "BIS Organizes Stakeholders' Meet on Cattle Feed Quality in Bhopal",
+      "one_liner": "The Bureau of Indian Standards and Madhya Pradesh government held a meet to discuss quality control orders for cattle feed.",
+      "summary": "The Bureau of Indian Standards (BIS), Bhopal, in collaboration with the Madhya Pradesh Department of Animal Husbandry and Dairy, organized a stakeholders' meet to discuss Quality Control Orders (QCOs) for cattle feed. The event featured a 'Manak Manthan' session on IS 2052:2023, the fifth revision of specifications for compounded cattle feed. The meeting aimed to enhance awareness regarding regulatory compliance, quality assurance, and standardization among manufacturers and industry stakeholders to ensure the safety and reliability of animal feed.",
+      "key_points": [
+       "Event location: Kamdhenu Bhawan, Bhopal.",
+       "Key standard discussed: IS 2052:2023 (Compounded Feeds for Cattle).",
+       "Participants: Approximately 40 stakeholders from government, industry, and academia.",
+       "Organizers: BIS Bhopal and MP Department of Animal Husbandry and Dairy."
+      ]
+     }
+    },
+    {
+     "id": "59f7c94b5d83",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "banking",
+     "region": "maharashtra",
+     "state": "Maharashtra",
+     "tags": [
+      "Bank",
+      "SSC",
+      "UPSC"
+     ],
+     "source_name": "PIB Mumbai",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356969",
+     "text": {
+      "title": "Income Tax Department Promotes FAST-DS 2026 for Foreign Asset Disclosure",
+      "one_liner": "The Income Tax Department held an outreach program in Nagpur to promote the Foreign Assets of Small Taxpayers Disclosure Scheme (FAST-DS) 2026.",
+      "summary": "The Income Tax Department, Nagpur, conducted an outreach program to raise awareness about the Foreign Assets of Small Taxpayers – Disclosure Scheme (FAST-DS), 2026. The scheme, closing on December 31, 2026, allows small taxpayers to voluntarily disclose foreign assets and income, providing immunity from penalties under the Black Money Act, 2015. The session covered eligibility criteria, valuation norms, and the online filing process for assets up to ₹1 crore (untaxed) and ₹5 crore (non-reported).",
+      "key_points": [
+       "Scheme name: Foreign Assets of Small Taxpayers – Disclosure Scheme (FAST-DS), 2026.",
+       "Closing date: 31 December 2026.",
+       "Key benefit: Immunity from penalties under the Black Money Act, 2015.",
+       "Eligibility: Covers untaxed assets up to ₹1 crore and non-reported assets up to ₹5 crore."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the closing date for the Foreign Assets of Small Taxpayers – Disclosure Scheme (FAST-DS) 2026?",
+       "options": [
+        "31 March 2027",
+        "31 December 2026",
+        "30 November 2026",
+        "1 January 2027"
+       ],
+       "answer": 1,
+       "explanation": "The FAST-DS 2026 scheme closes on December 31, 2026."
+      },
+      {
+       "question": "Under FAST-DS 2026, what is the maximum value of legitimately acquired foreign assets eligible for disclosure if the only lapse was non-reporting?",
+       "options": [
+        "₹1 crore",
+        "₹2 crore",
+        "₹5 crore",
+        "₹10 crore"
+       ],
+       "answer": 2,
+       "explanation": "The scheme covers legitimately acquired foreign assets up to ₹5 crore where the only lapse was non-reporting in Schedule FA."
+      }
+     ],
+     "mcq": {
+      "question": "What is the closing date for the Foreign Assets of Small Taxpayers – Disclosure Scheme (FAST-DS) 2026?",
+      "options": [
+       "31 March 2027",
+       "31 December 2026",
+       "30 November 2026",
+       "1 January 2027"
+      ],
+      "answer": 1,
+      "explanation": "The FAST-DS 2026 scheme closes on December 31, 2026."
+     },
+     "gk": [
+      "Headquarters of Institute of Cost Accountants of India: Kolkata"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Income Tax Department Promotes FAST-DS 2026 for Foreign Asset Disclosure",
+      "one_liner": "The Income Tax Department held an outreach program in Nagpur to promote the Foreign Assets of Small Taxpayers Disclosure Scheme (FAST-DS) 2026.",
+      "summary": "The Income Tax Department, Nagpur, conducted an outreach program to raise awareness about the Foreign Assets of Small Taxpayers – Disclosure Scheme (FAST-DS), 2026. The scheme, closing on December 31, 2026, allows small taxpayers to voluntarily disclose foreign assets and income, providing immunity from penalties under the Black Money Act, 2015. The session covered eligibility criteria, valuation norms, and the online filing process for assets up to ₹1 crore (untaxed) and ₹5 crore (non-reported).",
+      "key_points": [
+       "Scheme name: Foreign Assets of Small Taxpayers – Disclosure Scheme (FAST-DS), 2026.",
+       "Closing date: 31 December 2026.",
+       "Key benefit: Immunity from penalties under the Black Money Act, 2015.",
+       "Eligibility: Covers untaxed assets up to ₹1 crore and non-reported assets up to ₹5 crore."
+      ]
+     }
+    },
+    {
+     "id": "b6fbcb8ec7e7",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "economy",
+     "region": "maharashtra",
+     "state": "Maharashtra",
+     "tags": [
+      "State PSC",
+      "Bank"
+     ],
+     "source_name": "PIB Mumbai",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356962",
+     "text": {
+      "title": "Income Tax Department conducts FAST-DS, 2026 outreach programme at Wardha",
+      "one_liner": "The Income Tax Department organized an outreach programme in Wardha to create awareness about the Foreign Assets of Small Taxpayers – Disclosure Scheme (FAST-DS), 2026.",
+      "summary": "The Income Tax Department, Nagpur, held an outreach event in Wardha to educate tax practitioners about the FAST-DS, 2026. The session covered the scheme's objectives, eligibility, and procedural requirements for disclosing foreign assets. Officials emphasized the shift toward Automatic Exchange of Information (AEOI) and the importance of voluntary compliance. The scheme, which aims to help small taxpayers rectify reporting lapses, remains open for declarations until 31 December 2026.",
+      "key_points": [
+       "Event held at Shiksha Mandal Meeting Hall, Wardha.",
+       "Scheme covers foreign assets disclosure for small taxpayers.",
+       "FAST-DS, 2026 is open from 16 August 2026 to 31 December 2026.",
+       "India maintains exchange of information relationships with over 160 jurisdictions."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the primary objective of the FAST-DS, 2026 scheme?",
+       "options": [
+        "To increase corporate tax rates",
+        "To allow small taxpayers to rectify foreign asset reporting lapses",
+        "To mandate digital payments for all citizens",
+        "To provide subsidies for foreign investments"
+       ],
+       "answer": 1,
+       "explanation": "The scheme provides an opportunity for small and compliant taxpayers to rectify inadvertent omissions and reporting lapses regarding foreign assets."
+      },
+      {
+       "question": "Until what date is the FAST-DS, 2026 scheme open for declarations?",
+       "options": [
+        "31 December 2026",
+        "31 March 2027",
+        "16 August 2026",
+        "30 June 2027"
+       ],
+       "answer": 0,
+       "explanation": "The scheme is open for declarations from 16 August 2026 to 31 December 2026."
+      }
+     ],
+     "mcq": {
+      "question": "What is the primary objective of the FAST-DS, 2026 scheme?",
+      "options": [
+       "To increase corporate tax rates",
+       "To allow small taxpayers to rectify foreign asset reporting lapses",
+       "To mandate digital payments for all citizens",
+       "To provide subsidies for foreign investments"
+      ],
+      "answer": 1,
+      "explanation": "The scheme provides an opportunity for small and compliant taxpayers to rectify inadvertent omissions and reporting lapses regarding foreign assets."
+     },
+     "gk": [
+      "Headquarters of Institute of Cost Accountants of India: Kolkata"
+     ],
+     "importance": 6,
+     "en": {
+      "title": "Income Tax Department conducts FAST-DS, 2026 outreach programme at Wardha",
+      "one_liner": "The Income Tax Department organized an outreach programme in Wardha to create awareness about the Foreign Assets of Small Taxpayers – Disclosure Scheme (FAST-DS), 2026.",
+      "summary": "The Income Tax Department, Nagpur, held an outreach event in Wardha to educate tax practitioners about the FAST-DS, 2026. The session covered the scheme's objectives, eligibility, and procedural requirements for disclosing foreign assets. Officials emphasized the shift toward Automatic Exchange of Information (AEOI) and the importance of voluntary compliance. The scheme, which aims to help small taxpayers rectify reporting lapses, remains open for declarations until 31 December 2026.",
+      "key_points": [
+       "Event held at Shiksha Mandal Meeting Hall, Wardha.",
+       "Scheme covers foreign assets disclosure for small taxpayers.",
+       "FAST-DS, 2026 is open from 16 August 2026 to 31 December 2026.",
+       "India maintains exchange of information relationships with over 160 jurisdictions."
+      ]
+     }
+    },
+    {
+     "id": "76929d8ba4ad",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "national",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357237",
+     "text": {
+      "title": "Status of Vehicle Scrapping and PARIVARTAN Scheme in Delhi-NCR",
+      "one_liner": "As of December 2026, 62 Registered Vehicle Scrapping Facilities are operational in Delhi-NCR, with the government incentivizing the replacement of old vehicles.",
+      "summary": "The Ministry of Road Transport and Highways reported that 2,60,692 vehicles have been scrapped in Delhi-NCR across five financial years. The government provides tax concessions and registration fee waivers for vehicles registered against a 'Certificate of Deposit'. Additionally, the PARIVARTAN scheme incentivizes owners of older trucks and buses to upgrade to BS-VI or stricter emission norms through interest subventions, fuel vouchers, and one-time incentives for electric vehicle adoption.",
+      "key_points": [
+       "62 RVSFs and 16 Automated Testing Stations are operational in Delhi-NCR.",
+       "Total of 2,60,692 vehicles scrapped between FY 2022-23 and 2026-27.",
+       "PARIVARTAN scheme offers up to ₹2,56,000 incentive for EV replacement.",
+       "27,37,214 vehicles in Delhi lack valid fitness, PUCC, or insurance."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the primary objective of the PARIVARTAN scheme?",
+       "options": [
+        "To provide free public transport in Delhi",
+        "To incentivize replacement of old trucks and buses with cleaner emission-compliant vehicles",
+        "To increase the number of electric charging stations",
+        "To ban all private vehicles older than 10 years"
+       ],
+       "answer": 1,
+       "explanation": "The PARIVARTAN scheme aims to incentivize owners of trucks and buses complying with BS-IV or earlier norms to replace them with BS-VI or stricter emission-compliant vehicles."
+      },
+      {
+       "question": "Which document is required to avail tax concessions for new vehicle registration under the scrapping policy?",
+       "options": [
+        "Pollution Under Control Certificate",
+        "Certificate of Deposit",
+        "Vehicle Fitness Certificate",
+        "Insurance Policy Document"
+       ],
+       "answer": 1,
+       "explanation": "Concessions in motor vehicle tax are provided against the submission of a 'Certificate of Deposit' obtained from a Registered Vehicle Scrapping Facility."
+      }
+     ],
+     "mcq": {
+      "question": "What is the primary objective of the PARIVARTAN scheme?",
+      "options": [
+       "To provide free public transport in Delhi",
+       "To incentivize replacement of old trucks and buses with cleaner emission-compliant vehicles",
+       "To increase the number of electric charging stations",
+       "To ban all private vehicles older than 10 years"
+      ],
+      "answer": 1,
+      "explanation": "The PARIVARTAN scheme aims to incentivize owners of trucks and buses complying with BS-IV or earlier norms to replace them with BS-VI or stricter emission-compliant vehicles."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "Status of Vehicle Scrapping and PARIVARTAN Scheme in Delhi-NCR",
+      "one_liner": "As of December 2026, 62 Registered Vehicle Scrapping Facilities are operational in Delhi-NCR, with the government incentivizing the replacement of old vehicles.",
+      "summary": "The Ministry of Road Transport and Highways reported that 2,60,692 vehicles have been scrapped in Delhi-NCR across five financial years. The government provides tax concessions and registration fee waivers for vehicles registered against a 'Certificate of Deposit'. Additionally, the PARIVARTAN scheme incentivizes owners of older trucks and buses to upgrade to BS-VI or stricter emission norms through interest subventions, fuel vouchers, and one-time incentives for electric vehicle adoption.",
+      "key_points": [
+       "62 RVSFs and 16 Automated Testing Stations are operational in Delhi-NCR.",
+       "Total of 2,60,692 vehicles scrapped between FY 2022-23 and 2026-27.",
+       "PARIVARTAN scheme offers up to ₹2,56,000 incentive for EV replacement.",
+       "27,37,214 vehicles in Delhi lack valid fitness, PUCC, or insurance."
+      ]
+     }
+    },
+    {
+     "id": "4eff8aa548c6",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "banking",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "Bank",
+      "SSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357160",
+     "text": {
+      "title": "MoRTH Cautions Citizens Against Fake e-Challan SMS and Fraudulent Payment Links",
+      "one_liner": "MoRTH has warned citizens against fraudulent e-challan SMS messages and advised using only official portals for traffic fine payments.",
+      "summary": "The Ministry of Road Transport and Highways (MoRTH) has issued an advisory regarding cybercriminals sending fake SMS messages impersonating the transport department. These messages use threatening language and shortened URLs to steal personal and banking information. The Ministry clarified that genuine communications are sent only via the 'VAAHAN' sender ID. Citizens are urged to verify challans only on official portals and report financial cyber fraud to the National Cyber Crime Helpline 1930.",
+      "key_points": [
+       "Official e-Challan portals are echallan.parivahan.gov.in and echallan.parivahan.nic.in.",
+       "Genuine SMS messages are sent only through the 'VAAHAN' sender ID.",
+       "Report cyber fraud on the National Cyber Crime Helpline 1930.",
+       "Avoid installing APK files received via SMS or WhatsApp."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which sender ID is used for genuine SMS communications from the transport ecosystem?",
+       "options": [
+        "GOV-RTO",
+        "VAAHAN",
+        "E-CHALLAN",
+        "PARIVAHAN"
+       ],
+       "answer": 1,
+       "explanation": "The Ministry stated that genuine SMS communications from the transport ecosystem are sent only through the authorised Sender ID 'VAAHAN'."
+      },
+      {
+       "question": "What is the recommended action if a citizen receives a suspicious e-challan link?",
+       "options": [
+        "Click the link to verify the fine",
+        "Install the suggested APK file",
+        "Do not click the link and verify on the official portal",
+        "Share the link with friends to check its validity"
+       ],
+       "answer": 2,
+       "explanation": "The Ministry advises citizens not to click on suspicious links and to verify challan details only through the official e-Challan portal."
+      }
+     ],
+     "mcq": {
+      "question": "Which sender ID is used for genuine SMS communications from the transport ecosystem?",
+      "options": [
+       "GOV-RTO",
+       "VAAHAN",
+       "E-CHALLAN",
+       "PARIVAHAN"
+      ],
+      "answer": 1,
+      "explanation": "The Ministry stated that genuine SMS communications from the transport ecosystem are sent only through the authorised Sender ID 'VAAHAN'."
+     },
+     "gk": [],
+     "importance": 5,
+     "en": {
+      "title": "MoRTH Cautions Citizens Against Fake e-Challan SMS and Fraudulent Payment Links",
+      "one_liner": "MoRTH has warned citizens against fraudulent e-challan SMS messages and advised using only official portals for traffic fine payments.",
+      "summary": "The Ministry of Road Transport and Highways (MoRTH) has issued an advisory regarding cybercriminals sending fake SMS messages impersonating the transport department. These messages use threatening language and shortened URLs to steal personal and banking information. The Ministry clarified that genuine communications are sent only via the 'VAAHAN' sender ID. Citizens are urged to verify challans only on official portals and report financial cyber fraud to the National Cyber Crime Helpline 1930.",
+      "key_points": [
+       "Official e-Challan portals are echallan.parivahan.gov.in and echallan.parivahan.nic.in.",
+       "Genuine SMS messages are sent only through the 'VAAHAN' sender ID.",
+       "Report cyber fraud on the National Cyber Crime Helpline 1930.",
+       "Avoid installing APK files received via SMS or WhatsApp."
+      ]
+     }
+    },
+    {
+     "id": "163ad60978bf",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357233",
+     "text": {
+      "title": "MeitY Proposes Measures to Combat Deepfake Content and Online Harassment",
+      "one_liner": "Union Minister Ashwini Vaishnaw emphasized that online platforms must take responsibility for identifying and checking deepfake content to ensure citizen safety.",
+      "summary": "The Ministry of Electronics and Information Technology (MeitY) has released a Consultation Paper on Online Safety proposing safeguards against synthetically generated information (SGI). The measures include mandatory watermarking of AI-generated content, user declaration verification, and prompt removal of harmful material. The initiative aims to protect citizens, particularly women, from deepfakes, impersonation, and online harassment. The Ministry has invited public feedback on these proposals until 31 January 2027.",
+      "key_points": [
+       "Consultation Paper on Online Safety released on 24 December 2026.",
+       "Proposals include watermarking and traceability for AI-generated content.",
+       "Public feedback invited until 31 January 2027.",
+       "Focus on protecting women from non-consensual synthetic content."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the deadline for submitting public views on the MeitY Consultation Paper on Online Safety?",
+       "options": [
+        "31 December 2026",
+        "24 January 2027",
+        "31 January 2027",
+        "15 February 2027"
+       ],
+       "answer": 2,
+       "explanation": "The Ministry has invited stakeholders and the public to share views on the proposals by 31 January 2027."
+      },
+      {
+       "question": "Which of the following is a proposed measure in the MeitY Consultation Paper to address deepfakes?",
+       "options": [
+        "Banning all AI research in India",
+        "Watermarking of AI-generated content",
+        "Mandatory registration of all internet users",
+        "Disabling all social media platforms"
+       ],
+       "answer": 1,
+       "explanation": "The Consultation Paper proposes measures including watermarking of AI-generated content to ensure its traceability and identification."
+      }
+     ],
+     "mcq": {
+      "question": "What is the deadline for submitting public views on the MeitY Consultation Paper on Online Safety?",
+      "options": [
+       "31 December 2026",
+       "24 January 2027",
+       "31 January 2027",
+       "15 February 2027"
+      ],
+      "answer": 2,
+      "explanation": "The Ministry has invited stakeholders and the public to share views on the proposals by 31 January 2027."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "MeitY Proposes Measures to Combat Deepfake Content and Online Harassment",
+      "one_liner": "Union Minister Ashwini Vaishnaw emphasized that online platforms must take responsibility for identifying and checking deepfake content to ensure citizen safety.",
+      "summary": "The Ministry of Electronics and Information Technology (MeitY) has released a Consultation Paper on Online Safety proposing safeguards against synthetically generated information (SGI). The measures include mandatory watermarking of AI-generated content, user declaration verification, and prompt removal of harmful material. The initiative aims to protect citizens, particularly women, from deepfakes, impersonation, and online harassment. The Ministry has invited public feedback on these proposals until 31 January 2027.",
+      "key_points": [
+       "Consultation Paper on Online Safety released on 24 December 2026.",
+       "Proposals include watermarking and traceability for AI-generated content.",
+       "Public feedback invited until 31 January 2027.",
+       "Focus on protecting women from non-consensual synthetic content."
+      ]
+     }
+    },
+    {
+     "id": "78cff4fd5b00",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357088",
+     "text": {
+      "title": "Over 87,000 Register for Scholarships Under National AI Skilling Initiative",
+      "one_liner": "The National AI Skilling Initiative has recorded 87,029 registrations across the country for 15,000 announced scholarships.",
+      "summary": "Launched in March 2026 by the Indian Institute of Creative Technologies, Mumbai, the National AI Skilling Initiative features two phases. Phase-I comprises a 33-hour curriculum across four modules, while Phase-II involves in-person workshops across various cities focusing on practical AI applications. Offering 15,000 scholarships, the programme has gathered 87,029 registrations nationwide from students, professionals, and female participants.",
+      "key_points": [
+       "Initiative launched by Indian Institute of Creative Technologies, Mumbai in March 2026.",
+       "Total of 15,000 scholarships announced to facilitate AI education.",
+       "Program recorded 87,029 total registrations nationwide.",
+       "Phase-I completed by 2,182 participants while 231 completed Phase-II."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which institute launched the National AI Skilling Initiative in March 2026?",
+       "options": [
+        "Indian Institute of Creative Technologies",
+        "Indian Institute of Technology Delhi",
+        "National Institute of Information Technology",
+        "Indian Institute of Science"
+       ],
+       "answer": 0,
+       "explanation": "The National AI Skilling Initiative was launched by the Indian Institute of Creative Technologies, Mumbai."
+      },
+      {
+       "question": "How many total scholarships were announced under the National AI Skilling Initiative?",
+       "options": [
+        "10,000",
+        "15,000",
+        "20,000",
+        "25,000"
+       ],
+       "answer": 1,
+       "explanation": "A total of 15,000 scholarships were announced under the initiative to facilitate access to AI education."
+      }
+     ],
+     "mcq": {
+      "question": "Which institute launched the National AI Skilling Initiative in March 2026?",
+      "options": [
+       "Indian Institute of Creative Technologies",
+       "Indian Institute of Technology Delhi",
+       "National Institute of Information Technology",
+       "Indian Institute of Science"
+      ],
+      "answer": 0,
+      "explanation": "The National AI Skilling Initiative was launched by the Indian Institute of Creative Technologies, Mumbai."
+     },
+     "gk": [
+      "Headquarters of Indian Institute of Creative Technologies: Mumbai"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Over 87,000 Register for Scholarships Under National AI Skilling Initiative",
+      "one_liner": "The National AI Skilling Initiative has recorded 87,029 registrations across the country for 15,000 announced scholarships.",
+      "summary": "Launched in March 2026 by the Indian Institute of Creative Technologies, Mumbai, the National AI Skilling Initiative features two phases. Phase-I comprises a 33-hour curriculum across four modules, while Phase-II involves in-person workshops across various cities focusing on practical AI applications. Offering 15,000 scholarships, the programme has gathered 87,029 registrations nationwide from students, professionals, and female participants.",
+      "key_points": [
+       "Initiative launched by Indian Institute of Creative Technologies, Mumbai in March 2026.",
+       "Total of 15,000 scholarships announced to facilitate AI education.",
+       "Program recorded 87,029 total registrations nationwide.",
+       "Phase-I completed by 2,182 participants while 231 completed Phase-II."
+      ]
+     }
+    },
+    {
+     "id": "18a43d9b4214",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357125",
+     "text": {
+      "title": "Winter Session of Parliament Adjourns Sine-Die with Seven Bills Passed",
+      "one_liner": "The Winter Session 2026 of Parliament concluded, with both Houses adjourning sine-die after passing seven bills.",
+      "summary": "The Winter Session, 2026 of Parliament, which commenced on December 21, 2026, adjourned sine-die on December 30, 2026, after conducting 07 sittings over 10 days. A total of 07 Bills were passed by both Houses, including legislations concerning GST amendments, anti-doping, and railway systems. Lok Sabha productivity was recorded at approximately 141% and Rajya Sabha at approximately 119%.",
+      "key_points": [
+       "Winter session held from December 21, 2026 to December 30, 2026 spanning 07 sittings.",
+       "Total of 07 Bills passed by both Houses of Parliament.",
+       "Lok Sabha productivity was approximately 141% and Rajya Sabha productivity was approximately 119%.",
+       "Major legislation passed includes GST amendments, National Anti-Doping Amendment Bill, and Railways Amendment Bill."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When did the Winter Session 2026 of Parliament adjourn sine-die?",
+       "options": [
+        "21 December 2026",
+        "25 December 2026",
+        "30 December 2026",
+        "31 December 2026"
+       ],
+       "answer": 2,
+       "explanation": "Both Houses of Parliament were adjourned sine-die on Wednesday, the 30th of December, 2026."
+      },
+      {
+       "question": "How many sittings were held during the Winter Session 2026?",
+       "options": [
+        "5 sittings",
+        "7 sittings",
+        "10 sittings",
+        "12 sittings"
+       ],
+       "answer": 1,
+       "explanation": "The session provided 07 sittings spread over a period of 10 days."
+      }
+     ],
+     "mcq": {
+      "question": "When did the Winter Session 2026 of Parliament adjourn sine-die?",
+      "options": [
+       "21 December 2026",
+       "25 December 2026",
+       "30 December 2026",
+       "31 December 2026"
+      ],
+      "answer": 2,
+      "explanation": "Both Houses of Parliament were adjourned sine-die on Wednesday, the 30th of December, 2026."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "Winter Session of Parliament Adjourns Sine-Die with Seven Bills Passed",
+      "one_liner": "The Winter Session 2026 of Parliament concluded, with both Houses adjourning sine-die after passing seven bills.",
+      "summary": "The Winter Session, 2026 of Parliament, which commenced on December 21, 2026, adjourned sine-die on December 30, 2026, after conducting 07 sittings over 10 days. A total of 07 Bills were passed by both Houses, including legislations concerning GST amendments, anti-doping, and railway systems. Lok Sabha productivity was recorded at approximately 141% and Rajya Sabha at approximately 119%.",
+      "key_points": [
+       "Winter session held from December 21, 2026 to December 30, 2026 spanning 07 sittings.",
+       "Total of 07 Bills passed by both Houses of Parliament.",
+       "Lok Sabha productivity was approximately 141% and Rajya Sabha productivity was approximately 119%.",
+       "Major legislation passed includes GST amendments, National Anti-Doping Amendment Bill, and Railways Amendment Bill."
+      ]
+     }
+    },
+    {
+     "id": "9c65b711c104",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "science",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356951",
+     "text": {
+      "title": "Parliamentary Update Highlights Progress Under Mission Mausam",
+      "one_liner": "Mission Mausam has expanded radar networks and automated stations across India following its launch in January 2025.",
+      "summary": "Launched in January 2025 to create a weather-ready and climate-smart nation, Mission Mausam has driven extensive upgrades. During 2026, seven Doppler Weather Radars were commissioned, bringing the total operational DWRs to 54. Additionally, agro-automatic weather stations have been installed, rain gauge stations for block and district levels expanded to 10,100, and enhanced cyclone forecasting and marine services established.",
+      "key_points": [
+       "Mission Mausam was launched by the Prime Minister in January 2025.",
+       "Seven Doppler Weather Radars (DWRs) were commissioned during 2026, making 54 operational nationwide.",
+       "Rain gauge stations for block and district level monitoring increased to 10,100 in 2026.",
+       "Cyclone forecast accuracy and track forecast errors have significantly improved across periods."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When was Mission Mausam launched by the Prime Minister?",
+       "options": [
+        "January 2024",
+        "January 2025",
+        "January 2026",
+        "December 2026"
+       ],
+       "answer": 1,
+       "explanation": "Mission Mausam was launched by the Prime Minister in January 2025."
+      },
+      {
+       "question": "How many total Doppler Weather Radars are currently operational in the country?",
+       "options": [
+        "287",
+        "54",
+        "101",
+        "25"
+       ],
+       "answer": 1,
+       "explanation": "At present, 54 DWRs are operational in the country."
+      }
+     ],
+     "mcq": {
+      "question": "When was Mission Mausam launched by the Prime Minister?",
+      "options": [
+       "January 2024",
+       "January 2025",
+       "January 2026",
+       "December 2026"
+      ],
+      "answer": 1,
+      "explanation": "Mission Mausam was launched by the Prime Minister in January 2025."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "Parliamentary Update Highlights Progress Under Mission Mausam",
+      "one_liner": "Mission Mausam has expanded radar networks and automated stations across India following its launch in January 2025.",
+      "summary": "Launched in January 2025 to create a weather-ready and climate-smart nation, Mission Mausam has driven extensive upgrades. During 2026, seven Doppler Weather Radars were commissioned, bringing the total operational DWRs to 54. Additionally, agro-automatic weather stations have been installed, rain gauge stations for block and district levels expanded to 10,100, and enhanced cyclone forecasting and marine services established.",
+      "key_points": [
+       "Mission Mausam was launched by the Prime Minister in January 2025.",
+       "Seven Doppler Weather Radars (DWRs) were commissioned during 2026, making 54 operational nationwide.",
+       "Rain gauge stations for block and district level monitoring increased to 10,100 in 2026.",
+       "Cyclone forecast accuracy and track forecast errors have significantly improved across periods."
+      ]
+     }
+    },
+    {
+     "id": "1e0538e7905c",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "reports_indices",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Bank"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356957",
+     "text": {
+      "title": "Household Consumption Expenditure Survey 2023-24 Results Released",
+      "one_liner": "MoSPI released the HCES 2023-24 showing rural MPCE at ₹4,122 and urban MPCE at ₹6,996.",
+      "summary": "The Ministry of Statistics and Programme Implementation released the Household Consumption Expenditure Survey (HCES) conducted between August 2023 and July 2024. The average Monthly Per Capita Consumption Expenditure (MPCE) was estimated at ₹4,122 in rural India and ₹6,996 in urban India. When imputing free items from welfare programs, these figures stood at ₹4,247 and ₹7,078 respectively. The urban-rural gap in MPCE narrowed down to 70% in 2023-24.",
+      "key_points": [
+       "Rural MPCE for 2023-24 was estimated at ₹4,122, and urban MPCE at ₹6,996.",
+       "MPCE with free welfare items imputed stood at ₹4,247 (rural) and ₹7,078 (urban).",
+       "The urban-rural gap in MPCE declined from 84% in 2011-12 to 70% in 2023-24.",
+       "Survey improvements included CAPI adoption, expanded questionnaires, and revised sampling criteria."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What was the estimated average Monthly Per Capita Consumption Expenditure (MPCE) in rural India during 2023-24 without imputation of free welfare items?",
+       "options": [
+        "₹3,500",
+        "₹4,122",
+        "₹4,247",
+        "₹6,996"
+       ],
+       "answer": 1,
+       "explanation": "The average MPCE in rural India during 2023-24 was estimated at ₹4,122 based on the HCES 2023-24."
+      },
+      {
+       "question": "To what percentage has the urban-rural gap in MPCE declined at the all-India level in 2023-24?",
+       "options": [
+        "84%",
+        "75%",
+        "71%",
+        "70%"
+       ],
+       "answer": 3,
+       "explanation": "The urban-rural gap in MPCE further reduced to 70% in 2023-24 from 71% in 2022-23 and 84% in 2011-12."
+      }
+     ],
+     "mcq": {
+      "question": "What was the estimated average Monthly Per Capita Consumption Expenditure (MPCE) in rural India during 2023-24 without imputation of free welfare items?",
+      "options": [
+       "₹3,500",
+       "₹4,122",
+       "₹4,247",
+       "₹6,996"
+      ],
+      "answer": 1,
+      "explanation": "The average MPCE in rural India during 2023-24 was estimated at ₹4,122 based on the HCES 2023-24."
+     },
+     "gk": [
+      "Headquarters of Niti Aayog: New Delhi",
+      "Niti Aayog was established in 2015"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "Household Consumption Expenditure Survey 2023-24 Results Released",
+      "one_liner": "MoSPI released the HCES 2023-24 showing rural MPCE at ₹4,122 and urban MPCE at ₹6,996.",
+      "summary": "The Ministry of Statistics and Programme Implementation released the Household Consumption Expenditure Survey (HCES) conducted between August 2023 and July 2024. The average Monthly Per Capita Consumption Expenditure (MPCE) was estimated at ₹4,122 in rural India and ₹6,996 in urban India. When imputing free items from welfare programs, these figures stood at ₹4,247 and ₹7,078 respectively. The urban-rural gap in MPCE narrowed down to 70% in 2023-24.",
+      "key_points": [
+       "Rural MPCE for 2023-24 was estimated at ₹4,122, and urban MPCE at ₹6,996.",
+       "MPCE with free welfare items imputed stood at ₹4,247 (rural) and ₹7,078 (urban).",
+       "The urban-rural gap in MPCE declined from 84% in 2011-12 to 70% in 2023-24.",
+       "Survey improvements included CAPI adoption, expanded questionnaires, and revised sampling criteria."
+      ]
+     }
+    },
+    {
+     "id": "426d891eb673",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "reports_indices",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC",
+      "Bank"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357005",
+     "text": {
+      "title": "MoSPI Year-End Review 2026 Outlines Major Statistical Reforms",
+      "one_liner": "MoSPI year-end review 2026 highlights VISTAR scheme approval, base year revisions, and digital NSS improvements.",
+      "summary": "The Ministry of Statistics and Programme Implementation (MoSPI) released its year-end review for 2026, highlighting major milestones including the approval of the VISTAR Scheme for FY 2026-27 to FY 2030-31 with an outlay of ₹4,371.10 crore. Other achievements included releasing new GDP, CPI, and IIP base years, launching the monthly ISP, introducing city-level and district-level enterprise and labour market reports, and streamlining surveys using CAPI and the e-SIGMA platform.",
+      "key_points": [
+       "VISTAR scheme approved for FY 2026-27 to FY 2030-31 with an outlay of ₹4,371.10 crore.",
+       "New series of GDP, CPI, and IIP released with updated weights and methodologies.",
+       "Time lag in survey data release reduced significantly through CAPI and e-SIGMA integration.",
+       "Indian Statistical Institute (ISI) Bill 2026 introduced in the Lok Sabha on 3 August 2026."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the total financial outlay approved for the VISTAR Scheme from FY 2026-27 to FY 2030-31?",
+       "options": [
+        "₹3,500.50 crore",
+        "₹4,371.10 crore",
+        "₹5,120.00 crore",
+        "₹2,850.40 crore"
+       ],
+       "answer": 1,
+       "explanation": "The VISTAR Scheme was approved with an outlay of ₹4,371.10 crore for FY 2026-27 to FY 2030-31."
+      },
+      {
+       "question": "When was the Indian Statistical Institute (ISI) Bill 2026 introduced in the Lok Sabha?",
+       "options": [
+        "3 January 2026",
+        "3 August 2026",
+        "29 June 2026",
+        "30 November 2026"
+       ],
+       "answer": 1,
+       "explanation": "The Indian Statistical Institute (ISI) Bill 2026 prepared at MoSPI was introduced in Lok Sabha on 3 August 2026."
+      }
+     ],
+     "mcq": {
+      "question": "What is the total financial outlay approved for the VISTAR Scheme from FY 2026-27 to FY 2030-31?",
+      "options": [
+       "₹3,500.50 crore",
+       "₹4,371.10 crore",
+       "₹5,120.00 crore",
+       "₹2,850.40 crore"
+      ],
+      "answer": 1,
+      "explanation": "The VISTAR Scheme was approved with an outlay of ₹4,371.10 crore for FY 2026-27 to FY 2030-31."
+     },
+     "gk": [
+      "Headquarters of Indian Statistical Institute: Baranagar",
+      "Indian Statistical Institute was established in 1931"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "MoSPI Year-End Review 2026 Outlines Major Statistical Reforms",
+      "one_liner": "MoSPI year-end review 2026 highlights VISTAR scheme approval, base year revisions, and digital NSS improvements.",
+      "summary": "The Ministry of Statistics and Programme Implementation (MoSPI) released its year-end review for 2026, highlighting major milestones including the approval of the VISTAR Scheme for FY 2026-27 to FY 2030-31 with an outlay of ₹4,371.10 crore. Other achievements included releasing new GDP, CPI, and IIP base years, launching the monthly ISP, introducing city-level and district-level enterprise and labour market reports, and streamlining surveys using CAPI and the e-SIGMA platform.",
+      "key_points": [
+       "VISTAR scheme approved for FY 2026-27 to FY 2030-31 with an outlay of ₹4,371.10 crore.",
+       "New series of GDP, CPI, and IIP released with updated weights and methodologies.",
+       "Time lag in survey data release reduced significantly through CAPI and e-SIGMA integration.",
+       "Indian Statistical Institute (ISI) Bill 2026 introduced in the Lok Sabha on 3 August 2026."
+      ]
+     }
+    },
+    {
+     "id": "e3c646b97acb",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356980",
+     "text": {
+      "title": "Pradhan Mantri Janjatiya Vikas Mission and Van Dhan Vikas Kendras",
+      "one_liner": "A total of 4,172 Van Dhan Vikas Kendras have been sanctioned under PMJVM across 28 States and UTs.",
+      "summary": "The Ministry of Tribal Affairs provides financial support through TRIFED under the Pradhan Mantri Janjatiya Vikas Mission (PMJVM) to establish Van Dhan Vikas Kendras (VDVKs). These clusters of tribal SHGs focus on the economic development of tribal populations through minor forest produce (MFP) collection, value addition, and marketing. A total of 4,172 VDVKs have been sanctioned, with 3,144 operational across 28 States and UTs, engaging 12,48,067 beneficiaries and generating sales worth ₹18,247.10 lakhs.",
+      "key_points": [
+       "PMJVM is implemented via TRIFED to establish Van Dhan Vikas Kendras (VDVKs).",
+       "4,172 VDVKs sanctioned, with 3,144 currently operational across 28 States/UTs.",
+       "12,48,067 tribal beneficiaries are associated with these operational VDVKs.",
+       "VDVKs have sold value-added products worth ₹18,247.10 lakhs; MSP notified for 87 MFPs."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many Van Dhan Vikas Kendras (VDVKs) have been sanctioned under the Pradhan Mantri Janjatiya Vikas Mission?",
+       "options": [
+        "3,144",
+        "4,172",
+        "5,000",
+        "2,850"
+       ],
+       "answer": 1,
+       "explanation": "A total of 4,172 VDVKs have been sanctioned under the PMJVM out of which 3,144 are operational."
+      },
+      {
+       "question": "What is the total number of Minor Forest Produces (MFPs) for which the Ministry of Tribal Affairs has notified the Minimum Support Price?",
+       "options": [
+        "54",
+        "65",
+        "87",
+        "100"
+       ],
+       "answer": 2,
+       "explanation": "The Ministry of Tribal Affairs has notified Minimum Support Price (MSP) for 87 MFPs to provide a safety net to gatherers."
+      }
+     ],
+     "mcq": {
+      "question": "How many Van Dhan Vikas Kendras (VDVKs) have been sanctioned under the Pradhan Mantri Janjatiya Vikas Mission?",
+      "options": [
+       "3,144",
+       "4,172",
+       "5,000",
+       "2,850"
+      ],
+      "answer": 1,
+      "explanation": "A total of 4,172 VDVKs have been sanctioned under the PMJVM out of which 3,144 are operational."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "Pradhan Mantri Janjatiya Vikas Mission and Van Dhan Vikas Kendras",
+      "one_liner": "A total of 4,172 Van Dhan Vikas Kendras have been sanctioned under PMJVM across 28 States and UTs.",
+      "summary": "The Ministry of Tribal Affairs provides financial support through TRIFED under the Pradhan Mantri Janjatiya Vikas Mission (PMJVM) to establish Van Dhan Vikas Kendras (VDVKs). These clusters of tribal SHGs focus on the economic development of tribal populations through minor forest produce (MFP) collection, value addition, and marketing. A total of 4,172 VDVKs have been sanctioned, with 3,144 operational across 28 States and UTs, engaging 12,48,067 beneficiaries and generating sales worth ₹18,247.10 lakhs.",
+      "key_points": [
+       "PMJVM is implemented via TRIFED to establish Van Dhan Vikas Kendras (VDVKs).",
+       "4,172 VDVKs sanctioned, with 3,144 currently operational across 28 States/UTs.",
+       "12,48,067 tribal beneficiaries are associated with these operational VDVKs.",
+       "VDVKs have sold value-added products worth ₹18,247.10 lakhs; MSP notified for 87 MFPs."
+      ]
+     }
+    },
+    {
+     "id": "72b4231ec85e",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356973",
+     "text": {
+      "title": "Implementation Status of the Forest Rights Act Across India",
+      "one_liner": "Union Minister Jual Oram presented the national status of the Forest Rights Act implementation showing 25,42,369 titles distributed.",
+      "summary": "The Ministry of Tribal Affairs reported that as of 31.10.2026, a total of 54,01,682 claims have been received under the Forest Rights Act, 2006. Out of these, 25,42,369 claims were approved or titles distributed, while 18,13,387 claims were rejected and 10,45,926 claims remain pending across the country. State governments and UT administrations are primarily responsible for implementing the Act and compiling progress reports.",
+      "key_points": [
+       "Total claims received under FRA stand at 54,01,682 across individual and community categories.",
+       "A total of 25,42,369 titles have been distributed up to 31.10.2026.",
+       "Around 18,13,387 claims have been rejected, accounting for 33.5% of total claims received.",
+       "The Ministry of Tribal Affairs received 289 grievances via CPGRAMS between 01.12.2025 and 01.12.2026."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many total claims have been approved or titles distributed under the FRA as of 31.10.2026?",
+       "options": [
+        "18,13,387",
+        "54,01,682",
+        "25,42,369",
+        "10,45,926"
+       ],
+       "answer": 2,
+       "explanation": "A total of 25,42,369 claims have been approved and titles distributed nationwide as of 31.10.2026."
+      },
+      {
+       "question": "What percentage of total claims received under the FRA has been rejected according to the report?",
+       "options": [
+        "33.5%",
+        "25.0%",
+        "40.2%",
+        "19.8%"
+       ],
+       "answer": 0,
+       "explanation": "A total of 18,13,387 claims were rejected, which constitutes 33.5% of the total claims received."
+      }
+     ],
+     "mcq": {
+      "question": "How many total claims have been approved or titles distributed under the FRA as of 31.10.2026?",
+      "options": [
+       "18,13,387",
+       "54,01,682",
+       "25,42,369",
+       "10,45,926"
+      ],
+      "answer": 2,
+      "explanation": "A total of 25,42,369 claims have been approved and titles distributed nationwide as of 31.10.2026."
+     },
+     "gk": [],
+     "importance": 8,
+     "en": {
+      "title": "Implementation Status of the Forest Rights Act Across India",
+      "one_liner": "Union Minister Jual Oram presented the national status of the Forest Rights Act implementation showing 25,42,369 titles distributed.",
+      "summary": "The Ministry of Tribal Affairs reported that as of 31.10.2026, a total of 54,01,682 claims have been received under the Forest Rights Act, 2006. Out of these, 25,42,369 claims were approved or titles distributed, while 18,13,387 claims were rejected and 10,45,926 claims remain pending across the country. State governments and UT administrations are primarily responsible for implementing the Act and compiling progress reports.",
+      "key_points": [
+       "Total claims received under FRA stand at 54,01,682 across individual and community categories.",
+       "A total of 25,42,369 titles have been distributed up to 31.10.2026.",
+       "Around 18,13,387 claims have been rejected, accounting for 33.5% of total claims received.",
+       "The Ministry of Tribal Affairs received 289 grievances via CPGRAMS between 01.12.2025 and 01.12.2026."
+      ]
+     }
+    },
+    {
+     "id": "0cc1f74a805c",
+     "date": "2026-12-30",
+     "time": "2026-12-30T18:30+05:30",
+     "category": "culture",
+     "region": "maharashtra",
+     "state": "Maharashtra",
+     "tags": [
+      "State PSC",
+      "MPSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356963",
+     "text": {
+      "title": "Development of Kachargadh Tribal Pilgrimage Site in Maharashtra",
+      "one_liner": "Union Minister Durgadas Uikey stated that the Tourism Ministry received no specific proposal from Maharashtra for Kachargadh development.",
+      "summary": "Minister of State for Tribal Affairs Durgadas Uikey informed the Rajya Sabha that the Ministry of Tourism provides financial assistance for tourism infrastructure via schemes like PRASHAD and Swadesh Darshan. No specific proposal was received from the Maharashtra government for the comprehensive development of the Kachargadh tribal pilgrimage site in Gondia district, though the state government has independently undertaken several infrastructure development works at the location.",
+      "key_points": [
+       "Kachargadh is a tribal pilgrimage site located in the Gondia district of Maharashtra.",
+       "The Ministry of Tourism implements schemes like PRASHAD, Swadesh Darshan, and CBDD for tourism infrastructure.",
+       "No specific proposal has been received by the Tourism Ministry from Maharashtra for Kachargadh's development.",
+       "The Maharashtra government has independently built an approach road, protection wall, dining hall, bridge storage tank, and drinking water facilities at the site."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "In which district of Maharashtra is the Kachargadh tribal pilgrimage site located?",
+       "options": [
+        "Gadchiroli",
+        "Gondia",
+        "Nagpur",
+        "Chandrapur"
+       ],
+       "answer": 1,
+       "explanation": "The Kachargadh tribal pilgrimage site is located in the Gondia district of Maharashtra."
+      },
+      {
+       "question": "Which central scheme provides financial assistance for comprehensive development of iconic tourist centres to global scale?",
+       "options": [
+        "PRASHAD",
+        "Swadesh Darshan 2.0",
+        "Special Assistance to States for Capital Investment (SASCI)",
+        "Challenge-Based Destination Development"
+       ],
+       "answer": 2,
+       "explanation": "Financial assistance for developing iconic tourist centres to global scale is provided under the SASCI scheme."
+      }
+     ],
+     "mcq": {
+      "question": "In which district of Maharashtra is the Kachargadh tribal pilgrimage site located?",
+      "options": [
+       "Gadchiroli",
+       "Gondia",
+       "Nagpur",
+       "Chandrapur"
+      ],
+      "answer": 1,
+      "explanation": "The Kachargadh tribal pilgrimage site is located in the Gondia district of Maharashtra."
+     },
+     "gk": [],
+     "importance": 6,
+     "en": {
+      "title": "Development of Kachargadh Tribal Pilgrimage Site in Maharashtra",
+      "one_liner": "Union Minister Durgadas Uikey stated that the Tourism Ministry received no specific proposal from Maharashtra for Kachargadh development.",
+      "summary": "Minister of State for Tribal Affairs Durgadas Uikey informed the Rajya Sabha that the Ministry of Tourism provides financial assistance for tourism infrastructure via schemes like PRASHAD and Swadesh Darshan. No specific proposal was received from the Maharashtra government for the comprehensive development of the Kachargadh tribal pilgrimage site in Gondia district, though the state government has independently undertaken several infrastructure development works at the location.",
+      "key_points": [
+       "Kachargadh is a tribal pilgrimage site located in the Gondia district of Maharashtra.",
+       "The Ministry of Tourism implements schemes like PRASHAD, Swadesh Darshan, and CBDD for tourism infrastructure.",
+       "No specific proposal has been received by the Tourism Ministry from Maharashtra for Kachargadh's development.",
+       "The Maharashtra government has independently built an approach road, protection wall, dining hall, bridge storage tank, and drinking water facilities at the site."
+      ]
+     }
+    },
+    {
      "id": "e6e00cb59ae9",
      "date": "2026-12-30",
      "time": "2026-12-30T14:33+05:30",

@@ -786,7 +786,7 @@
 "facts": []
 },
 "organisation:True:national highways authority of india": {
-"at": "2026-11-26",
+"at": "2026-12-30",
 "facts": []
 },
 "organisation:True:ministry of road transport and highways": {
@@ -920,7 +920,7 @@
 "facts": []
 },
 "organisation:True:bureau of indian standards": {
-"at": "2026-11-27",
+"at": "2026-12-30",
 "facts": []
 },
 "organisation:True:ministry of power": {
@@ -1216,7 +1216,7 @@
 "facts": []
 },
 "organisation:True:employees' provident fund organisation": {
-"at": "2026-11-29",
+"at": "2026-12-30",
 "facts": []
 },
 "organisation:True:ministry of youth affairs and sports": {
@@ -6109,6 +6109,65 @@
 ]
 },
 "organisation:True:central adoption resource authority": {
+"at": "2026-12-30",
+"facts": []
+},
+"organisation:True:financial stability and development council": {
+"at": "2026-12-30",
+"facts": []
+},
+"organisation:True:food safety and standards authority of india": {
+"at": "2026-12-30",
+"facts": [
+{
+"en": "Headquarters of Food Safety and Standards Authority of India: New Delhi",
+"hi": "भारतीय खाद्य संरक्षा एवं मानक प्राधिकरण का मुख्यालय: नई दिल्ली"
+},
+{
+"en": "Food Safety and Standards Authority of India was established in 2011",
+"hi": "भारतीय खाद्य संरक्षा एवं मानक प्राधिकरण की स्थापना: 2011"
+}
+]
+},
+"organisation:True:prasar bharati": {
+"at": "2026-12-30",
+"facts": [
+{
+"en": "Headquarters of Prasar Bharati: New Delhi",
+"bn": "প্রসার ভারতী-এর সদর দপ্তর: নয়াদিল্লি",
+"hi": "प्रसार भारती का मुख्यालय: नई दिल्ली",
+"mr": "प्रसार भारती चे मुख्यालय: नवी दिल्ली"
+},
+{
+"en": "Prasar Bharati was established in 1997",
+"bn": "প্রসার ভারতী প্রতিষ্ঠিত হয় 1997 সালে",
+"hi": "प्रसार भारती की स्थापना: 1997",
+"mr": "प्रसार भारती ची स्थापना: 1997"
+}
+]
+},
+"organisation:True:income tax department": {
+"at": "2026-12-30",
+"facts": []
+},
+"organisation:True:institute of chartered accountants of india": {
+"at": "2026-12-30",
+"facts": [
+{
+"en": "Headquarters of Institute of Cost Accountants of India: Kolkata",
+"hi": "आईसीडब्लूएआई का मुख्यालय: कोलकाता"
+}
+]
+},
+"organisation:True:indian institute of creative technologies": {
+"at": "2026-12-30",
+"facts": [
+{
+"en": "Headquarters of Indian Institute of Creative Technologies: Mumbai"
+}
+]
+},
+"organisation:True:indian national centre for ocean information services": {
 "at": "2026-12-30",
 "facts": []
 }
