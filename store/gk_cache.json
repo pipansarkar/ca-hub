@@ -558,7 +558,7 @@
 ]
 },
 "state:True:rajasthan": {
-"at": "2026-11-26",
+"at": "2026-12-31",
 "facts": [
 {
 "en": "Capital of Rajasthan: Jaipur",
@@ -630,7 +630,7 @@
 ]
 },
 "organisation:True:ministry of agriculture and farmers welfare": {
-"at": "2026-11-26",
+"at": "2026-12-31",
 "facts": []
 },
 "organisation:True:ministry of electronics and information technology": {
@@ -1272,7 +1272,7 @@
 "facts": []
 },
 "organisation:True:ministry of rural development": {
-"at": "2026-11-30",
+"at": "2026-12-31",
 "facts": []
 },
 "organisation:False:open geospatial consortium": {
@@ -6241,6 +6241,76 @@
 ]
 },
 "organisation:True:linguistic society of india": {
+"at": "2026-12-31",
+"facts": []
+},
+"organisation:True:ifci venture capital funds limited": {
+"at": "2026-12-31",
+"facts": []
+},
+"organisation:True:national scholarship portal": {
+"at": "2026-12-31",
+"facts": []
+},
+"organisation:True:indian institute of management tiruchirappalli": {
+"at": "2026-12-31",
+"facts": []
+},
+"place:True:kolkata": {
+"at": "2026-12-31",
+"facts": []
+},
+"organisation:True:employees provident fund organisation": {
+"at": "2026-12-31",
+"facts": []
+},
+"place:True:ur rao satellite centre": {
+"at": "2026-12-31",
+"facts": []
+},
+"organisation:True:liquid propulsion systems centre": {
+"at": "2026-12-31",
+"facts": [
+{
+"en": "Headquarters of Liquid Propulsion Systems Centre: Thiruvananthapuram",
+"hi": "द्रव नोदन प्रणाली केंद्र का मुख्यालय: तिरुवनन्तपुरम",
+"mr": "लिक्विड प्रोपल्शन सिस्टम्स केंद्र चे मुख्यालय: तिरुवनंतपुरम"
+},
+{
+"en": "Liquid Propulsion Systems Centre was established in 1987",
+"hi": "द्रव नोदन प्रणाली केंद्र की स्थापना: 1987",
+"mr": "लिक्विड प्रोपल्शन सिस्टम्स केंद्र ची स्थापना: 1987"
+}
+]
+},
+"organisation:True:national remote sensing centre": {
+"at": "2026-12-31",
+"facts": []
+},
+"organisation:False:korea aerospace administration": {
+"at": "2026-12-31",
+"facts": [
+{
+"en": "Headquarters of Korea AeroSpace Administration: Sanam-myeon"
+},
+{
+"en": "Korea AeroSpace Administration was established in 2024"
+}
+]
+},
+"organisation:True:institute of bioresources and sustainable development": {
+"at": "2026-12-31",
+"facts": []
+},
+"organisation:True:national centre for cell science": {
+"at": "2026-12-31",
+"facts": []
+},
+"organisation:True:central pollution control board": {
+"at": "2026-12-31",
+"facts": []
+},
+"organisation:True:india bullion and jewellers association ltd": {
 "at": "2026-12-31",
 "facts": []
 }
