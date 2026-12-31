@@ -488,7 +488,7 @@
 ]
 },
 "state:True:mizoram": {
-"at": "2026-11-26",
+"at": "2026-12-31",
 "facts": [
 {
 "en": "Capital of Mizoram: Aizawl",
@@ -1073,7 +1073,7 @@
 ]
 },
 "organisation:True:rashtriya raksha university": {
-"at": "2026-11-28",
+"at": "2026-12-31",
 "facts": []
 },
 "organisation:False:colombo security conclave": {
@@ -6203,6 +6203,44 @@
 "facts": []
 },
 "organisation:True:narcotics control bureau": {
+"at": "2026-12-31",
+"facts": []
+},
+"organisation:True:controller general of accounts": {
+"at": "2026-12-31",
+"facts": []
+},
+"organisation:True:southern naval command": {
+"at": "2026-12-31",
+"facts": [
+{
+"en": "Headquarters of Southern Naval Command: Kochi",
+"mr": "कोची नौसेना तळ चे मुख्यालय: कोची"
+}
+]
+},
+"organisation:True:delimitation commission": {
+"at": "2026-12-31",
+"facts": []
+},
+"organisation:False:international monetary fund": {
+"at": "2026-12-31",
+"facts": [
+{
+"en": "Headquarters of International Monetary Fund: Washington, D.C.",
+"bn": "আন্তর্জাতিক মুদ্রা তহবিল-এর সদর দপ্তর: ওয়াশিংটন ডি. সি.",
+"hi": "अन्तर्राष्ट्रीय मुद्रा कोष का मुख्यालय: वॉशिंगटन डी॰ सी॰",
+"mr": "आंतरराष्ट्रीय नाणेनिधी चे मुख्यालय: वॉशिंग्टन"
+},
+{
+"en": "International Monetary Fund was established in 1944",
+"bn": "আন্তর্জাতিক মুদ্রা তহবিল প্রতিষ্ঠিত হয় 1944 সালে",
+"hi": "अन्तर्राष्ट्रीय मुद्रा कोष की स्थापना: 1944",
+"mr": "आंतरराष्ट्रीय नाणेनिधी ची स्थापना: 1944"
+}
+]
+},
+"organisation:True:linguistic society of india": {
 "at": "2026-12-31",
 "facts": []
 }
