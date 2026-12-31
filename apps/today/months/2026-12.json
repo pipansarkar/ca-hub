@@ -2,6 +2,470 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "id": "3792eaa9b9ef",
+     "date": "2026-12-31",
+     "time": "2026-12-31T12:54+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357535",
+     "text": {
+      "title": "Health Ministry Pushes for Nasha Mukt Bharat by 2029",
+      "one_liner": "The Ministry of Health and Family Welfare directed states to strengthen drug regulatory enforcement to achieve Nasha Mukt Bharat by 2029.",
+      "summary": "The Ministry of Health and Family Welfare is pushing towards a Nasha Mukt Bharat by 2029 by directing states and UTs to tighten drug regulatory enforcement. The Centre reiterated that NDPS drugs cannot be sold online and must only be dispensed through licensed physical pharmacies. New measures include bringing substances like Pregabalin under Schedule H1, mandating barcodes on narcotic drugs by July 2027, and introducing QR codes and proposed CCTV monitoring.",
+      "key_points": [
+       "Union Health Minister Shri J.P. Nadda targets Nasha Mukt Bharat by 2029.",
+       "NDPS drugs are strictly prohibited from online sale or delivery.",
+       "Pregabalin was added to Schedule H1 of the Drugs Rules on 13 May 2026.",
+       "Barcodes/QR codes on narcotic drugs become mandatory on 1 July 2027."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "By which year does the Health Ministry aim to achieve Nasha Mukt Bharat?",
+       "options": [
+        "2027",
+        "2028",
+        "2029",
+        "2030"
+       ],
+       "answer": 2,
+       "explanation": "The Ministry is working towards achieving the goal of a Nasha Mukt Bharat by 2029."
+      },
+      {
+       "question": "When does the mandatory barcode/QR code rule on narcotic drugs take effect?",
+       "options": [
+        "1 July 2027",
+        "13 May 2026",
+        "19 August 2026",
+        "31 December 2026"
+       ],
+       "answer": 0,
+       "explanation": "Amendments mandate Bar Code/QR Code on labels of all narcotic drugs with effect from 1 July 2027."
+      }
+     ],
+     "mcq": {
+      "question": "By which year does the Health Ministry aim to achieve Nasha Mukt Bharat?",
+      "options": [
+       "2027",
+       "2028",
+       "2029",
+       "2030"
+      ],
+      "answer": 2,
+      "explanation": "The Ministry is working towards achieving the goal of a Nasha Mukt Bharat by 2029."
+     },
+     "gk": [
+      "Ministry of Health and Family Welfare was established in 1976"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "Health Ministry Pushes for Nasha Mukt Bharat by 2029",
+      "one_liner": "The Ministry of Health and Family Welfare directed states to strengthen drug regulatory enforcement to achieve Nasha Mukt Bharat by 2029.",
+      "summary": "The Ministry of Health and Family Welfare is pushing towards a Nasha Mukt Bharat by 2029 by directing states and UTs to tighten drug regulatory enforcement. The Centre reiterated that NDPS drugs cannot be sold online and must only be dispensed through licensed physical pharmacies. New measures include bringing substances like Pregabalin under Schedule H1, mandating barcodes on narcotic drugs by July 2027, and introducing QR codes and proposed CCTV monitoring.",
+      "key_points": [
+       "Union Health Minister Shri J.P. Nadda targets Nasha Mukt Bharat by 2029.",
+       "NDPS drugs are strictly prohibited from online sale or delivery.",
+       "Pregabalin was added to Schedule H1 of the Drugs Rules on 13 May 2026.",
+       "Barcodes/QR codes on narcotic drugs become mandatory on 1 July 2027."
+      ]
+     }
+    },
+    {
+     "id": "6ccc1f334560",
+     "date": "2026-12-31",
+     "time": "2026-12-31T12:54+05:30",
+     "category": "national",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC",
+      "Bank"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357556",
+     "text": {
+      "title": "Ashwini Vaishnaw Calls for Stronger Safeguards Against Cyberstalking",
+      "one_liner": "Union Minister Ashwini Vaishnaw highlighted the need for safeguards against cyberstalking, noting NCRB records over 1,200 annual cases.",
+      "summary": "Union Minister for Electronics and Information Technology Shri Ashwini Vaishnaw called for robust safeguards against digital harms like cyberstalking, sextortion, doxxing, and deepfakes. According to the National Crime Records Bureau (NCRB), India records over 1,200 cases of cyberstalking and cyberbullying every year. MeitY's Consultation Paper on Online Safety in India outlines several recommendations, including cyber safety awareness, better forensics, and platform accountability.",
+      "key_points": [
+       "NCRB records over 1,200 cases of cyberstalking and bullying annually.",
+       "MeitY released the Consultation Paper on Online Safety in India on 24 December 2026.",
+       "Citizens can report cybercrimes at cybercrime.gov.in or call helpline 1930.",
+       "Public feedback on the consultation paper is invited until 31 January 2027."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many cases of cyberstalking and cyberbullying does NCRB record every year?",
+       "options": [
+        "Over 500",
+        "Over 800",
+        "Over 1,200",
+        "Over 5,000"
+       ],
+       "answer": 2,
+       "explanation": "NCRB records over 1,200 cases of cyberstalking and bullying every year."
+      },
+      {
+       "question": "What is the dedicated helpline number for reporting online financial fraud in India?",
+       "options": [
+        "1098",
+        "1930",
+        "112",
+        "100"
+       ],
+       "answer": 1,
+       "explanation": "In case of online financial fraud, citizens should call 1930 immediately."
+      }
+     ],
+     "mcq": {
+      "question": "How many cases of cyberstalking and cyberbullying does NCRB record every year?",
+      "options": [
+       "Over 500",
+       "Over 800",
+       "Over 1,200",
+       "Over 5,000"
+      ],
+      "answer": 2,
+      "explanation": "NCRB records over 1,200 cases of cyberstalking and bullying every year."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Ashwini Vaishnaw Calls for Stronger Safeguards Against Cyberstalking",
+      "one_liner": "Union Minister Ashwini Vaishnaw highlighted the need for safeguards against cyberstalking, noting NCRB records over 1,200 annual cases.",
+      "summary": "Union Minister for Electronics and Information Technology Shri Ashwini Vaishnaw called for robust safeguards against digital harms like cyberstalking, sextortion, doxxing, and deepfakes. According to the National Crime Records Bureau (NCRB), India records over 1,200 cases of cyberstalking and cyberbullying every year. MeitY's Consultation Paper on Online Safety in India outlines several recommendations, including cyber safety awareness, better forensics, and platform accountability.",
+      "key_points": [
+       "NCRB records over 1,200 cases of cyberstalking and bullying annually.",
+       "MeitY released the Consultation Paper on Online Safety in India on 24 December 2026.",
+       "Citizens can report cybercrimes at cybercrime.gov.in or call helpline 1930.",
+       "Public feedback on the consultation paper is invited until 31 January 2027."
+      ]
+     }
+    },
+    {
+     "id": "4ec9b53c8755",
+     "date": "2026-12-31",
+     "time": "2026-12-31T12:54+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357553",
+     "text": {
+      "title": "Three-Tier Grievance Redressal System Proposed for Online Safety",
+      "one_liner": "MeitY's consultation paper proposes a decentralised three-tier grievance redressal system, keeping courts as the last resort.",
+      "summary": "The Ministry of Electronics and Information Technology (MeitY) has proposed a three-tier grievance redressal framework in its Consultation Paper on Online Safety in India. Union Minister Ashwini Vaishnaw stated that 99 percent of issues should be resolved by online service platforms (first tier), 0.9 percent at the state level, and only 0.1 percent at the national level, leaving courts as the final recourse.",
+      "key_points": [
+       "Framework proposes online platforms resolve 99 percent of issues.",
+       "State-level mechanisms target 0.9 percent of unresolved grievances.",
+       "National bodies and courts handle the remaining rarest cases.",
+       "Existing IT Rules, 2021 provide initial intermediary grievance guidelines."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "According to the proposed framework, what percentage of grievances should ideally be resolved at the online service platform tier?",
+       "options": [
+        "50 percent",
+        "75 percent",
+        "90 percent",
+        "99 percent"
+       ],
+       "answer": 3,
+       "explanation": "Online service platforms are the first tier where 99 percent of the issues must be resolved."
+      },
+      {
+       "question": "Under existing IT rules, which provisions cover Grievance Appellate Committees?",
+       "options": [
+        "Rule 3A",
+        "Rule 10B",
+        "Section 66A",
+        "Section 42"
+       ],
+       "answer": 0,
+       "explanation": "IT Rules provide for Grievance Appellate Committees (GACs) under Rule 3A."
+      }
+     ],
+     "mcq": {
+      "question": "According to the proposed framework, what percentage of grievances should ideally be resolved at the online service platform tier?",
+      "options": [
+       "50 percent",
+       "75 percent",
+       "90 percent",
+       "99 percent"
+      ],
+      "answer": 3,
+      "explanation": "Online service platforms are the first tier where 99 percent of the issues must be resolved."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Three-Tier Grievance Redressal System Proposed for Online Safety",
+      "one_liner": "MeitY's consultation paper proposes a decentralised three-tier grievance redressal system, keeping courts as the last resort.",
+      "summary": "The Ministry of Electronics and Information Technology (MeitY) has proposed a three-tier grievance redressal framework in its Consultation Paper on Online Safety in India. Union Minister Ashwini Vaishnaw stated that 99 percent of issues should be resolved by online service platforms (first tier), 0.9 percent at the state level, and only 0.1 percent at the national level, leaving courts as the final recourse.",
+      "key_points": [
+       "Framework proposes online platforms resolve 99 percent of issues.",
+       "State-level mechanisms target 0.9 percent of unresolved grievances.",
+       "National bodies and courts handle the remaining rarest cases.",
+       "Existing IT Rules, 2021 provide initial intermediary grievance guidelines."
+      ]
+     }
+    },
+    {
+     "id": "8121d1fdb907",
+     "date": "2026-12-31",
+     "time": "2026-12-31T12:54+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357552",
+     "text": {
+      "title": "Self-Regulation is Foundational to Online Safety, Says Vaishnaw",
+      "one_liner": "Union Minister Ashwini Vaishnaw highlighted citizen voice and self-regulation as foundational principles of MeitY's online safety paper.",
+      "summary": "Union Minister for Electronics and Information Technology Shri Ashwini Vaishnaw emphasized that citizen voice and self-regulation are the two foundational principles of MeitY's Consultation Paper on Online Safety in India. Released on 24 December 2026, the paper proposes a principles-based approach using codes of practice and guidelines to balance ease of doing business with child protection and online safety.",
+      "key_points": [
+       "Self-regulation and citizen voice are foundational principles of the paper.",
+       "Consultation paper was released by MeitY on 24 December 2026.",
+       "Approach sets baseline obligations in law with technical details via Codes of Practice.",
+       "Framework aims to protect children from harmful online content."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When was MeitY's Consultation Paper on Online Safety in India released?",
+       "options": [
+        "15 November 2026",
+        "24 December 2026",
+        "31 December 2026",
+        "1 January 2027"
+       ],
+       "answer": 1,
+       "explanation": "The Consultation Paper on Online Safety in India was released on 24 December 2026."
+      },
+      {
+       "question": "Which of the following is identified as a foundational principle in the consultation paper?",
+       "options": [
+        "Mandatory state censorship",
+        "Self-regulation",
+        "Complete internet shutdowns",
+        "Absolute corporate immunity"
+       ],
+       "answer": 1,
+       "explanation": "Self-regulation and citizen voice are stated as the two foundational principles."
+      }
+     ],
+     "mcq": {
+      "question": "When was MeitY's Consultation Paper on Online Safety in India released?",
+      "options": [
+       "15 November 2026",
+       "24 December 2026",
+       "31 December 2026",
+       "1 January 2027"
+      ],
+      "answer": 1,
+      "explanation": "The Consultation Paper on Online Safety in India was released on 24 December 2026."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Self-Regulation is Foundational to Online Safety, Says Vaishnaw",
+      "one_liner": "Union Minister Ashwini Vaishnaw highlighted citizen voice and self-regulation as foundational principles of MeitY's online safety paper.",
+      "summary": "Union Minister for Electronics and Information Technology Shri Ashwini Vaishnaw emphasized that citizen voice and self-regulation are the two foundational principles of MeitY's Consultation Paper on Online Safety in India. Released on 24 December 2026, the paper proposes a principles-based approach using codes of practice and guidelines to balance ease of doing business with child protection and online safety.",
+      "key_points": [
+       "Self-regulation and citizen voice are foundational principles of the paper.",
+       "Consultation paper was released by MeitY on 24 December 2026.",
+       "Approach sets baseline obligations in law with technical details via Codes of Practice.",
+       "Framework aims to protect children from harmful online content."
+      ]
+     }
+    },
+    {
+     "id": "f86115c114fa",
+     "date": "2026-12-31",
+     "time": "2026-12-31T12:54+05:30",
+     "category": "schemes",
+     "region": "karnataka",
+     "state": "Karnataka",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Bank",
+      "State PSC"
+     ],
+     "source_name": "PIB Bengaluru",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357564",
+     "text": {
+      "title": "Prime Minister to distribute 71,000 appointment letters at 21st Rozgar Mela",
+      "one_liner": "Prime Minister Shri Narendra Modi will distribute over 71,000 appointment letters at the 21st Rozgar Mela and disburse around ₹3900 crore under PM-VBRY.",
+      "summary": "Prime Minister Shri Narendra Modi will distribute more than 71,000 appointment letters to newly-recruited candidates across central government departments during the 21st Rozgar Mela on 2nd January 2027. He will also disburse approximately ₹3900 crore under the Pradhan Nanthri Viksit Bharat Rozgar Yojana (PM-VBRY) to nearly 16.6 lakh first-time employees and over one lakh employers. The scheme, implemented via EPFO, has an overall outlay of ₹99,446 crore.",
+      "key_points": [
+       "Event Date: 2nd January 2027 for the 21st Rozgar Mela.",
+       "Appointment Letters: More than 71,000 distributed to newly-recruited candidates.",
+       "PM-VBRY Disbursement: Around ₹3,900 crore released to 16.6 lakh first-time employees and over one lakh employers.",
+       "Total Outlay: PM-VBRY has a total financial outlay of ₹99,446 crore."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many appointment letters are to be distributed at the 21st Rozgar Mela on 2nd January 2027?",
+       "options": [
+        "More than 51,000",
+        "More than 71,000",
+        "More than 89,000",
+        "More than 1 lakh"
+       ],
+       "answer": 1,
+       "explanation": "Prime Minister will distribute more than 71,000 appointment letters at the 21st Rozgar Mela."
+      },
+      {
+       "question": "What is the total outlay of the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)?",
+       "options": [
+        "₹50,000 crore",
+        "₹75,500 crore",
+        "₹99,446 crore",
+        "₹1,20,000 crore"
+       ],
+       "answer": 2,
+       "explanation": "PM-VBRY has a total outlay of ₹99,446 crore."
+      }
+     ],
+     "mcq": {
+      "question": "How many appointment letters are to be distributed at the 21st Rozgar Mela on 2nd January 2027?",
+      "options": [
+       "More than 51,000",
+       "More than 71,000",
+       "More than 89,000",
+       "More than 1 lakh"
+      ],
+      "answer": 1,
+      "explanation": "Prime Minister will distribute more than 71,000 appointment letters at the 21st Rozgar Mela."
+     },
+     "gk": [],
+     "importance": 9,
+     "en": {
+      "title": "Prime Minister to distribute 71,000 appointment letters at 21st Rozgar Mela",
+      "one_liner": "Prime Minister Shri Narendra Modi will distribute over 71,000 appointment letters at the 21st Rozgar Mela and disburse around ₹3900 crore under PM-VBRY.",
+      "summary": "Prime Minister Shri Narendra Modi will distribute more than 71,000 appointment letters to newly-recruited candidates across central government departments during the 21st Rozgar Mela on 2nd January 2027. He will also disburse approximately ₹3900 crore under the Pradhan Nanthri Viksit Bharat Rozgar Yojana (PM-VBRY) to nearly 16.6 lakh first-time employees and over one lakh employers. The scheme, implemented via EPFO, has an overall outlay of ₹99,446 crore.",
+      "key_points": [
+       "Event Date: 2nd January 2027 for the 21st Rozgar Mela.",
+       "Appointment Letters: More than 71,000 distributed to newly-recruited candidates.",
+       "PM-VBRY Disbursement: Around ₹3,900 crore released to 16.6 lakh first-time employees and over one lakh employers.",
+       "Total Outlay: PM-VBRY has a total financial outlay of ₹99,446 crore."
+      ]
+     }
+    },
+    {
+     "id": "05c5ff2e4ff8",
+     "date": "2026-12-31",
+     "time": "2026-12-31T12:54+05:30",
+     "category": "national",
+     "region": "gujarat",
+     "state": "Gujarat",
+     "tags": [
+      "SSC",
+      "State PSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Ahmedabad",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357560",
+     "text": {
+      "title": "UIDAI Expands Citizen-Centric Services with New Aadhaar Seva Kendra in Kachchh, Gujarat",
+      "one_liner": "UIDAI inaugurated a new Aadhaar Seva Kendra in Bhuj, Kachchh, Gujarat, to deliver trusted digital identity services.",
+      "summary": "The Unique Identification Authority of India (UIDAI) Regional Office Mumbai inaugurated a new Aadhaar Seva Kendra in Kachchh, Gujarat, on 31 December 2026. Located in Bhuj, the centre operates 7 days a week, offering services like enrolment, free biometric updates for children aged 5 to 17, demographic corrections, and on-site grievance redressal with modern infrastructure including wheelchair access.",
+      "key_points": [
+       "Location: Bhuj, Kachchh, Gujarat.",
+       "Inauguration Date: 31 December 2026.",
+       "Services: Enrolment, free biometric updates for ages 5-17, demographic corrections, and grievance redressal.",
+       "Operations: Operates 7 days a week."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Where is the newly inaugurated Aadhaar Seva Kendra located in Gujarat?",
+       "options": [
+        "Ahmedabad",
+        "Surat",
+        "Kachchh",
+        "Vadodara"
+       ],
+       "answer": 2,
+       "explanation": "UIDAI inaugurated a new Aadhaar Seva Kendra in Kachchh, Gujarat, on December 31, 2026."
+      },
+      {
+       "question": "Free Mandatory Biometric Updates at the ASK are intended for children in which age group?",
+       "options": [
+        "0 to 5 years",
+        "5 to 17 years",
+        "10 to 18 years",
+        "12 to 21 years"
+       ],
+       "answer": 1,
+       "explanation": "The updates are directed towards children aged 5 to 17 years."
+      }
+     ],
+     "mcq": {
+      "question": "Where is the newly inaugurated Aadhaar Seva Kendra located in Gujarat?",
+      "options": [
+       "Ahmedabad",
+       "Surat",
+       "Kachchh",
+       "Vadodara"
+      ],
+      "answer": 2,
+      "explanation": "UIDAI inaugurated a new Aadhaar Seva Kendra in Kachchh, Gujarat, on December 31, 2026."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "UIDAI Expands Citizen-Centric Services with New Aadhaar Seva Kendra in Kachchh, Gujarat",
+      "one_liner": "UIDAI inaugurated a new Aadhaar Seva Kendra in Bhuj, Kachchh, Gujarat, to deliver trusted digital identity services.",
+      "summary": "The Unique Identification Authority of India (UIDAI) Regional Office Mumbai inaugurated a new Aadhaar Seva Kendra in Kachchh, Gujarat, on 31 December 2026. Located in Bhuj, the centre operates 7 days a week, offering services like enrolment, free biometric updates for children aged 5 to 17, demographic corrections, and on-site grievance redressal with modern infrastructure including wheelchair access.",
+      "key_points": [
+       "Location: Bhuj, Kachchh, Gujarat.",
+       "Inauguration Date: 31 December 2026.",
+       "Services: Enrolment, free biometric updates for ages 5-17, demographic corrections, and grievance redressal.",
+       "Operations: Operates 7 days a week."
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "items": [
     {

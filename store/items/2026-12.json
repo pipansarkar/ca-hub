@@ -1,5 +1,1066 @@
 [
  {
+  "id": "3792eaa9b9ef",
+  "date": "2026-12-31",
+  "time": "2026-12-31T12:54+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357535",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Health Ministry Pushes for Nasha Mukt Bharat by 2029",
+    "one_liner": "The Ministry of Health and Family Welfare directed states to strengthen drug regulatory enforcement to achieve Nasha Mukt Bharat by 2029.",
+    "summary": "The Ministry of Health and Family Welfare is pushing towards a Nasha Mukt Bharat by 2029 by directing states and UTs to tighten drug regulatory enforcement. The Centre reiterated that NDPS drugs cannot be sold online and must only be dispensed through licensed physical pharmacies. New measures include bringing substances like Pregabalin under Schedule H1, mandating barcodes on narcotic drugs by July 2027, and introducing QR codes and proposed CCTV monitoring.",
+    "points": [
+     "Union Health Minister Shri J.P. Nadda targets Nasha Mukt Bharat by 2029.",
+     "NDPS drugs are strictly prohibited from online sale or delivery.",
+     "Pregabalin was added to Schedule H1 of the Drugs Rules on 13 May 2026.",
+     "Barcodes/QR codes on narcotic drugs become mandatory on 1 July 2027."
+    ],
+    "static_gk": "The Central Drugs Standard Control Organisation (CDSCO) functions under the Directorate General of Health Services of the Ministry of Health and Family Welfare.",
+    "mcqs": [
+     {
+      "question": "By which year does the Health Ministry aim to achieve Nasha Mukt Bharat?",
+      "options": [
+       "2027",
+       "2028",
+       "2029",
+       "2030"
+      ],
+      "explanation": "The Ministry is working towards achieving the goal of a Nasha Mukt Bharat by 2029."
+     },
+     {
+      "question": "When does the mandatory barcode/QR code rule on narcotic drugs take effect?",
+      "options": [
+       "1 July 2027",
+       "13 May 2026",
+       "19 August 2026",
+       "31 December 2026"
+      ],
+      "explanation": "Amendments mandate Bar Code/QR Code on labels of all narcotic drugs with effect from 1 July 2027."
+     }
+    ]
+   },
+   "bn": {
+    "title": "স্বাস্থ্য মন্ত্রক ২০২৯ সালের মধ্যে নেশামুক্ত ভারত গড়ার ওপর জোর দিচ্ছে",
+    "one_liner": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রক ২০২৯ সালের মধ্যে নেশামুক্ত ভারত অর্জনের জন্য রাজ্যগুলিকে ড্রাগ নিয়ন্ত্রক প্রয়োগ জোরদার করার নির্দেশ দিয়েছে।",
+    "summary": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রক (Ministry of Health and Family Welfare) রাজ্য এবং কেন্দ্রশাসিত অঞ্চলগুলিকে ড্রাগ নিয়ন্ত্রক প্রয়োগ কঠোর করার নির্দেশ দিয়ে ২০২৯ সালের মধ্যে একটি নেশামুক্ত ভারতের দিকে এগিয়ে চলেছে। কেন্দ্র পুনর্ব্যক্ত করেছে যে এনডিপিএস (NDPS) ড্রাগগুলি অনলাইনে বিক্রি করা যাবে না এবং শুধুমাত্র লাইসেন্সপ্রাপ্ত ফিজিক্যাল ফার্মেসির মাধ্যমে সরবরাহ করতে হবে। নতুন ব্যবস্থার মধ্যে রয়েছে প্রেগাবালিনের মতো পদার্থগুলিকে শিডিউল এইচ১-এর আওতায় আনা, জুলাই ২০২৭ সালের মধ্যে নার্কোটিক ড্রাগগুলিতে বারকোড বাধ্যতামূলক করা এবং QR কোড ও প্রস্তাবিত সিসিটিভি নজরদারি চালু করা।",
+    "points": [
+     "কেন্দ্রীয় স্বাস্থ্যমন্ত্রী শ্রী জে. পি. নাড্ডা ২০২৯ সালের মধ্যে নেশামুক্ত ভারতকে লক্ষ্যমাত্রা হিসেবে নির্ধারণ করেছেন।",
+     "এনডিপিএস (NDPS) ড্রাগগুলির অনলাইন বিক্রি বা ডেলিভারি কঠোরভাবে নিষিদ্ধ।",
+     "২০২৬ সালের ১৩ মে ড্রাগস রুলস-এর শিডিউল এইচ১-এ প্রেগাবালিন যুক্ত করা হয়েছে।",
+     "নার্কোটিক ড্রাগগুলিতে বারকোড/QR কোড ১ জুলাই ২০২৭ থেকে বাধ্যতামূলক হচ্ছে।"
+    ],
+    "static_gk": "সেন্ট্রাল ড্রাগস স্ট্যান্ডার্ড কন্ট্রোল অর্গানাইজেশন (CDSCO) স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রকের স্বাস্থ্য পরিষেবা মহাপরিদপ্তরের অধীনে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "স্বাস্থ্য মন্ত্রক কোন সালের মধ্যে নেশামুক্ত ভারত অর্জনের লক্ষ্যমাত্রা নির্ধারণ করেছে?",
+      "options": [
+       "২০২৭",
+       "২০২৮",
+       "২০২৯",
+       "২০৩০"
+      ],
+      "explanation": "মন্ত্রক ২০২৯ সালের মধ্যে একটি নেশামুক্ত ভারত অর্জনের লক্ষ্য নিয়ে কাজ করছে।"
+     },
+     {
+      "question": "নার্কোটিক ড্রাগগুলিতে বাধ্যতামূলক বারকোড/QR কোড নিয়ম কবে থেকে কার্যকর হয়?",
+      "options": [
+       "১ জুলাই ২০২৭",
+       "১৩ মে ২০২৬",
+       "১৯ আগস্ট ২০২৬",
+       "৩১ ডিসেম্বর ২০২৬"
+      ],
+      "explanation": "সংশোধনীগুলি ১ জুলাই ২০২৭ থেকে সমস্ত নার্কোটিক ড্রাগের লেবেলে বার কোড/QR কোড বাধ্যতামূলক করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "स्वास्थ्य मंत्रालय द्वारा 2029 तक नशा मुक्त भारत का लक्ष्य",
+    "one_liner": "स्वास्थ्य और परिवार कल्याण मंत्रालय ने 2029 तक नशा मुक्त भारत प्राप्त करने के लिए राज्यों को ड्रग नियामक प्रवर्तन को मजबूत करने का निर्देश दिया।",
+    "summary": "स्वास्थ्य और परिवार कल्याण मंत्रालय राज्यों और केंद्र शासित प्रदेशों को ड्रग नियामक प्रवर्तन को कड़ा करने का निर्देश देकर 2029 तक नशा मुक्त भारत की ओर बढ़ रहा है। केंद्र ने दोहराया कि NDPS दवाओं को ऑनलाइन नहीं बेचा जा सकता है और इन्हें केवल लाइसेंस प्राप्त भौतिक फार्मेसियों के माध्यम से ही दिया जाना चाहिए। नए उपायों में प्रेगाबालिन (Pregabalin) जैसे पदार्थों को अनुसूची H1 (Schedule H1) के तहत लाना, जुलाई 2027 तक नशीली दवाओं पर बारकोड अनिवार्य करना और QR कोड तथा प्रस्तावित सीसीटीवी निगरानी शुरू करना शामिल है।",
+    "points": [
+     "केंद्रीय स्वास्थ्य मंत्री श्री जे.पी. नड्डा ने 2029 तक नशा मुक्त भारत का लक्ष्य रखा है।",
+     "NDPS दवाओं की ऑनलाइन बिक्री या डिलीवरी पर सख्त प्रतिबंध है।",
+     "प्रेगाबालिन (Pregabalin) को 13 मई 2026 को ड्रग्स रूल्स की अनुसूची H1 (Schedule H1) में जोड़ा गया था।",
+     "नशीली दवाओं पर बारकोड/QR कोड 1 जुलाई 2027 को अनिवार्य हो जाते हैं।"
+    ],
+    "static_gk": "केंद्रीय औषधि मानक नियंत्रण संगठन (CDSCO) स्वास्थ्य और परिवार कल्याण मंत्रालय के स्वास्थ्य सेवाओं के महानिदेशालय के तहत कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "स्वास्थ्य मंत्रालय का किस वर्ष तक नशा मुक्त भारत प्राप्त करने का लक्ष्य है?",
+      "options": [
+       "2027",
+       "2028",
+       "2029",
+       "2030"
+      ],
+      "explanation": "मंत्रालय 2029 तक नशा मुक्त भारत के लक्ष्य को प्राप्त करने की दिशा में काम कर रहा है।"
+     },
+     {
+      "question": "नशीली दवाओं पर अनिवार्य बारकोड/QR कोड नियम कब प्रभावी होता है?",
+      "options": [
+       "1 जुलाई 2027",
+       "13 मई 2026",
+       "19 अगस्त 2026",
+       "31 दिसंबर 2026"
+      ],
+      "explanation": "संशोधनों में 1 जुलाई 2027 से सभी नशीली दवाओं के लेबल पर बार कोड/QR कोड अनिवार्य किया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आरोग्य मंत्रालयाचा २०२९ पर्यंत 'नशा मुक्त भारत'चा पुढाकार",
+    "one_liner": "आरोग्य आणि कुटुंब कल्याण मंत्रालयाने २०२९ पर्यंत 'नशा मुक्त भारत' साध्य करण्यासाठी राज्य सरकारांना औषध नियमन अंमलबजावणी मजबूत करण्याचे निर्देश दिले.",
+    "summary": "आरोग्य आणि कुटुंब कल्याण मंत्रालयाने (Ministry of Health and Family Welfare) राज्ये आणि केंद्रशासित प्रदेशांना औषध नियमन अंमलबजावणी कडक करण्याचे निर्देश देऊन २०२९ पर्यंत 'नशा मुक्त भारत' साध्य करण्याच्या दिशेने पावले उचलली आहेत. केंद्राने पुन्हा स्पष्ट केले की एनडीपीएस (NDPS) औषधे ऑनलाइन विकता येणार नाहीत आणि ती केवळ परवानाधारक प्रत्यक्ष फार्मसीमधूनच दिली पाहिजेत. नवीन उपायांमध्ये प्रिमॅबालिनसारख्या पदार्थांचा अनुसूची एच१ (Schedule H1) मध्ये समावेश करणे, जुलै २०२७ पर्यंत नशिल्या औषधांवर बारकोड अनिवार्य करणे आणि QR कोड आणि प्रस्तावित सीसीटीव्ही (CCTV) देखरेखीचा समावेश आहे.",
+    "points": [
+     "केंद्रीय आरोग्य मंत्री श्री जे. पी. नड्डा यांनी २०२९ पर्यंत 'नशा मुक्त भारत'चे लक्ष्य ठेवले आहे.",
+     "एनडीपीएस (NDPS) औषधांची ऑनलाइन विक्री किंवा वितरण करण्यास सक्त मनाई आहे.",
+     "१३ मे २०२६ रोजी ड्रग्स रूल्सच्या अनुसूची एच१ (Schedule H1) मध्ये प्रिमॅबालिनचा समावेश करण्यात आला.",
+     "नशिल्या औषधांवरील बारकोड/QR कोड १ जुलै २०२७ रोजी अनिवार्य होतात."
+    ],
+    "static_gk": "केंद्रीय औषध मानक नियंत्रण संस्था (CDSCO) ही आरोग्य आणि कुटुंब कल्याण मंत्रालयाच्या आरोग्य सेवा महासंचालनालयांतर्गत कार्य करते.",
+    "mcqs": [
+     {
+      "question": "आरोग्य मंत्रालयाने कोणत्या वर्षापर्यंत 'नशा मुक्त भारत' साध्य करण्याचे ध्येय ठेवले आहे?",
+      "options": [
+       "२०२७",
+       "२०२८",
+       "२०२९",
+       "२०३०"
+      ],
+      "explanation": "हे मंत्रालय २०२९ पर्यंत 'नशा मुक्त भारत'चे उद्दिष्ट साध्य करण्यासाठी काम करत आहे."
+     },
+     {
+      "question": "नशिल्या औषधांवरील अनिवार्य बारकोड/QR कोड नियम कधीपासून लागू होतो?",
+      "options": [
+       "१ जुलै २०२७",
+       "१३ मे २०२६",
+       "१९ ऑगस्ट २०२६",
+       "३१ डिसेंबर २०२६"
+      ],
+      "explanation": "सुधारणेनुसार सर्व नशिल्या औषधांच्या लेबलांवर १ जुलै २०२७ पासून बारकोड/QR कोड अनिवार्य करण्यात आला आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Health and Family Welfare",
+    "short": "MoHFW",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Central Drugs Standard Control Organisation",
+    "short": "CDSCO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Narcotics Control Bureau",
+    "short": "NCB",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": [
+   {
+    "en": "Ministry of Health and Family Welfare was established in 1976",
+    "bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রক (ভারত) প্রতিষ্ঠিত হয় 1976 সালে",
+    "hi": "स्वास्थ्य एवं परिवार कल्याण मन्त्रालय, भारत सरकार की स्थापना: 1976",
+    "mr": "आरोग्य व कुटुंब कल्याण मंत्रालय ची स्थापना: 1976"
+   }
+  ]
+ },
+ {
+  "id": "6ccc1f334560",
+  "date": "2026-12-31",
+  "time": "2026-12-31T12:54+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357556",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Ashwini Vaishnaw Calls for Stronger Safeguards Against Cyberstalking",
+    "one_liner": "Union Minister Ashwini Vaishnaw highlighted the need for safeguards against cyberstalking, noting NCRB records over 1,200 annual cases.",
+    "summary": "Union Minister for Electronics and Information Technology Shri Ashwini Vaishnaw called for robust safeguards against digital harms like cyberstalking, sextortion, doxxing, and deepfakes. According to the National Crime Records Bureau (NCRB), India records over 1,200 cases of cyberstalking and cyberbullying every year. MeitY's Consultation Paper on Online Safety in India outlines several recommendations, including cyber safety awareness, better forensics, and platform accountability.",
+    "points": [
+     "NCRB records over 1,200 cases of cyberstalking and bullying annually.",
+     "MeitY released the Consultation Paper on Online Safety in India on 24 December 2026.",
+     "Citizens can report cybercrimes at cybercrime.gov.in or call helpline 1930.",
+     "Public feedback on the consultation paper is invited until 31 January 2027."
+    ],
+    "static_gk": "The National Crime Records Bureau (NCRB) is headquartered in New Delhi.",
+    "mcqs": [
+     {
+      "question": "How many cases of cyberstalking and cyberbullying does NCRB record every year?",
+      "options": [
+       "Over 500",
+       "Over 800",
+       "Over 1,200",
+       "Over 5,000"
+      ],
+      "explanation": "NCRB records over 1,200 cases of cyberstalking and bullying every year."
+     },
+     {
+      "question": "What is the dedicated helpline number for reporting online financial fraud in India?",
+      "options": [
+       "1098",
+       "1930",
+       "112",
+       "100"
+      ],
+      "explanation": "In case of online financial fraud, citizens should call 1930 immediately."
+     }
+    ]
+   },
+   "bn": {
+    "title": "অশ্বিনী বৈষ্ণব সাইবার স্টকিংয়ের বিরুদ্ধে শক্তিশালী সুরক্ষার আহ্বান জানিয়েছেন",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী অশ্বিনী বৈষ্ণব সাইবার স্টকিংয়ের বিরুদ্ধে সুরক্ষার প্রয়োজনীয়তার ওপর জোর দিয়েছেন এবং উল্লেখ করেছেন যে NCRB বার্ষিক ১,২০০টিরও বেশি মামলার রেকর্ড করে।",
+    "summary": "ইলেকট্রনিক্স এবং তথ্যপ্রযুক্তি মন্ত্রী শ্রী অশ্বিনী বৈষ্ণব সাইবার স্টকিং, সেকসটোরশন, ডক্সিং এবং ডিপফেক-এর মতো ডিজিটাল ক্ষতির বিরুদ্ধে জোরালো সুরক্ষার আহ্বান জানিয়েছেন। ন্যাশনাল ক্রাইম রেকর্ডস ব্যুরো (NCRB)-এর মতে, ভারত প্রতি বছর ১,২০০টির বেশি সাইবার স্টকিং এবং সাইবার বুলিংয়ের মামলা রেকর্ড করে। MeitY-এর অনলাইন সেফটি ইন ইন্ডিয়া সংক্রান্ত কনসালটেশন পেপারে সাইবার নিরাপত্তা সচেতনতা, ভালো ফরেনসিক এবং প্ল্যাটফর্ম জবাবদিহিতা সহ বেশ কিছু সুপারিশের রূপরেখা দেওয়া হয়েছে।",
+    "points": [
+     "NCRB বার্ষিক ১,২০০টিরও বেশি সাইবার স্টকিং এবং বুলিংয়ের মামলা রেকর্ড করে।",
+     "MeitY ২০২৬ সালের ২৪ ডিসেম্বর অনলাইন সেফটি ইন ইন্ডিয়া কনসালটেশন পেপার প্রকাশ করেছে।",
+     "নাগরিকরা cybercrime.gov.in-এ সাইবার অপরাধের রিপোর্ট করতে পারেন বা ১৯৩০ হেল্পলাইনে কল করতে পারেন।",
+     "কনসালটেশন পেপারটির ওপর জনসাধারণের মতামত ২০২৭ সালের ৩১ জানুয়ারি পর্যন্ত আমন্ত্রিত।"
+    ],
+    "static_gk": "ন্যাশনাল ক্রাইম রেকর্ডস ব্যুরো (NCRB)-এর সদর দফতর নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "NCRB প্রতি বছর সাইবার স্টকিং এবং সাইবার বুলিংয়ের কতগুলি মামলা রেকর্ড করে?",
+      "options": [
+       "৫০০-র বেশি",
+       "৮০০-র বেশি",
+       "১,২০০-র বেশি",
+       "৫,০০০-র বেশি"
+      ],
+      "explanation": "NCRB প্রতি বছর ১,২০০টিরও বেশি সাইবার স্টকিং এবং বুলিংয়ের মামলা রেকর্ড করে।"
+     },
+     {
+      "question": "ভারতে অনলাইন আর্থিক জালিয়াতির রিপোর্টিংয়ের জন্য উৎসর্গীকৃত হেল্পলাইন নম্বরটি কী?",
+      "options": [
+       "১০৯৮",
+       "১৯৩০",
+       "১১২",
+       "১০০"
+      ],
+      "explanation": "অনলাইন আর্থিক জালিয়াতির ক্ষেত্রে, নাগরিকদের অবিলম্বে ১৯৩০ নম্বরে কল করা উচিত।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अश्विनी वैष्णव ने साइबरस्टॉकिंग के खिलाफ मजबूत सुरक्षा उपायों की मांग की",
+    "one_liner": "केंद्रीय मंत्री अश्विनी वैष्णव ने साइबरस्टॉकिंग के खिलाफ सुरक्षा उपायों की आवश्यकता पर प्रकाश डाला, और ध्यान दिलाया कि NCRB सालाना 1200 से अधिक मामले दर्ज करता है।",
+    "summary": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी केंद्रीय मंत्री श्री अश्विनी वैष्णव ने साइबरस्टॉकिंग, सेक्सटॉर्शन, डॉक्सिंग और डीपफेक जैसी डिजिटल हानियों के खिलाफ मजबूत सुरक्षा उपायों का आह्वान किया। राष्ट्रीय अपराध रिकॉर्ड ब्यूरो (NCRB) के अनुसार, भारत हर साल साइबरस्टॉकिंग और साइबरबुलिंग के 1200 से अधिक मामले दर्ज करता है। MeitY के भारत में ऑनलाइन सुरक्षा पर परामर्श पत्र में साइबर सुरक्षा जागरूकता, बेहतर फोरेंसिक और प्लेटफॉर्म जवाबदेही सहित कई सिफारिशें रेखांकित की गई हैं।",
+    "points": [
+     "NCRB सालाना साइबरस्टॉकिंग और बुलिंग के 1200 से अधिक मामले दर्ज करता है।",
+     "MeitY ने 24 दिसंबर 2026 को भारत में ऑनलाइन सुरक्षा पर परामर्श पत्र जारी किया।",
+     "नागरिक cybercrime.gov.in पर साइबर अपराधों की रिपोर्ट कर सकते हैं या हेल्पलाइन 1930 पर कॉल कर सकते हैं।",
+     "परामर्श पत्र पर सार्वजनिक प्रतिक्रिया 31 जनवरी 2027 तक आमंत्रित है।"
+    ],
+    "static_gk": "राष्ट्रीय अपराध रिकॉर्ड ब्यूरो (NCRB) का मुख्यालय नई दिल्ली में है।",
+    "mcqs": [
+     {
+      "question": "NCRB हर साल साइबरस्टॉकिंग और साइबरबुलिंग के कितने मामले दर्ज करता है?",
+      "options": [
+       "500 से अधिक",
+       "800 से अधिक",
+       "1200 से अधिक",
+       "5000 से अधिक"
+      ],
+      "explanation": "NCRB हर साल साइबरस्टॉकिंग और बुलिंग के 1200 से अधिक मामले दर्ज करता है।"
+     },
+     {
+      "question": "भारत में ऑनलाइन वित्तीय धोखाधड़ी की रिपोर्ट करने के लिए समर्पित हेल्पलाइन नंबर क्या है?",
+      "options": [
+       "1098",
+       "1930",
+       "112",
+       "100"
+      ],
+      "explanation": "ऑनलाइन वित्तीय धोखाधड़ी के मामले में, नागरिकों को तुरंत 1930 पर कॉल करना चाहिए।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "अश्विनी वैष्णव यांचे सायबरस्टॉकिंगविरुद्ध मजबूत सुरक्षा उपायांचे आवाहन",
+    "one_liner": "केंद्रीय मंत्री अश्विनी वैष्णव यांनी सायबरस्टॉकिंगविरुद्ध सुरक्षा उपायांची गरज अधोरेखित केली, एनसीआरबी (NCRB) दरवर्षी १,२०० हून अधिक प्रकरणे नोंदवत असल्याचे त्यांनी नमूद केले.",
+    "summary": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्री श्री अश्विनी वैष्णव यांनी सायबरस्टॉकिंग, सेक्सटॉर्शन, डॉक्सिंग आणि डीपफेक्स यांसारख्या डिजिटल धोक्यांविरुद्ध बळकट सुरक्षा उपायांचे आवाहन केले. राष्ट्रीय गुन्हे रेकॉर्ड ब्युरो (NCRB) नुसार, भारतात दरवर्षी सायबरस्टॉकिंग आणि सायबरगुंडगिरीचे १,२०० हून अधिक गुन्हे नोंदवले जातात. मीटीच्या (MeitY) भारतातील ऑनलाइन सुरक्षेवरील सल्लागार पत्रात सायबर सुरक्षा जागरूकता, उत्तम फॉरेन्सिक आणि प्लॅटफॉर्म उत्तरदायित्वाを含む अनेक शिफारसी रेखाटण्यात आल्या आहेत.",
+    "points": [
+     "एनसीआरबी (NCRB) दरवर्षी सायबरस्टॉकिंग आणि गुंडगिरीचे १,२०० हून अधिक गुन्हे नोंदवते.",
+     "मीटीने (MeitY) २४ डिसेंबर २०२६ रोजी भारतातील ऑनलाइन सुरक्षेवरील सल्लागार पत्र प्रसिद्ध केले.",
+     "नागरिक cybercrime.gov.in वर सायबर गुन्ह्यांची तक्रार करू शकतात किंवा १९३० या हेल्पलाइनवर कॉल करू शकतात.",
+     "सल्लागार पात्रावर ३१ जानेवारी २०२७ पर्यंत लोकांच्या प्रतिक्रिया मागवण्यात आल्या आहेत."
+    ],
+    "static_gk": "राष्ट्रीय गुन्हे रेकॉर्ड ब्युरोचे (NCRB) मुख्यालय नवी दिल्ली येथे आहे.",
+    "mcqs": [
+     {
+      "question": "एनसीआरबी (NCRB) दरवर्षी सायबरस्टॉकिंग आणि सायबरगुंडगिरीची किती प्रकरणे नोंदवते?",
+      "options": [
+       "५०० पेक्षा जास्त",
+       "८०० पेक्षा जास्त",
+       "१,२०० पेक्षा जास्त",
+       "५,००० पेक्षा जास्त"
+      ],
+      "explanation": "एनसीआरबी दरवर्षी सायबरस्टॉकिंग आणि गुंडगिरीचे १,२०० हून अधिक गुन्हे नोंदवते."
+     },
+     {
+      "question": "भारतात ऑनलाइन आर्थिक फसवणुकीची तक्रार करण्यासाठी समर्पित हेल्पलाइन क्रमांक कोणता आहे?",
+      "options": [
+       "१०९८",
+       "१९३०",
+       "११२",
+       "१००"
+      ],
+      "explanation": "ऑनलाइन आर्थिक फसवणूक झाल्यास नागरिकांनी तात्काळ १९३० वर कॉल करावा."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Crime Records Bureau",
+    "short": "NCRB",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   }
+  ]
+ },
+ {
+  "id": "4ec9b53c8755",
+  "date": "2026-12-31",
+  "time": "2026-12-31T12:54+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357553",
+  "answers": [
+   3,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Three-Tier Grievance Redressal System Proposed for Online Safety",
+    "one_liner": "MeitY's consultation paper proposes a decentralised three-tier grievance redressal system, keeping courts as the last resort.",
+    "summary": "The Ministry of Electronics and Information Technology (MeitY) has proposed a three-tier grievance redressal framework in its Consultation Paper on Online Safety in India. Union Minister Ashwini Vaishnaw stated that 99 percent of issues should be resolved by online service platforms (first tier), 0.9 percent at the state level, and only 0.1 percent at the national level, leaving courts as the final recourse.",
+    "points": [
+     "Framework proposes online platforms resolve 99 percent of issues.",
+     "State-level mechanisms target 0.9 percent of unresolved grievances.",
+     "National bodies and courts handle the remaining rarest cases.",
+     "Existing IT Rules, 2021 provide initial intermediary grievance guidelines."
+    ],
+    "static_gk": "The Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules were enacted in 2021.",
+    "mcqs": [
+     {
+      "question": "According to the proposed framework, what percentage of grievances should ideally be resolved at the online service platform tier?",
+      "options": [
+       "50 percent",
+       "75 percent",
+       "90 percent",
+       "99 percent"
+      ],
+      "explanation": "Online service platforms are the first tier where 99 percent of the issues must be resolved."
+     },
+     {
+      "question": "Under existing IT rules, which provisions cover Grievance Appellate Committees?",
+      "options": [
+       "Rule 3A",
+       "Rule 10B",
+       "Section 66A",
+       "Section 42"
+      ],
+      "explanation": "IT Rules provide for Grievance Appellate Committees (GACs) under Rule 3A."
+     }
+    ]
+   },
+   "bn": {
+    "title": "অনলাইন নিরাপত্তার জন্য ত্রিস্তরীয় অভিযোগ প্রতিকার ব্যবস্থার প্রস্তাব করা হয়েছে",
+    "one_liner": "MeitY-এর কনসালটেশন পেপারে আদালতকে শেষ বিকল্প হিসেবে রেখে একটি বিকেন্দ্রীকৃত ত্রিস্তরীয় অভিযোগ প্রতিকার ব্যবস্থার প্রস্তাব করা হয়েছে।",
+    "summary": "ইলেকট্রনিক্স এবং তথ্যপ্রযুক্তি মন্ত্রক (MeitY) অনলাইন সেফটি ইন ইন্ডিয়া কনসালটেশন পেপারে একটি ত্রিস্তরীয় অভিযোগ প্রতিকার পরিকাঠামোর প্রস্তাব করেছে। কেন্দ্রীয় মন্ত্রী অশ্বিনী বৈষ্ণব জানিয়েছেন যে ৯৯ শতাংশ সমস্যা অনলাইন পরিষেবা প্ল্যাটফর্মগুলির দ্বারা সমাধান করা উচিত (প্রথম স্তর), ০.৯ শতাংশ রাজ্য স্তরে এবং মাত্র ০.১ শতাংশ জাতীয় স্তরে, আদালতকে শেষ আশ্রয়স্থল হিসাবে রাখা হয়েছে।",
+    "points": [
+     "পরিকাঠামো প্রস্তাব করে যে অনলাইন প্ল্যাটফর্মগুলি ৯৯ শতাংশ সমস্যার সমাধান করবে।",
+     "রাজ্য স্তরের পদ্ধতিগুলির লক্ষ্য ০.৯ শতাংশ অমীমাংসিত অভিযোগ।",
+     "জাতীয় সংস্থা এবং আদালত বাকি বিরলতম মামলাগুলি পরিচালনা করবে।",
+     "বিদ্যমান আইটি রুলস, ২০২১ প্রারম্ভিক মধ্যস্থতাকারী অভিযোগের নির্দেশিকা প্রদান করে।"
+    ],
+    "static_gk": "ইনফরমেশন টেকনোলজি (ইন্টারমিডিয়ারি গাইডলাইনস অ্যান্ড ডিজিটাল মিডিয়া এথিক্স কোড) রুলস ২০২১ সালে প্রণীত হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "প্রস্তাবিত পরিকাঠামো অনুসারে, আদর্শগতভাবে কত শতাংশ অভিযোগ অনলাইন পরিষেবা প্ল্যাটফর্ম স্তরে সমাধান করা উচিত?",
+      "options": [
+       "৫০ শতাংশ",
+       "৭৫ শতাংশ",
+       "৯০ শতাংশ",
+       "৯৯ শতাংশ"
+      ],
+      "explanation": "অনলাইন পরিষেবা প্ল্যাটফর্মগুলি হল প্রথম স্তর যেখানে ৯৯ শতাংশ সমস্যার সমাধান করতে হবে।"
+     },
+     {
+      "question": "বিদ্যমান আইটি নিয়মগুলির অধীনে, কোন বিধানগুলি অভিযোগ আপিল কমিটিকে (Grievance Appellate Committees) কভার করে?",
+      "options": [
+       "রুল ৩এ",
+       "রুল ১০বি",
+       "সেকশন ৬৬এ",
+       "সেকশন ৪২"
+      ],
+      "explanation": "আইটি নিয়মগুলি রুল ৩এ-এর অধীনে অভিযোগ আপিল কমিটি (Grievance Appellate Committees) সরবরাহ করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "ऑनलाइन सुरक्षा के लिए त्रि-स्तरीय शिकायत निवारण प्रणाली का प्रस्ताव",
+    "one_liner": "MeitY के परामर्श पत्र में अदालतों को अंतिम उपाय के रूप में रखते हुए एक विकेंद्रीकृत त्रि-स्तरीय शिकायत निवारण प्रणाली का प्रस्ताव है।",
+    "summary": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) ने भारत में ऑनलाइन सुरक्षा पर अपने परामर्श पत्र में एक त्रि-स्तरीय शिकायत निवारण ढांचे का प्रस्ताव रखा है। केंद्रीय मंत्री अश्विनी वैष्णव ने कहा कि 99 प्रतिशत मुद्दों का समाधान ऑनलाइन सेवा प्लेटफार्मों (पहला स्तर) द्वारा, 0.9 प्रतिशत का राज्य स्तर पर और केवल 0.1 प्रतिशत का राष्ट्रीय स्तर पर किया जाना चाहिए, जिससे अदालतें अंतिम सहारा बनी रहें।",
+    "points": [
+     "ढांचा प्रस्ताव करता है कि ऑनलाइन प्लेटफॉर्म 99 प्रतिशत मुद्दों को हल करें।",
+     "राज्य स्तरीय तंत्र अनसुलझी शिकायतों के 0.9 प्रतिशत को लक्षित करता है।",
+     "राष्ट्रीय निकाय और अदालतें शेष दुर्लभ मामलों को संभालती हैं।",
+     "मौजूदा IT नियम, 2021 प्रारंभिक मध्यस्थ शिकायत दिशा-निर्देश प्रदान करते हैं।"
+    ],
+    "static_gk": "सूचना प्रौद्योगिकी (मध्यस्थ दिशानिर्देश और डिजिटल मीडिया आचार संहिता) नियम 2021 में अधिनियमित किए गए थे।",
+    "mcqs": [
+     {
+      "question": "प्रस्तावित ढांचे के अनुसार, ऑनलाइन सेवा प्लेटफॉर्म स्तर पर आदर्श रूप से कितने प्रतिशत शिकायतों का समाधान किया जाना चाहिए?",
+      "options": [
+       "50 प्रतिशत",
+       "75 प्रतिशत",
+       "90 प्रतिशत",
+       "99 प्रतिशत"
+      ],
+      "explanation": "ऑनलाइन सेवा प्लेटफॉर्म पहला स्तर हैं जहाँ 99 प्रतिशत मुद्दों का समाधान किया जाना चाहिए।"
+     },
+     {
+      "question": "मौजूदा IT नियमों के तहत, कौन से प्रावधान शिकायत अपीलीय समितियों को कवर करते हैं?",
+      "options": [
+       "नियम 3A",
+       "नियम 10B",
+       "धारा 66A",
+       "धारा 42"
+      ],
+      "explanation": "IT नियम नियम 3A के तहत शिकायत अपीलीय समितियों (GACs) का प्रावधान करते हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "ऑनलाइन सुरक्षेसाठी त्रिस्तरीय तक्रार निवारण प्रणाली प्रस्तावित",
+    "one_liner": "मीटीच्या (MeitY) सल्लागार पत्रात न्यायालयांना शेवटचा उपाय म्हणून ठेवून, विकेंद्रित त्रिस्तरीय तक्रार निवारण प्रणाली प्रस्तावित केली आहे.",
+    "summary": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालयाने (MeitY) 'भारतातील ऑनलाइन सुरक्षेवरील सल्लागार पत्र' मध्ये त्रिस्तरीय तक्रार निवारण आराखडा प्रस्तावित केला आहे. केंद्रीय मंत्री अश्विनी वैष्णव यांनी सांगितले की ९९ टक्के समस्या ऑनलाइन सेवा प्लॅटफॉर्मद्वारे (पहिला स्तर), ०.९ टक्के राज्य पातळीवर आणि केवळ ०.१ टक्के राष्ट्रीय पातळीवर सोडवल्या जाव्यात, ज्यामुळे न्यायालये अंतिम उपाय म्हणून राहतात.",
+    "points": [
+     "आराखड्यानुसार ऑनलाइन प्लॅटफॉर्मने ९९ टक्के समस्या सोडवणे अपेक्षित आहे.",
+     "राज्यस्तरीय यंत्रणा ०.९ टक्के अनिर्णित तक्रारींवर लक्ष केंद्रित करते.",
+     "राष्ट्रीय संस्था आणि न्यायालये उर्वरित दुर्मिळ प्रकरणे हाताळतात.",
+     "विद्यमान आयटी नियम, २०२१ (IT Rules, 2021) प्रारंभिक मध्यस्थ तक्रार मार्गदर्शक तत्त्वे प्रदान करतात."
+    ],
+    "static_gk": "माहिती तंत्रज्ञान (मध्यस्थ मार्गदर्शक तत्त्वे आणि डिजिटल मीडिया आचार संहिता) नियम २०२१ मध्ये लागू करण्यात आले.",
+    "mcqs": [
+     {
+      "question": "प्रस्तावित आराखड्यानुसार, ऑनलाइन सेवा प्लॅटफॉर्म स्तरावर आदर्शपणे किती टक्के तक्रारींचे निवारण केले जावे?",
+      "options": [
+       "५० टक्के",
+       "७५ टक्के",
+       "९० टक्के",
+       "९९ टक्के"
+      ],
+      "explanation": "ऑनलाइन सेवा प्लॅटफॉर्म हा पहिला स्तर आहे जिथे ९९ टक्के समस्या सोडवल्या जाव्यात."
+     },
+     {
+      "question": "विद्यमान आयटी नियमांनुसार, कोणती तरतूद तक्रार अपील समित्यांचा (Grievance Appellate Committees) समावेश करते?",
+      "options": [
+       "नियम ३ए",
+       "नियम १०बी",
+       "कलम ६६ए",
+       "कलम ४२"
+      ],
+      "explanation": "आयटी नियम नियम ३ए अंतर्गत तक्रार अपील समित्यांची (Grievance Appellate Committees) तरतूद करतात."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   }
+  ]
+ },
+ {
+  "id": "8121d1fdb907",
+  "date": "2026-12-31",
+  "time": "2026-12-31T12:54+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357552",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Self-Regulation is Foundational to Online Safety, Says Vaishnaw",
+    "one_liner": "Union Minister Ashwini Vaishnaw highlighted citizen voice and self-regulation as foundational principles of MeitY's online safety paper.",
+    "summary": "Union Minister for Electronics and Information Technology Shri Ashwini Vaishnaw emphasized that citizen voice and self-regulation are the two foundational principles of MeitY's Consultation Paper on Online Safety in India. Released on 24 December 2026, the paper proposes a principles-based approach using codes of practice and guidelines to balance ease of doing business with child protection and online safety.",
+    "points": [
+     "Self-regulation and citizen voice are foundational principles of the paper.",
+     "Consultation paper was released by MeitY on 24 December 2026.",
+     "Approach sets baseline obligations in law with technical details via Codes of Practice.",
+     "Framework aims to protect children from harmful online content."
+    ],
+    "static_gk": "Union Minister Ashwini Vaishnaw holds portfolios including Railways, Information and Broadcasting, and Electronics and Information Technology.",
+    "mcqs": [
+     {
+      "question": "When was MeitY's Consultation Paper on Online Safety in India released?",
+      "options": [
+       "15 November 2026",
+       "24 December 2026",
+       "31 December 2026",
+       "1 January 2027"
+      ],
+      "explanation": "The Consultation Paper on Online Safety in India was released on 24 December 2026."
+     },
+     {
+      "question": "Which of the following is identified as a foundational principle in the consultation paper?",
+      "options": [
+       "Mandatory state censorship",
+       "Self-regulation",
+       "Complete internet shutdowns",
+       "Absolute corporate immunity"
+      ],
+      "explanation": "Self-regulation and citizen voice are stated as the two foundational principles."
+     }
+    ]
+   },
+   "bn": {
+    "title": "স্ব-নিয়ন্ত্রণ অনলাইন নিরাপত্তার ভিত্তি, অশ্বিনী বৈষ্ণব বলেছেন",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী অশ্বিনী বৈষ্ণব MeitY-এর অনলাইন সুরক্ষা পত্রের মৌলিক নীতি হিসেবে নাগরিকের কণ্ঠস্বর এবং স্ব-নিয়ন্ত্রণের ওপর জোর দিয়েছেন।",
+    "summary": "ইলেকট্রনিক্স এবং তথ্যপ্রযুক্তি মন্ত্রী শ্রী অশ্বিনী বৈষ্ণব জোর দিয়ে বলেছেন যে নাগরিকের কণ্ঠস্বর এবং স্ব-নিয়ন্ত্রণ হল MeitY-এর অনলাইন সেফটি ইন ইন্ডিয়া কনসালটেশন পেপারের দুটি ভিত্তিগত নীতি। ২০২৬ সালের ২৪ ডিসেম্বর প্রকাশিত এই পেপারটিতে শিশু সুরক্ষা এবং অনলাইন নিরাপত্তার সাথে ব্যবসা করার সহজতাকে ভারসাম্যপূর্ণ করার জন্য অনুশীলনের কোড এবং নির্দেশিকা ব্যবহার করে একটি নীতি-ভিত্তিক পদ্ধতির প্রস্তাব করা হয়েছে।",
+    "points": [
+     "স্ব-নিয়ন্ত্রণ এবং নাগরিকের কণ্ঠস্বর হল পেপারটির ভিত্তিগত নীতি।",
+     "কনসালটেশন পেপারটি MeitY দ্বারা ২৪ ডিসেম্বর ২০২৬-এ প্রকাশিত হয়েছিল।",
+     "পদ্ধতিটি কোড অফ প্র্যাকটিসের মাধ্যমে প্রযুক্তিগত বিবরণ সহ আইডিতে বেসলাইন বাধ্যবাধকতা নির্ধারণ করে।",
+     "পরিকাঠামোর লক্ষ্য ক্ষতিকারক অনলাইন সামগ্রী থেকে শিশুদের রক্ষা করা।"
+    ],
+    "static_gk": "কেন্দ্রীয় মন্ত্রী অশ্বিনী বৈষ্ণব রেলপথ, তথ্য ও সম্প্রচার এবং ইলেকট্রনিক্স ও তথ্যপ্রযুক্তি মন্ত্রকগুলি পরিচালনা করছেন।",
+    "mcqs": [
+     {
+      "question": "MeitY-এর অনলাইন সেফটি ইন ইন্ডিয়া কনসালটেশন পেপার কবে প্রকাশিত হয়েছিল?",
+      "options": [
+       "১৫ নভেম্বর ২০২৬",
+       "২৪ ডিসেম্বর ২০২৬",
+       "৩১ ডিসেম্বর ২০২৬",
+       "১ জানুয়ারি ২০২৭"
+      ],
+      "explanation": "অনলাইন সেফটি ইন ইন্ডিয়া কনসালটেশন পেপারটি ২৪ ডিসেম্বর ২০২৬-এ প্রকাশিত হয়েছিল।"
+     },
+     {
+      "question": "কনসালটেশন পেপারে নিম্নলিখিতগুলির মধ্যে কোনটি একটি ভিত্তিগত নীতি হিসেবে চিহ্নিত করা হয়েছে?",
+      "options": [
+       "বাধ্যতামূলক রাষ্ট্রীয় সেন্সরশিপ",
+       "স্ব-নিয়ন্ত্রণ",
+       "সম্পূর্ণ ইন্টারনেট শাটডাউন",
+       "পরম কর্পোরেট অনাক্রম্যতা"
+      ],
+      "explanation": "স্ব-নিয়ন্ত্রণ এবং নাগরিকের কণ্ঠস্বরকে দুটি ভিত্তিগত নীতি হিসাবে বলা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "स्व-नियमन ऑनलाइन सुरक्षा की नींव है, वैष्णव का कहना है",
+    "one_liner": "केंद्रीय मंत्री अश्विनी वैष्णव ने MeitY के ऑनलाइन सुरक्षा पत्र के मूलभूत सिद्धांतों के रूप में नागरिक की आवाज़ और स्व-नियमन पर प्रकाश डाला।",
+    "summary": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी केंद्रीय मंत्री श्री अश्विनी वैष्णव ने इस बात पर जोर दिया कि नागरिक की आवाज़ और स्व-नियमन भारत में ऑनलाइन सुरक्षा पर MeitY के परामर्श पत्र के दो मूलभूत सिद्धांत हैं। 24 दिसंबर 2026 को जारी किया गया यह पत्र, बाल संरक्षण और ऑनलाइन सुरक्षा के साथ व्यवसाय करने में सुगमता को संतुलित करने के लिए आचार संहिता और दिशा-निर्देशों का उपयोग करते हुए एक सिद्धांत-आधारित दृष्टिकोण का प्रस्ताव करता है।",
+    "points": [
+     "स्व-नियमन और नागरिक की आवाज़ पत्र के मूलभूत सिद्धांत हैं।",
+     "परामर्श पत्र MeitY द्वारा 24 दिसंबर 2026 को जारी किया गया था।",
+     "दृष्टिकोण आचार संहिता के माध्यम से तकनीकी विवरण के साथ कानून में आधारभूत दायित्व निर्धारित करता है।",
+     "ढांचे का उद्देश्य बच्चों को हानिकारक ऑनलाइन सामग्री से बचाना है।"
+    ],
+    "static_gk": "केंद्रीय मंत्री अश्विनी वैष्णव के पास रेलवे, सूचना और प्रसारण, और इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय हैं।",
+    "mcqs": [
+     {
+      "question": "MeitY का भारत में ऑनलाइन सुरक्षा पर परामर्श पत्र कब जारी किया गया था?",
+      "options": [
+       "15 नवंबर 2026",
+       "24 दिसंबर 2026",
+       "31 दिसंबर 2026",
+       "1 जनवरी 2027"
+      ],
+      "explanation": "भारत में ऑनलाइन सुरक्षा पर परामर्श पत्र 24 दिसंबर 2026 को जारी किया गया था।"
+     },
+     {
+      "question": "परामर्श पत्र में निम्नलिखित में से किसे मूलभूत सिद्धांत के रूप में पहचाना गया है?",
+      "options": [
+       "अनिवार्य राज्य सेंसरशिप",
+       "स्व-नियमन",
+       "पूर्ण इंटरनेट शटडाउन",
+       "पूर्ण कॉर्पोरेट प्रतिरक्षा"
+      ],
+      "explanation": "स्व-नियमन और नागरिक की आवाज़ को दो मूलभूत सिद्धांतों के रूप में बताया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "स्वयं-नियमन हा ऑनलाइन सुरक्षेचा पाया आहे, असे अश्विनी वैष्णव यांचे मत",
+    "one_liner": "केंद्रीय मंत्री अश्विनी वैष्णव यांनी नागरिकांचा आवाज आणि स्वयं-नियमन यांना मीटीच्या (MeitY) ऑनलाइन सुरक्षा पात्राची मूलभूत तत्त्वे म्हणून अधोरेखित केले.",
+    "summary": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्री श्री अश्विनी वैष्णव यांनी भर दिला की नागरिकांचा आवाज आणि स्वयं-नियमन ही मीटीच्या (MeitY) 'भारतातील ऑनलाइन सुरक्षेवरील सल्लागार पात्रा'ची दोन मूलभूत तत्त्वे आहेत. २४ डिसेंबर २०२६ रोजी प्रसिद्ध झालेले हे पत्र, व्यवसाय सुलभतेचा समतोल बालक संरक्षण आणि ऑनलाइन सुरक्षेसोबत राखण्यासाठी आचारसंहिता आणि मार्गदर्शक तत्त्वांचा वापर करून तत्त्व-आधारित दृष्टिकोन प्रस्तावित करते.",
+    "points": [
+     "स्वयं-नियमन आणि नागरिकांचा आवाज ही पत्राची मूलभूत तत्त्वे आहेत.",
+     "सल्लागार पत्र मीटीद्वारे (MeitY) २४ डिसेंबर २०२६ रोजी जारी करण्यात आले.",
+     "हा दृष्टिकोन कायद्यामध्ये मूळ कर्तव्ये आणि आचारसंहितेद्वारे तांत्रिक तपशील निश्चित करतो.",
+     "या आराखड्याचा उद्देश मुलांना हानिकारक ऑनलाइन सामग्रीपासून संरक्षित करणे हा आहे."
+    ],
+    "static_gk": "केंद्रीय मंत्री अश्विनी वैष्णव यांच्याकडे रेल्वे, माहिती आणि प्रसारण आणि इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान यांसारख्या खात्यांचा कार्यभार आहे.",
+    "mcqs": [
+     {
+      "question": "मीटीचे (MeitY) 'भारतातील ऑनलाइन सुरक्षेवरील सल्लागार पत्र' कधी प्रसिद्ध करण्यात आले?",
+      "options": [
+       "१५ नोव्हेंबर २०२६",
+       "२४ डिसेंबर २०२६",
+       "३१ डिसेंबर २०२६",
+       "१ जानेवारी २०२७"
+      ],
+      "explanation": "भारतातील ऑनलाइन सुरक्षेवरील सल्लागार पत्र २४ डिसेंबर २०२६ रोजी प्रसिद्ध करण्यात आले."
+     },
+     {
+      "question": "सल्लागार पत्रात खालीलपैकी कोणती मूलभूत तत्त्व म्हणून ओळखली जाते?",
+      "options": [
+       "सक्तीची राज्य λογοκρισία (सेन्सरशिप)",
+       "स्वयं-नियमन",
+       "संपूर्ण इंटरनेट बंद करणे",
+       "पूर्ण कॉर्पोरेट विकल्परहित संरक्षण"
+      ],
+      "explanation": "स्वयं-नियमन आणि नागरिकांचा आवाज ही दोन मूलभूत तत्त्वे असल्याचे नमूद केले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   }
+  ]
+ },
+ {
+  "id": "f86115c114fa",
+  "date": "2026-12-31",
+  "time": "2026-12-31T12:54+05:30",
+  "region": "karnataka",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Bank",
+   "State PSC"
+  ],
+  "source_name": "PIB Bengaluru",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357564",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Prime Minister to distribute 71,000 appointment letters at 21st Rozgar Mela",
+    "one_liner": "Prime Minister Shri Narendra Modi will distribute over 71,000 appointment letters at the 21st Rozgar Mela and disburse around ₹3900 crore under PM-VBRY.",
+    "summary": "Prime Minister Shri Narendra Modi will distribute more than 71,000 appointment letters to newly-recruited candidates across central government departments during the 21st Rozgar Mela on 2nd January 2027. He will also disburse approximately ₹3900 crore under the Pradhan Nanthri Viksit Bharat Rozgar Yojana (PM-VBRY) to nearly 16.6 lakh first-time employees and over one lakh employers. The scheme, implemented via EPFO, has an overall outlay of ₹99,446 crore.",
+    "points": [
+     "Event Date: 2nd January 2027 for the 21st Rozgar Mela.",
+     "Appointment Letters: More than 71,000 distributed to newly-recruited candidates.",
+     "PM-VBRY Disbursement: Around ₹3,900 crore released to 16.6 lakh first-time employees and over one lakh employers.",
+     "Total Outlay: PM-VBRY has a total financial outlay of ₹99,446 crore."
+    ],
+    "static_gk": "Employees' Provident Fund Organisation (EPFO) functions under the Ministry of Labour and Employment, Government of India.",
+    "mcqs": [
+     {
+      "question": "How many appointment letters are to be distributed at the 21st Rozgar Mela on 2nd January 2027?",
+      "options": [
+       "More than 51,000",
+       "More than 71,000",
+       "More than 89,000",
+       "More than 1 lakh"
+      ],
+      "explanation": "Prime Minister will distribute more than 71,000 appointment letters at the 21st Rozgar Mela."
+     },
+     {
+      "question": "What is the total outlay of the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)?",
+      "options": [
+       "₹50,000 crore",
+       "₹75,500 crore",
+       "₹99,446 crore",
+       "₹1,20,000 crore"
+      ],
+      "explanation": "PM-VBRY has a total outlay of ₹99,446 crore."
+     }
+    ]
+   },
+   "bn": {
+    "title": "২১তম রোজগার মেলায় ৭১,০০০ নিয়োগপত্র বিতরণ করবেন প্রধানমন্ত্রী",
+    "one_liner": "প্রধানমন্ত্রী শ্রী নরেন্দ্র মোদী ২১তম রোজগার মেলায় ৭১,০০০-এরও বেশি নিয়োগপত্র বিতরণ করবেন এবং PM-VBRY-এর অধীনে প্রায় ৩,৯০০ কোটি টাকা প্রদান করবেন।",
+    "summary": "প্রধানমন্ত্রী শ্রী নরেন্দ্র মোদী ২ জানুয়ারি ২০২৭ তারিখে ২১তম রোজগার মেলা চলাকালীন কেন্দ্রীয় সরকারের বিভিন্ন দপ্তরের নবনিযুক্ত প্রার্থীদের মাঝে ৭১,০০০-এরও বেশি নিয়োগপত্র বিতরণ করবেন। তিনি প্রধানমন্ত্রী বিকশিত ভারত রোজগার যোজনা (PM-VBRY)-এর অধীনে প্রায় ১৬.৬ লক্ষ প্রথমবার নিযুক্ত কর্মী এবং এক লক্ষেরও বেশি নিয়োগকর্তার কাছে প্রায় ৩,৯০০ কোটি টাকা বিতরণ করবেন। ইপিএফও (EPFO)-এর মাধ্যমে বাস্তবায়িত এই প্রকল্পের মোট আর্থিক বরাদ্দ ৯৯,৪৪৬ কোটি টাকা।",
+    "points": [
+     "অনুষ্ঠানের তারিখ: ২১তম রোজগার মেলার জন্য ২ জানুয়ারি ২০২৭।",
+     "নিয়োগপত্র: নবনিযুক্ত প্রার্থীদের মাঝে ৭১,০০০-এরও বেশি বিতরণ করা হবে।",
+     "PM-VBRY বিতরণ: ১৬.৬ লক্ষ প্রথমবার নিযুক্ত কর্মী এবং এক লক্ষেরও বেশি নিয়োগকর্তার জন্য প্রায় ৩,৯০০ কোটি টাকা ছাড় করা হয়েছে।",
+     "মোট আর্থিক বরাদ্দ: PM-VBRY-এর মোট আর্থিক বরাদ্দ ৯৯,৪৪৬ কোটি টাকা।"
+    ],
+    "static_gk": "এমপ্লয়িজ প্রভিডেন্ট ফান্ড অর্গানাইজেশন (EPFO) ভারত সরকারের শ্রম ও কর্মসংস্থান মন্ত্রকের অধীনে কাজ করে।",
+    "mcqs": [
+     {
+      "question": "২ জানুয়ারি ২০২৭ তারিখে ২১তম রোজগার মেলায় কতগুলি নিয়োগপত্র বিতরণ করা হবে?",
+      "options": [
+       "৫১,০০০-এর বেশি",
+       "৭১,০০০-এর বেশি",
+       "৮৯,০০০-এর বেশি",
+       "১ লাখের বেশি"
+      ],
+      "explanation": "প্রধানমন্ত্রী ২১তম রোজগার মেলায় ৭১,০০০-এরও বেশি নিয়োগপত্র বিতরণ করবেন।"
+     },
+     {
+      "question": "প্রধানমন্ত্রী বিকশিত ভারত রোজগার যোজনা (PM-VBRY)-র মোট আর্থিক বরাদ্দ কত?",
+      "options": [
+       "৫০,০০০ কোটি টাকা",
+       "৭৫,৫০০ কোটি টাকা",
+       "৯৯,৪৪৬ কোটি টাকা",
+       "১,২০,০০০ কোটি টাকা"
+      ],
+      "explanation": "PM-VBRY-এর মোট আর্থিক বরাদ্দ হলো ৯৯,৪৪৬ কোটি টাকা।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "प्रधानमंत्री 21वें रोजगार मेले में 71,000 नियुक्ति पत्र वितरित करेंगे",
+    "one_liner": "प्रधानमंत्री श्री नरेंद्र मोदी 21वें रोजगार मेले में 71,000 से अधिक नियुक्ति पत्र वितरित करेंगे और पीएम-वीबीआरवाई (PM-VBRY) के तहत लगभग ₹3900 करोड़ वितरित करेंगे।",
+    "summary": "प्रधानमंत्री श्री नरेंद्र मोदी 2 जनवरी 2027 को 21वें रोजगार मेले के दौरान केंद्र सरकार के विभागों में नए भर्ती हुए उम्मीदवारों को 71,000 से अधिक नियुक्ति पत्र वितरित करेंगे। वह प्रधानमंत्री विकसित भारत रोजगार योजना (Pradhan Mantri Viksit Bharat Rozgar Yojana - PM-VBRY) के तहत लगभग 16.6 लाख पहली बार नौकरी पाने वाले कर्मचारियों और एक लाख से अधिक नियोक्ताओं को लगभग ₹3900 करोड़ की राशि भी वितरित करेंगे। EPFO के माध्यम से कार्यान्वित इस योजना का कुल परिव्यय ₹99,446 करोड़ है।",
+    "points": [
+     "आयोजन तिथि: 21वें रोजगार मेले के लिए 2 जनवरी 2027।",
+     "नियुक्ति पत्र: नए भर्ती हुए उम्मीदवारों को 71,000 से अधिक वितरित किए गए।",
+     "PM-VBRY वितरण: 16.6 लाख पहली बार के कर्मचारियों और एक लाख से अधिक नियोक्ताओं को लगभग ₹3,900 करोड़ जारी किए गए।",
+     "कुल परिव्यय: PM-VBRY का कुल वित्तीय परिव्यय ₹99,446 करोड़ है।"
+    ],
+    "static_gk": "कर्मचारी भविष्य निधि संगठन (Employees' Provident Fund Organisation - EPFO) भारत सरकार के श्रम और रोजगार मंत्रालय के अधीन कार्य करता है।",
+    "mcqs": [
+     {
+      "question": "2 जनवरी 2027 को 21वें रोजगार मेले में कितने नियुक्ति पत्र वितरित किए जाने हैं?",
+      "options": [
+       "51,000 से अधिक",
+       "71,000 से अधिक",
+       "89,000 से अधिक",
+       "1 लाख से अधिक"
+      ],
+      "explanation": "प्रधानमंत्री 21वें रोजगार मेले में 71,000 से अधिक नियुक्ति पत्र वितरित करेंगे।"
+     },
+     {
+      "question": "प्रधानमंत्री विकसित भारत रोजगार योजना (PM-VBRY) का कुल परिव्यय कितना है?",
+      "options": [
+       "₹50,000 करोड़",
+       "₹75,500 करोड़",
+       "₹99,446 करोड़",
+       "₹1,20,000 करोड़"
+      ],
+      "explanation": "PM-VBRY का कुल परिव्यय ₹99,446 करोड़ है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "पंतप्रधान २१ व्या रोजगार मेळाव्यात ७१,००० नियुक्तिपत्रे वाटप करणार",
+    "one_liner": "पंतप्रधान श्री नरेंद्र मोदी २१ व्या रोजगार मेळाव्यात ७१,००० हून अधिक नियुक्तिपत्रे वाटप करतील आणि पीएम-व्हीबीआरवाय (PM-VBRY) अंतर्गत सुमारे ३९०० कोटी रुपये वितरित करतील.",
+    "summary": "पंतप्रधान श्री नरेंद्र मोदी २ जानेवारी २०२७ रोजी २१ व्या रोजगार मेळाव्यात केंद्र सरकारच्या विविध विभागांमध्ये नव्याने नियुक्त झालेल्या उमेदवारांना ७१,००० हून अधिक नियुक्तिपत्रे वाटप करतील. ते प्रधानमंत्री विकसित भारत रोजगार योजना (Pradhan Mantri Viksit Bharat Rozgar Yojana - PM-VBRY) अंतर्गत सुमारे १६.६ लाख प्रथमच नोकरी मिळवणाऱ्या कर्मचाऱ्यांना आणि एक लाखांहून अधिक नियोक्त्यांना अंदाजे ३९०० कोटी रुपये वितरित करतील. EPFO मार्फत राबविल्या जाणाऱ्या या योजनेचा एकूण खर्च ९९,४४६ कोटी रुपये आहे.",
+    "points": [
+     "घटना दिनांक: २१ व्या रोजगार मेळाव्यासाठी २ जानेवारी २०२७.",
+     "नियुक्तिपत्रे: नव्याने नियुक्त झालेल्या उमेदवारांना ७१,००० हून अधिक वाटप.",
+     "पीएम-व्हीबीआरवाय (PM-VBRY) वितरण: १६.६ लाख प्रथमच नोकरी मिळवणाऱ्या कर्मचाऱ्यांना आणि एक लाखांहून अधिक नियोक्त्यांना सुमारे ३,९०० कोटी रुपये वितरित.",
+     "एकूण खर्च: पीएम-व्हीबीआरवाय (PM-VBRY) चा एकूण आर्थिक खर्च ९९,४४६ कोटी रुपये आहे."
+    ],
+    "static_gk": "कर्मचाऱ्या भविष्य निर्वाह निधी संघटना (Employees' Provident Fund Organisation - EPFO) ही भारत सरकारच्या कामगार आणि रोजगार मंत्रालयांतर्गत कार्य करते.",
+    "mcqs": [
+     {
+      "question": "२ जानेवारी २०२७ रोजी २१ व्या रोजगार मेळाव्यात किती नियुक्तिपत्रे वाटप केली जाणार आहेत?",
+      "options": [
+       "५१,००० हून अधिक",
+       "७१,००० हून अधिक",
+       "८९,००० हून अधिक",
+       "१ लाख हून अधिक"
+      ],
+      "explanation": "पंतप्रधान २१ व्या रोजगार मेळाव्यात ७१,००० हून अधिक नियुक्तिपत्रे वाटप करतील."
+     },
+     {
+      "question": "प्रधानमंत्री विकसित भारत रोजगार योजना (PM-VBRY) चा एकूण खर्च किती आहे?",
+      "options": [
+       "५०,००० कोटी रुपये",
+       "७५,५०० कोटी रुपये",
+       "९९,४४६ कोटी रुपये",
+       "१,२०,००० कोटी रुपये"
+      ],
+      "explanation": "पीएम-व्हीबीआरवाय (PM-VBRY) चा एकूण खर्च ९९,४४६ कोटी रुपये आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Labour and Employment",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Employees' Provident Fund Organisation",
+    "short": "EPFO",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "05c5ff2e4ff8",
+  "date": "2026-12-31",
+  "time": "2026-12-31T12:54+05:30",
+  "region": "gujarat",
+  "category": "national",
+  "tags": [
+   "SSC",
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Ahmedabad",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357560",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "UIDAI Expands Citizen-Centric Services with New Aadhaar Seva Kendra in Kachchh, Gujarat",
+    "one_liner": "UIDAI inaugurated a new Aadhaar Seva Kendra in Bhuj, Kachchh, Gujarat, to deliver trusted digital identity services.",
+    "summary": "The Unique Identification Authority of India (UIDAI) Regional Office Mumbai inaugurated a new Aadhaar Seva Kendra in Kachchh, Gujarat, on 31 December 2026. Located in Bhuj, the centre operates 7 days a week, offering services like enrolment, free biometric updates for children aged 5 to 17, demographic corrections, and on-site grievance redressal with modern infrastructure including wheelchair access.",
+    "points": [
+     "Location: Bhuj, Kachchh, Gujarat.",
+     "Inauguration Date: 31 December 2026.",
+     "Services: Enrolment, free biometric updates for ages 5-17, demographic corrections, and grievance redressal.",
+     "Operations: Operates 7 days a week."
+    ],
+    "static_gk": "UIDAI is a statutory authority established under the jurisdiction of the Ministry of Electronics and Information Technology, Government of India.",
+    "mcqs": [
+     {
+      "question": "Where is the newly inaugurated Aadhaar Seva Kendra located in Gujarat?",
+      "options": [
+       "Ahmedabad",
+       "Surat",
+       "Kachchh",
+       "Vadodara"
+      ],
+      "explanation": "UIDAI inaugurated a new Aadhaar Seva Kendra in Kachchh, Gujarat, on December 31, 2026."
+     },
+     {
+      "question": "Free Mandatory Biometric Updates at the ASK are intended for children in which age group?",
+      "options": [
+       "0 to 5 years",
+       "5 to 17 years",
+       "10 to 18 years",
+       "12 to 21 years"
+      ],
+      "explanation": "The updates are directed towards children aged 5 to 17 years."
+     }
+    ]
+   },
+   "bn": {
+    "title": "গুজরাটের কচ্ছে নতুন আধার সেবা কেন্দ্রের মাধ্যমে নাগরিক-কেন্দ্রিক পরিষেবার প্রসার ঘটাল ইউআইডিএআই",
+    "one_liner": "নির্ভরযোগ্য ডিজিটাল পরিচয় পরিষেবা পৌঁছে দিতে গুজরাটের কচ্ছের ভুজে একটি নতুন আধার সেবা কেন্দ্রের উদ্বোধন করল ইউআইডিএআই।",
+    "summary": "ভারতীয় অনন্য সনাক্তকরণ কর্তৃপক্ষ (UIDAI)-এর মুম্বাই আঞ্চলিক কার্যালয় ৩১ ডিসেম্বর ২০২৬ তারিখে গুজরাটের কচ্ছে একটি নতুন আধার সেবা কেন্দ্রের উদ্বোধন করেছে। ভুজে অবস্থিত এই কেন্দ্রটি সপ্তাহে ৭ দিনই খোলা থাকে এবং এখানে নথিভুক্তি, ৫ থেকে ১৭ বছর বয়সী শিশুদের জন্য বিনামূল্যে বায়োমেট্রিক আপডেট, জনপরিসংখ্যান সংক্রান্ত সংশোধন এবং হুইলচেয়ারের সুবিধাসহ আধুনিক পরিকাঠামোযুক্ত স্থানে অভিযোগ নিষ্পত্তির সুবিধা প্রদান করা হয়।",
+    "points": [
+     "অবস্থান: ভুজ, কচ্ছ, গুজরাট।",
+     "উদ্বোধনের তারিখ: ৩১ ডিসেম্বর ২০২৬।",
+     "পরিষেবাসমূহ: নথিভুক্তি, ৫-১৭ বছর বয়সীদের জন্য বিনামূল্যে বায়োমেট্রিক আপডেট, জনপরিসংখ্যান সংশোধন এবং অভিযোগ নিষ্পত্তি।",
+     "কার্যকাল: সপ্তাহে ৭ দিন খোলা থাকে।"
+    ],
+    "static_gk": "ইউআইডিএআই (UIDAI) হলো ভারত সরকারের ইলেকট্রনিক্স ও তথ্যপ্রযুক্তি মন্ত্রকের অধীনে প্রতিষ্ঠিত একটি সংবিধিবদ্ধ কর্তৃপক্ষ।",
+    "mcqs": [
+     {
+      "question": "গুজরাটে সদ্য উদ্বোধন হওয়া আধার সেবা কেন্দ্রটি কোথায় অবস্থিত?",
+      "options": [
+       "আমেদাবাদ",
+       "সুরাট",
+       "কচ্ছ",
+       "ভদোদরা"
+      ],
+      "explanation": "ইউআইডিএআই (UIDAI) ৩১ ডিসেম্বর ২০২৬ তারিখে গুজরাটের কচ্ছে একটি নতুন আধার সেবা কেন্দ্রের উদ্বোধন করেছে।"
+     },
+     {
+      "question": "আধার সেবা কেন্দ্রে বিনামূল্যে বাধ্যতামূলক বায়োমেট্রিক আপডেট কোন বয়সের শিশুদের জন্য নির্দিষ্ট করা হয়েছে?",
+      "options": [
+       "০ থেকে ৫ বছর",
+       "৫ থেকে ১৭ বছর",
+       "১০ থেকে ১৮ বছর",
+       "১২ থেকে ২১ বছর"
+      ],
+      "explanation": "এই বায়োমেট্রিক আপডেটগুলি ৫ থেকে ১৭ বছর বয়সী শিশুদের জন্য নির্দিষ্ট।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "UIDAI ने गुजरात के कच्छ में नए आधार सेवा केंद्र के साथ नागरिक-केंद्रित सेवाओं का विस्तार किया",
+    "one_liner": "UIDAI ने विश्वसनीय डिजिटल पहचान सेवाएं प्रदान करने के लिए गुजरात के कच्छ, भुज में एक नए आधार सेवा केंद्र का उद्घाटन किया।",
+    "summary": "भारतीय विशिष्ट पहचान प्राधिकरण (Unique Identification Authority of India - UIDAI) क्षेत्रीय कार्यालय मुंबई ने 31 दिसंबर 2026 को गुजरात के कच्छ में एक नए आधार सेवा केंद्र का उद्घाटन किया। भुज में स्थित यह केंद्र सप्ताह के सातों दिन संचालित होता है, जो नामांकन, 5 से 17 वर्ष की आयु के बच्चों के लिए मुफ्त बायोमेट्रिक अपडेट, जनसांख्यिकी सुधार और व्हीलचेयर पहुंच सहित आधुनिक बुनियादी ढांचे के साथ ऑन-साइट शिकायत निवारण जैसी सेवाएं प्रदान करता है।",
+    "points": [
+     "स्थान: भुज, कच्छ, गुजरात।",
+     "उद्घाटन तिथि: 31 दिसंबर 2026।",
+     "सेवाएं: नामांकन, 5-17 आयु वर्ग के लिए मुफ्त बायोमेट्रिक अपडेट, जनसांख्यिकी सुधार और शिकायत निवारण।",
+     "संचालन: सप्ताह में 7 दिन संचालित होता है।"
+    ],
+    "static_gk": "UIDAI भारत सरकार के इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय के अधिकार क्षेत्र के तहत स्थापित एक सांविधिक प्राधिकरण है।",
+    "mcqs": [
+     {
+      "question": "गुजरात में नव-उद्घाटित आधार सेवा केंद्र कहाँ स्थित है?",
+      "options": [
+       "अहमदाबाद",
+       "सूरत",
+       "कच्छ",
+       "वडोदरा"
+      ],
+      "explanation": "UIDAI ने 31 दिसंबर 2026 को गुजरात के कच्छ में एक नए आधार सेवा केंद्र का उद्घाटन किया।"
+     },
+     {
+      "question": "ASK पर मुफ्त अनिवार्य बायोमेट्रिक अपडेट किस आयु वर्ग के बच्चों के लिए हैं?",
+      "options": [
+       "0 से 5 वर्ष",
+       "5 से 17 वर्ष",
+       "10 से 18 वर्ष",
+       "12 से 21 वर्ष"
+      ],
+      "explanation": "यह अपडेट 5 से 17 वर्ष की आयु के बच्चों के लिए निर्देशित हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "युनिक आयडेंटिफिकेशन अथॉरिटी ऑफ इंडिया (UIDAI) ने गुजरातच्या कच्छमध्ये नवीन आधार सेवा केंद्रासह नागरिक-केंद्रित सेवांचा विस्तार केला",
+    "one_liner": "विश्वासू डिजिटल ओळख सेवा देण्यासाठी युआयडीएआय (UIDAI) ने गुजरातच्या कच्छमधील भुज येथे नवीन आधार सेवा केंद्राचे उद्घाटन केले.",
+    "summary": "युनिक आयडेंटिफिकेशन अथॉरिटी ऑफ इंडिया (UIDAI) च्या मुंबई प्रादेशिक कार्यालयाने ३१ डिसेंबर २०२६ रोजी गुजरातच्या कच्छमध्ये नवीन आधार सेवा केंद्राचे उद्घाटन केले. भुज येथे स्थित हे केंद्र आठवड्यातून ७ दिवस चालू असते, ज्यामध्ये नोंदणी, ५ ते १७ वर्षे वयोगटातील मुलांसाठी मोफत बायोमेट्रिक अपडेट, लोकसंख्याविषयक सुधारणा आणि व्हीलचेअर प्रवेशासह आधुनिक पायाभूत सुविधांद्वारे ऑन-साइट तक्रार निवारण यासारख्या सेवा दिल्या जातात.",
+    "points": [
+     "स्थान: भुज, कच्छ, गुजरात.",
+     "उद्घाटन दिनांक: ३१ डिसेंबर २०२६.",
+     "सेवा: नोंदणी, ५-१७ वयोगटासाठी मोफत बायोमेट्रिक अपडेट, लोकसंख्याविषयक सुधारणा आणि तक्रार निवारण.",
+     "कार्यकाळ: आठवड्यातून ७ दिवस सुरू."
+    ],
+    "static_gk": "युआयडीएआय (UIDAI) ही भारत सरकारच्या इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालयाच्या अधिकारक्षेत्रांतर्गत स्थापित केलेली वैधानिक संस्था आहे.",
+    "mcqs": [
+     {
+      "question": "गुजरातमध्ये नव्याने उद्घाटित आधार सेवा केंद्र कोठे स्थित आहे?",
+      "options": [
+       "अहमदाबाद",
+       "सुरत",
+       "कच्छ",
+       "वडोदरा"
+      ],
+      "explanation": "युआयडीएआय (UIDAI) ने ३१ डिसेंबर २०२६ रोजी गुजरातच्या कच्छमध्ये नवीन आधार सेवा केंद्राचे उद्घाटन केले."
+     },
+     {
+      "question": "आधार सेवा केंद्रावर (ASK) मोफत सक्तीचे बायोमेट्रिक अपडेट कोणत्या वयोगटातील मुलांसाठी आहे?",
+      "options": [
+       "० ते ५ वर्षे",
+       "५ ते १७ वर्षे",
+       "१० ते १८ वर्षे",
+       "१२ ते २१ वर्षे"
+      ],
+      "explanation": "हे अपडेट्स ५ ते १७ वर्षे वयोगटातील मुलांसाठी आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Unique Identification Authority of India",
+    "short": "UIDAI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
   "id": "51591bb95bdb",
   "date": "2026-12-30",
   "time": "2026-12-30T22:25+05:30",
