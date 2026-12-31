@@ -2,6 +2,81 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "1c6119f0ef23",
+   "date": "2026-12-31",
+   "time": "2027-01-01T00:01+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Railways",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357929",
+   "text": {
+    "title": "MSDE Year-End Review 2026: Skilling Achievements and PMKVY 4.0 Progress",
+    "one_liner": "MSDE's 2026 review highlights over 28.54 lakh candidates trained under PMKVY 4.0 and expansion into futuristic job roles.",
+    "summary": "The Ministry of Skill Development and Entrepreneurship released its Year-End Review for 2026, highlighting major progress in bridging skill gaps and boosting employability. Under PMKVY 4.0, over 28.54 lakh candidates were trained across 38 sectors, 36 states, and 741 districts as of 30 November 2026. The ministry also introduced 102 future-skill job roles in fields like AI and green jobs, modernised the ITI ecosystem, and certified numerous trainers and assessors.",
+    "key_points": [
+     "As of 30 November 2026, 28.54 lakh candidates were trained under PMKVY 4.0 across 38 sectors.",
+     "Fund utilisation under PMKVY 4.0 reached Rs 306.18 crore between 1 January 2026 and 30 November 2026.",
+     "A dedicated allocation of Rs 200 crore was set aside for Training of Trainers and Assessors (ToT & ToA).",
+     "In Session 2026, 14.62 lakh trainees enrolled across 12,892 ITIs in 36 States/UTs."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many candidates were trained under PMKVY 4.0 as of 30 November 2026 according to the MSDE 2026 review?",
+     "options": [
+      "14.62 lakh",
+      "28.54 lakh",
+      "34,227",
+      "10.29 lakh"
+     ],
+     "answer": 1,
+     "explanation": "A total of 28.54 lakh candidates have been trained under PMKVY 4.0 across 38 sectors as of 30 November 2026."
+    },
+    {
+     "question": "What fund amount was utilised under PMKVY 4.0 between 1 January 2026 and 30 November 2026?",
+     "options": [
+      "Rs 306.18 crore",
+      "Rs 200 crore",
+      "Rs 7,394 crore",
+      "Rs 38,424 crore"
+     ],
+     "answer": 0,
+     "explanation": "Funds amounting to Rs 306.18 crore were utilised under PMKVY 4.0 during the specified period in 2026."
+    }
+   ],
+   "mcq": {
+    "question": "How many candidates were trained under PMKVY 4.0 as of 30 November 2026 according to the MSDE 2026 review?",
+    "options": [
+     "14.62 lakh",
+     "28.54 lakh",
+     "34,227",
+     "10.29 lakh"
+    ],
+    "answer": 1,
+    "explanation": "A total of 28.54 lakh candidates have been trained under PMKVY 4.0 across 38 sectors as of 30 November 2026."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "MSDE Year-End Review 2026: Skilling Achievements and PMKVY 4.0 Progress",
+    "one_liner": "MSDE's 2026 review highlights over 28.54 lakh candidates trained under PMKVY 4.0 and expansion into futuristic job roles.",
+    "summary": "The Ministry of Skill Development and Entrepreneurship released its Year-End Review for 2026, highlighting major progress in bridging skill gaps and boosting employability. Under PMKVY 4.0, over 28.54 lakh candidates were trained across 38 sectors, 36 states, and 741 districts as of 30 November 2026. The ministry also introduced 102 future-skill job roles in fields like AI and green jobs, modernised the ITI ecosystem, and certified numerous trainers and assessors.",
+    "key_points": [
+     "As of 30 November 2026, 28.54 lakh candidates were trained under PMKVY 4.0 across 38 sectors.",
+     "Fund utilisation under PMKVY 4.0 reached Rs 306.18 crore between 1 January 2026 and 30 November 2026.",
+     "A dedicated allocation of Rs 200 crore was set aside for Training of Trainers and Assessors (ToT & ToA).",
+     "In Session 2026, 14.62 lakh trainees enrolled across 12,892 ITIs in 36 States/UTs."
+    ]
+   }
+  },
+  {
    "id": "ee9b4aa07279",
    "date": "2026-12-31",
    "time": "2026-12-31T20:05+05:30",
