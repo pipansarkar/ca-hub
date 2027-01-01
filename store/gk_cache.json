@@ -1220,7 +1220,7 @@
 "facts": []
 },
 "organisation:True:ministry of youth affairs and sports": {
-"at": "2026-11-29",
+"at": "2027-01-01",
 "facts": []
 },
 "organisation:True:indian olympic association": {
@@ -6345,5 +6345,41 @@
 "hi": "एशियाटिक सोसायटी की स्थापना: 1784"
 }
 ]
+},
+"organisation:True:indian cybercrime coordination centre": {
+"at": "2027-01-01",
+"facts": []
+},
+"organisation:True:csir-national environmental engineering research institute": {
+"at": "2027-01-01",
+"facts": []
+},
+"organisation:True:employees’ provident fund organisation": {
+"at": "2027-01-01",
+"facts": []
+},
+"organisation:True:national safai karamcharis finance & development corporation": {
+"at": "2027-01-01",
+"facts": []
+},
+"country:False:guyana": {
+"at": "2027-01-01",
+"facts": [
+{
+"en": "Capital of Guyana: Georgetown",
+"bn": "গায়ানা-এর রাজধানী: জর্জটাউন",
+"hi": "गयाना की राजधानी: जॉर्जटाउन",
+"mr": "गयाना ची राजधानी: जॉर्जटाउन"
+},
+{
+"en": "Currency of Guyana: Guyanese dollar",
+"hi": "गयाना की मुद्रा: गयानी डॉलर",
+"mr": "गयाना चे चलन: गयानीझ डॉलर"
+}
+]
+},
+"organisation:True:investor education and protection fund authority": {
+"at": "2027-01-01",
+"facts": []
 }
 }
