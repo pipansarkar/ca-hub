@@ -1,5 +1,344 @@
 [
  {
+  "id": "8d3e1bd9d07b",
+  "date": "2027-01-01",
+  "time": "2027-01-01T11:50+05:30",
+  "region": "national",
+  "category": "environment",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358019",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Government Notifies Greenhouse Gas Emission Targets for Iron Sector",
+    "one_liner": "The government has notified Greenhouse Gas Emission Intensity targets for the iron and steel sector under the Indian Carbon Market.",
+    "summary": "The Ministry of Environment, Forest and Climate Change notified Greenhouse Gas Emission Intensity targets for the iron and steel sector under the Carbon Credit Trading Scheme. Issued on 29.12.2026, the notification brings 255 obligated entities into the compliance mechanism of the Indian Carbon Market. With this addition, the market now covers a total of 745 obligated entities across major emission-intensive industries in India to align industrial growth with the net-zero pathway.",
+    "points": [
+     "Notification issued on 29.12.2026 for the iron and steel sector.",
+     "Brings 255 obligated entities under the Indian Carbon Market compliance mechanism.",
+     "Total obligated entities across emission-intensive industries now stand at 745.",
+     "Carbon Credit Trading Scheme provides the framework for compliance and offset mechanisms."
+    ],
+    "static_gk": "The Carbon Credit Trading Scheme (CCTS) was notified by the Government of India in 2023.",
+    "mcqs": [
+     {
+      "question": "How many total obligated entities are covered under the Indian Carbon Market after the new notification?",
+      "options": [
+       "255",
+       "745",
+       "282",
+       "208"
+      ],
+      "explanation": "The inclusion of 255 iron and steel entities brought the total number of obligated entities under the Indian Carbon Market to 745."
+     },
+     {
+      "question": "When was the Greenhouse Gas Emission Intensity targets notification for the iron and steel sector issued?",
+      "options": [
+       "29.12.2026",
+       "01.01.2027",
+       "31.12.2026",
+       "01.10.2025"
+      ],
+      "explanation": "The notification regarding the iron and steel sector targets was issued on 29.12.2026."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সরকার লোহা খাতের জন্য গ্রিনহাউস গ্যাস নির্গমন লক্ষ্যমাত্রা ঘোষণা করেছে",
+    "one_liner": "ভারতীয় কার্বন বাজারের অধীনে লোহা ও ইস্পাত খাতের জন্য গ্রিনহাউস গ্যাস নির্গমন তীব্রতা লক্ষ্যমাত্রা ঘোষণা করেছে সরকার।",
+    "summary": "পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রক (Ministry of Environment, Forest and Climate Change) কার্বন ক্রেডিট ট্রেডিং স্কিম (Carbon Credit Trading Scheme)-এর অধীনে লোহা ও ইস্পাত খাতের জন্য গ্রিনহাউস গ্যাস নির্গমন তীব্রতা লক্ষ্যমাত্রা ঘোষণা করেছে। ২৯.১২.২০২৬ তারিখে জারি করা এই বিজ্ঞপ্তির মাধ্যমে ২৫৫টি বাধ্যবাধকতাযুক্ত সংস্থাকে ভারতীয় কার্বন বাজারের কমপ্লায়েন্স মেকানিজমের আওতায় আনা হয়েছে। এই সংযোজনের ফলে ভারতের প্রধান নির্গমন-তীব্র শিল্পগুলির মধ্যে এখন মোট ৭৪৫টি বাধ্যবাধকতাযুক্ত সংস্থা এই বাজারের আওতাভুক্ত হলো, যা শিল্প বৃদ্ধিকে নেট-জিরো পথের সাথে সামঞ্জস্যপূর্ণ করে তুলবে।",
+    "points": [
+     "লোহা ও ইস্পাত খাতের জন্য ২৯.১২.২০২৬ তারিখে বিজ্ঞপ্তি জারি করা হয়েছে।",
+     "ভারতীয় কার্বন বাজারের কমপ্লায়েন্স মেকানিজমের আওতায় ২৫৫টি বাধ্যবাধকতাযুক্ত সংস্থাকে আনা হয়েছে।",
+     "নির্গমন-তীব্র শিল্পগুলিতে মোট বাধ্যবাধকতাযুক্ত সংস্থার সংখ্যা এখন দাঁড়িয়েছে ৭৪৫-এ।",
+     "কার্বন ক্রেডিট ট্রেডিং স্কিম কমপ্লায়েন্স এবং অফসেট মেকানিজমের জন্য পরিকাঠামো প্রদান করে।"
+    ],
+    "static_gk": "কার্বন ক্রেডিট ট্রেডিং স্কিম (CCTS) ২০২৩ সালে ভারত সরকার কর্তৃক বিজ্ঞাপিত হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "নতুন বিজ্ঞপ্তির পর ভারতীয় কার্বন বাজারের অধীনে মোট কতটি বাধ্যবাধকতাযুক্ত সংস্থা অন্তর্ভুক্ত রয়েছে?",
+      "options": [
+       "২৫৫",
+       "৭৪৫",
+       "২৮২",
+       "২০৮"
+      ],
+      "explanation": "লোহা ও ইস্পাত খাতের ২৫৫টি সংস্থাকে অন্তর্ভুক্ত করার ফলে ভারতীয় কার্বন বাজারের অধীনে মোট বাধ্যবাধকতাযুক্ত সংস্থার সংখ্যা ৭৪৫টিতে পৌঁছেছে।"
+     },
+     {
+      "question": "লোহা ও ইস্পাত খাতের জন্য গ্রিনহাউস গ্যাস নির্গমন তীব্রতার লক্ষ্যমাত্রার বিজ্ঞপ্তি কবে জারি করা হয়েছিল?",
+      "options": [
+       "২৯.১২.২০২৬",
+       "০১.০১.২০২৭",
+       "৩১.১২.২০২৬",
+       "০১.১০.২০২৫"
+      ],
+      "explanation": "লোহা ও ইস্পাত খাতের লক্ষ্যমাত্রা সংক্রান্ত বিজ্ঞপ্তিটি ২৯.১২.২০২৬ তারিখে জারি করা হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सरकार ने लौह क्षेत्र के लिए ग्रीनहाउस गैस उत्सर्जन लक्ष्यों को अधिसूचित किया",
+    "one_liner": "सरकार ने भारतीय कार्बन बाजार के तहत लौह और इस्पात क्षेत्र के लिए ग्रीनहाउस गैस उत्सर्जन तीव्रता लक्ष्यों को अधिसूचित किया है।",
+    "summary": "पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय ने कार्बन क्रेडिट ट्रेडिंग स्कीम के तहत लौह और इस्पात क्षेत्र के लिए ग्रीनहाउस गैस उत्सर्जन तीव्रता लक्ष्यों को अधिसूचित किया। 29.12.2026 को जारी इस अधिसूचना के माध्यम से 255 अनुपालन इकाइयों को भारतीय कार्बन बाजार के अनुपालन तंत्र के अंतर्गत लाया गया है। इस प्रविष्टि के साथ, बाजार में अब भारत के प्रमुख उत्सर्जन-सघन उद्योगों से कुल 745 अनुपालन इकाइयां शामिल हो चुकी हैं, ताकि औद्योगिक विकास को नेट-जीरो मार्ग के साथ संरेखित किया जा सके।",
+    "points": [
+     "लौह और इस्पात क्षेत्र के लिए 29.12.2026 को अधिसूचना जारी की गई।",
+     "भारतीय कार्बन बाजार अनुपालन तंत्र के तहत 255 अनुपालन इकाइयों को लाया गया।",
+     "उत्सर्जन-सघन उद्योगों में कुल अनुपालन इकाइयों की संख्या अब 745 हो गई है।",
+     "कार्बन क्रेडिट ट्रेडिंग स्कीम अनुपालन और ऑफसेट तंत्र के लिए रूपरेखा प्रदान करती है।"
+    ],
+    "static_gk": "कार्बन क्रेडिट ट्रेडिंग स्कीम (CCTS) को भारत सरकार द्वारा 2023 में अधिसूचित किया गया था।",
+    "mcqs": [
+     {
+      "question": "नई अधिसूचना के बाद भारतीय कार्बन बाजार के तहत कुल कितनी अनुपालन इकाइयां कवर की गई हैं?",
+      "options": [
+       "255",
+       "745",
+       "282",
+       "208"
+      ],
+      "explanation": "255 लौह और इस्पात इकाइयों के शामिल होने से भारतीय कार्बन बाजार के तहत कुल अनुपालन इकाइयों की संख्या 745 हो गई।"
+     },
+     {
+      "question": "लौह और इस्पात क्षेत्र के लिए ग्रीनहाउस गैस उत्सर्जन तीव्रता लक्ष्यों की अधिसूचना कब जारी की गई थी?",
+      "options": [
+       "29.12.2026",
+       "01.01.2027",
+       "31.12.2026",
+       "01.10.2025"
+      ],
+      "explanation": "लौह और इस्पात क्षेत्र के लक्ष्यों से संबंधित अधिसूचना 29.12.2026 को जारी की गई थी।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "लोह क्षेत्रासाठी सरकारने हरितगृह वायू उत्सर्जन लक्ष्यांची अधिसूचना जारी केली",
+    "one_liner": "भारतीय कार्बन बाजारांतर्गत सरकारने लोह आणि स्टिल क्षेत्रासाठी हरितगृह वायू उत्सर्जन तीव्रता उद्दिष्टे अधिसूचित केली आहेत.",
+    "summary": "पर्यावरण, वन आणि हवामान बदल मंत्रालयाने कार्बन क्रेडिट ट्रेडिंग स्कीम (Carbon Credit Trading Scheme) अंतर्गत लोह आणि स्टिल क्षेत्रासाठी हरितगृह वायू उत्सर्जन तीव्रता उद्दिष्टे अधिसूचित केली आहेत. २९.१२.२०२६ रोजी जारी केलेली ही अधिसूचना २५५ बंधनकारक घटकांना भारतीय कार्बन बाजाराच्या अनुपालन यंत्रणेत आणते. या जोडणीसह, बाजारात आता भारतातील प्रमुख उत्सर्जन-केंद्रित उद्योगांमधील एकूण ७४५ बंधनकारक घटक समाविष्ट आहेत, जे औद्योगिक वाढीला नेट-झिरो मार्गाशी सुसंगत करतात.",
+    "points": [
+     "लोह आणि स्टिल क्षेत्रासाठी २९.१२.२०२६ रोजी अधिसूचना जारी केली.",
+     "भारतीय कार्बन बाजार अनुपालन यंत्रणेअंतर्गत २५५ बंधनकारक घटकांना समाविष्ट केले.",
+     "उत्सर्जन-केंद्रित उद्योगांमधील एकूण बंधनकारक घटक आता ७४५ झाले आहेत.",
+     "कार्बन क्रेडिट ट्रेडिंग स्कीम अनुपालन आणि ऑफसेट यंत्रणेसाठी चौकट पुरवते."
+    ],
+    "static_gk": "कार्बन क्रेडिट ट्रेडिंग स्कीम (CCTS) भारताच्या सरकार tर्फे २०२३ मध्ये अधिसूचित करण्यात आली होती.",
+    "mcqs": [
+     {
+      "question": "नवीन अधिसूचनेसह भारतीय कार्बन बाजारांतर्गत एकूण किती बंधनकारक घटक समाविष्ट आहेत?",
+      "options": [
+       "२५५",
+       "७४५",
+       "२८२",
+       "२०८"
+      ],
+      "explanation": "२५५ लोह आणि स्टिल घटकांच्या समावेशामुळे भारतीय कार्बन बाजारांतर्गत बंधनकारक घटकांची एकूण संख्या ७४५ झाली."
+     },
+     {
+      "question": "लोह आणि स्टिल क्षेत्रासाठी हरितगृह वायू उत्सर्जन तीव्रता लक्ष्यांची अधिसूचना कधी जारी करण्यात आली?",
+      "options": [
+       "२९.१२.२०२६",
+       "०१.०१.२०२७",
+       "३१.१२.२०२६",
+       "०१.१०.२०२५"
+      ],
+      "explanation": "लोह आणि स्टिल क्षेत्राच्या लक्ष्यांसंबंधीची अधिसूचना २९.१२.२०२६ रोजी जारी करण्यात आली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Environment, Forest and Climate Change",
+    "short": "MoEFCC",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "32667b675e5d",
+  "date": "2027-01-01",
+  "time": "2027-01-01T11:50+05:30",
+  "region": "national",
+  "category": "banking",
+  "tags": [
+   "Bank",
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "IRDAI",
+  "source_url": "https://irdai.gov.in/documents/37343/366347/Press+Release+-+IRDAI+proposes+Policyholder-Centric+Reforms+in+Insurance+Products%2C+Claims+and+Grievance+Redressal.pdf/665f49dd-b186-4e4c-7393-16d1d079b773?version=1.0&t=1798782321999&download=true",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "IRDAI Proposes Policyholder-Centric Reforms in Insurance Sector",
+    "one_liner": "IRDAI approved exposure drafts to implement policyholder-centric reforms covering products, claims management, and grievance redressal during its 139th meeting.",
+    "summary": "In its 139th meeting held on 29th December 2026, the Insurance Regulatory and Development Authority of India approved exposure drafts for reforms in insurance products, claims management, and grievance redressal. The proposals include simplified policy wordings, real-time claim tracking, standardized health insurance formats, transformation of Bima Bharosa into a multilingual digital platform, and operationalizing the Public Insurance Registry under the Sabka Bima Sabki Raksha Act, 2025.",
+    "points": [
+     "Approved during IRDAI's 139th meeting held on 29th December 2026.",
+     "Proposes standardizing policy wordings, coverage, and exclusions.",
+     "Promotes wider adoption of the National Health Claims Exchange in health insurance.",
+     "Aims to operationalize the Public Insurance Registry for consent-based access to data."
+    ],
+    "static_gk": "The headquarters of the Insurance Regulatory and Development Authority of India (IRDAI) is located in Hyderabad, Telangana.",
+    "mcqs": [
+     {
+      "question": "Which meeting of IRDAI approved the issuance of the consultation paper on policyholder-centric reforms?",
+      "options": [
+       "135th Meeting",
+       "137th Meeting",
+       "139th Meeting",
+       "140th Meeting"
+      ],
+      "explanation": "IRDAI approved the policyholder-centric reforms during its 139th Meeting held on 29th December 2026."
+     },
+     {
+      "question": "What is proposed to be transformed into an integrated, multilingual digital platform for grievances?",
+      "options": [
+       "Bima Bharosa",
+       "Public Insurance Registry",
+       "National Health Claims Exchange",
+       "Integrated Regulatory System"
+      ],
+      "explanation": "The release states that Bima Bharosa is proposed to be transformed into an integrated, multilingual digital platform."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বিমা খাতে নীতিগ্রাহক-কেন্দ্রিক সংস্কারের প্রস্তাব করেছে আইআরডিএআই",
+    "one_liner": "আইআরডিএআই (IRDAI)-এর ১৩৯তম বৈঠকে পণ্য, দাবি ব্যবস্থাপনা এবং অভিযোগ প্রতিকার কভার করে নীতিগ্রাহক-কেন্দ্রিক সংস্কার বাস্তবায়নের জন্য এক্সপোজার ড্রাফট অনুমোদিত হয়েছে।",
+    "summary": "২০২৬ সালের ২৯শে ডিসেম্বর অনুষ্ঠিত ১৩৯তম বৈঠকে বিমা নিয়ন্ত্রণ ও উন্নয়ন কর্তৃপক্ষ (IRDAI) বিমা পণ্য, দাবি ব্যবস্থাপনা এবং অভিযোগ প্রতিকারে সংস্কারের জন্য এক্সপোজার ড্রাফট অনুমোদন করেছে। প্রস্তাবগুলির মধ্যে রয়েছে সরলীকৃত নীতির শব্দচয়ন, রিয়েল-টাইম ক্লেম ট্র্যাকিং, প্রমিত স্বাস্থ্য বিমা ফর্ম্যাট, বিমা ভরসা-কে একটি বহুভাষিক ডিজিটাল প্ল্যাটফর্মে রূপান্তর এবং সবকা বিমা সবকি রক্ষা আইন, ২০২৫ (Sabka Bima Sabki Raksha Act, 2025)-এর অধীনে পাবলিক ইন্স্যুরেন্স রেজিস্ট্রি চালু করা।",
+    "points": [
+     "২০২৬ সালের ২৯শে ডিসেম্বর অনুষ্ঠিত আইআরডিএআই (IRDAI)-এর ১৩৯তম বৈঠকে অনুমোদিত হয়েছে।",
+     "নীতির শব্দচয়ন, কভারেজ এবং বাদ দেওয়ার বিষয়গুলিকে প্রমিত করার প্রস্তাব করা হয়েছে।",
+     "স্বাস্থ্য বিমায় ন্যাশনাল হেলথ ক্লেম এক্সচেঞ্জ-এর ব্যাপক গ্রহণের প্রচার করে।",
+     "ডেটাতে সম্মতি-ভিত্তিক অ্যাক্সেসের জন্য পাবলিক ইন্স্যুরেন্স রেজিস্ট্রি চালু করার লক্ষ্য রয়েছে।"
+    ],
+    "static_gk": "বিমা নিয়ন্ত্রণ ও উন্নয়ন কর্তৃপক্ষ (IRDAI)-এর সদর দপ্তর তেলঙ্গানার হায়দ্রাবাদে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "নীতিগ্রাহক-কেন্দ্রিক সংস্কার বিষয়ক পরামর্শপত্র জারির অনুমোদন আইআরডিএআই (IRDAI)-এর কোন বৈঠকে দেওয়া হয়েছে?",
+      "options": [
+       "১৩৫তম বৈঠক",
+       "১৩৭তম বৈঠক",
+       "১৩৯তম বৈঠক",
+       "১৪০তম বৈঠক"
+      ],
+      "explanation": "আইআরডিএআই (IRDAI) ২০২৬ সালের ২৯শে ডিসেম্বর অনুষ্ঠিত তাদের ১৩৯তম বৈঠকে নীতিগ্রাহক-কেন্দ্রিক সংস্কারের অনুমোদন দিয়েছে।"
+     },
+     {
+      "question": "অভিযোগের জন্য কোনটিকে একটি সমন্বিত, বহুভাষিক ডিজিটাল প্ল্যাটফর্মে রূপান্তরিত করার প্রস্তাব করা হয়েছে?",
+      "options": [
+       "বিমা ভরসা",
+       "পাবলিক ইন্স্যুরেন্স রেজিস্ট্রি",
+       "ন্যাশনাল হেলথ ক্লেম এক্সচেঞ্জ",
+       "ইন্টিগ্রেটেড রেগুলেটরি সিস্টেম"
+      ],
+      "explanation": "বিজ্ঞপ্তিতে বলা হয়েছে যে বিমা ভরসা-কে একটি সমন্বিত, বহুভাষিক ডিজিটাল প্ল্যাটফর্মে রূপান্তরিত করার প্রস্তাব করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "IRDAI ने बीमा क्षेत्र में पॉलिसीधारक-केंद्रित सुधारों का प्रस्ताव रखा",
+    "one_liner": "IRDAI ने अपनी 139वीं बैठक के दौरान उत्पादों, दावों के प्रबंधन और शिकायत निवारण को कवर करते हुए पॉलिसीधारक-केंद्रित सुधारों को लागू करने के लिए परामर्श पत्रों (एक्सपोजर ड्राफ्ट) को मंजूरी दी।",
+    "summary": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) ने 29 दिसंबर 2026 को आयोजित अपनी 139वीं बैठक में बीमा उत्पादों, दावा प्रबंधन और शिकायत निवारण में सुधारों के लिए एक्सपोजर ड्राफ्ट को मंजूरी दी। प्रस्तावों में सरलीकृत पॉलिसी शब्दावली, वास्तविक समय में दावा ट्रैकिंग, मानकीकृत स्वास्थ्य बीमा प्रारूप, बीमा भरोसा को एक बहुभाषी डिजिटल मंच में बदलना, और सबका बीमा सबकी रक्षा अधिनियम, 2025 के तहत सार्वजनिक बीमा रजिस्ट्री का संचालन करना शामिल है।",
+    "points": [
+     "29 दिसंबर 2026 को आयोजित IRDAI की 139वीं बैठक के दौरान स्वीकृत।",
+     "पॉलिसी की शब्दावली, कवरेज और बहिष्करण को मानकीकृत करने का प्रस्ताव करता है।",
+     "स्वास्थ्य बीमा में राष्ट्रीय स्वास्थ्य दावा एक्सचेंज को व्यापक रूप से अपनाने को बढ़ावा देता है।",
+     "डेटा तक सहमति-आधारित पहुंच के लिए सार्वजनिक बीमा रजिस्ट्री का संचालन करना है।"
+    ],
+    "static_gk": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) का मुख्यालय हैदराबाद, तेलंगाना में स्थित है।",
+    "mcqs": [
+     {
+      "question": "IRDAI की किस बैठक में पॉलिसीधारक-केंद्रित सुधारों पर परामर्श पत्र जारी करने को मंजूरी दी गई?",
+      "options": [
+       "135वीं बैठक",
+       "137वीं बैठक",
+       "139वीं बैठक",
+       "140वीं बैठक"
+      ],
+      "explanation": "IRDAI ने 29 दिसंबर 2026 को आयोजित अपनी 139वीं बैठक के दौरान पॉलिसीधारक-केंद्रित सुधारों को मंजूरी दी।"
+     },
+     {
+      "question": "शिकायतों के लिए एक एकीकृत, बहुभाषी डिजिटल मंच में किसे बदलने का प्रस्ताव है?",
+      "options": [
+       "बीमा भरोसा (Bima Bharosa)",
+       "सार्वजनिक बीमा रजिस्ट्री (Public Insurance Registry)",
+       "राष्ट्रीय स्वास्थ्य दावा एक्सचेंज (National Health Claims Exchange)",
+       "एकीकृत विनियामक प्रणाली (Integrated Regulatory System)"
+      ],
+      "explanation": "विज्ञप्ति में कहा गया है कि बीमा भरोसा को एक एकीकृत, बहुभाषी डिजिटल मंच में बदलने का प्रस्ताव है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "IRDAI ने विमा क्षेत्रात पॉलिसीधारक-केंद्रित सुधारणा प्रस्तावित केल्या",
+    "one_liner": "IRDAI ने आपल्या १३९ व्या बैठकीत उत्पादने, दाव्यांचे व्यवस्थापन आणि तक्रार निवारण यांचा समावेश असलेल्या पॉलिसीधारक-केंद्रित सुधारणा लागू करण्यासाठी मंजुरी दिली.",
+    "summary": "भारतीय विमा नियामक आणि विकास प्राधिकरणाने (IRDAI) २९ डिसेंबर २०२६ रोजी झालेल्या आपल्या १३९ व्या बैठकीत विमा उत्पादने, दाव्यांचे व्यवस्थापन आणि तक्रार निवारण मधील सुधारणांसाठी मसुद्यांना मंजुरी दिली. प्रस्तावांमध्ये सुलभ धोरण शब्दरचना, रिअल-टाइम दावा ट्रॅकिंग, मानकीकृत आरोग्य विमा स्वरूप, 'बिमा भरोसा'चे बहुभाषिक डिजिटल प्लॅटफॉर्ममध्ये रूपांतरण आणि सबका बिमा सबकी रक्षा कायदा, २०२५ अंतर्गत सार्वजनिक विमा नोंदणी कार्यान्वित करणे समाविष्ट आहे.",
+    "points": [
+     "२९ डिसेंबर २०२६ रोजी झालेल्या IRDAI च्या १३९ व्या बैठकीत मंजूर.",
+     "धोरण शब्दरचना, व्याप्ती आणि वगळण्याचे नियम मानकीकृत करण्याचा प्रस्ताव.",
+     "आरोग्य विम्यात राष्ट्रीय आरोग्य दावा एक्सचेंजचा व्यापक स्वीकार वाढवणे.",
+     "डेटामध्ये संमती-आधारित प्रवेशासाठी सार्वजनिक विमा नोंदणी कार्यान्वित करणे हा उद्देश."
+    ],
+    "static_gk": "भारतीय विमा नियामक आणि विकास प्राधिकरणाचे (IRDAI) मुख्यालय तेलंगणातील हैदराबाद येथे आहे.",
+    "mcqs": [
+     {
+      "question": "IRDAI च्या कोणत्या बैठकीत पॉलिसीधारक-केंद्रित सुधारणांवरील सल्लामसलत कागदपत्र जारी करण्यास मंजुरी दिली?",
+      "options": [
+       "१३५ वी बैठक",
+       "१३७ वी बैठक",
+       "१३९ वी बैठक",
+       "१४० वी बैठक"
+      ],
+      "explanation": "IRDAI ने २९ डिसेंबर २०२६ रोजी झालेल्या आपल्या १३९ व्या बैठकीत पॉलिसीधारक-केंद्रित सुधारणांना मंजुरी दिली."
+     },
+     {
+      "question": "तक्रारींसाठी एकात्मिक, बहुभाषिक डिजिटल प्लॅटफॉर्ममध्ये रूपांतरित करण्याचा प्रस्ताव कशाचा आहे?",
+      "options": [
+       "बिमा भरोसा",
+       "सार्वजनिक विमा नोंदणी",
+       "राष्ट्रीय आरोग्य दावा एक्सचेंज",
+       "एकात्मिक नियामक प्रणाली"
+      ],
+      "explanation": "अहवालानुसार 'बिमा भरोसा'चे एकात्मिक, बहुभाषिक डिजिटल प्लॅटफॉर्ममध्ये रूपांतरित करण्याचा प्रस्ताव आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Insurance Regulatory and Development Authority of India",
+    "short": "IRDAI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Insurance Regulatory and Development Authority: Hyderabad",
+    "hi": "बीमा विनियामक और विकास प्राधिकरण का मुख्यालय: हैदराबाद",
+    "mr": "विमा नियामक आणि विकास प्राधिकरण चे मुख्यालय: हैदराबाद"
+   }
+  ]
+ },
+ {
   "id": "28403f8b1cf9",
   "date": "2027-01-01",
   "time": "2027-01-01T00:01+05:30",

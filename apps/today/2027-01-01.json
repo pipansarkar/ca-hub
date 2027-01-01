@@ -2,6 +2,157 @@
  "date": "2027-01-01",
  "items": [
   {
+   "id": "8d3e1bd9d07b",
+   "date": "2027-01-01",
+   "time": "2027-01-01T11:50+05:30",
+   "category": "environment",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358019",
+   "text": {
+    "title": "Government Notifies Greenhouse Gas Emission Targets for Iron Sector",
+    "one_liner": "The government has notified Greenhouse Gas Emission Intensity targets for the iron and steel sector under the Indian Carbon Market.",
+    "summary": "The Ministry of Environment, Forest and Climate Change notified Greenhouse Gas Emission Intensity targets for the iron and steel sector under the Carbon Credit Trading Scheme. Issued on 29.12.2026, the notification brings 255 obligated entities into the compliance mechanism of the Indian Carbon Market. With this addition, the market now covers a total of 745 obligated entities across major emission-intensive industries in India to align industrial growth with the net-zero pathway.",
+    "key_points": [
+     "Notification issued on 29.12.2026 for the iron and steel sector.",
+     "Brings 255 obligated entities under the Indian Carbon Market compliance mechanism.",
+     "Total obligated entities across emission-intensive industries now stand at 745.",
+     "Carbon Credit Trading Scheme provides the framework for compliance and offset mechanisms."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many total obligated entities are covered under the Indian Carbon Market after the new notification?",
+     "options": [
+      "255",
+      "745",
+      "282",
+      "208"
+     ],
+     "answer": 1,
+     "explanation": "The inclusion of 255 iron and steel entities brought the total number of obligated entities under the Indian Carbon Market to 745."
+    },
+    {
+     "question": "When was the Greenhouse Gas Emission Intensity targets notification for the iron and steel sector issued?",
+     "options": [
+      "29.12.2026",
+      "01.01.2027",
+      "31.12.2026",
+      "01.10.2025"
+     ],
+     "answer": 0,
+     "explanation": "The notification regarding the iron and steel sector targets was issued on 29.12.2026."
+    }
+   ],
+   "mcq": {
+    "question": "How many total obligated entities are covered under the Indian Carbon Market after the new notification?",
+    "options": [
+     "255",
+     "745",
+     "282",
+     "208"
+    ],
+    "answer": 1,
+    "explanation": "The inclusion of 255 iron and steel entities brought the total number of obligated entities under the Indian Carbon Market to 745."
+   },
+   "gk": [],
+   "importance": 8,
+   "en": {
+    "title": "Government Notifies Greenhouse Gas Emission Targets for Iron Sector",
+    "one_liner": "The government has notified Greenhouse Gas Emission Intensity targets for the iron and steel sector under the Indian Carbon Market.",
+    "summary": "The Ministry of Environment, Forest and Climate Change notified Greenhouse Gas Emission Intensity targets for the iron and steel sector under the Carbon Credit Trading Scheme. Issued on 29.12.2026, the notification brings 255 obligated entities into the compliance mechanism of the Indian Carbon Market. With this addition, the market now covers a total of 745 obligated entities across major emission-intensive industries in India to align industrial growth with the net-zero pathway.",
+    "key_points": [
+     "Notification issued on 29.12.2026 for the iron and steel sector.",
+     "Brings 255 obligated entities under the Indian Carbon Market compliance mechanism.",
+     "Total obligated entities across emission-intensive industries now stand at 745.",
+     "Carbon Credit Trading Scheme provides the framework for compliance and offset mechanisms."
+    ]
+   }
+  },
+  {
+   "id": "32667b675e5d",
+   "date": "2027-01-01",
+   "time": "2027-01-01T11:50+05:30",
+   "category": "banking",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "Bank",
+    "UPSC",
+    "State PSC",
+    "SSC"
+   ],
+   "source_name": "IRDAI",
+   "source_url": "https://irdai.gov.in/documents/37343/366347/Press+Release+-+IRDAI+proposes+Policyholder-Centric+Reforms+in+Insurance+Products%2C+Claims+and+Grievance+Redressal.pdf/665f49dd-b186-4e4c-7393-16d1d079b773?version=1.0&t=1798782321999&download=true",
+   "text": {
+    "title": "IRDAI Proposes Policyholder-Centric Reforms in Insurance Sector",
+    "one_liner": "IRDAI approved exposure drafts to implement policyholder-centric reforms covering products, claims management, and grievance redressal during its 139th meeting.",
+    "summary": "In its 139th meeting held on 29th December 2026, the Insurance Regulatory and Development Authority of India approved exposure drafts for reforms in insurance products, claims management, and grievance redressal. The proposals include simplified policy wordings, real-time claim tracking, standardized health insurance formats, transformation of Bima Bharosa into a multilingual digital platform, and operationalizing the Public Insurance Registry under the Sabka Bima Sabki Raksha Act, 2025.",
+    "key_points": [
+     "Approved during IRDAI's 139th meeting held on 29th December 2026.",
+     "Proposes standardizing policy wordings, coverage, and exclusions.",
+     "Promotes wider adoption of the National Health Claims Exchange in health insurance.",
+     "Aims to operationalize the Public Insurance Registry for consent-based access to data."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which meeting of IRDAI approved the issuance of the consultation paper on policyholder-centric reforms?",
+     "options": [
+      "135th Meeting",
+      "137th Meeting",
+      "139th Meeting",
+      "140th Meeting"
+     ],
+     "answer": 2,
+     "explanation": "IRDAI approved the policyholder-centric reforms during its 139th Meeting held on 29th December 2026."
+    },
+    {
+     "question": "What is proposed to be transformed into an integrated, multilingual digital platform for grievances?",
+     "options": [
+      "Bima Bharosa",
+      "Public Insurance Registry",
+      "National Health Claims Exchange",
+      "Integrated Regulatory System"
+     ],
+     "answer": 0,
+     "explanation": "The release states that Bima Bharosa is proposed to be transformed into an integrated, multilingual digital platform."
+    }
+   ],
+   "mcq": {
+    "question": "Which meeting of IRDAI approved the issuance of the consultation paper on policyholder-centric reforms?",
+    "options": [
+     "135th Meeting",
+     "137th Meeting",
+     "139th Meeting",
+     "140th Meeting"
+    ],
+    "answer": 2,
+    "explanation": "IRDAI approved the policyholder-centric reforms during its 139th Meeting held on 29th December 2026."
+   },
+   "gk": [
+    "Headquarters of Insurance Regulatory and Development Authority: Hyderabad"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "IRDAI Proposes Policyholder-Centric Reforms in Insurance Sector",
+    "one_liner": "IRDAI approved exposure drafts to implement policyholder-centric reforms covering products, claims management, and grievance redressal during its 139th meeting.",
+    "summary": "In its 139th meeting held on 29th December 2026, the Insurance Regulatory and Development Authority of India approved exposure drafts for reforms in insurance products, claims management, and grievance redressal. The proposals include simplified policy wordings, real-time claim tracking, standardized health insurance formats, transformation of Bima Bharosa into a multilingual digital platform, and operationalizing the Public Insurance Registry under the Sabka Bima Sabki Raksha Act, 2025.",
+    "key_points": [
+     "Approved during IRDAI's 139th meeting held on 29th December 2026.",
+     "Proposes standardizing policy wordings, coverage, and exclusions.",
+     "Promotes wider adoption of the National Health Claims Exchange in health insurance.",
+     "Aims to operationalize the Public Insurance Registry for consent-based access to data."
+    ]
+   }
+  },
+  {
    "id": "28403f8b1cf9",
    "date": "2027-01-01",
    "time": "2027-01-01T00:01+05:30",

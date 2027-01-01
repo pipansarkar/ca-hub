@@ -5,6 +5,81 @@
    "date": "2026-12-31",
    "items": [
     {
+     "id": "30adc7d35a1f",
+     "date": "2026-12-31",
+     "time": "2027-01-01T11:50+05:30",
+     "category": "national",
+     "region": "odisha",
+     "state": "Odisha",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "PIB Bhubaneswar",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358022",
+     "text": {
+      "title": "Road Infrastructure Projects Inagurated in Western Odisha",
+      "one_liner": "Union Minister Nitin Gadkari inaugurated and laid foundation stones for 13 road infrastructure projects worth over ₹3,500 crore in Odisha.",
+      "summary": "Union Minister for Road Transport and Highways Shri Nitin Gadkari inaugurated and laid foundation stones for 13 landmark road infrastructure projects spanning approximately 280 km across five National Highways in Sambalpur, Western Odisha. Valued at over ₹3,500 crore, these projects include the 3-lane bridge over the IB River on NH-49, a 6-lane flyover in the elephant corridor on NH-55, the Greenfield Sambalpur Bypass, and four underpasses at blackspots on NH-53.",
+      "key_points": [
+       "Projects span approximately 280 km across five National Highways.",
+       "Total investment involves more than ₹3,500 crore in Western Odisha.",
+       "Includes a 3-lane standalone bridge over the IB River on NH-49.",
+       "Includes the Greenfield Sambalpur Bypass budgeted at ₹1,521 crore."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the total investment amount for the road infrastructure projects launched in Western Odisha?",
+       "options": [
+        "Over ₹1,500 crore",
+        "Over ₹2,500 crore",
+        "Over ₹3,500 crore",
+        "Over ₹5,300 crore"
+       ],
+       "answer": 2,
+       "explanation": "The infrastructure projects in Western Odisha involve an investment of over ₹3,500 crore."
+      },
+      {
+       "question": "On which National Highway is the 3-lane standalone bridge over the IB River constructed?",
+       "options": [
+        "NH-53",
+        "NH-55",
+        "NH-49",
+        "NH-10"
+       ],
+       "answer": 2,
+       "explanation": "The 3-lane standalone bridge over the IB River is constructed on the Kanaktora–Jharsuguda section of NH-49."
+      }
+     ],
+     "mcq": {
+      "question": "What is the total investment amount for the road infrastructure projects launched in Western Odisha?",
+      "options": [
+       "Over ₹1,500 crore",
+       "Over ₹2,500 crore",
+       "Over ₹3,500 crore",
+       "Over ₹5,300 crore"
+      ],
+      "answer": 2,
+      "explanation": "The infrastructure projects in Western Odisha involve an investment of over ₹3,500 crore."
+     },
+     "gk": [],
+     "importance": 7,
+     "en": {
+      "title": "Road Infrastructure Projects Inagurated in Western Odisha",
+      "one_liner": "Union Minister Nitin Gadkari inaugurated and laid foundation stones for 13 road infrastructure projects worth over ₹3,500 crore in Odisha.",
+      "summary": "Union Minister for Road Transport and Highways Shri Nitin Gadkari inaugurated and laid foundation stones for 13 landmark road infrastructure projects spanning approximately 280 km across five National Highways in Sambalpur, Western Odisha. Valued at over ₹3,500 crore, these projects include the 3-lane bridge over the IB River on NH-49, a 6-lane flyover in the elephant corridor on NH-55, the Greenfield Sambalpur Bypass, and four underpasses at blackspots on NH-53.",
+      "key_points": [
+       "Projects span approximately 280 km across five National Highways.",
+       "Total investment involves more than ₹3,500 crore in Western Odisha.",
+       "Includes a 3-lane standalone bridge over the IB River on NH-49.",
+       "Includes the Greenfield Sambalpur Bypass budgeted at ₹1,521 crore."
+      ]
+     }
+    },
+    {
      "id": "1c6119f0ef23",
      "date": "2026-12-31",
      "time": "2027-01-01T00:01+05:30",
