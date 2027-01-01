@@ -1,5 +1,956 @@
 [
  {
+  "id": "8224a0cce5d9",
+  "date": "2027-01-01",
+  "time": "2027-01-01T23:39+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358332",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Union Cabinet Approves Jal Jeevan Mission 2.0 Outlay of ₹8.69 Lakh Crore",
+    "one_liner": "Union Cabinet approved Jal Jeevan Mission 2.0 extending the scheme till December 2028 with an enhanced outlay of ₹8.69 lakh crore.",
+    "summary": "The Union Cabinet approved Jal Jeevan Mission 2.0 on 10 March 2026, extending the rural drinking water mission until December 2028 with a total outlay of ₹8.69 lakh crore. Over 16 crore rural households now possess tap water connections, covering more than 82% of rural households compared to 3.23 crore in 2019. The revamped mission introduces institutional reforms, digital public infrastructure, and inter-ministerial convergences for sustainable water access.",
+    "points": [
+     "Jal Jeevan Mission 2.0 approved by Union Cabinet on 10 March 2026.",
+     "Total enhanced outlay of ₹8.69 lakh crore, including ₹3.59 lakh crore central assistance.",
+     "Mission extended until December 2028.",
+     "Over 16 crore rural households have tap water connections as of December 2026."
+    ],
+    "static_gk": "Jal Jeevan Mission was originally launched on 15 August 2019.",
+    "mcqs": [
+     {
+      "question": "What is the total outlay approved for Jal Jeevan Mission 2.0?",
+      "options": [
+       "₹5.00 lakh crore",
+       "₹8.69 lakh crore",
+       "₹3.59 lakh crore",
+       "₹10.50 lakh crore"
+      ],
+      "explanation": "The Union Cabinet approved Jal Jeevan Mission 2.0 with an enhanced total outlay of ₹8.69 lakh crore."
+     },
+     {
+      "question": "Until which year has the Jal Jeevan Mission 2.0 been extended?",
+      "options": [
+       "December 2027",
+       "December 2028",
+       "March 2029",
+       "December 2030"
+      ],
+      "explanation": "The Mission has been extended till December 2028."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কেন্দ্রীয় মন্ত্রীসভা ৮.৬৯ লক্ষ কোটি টাকার ব্যয়ে জল জীবন মিশন ২.০ (Jal Jeevan Mission 2.0)-এর অনুমোদন দিল",
+    "one_liner": "কেন্দ্রীয় মন্ত্রীসভা ৮.৬৯ লক্ষ কোটি টাকার বর্ধিত ব্যয়ে ২০২৮ সালের ডিসেম্বর পর্যন্ত এই প্রকল্পটির মেয়াদ বাড়িয়ে জল জীবন মিশন ২.০ (Jal Jeevan Mission 2.0) অনুমোদন করেছে।",
+    "summary": "কেন্দ্রীয় মন্ত্রীসভা ১০ মার্চ ২০২৬ তারিখে জল জীবন মিশন ২.০ (Jal Jeevan Mission 2.0) অনুমোদন করেছে, যার ফলে গ্রামীণ পানীয় জল মিশনটির মেয়াদ ৮.৬৯ লক্ষ কোটি টাকার মোট ব্যয়ে ২০২৮ সালের ডিসেম্বর পর্যন্ত বাড়ানো হয়েছে। ২০১৯ সালে ৩.২৩ কোটি পরিবারের তুলনায় বর্তমানে ১৬ কোটিরও বেশি গ্রামীণ পরিবারে কলের জলের সংযোগ রয়েছে, যা গ্রামীণ পরিবারের ৮২ শতাংশেরও বেশি কভার করে। পরিমার্জিত এই মিশনটি টেকসই জল সংযোগের জন্য প্রাতিষ্ঠানিক সংস্কার, ডিজিটাল পাবলিক ইনফ্রাস্ট্রাকচার এবং আন্তঃমন্ত্রণালয় অভিসারণ চালু করেছে।",
+    "points": [
+     "১০ মার্চ ২০২৬ তারিখে কেন্দ্রীয় মন্ত্রীসভা দ্বারা জল জীবন মিশন ২.০ (Jal Jeevan Mission 2.0) অনুমোদিত হয়েছে।",
+     "৩.৫৯ লক্ষ কোটি টাকার কেন্দ্রীয় সহায়তা সহ মোট ৮.৬৯ লক্ষ কোটি টাকার বর্ধিত ব্যয়।",
+     "মিশনের মেয়াদ ২০২৮ সালের ডিসেম্বর পর্যন্ত বাড়ানো হয়েছে।",
+     "ডিসেম্বর ২০২৬ পর্যন্ত ১৬ কোটিরও বেশি গ্রামীণ পরিবারে কলের জলের সংযোগ রয়েছে।"
+    ],
+    "static_gk": "জল জীবন মিশন মূলত ২০১৯ সালের ১৫ আগস্ট চালু করা হয়েছিল।",
+    "mcqs": [
+     {
+      "question": "জল জীবন মিশন ২.০ (Jal Jeevan Mission 2.0)-এর জন্য অনুমোদিত মোট ব্যয় কত?",
+      "options": [
+       "৫.০০ লক্ষ কোটি টাকা",
+       "৮.৬৯ লক্ষ কোটি টাকা",
+       "৩.৫৯ লক্ষ কোটি টাকা",
+       "১০.৫০ লক্ষ কোটি টাকা"
+      ],
+      "explanation": "কেন্দ্রীয় মন্ত্রীসভা ৮.৬৯ লক্ষ কোটি টাকার বর্ধিত মোট ব্যয়ে জল জীবন মিশন ২.০ (Jal Jeevan Mission 2.0) অনুমোদন করেছে।"
+     },
+     {
+      "question": "জল জীবন মিশন ২.০ (Jal Jeevan Mission 2.0)-এর মেয়াদ কোন বছর পর্যন্ত বাড়ানো হয়েছে?",
+      "options": [
+       "ডিসেম্বর ২০২৭",
+       "ডিসেম্বর ২০২৮",
+       "মার্চ ২০২৯",
+       "ডিসেম্বর ২০৩০"
+      ],
+      "explanation": "এই মিশনের মেয়াদ ২০২৮ সালের ডিসেম্বর পর্যন্ত বাড়ানো হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय मंत्रिमंडल ने जल जीवन मिशन 2.0 के लिए 8.69 लाख करोड़ रुपये के परिव्यय को मंजूरी दी",
+    "one_liner": "केंद्रीय मंत्रिमंडल ने जल जीवन मिशन 2.0 (Jal Jeevan Mission 2.0) को मंजूरी दे दी है, जिसके तहत इस योजना को दिसंबर 2028 तक बढ़ा दिया गया है और इसका कुल परिव्यय बढ़ाकर 8.69 लाख करोड़ रुपये कर दिया गया है।",
+    "summary": "केंद्रीय मंत्रिमंडल ने 10 मार्च 2026 को जल जीवन मिशन 2.0 को मंजूरी दी, जिससे ग्रामीण पेयजल मिशन को दिसंबर 2028 तक बढ़ा दिया गया और इसका कुल परिव्यय 8.69 लाख करोड़ रुपये कर दिया गया। 2019 में 3.23 करोड़ की तुलना में अब 16 करोड़ से अधिक ग्रामीण परिवारों के पास नल से जल के कनेक्शन हैं, जो ग्रामीण परिवारों के 82% से अधिक को कवर करते हैं। इस संशोधित मिशन में सतत जल पहुंच के लिए संस्थागत सुधार, डिजिटल सार्वजनिक बुनियादी ढांचा और अंतर-मंत्रालयी अभिसरण शामिल हैं।",
+    "points": [
+     "जल जीवन मिशन 2.0 को केंद्रीय मंत्रिमंडल द्वारा 10 मार्च 2026 को मंजूरी दी गई।",
+     "कुल संवर्धित परिव्यय 8.69 लाख करोड़ रुपये है, जिसमें 3.59 लाख करोड़ रुपये की केंद्रीय सहायता शामिल है।",
+     "इस मिशन को दिसंबर 2028 तक बढ़ा दिया गया है।",
+     "दिसंबर 2026 तक 16 करोड़ से अधिक ग्रामीण परिवारों के पास नल के पानी के कनेक्शन हैं।"
+    ],
+    "static_gk": "जल जीवन मिशन मूल रूप से 15 अगस्त 2019 को शुरू किया गया था।",
+    "mcqs": [
+     {
+      "question": "जल जीवन मिशन 2.0 के लिए स्वीकृत कुल परिव्यय कितना है?",
+      "options": [
+       "5.00 लाख करोड़ रुपये",
+       "8.69 लाख करोड़ रुपये",
+       "3.59 लाख करोड़ रुपये",
+       "10.50 लाख करोड़ रुपये"
+      ],
+      "explanation": "केंद्रीय मंत्रिमंडल ने 8.69 लाख करोड़ रुपये के संवर्धित कुल परिव्यय के साथ जल जीवन मिशन 2.0 को मंजूरी दी।"
+     },
+     {
+      "question": "जल जीवन मिशन 2.0 को किस वर्ष तक बढ़ाया गया है?",
+      "options": [
+       "दिसंबर 2027",
+       "दिसंबर 2028",
+       "मार्च 2029",
+       "दिसंबर 2030"
+      ],
+      "explanation": "इस मिशन को दिसंबर 2028 तक बढ़ा दिया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्रीय मंत्रिमंडळाने ₹8.69 लाख कोटींच्या जल जीवन मिशन 2.0 च्या खर्चास मंजुरी दिली",
+    "one_liner": "केंद्रीय मंत्रिमंडळाने जल जीवन मिशन 2.0 (Jal Jeevan Mission 2.0) ला मंजुरी दिली असून, ₹8.69 लाख कोटींच्या वाढीव खर्चासह ही योजना डिसेंबर 2028 पर्यंत वाढवण्यात आली आहे.",
+    "summary": "केंद्रीय मंत्रिमंडळाने 10 मार्च 2026 रोजी जल जीवन मिशन 2.0 ला मंजुरी दिली, ज्या अंतर्गत ग्रामीण पेयजल मिशन डिसेंबर 2028 पर्यंत वाढवण्यात आले असून एकूण खर्च ₹8.69 लाख कोटी आहे. 2019 मधील 3.23 कोटींच्या तुलनेत आता 16 कोटींहून अधिक ग्रामीण कुटुंबांकडे नळ जोडणी आहे, जी 82% पेक्षा जास्त ग्रामीण कुटुंबांना कव्हर करते. या सुधारित मिशनमध्ये शाश्वत पाणी प्रवेशासाठी संस्थात्मक सुधारणा, डिजिटल सार्वजनिक पायाभूत सुविधा आणि आंतर-मंत्रालयीन अभिसरण यांचा समावेश आहे.",
+    "points": [
+     "केंद्रीय मंत्रिमंडळाद्वारे 10 मार्च 2026 रोजी जल जीवन मिशन 2.0 मंजूर.",
+     "₹3.59 लाख कोटींच्या केंद्रीय सहाय्यासह एकूण ₹8.69 लाख कोटींचा वर्धित खर्च.",
+     "मिशन डिसेंबर 2028 पर्यंत वाढवले.",
+     "डिसेंबर 2026 पर्यंत 16 कोटींहून अधिक ग्रामीण कुटुंबांकडे नळाद्वारे पाणी जोडणी आहे."
+    ],
+    "static_gk": "जल जीवन मिशनची मूळ सुरुवात 15 ऑगस्ट 2019 रोजी झाली होती.",
+    "mcqs": [
+     {
+      "question": "जल जीवन मिशन 2.0 साठी मंजूर झालेला एकूण खर्च किती आहे?",
+      "options": [
+       "₹5.00 लाख कोटी",
+       "₹8.69 लाख कोटी",
+       "₹3.59 लाख कोटी",
+       "₹10.50 लाख कोटी"
+      ],
+      "explanation": "केंद्रीय मंत्रिमंडळाने जल जीवन मिशन 2.0 ला ₹8.69 लाख कोटींच्या वर्धित एकूण खर्चासह मंजुरी दिली."
+     },
+     {
+      "question": "जल जीवन मिशन 2.0 कोणत्या वर्षापर्यंत वाढवण्यात आले आहे?",
+      "options": [
+       "डिसेंबर 2027",
+       "डिसेंबर 2028",
+       "मार्च 2029",
+       "डिसेंबर 2030"
+      ],
+      "explanation": "हे मिशन डिसेंबर 2028 पर्यंत वाढवण्यात आले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Jal Shakti",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Union Cabinet",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 10,
+  "gk": []
+ },
+ {
+  "id": "4ab27fef05da",
+  "date": "2027-01-01",
+  "time": "2027-01-01T23:39+05:30",
+  "region": "meghalaya",
+  "category": "sports",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358330",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Union Sports Minister and Meghalaya CM Review National Games Preparations",
+    "one_liner": "Union Sports Minister Dr. Mansukh Mandaviya and Meghalaya CM Conrad K. Sangma reviewed preparations for the upcoming National Games.",
+    "summary": "Union Minister of Youth Affairs and Sports Dr. Mansukh Mandaviya and Meghalaya Chief Minister Conrad K. Sangma jointly reviewed the preparations for the forthcoming National Games. The meeting focused on international standards, seamless inter-departmental coordination, and timely completion of sporting venues. Officials stressed that the Games will serve as a platform for identifying potential Indian Olympians for the 2036 Olympic Games while boosting regional tourism.",
+    "points": [
+     "Review meeting chaired jointly by Union Sports Minister Dr. Mansukh Mandaviya and Meghalaya CM Conrad K. Sangma.",
+     "Attended by IOA President Gagan Narang and other senior officials.",
+     "Aims to prepare athletes for the 2036 Olympic Games.",
+     "Emphasises infrastructure completion and international technical standards."
+    ],
+    "static_gk": "The headquarters of the Indian Olympic Association is located in New Delhi.",
+    "mcqs": [
+     {
+      "question": "Who is the Union Minister of Youth Affairs and Sports who reviewed the National Games preparations?",
+      "options": [
+       "Anurag Thakur",
+       "Dr. Mansukh Mandaviya",
+       "Gajendra Singh Shekhawat",
+       "Virendra Kumar"
+      ],
+      "explanation": "Union Minister of Youth Affairs and Sports Dr. Mansukh Mandaviya reviewed the preparations."
+     },
+     {
+      "question": "Which state is hosting the upcoming National Games reviewed in the meeting?",
+      "options": [
+       "Assam",
+       "Meghalaya",
+       "Tripura",
+       "Manipur"
+      ],
+      "explanation": "The meeting reviewed preparations for the National Games in Meghalaya."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কেন্দ্রীয় ক্রীড়ামন্ত্রী এবং মেঘালয়ের মুখ্যমন্ত্রী জাতীয় গেমসের প্রস্তুতি পর্যালোচনা করলেন",
+    "one_liner": "কেন্দ্রীয় ক্রীড়ামন্ত্রী ড. মনসুখ মাণ্ডবিয়া এবং মেঘালয়ের মুখ্যমন্ত্রী কনরাড কে. সাংমা আসন্ন জাতীয় গেমসের প্রস্তুতি পর্যালোচনা করেছেন।",
+    "summary": "কেন্দ্রীয় যুব বিষয়ক ও ক্রীড়ামন্ত্রী ড. মনসুখ মাণ্ডবিয়া এবং মেঘালয়ের মুখ্যমন্ত্রী কনরাড কে. সাংমা যৌথভাবে আসন্ন জাতীয় গেমসের প্রস্তুতি পর্যালোচনা করেছেন। বৈঠকে আন্তর্জাতিক মান, সুচারু আন্তঃবিভাগীয় সমন্বয় এবং ক্রীড়া ভেন্যুগুলির সময়মতো সমাপ্তির ওপর জোর দেওয়া হয়। আধিকারিকরা জোর দিয়েছিলেন যে এই গেমসটি আঞ্চলিক পর্যটনকে চাঙ্গা করার পাশাপাশি ২০৩৬ সালের অলিম্পিক গেমসের জন্য সম্ভাব্য ভারতীয় অলিম্পিক வீரர்களை চিহ্নিত করার একটি প্ল্যাটফর্ম হিসেবে কাজ করবে।",
+    "points": [
+     "কেন্দ্রীয় ক্রীড়ামন্ত্রী ড. মনসুখ মাণ্ডবিয়া এবং মেঘালয়ের মুখ্যমন্ত্রী কনরাড কে. সাংমা যৌথভাবে পর্যালোচনা বৈঠকটির সভাপতিত্ব করেন।",
+     "আইওএ (IOA) সভাপতি গগন নারাং এবং অন্যান্য উচ্চপদস্থ আধিকারিকরা উপস্থিত ছিলেন।",
+     "২০৩৬ সালের অলিম্পিক গেমসের জন্য ক্রীড়াবিদদের প্রস্তুত করার লক্ষ্য রয়েছে।",
+     "পরিকাঠামো সম্পন্ন করা এবং আন্তর্জাতিক প্রযুক্তিগত মানগুলির ওপর জোর দেওয়া হয়েছে।"
+    ],
+    "static_gk": "ভারতীয় অলিম্পিক অ্যাসোসিয়েশনের (IOA) সদর দফতর নতুন দিল্লিতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "জাতীয় গেমসের প্রস্তুতি পর্যালোচনা করা কেন্দ্রীয় যুব বিষয়ক ও ক্রীড়ামন্ত্রী কে?",
+      "options": [
+       "অনুরাগ ঠাকুর",
+       "ড. মনসুখ মাণ্ডবিয়া",
+       "গজেন্দ্র সিং শেখাওয়াত",
+       "বীরেন্দ্র কুমার"
+      ],
+      "explanation": "কেন্দ্রীয় যুব বিষয়ক ও ক্রীড়ামন্ত্রী ড. মনসুখ মাণ্ডবিয়া প্রস্তুতি পর্যালোচনা করেছেন।"
+     },
+     {
+      "question": "বৈঠকে পর্যালোচনা করা আসন্ন জাতীয় গেমস কোন রাজ্য আয়োজন করছে?",
+      "options": [
+       "আসাম",
+       "মেঘালয়",
+       "ত্রিপুরা",
+       "মণিপুর"
+      ],
+      "explanation": "বৈঠকে মেঘালয়ে জাতীয় গেমসের প্রস্তুতি পর্যালোচনা করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय खेल मंत्री और मेघालय के मुख्यमंत्री ने राष्ट्रीय खेलों की तैयारियों की समीक्षा की",
+    "one_liner": "केंद्रीय खेल मंत्री डॉ. मनसुख मांडविया और मेघालय के मुख्यमंत्री कॉनराड के. संगमा ने आगामी राष्ट्रीय खेलों की तैयारियों की समीक्षा की।",
+    "summary": "युवा मामले और खेल मंत्री डॉ. मनसुख मांडविया और मेघालय के मुख्यमंत्री कॉनराड के. संगमा ने आगामी राष्ट्रीय खेलों की तैयारियों की संयुक्त रूप से समीक्षा की। बैठक का ध्यान अंतरराष्ट्रीय मानकों, निर्बाध अंतर-विभागीय समन्वय और खेल स्थलों के समय पर पूरा होने पर केंद्रित था। अधिकारियों ने इस बात पर जोर दिया कि ये खेल क्षेत्रीय पर्यटन को बढ़ावा देते हुए 2036 के ओलंपिक खेलों के लिए संभावित भारतीय ओलंपियनों की पहचान करने के लिए एक मंच के रूप में काम करेंगे।",
+    "points": [
+     "समीक्षा बैठक की अध्यक्षता संयुक्त रूप से केंद्रीय खेल मंत्री डॉ. मनसुख मांडविया और मेघालय के मुख्यमंत्री कॉनराड के. संगमा ने की।",
+     "इसमें IOA के अध्यक्ष गगन नारंग और अन्य वरिष्ठ अधिकारी शामिल हुए।",
+     "इसका उद्देश्य 2036 के ओलंपिक खेलों के लिए एथलीटों को तैयार करना है।",
+     "बुनियादी ढांचे को पूरा करने और अंतरराष्ट्रीय तकनीकी मानकों पर जोर दिया गया है।"
+    ],
+    "static_gk": "भारतीय ओलंपिक संघ (IOA) का मुख्यालय नई दिल्ली में स्थित है।",
+    "mcqs": [
+     {
+      "question": "युवा मामलों और खेल के केंद्रीय मंत्री कौन हैं जिन्होंने राष्ट्रीय खेलों की तैयारियों की समीक्षा की?",
+      "options": [
+       "अनुराग ठाकुर",
+       "डॉ. मनसुख मांडविया",
+       "गजेंद्र सिंह शेखावत",
+       "वीरेंद्र कुमार"
+      ],
+      "explanation": "युवा मामलों और खेल मंत्री डॉ. मनसुख मांडविया ने तैयारियों की समीक्षा की।"
+     },
+     {
+      "question": "बैठक में समीक्षा किए गए आगामी राष्ट्रीय खेलों की मेजबानी कौन सा राज्य कर रहा है?",
+      "options": [
+       "असम",
+       "मेघालय",
+       "त्रिपुरा",
+       "मणिपुर"
+      ],
+      "explanation": "बैठक में मेघालय में होने वाले राष्ट्रीय खेलों की तैयारियों की समीक्षा की गई।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्रीय क्रीडा मंत्री आणि मेघालयचे मुख्यमंत्री यांच्याकडून राष्ट्रीय क्रीडा स्पर्धांच्या तयारीचा आढावा",
+    "one_liner": "केंद्रीय क्रीडा मंत्री डॉ. मनसुख मांडविया आणि मेघालयचे मुख्यमंत्री कॉनराड के. संगमा यांनी आगामी राष्ट्रीय क्रीडा स्पर्धांच्या तयारीचा आढावा घेतला.",
+    "summary": "केंद्रीय युवा व्यवहार आणि क्रीडा मंत्री डॉ. मनसुख मांडविया आणि मेघालयचे मुख्यमंत्री कॉनराड के. संगमा यांनी आगामी राष्ट्रीय क्रीडा स्पर्धांच्या तयारीचा संयुक्तपणे आढावा घेतला. बैठकीत आंतरराष्ट्रीय मानके, अखंड आंतर-विभागीय समन्वय आणि क्रीडा स्थळांच्या वेळेत पूर्णतेवर लक्ष केंद्रित करण्यात आले. अधिकाऱ्यांनी भर दिला की या स्पर्धा 2036 च्या ऑलिम्पिक खेळांसाठी संभाव्य भारतीय ऑलिम्पियन ओळखण्यासाठी एक व्यासपीठ म्हणून काम करतील आणि क्षेत्रीय पर्यटन वाढवतील.",
+    "points": [
+     "केंद्रीय क्रीडा मंत्री डॉ. मनसुख मांडविया आणि मेघालयचे मुख्यमंत्री कॉनराड के. संगमा यांच्या संयुक्त अध्यक्षतेखाली आढावा बैठक.",
+     "IOA चे अध्यक्ष गगन नारंग आणि इतर वरिष्ठ अधिकारी उपस्थित होते.",
+     "2036 ऑलिम्पिक खेळांसाठी खेळाडूंना तयार करण्याचे उद्दिष्ट.",
+     "पायाभूत सुविधा पूर्ण करण्यावर आणि आंतरराष्ट्रीय तांत्रिक मानकांवर भर."
+    ],
+    "static_gk": "भारतीय ऑलिम्पिक असोसिएशनचे (IOA) मुख्यालय नवी दिल्ली येथे आहे.",
+    "mcqs": [
+     {
+      "question": "राष्ट्रीय क्रीडा स्पर्धांच्या तयारीचा आढावा घेणारे केंद्रीय युवा व्यवहार आणि क्रीडा मंत्री कोण आहेत?",
+      "options": [
+       "अनुराग ठाकूर",
+       "डॉ. मनसुख मांडविया",
+       "गजेंद्र सिंग शेखावत",
+       "वीरेंद्र कुमार"
+      ],
+      "explanation": "केंद्रीय युवा व्यवहार आणि क्रीडा मंत्री डॉ. मनसुख मांडविया यांनी तयारीचा आढावा घेतला."
+     },
+     {
+      "question": "कोणते राज्य बैठकीत आढावा घेतलेल्या आगामी राष्ट्रीय क्रीडा स्पर्धांचे यजमानपद भूषवत आहे?",
+      "options": [
+       "आसाम",
+       "मेघालय",
+       "त्रिपुरा",
+       "मणिपूर"
+      ],
+      "explanation": "या बैठकीत मेघालयातील राष्ट्रीय क्रीडा स्पर्धांच्या तयारीचा आढावा घेण्यात आला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Youth Affairs and Sports",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Meghalaya",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Indian Olympic Association",
+    "short": "IOA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Meghalaya: Shillong",
+    "bn": "মেঘালয়-এর রাজধানী: শিলং",
+    "hi": "मेघालय की राजधानी: शिलांग",
+    "mr": "मेघालय ची राजधानी: शिलाँग"
+   },
+   {
+    "en": "Headquarters of Indian Olympic Association: New Delhi",
+    "bn": "ভারতীয় অলিম্পিক অ্যাসোসিয়েশন-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "भारतीय ओलम्पिक संघ का मुख्यालय: नई दिल्ली",
+    "mr": "भारतीय ऑलिंपिक संघ चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Indian Olympic Association was established in 1927",
+    "bn": "ভারতীয় অলিম্পিক অ্যাসোসিয়েশন প্রতিষ্ঠিত হয় 1927 সালে",
+    "hi": "भारतीय ओलम्पिक संघ की स्थापना: 1927",
+    "mr": "भारतीय ऑलिंपिक संघ ची स्थापना: 1927"
+   }
+  ]
+ },
+ {
+  "id": "c5aafc028334",
+  "date": "2027-01-01",
+  "time": "2027-01-01T23:39+05:30",
+  "region": "gujarat",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC",
+   "WBCS"
+  ],
+  "source_name": "PIB Ahmedabad",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358331",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Commemorative Postage Stamp Released on 1000th Anniversary of Modhera Sun Temple",
+    "one_liner": "A commemorative postage stamp was released to mark the 1,000th anniversary of the Modhera Sun Temple in Gujarat.",
+    "summary": "Gujarat Chief Minister Bhupendrabhai Patel and Union Minister for Culture and Tourism Gajendra Singh Shekhawat released a commemorative postage stamp on the completion of 1,000 years of the Modhera Sun Temple in Mehsana district, Gujarat. The release took place during the 'Swabhiman Suryotsav' ceremony. The ₹5 stamp honours the temple's architectural brilliance, historical legacy, and status on UNESCO's World Heritage Tentative List.",
+    "points": [
+     "Released during the 'Swabhiman Suryotsav' ceremony on 1 January 2027.",
+     "Modhera Sun Temple is located in Mehsana district of Gujarat.",
+     "Commemorative postage stamp priced at ₹5.",
+     "Modhera Sun Temple is currently on UNESCO's World Heritage Tentative List."
+    ],
+    "static_gk": "Modhera Sun Temple is situated on the banks of the Pushpavati river in Gujarat.",
+    "mcqs": [
+     {
+      "question": "In which district of Gujarat is the Modhera Sun Temple located?",
+      "options": [
+       "Ahmedabad",
+       "Mehsana",
+       "Surat",
+       "Kutch"
+      ],
+      "explanation": "The Modhera Sun Temple is located in Mehsana district of Gujarat."
+     },
+     {
+      "question": "What is the denomination price of the commemorative postage stamp issued for the Modhera Sun Temple?",
+      "options": [
+       "₹2",
+       "₹5",
+       "₹10",
+       "₹20"
+      ],
+      "explanation": "The commemorative postage stamp is priced at ₹5."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মোদহেরার সূর্য মন্দিরের ১০০০তম বার্ষিকীতে স্মারক ডাকটিকিট প্রকাশ করা হয়েছে",
+    "one_liner": "গুজরাটের মোদহেরার সূর্য মন্দিরের ১,০০০তম বার্ষিকী উপলক্ষে একটি স্মারক ডাকটিকিট প্রকাশ করা হয়েছে।",
+    "summary": "গুজরাটের মেহসানা জেলায় মোদহেরার সূর্য মন্দিরের ১,০০০ বছর পূর্তি উপলক্ষে গুজরাটের মুখ্যমন্ত্রী ভূপেন্দ্রভাই প্যাটেল এবং কেন্দ্রীয় সংস্কৃতি ও পর্যটন মন্ত্রী গজেন্দ্র সিং শেখাওয়াত একটি স্মারক ডাকটিকিট প্রকাশ করেছেন। 'স্বাভিমান সূর্যোৎসব' অনুষ্ঠানের সময় এই প্রকাশনাটি অনুষ্ঠিত হয়। ৫ টাকার এই ডাকটিকিটটি মন্দিরের স্থাপত্যের উজ্জ্বলতা, ঐতিহাসিক ঐতিহ্য এবং ইউনেস্কোর (UNESCO) বিশ্ব ঐতিহ্যবাহী স্থানের অস্থায়ী তালিকার মর্যাদাকে সম্মান জানায়।",
+    "points": [
+     "১ জানুয়ারি ২০২৭ তারিখে 'স্বাভিমান সূর্যোৎসব' অনুষ্ঠানের সময় এটি প্রকাশিত হয়।",
+     "মোদহেরার সূর্য মন্দির গুজরাটের মেহসানা জেলায় অবস্থিত।",
+     "স্মারক ডাকটিকিটের মূল্য ৫ টাকা নির্ধারিত হয়েছে।",
+     "মোদহেরার সূর্য মন্দির বর্তমানে ইউনেস্কো (UNESCO)-র বিশ্ব ঐতিহ্যবাহী স্থানের অস্থায়ী তালিকায় রয়েছে।"
+    ],
+    "static_gk": "মোদহেরার সূর্য মন্দির গুজরাটের পুষ্পবতী নদীর তীরে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "মোদহেরার সূর্য মন্দির গুজরাটের কোন জেলায় অবস্থিত?",
+      "options": [
+       "আমেদাবাদ",
+       "মেহসানা",
+       "সুরাট",
+       "কচ্ছ"
+      ],
+      "explanation": "মোদহেরার সূর্য মন্দির গুজরাটের মেহসানা জেলায় অবস্থিত।"
+     },
+     {
+      "question": "মোদহেরার সূর্য মন্দিরের জন্য জারি করা স্মারক ডাকটিকিটের মূল্য কত?",
+      "options": [
+       "২ টাকা",
+       "৫ টাকা",
+       "১০ টাকা",
+       "২০ টাকা"
+      ],
+      "explanation": "স্মারক ডাকটিকিটের মূল্য ৫ টাকা।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मोढेरा सूर्य मंदिर की 1000वीं वर्षगांठ परस्मारक डाक टिकट जारी",
+    "one_liner": "गुजरात में मोढेरा सूर्य मंदिर की 1,000वीं वर्षगांठ के उपलक्ष्य में एक स्मारक डाक टिकट जारी किया गया।",
+    "summary": "गुजरात के मुख्यमंत्री भूपेंद्रभाई पटेल और केंद्रीय संस्कृति एवं पर्यटन मंत्री गजेंद्र सिंह शेखावत ने गुजरात के महिसागर/मेहसाणा जिले में मोढेरा सूर्य मंदिर के 1,000 वर्ष पूरे होने पर एक स्मारक डाक टिकट जारी किया। यह विमोचन 'स्वाभिमान सूर्योत्सव' समारोह के दौरान हुआ। 5 रुपये का यह डाक टिकट मंदिर की वास्तुकला की भव्यता, ऐतिहासिक विरासत और UNESCO की विश्व धरोहर की अस्थायी सूची में इसके स्थान को सम्मानित करता है।",
+    "points": [
+     "1 जनवरी 2027 को 'स्वाभिमान सूर्योत्सव' समारोह के दौरान जारी किया गया।",
+     "मोढेरा सूर्य मंदिर गुजरात के मेहसाणा जिले में स्थित है।",
+     "स्मारक डाक टिकट की कीमत 5 रुपये है।",
+     "मोढेरा सूर्य मंदिर वर्तमान में UNESCO की विश्व धरोहर की अस्थायी सूची में है।"
+    ],
+    "static_gk": "मोढेरा सूर्य मंदिर गुजरात में पुष्पावती नदी के तट पर स्थित है।",
+    "mcqs": [
+     {
+      "question": "मोढेरा सूर्य मंदिर गुजरात के किस जिले में स्थित है?",
+      "options": [
+       "अहमदाबाद",
+       "मेहसाणा",
+       "सूरत",
+       "कच्छ"
+      ],
+      "explanation": "मोढेरा सूर्य मंदिर गुजरात के मेहसाणा जिले में स्थित है।"
+     },
+     {
+      "question": "मोढेरा सूर्य मंदिर के लिए जारी स्मारक डाक टिकट का मूल्यवर्ग क्या है?",
+      "options": [
+       "2 रुपये",
+       "5 रुपये",
+       "10 रुपये",
+       "20 रुपये"
+      ],
+      "explanation": "स्मारक डाक टिकट की कीमत 5 रुपये है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "मोढेरा सूर्य मंदिराच्या 1000 व्या वर्धापनदिनानिमित्त स्मारक टपाल तिकीट जारी",
+    "one_liner": "गुजरातच्या मोढेरा सूर्य मंदिराच्या 1,000 व्या वर्धापनदिनानिमित्त एक स्मारक टपाल तिकीट जारी करण्यात आले.",
+    "summary": "गुजरातचे मुख्यमंत्री भूपेंद्रभाई पटेल आणि केंद्रीय संस्कृती आणि पर्यटन मंत्री गजेंद्र सिंग शेखावत यांनी गुजरातच्या मेहसाणा जिल्ह्यातील मोढेरा सूर्य मंदिराची 1,000 वर्षे पूर्ण झाल्याबद्दल स्मारक टपाल तिकीट जारी केले. हे अनावरण 'स्वाभिमान सूर्योत्सव' समारंभादरम्यान झाले. हे ₹5 चे तिकीट मंदिराचे वास्तुशिल्प सौंदर्य, ऐतिहासिक वारसा आणि UNESCO च्या जागतिक वारसा तात्पुरत्या यादीतील (World Heritage Tentative List) स्थानाचा सन्मान करते.",
+    "points": [
+     "1 जानेवारी 2027 रोजी 'स्वाभिमान सूर्योत्सव' समारंभात जारी.",
+     "मोढेरा सूर्य मंदिर गुजरातच्या मेहसाणा जिल्ह्यात स्थित आहे.",
+     "₹5 किमतीचे स्मारक टपाल तिकीट.",
+     "मोढेरा सूर्य मंदिर सध्या UNESCO च्या जागतिक वारसा तात्पुरत्या यादीत आहे."
+    ],
+    "static_gk": "मोढेरा सूर्य मंदिर गुजरातमध्ये पुष्pavاتي नदीच्या काठावर वसलेले आहे.",
+    "mcqs": [
+     {
+      "question": "मोढेरा सूर्य मंदिर गुजरातच्या कोणत्या जिल्ह्यात स्थित आहे?",
+      "options": [
+       "अहमदाबाद",
+       "मेहसाणा",
+       "सुरत",
+       "कच्छ"
+      ],
+      "explanation": "मोढेरा सूर्य मंदिर गुजरातच्या मेहसाणा जिल्ह्यात स्थित आहे."
+     },
+     {
+      "question": "मोढेरा सूर्य मंदिरासाठी जारी केलेल्या स्मारक टपाल तिकिटाची किंमत किती आहे?",
+      "options": [
+       "₹2",
+       "₹5",
+       "₹10",
+       "₹20"
+      ],
+      "explanation": "स्मारक टपाल तिकिटाची किंमत ₹5 आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Gujarat",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Communications",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Gujarat: Gandhinagar",
+    "bn": "গুজরাত-এর রাজধানী: গান্ধীনগর",
+    "hi": "गुजरात की राजधानी: गाँधीनगर",
+    "mr": "गुजरात ची राजधानी: गांधीनगर"
+   },
+   {
+    "en": "Headquarters of Ministry of Communications: New Delhi",
+    "mr": "दूरसंचार मंत्रालय चे मुख्यालय: नवी दिल्ली"
+   }
+  ]
+ },
+ {
+  "id": "e32bc53c9f6f",
+  "date": "2027-01-01",
+  "time": "2027-01-01T23:39+05:30",
+  "region": "punjab",
+  "category": "schemes",
+  "tags": [
+   "SSC",
+   "Bank",
+   "Railways",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358364",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "Union Minister Dr. Virendra Kumar Inaugurates Samajik Adhikarita Shivir in Ludhiana",
+    "one_liner": "Union Minister Dr. Virendra Kumar inaugurated a Samajik Adhikarita Shivir in Ludhiana, Punjab, to distribute assistive devices to senior citizens and Divyangjan.",
+    "summary": "Union Minister for Social Justice and Empowerment Dr. Virendra Kumar inaugurated a 'Samajik Adhikarita Shivir' at Ludhiana, Punjab, under the ADIP and Rashtriya Vayoshri Yojana schemes. Implemented through ALIMCO, the camp identified 867 beneficiaries and distributed 4,587 aids and assistive devices, such as motorised tricycles, wheel chairs, and hearing aids. The event also featured pledges for Nasha Mukt Bharat Abhiyaan and respect for senior citizens.",
+    "points": [
+     "Inaugurated in Ludhiana, Punjab, by Union Minister Dr. Virendra Kumar.",
+     "Organized under RVY and ADIP Schemes by Ministry of Social Justice and Empowerment.",
+     "Implemented via Artificial Limbs Manufacturing Corporation of India (ALIMCO).",
+     "Beneficiaries included 685 senior citizens and 182 Divyangjan receiving 4,587 aids."
+    ],
+    "static_gk": "ALIMCO is headquartered in Kanpur, Uttar Pradesh.",
+    "mcqs": [
+     {
+      "question": "In which city was the 'Samajik Adhikarita Shivir' inaugurated by Dr. Virendra Kumar?",
+      "options": [
+       "Amritsar",
+       "Jalandhar",
+       "Ludhiana",
+       "Patiala"
+      ],
+      "explanation": "The Samajik Adhikarita Shivir was inaugurated at Guru Nanak Bhavan, Ludhiana, Punjab."
+     },
+     {
+      "question": "Which organization acted as the nodal agency for implementing the assistive devices camp?",
+      "options": [
+       "ALIMCO",
+       "NITI Aayog",
+       "CAPART",
+       "HUDCO"
+      ],
+      "explanation": "The camp was organized in association with the Artificial Limbs Manufacturing Corporation of India (ALIMCO)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কেন্দ্রীয় মন্ত্রী ড. বীরেন্দ্র কুমার লুধিয়ানায় সামাজিক অধিকারিতা শিবির উদ্বোধন করলেন",
+    "one_liner": "বয়স্ক নাগরিক এবং দিব্যাঙ্গজনদের সহায়ক উপকরণ বিতরণের জন্য কেন্দ্রীয় মন্ত্রী ড. বীরেন্দ্র কুমার পাঞ্জাবের লুধিয়ানায় একটি সামাজিক অধিকারিতা শিবির উদ্বোধন করেছেন।",
+    "summary": "কেন্দ্রীয় সামাজিক বিচার ও ক্ষমতায়ন মন্ত্রী ড. বীরেন্দ্র কুমার আদিপ (ADIP) এবং রাষ্ট্রীয় বয়োশ্রী যোজনা (Rashtriya Vayoshri Yojana) প্রকল্পের আওতায় পাঞ্জাবের লুধিয়ানায় একটি 'সামাজিক অধিকারিতা শিবির' উদ্বোধন করেছেন। আলিমকো (ALIMCO)-র মাধ্যমে বাস্তবায়িত এই শিবিরটি ৮৬৭ জন সুবিধাভোগীকে চিহ্নিত করেছে এবং মোটরচালিত ট্রাইসাইকেল, হুইলচেয়ার এবং শ্রবণযন্ত্রের মতো ৪,৫৮৭টি সাহায্য ও সহায়ক উপকরণ বিতরণ করেছে। এই অনুষ্ঠানে নেশা মুক্ত ভারত অভিযানের শপথ এবং প্রবীণ নাগরিকদের প্রতি শ্রদ্ধার বিষয়টিও তুলে ধরা হয়।",
+    "points": [
+     "কেন্দ্রীয় মন্ত্রী ড. বীরেন্দ্র কুমার কর্তৃক পাঞ্জাবের লুধিয়ানায় এটি উদ্বোধিত হয়।",
+     "সামাজিক বিচার ও ক্ষমতায়ন মন্ত্রক কর্তৃক আরভিওয়াই (RVY) এবং আদিপ (ADIP) প্রকল্পের অধীনে এটি আয়োজিত হয়।",
+     "আর্টিফিশিয়াল লিম্বস ম্যানুফ্যাকচারিং কর্পোরেশন অফ ইন্ডিয়া (ALIMCO)-র মাধ্যমে বাস্তবায়িত হয়েছে।",
+     "সুবিধাভোগীদের মধ্যে ৬৮৫ জন প্রবীণ নাগরিক এবং ১৮২ জন দিব্যাঙ্গজন অন্তর্ভুক্ত ছিলেন যারা ৪,৫৮৭টি সহায়তা পেয়েছেন।"
+    ],
+    "static_gk": "আলিমকো (ALIMCO)-র সদর দফতর উত্তরপ্রদেশের কানপুরে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন শহরে ড. বীরেন্দ্র কুমার 'সামাজিক অধিকারিতা শিবির' উদ্বোধন করেছিলেন?",
+      "options": [
+       "অমৃতসর",
+       "জলন্ধর",
+       "লুধিয়ানা",
+       "পাটিয়ালা"
+      ],
+      "explanation": "পাঞ্জাবের লুধিয়ানার গুরু নানক ভবনে সামাজিক অধিকারিতা শিবিরটি উদ্বোধন করা হয়েছিল।"
+     },
+     {
+      "question": "সহায়ক উপকরণ শিবিরের বাস্তবায়নের জন্য কোন সংস্থা নোডাল এজেন্সি হিসেবে কাজ করেছে?",
+      "options": [
+       "আলিমকো (ALIMCO)",
+       "নীতি আয়োগ (NITI Aayog)",
+       "ক্যাপার্ট (CAPART)",
+       "হুডকো (HUDCO)"
+      ],
+      "explanation": "আর্টিফিশিয়াল লিম্বস ম্যানুফ্যাকচারিং কর্পোরেশন অফ ইন্ডিয়া (ALIMCO)-র সহযোগিতায় এই শিবিরটি আয়োজিত হয়েছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय मंत्री डॉ. वीरेंद्र कुमार ने लुधियाना में सामाजिक अधिकारिता शिविर का उद्घाटन किया",
+    "one_liner": "केंद्रीय मंत्री डॉ. वीरेंद्र कुमार ने वरिष्ठ नागरिकों और दिव्यांगजनों को सहायक उपकरण वितरित करने के लिए पंजाब के लुधियाना में एक सामाजिक अधिकारिता शिविर का उद्घाटन किया।",
+    "summary": "केंद्रीय सामाजिक न्याय और अधिकारिता मंत्री डॉ. वीरेंद्र कुमार ने ADIP और राष्ट्रीय वयश्री योजना के तहत पंजाब के लुधियाना में एक 'सामाजिक अधिकारिता शिविर' का उद्घाटन किया। ALIMCO के माध्यम से कार्यान्वित इस शिविर ने 867 लाभार्थियों की पहचान की और 4,587 सहायक उपकरण जैसे मोटराइज्ड ट्राइसाइकिल, व्हीलचेयर और श्रवण यंत्र वितरित किए। इस कार्यक्रम में नशा मुक्त भारत अभियान और वरिष्ठ नागरिकों के सम्मान की शपथ भी ली गई।",
+    "points": [
+     "केंद्रीय मंत्री डॉ. वीरेंद्र कुमार द्वारा पंजाब के लुधियाना में उद्घाटन किया गया।",
+     "सामाजिक न्याय और अधिकारिता मंत्रालय द्वारा RVY और ADIP योजनाओं के तहत आयोजित किया गया।",
+     "भारतीय कृत्रिम अंग निर्माण निगम (ALIMCO) के माध्यम से कार्यान्वित किया गया।",
+     "लाभार्थियों में 685 वरिष्ठ नागरिक और 182 दिव्यांगजन शामिल थे जिन्हें 4,587 उपकरण मिले।"
+    ],
+    "static_gk": "ALIMCO का मुख्यालय कानपुर, उत्तर प्रदेश में है।",
+    "mcqs": [
+     {
+      "question": "डॉ. वीरेंद्र कुमार द्वारा 'सामाजिक अधिकारिता शिविर' का उद्घाटन किस शहर में किया गया था?",
+      "options": [
+       "अमृतसर",
+       "जालंधर",
+       "लुधियाना",
+       "पटियाला"
+      ],
+      "explanation": "सामाजिक अधिकारिता शिविर गुरु नानक भवन, लुधियाना, पंजाब में उद्घाटित किया गया था।"
+     },
+     {
+      "question": "सहायक उपकरण शिविर को लागू करने के लिए किस संगठन ने नोडल एजेंसी के रूप में काम किया?",
+      "options": [
+       "ALIMCO",
+       "NITI Aayog",
+       "CAPART",
+       "HUDCO"
+      ],
+      "explanation": "यह शिविर आर्टिफिशियल लिम्ब्स मैन्युफैक्चरिंग कॉरपोरेशन ऑफ इंडिया (ALIMCO) के सहयोग से आयोजित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्रीय मंत्री डॉ. वीरेंद्र कुमार यांच्या हस्ते लुधियाना येथे सामाजिक अधिकारिता शिबिराचे उद्घाटन",
+    "one_liner": "ज्येष्ठ नागरिक आणि दिव्यांगांना साहाय्यक उपकरणे वाटप करण्यासाठी केंद्रीय मंत्री डॉ. वीरेंद्र कुमार यांनी पंजाबमधील लुधियाना येथे सामाजिक अधिकारिता शिबिराचे उद्घाटन केले.",
+    "summary": "केंद्रीय सामाजिक न्याय आणि अधिकारिता मंत्री डॉ. वीरेंद्र कुमार यांनी ADIP आणि राष्ट्रीय वयोश्री योजना (Rashtriya Vayoshri Yojana) अंतर्गत पंजाबमधील लुधियाना येथे 'सामाजिक अधिकारिता शिबिराचे' उद्घाटन केले. ALIMCO द्वारे अंमलात आणलेल्या या शिबिरात 867 लाभार्थ्यांची ओळख पटवली गेली आणि मोटारराईज्ड ट्रायसायकल, व्हीलचेअर आणि ऐकण्याची उपकरणे यांसारखी 4,587 उपकरणे आणि साहाय्यक उपकरणे वाटप करण्यात आली. या कार्यक्रमात नशामुक्त भारत अभियानासाठी (Nasha Mukt Bharat Abhiyaan) प्रतिज्ञा आणि ज्येष्ठ नागरिकांचा आदर करण्यावर भर देण्यात आला.",
+    "points": [
+     "केंद्रीय मंत्री डॉ. वीरेंद्र कुमार यांच्या हस्ते पंजाबमधील लुधियानात उद्घाटन.",
+     "सामाजिक न्याय आणि अधिकारिता मंत्रालयाद्वारे RVY आणि ADIP योजनांतर्गत आयोजित.",
+     "आर्टिफिशियल लिंब्स मॅन्युफॅक्चरिंग कॉर्पोरेशन ऑफ इंडिया (ALIMCO) द्वारे कार्यान्वित.",
+     "लाभार्थ्यांमध्ये 685 ज्येष्ठ नागरिक आणि 182 दिव्यांगजनांचा समावेश असून त्यांना 4,587 उपकरणे वाटप करण्यात आली."
+    ],
+    "static_gk": "ALIMCO चे मुख्यालय कानपूर, उत्तर प्रदेश येथे आहे.",
+    "mcqs": [
+     {
+      "question": "डॉ. वीरेंद्र कुमार यांच्या हस्ते 'सामाजिक अधिकारिता शिबिर' कोणत्या शहरात उद्घाटित करण्यात आले?",
+      "options": [
+       "अमृतसर",
+       "जालंधर",
+       "लुधियाना",
+       "पटीला"
+      ],
+      "explanation": "गुरू नानक भवन, लुधियाना, पंजाब येथे सामाजिक अधिकारिता शिबिराचे उद्घाटन करण्यात आले."
+     },
+     {
+      "question": "सहाय्यक उपकरण शिबिर लागू करण्यासाठी कोणती संस्था नोडल एजन्सी म्हणून काम करत होती?",
+      "options": [
+       "ALIMCO",
+       "NITI Aayog",
+       "CAPART",
+       "HUDCO"
+      ],
+      "explanation": "हे शिबिर आर्टिफिशियल लिंब्स मॅन्युफॅक्चरिंग कॉर्पोरेशन ऑफ इंडिया (ALIMCO) च्या सहकार्याने आयोजित केले गेले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Social Justice and Empowerment",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Punjab",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Artificial Limbs Manufacturing Corporation of India",
+    "short": "ALIMCO",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Punjab: Chandigarh",
+    "bn": "পাঞ্জাব, ভারত-এর রাজধানী: চণ্ডীগড়",
+    "hi": "पंजाब की राजधानी: चण्डीगढ़",
+    "mr": "पंजाब ची राजधानी: चंदिगढ"
+   }
+  ]
+ },
+ {
+  "id": "db739225399c",
+  "date": "2027-01-01",
+  "time": "2027-01-01T23:39+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358384",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "DAE Curtain Raiser for India International Science Festival 2026",
+    "one_liner": "The Department of Atomic Energy hosted a curtain raiser in Mumbai for the 12th India International Science Festival 2026 scheduled in Pune.",
+    "summary": "The Department of Atomic Energy (DAE) organised a curtain raiser event in Mumbai for the 12th edition of the India International Science Festival (IISF) 2026. The festival will be held in Pune, Maharashtra, from January 11 to 14, 2027, under the theme 'Bharat ka Vigyan, Vishwa ka Bhavishya'. DAE will showcase its scientific and technological achievements in nuclear energy, healthcare, and agriculture at the Technology Expo.",
+    "points": [
+     "The 12th edition of IISF 2026 will take place in Pune from January 11 to 14, 2027.",
+     "The theme for IISF 2026 is 'Bharat ka Vigyan, Vishwa ka Bhavishya'.",
+     "The curtain raiser event was organized by DAE at Bhabha Auditorium in Mumbai on December 30, 2026.",
+     "Dr. Ajit Kumar Mohanty is the Secretary of DAE and Chairman of the Atomic Energy Commission (AEC)."
+    ],
+    "static_gk": "The Department of Atomic Energy (DAE) is headquartered in Mumbai, Maharashtra.",
+    "mcqs": [
+     {
+      "question": "Where is the 12th edition of the India International Science Festival (IISF) 2026 scheduled to be held?",
+      "options": [
+       "Mumbai, Maharashtra",
+       "Pune, Maharashtra",
+       "New Delhi, Delhi",
+       "Bengaluru, Karnataka"
+      ],
+      "explanation": "IISF 2026 is scheduled to be held in Pune, Maharashtra, from January 11 to 14, 2027."
+     },
+     {
+      "question": "What is the theme of the India International Science Festival (IISF) 2026?",
+      "options": [
+       "Bharat ka Vigyan, Vishwa ka Bhavishya",
+       "Science for Self-Reliant India",
+       "Atomic Energy for Nation Building",
+       "Vigyan aur Prodyogiki ka Vikas"
+      ],
+      "explanation": "The theme of IISF 2026 is 'Bharat ka Vigyan, Vishwa ka Bhavishya'."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ভারত আন্তর্জাতিক বিজ্ঞান উৎসব ২০২৬ (IISF 2026)-এর জন্য ডিএই (DAE) কারtain রাইজার",
+    "one_liner": "পারমাণবিক শক্তি বিভাগ (DAE) পুণেতে অনুষ্ঠিত হতে চলা দ্বাদশ ভারত আন্তর্জাতিক বিজ্ঞান উৎসব ২০২৬-এর জন্য মুম্বাইতে একটি কারtain রাইজার আয়োজন করেছে।",
+    "summary": "পারমাণবিক শক্তি বিভাগ (DAE) ভারত আন্তর্জাতিক বিজ্ঞান উৎসব (IISF) ২০২৬-এর দ্বাদশ সংস্করণের জন্য মুম্বাইতে একটি কারtain রাইজার ইভেন্টের আয়োজন করেছে। উৎসবটি মহারাষ্ট্রের পুণেতে ২০২৭ সালের ১১ থেকে ১৪ জানুয়ারি 'ভারত কা বিজ্ঞান, বিশ্ব কা ভবিষ্যৎ' থিমের অধীনে অনুষ্ঠিত হবে। DAE প্রযুক্তি প্রদর্শনীতে পারমাণবিক শক্তি, স্বাস্থ্যসেবা এবং কৃষিক্ষেত্রে তার বৈজ্ঞানিক ও প্রযুক্তিগত অর্জনগুলি প্রদর্শন করবে।",
+    "points": [
+     "IISF ২০২৬-এর দ্বাদশ সংস্করণ পুণেতে ২০২৭ সালের ১১ থেকে ১৪ জানুয়ারি অনুষ্ঠিত হবে।",
+     "IISF ২০২৬-এর থিম হলো 'ভারত কা বিজ্ঞান, বিশ্ব কা ভবিষ্যৎ'।",
+     "কারtain রাইজার ইভেন্টটি ২০২৬ সালের ৩০ ডিসেম্বর মুম্বাইয়ের ভাভা অডিটোরিয়ামে DAE দ্বারা আয়োজিত হয়েছিল।",
+     "ডঃ অজিত কুমার মোহান্তি হলেন DAE-এর সচিব এবং পারমাণবিক শক্তি কমিশন (AEC)-এর চেয়ারম্যান।"
+    ],
+    "static_gk": "পারমাণবিক শক্তি বিভাগ (DAE)-এর সদর দপ্তর মহারাষ্ট্রের মুম্বাইতে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "ভারত আন্তর্জাতিক বিজ্ঞান উৎসব (IISF) ২০২৬-এর দ্বাদশ সংস্করণ কোথায় অনুষ্ঠিত হওয়ার কথা রয়েছে?",
+      "options": [
+       "মুম্বাই, মহারাষ্ট্র",
+       "পুণে, মহারাষ্ট্র",
+       "নয়াদিল্লি, দিল্লি",
+       "বেঙ্গালুরু, কর্ণাটক"
+      ],
+      "explanation": "IISF ২০২৬ মহারাষ্ট্রের পুণেতে ২০২৭ সালের ১১ থেকে ১৪ জানুয়ারি অনুষ্ঠিত হওয়ার কথা রয়েছে।"
+     },
+     {
+      "question": "ভারত আন্তর্জাতিক বিজ্ঞান উৎসব (IISF) ২০২৬-এর থিম কী?",
+      "options": [
+       "ভারত কা বিজ্ঞান, বিশ্ব কা ভবিষ্যৎ",
+       "সায়েন্স ফর সেলফ-রিলিয়েন্ট ইন্ডিয়া",
+       "অ্যাটমিক এনার্জি ফর নেশন বিল্ডিং",
+       "বিজ্ঞান অউর প্রদ্যোগিকি কা বিকাশ"
+      ],
+      "explanation": "IISF ২০২৬-এর থিম হলো 'ভারত কা বিজ্ঞান, বিশ্ব কা ভবিষ্যৎ'। বিটা"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारत अंतर्राष्ट्रीय विज्ञान महोत्सव 2026 के लिए DAE पर्दा उठाने वाला कार्यक्रम",
+    "one_liner": "परमाणु ऊर्जा विभाग (DAE) ने पुणे में होने वाले 12वें भारत अंतर्राष्ट्रीय विज्ञान महोत्सव 2026 के लिए मुंबई में एक पर्दा उठाने वाले कार्यक्रम की मेजबानी की।",
+    "summary": "परमाणु ऊर्जा विभाग (DAE) ने भारत अंतर्राष्ट्रीय विज्ञान महोत्सव (IISF) 2026 के 12वें संस्करण के लिए मुंबई में एक पर्दा उठाने वाले कार्यक्रम का आयोजन किया। यह महोत्सव 11 से 14 जनवरी 2027 तक पुणे, महाराष्ट्र में 'भारत का विज्ञान, विश्व का भविष्य' विषय के तहत आयोजित किया जाएगा। DAE प्रौद्योगिकी एक्सपो में परमाणु ऊर्जा, स्वास्थ्य सेवा और कृषि में अपनी वैज्ञानिक और तकनीकी उपलब्धियों का प्रदर्शन करेगा।",
+    "points": [
+     "IISF 2026 का 12वां संस्करण 11 से 14 जनवरी 2027 तक पुणे में आयोजित होगा।",
+     "IISF 2026 का विषय 'भारत का विज्ञान, विश्व का भविष्य' है।",
+     "पर्दा उठाने वाले कार्यक्रम का आयोजन 30 दिसंबर 2026 को मुंबई के भाभा ऑडिटोरियम में DAE द्वारा किया गया था।",
+     "डॉ. अजित कुमार मोहंती DAE के सचिव और परमाणु ऊर्जा आयोग (AEC) के अध्यक्ष हैं।"
+    ],
+    "static_gk": "परमाणु ऊर्जा विभाग (DAE) का मुख्यालय मुंबई, महाराष्ट्र में है।",
+    "mcqs": [
+     {
+      "question": "भारत अंतर्राष्ट्रीय विज्ञान महोत्सव (IISF) 2026 का 12वां संस्करण कहाँ आयोजित होने वाला है?",
+      "options": [
+       "मुंबई, महाराष्ट्र",
+       "पुणे, महाराष्ट्र",
+       "नई दिल्ली, दिल्ली",
+       "बेंगलुरू, कर्नाटक"
+      ],
+      "explanation": "IISF 2026 का आयोजन 11 से 14 जनवरी 2027 तक पुणे, महाराष्ट्र में होना निर्धारित है।"
+     },
+     {
+      "question": "भारत अंतर्राष्ट्रीय विज्ञान महोत्सव (IISF) 2026 का विषय क्या है?",
+      "options": [
+       "भारत का विज्ञान, विश्व का भविष्य",
+       "आत्मनिर्भर भारत के लिए विज्ञान",
+       "राष्ट्र निर्माण के लिए परमाणु ऊर्जा",
+       "विज्ञान और प्रौद्योगिकी का विकास"
+      ],
+      "explanation": "IISF 2026 का विषय 'भारत का विज्ञान, विश्व का भविष्य' है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "भारतीय आंतरराष्ट्रीय विज्ञान महोत्सव २०२६ साठी DAE चा पूर्वसंध्येचा कार्यक्रम",
+    "one_liner": "अणुऊर्जा विभागाने पुण्यात नियोजित १२ व्या भारतीय आंतरराष्ट्रीय विज्ञान महोत्सव २०२६ साठी मुंबईत पूर्वसंध्येचा कार्यक्रम आयोजित केला.",
+    "summary": "अणुऊर्जा विभागाने (DAE - Department of Atomic Energy) भारतीय आंतरराष्ट्रीय विज्ञान महोत्सवाच्या (IISF - India International Science Festival) १२ व्या आवृत्तीसाठी मुंबईत पूर्वसंध्येच्या कार्यक्रमाचे आयोजन केले. हा महोत्सव ११ ते १४ जानेवारी २०२७ दरम्यान महाराष्ट्र राज्यातील पुण्यात 'भारत का विज्ञान, विश्वा का भविष्य' या मुख्य विषयाखाली होणार आहे. DAE तंत्रज्ञान प्रदर्शनात अणुऊर्जा, आरोग्यसेवा आणि शेती या क्षेत्रातील आपल्या वैज्ञानिक व तांत्रिक कामगिरीचे प्रदर्शन करेल.",
+    "points": [
+     "IISF २०२६ ची १२ वी आवृत्ती ११ ते १४ जानेवारी २०२७ दरम्यान पुण्यात पार पडेल.",
+     "IISF २०२६ चा मुख्य विषय 'भारत का विज्ञान, विश्वा का भविष्य' हा आहे.",
+     "पूर्वसंध्येचा कार्यक्रम DAE द्वारे ३० डिसेंबर २०२६ रोजी मुंबईतील भाभा सभागृहात आयोजित करण्यात आला.",
+     "डॉ. अजित कुमार मोहंती हे DAE चे सचिव आणि अणुऊर्जा आयोगाचे (AEC) अध्यक्ष आहेत."
+    ],
+    "static_gk": "अणुऊर्जा विभागाचे (DAE) मुख्यालय महाराष्ट्र राज्यातील मुंबई येथे आहे.",
+    "mcqs": [
+     {
+      "question": "भारतीय आंतरराष्ट्रीय विज्ञान महोत्सव (IISF) २०२६ ची १२ वी आवृत्ती कोठे आयोजित करण्याचे ठरले आहे?",
+      "options": [
+       "मुंबई, महाराष्ट्र",
+       "पुणे, महाराष्ट्र",
+       "नवी दिल्ली, दिल्ली",
+       "बंगळुरू, कर्नाटक"
+      ],
+      "explanation": "IISF २०२६ चे आयोजन ११ ते १४ जानेवारी २०२७ दरम्यान महाराष्ट्र राज्यातील पुणे येथे ठरवण्यात आले आहे."
+     },
+     {
+      "question": "भारतीय आंतरराष्ट्रीय विज्ञान महोत्सव (IISF) २०२६ चा मुख्य विषय काय आहे?",
+      "options": [
+       "भारत का विज्ञान, विश्वा का भविष्य",
+       "सायन्स फॉर सेल्फ-रिलायंट इंडिया",
+       "अॅटॉमिक एनर्जी फॉर नेशन बिल्डिंग",
+       "विज्ञान और प्रौद्योगिकी का विकास"
+      ],
+      "explanation": "IISF २०२६ चा मुख्य विषय 'भारत का विज्ञान, विश्वा का भविष्य' हा आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Department of Atomic Energy",
+    "short": "DAE",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Atomic Energy Regulatory Board",
+    "short": "AERB",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Maharashtra",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Pune",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Department of Atomic Energy: Mumbai",
+    "bn": "পরমাণু শক্তি বিভাগ (ভারত)-এর সদর দপ্তর: মুম্বই",
+    "hi": "परमाणु ऊर्जा विभाग (भारत) का मुख्यालय: मुम्बई"
+   },
+   {
+    "en": "Department of Atomic Energy was established in 1954",
+    "bn": "পরমাণু শক্তি বিভাগ (ভারত) প্রতিষ্ঠিত হয় 1954 সালে",
+    "hi": "परमाणु ऊर्जा विभाग (भारत) की स्थापना: 1954"
+   },
+   {
+    "en": "Headquarters of Atomic Energy Regulatory Board: Mumbai",
+    "hi": "परमाणु ऊर्जा नियामक बोर्ड का मुख्यालय: मुम्बई"
+   },
+   {
+    "en": "Atomic Energy Regulatory Board was established in 1983",
+    "hi": "परमाणु ऊर्जा नियामक बोर्ड की स्थापना: 1983"
+   },
+   {
+    "en": "Capital of Maharashtra: Mumbai",
+    "bn": "মহারাষ্ট্র-এর রাজধানী: মুম্বই",
+    "hi": "महाराष्ट्र की राजधानी: मुम्बई",
+    "mr": "महाराष्ट्र ची राजधानी: मुंबई"
+   }
+  ]
+ },
+ {
   "id": "55e7c0a1557e",
   "date": "2027-01-01",
   "time": "2027-01-01T19:43+05:30",
@@ -1713,6 +2664,74 @@
        "७५"
       ],
       "explanation": "भारतातील चित्त्यांची एकूण संख्या ६८ वर पोहोचली असून यामध्ये भारतात जन्मलेल्या ४९ चित्त्यांचा समावेश आहे."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মধ্যপ্রদেশের কুনো ন্যাশনাল পার্কে পাঁচটি চিতাবাঘের ছানার জন্ম",
+    "one_liner": "কুনো ন্যাশনাল পার্কে মাদি চিতাবাঘ বীরার ঘরে পাঁচটি নতুন ছানা জন্ম নেওয়ার পর ভারতের চিতাবাঘের সংখ্যা ৬৮-এ পৌঁছেছে।",
+    "summary": "কেন্দ্রীয় পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রী শ্রী ভূপেন্দর যাদব ২০২৭ সালের ১ জানুয়ারি মধ্যপ্রদেশের কুনো ন্যাশনাল পার্কে সাত বছর বয়সী মাদি চিতাবাঘ বীরার পাঁচটি চিতাবাঘের ছানার জন্ম দেওয়ার কথা ঘোষণা করেছেন। এটি বীরার দ্বিতীয়বার ছানা প্রসব। এই সংযোজনের সাথে ভারতের মোট চিতাবাঘের সংখ্যা বেড়ে ৬৮ হয়েছে, যার মধ্যে ৪৯টি ভারতে জন্ম নেওয়া চিতাবাঘ।",
+    "points": [
+     "২০২৭ সালের নববর্ষের দিনে পাঁচটি চিতাবাঘের ছানার জন্ম হয়েছিল।",
+     "মা হলো বীর নামী সাত বছর বয়সী একটি মাদি চিতাবাঘ।",
+     "জন্মটি মধ্যপ্রদেশের কুনো ন্যাশনাল পার্কে হয়েছিল।",
+     "ভারতের মোট চিতাবাঘের সংখ্যা বেড়ে ৬৮ হয়েছে, যার মধ্যে ৪৯টি ভারতে জন্ম নিয়েছে।"
+    ],
+    "static_gk": "কুনো ন্যাশনাল পার্ক মধ্যপ্রদেশের শেওপুর এবং মোরেনা জেলায় অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "২০২৭ সালের ১ জানুয়ারি কোন বন্যপ্রাণী অভয়ারণ্যে পাঁচটি নতুন চিতাবাঘের ছানার জন্ম হয়েছিল?",
+      "options": [
+       "জিম করবেট ন্যাশনাল পার্ক",
+       "কুনো ন্যাশনাল পার্ক",
+       "গির ন্যাশনাল পার্ক",
+       "বান্ধবগড় ন্যাশনাল পার্ক"
+      ],
+      "explanation": "ছানাগুলো মধ্যপ্রদেশের কুনো ন্যাশনাল পার্কে জন্ম নিয়েছিল।"
+     },
+     {
+      "question": "পাঁচটি ছানার জন্ম হওয়ার পর ভারতে মোট চিতাবাঘের সংখ্যা কত হয়েছে?",
+      "options": [
+       "৪৯",
+       "৬০",
+       "৬৮",
+       "৭৫"
+      ],
+      "explanation": "ভারতের মোট চিতাবাঘের সংখ্যা বেড়ে ৬৮ হয়েছে, যার মধ্যে ৪৯টি ভারতে জন্ম নেওয়া চিতাবাঘ।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मध्य प्रदेश: कूनो राष्ट्रीय उद्यान (Kuno National Park) में पाँच चीता शावकों का जन्म",
+    "one_liner": "कूनो राष्ट्रीय उद्यान (Kuno National Park) में मादा चीता वीरा द्वारा पाँच नए शावकों को जन्म दिए जाने के बाद भारत की चीता आबादी 68 हो गई है।",
+    "summary": "केंद्रीय पर्यावरण, वन और जलवायु परिवर्तन मंत्री श्री भूपेंद्र यादव ने 1 जनवरी 2027 को मध्य प्रदेश के कूनो राष्ट्रीय उद्यान (Kuno National Park) में सात वर्षीय मादा चीता वीरा द्वारा पाँच चीता शावकों के जन्म की घोषणा की। यह वीरा का दूसरा प्रसव है। इस वृद्धि के साथ, भारत की कुल चीता आबादी बढ़कर 68 हो गई है, जिसमें 49 भारत में जन्मे चीता शामिल हैं।",
+    "points": [
+     "नए साल के दिन, 1 जनवरी 2027 को पाँच चीता शावकों का जन्म हुआ।",
+     "माँ एक सात वर्षीय मादा चीता है जिसका नाम वीरा है।",
+     "यह जन्म कूनो राष्ट्रीय उद्यान (Kuno National Park), मध्य प्रदेश में हुआ।",
+     "भारत की कुल चीता आबादी बढ़कर 68 हो गई, जिसमें 49 भारत में जन्मे हैं।"
+    ],
+    "static_gk": "कूनो राष्ट्रीय उद्यान (Kuno National Park) मध्य प्रदेश के श्योपुर और मुरैना जिलों में स्थित है।",
+    "mcqs": [
+     {
+      "question": "1 जनवरी 2027 को किस वन्यजीव अभयारण्य में पाँच नए चीता शावकों का जन्म हुआ?",
+      "options": [
+       "जिम कार्बेट राष्ट्रीय उद्यान (Jim Corbett National Park)",
+       "कूनो राष्ट्रीय उद्यान (Kuno National Park)",
+       "गीर राष्ट्रीय उद्यान (Gir National Park)",
+       "बाधवगढ़ राष्ट्रीय उद्यान (Bandhavgarh National Park)"
+      ],
+      "explanation": "इन शावकों का जन्म मध्य प्रदेश के कूनो राष्ट्रीय उद्यान (Kuno National Park) में हुआ था।"
+     },
+     {
+      "question": "पाँच शावकों के जन्म के बाद भारत में कुल चीता आबादी कितनी है?",
+      "options": [
+       "49",
+       "60",
+       "68",
+       "75"
+      ],
+      "explanation": "भारत की कुल चीता आबादी बढ़कर 68 हो गई, जिसमें 49 भारत में जन्मे चीता शामिल हैं।"
      }
     ]
    }

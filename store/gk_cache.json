@@ -499,7 +499,7 @@
 ]
 },
 "state:True:meghalaya": {
-"at": "2026-11-26",
+"at": "2027-01-01",
 "facts": [
 {
 "en": "Capital of Meghalaya: Shillong",
@@ -582,7 +582,7 @@
 ]
 },
 "place:True:pune": {
-"at": "2026-11-26",
+"at": "2027-01-01",
 "facts": []
 },
 "state:True:goa": {
@@ -1224,7 +1224,7 @@
 "facts": []
 },
 "organisation:True:indian olympic association": {
-"at": "2026-11-29",
+"at": "2027-01-01",
 "facts": [
 {
 "en": "Headquarters of Indian Olympic Association: New Delhi",
@@ -1299,7 +1299,7 @@
 ]
 },
 "organisation:True:ministry of jal shakti": {
-"at": "2026-12-01",
+"at": "2027-01-01",
 "facts": []
 },
 "state:True:tripura": {
@@ -6379,6 +6379,14 @@
 ]
 },
 "organisation:True:investor education and protection fund authority": {
+"at": "2027-01-01",
+"facts": []
+},
+"organisation:True:union cabinet": {
+"at": "2027-01-01",
+"facts": []
+},
+"organisation:True:artificial limbs manufacturing corporation of india": {
 "at": "2027-01-01",
 "facts": []
 }
