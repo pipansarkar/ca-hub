@@ -5,6 +5,159 @@
    "date": "2026-12-31",
    "items": [
     {
+     "id": "4c2a29a96af9",
+     "date": "2026-12-31",
+     "time": "2027-01-01T15:47+05:30",
+     "category": "polity",
+     "region": "haryana",
+     "state": "Haryana",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357620",
+     "text": {
+      "title": "Gulab Chand Kataria Appointed Additional Governor of Haryana",
+      "one_liner": "President appointed Punjab Governor Gulab Chand Kataria to discharge functions of Haryana Governor after Prof. Ashim Kumar Ghosh ceased office.",
+      "summary": "The President of India directed that Prof. Ashim Kumar Ghosh shall cease to hold office as Governor of Haryana with immediate effect. Additionally, the President appointed Shri Gulab Chand Kataria, Governor of Punjab, to discharge the functions of the Governor of Haryana starting from the date he assumes charge.",
+      "key_points": [
+       "Prof. Ashim Kumar Ghosh ceased to hold office as Governor of Haryana.",
+       "Shri Gulab Chand Kataria is the Governor of Punjab.",
+       "Kataria will discharge the functions of Governor of Haryana starting from the date of assuming charge."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Who was appointed to discharge the functions of Governor of Haryana?",
+       "options": [
+        "Prof. Ashim Kumar Ghosh",
+        "Shri Gulab Chand Kataria",
+        "Shri Narendra Modi",
+        "Shri Anand Singh"
+       ],
+       "answer": 1,
+       "explanation": "Shri Gulab Chand Kataria, Governor of Punjab, was appointed to discharge the functions of Governor of Haryana."
+      },
+      {
+       "question": "Prof. Ashim Kumar Ghosh ceased to hold office as Governor of which state?",
+       "options": [
+        "Punjab",
+        "Bihar",
+        "Haryana",
+        "Gujarat"
+       ],
+       "answer": 2,
+       "explanation": "Prof. Ashim Kumar Ghosh ceased to hold office as Governor of Haryana with immediate effect."
+      }
+     ],
+     "mcq": {
+      "question": "Who was appointed to discharge the functions of Governor of Haryana?",
+      "options": [
+       "Prof. Ashim Kumar Ghosh",
+       "Shri Gulab Chand Kataria",
+       "Shri Narendra Modi",
+       "Shri Anand Singh"
+      ],
+      "answer": 1,
+      "explanation": "Shri Gulab Chand Kataria, Governor of Punjab, was appointed to discharge the functions of Governor of Haryana."
+     },
+     "gk": [
+      "Capital of Haryana: Chandigarh",
+      "Capital of Punjab: Chandigarh"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Gulab Chand Kataria Appointed Additional Governor of Haryana",
+      "one_liner": "President appointed Punjab Governor Gulab Chand Kataria to discharge functions of Haryana Governor after Prof. Ashim Kumar Ghosh ceased office.",
+      "summary": "The President of India directed that Prof. Ashim Kumar Ghosh shall cease to hold office as Governor of Haryana with immediate effect. Additionally, the President appointed Shri Gulab Chand Kataria, Governor of Punjab, to discharge the functions of the Governor of Haryana starting from the date he assumes charge.",
+      "key_points": [
+       "Prof. Ashim Kumar Ghosh ceased to hold office as Governor of Haryana.",
+       "Shri Gulab Chand Kataria is the Governor of Punjab.",
+       "Kataria will discharge the functions of Governor of Haryana starting from the date of assuming charge."
+      ]
+     }
+    },
+    {
+     "id": "3f1527d748fe",
+     "date": "2026-12-31",
+     "time": "2027-01-01T15:47+05:30",
+     "category": "culture",
+     "region": "west_bengal",
+     "state": "West Bengal",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "WBCS",
+      "SSC"
+     ],
+     "source_name": "PIB Kolkata",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358128",
+     "text": {
+      "title": "Tribes Art Fest Inaugurated in Kolkata to Exhibit Tribal Art",
+      "one_liner": "The 11-day national-level exhibition 'Tribes Art Fest' featuring 29 tribal artisans from nine states and UTs was inaugurated in Kolkata.",
+      "summary": "The national-level exhibition 'Tribes Art Fest' was inaugurated in Kolkata by West Bengal state minister for Tribal Welfare Shri Kshudiram Tudu. Organised by TRIFED under the Ministry of Tribal Affairs, the 11-day event runs from December 31, 2026, to January 10, 2027. It features 29 tribal artisans from nine states and Union Territories showcasing traditional paintings, wooden sculptures, and regional culinary heritage to provide a national platform for indigenous artists.",
+      "key_points": [
+       "Event name: Tribes Art Fest held in Kolkata from December 31, 2026, to January 10, 2027.",
+       "Organised by: Tribal Cooperative Marketing Development Federation of India Ltd. (TRIFED).",
+       "Participants: 29 tribal artisans from nine States and Union Territories.",
+       "Inaugurated by: Shri Kshudiram Tudu, state minister for Tribal Welfare."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many tribal artisans are participating in the Tribes Art Fest in Kolkata?",
+       "options": [
+        "19",
+        "29",
+        "39",
+        "49"
+       ],
+       "answer": 1,
+       "explanation": "A total of 29 tribal artisans from nine States and Union Territories are participating in the exhibition."
+      },
+      {
+       "question": "Which organisation organised the Tribes Art Fest inaugurated in Kolkata in December 2026?",
+       "options": [
+        "National Council of Science Museums",
+        "The Asiatic Society",
+        "Tribal Cooperative Marketing Development Federation of India Ltd.",
+        "Ministry of Culture"
+       ],
+       "answer": 2,
+       "explanation": "The festival was organised by the Tribal Cooperative Marketing Development Federation of India Ltd. (TRIFED)."
+      }
+     ],
+     "mcq": {
+      "question": "How many tribal artisans are participating in the Tribes Art Fest in Kolkata?",
+      "options": [
+       "19",
+       "29",
+       "39",
+       "49"
+      ],
+      "answer": 1,
+      "explanation": "A total of 29 tribal artisans from nine States and Union Territories are participating in the exhibition."
+     },
+     "gk": [
+      "Headquarters of The Asiatic Society: Asiatic Society building",
+      "The Asiatic Society was established in 1784"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Tribes Art Fest Inaugurated in Kolkata to Exhibit Tribal Art",
+      "one_liner": "The 11-day national-level exhibition 'Tribes Art Fest' featuring 29 tribal artisans from nine states and UTs was inaugurated in Kolkata.",
+      "summary": "The national-level exhibition 'Tribes Art Fest' was inaugurated in Kolkata by West Bengal state minister for Tribal Welfare Shri Kshudiram Tudu. Organised by TRIFED under the Ministry of Tribal Affairs, the 11-day event runs from December 31, 2026, to January 10, 2027. It features 29 tribal artisans from nine states and Union Territories showcasing traditional paintings, wooden sculptures, and regional culinary heritage to provide a national platform for indigenous artists.",
+      "key_points": [
+       "Event name: Tribes Art Fest held in Kolkata from December 31, 2026, to January 10, 2027.",
+       "Organised by: Tribal Cooperative Marketing Development Federation of India Ltd. (TRIFED).",
+       "Participants: 29 tribal artisans from nine States and Union Territories.",
+       "Inaugurated by: Shri Kshudiram Tudu, state minister for Tribal Welfare."
+      ]
+     }
+    },
+    {
      "id": "30adc7d35a1f",
      "date": "2026-12-31",
      "time": "2027-01-01T11:50+05:30",

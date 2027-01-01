@@ -5,6 +5,542 @@
    "date": "2027-01-01",
    "items": [
     {
+     "id": "3d00912dd630",
+     "date": "2027-01-01",
+     "time": "2027-01-01T15:47+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358054",
+     "text": {
+      "title": "Government Notifies Telecommunications (Television, Radio and Associated Services) Rules 2026",
+      "one_liner": "The government has notified the Telecommunications Rules 2026 to simplify regulations for TV and radio broadcasting under the Telecommunications Act 2023.",
+      "summary": "The Ministry of Information and Broadcasting has notified the Telecommunications (Television, Radio and Associated Services) Rules, 2026, to consolidate various guidelines under a unified framework enacted by the Telecommunications Act, 2023. Replacing the colonial-era Indian Telegraph Act, 1885, the rules shift from a traditional licensing regime to a digital-first authorization framework. The initiative promotes ease of doing business across television, radio, teleport, DTH, HITS, IPTV, and news agencies by streamlining compliance and doing away with GOPA requirements.",
+      "key_points": [
+       "The Telecommunications Act 2023 replaced the Indian Telegraph Act of 1885.",
+       "The framework shifts from a Licence regime to an Authorisation regime.",
+       "Rules cover six primary broadcasting and distribution services including TV channels, DTH, and radio.",
+       "The requirement of signing a Grant of Permission Agreement has been abolished."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which act was replaced by the Telecommunications Act passed in 2023?",
+       "options": [
+        "Indian Telegraph Act of 1885",
+        "Cable Television Networks Act of 1995",
+        "Information Technology Act of 2000",
+        "Indian Wireless Telegraphy Act of 1933"
+       ],
+       "answer": 0,
+       "explanation": "The Telecommunications Act passed by Parliament in 2023 replaced the archaic Telegraph Act of 1885."
+      },
+      {
+       "question": "The newly notified rules replace the traditional licence regime with which of the following?",
+       "options": [
+        "Permit regime",
+        "Authorisation regime",
+        "Sanction regime",
+        "Concession regime"
+       ],
+       "answer": 1,
+       "explanation": "The new framework introduces a paradigm shift from a traditional licence regime to an authorisation regime."
+      }
+     ],
+     "mcq": {
+      "question": "Which act was replaced by the Telecommunications Act passed in 2023?",
+      "options": [
+       "Indian Telegraph Act of 1885",
+       "Cable Television Networks Act of 1995",
+       "Information Technology Act of 2000",
+       "Indian Wireless Telegraphy Act of 1933"
+      ],
+      "answer": 0,
+      "explanation": "The Telecommunications Act passed by Parliament in 2023 replaced the archaic Telegraph Act of 1885."
+     },
+     "gk": [
+      "Headquarters of Ministry of Information and Broadcasting: New Delhi"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "Government Notifies Telecommunications (Television, Radio and Associated Services) Rules 2026",
+      "one_liner": "The government has notified the Telecommunications Rules 2026 to simplify regulations for TV and radio broadcasting under the Telecommunications Act 2023.",
+      "summary": "The Ministry of Information and Broadcasting has notified the Telecommunications (Television, Radio and Associated Services) Rules, 2026, to consolidate various guidelines under a unified framework enacted by the Telecommunications Act, 2023. Replacing the colonial-era Indian Telegraph Act, 1885, the rules shift from a traditional licensing regime to a digital-first authorization framework. The initiative promotes ease of doing business across television, radio, teleport, DTH, HITS, IPTV, and news agencies by streamlining compliance and doing away with GOPA requirements.",
+      "key_points": [
+       "The Telecommunications Act 2023 replaced the Indian Telegraph Act of 1885.",
+       "The framework shifts from a Licence regime to an Authorisation regime.",
+       "Rules cover six primary broadcasting and distribution services including TV channels, DTH, and radio.",
+       "The requirement of signing a Grant of Permission Agreement has been abolished."
+      ]
+     }
+    },
+    {
+     "id": "df3008cbd20f",
+     "date": "2027-01-01",
+     "time": "2027-01-01T15:47+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "State PSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358050",
+     "text": {
+      "title": "Public Healthcare Milestones and Achievements in 2026",
+      "one_liner": "India's public healthcare sector in 2026 saw universal PM-JAY coverage with West Bengal's onboarding, crossed 50 crore Ayushman Cards, and reduced TB mortality.",
+      "summary": "In 2026, India's public healthcare system made significant strides towards universal health coverage. With West Bengal joining, Ayushman Bharat PM-JAY now operates across all States and Union Territories, while total Ayushman Cards crossed 50 crore. Union Budget 2026-27 increased the health ministry allocation to Rs. 1,06,530.42 crore. Revised anti-cancer drug prices saved consumers an estimated Rs. 3,540.38 crore annually, and a free HPV vaccination campaign administered over 1 crore doses to adolescent girls.",
+      "key_points": [
+       "Ayushman Bharat PM-JAY achieved pan-India coverage with the onboarding of West Bengal in 2026.",
+       "Over 50 crore Ayushman Cards have been issued, nearly half to women.",
+       "Union Budget 2026-27 allocated Rs. 1,06,530.42 crore to the Ministry of Health and Family Welfare.",
+       "Estimated TB mortality in India fell by 38 percent since 2015 according to the WHO Global TB Report 2026."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which State joined Ayushman Bharat PM-JAY in 2026 to achieve pan-India implementation?",
+       "options": [
+        "Delhi",
+        "West Bengal",
+        "Punjab",
+        "Odisha"
+       ],
+       "answer": 1,
+       "explanation": "Ayushman Bharat PM-JAY became operational in every State and Union Territory with the onboarding of West Bengal in 2026."
+      },
+      {
+       "question": "What was the allocation to the Ministry of Health and Family Welfare in the Union Budget 2026-27?",
+       "options": [
+        "Rs. 1,06,530.42 crore",
+        "Rs. 95,420.10 crore",
+        "Rs. 1,15,600.50 crore",
+        "Rs. 89,320.80 crore"
+       ],
+       "answer": 0,
+       "explanation": "The Union Budget 2026-27 allocated Rs. 1,06,530.42 crore to the Ministry of Health and Family Welfare."
+      }
+     ],
+     "mcq": {
+      "question": "Which State joined Ayushman Bharat PM-JAY in 2026 to achieve pan-India implementation?",
+      "options": [
+       "Delhi",
+       "West Bengal",
+       "Punjab",
+       "Odisha"
+      ],
+      "answer": 1,
+      "explanation": "Ayushman Bharat PM-JAY became operational in every State and Union Territory with the onboarding of West Bengal in 2026."
+     },
+     "gk": [
+      "Ministry of Health and Family Welfare was established in 1976",
+      "Headquarters of World Health Organization: Geneva",
+      "World Health Organization was established in 1948",
+      "Capital of West Bengal: Kolkata"
+     ],
+     "importance": 9,
+     "en": {
+      "title": "Public Healthcare Milestones and Achievements in 2026",
+      "one_liner": "India's public healthcare sector in 2026 saw universal PM-JAY coverage with West Bengal's onboarding, crossed 50 crore Ayushman Cards, and reduced TB mortality.",
+      "summary": "In 2026, India's public healthcare system made significant strides towards universal health coverage. With West Bengal joining, Ayushman Bharat PM-JAY now operates across all States and Union Territories, while total Ayushman Cards crossed 50 crore. Union Budget 2026-27 increased the health ministry allocation to Rs. 1,06,530.42 crore. Revised anti-cancer drug prices saved consumers an estimated Rs. 3,540.38 crore annually, and a free HPV vaccination campaign administered over 1 crore doses to adolescent girls.",
+      "key_points": [
+       "Ayushman Bharat PM-JAY achieved pan-India coverage with the onboarding of West Bengal in 2026.",
+       "Over 50 crore Ayushman Cards have been issued, nearly half to women.",
+       "Union Budget 2026-27 allocated Rs. 1,06,530.42 crore to the Ministry of Health and Family Welfare.",
+       "Estimated TB mortality in India fell by 38 percent since 2015 according to the WHO Global TB Report 2026."
+      ]
+     }
+    },
+    {
+     "id": "2bdaae7bc9e4",
+     "date": "2027-01-01",
+     "time": "2027-01-01T15:47+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Railways",
+      "SSC",
+      "Police Bharti"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358034",
+     "text": {
+      "title": "Railways (Amendment) Act, 2026 Legal Framework Updates",
+      "one_liner": "The Railways (Amendment) Act, 2026 introduces Notified Railways for high-speed transit, empowers RPF for onboard FIRs, and enables infrastructure financing.",
+      "summary": "The Railways (Amendment) Act, 2026 updates India's railway legal framework to accommodate high-speed rail, Maglev, Hyperloop, and PPP projects by introducing a new category called ‘Notified Railway’ under Section 2C. The Act expands Section 11 to facilitate land development, leasing, and financing around transport infrastructure. Additionally, Section 153 empowers authorised Railway Protection Force officers to receive theft complaints directly on trains, initiate legal action, and improve passenger security without waiting for GRP intervention.",
+      "key_points": [
+       "The Act introduces a third category of railways called ‘Notified Railway’ under Section 2C for high-speed and modern systems.",
+       "Section 11 is amended to cover land development, transit-oriented development, leasing, and financing.",
+       "Authorised RPF officers can now receive theft or snatching complaints directly on trains under Section 153.",
+       "The amendment aims to bypass traditional delays in registering First Information Reports through the GRP."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the new category of railways introduced under Section 2C by the Railways (Amendment) Act, 2026?",
+       "options": [
+        "Private Railway",
+        "Notified Railway",
+        "Commercial Railway",
+        "Express Railway"
+       ],
+       "answer": 1,
+       "explanation": "The Act introduces a third railway category through a new Section 2C called 'Notified Railway' to cover special systems like high-speed rail."
+      },
+      {
+       "question": "Which force is empowered under Section 153 to receive theft complaints directly on trains?",
+       "options": [
+        "Government Railway Police",
+        "Railway Protection Force",
+        "Central Industrial Security Force",
+        "State Civil Police"
+       ],
+       "answer": 1,
+       "explanation": "Authorised Railway Protection Force (RPF) officers are empowered under Section 153 to receive complaints on the train."
+      }
+     ],
+     "mcq": {
+      "question": "What is the new category of railways introduced under Section 2C by the Railways (Amendment) Act, 2026?",
+      "options": [
+       "Private Railway",
+       "Notified Railway",
+       "Commercial Railway",
+       "Express Railway"
+      ],
+      "answer": 1,
+      "explanation": "The Act introduces a third railway category through a new Section 2C called 'Notified Railway' to cover special systems like high-speed rail."
+     },
+     "gk": [
+      "Headquarters of Railway Protection Force: New Delhi",
+      "Railway Protection Force was established in 1984"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Railways (Amendment) Act, 2026 Legal Framework Updates",
+      "one_liner": "The Railways (Amendment) Act, 2026 introduces Notified Railways for high-speed transit, empowers RPF for onboard FIRs, and enables infrastructure financing.",
+      "summary": "The Railways (Amendment) Act, 2026 updates India's railway legal framework to accommodate high-speed rail, Maglev, Hyperloop, and PPP projects by introducing a new category called ‘Notified Railway’ under Section 2C. The Act expands Section 11 to facilitate land development, leasing, and financing around transport infrastructure. Additionally, Section 153 empowers authorised Railway Protection Force officers to receive theft complaints directly on trains, initiate legal action, and improve passenger security without waiting for GRP intervention.",
+      "key_points": [
+       "The Act introduces a third category of railways called ‘Notified Railway’ under Section 2C for high-speed and modern systems.",
+       "Section 11 is amended to cover land development, transit-oriented development, leasing, and financing.",
+       "Authorised RPF officers can now receive theft or snatching complaints directly on trains under Section 153.",
+       "The amendment aims to bypass traditional delays in registering First Information Reports through the GRP."
+      ]
+     }
+    },
+    {
+     "id": "9839cd987455",
+     "date": "2027-01-01",
+     "time": "2027-01-01T15:47+05:30",
+     "category": "culture",
+     "region": "gujarat",
+     "state": "Gujarat",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "SSC"
+     ],
+     "source_name": "PIB Ahmedabad",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358081",
+     "text": {
+      "title": "Gujarat Celebrates 1,000 Years of Modhera Sun Temple",
+      "one_liner": "Gujarat celebrated the millennial anniversary of the historic Modhera Sun Temple with 'Swabhiman Suryotsav', featuring mass Surya Namaskar and commemorative coin releases.",
+      "summary": "The historic Modhera Sun Temple in Gujarat marked its 1,000-year milestone with a cultural celebration titled ‘Swabhiman Suryotsav’. Over 1,000 participants from 26 cities performed mass Surya Namaskar accompanied by Vedic chants. Union Minister for Culture and Tourism Gajendra Singh Shekhawat and Gujarat Chief Minister Bhupendra Patel released a commemorative coin and a special postage stamp. Built during the Solanki dynasty by King Bhimdev I, the temple is located on the banks of the Pushpavati River in Mehsana district.",
+      "key_points": [
+       "'Swabhiman Suryotsav' celebrated 1,000 years of the Modhera Sun Temple in Gujarat.",
+       "Over 1,000 people participated in a mass Surya Namaskar event during the celebrations.",
+       "A commemorative coin and special postage stamp were released by dignitaries.",
+       "The temple was built during the reign of King Bhimdev I of the Solanki dynasty in Mehsana district."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Which ruler of the Solanki dynasty built the historic Modhera Sun Temple?",
+       "options": [
+        "King Bhimdev I",
+        "King Siddharaja Jayasimha",
+        "King Mularaja",
+        "King Kumarapala"
+       ],
+       "answer": 0,
+       "explanation": "The Modhera Sun Temple was built during the reign of King Bhimdev I of the Solanki dynasty."
+      },
+      {
+       "question": "In which district of Gujarat is the Modhera Sun Temple located?",
+       "options": [
+        "Kutch",
+        "Mehsana",
+        "Banaskantha",
+        "Patan"
+       ],
+       "answer": 1,
+       "explanation": "The Modhera Sun Temple is located in the Mehsana district of Gujarat on the banks of the Pushpavati River."
+      }
+     ],
+     "mcq": {
+      "question": "Which ruler of the Solanki dynasty built the historic Modhera Sun Temple?",
+      "options": [
+       "King Bhimdev I",
+       "King Siddharaja Jayasimha",
+       "King Mularaja",
+       "King Kumarapala"
+      ],
+      "answer": 0,
+      "explanation": "The Modhera Sun Temple was built during the reign of King Bhimdev I of the Solanki dynasty."
+     },
+     "gk": [
+      "Capital of Gujarat: Gandhinagar"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Gujarat Celebrates 1,000 Years of Modhera Sun Temple",
+      "one_liner": "Gujarat celebrated the millennial anniversary of the historic Modhera Sun Temple with 'Swabhiman Suryotsav', featuring mass Surya Namaskar and commemorative coin releases.",
+      "summary": "The historic Modhera Sun Temple in Gujarat marked its 1,000-year milestone with a cultural celebration titled ‘Swabhiman Suryotsav’. Over 1,000 participants from 26 cities performed mass Surya Namaskar accompanied by Vedic chants. Union Minister for Culture and Tourism Gajendra Singh Shekhawat and Gujarat Chief Minister Bhupendra Patel released a commemorative coin and a special postage stamp. Built during the Solanki dynasty by King Bhimdev I, the temple is located on the banks of the Pushpavati River in Mehsana district.",
+      "key_points": [
+       "'Swabhiman Suryotsav' celebrated 1,000 years of the Modhera Sun Temple in Gujarat.",
+       "Over 1,000 people participated in a mass Surya Namaskar event during the celebrations.",
+       "A commemorative coin and special postage stamp were released by dignitaries.",
+       "The temple was built during the reign of King Bhimdev I of the Solanki dynasty in Mehsana district."
+      ]
+     }
+    },
+    {
+     "id": "908153dfe998",
+     "date": "2027-01-01",
+     "time": "2027-01-01T15:47+05:30",
+     "category": "schemes",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358103",
+     "text": {
+      "title": "PM to Distribute 71,000 Appointment Letters Under 21st Rozgar Mela",
+      "one_liner": "Prime Minister Narendra Modi will distribute over 71,000 appointment letters and disburse ₹3,900 crore under PM-VBRY on 2nd January 2027.",
+      "summary": "Prime Minister Shri Narendra Modi will distribute more than 71,000 appointment letters under the 21st Rozgar Mela via video conferencing on 2nd January 2027. He will also disburse incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY) to over 16.6 lakh first-time employees and more than 1 lakh employers. PM-VBRY is a flagship scheme with an outlay of around ₹1 lakh crore to incentivise the creation of over 3.5 crore jobs over two years.",
+      "key_points": [
+       "Over 71,000 appointment letters distributed under the 21st Rozgar Mela.",
+       "Incentives worth around ₹3,900 crore disbursed under Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY).",
+       "PM-VBRY aims to incentivise the creation of over 3.5 crore jobs over a period of two years with an outlay of around 1 lakh crore.",
+       "Around 13.45 lakh appointment letters distributed so far through Rozgar Melas."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "How many appointment letters were distributed under the 21st Rozgar Mela?",
+       "options": [
+        "Over 50,000",
+        "Over 71,000",
+        "Over 1 lakh",
+        "Over 3.5 crore"
+       ],
+       "answer": 1,
+       "explanation": "Prime Minister distributed more than 71,000 appointment letters under the 21st Rozgar Mela."
+      },
+      {
+       "question": "What is the approximate financial outlay of the Pradhan Mantri Viksit Bharat Rozgar Yojana?",
+       "options": [
+        "₹3,900 crore",
+        "₹1,200 crore",
+        "₹1 lakh crore",
+        "₹4,000 crore"
+       ],
+       "answer": 2,
+       "explanation": "PM-VBRY has a total outlay of around 1 lakh crore to incentivise job creation over two years."
+      }
+     ],
+     "mcq": {
+      "question": "How many appointment letters were distributed under the 21st Rozgar Mela?",
+      "options": [
+       "Over 50,000",
+       "Over 71,000",
+       "Over 1 lakh",
+       "Over 3.5 crore"
+      ],
+      "answer": 1,
+      "explanation": "Prime Minister distributed more than 71,000 appointment letters under the 21st Rozgar Mela."
+     },
+     "gk": [],
+     "importance": 9,
+     "en": {
+      "title": "PM to Distribute 71,000 Appointment Letters Under 21st Rozgar Mela",
+      "one_liner": "Prime Minister Narendra Modi will distribute over 71,000 appointment letters and disburse ₹3,900 crore under PM-VBRY on 2nd January 2027.",
+      "summary": "Prime Minister Shri Narendra Modi will distribute more than 71,000 appointment letters under the 21st Rozgar Mela via video conferencing on 2nd January 2027. He will also disburse incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY) to over 16.6 lakh first-time employees and more than 1 lakh employers. PM-VBRY is a flagship scheme with an outlay of around ₹1 lakh crore to incentivise the creation of over 3.5 crore jobs over two years.",
+      "key_points": [
+       "Over 71,000 appointment letters distributed under the 21st Rozgar Mela.",
+       "Incentives worth around ₹3,900 crore disbursed under Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY).",
+       "PM-VBRY aims to incentivise the creation of over 3.5 crore jobs over a period of two years with an outlay of around 1 lakh crore.",
+       "Around 13.45 lakh appointment letters distributed so far through Rozgar Melas."
+      ]
+     }
+    },
+    {
+     "id": "3691cee891ee",
+     "date": "2027-01-01",
+     "time": "2027-01-01T15:47+05:30",
+     "category": "appointments",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358126",
+     "text": {
+      "title": "Shri Sunil Kumar Singh Takes Charge as Chairman of CBDT",
+      "one_liner": "1991 batch IRS officer Shri Sunil Kumar Singh took charge as the Chairman of the Central Board of Direct Taxes.",
+      "summary": "Shri Sunil Kumar Singh took charge as the Chairman of the Central Board of Direct Taxes (CBDT), Department of Revenue, Ministry of Finance in New Delhi. An officer of the 1991 batch of the Indian Revenue Service (Income Tax), he previously served as Member (Systems & Faceless Scheme) with additional charge of Member (Income Tax) at CBDT, along with other key leadership roles.",
+      "key_points": [
+       "Shri Sunil Kumar Singh assumed charge as Chairman, CBDT.",
+       "He belongs to the 1991 batch of the Indian Revenue Service (Income Tax).",
+       "Prior to this, he served as Member (Systems & Faceless Scheme) at CBDT."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "Shri Sunil Kumar Singh belongs to which batch of the Indian Revenue Service?",
+       "options": [
+        "1988 batch",
+        "1991 batch",
+        "1995 batch",
+        "2000 batch"
+       ],
+       "answer": 1,
+       "explanation": "Shri Sunil Kumar Singh is an officer of the 1991 batch of the Indian Revenue Service (Income Tax)."
+      },
+      {
+       "question": "Shri Sunil Kumar Singh took charge as the Chairman of which board?",
+       "options": [
+        "Central Board of Indirect Taxes and Customs",
+        "Central Board of Direct Taxes",
+        "Securities and Exchange Board of India",
+        "Insurance Regulatory and Development Authority"
+       ],
+       "answer": 1,
+       "explanation": "Shri Sunil Kumar Singh took charge as the Chairman, Central Board of Direct Taxes (CBDT)."
+      }
+     ],
+     "mcq": {
+      "question": "Shri Sunil Kumar Singh belongs to which batch of the Indian Revenue Service?",
+      "options": [
+       "1988 batch",
+       "1991 batch",
+       "1995 batch",
+       "2000 batch"
+      ],
+      "answer": 1,
+      "explanation": "Shri Sunil Kumar Singh is an officer of the 1991 batch of the Indian Revenue Service (Income Tax)."
+     },
+     "gk": [
+      "Headquarters of Cement Corporation of India: New Delhi",
+      "Cement Corporation of India was established in 1965"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Shri Sunil Kumar Singh Takes Charge as Chairman of CBDT",
+      "one_liner": "1991 batch IRS officer Shri Sunil Kumar Singh took charge as the Chairman of the Central Board of Direct Taxes.",
+      "summary": "Shri Sunil Kumar Singh took charge as the Chairman of the Central Board of Direct Taxes (CBDT), Department of Revenue, Ministry of Finance in New Delhi. An officer of the 1991 batch of the Indian Revenue Service (Income Tax), he previously served as Member (Systems & Faceless Scheme) with additional charge of Member (Income Tax) at CBDT, along with other key leadership roles.",
+      "key_points": [
+       "Shri Sunil Kumar Singh assumed charge as Chairman, CBDT.",
+       "He belongs to the 1991 batch of the Indian Revenue Service (Income Tax).",
+       "Prior to this, he served as Member (Systems & Faceless Scheme) at CBDT."
+      ]
+     }
+    },
+    {
+     "id": "fba2035739da",
+     "date": "2027-01-01",
+     "time": "2027-01-01T15:47+05:30",
+     "category": "economy",
+     "region": "bihar",
+     "state": "Bihar",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "WBCS"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358114",
+     "text": {
+      "title": "Government of India and ADB Sign $200 Million Loan for Bihar",
+      "one_liner": "India and ADB signed a JPY 31,662,000,000 loan to upgrade and widen 225 kilometers of major district roads in Bihar.",
+      "summary": "The Government of India and the Asian Development Bank (ADB) signed a JPY 31,662,000,000 loan to upgrade and widen 225 kilometers of major district roads (MDRs) in Bihar. This additional financing expands the enhancing connectivity and sustainability in Bihar roads project. The project aims to reduce travel time and serious or fatal road accidents, develop guidelines for e-mobility features, and enhance BSRDCL's capacity.",
+      "key_points": [
+       "Loan amount signed: JPY 31,662,000,000.",
+       "Target: Upgrade and widen 225 kilometers of major district roads in Bihar.",
+       "Signed by Shri Saurabh Singh for India and Mr. Kenji Kuronuma for ADB."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the loan currency and amount signed between India and ADB for Bihar road connectivity?",
+       "options": [
+        "USD 200 million equivalent JPY 31,662,000,000",
+        "USD 295 million",
+        "EUR 500 million",
+        "INR 10,000 crore"
+       ],
+       "answer": 0,
+       "explanation": "India and ADB signed a JPY 31,662,000,000 loan to upgrade major district roads in Bihar."
+      },
+      {
+       "question": "How many kilometers of major district roads are targeted for upgrade under this loan agreement in Bihar?",
+       "options": [
+        "200 km",
+        "225 km",
+        "265 km",
+        "316 km"
+       ],
+       "answer": 1,
+       "explanation": "The loan agreement targets the upgrade and widening of 225 kilometers of major district roads in Bihar."
+      }
+     ],
+     "mcq": {
+      "question": "What is the loan currency and amount signed between India and ADB for Bihar road connectivity?",
+      "options": [
+       "USD 200 million equivalent JPY 31,662,000,000",
+       "USD 295 million",
+       "EUR 500 million",
+       "INR 10,000 crore"
+      ],
+      "answer": 0,
+      "explanation": "India and ADB signed a JPY 31,662,000,000 loan to upgrade major district roads in Bihar."
+     },
+     "gk": [
+      "Headquarters of Asian Development Bank: Mandaluyong",
+      "Asian Development Bank was established in 1966",
+      "Capital of Bihar: Patna"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Government of India and ADB Sign $200 Million Loan for Bihar",
+      "one_liner": "India and ADB signed a JPY 31,662,000,000 loan to upgrade and widen 225 kilometers of major district roads in Bihar.",
+      "summary": "The Government of India and the Asian Development Bank (ADB) signed a JPY 31,662,000,000 loan to upgrade and widen 225 kilometers of major district roads (MDRs) in Bihar. This additional financing expands the enhancing connectivity and sustainability in Bihar roads project. The project aims to reduce travel time and serious or fatal road accidents, develop guidelines for e-mobility features, and enhance BSRDCL's capacity.",
+      "key_points": [
+       "Loan amount signed: JPY 31,662,000,000.",
+       "Target: Upgrade and widen 225 kilometers of major district roads in Bihar.",
+       "Signed by Shri Saurabh Singh for India and Mr. Kenji Kuronuma for ADB."
+      ]
+     }
+    },
+    {
      "id": "8d3e1bd9d07b",
      "date": "2027-01-01",
      "time": "2027-01-01T11:50+05:30",

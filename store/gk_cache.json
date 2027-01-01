@@ -748,7 +748,7 @@
 ]
 },
 "state:True:bihar": {
-"at": "2026-11-26",
+"at": "2027-01-01",
 "facts": [
 {
 "en": "Capital of Bihar: Patna",
@@ -1151,7 +1151,7 @@
 ]
 },
 "state:True:west bengal": {
-"at": "2026-11-28",
+"at": "2027-01-01",
 "facts": [
 {
 "en": "Capital of West Bengal: Kolkata",
@@ -1288,7 +1288,7 @@
 "facts": []
 },
 "organisation:True:ministry of health and family welfare": {
-"at": "2026-12-01",
+"at": "2027-01-01",
 "facts": [
 {
 "en": "Ministry of Health and Family Welfare was established in 1976",
@@ -1314,7 +1314,7 @@
 ]
 },
 "state:True:haryana": {
-"at": "2026-12-01",
+"at": "2027-01-01",
 "facts": [
 {
 "en": "Capital of Haryana: Chandigarh",
@@ -6313,5 +6313,37 @@
 "organisation:True:india bullion and jewellers association ltd": {
 "at": "2026-12-31",
 "facts": []
+},
+"place:True:modhera sun temple": {
+"at": "2027-01-01",
+"facts": []
+},
+"organisation:True:cement corporation of india": {
+"at": "2027-01-01",
+"facts": [
+{
+"en": "Headquarters of Cement Corporation of India: New Delhi"
+},
+{
+"en": "Cement Corporation of India was established in 1965"
+}
+]
+},
+"organisation:True:tribal cooperative marketing development federation of india ltd.": {
+"at": "2027-01-01",
+"facts": []
+},
+"organisation:True:the asiatic society": {
+"at": "2027-01-01",
+"facts": [
+{
+"en": "Headquarters of The Asiatic Society: Asiatic Society building"
+},
+{
+"en": "The Asiatic Society was established in 1784",
+"bn": "দ্য এশিয়াটিক সোসাইটি প্রতিষ্ঠিত হয় 1784 সালে",
+"hi": "एशियाटिक सोसायटी की स्थापना: 1784"
+}
+]
 }
 }

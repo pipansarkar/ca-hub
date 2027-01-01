@@ -1,5 +1,380 @@
 [
  {
+  "id": "4c2a29a96af9",
+  "date": "2026-12-31",
+  "time": "2027-01-01T15:47+05:30",
+  "region": "haryana",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357620",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Gulab Chand Kataria Appointed Additional Governor of Haryana",
+    "one_liner": "President appointed Punjab Governor Gulab Chand Kataria to discharge functions of Haryana Governor after Prof. Ashim Kumar Ghosh ceased office.",
+    "summary": "The President of India directed that Prof. Ashim Kumar Ghosh shall cease to hold office as Governor of Haryana with immediate effect. Additionally, the President appointed Shri Gulab Chand Kataria, Governor of Punjab, to discharge the functions of the Governor of Haryana starting from the date he assumes charge.",
+    "points": [
+     "Prof. Ashim Kumar Ghosh ceased to hold office as Governor of Haryana.",
+     "Shri Gulab Chand Kataria is the Governor of Punjab.",
+     "Kataria will discharge the functions of Governor of Haryana starting from the date of assuming charge."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Who was appointed to discharge the functions of Governor of Haryana?",
+      "options": [
+       "Prof. Ashim Kumar Ghosh",
+       "Shri Gulab Chand Kataria",
+       "Shri Narendra Modi",
+       "Shri Anand Singh"
+      ],
+      "explanation": "Shri Gulab Chand Kataria, Governor of Punjab, was appointed to discharge the functions of Governor of Haryana."
+     },
+     {
+      "question": "Prof. Ashim Kumar Ghosh ceased to hold office as Governor of which state?",
+      "options": [
+       "Punjab",
+       "Bihar",
+       "Haryana",
+       "Gujarat"
+      ],
+      "explanation": "Prof. Ashim Kumar Ghosh ceased to hold office as Governor of Haryana with immediate effect."
+     }
+    ]
+   },
+   "bn": {
+    "title": "গোলাপ চাঁদ কাটারিয়া হরিয়ানার অতিরিক্ত রাজ্যপাল হিসেবে নিযুক্ত হলেন",
+    "one_liner": "প্রফেসর অসীম কুমার ঘোষ পদত্যাগ করার পর রাষ্ট্রপতি পাঞ্জাবের রাজ্যপাল গোলাপ চাঁদ কাটারিয়াকে হরিয়ানার রাজ্যপালের দায়িত্ব পালনের দায়িত্ব দেন।",
+    "summary": "ভারতের রাষ্ট্রপতি নির্দেশ দিয়েছেন যে প্রফেসর অসীম কুমার ঘোষ অবিলম্বে হরিয়ানার রাজ্যপাল পদ থেকে অব্যাহতি নেবেন। অতিরিক্তভাবে, রাষ্ট্রপতি পাঞ্জাবের রাজ্যপাল শ্রী গোলাপ চাঁদ কাটারিয়াকে দায়িত্ব গ্রহণের তারিখ থেকে হরিয়ানার রাজ্যপালের কার্যভার পালনের জন্য নিয়োগ করেছেন।",
+    "points": [
+     "প্রফেসর অসীম কুমার ঘোষ হরিয়ানার রাজ্যপালের পদ থেকে অব্যাহতি নেন।",
+     "শ্রী গোলাপ চাঁদ কাটারিয়া পাঞ্জাবের রাজ্যপাল।",
+     "কাটারিয়া দায়িত্ব গ্রহণের তারিখ থেকে হরিয়ানার রাজ্যপালের কার্যভার পালন করবেন।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "হরিয়ানার রাজ্যপালের কার্যভার পালনের জন্য কাকে নিয়োগ করা হয়েছিল?",
+      "options": [
+       "প্রফেসর অসীম কুমার ঘোষ",
+       "শ্রী গোলাপ চাঁদ কাটারিয়া",
+       "শ্রী নরেন্দ্র মোদী",
+       "শ্রী আনন্দ সিং"
+      ],
+      "explanation": "পাঞ্জাবের রাজ্যপাল শ্রী গোলাপ চাঁদ কাটারিয়াকে হরিয়ানার রাজ্যপালের কার্যভার পালনের জন্য নিয়োগ করা হয়েছিল।"
+     },
+     {
+      "question": "প্রফেসর অসীম কুমার ঘোষ কোন রাজ্যের রাজ্যপালের পদ থেকে অব্যাহতি নেন?",
+      "options": [
+       "পাঞ্জাব",
+       "বিহার",
+       "হরিয়ানা",
+       "গুজরাট"
+      ],
+      "explanation": "প্রফেসর অসীম কুমার ঘোষ অবিলম্বে হরিয়ানার রাজ্যপালের পদ থেকে অব্যাহতি নেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "गुलाब चंद कटारिया हरियाणा के अतिरिक्त राज्यपाल नियुक्त",
+    "one_liner": "प्रो. आशिम कुमार घोष के पद छोड़ने के बाद राष्ट्रपति ने पंजाब के राज्यपाल गुलाब चंद कटारिया को हरियाणा के राज्यपाल के कार्यों का निर्वहन करने के लिए नियुक्त किया।",
+    "summary": "भारत के राष्ट्रपति ने निर्देश दिया कि प्रो. आशिम कुमार घोष तत्काल प्रभाव से हरियाणा के राज्यपाल के रूप में पद पर नहीं रहेंगे। इसके अतिरिक्त, राष्ट्रपति ने पंजाब के राज्यपाल श्री गुलाब चंद कटारिया को उनके कार्यभार संभालने की तिथि से हरियाणा के राज्यपाल के कार्यों का निर्वहन करने के लिए नियुक्त किया।",
+    "points": [
+     "प्रो. आशिम कुमार घोष ने हरियाणा के राज्यपाल का पद छोड़ दिया है।",
+     "श्री गुलाब चंद कटारिया पंजाब के राज्यपाल हैं।",
+     "कटारिया कार्यभार संभालने की तिथि से हरियाणा के राज्यपाल के कार्यों का निर्वहन करेंगे।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "हरियाणा के राज्यपाल के कार्यों का निर्वहन करने के लिए किसे नियुक्त किया गया?",
+      "options": [
+       "प्रो. आशिम कुमार घोष",
+       "श्री गुलाब चंद कटारिया",
+       "श्री नरेंद्र मोदी",
+       "श्री आनंद सिंह"
+      ],
+      "explanation": "पंजाब के राज्यपाल श्री गुलाब चंद कटारिया को हरियाणा के राज्यपाल के कार्यों का निर्वहन करने के लिए नियुक्त किया गया।"
+     },
+     {
+      "question": "प्रो. आशिम कुमार घोष ने किस राज्य के राज्यपाल के रूप में पद छोड़ दिया?",
+      "options": [
+       "पंजाब",
+       "बिहार",
+       "हरियाणा",
+       "गुजरात"
+      ],
+      "explanation": "प्रो. आशिम कुमार घोष ने तत्काल प्रभाव से हरियाणा के राज्यपाल के रूप में पद छोड़ दिया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "गुलाबचंद कटारिया यांची हरियाणाच्या अतिरिक्त राज्यपालपदी नियुक्ती",
+    "one_liner": "प्रो. असीम कुमार घोष यांनी पद सोडल्यानंतर राष्ट्रपतींनी पंजाबचे राज्यपाल गुलाबचंद कटारिया यांच्याकडे हरियाणाच्या राज्यपालपदाचा कार्यभार सांभाळण्याची जबाबदारी सोपवली.",
+    "summary": "भारताच्या राष्ट्रपतींनी आदेश दिला की प्रो. असीम कुमार घोष हे तात्काळ प्रभावाने हरियाणाचे राज्यपाल पद भूषवणार नाहीत. याव्यतिरिक्त, राष्ट्रपतींनी पंजाबचे राज्यपाल श्री. गुलाबचंद कटारिया यांची त्यांनी कार्यभार स्वीकारल्याच्या तारखेपासून हरियाणाच्या राज्यपालपदाची कर्तव्ये पार पाडण्यासाठी नियुक्ती केली.",
+    "points": [
+     "प्रो. असीम कुमार घोष यांनी हरियाणाचे राज्यपाल म्हणून पद भूषवणे थांबवले.",
+     "श्री. गुलाबचंद कटारिया हे पंजाबचे राज्यपाल आहेत.",
+     "कटारिया कार्यभार स्वीकारल्याच्या तारखेपासून हरियाणाच्या राज्यपालपदाचे कार्यभार सांभाळतील."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "हरियाणाच्या राज्यपालपदाचा कार्यभार सांभाळण्यासाठी कोणाची नियुक्ती करण्यात आली?",
+      "options": [
+       "प्रो. असीम कुमार घोष",
+       "श्री. गुलाबचंद कटारिया",
+       "श्री. नरेंद्र मोदी",
+       "श्री. आनंद सिंग"
+      ],
+      "explanation": "पंजाबचे राज्यपाल श्री. गुलाबचंद कटारिया यांची हरियाणाच्या राज्यपालपदाची कर्तव्ये पार पाडण्यासाठी नियुक्ती करण्यात आली."
+     },
+     {
+      "question": "प्रो. असीम कुमार घोष यांनी कोणत्या राज्याच्या राज्यपालपदावरून पायउतार झाले?",
+      "options": [
+       "पंजाब",
+       "बिहार",
+       "हरियाणा",
+       "गुजरात"
+      ],
+      "explanation": "प्रो. असीम कुमार घोष यांनी तात्काळ प्रभावाने हरियाणाच्या राज्यपालपदाचा कार्यभार सोडला."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Haryana",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "Punjab",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Capital of Haryana: Chandigarh",
+    "bn": "হরিয়ানা-এর রাজধানী: চণ্ডীগড়",
+    "hi": "हरियाणा की राजधानी: चण्डीगढ़",
+    "mr": "हरियाणा ची राजधानी: चंदिगढ"
+   },
+   {
+    "en": "Capital of Punjab: Chandigarh",
+    "bn": "পাঞ্জাব, ভারত-এর রাজধানী: চণ্ডীগড়",
+    "hi": "पंजाब की राजधानी: चण्डीगढ़",
+    "mr": "पंजाब ची राजधानी: चंदिगढ"
+   }
+  ]
+ },
+ {
+  "id": "3f1527d748fe",
+  "date": "2026-12-31",
+  "time": "2027-01-01T15:47+05:30",
+  "region": "west_bengal",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "WBCS",
+   "SSC"
+  ],
+  "source_name": "PIB Kolkata",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358128",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Tribes Art Fest Inaugurated in Kolkata to Exhibit Tribal Art",
+    "one_liner": "The 11-day national-level exhibition 'Tribes Art Fest' featuring 29 tribal artisans from nine states and UTs was inaugurated in Kolkata.",
+    "summary": "The national-level exhibition 'Tribes Art Fest' was inaugurated in Kolkata by West Bengal state minister for Tribal Welfare Shri Kshudiram Tudu. Organised by TRIFED under the Ministry of Tribal Affairs, the 11-day event runs from December 31, 2026, to January 10, 2027. It features 29 tribal artisans from nine states and Union Territories showcasing traditional paintings, wooden sculptures, and regional culinary heritage to provide a national platform for indigenous artists.",
+    "points": [
+     "Event name: Tribes Art Fest held in Kolkata from December 31, 2026, to January 10, 2027.",
+     "Organised by: Tribal Cooperative Marketing Development Federation of India Ltd. (TRIFED).",
+     "Participants: 29 tribal artisans from nine States and Union Territories.",
+     "Inaugurated by: Shri Kshudiram Tudu, state minister for Tribal Welfare."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "How many tribal artisans are participating in the Tribes Art Fest in Kolkata?",
+      "options": [
+       "19",
+       "29",
+       "39",
+       "49"
+      ],
+      "explanation": "A total of 29 tribal artisans from nine States and Union Territories are participating in the exhibition."
+     },
+     {
+      "question": "Which organisation organised the Tribes Art Fest inaugurated in Kolkata in December 2026?",
+      "options": [
+       "National Council of Science Museums",
+       "The Asiatic Society",
+       "Tribal Cooperative Marketing Development Federation of India Ltd.",
+       "Ministry of Culture"
+      ],
+      "explanation": "The festival was organised by the Tribal Cooperative Marketing Development Federation of India Ltd. (TRIFED)."
+     }
+    ]
+   },
+   "bn": {
+    "title": "উপজাতীয় শিল্প প্রদর্শনের জন্য কলকাতায় ট্রাইবস্ আর্ট ফেস্টিভ্যাল উদঘটিত হয়েছে",
+    "one_liner": "নয়টি রাজ্য ও কেন্দ্রশাসিত অঞ্চলের ২৯ জন উপজাতীয় শিল্পীকে নিয়ে ১১ দিনব্যাপী জাতীয় স্তরের প্রদর্শনী 'ট্রাইবস্ আর্ট ফেস্টিভ্যাল' (Tribes Art Fest) কলকাতায় উদঘটিত হয়েছে।",
+    "summary": "পশ্চিমবঙ্গের উপজাতীয় কল্যাণ দপ্তরের রাজ্য মন্ত্রী শ্রী ক্ষুদিরাম টুডু কলকাতায় জাতীয় স্তরের প্রদর্শনী 'ট্রাইবস্ আর্ট ফেস্টিভ্যাল' (Tribes Art Fest) উদ্বোধন করেন। আদিবাসী বিষয়ক মন্ত্রকের অধীনে TRIFED-এর উদ্যোগে আয়োজিত এই ১১ দিনব্যাপী অনুষ্ঠানটি ২০২৬ সালের ৩১ ডিসেম্বর থেকে ২০২৭ সালের ১০ জানুয়ারি পর্যন্ত চলছে। এতে নয়টি রাজ্য ও কেন্দ্রশাসিত অঞ্চলের ২৯ জন উপজাতীয় শিল্পী ঐতিহ্যবাহী চিত্রকর্ম, কাঠের ভাস্কর্য এবং আঞ্চলিক রান্নার ঐতিহ্য প্রদর্শন করছেন, যা আদিবাসী শিল্পীদের জন্য একটি জাতীয় প্ল্যাটফর্ম প্রদান করে।",
+    "points": [
+     "অনুষ্ঠানের নাম: ট্রাইবস্ আর্ট ফেস্টিভ্যাল (Tribes Art Fest) যা ২০২৬ সালের ৩১ ডিসেম্বর থেকে ২০২৭ সালের ১০ জানুয়ারি পর্যন্ত কলকাতায় অনুষ্ঠিত হয়েছে।",
+     "সংগঠক: ট্রাইবাল কোঅপারেটিভ মার্কেটিং ডেভেলপমেন্ট ফেডারেশন অব ইন্ডিয়া লিমিটেড (TRIFED)।",
+     "অংশগ্রহণকারী: নয়টি রাজ্য এবং কেন্দ্রশাসিত অঞ্চলের ২৯ জন উপজাতীয় শিল্পী।",
+     "উদ্বোধক: শ্রী ক্ষুদিরাম টুডু, উপজাতীয় কল্যাণ দপ্তরের রাজ্য মন্ত্রী।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "কলকাতায় ট্রাইবস্ আর্ট ফেস্টিভ্যালে (Tribes Art Fest) কতজন উপজাতীয় শিল্পী অংশগ্রহণ করছেন?",
+      "options": [
+       "১৯",
+       "২৯",
+       "৩৯",
+       "৪৯"
+      ],
+      "explanation": "নয়টি রাজ্য ও কেন্দ্রশাসিত অঞ্চল থেকে মোট ২৯ জন উপজাতীয় শিল্পী এই প্রদর্শনীতে অংশগ্রহণ করছেন।"
+     },
+     {
+      "question": "২০২৬ সালের ডিসেম্বরে কলকাতায় উদঘটিত ট্রাইবস্ আর্ট ফেস্টিভ্যাল (Tribes Art Fest) কোন সংস্থা আয়োজন করেছে?",
+      "options": [
+       "ন্যাশনাল কাউন্সিল অব সায়েন্স মিউজিয়ামস",
+       "দ্য এশিয়াটিক সোসাইটি",
+       "ট্রাইবাল কোঅপারেটিভ মার্কেটিং ডেভেলপমেন্ট ফেডারেশন অব ইন্ডিয়া লিমিটেড",
+       "সংস্কৃতি মন্ত্রক"
+      ],
+      "explanation": "এই উৎসবটি ট্রাইবাল কোঅপারেটিভ মার্কেটিং ডেভেলপমেন্ট ফেডারেশন অব ইন্ডিয়া লিমিটেড (TRIFED) আয়োজন করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आदिवासी कला के प्रदर्शन के लिए कोलकाता में ट्राइब्स आर्ट फेस्ट का उद्घाटन किया गया",
+    "one_liner": "नौ राज्यों और केंद्र शासित प्रदेशों के 29 आदिवासी कारीगरों की विशेषता वाला 11 दिवसीय राष्ट्रीय स्तर की प्रदर्शनी 'ट्राइब्स आर्ट फेस्ट' कोलकाता में उद्घाटन किया गया।",
+    "summary": "पश्चिम बंगाल के जनजातीय कल्याण राज्य मंत्री श्री क्षुदिराम टुडू द्वारा कोलकाता में राष्ट्रीय स्तर की प्रदर्शनी 'ट्राइब्स आर्ट फेस्ट' का उद्घाटन किया गया। जनजातीय कार्य मंत्रालय के तहत TRIFED द्वारा आयोजित यह 11 दिवसीय कार्यक्रम 31 दिसंबर 2026 से 10 जनवरी 2027 तक चलता है। इसमें नौ राज्यों और केंद्र शासित प्रदेशों के 29 आदिवासी कारीगर पारंपरिक चित्रकला, लकड़ी की मूर्तियां और क्षेत्रीय पाक विरासत का प्रदर्शन करते हैं ताकि स्वदेशी कलाकारों को एक राष्ट्रीय मंच प्रदान किया जा सके।",
+    "points": [
+     "कार्यक्रम का नाम: ट्राइब्स आर्ट फेस्ट 31 दिसंबर 2026 से 10 जनवरी 2027 तक कोलकाता में आयोजित किया गया।",
+     "आयोजक: ट्राइबल कोऑपरेटिव मार्केटिंग डेवलपमेंट फेडरेशन ऑफ इंडिया लिमिटेड (TRIFED)।",
+     "प्रतिभागी: नौ राज्यों और केंद्र शासित प्रदेशों के 29 आदिवासी कारीगर।",
+     "उद्घाटनकर्ता: श्री क्षुदिराम टुडू, जनजातीय कल्याण राज्य मंत्री।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "कोलकाता में ट्राइब्स आर्ट फेस्ट में कितने आदिवासी कारीगर भाग ले रहे हैं?",
+      "options": [
+       "19",
+       "29",
+       "39",
+       "49"
+      ],
+      "explanation": "नौ राज्यों और केंद्र शासित प्रदेशों से कुल 29 आदिवासी कारीगर इस प्रदर्शनी में भाग ले रहे हैं।"
+     },
+     {
+      "question": "दिसंबर 2026 में कोलकाता में उद्घाटन किए गए ट्राइब्स आर्ट फेस्ट का आयोजन किस संगठन ने किया?",
+      "options": [
+       "राष्ट्रीय विज्ञान संग्रहालय परिषद (National Council of Science Museums)",
+       "द एशियाटिक सोसायटी (The Asiatic Society)",
+       "ट्राइबल कोऑपरेटिव मार्केटिंग डेवलपमेंट फेडरेशन ऑफ इंडिया लिमिटेड",
+       "संस्कृति मंत्रालय"
+      ],
+      "explanation": "इस महोत्सव का आयोजन ट्राइबल कोऑपरेटिव मार्केटिंग डेवलपमेंट फेडरेशन ऑफ इंडिया लिमिटेड (TRIFED) द्वारा किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "आदिवासी कला प्रदर्शनासाठी कोलकात्यामध्ये 'ट्राइब्स आर्ट फेस्ट'चे उद्घाटन",
+    "one_liner": "नऊ राज्ये आणि केंद्रशासित प्रदेशांमधील २९ आदिवासी हस्तशिल्पकारांचा सहभाग असलेले ११ दिवसीय राष्ट्रीय स्तरावरील 'ट्राइब्स आर्ट फेस्ट' प्रदर्शन कोलकात्यामध्ये सुरू झाले.",
+    "summary": "पश्चिम बंगालचे आदिवासी कल्याण राज्यमंत्री श्री. क्षुदीराम टुडू यांच्या हस्ते कोलकात्यामध्ये राष्ट्रीय स्तरावरील 'ट्राइब्स आर्ट फेस्ट' या प्रदर्शनाचे उद्घाटन झाले. आदिवासी व्यवहार मंत्रालयांतर्गत ट्रायकॅड (TRIFED) द्वारे आयोजित हा ११ दिवसीय कार्यक्रम ३१ डिसेंबर २०२६ ते १० जानेवारी २०२७ या कालावधीत चालतो. यात नऊ राज्ये आणि केंद्रशासित प्रदेशांमधील २९ आदिवासी हस्तशिल्पकार पारंपरिक चित्रे, लाकडी शिल्पे आणि प्रादेशिक खाद्य संस्कृतीचे प्रदर्शन करत असून, यामुळे स्थानिक कलाकारांना राष्ट्रीय व्यासपीठ उपलब्ध होते.",
+    "points": [
+     "कार्यक्रमाचे नाव: ३१ डिसेंबर २०२६ ते १० जानेवारी २०२७ दरम्यान कोलकात्यात आयोजित 'ट्राइब्स आर्ट फेस्ट'.",
+     "आयोजक: ट्रायबल को ऑपरेटिव्ह मार्केटिंग डेव्हलपमेंट फेडरेशन ऑफ इंडिया लिमिटेड (TRIFED).",
+     "सहभागी: नऊ राज्ये आणि केंद्रशासित प्रदेशांमधील २९ आदिवासी हस्तशिल्पकार.",
+     "उद्घाटन: श्री. क्षुदीराम टुडू, आदिवासी कल्याण राज्यमंत्री."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "कोलकाता येथील 'ट्राइब्स आर्ट फेस्ट'मध्ये किती आदिवासी हस्तशिल्पकार सहभागी होत आहेत?",
+      "options": [
+       "१९",
+       "२९",
+       "३९",
+       "४९"
+      ],
+      "explanation": "नऊ राज्ये आणि केंद्रशासित प्रदेशांमधील एकूण २९ आदिवासी हस्तशिल्पकार या प्रदर्शनात सहभागी होत आहेत."
+     },
+     {
+      "question": "डिसेंबर २०२६ मध्ये कोलकात्यात उद्घात्जित झालेला 'ट्राइब्स आर्ट फेस्ट' कोणत्या संस्थेने आयोजित केला होता?",
+      "options": [
+       "नॅशनल कौन्सिल ऑफ सायन्स म्युझियम्स",
+       "द एशियाटिक सोसायटी",
+       "ट्रायबल को ऑपरेटिव्ह मार्केटिंग डेव्हलपमेंट फेडरेशन ऑफ इंडिया लिमिटेड",
+       "संस्कृती मंत्रालय"
+      ],
+      "explanation": "या महोत्सवाचे आयोजन ट्रायबल को ऑपरेटिव्ह मार्केटिंग डेव्हलपमेंट फेडरेशन ऑफ इंडिया लिमिटेड (TRIFED) ने केले होते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Tribal Affairs",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Tribal Cooperative Marketing Development Federation of India Ltd.",
+    "short": "TRIFED",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Council of Science Museums",
+    "short": "NCSM",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "The Asiatic Society",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of The Asiatic Society: Asiatic Society building"
+   },
+   {
+    "en": "The Asiatic Society was established in 1784",
+    "bn": "দ্য এশিয়াটিক সোসাইটি প্রতিষ্ঠিত হয় 1784 সালে",
+    "hi": "एशियाटिक सोसायटी की स्थापना: 1784"
+   }
+  ]
+ },
+ {
   "id": "30adc7d35a1f",
   "date": "2026-12-31",
   "time": "2027-01-01T11:50+05:30",
