@@ -2,6 +2,83 @@
  "date": "2027-01-02",
  "items": [
   {
+   "id": "0e58145fecad",
+   "date": "2027-01-02",
+   "time": "2027-01-03T03:12+05:30",
+   "category": "economy",
+   "region": "west_bengal",
+   "state": "West Bengal",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "WBCS",
+    "Bank"
+   ],
+   "source_name": "PIB Kolkata",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358686",
+   "text": {
+    "title": "Syama Prasad Mookerjee Port Records High Cargo in December 2026",
+    "one_liner": "Syama Prasad Mookerjee Port in Kolkata achieved record cargo and container handling figures alongside new operational milestones in December 2026.",
+    "summary": "Syama Prasad Mookerjee Port, Kolkata (SMPK) reported significant growth in December 2026, handling 7.030 million tonnes of cargo and 80,457 containers (TEUs). The Kolkata Dock System set a single-day container handling record of 3,373 TEUs on December 25, 2026. The port also achieved several historic firsts, including midstream container transshipment, cargo transhipment for Cape vessels at Sandheads, handling new cargo like Bauxite from Guinea, and receiving Phenol by train at Haldia.",
+    "key_points": [
+     "SMPK handled 7.030 million tonnes of cargo in December 2026, marking a 10.43% increase over December 2025.",
+     "Total containers handled reached 80,457 TEUs in December 2026.",
+     "Kolkata Dock System handled a record 3,373 TEUs in a single day on December 25, 2026.",
+     "An agreement was signed on December 15, 2026, to build a new concrete jetty at Budge Budge costing Rs. 92.6 crore."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How much cargo was handled by Syama Prasad Mookerjee Port in December 2026?",
+     "options": [
+      "5.030 million tonnes",
+      "7.030 million tonnes",
+      "9.120 million tonnes",
+      "54.055 million tonnes"
+     ],
+     "answer": 1,
+     "explanation": "SMPK handled 7.030 million tonnes of cargo in December 2026, representing a 10.43% growth over December 2025."
+    },
+    {
+     "question": "What was the cost of the new concrete jetty project at Budge Budge signed on December 15, 2026?",
+     "options": [
+      "Rs. 92.6 crore",
+      "Rs. 7.67 crore",
+      "Rs. 54.05 crore",
+      "Rs. 10.43 crore"
+     ],
+     "answer": 0,
+     "explanation": "The agreement to build a new concrete jetty at Budge Budge for liquid cargo will cost Rs. 92.6 crore."
+    }
+   ],
+   "mcq": {
+    "question": "How much cargo was handled by Syama Prasad Mookerjee Port in December 2026?",
+    "options": [
+     "5.030 million tonnes",
+     "7.030 million tonnes",
+     "9.120 million tonnes",
+     "54.055 million tonnes"
+    ],
+    "answer": 1,
+    "explanation": "SMPK handled 7.030 million tonnes of cargo in December 2026, representing a 10.43% growth over December 2025."
+   },
+   "gk": [
+    "Capital of West Bengal: Kolkata"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "Syama Prasad Mookerjee Port Records High Cargo in December 2026",
+    "one_liner": "Syama Prasad Mookerjee Port in Kolkata achieved record cargo and container handling figures alongside new operational milestones in December 2026.",
+    "summary": "Syama Prasad Mookerjee Port, Kolkata (SMPK) reported significant growth in December 2026, handling 7.030 million tonnes of cargo and 80,457 containers (TEUs). The Kolkata Dock System set a single-day container handling record of 3,373 TEUs on December 25, 2026. The port also achieved several historic firsts, including midstream container transshipment, cargo transhipment for Cape vessels at Sandheads, handling new cargo like Bauxite from Guinea, and receiving Phenol by train at Haldia.",
+    "key_points": [
+     "SMPK handled 7.030 million tonnes of cargo in December 2026, marking a 10.43% increase over December 2025.",
+     "Total containers handled reached 80,457 TEUs in December 2026.",
+     "Kolkata Dock System handled a record 3,373 TEUs in a single day on December 25, 2026.",
+     "An agreement was signed on December 15, 2026, to build a new concrete jetty at Budge Budge costing Rs. 92.6 crore."
+    ]
+   }
+  },
+  {
    "id": "064c25241b33",
    "date": "2027-01-02",
    "time": "2027-01-02T23:16+05:30",
