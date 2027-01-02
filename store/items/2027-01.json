@@ -1,5 +1,725 @@
 [
  {
+  "id": "a0309ba6a734",
+  "date": "2027-01-02",
+  "time": "2027-01-02T11:27+05:30",
+  "region": "west_bengal",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "WBCS",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358410",
+  "answers": [
+   0,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Kolkata to Host First World Girmitiya Games in 2027",
+    "one_liner": "Kolkata is set to host the first World Girmitiya Games from 3 to 5 January 2027, reconnecting the global diaspora with ancestral roots.",
+    "summary": "The first World Girmitiya Games will take place in Kolkata from 3 to 5 January 2027, bringing together athletes from 12 countries such as Fiji, Mauritius, South Africa, and Guyana. Jointly organized by the Ministry of Youth Affairs and Sports and the Ministry of External Affairs with the Sports Authority of India as the implementing agency, the event honors the heritage of indentured Indian laborers taken overseas from 1834 onwards under colonial rule.",
+    "points": [
+     "Event Dates: 3 to 5 January 2027.",
+     "Host City: Kolkata, the historical departure port for most Girmitiyas.",
+     "Participating Countries: Athletes from 12 countries including Fiji, Mauritius, South Africa, and Guyana.",
+     "Organizers: Ministry of Youth Affairs and Sports, and Ministry of External Affairs, implemented by SAI."
+    ],
+    "static_gk": "The Kolkata Indenture Memorial is located at Jetty No. 8, Kidderpore, on the banks of the River Hooghly.",
+    "mcqs": [
+     {
+      "question": "When are the first World Girmitiya Games scheduled to be held?",
+      "options": [
+       "3 to 5 January 2027",
+       "7 to 9 January 2027",
+       "5 to 6 January 2027",
+       "2 November 2027"
+      ],
+      "explanation": "The first World Girmitiya Games are scheduled to be held from 3 to 5 January 2027."
+     },
+     {
+      "question": "Which city is hosting the first World Girmitiya Games in 2027?",
+      "options": [
+       "Mumbai",
+       "Chennai",
+       "Kolkata",
+       "Kochi"
+      ],
+      "explanation": "Kolkata has been chosen as the host city as it is the port from which most Girmitiyas originally sailed."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কলকাতা ২০২৭ সালে প্রথম বিশ্ব গিরমিটিয়া গেমস আয়োজন করবে",
+    "one_liner": "বিশ্বের প্রবাসী মানুষদের তাদের পূর্বপুরুষদের শিকড়ের সাথে পুনরায় যুক্ত করতে কলকাতা ২০২৭ সালের ৩ থেকে ৫ জানুয়ারি পর্যন্ত প্রথম বিশ্ব গিরমিটিয়া গেমস আয়োজন করতে চলেছে।",
+    "summary": "ফিজি, মরিশাস, দক্ষিণ আফ্রিকা এবং গায়ানার মতো ১২টি দেশের ক্রীড়াবিদদের একত্রিত করে ২০২৭ সালের ৩ থেকে ৫ জানুয়ারি পর্যন্ত কলকাতায় অনুষ্ঠিত হবে প্রথম বিশ্ব গিরমিটিয়া গেমস। যুব বিষয়ক ও ক্রীড়া মন্ত্রক (Ministry of Youth Affairs and Sports) এবং বিদেশ মন্ত্রক (Ministry of External Affairs)-এর যৌথ উদ্যোগে এবং ভারতীয় ক্রীড়া কর্তৃপক্ষ (Sports Authority of India বা SAI)-কে বাস্তবায়নকারী সংস্থা হিসেবে রেখে এই ইভেন্টটি ১৮৩৪ সাল থেকে ঔপনিবেশিক শাসনের অধীনে বিদেশে নিয়ে যাওয়া চুক্তিবদ্ধ ভারতীয় শ্রমিকদের ঐতিহ্যকে সম্মান জানায়।",
+    "points": [
+     "ইভেন্টের তারিখ: ৩ থেকে ৫ জানুয়ারি ২০২৭।",
+     "স্বাগতিক শহর: কলকাতা, যা বেশিরভাগ গিরমিটিয়াদের ঐতিহাসিক প্রস্থান বন্দর।",
+     "অংশগ্রহণকারী দেশসমূহ: ফিজি, মরিশাস, দক্ষিণ আফ্রিকা এবং গায়ানা সহ ১২টি দেশের ক্রীড়াবিদ।",
+     "আয়োজকবৃন্দ: যুব বিষয়ক ও ক্রীড়া মন্ত্রক এবং বিদেশ মন্ত্রক, এসএআই (SAI) দ্বারা বাস্তবায়িত।"
+    ],
+    "static_gk": "কলকাতা ইনডেন্টার মেমোরিয়াল (Kolkata Indenture Memorial) হুগলি নদীর তীরে খিদিরপুরের জেটি নং ৮-এ অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "প্রথম বিশ্ব গিরমিটিয়া গেমস কখন অনুষ্ঠিত হওয়ার কথা রয়েছে?",
+      "options": [
+       "৩ থেকে ৫ জানুয়ারি ২০২৭",
+       "৭ থেকে ৯ জানুয়ারি ২০২৭",
+       "৫ থেকে ৬ জানুয়ারি ২০২৭",
+       "২ নভেম্বর ২০২৭"
+      ],
+      "explanation": "প্রথম বিশ্ব গিরমিটিয়া গেমস ২০২৭ সালের ৩ থেকে ৫ জানুয়ারি অনুষ্ঠিত হওয়ার কথা রয়েছে।"
+     },
+     {
+      "question": "কোন শহর ২০২৭ সালে প্রথম বিশ্ব গিরমিটিয়া গেমস আয়োজন করছে?",
+      "options": [
+       "মুম্বই",
+       "চেন্নাই",
+       "কলকাতা",
+       "কোচি"
+      ],
+      "explanation": "কলকাতাকে আয়োজক শহর হিসেবে বেছে নেওয়া হয়েছে কারণ এটি সেই বন্দর যেখান থেকে বেশিরভাগ গিরমিটিয়ারা মূলত যাত্রা করেছিলেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "कोलकाता 2027 में पहले विश्व गिरमिटिया खेलों की मेजबानी करेगा",
+    "one_liner": "कोलकाता वैश्विक प्रवासियों को उनके पूर्वजों की जड़ों से पुनः जोड़ने के लिए 3 से 5 जनवरी 2027 तक पहले विश्व गिरमिटिया खेलों की मेजबानी करने के लिए तैयार है।",
+    "summary": "पहले विश्व गिरमिटिया खेलों का आयोजन 3 से 5 जनवरी 2027 तक कोलकाता में किया जाएगा, जिसमें फिजी, मॉरीशस, दक्षिण अफ्रीका और गुयाना जैसे 12 देशों के खिलाड़ी एक साथ आएंगे। युवा मामले और खेल मंत्रालय और विदेश मंत्रालय (Ministry of External Affairs) द्वारा भारतीय खेल प्राधिकरण (Sports Authority of India - SAI) को कार्यान्वयन एजेंसी के रूप में नियुक्त करके संयुक्त रूप से आयोजित यह कार्यक्रम औपनिवेशिक शासन के तहत 1834 के बाद से विदेशों में ले जाए गए गिरमिटिया भारतीय मजदूरों की विरासत का सम्मान करता है।",
+    "points": [
+     "कार्यक्रम की तिथियां: 3 से 5 जनवरी 2027।",
+     "मेजबान शहर: कोलकाता, अधिकांश गिरमिटियों के लिए ऐतिहासिक प्रस्थान बंदरगाह।",
+     "भाग लेने वाले देश: फिजी, मॉरीशस, दक्षिण अफ्रीका और गुयाना सहित 12 देशों के खिलाड़ी।",
+     "आयोजक: युवा मामले और खेल मंत्रालय और विदेश मंत्रालय, SAI द्वारा कार्यान्वित।"
+    ],
+    "static_gk": "कोलकाता इनडेंचर मेमोरियल हुगली नदी के तट पर किड्डरपुर के जेटी नंबर 8 पर स्थित है।",
+    "mcqs": [
+     {
+      "question": "पहले विश्व गिरमिटिया खेल कब आयोजित होने वाले हैं?",
+      "options": [
+       "3 से 5 जनवरी 2027",
+       "7 से 9 जनवरी 2027",
+       "5 से 6 जनवरी 2027",
+       "2 नवंबर 2027"
+      ],
+      "explanation": "पहले विश्व गिरमिटिया खेल 3 से 5 जनवरी 2027 तक आयोजित होने वाले हैं।"
+     },
+     {
+      "question": "कौन सा शहर 2027 में पहले विश्व गिरमिटिया खेलों की मेजबानी कर रहा है?",
+      "options": [
+       "मुंबई",
+       "चेन्नई",
+       "कोलकाता",
+       "कोच्चि"
+      ],
+      "explanation": "कोलकाता को मेजबान शहर के रूप में चुना गया है क्योंकि यह वह बंदरगाह है जहाँ से अधिकांश गिरमिटिया मूल रूप से रवाना हुए थे।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "कोलकाता २०२७ मध्ये पहिल्या जागतिक गिरमिटिया खेळांचे (World Girmitiya Games) यजमानपद भूषवणार",
+    "one_liner": "जागतिक डायस्पोरा (परदेशस्थ भारतीय) यांना त्यांच्या मूळ मुळांशी पुन्हा जोडण्यासाठी कोलकाता ३ ते ५ जानेवारी २०२७ दरम्यान पहिल्या जागतिक गिरमिटिया खेळांचे (World Girmitiya Games) यजमानपद भूषवण्यास सज्ज आहे.",
+    "summary": "फिजी, मॉरिशस, दक्षिण आफ्रिका आणि गयाना यांसारख्या १२ देशांमधील खेळाडूंना एकत्र आणत, पहिले जागतिक गिरमिटिया खेळ (World Girmitiya Games) ३ ते ५ जानेवारी २०२७ दरम्यान कोलकाता येथे होणार आहेत. युवा व्यवहार आणि क्रीडा मंत्रालय (Ministry of Youth Affairs and Sports) आणि परराष्ट्र व्यवहार मंत्रालय (Ministry of External Affairs) यांच्या संयुक्त विद्यमाने, भारतीय क्रीडा प्राधिकरणाच्या (Sports Authority of India - SAI) अंमलबजावणी एजन्सीमार्फत आयोजित हा कार्यक्रम, वसाहतवादी राजवटीत १८३४ पासून पुढे परदेशात नेण्यात आलेल्या गिरमिटिया भारतीय मजुरांच्या वारशाचा सन्मान करतो.",
+    "points": [
+     "स्पर्धेच्या तिथी: ३ ते ५ जानेवारी २०२७.",
+     "यजमान शहर: कोलकाता, बहुतांश गिरमिटियांच्या प्रवासाचे ऐतिहासिक बंदर.",
+     "सहभागी देश: फिजी, मॉरिशस, दक्षिण आफ्रिका आणि गयानासह १२ देशांचे खेळाडू.",
+     "आयोजक: युवा व्यवहार आणि क्रीडा मंत्रालय आणि परराष्ट्र व्यवहार मंत्रालय, SAI द्वारे अंमलबजावणी."
+    ],
+    "static_gk": "कोलकाता इंडेंचर मेमोरियल (Kolkata Indenture Memorial) हे हुगळी नदीच्या काठावरील किद्दरपूर येथील जेट्टी क्रमांक ८ येथे स्थित आहे.",
+    "mcqs": [
+     {
+      "question": "पहिले जागतिक गिरमिटिया खेळ (World Girmitiya Games) कधी आयोजित करण्याचे ठरवले आहेत?",
+      "options": [
+       "३ ते ५ जानेवारी २०२७",
+       "७ ते ९ जानेवारी २०२७",
+       "५ ते ६ जानेवारी २०२७",
+       "२ नोव्हेंबर २०२७"
+      ],
+      "explanation": "पहिले जागतिक गिरमिटिया खेळ (World Girmitiya Games) ३ ते ५ जानेवारी २०२७ दरम्यान आयोजित करण्याचे नियोजित आहे."
+     },
+     {
+      "question": "२०२७ मधील पहिले जागतिक गिरमिटिया खेळ (World Girmitiya Games) कोणते शहर आयोजित करत आहे?",
+      "options": [
+       "मुंबई",
+       "चेन्नई",
+       "कोलकाता",
+       "कोची"
+      ],
+      "explanation": "कोलकाता हे यजमान शहर म्हणून निवडले गेले आहे कारण हे तेच बंदर आहेथून बहुतांश गिरमिटिया मूळचे रवाना झाले होते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Sports Authority of India",
+    "short": "SAI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of External Affairs",
+    "short": "MEA",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Youth Affairs and Sports",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Kolkata",
+    "short": "",
+    "kind": "place",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Ministry of External Affairs was established in 1946",
+    "bn": "বিদেশ মন্ত্রক প্রতিষ্ঠিত হয় 1946 সালে",
+    "hi": "विदेश मन्त्रालय की स्थापना: 1946",
+    "mr": "परराष्ट्र मंत्रालय (भारत) ची स्थापना: 1946"
+   }
+  ]
+ },
+ {
+  "id": "95b24ec84e44",
+  "date": "2027-01-02",
+  "time": "2027-01-02T11:27+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Bank"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358420",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Consultation Paper on Online Safety Proposes Harm-Based Approach",
+    "one_liner": "MeitY released a Consultation Paper on Online Safety proposing a harm-based regulatory framework to combat emerging digital threats.",
+    "summary": "Union Minister for Electronics and Information Technology Shri Ashwini Vaishnaw highlighted the growing risks of online harms due to deep integration of digital services in daily life. The Consultation Paper on Online Safety, released on 24 December 2026, proposes a harm-based regulatory approach to define online harms, establish clear responsibilities for online service providers, and provide timely remedies beyond existing criminal provisions.",
+    "points": [
+     "Consultation Paper Release Date: 24 December 2026.",
+     "Key Focus Areas: Digital arrest, deepfakes, misinformation, and harmful bot use.",
+     "Emergency Helpline for Financial Fraud: 1930.",
+     "Deadline for Public Feedback: 31 January 2027."
+    ],
+    "static_gk": "The national cybercrime reporting portal of India is cybercrime.gov.in.",
+    "mcqs": [
+     {
+      "question": "When was the Consultation Paper on Online Safety released by the Ministry?",
+      "options": [
+       "24 December 2026",
+       "2 January 2027",
+       "31 January 2027",
+       "15 December 2026"
+      ],
+      "explanation": "The Consultation Paper on Online Safety was released on 24 December 2026."
+     },
+     {
+      "question": "What number should citizens call immediately in case of online financial fraud?",
+      "options": [
+       "112",
+       "1930",
+       "1098",
+       "181"
+      ],
+      "explanation": "Citizens should call 1930 immediately in case of online financial fraud."
+     }
+    ]
+   },
+   "bn": {
+    "title": "অনলাইন নিরাপত্তা সম্পর্কিত কনসালটেশন পেপারে ক্ষতি-ভিত্তিক দৃষ্টিভঙ্গির প্রস্তাব করা হয়েছে",
+    "one_liner": "উদীয়মান ডিজিটাল হুমকি মোকাবেলায় ক্ষতি-ভিত্তিক নিয়ন্ত্রক কাঠামো প্রস্তাব করে মেিটি (MeitY) অনলাইন নিরাপত্তা সম্পর্কিত একটি কনসালটেশন পেপার প্রকাশ করেছে।",
+    "summary": "কেন্দ্রীয় ইলেকট্রনিক্স এবং ইনফরমেশন টেকনোলজি মন্ত্রী শ্রী অশ্বিনী বৈষ্ণব দৈনন্দিন জীবনে ডিজিটাল পরিষেবাগুলির গভীর একীকরণের কারণে অনলাইন ক্ষতির ক্রমবর্ধমান ঝুঁকিগুলিকে তুলে ধরেছেন। ২৪ ডিসেম্বর ২০২৬-এ প্রকাশিত অনলাইন নিরাপত্তা সম্পর্কিত কনসালটেশন পেপারে অনলাইন ক্ষতি সংজ্ঞায়িত করতে, অনলাইন পরিষেবা প্রদানকারীদের জন্য স্পষ্ট দায়িত্ব স্থাপন করতে এবং বিদ্যমান অপরাধমূলক বিধানগুলির বাইরে সময়মতো প্রতিকার প্রদান করতে একটি ক্ষতি-ভিত্তিক নিয়ন্ত্রক পদ্ধতির প্রস্তাব করা হয়েছে।",
+    "points": [
+     "কনসালটেশন পেপার প্রকাশের তারিখ: ২৪ ডিসেম্বর ২০২৬।",
+     "মূল ফোকাস ক্ষেত্র: ডিজিটাল গ্রেফতার, ডিপফেক, ভুল তথ্য এবং ক্ষতিকারক বট ব্যবহার।",
+     "আর্থিক জালিয়াতির জন্য জরুরি হেল্পলাইন: ১৯৩০।",
+     "জনসাধারণের মতামত জানানোর শেষ তারিখ: ৩১ জানুয়ারি ২০২৭।"
+    ],
+    "static_gk": "ভারতের জাতীয় সাইবার অপরাধ রিপোর্টিং পোর্টাল হলো cybercrime.gov.in।",
+    "mcqs": [
+     {
+      "question": "মন্ত্রণালয় দ্বারা অনলাইন নিরাপত্তা সম্পর্কিত কনসালটেশন পেপার কখন প্রকাশিত হয়েছিল?",
+      "options": [
+       "২৪ ডিসেম্বর ২০২৬",
+       "২ জানুয়ারি ২০২৭",
+       "৩১ জানুয়ারি ২০২৭",
+       "১৫ ডিসেম্বর ২০২৬"
+      ],
+      "explanation": "অনলাইন নিরাপত্তা সম্পর্কিত কনসালটেশন পেপার ২৪ ডিসেম্বর ২০২৬-এ প্রকাশিত হয়েছিল।"
+     },
+     {
+      "question": "অনলাইন আর্থিক জালিয়াতির ক্ষেত্রে নাগরিকদের অবিলম্বে কোন নম্বরে কল করা উচিত?",
+      "options": [
+       "১১২",
+       "১৯৩০",
+       "১০৯৮",
+       "১৮১"
+      ],
+      "explanation": "অনলাইন আর্থিক জালিয়াতির ক্ষেত্রে নাগরিকদের অবিলম্বে ১৯৩০ নম্বরে কল করা উচিত।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "ऑनलाइन सुरक्षा पर परामर्श पत्र में नुकसान-आधारित दृष्टिकोण का प्रस्ताव है",
+    "one_liner": "MeitY ने उभरते डिजिटल खतरों से निपटने के लिए नुकसान-आधारित नियामक ढांचा प्रस्तावित करते हुए ऑनलाइन सुरक्षा पर एक परामर्श पत्र जारी किया।",
+    "summary": "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी केंद्रीय मंत्री श्री अश्विनी वैष्णव ने दैनिक जीवन में डिजिटल सेवाओं के गहरे एकीकरण के कारण ऑनलाइन नुकसान के बढ़ते जोखिमों पर प्रकाश डाला। 24 दिसंबर 2026 को जारी ऑनलाइन सुरक्षा पर परामर्श पत्र, ऑनलाइन नुकसान को परिभाषित करने, ऑनलाइन सेवा प्रदाताओं के लिए स्पष्ट जिम्मेदारियां स्थापित करने और मौजूदा आपराधिक प्रावधानों से परे समय पर उपाय प्रदान करने के लिए नुकसान-आधारित नियामक दृष्टिकोण का प्रस्ताव करता है।",
+    "points": [
+     "परामर्श पत्र जारी होने की तिथि: 24 दिसंबर 2026।",
+     "मुख्य फोकस क्षेत्र: डिजिटल अरेस्ट, डीपफेक, गलत सूचना और हानिकारक बॉट का उपयोग।",
+     "वित्तीय धोखाधड़ी के लिए आपातकालीन हेल्पलाइन: 1930।",
+     "जनता की प्रतिक्रिया की समय सीमा: 31 जनवरी 2027।"
+    ],
+    "static_gk": "भारत का राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल cybercrime.gov.in है।",
+    "mcqs": [
+     {
+      "question": "मंत्रालय द्वारा ऑनलाइन सुरक्षा पर परामर्श पत्र कब जारी किया गया था?",
+      "options": [
+       "24 दिसंबर 2026",
+       "2 जनवरी 2027",
+       "31 जनवरी 2027",
+       "15 दिसंबर 2026"
+      ],
+      "explanation": "ऑनलाइन सुरक्षा पर परामर्श पत्र 24 दिसंबर 2026 को जारी किया गया था।"
+     },
+     {
+      "question": "ऑनलाइन वित्तीय धोखाधड़ी के मामले में नागरिकों को तुरंत किस नंबर पर कॉल करना चाहिए?",
+      "options": [
+       "112",
+       "1930",
+       "1098",
+       "181"
+      ],
+      "explanation": "ऑनलाइन वित्तीय धोखाधड़ी के मामले में नागरिकों को तुरंत 1930 पर कॉल करना चाहिए।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "ऑनलाइन सुरक्षिततेवरील सल्लामसलत कागदपत्रात (Consultation Paper on Online Safety) हानी-आधारित दृष्टिकोनाचा प्रस्ताव",
+    "one_liner": "उद्भवणाऱ्या डिजिटल धोक्यांचा मुकाबला करण्यासाठी मीटीने (MeitY) हानी-आधारित नियमन आराखडा प्रस्तावित करणारे ऑनलाइन सुरक्षिततेवरील सल्लामसलत कागदपत्र (Consultation Paper on Online Safety) जारी केले.",
+    "summary": "दैनंदिन जीवनात डिजिटल सेवांच्या वाढत्या एकात्मतेमुळे ऑनलाइन हानीचे वाढते धोके केंद्रीय इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्री श्री अश्विनी वैष्णव यांनी अधोरेखित केले. २४ डिसेंबर २०२६ रोजी जारी केलेले ऑनलाइन सुरक्षिततेवरील सल्लामसलत कागदपत्र (Consultation Paper on Online Safety), ऑनलाइन हानी परिभाषित करण्यासाठी, ऑनलाइन सेवा प्रदात्यांची स्पष्ट जबाबादारी निश्चित करण्यासाठी आणि विद्यमान फौजदारी तरतुदींच्या पलीकडे जाऊन वेळेवर उपाय प्रदान करण्यासाठी हानी-आधारित नियमन दृष्टिकोन प्रस्तावित करते.",
+    "points": [
+     "सल्लामसलत कागदपत्र जारी करण्याची तारीख: २४ डिसेंबर २०२६.",
+     "प्रमुख फोकस क्षेत्रे: डिजिटल अरेस्ट, डिपफेक्स, चुकीची माहिती आणि हानिकारक बॉटचा वापर.",
+     "आर्थिक फसवणुकीसाठी आणीबाणी हेल्पलाइन: १९३०.",
+     "लोकांच्या अभिप्रायाची अंतिम मुदत: ३१ जानेवारी २०२७."
+    ],
+    "static_gk": "भारताचे राष्ट्रीय सायबर गुन्हे नोंदणी पोर्टल cybercrime.gov.in हे आहे.",
+    "mcqs": [
+     {
+      "question": "मंत्रालयाद्वारे ऑनलाइन सुरक्षिततेवरील सल्लामसलत कागदपत्र (Consultation Paper on Online Safety) कधी जारी करण्यात आले?",
+      "options": [
+       "२४ डिसेंबर २०२६",
+       "२ जानेवारी २०२७",
+       "३१ जानेवारी २०२७",
+       "१५ डिसेंबर २०२६"
+      ],
+      "explanation": "ऑनलाइन सुरक्षिततेवरील सल्लामसलत कागदपत्र (Consultation Paper on Online Safety) २४ डिसेंबर २०२६ रोजी जारी करण्यात आले."
+     },
+     {
+      "question": "ऑनलाइन आर्थिक फसवणूक झाल्यास नागरिकांनी तात्काळ कोणत्या क्रमांकावर कॉल करावा?",
+      "options": [
+       "११२",
+       "१९३०",
+       "१०९८",
+       "१८१"
+      ],
+      "explanation": "ऑनलाइन आर्थिक फसवणूक झाल्यास नागरिकांनी तात्काळ १९३० या क्रमांकावर कॉल करावा."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   }
+  ]
+ },
+ {
+  "id": "92e2bbb14596",
+  "date": "2027-01-02",
+  "time": "2027-01-02T11:27+05:30",
+  "region": "national",
+  "category": "economy",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358419",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Government Proposes Online Safety Fund for Safer Digital Ecosystem",
+    "one_liner": "An Online Safety Fund has been proposed to mobilize voluntary and corporate contributions for enhancing digital safety awareness.",
+    "summary": "Union Minister Shri Ashwini Vaishnaw announced the proposed Online Safety Fund to support awareness initiatives and safety measures for a secure digital ecosystem. The fund will not act as a digital tax but will accept contributions through Corporate Social Responsibility (CSR) funds, government grants, levies, penalties, and international donations, supported by an expert committee to assess contributions.",
+    "points": [
+     "Objective: Mobilize resources for online safety awareness and digital ecosystem initiatives.",
+     "Funding Sources: Central government grants, CSR contributions, penalties, and levies.",
+     "Clarification: Explicitly clarified that it is not a digital tax.",
+     "Oversight: An expert committee may be established to assess online service provider contributions."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the primary purpose of the proposed Online Safety Fund?",
+      "options": [
+       "To impose a new digital tax on citizens",
+       "To undertake online safety awareness initiatives and support a safer digital ecosystem",
+       "To bail out defaulting telecommunication companies",
+       "To fund physical cybersecurity infrastructure for defense"
+      ],
+      "explanation": "The fund is designed to undertake online safety awareness initiatives and support a safer digital ecosystem without being a digital tax."
+     },
+     {
+      "question": "Can corporate entities contribute to the proposed Online Safety Fund using CSR funds?",
+      "options": [
+       "No, corporate contributions are strictly prohibited",
+       "Yes, through their CSR funds",
+       "Only through mandatory international grants",
+       "Only via direct taxation by Parliament"
+      ],
+      "explanation": "Corporate entities wishing to contribute towards online safety can do so through their CSR funds."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নিরাপদ ডিজিটাল ইকোসিস্টেমের জন্য সরকার অনলাইন সেফটি ফান্ড প্রস্তাব করেছে",
+    "one_liner": "ডিজিটাল নিরাপত্তা সচেতনতা বৃদ্ধি করার জন্য স্বেচ্ছাসেবী এবং কর্পোরেট অবদান একত্রিত করতে একটি অনলাইন সেফটি ফান্ড প্রস্তাব করা হয়েছে।",
+    "summary": "কেন্দ্রীয় মন্ত্রী শ্রী অশ্বিনী বৈষ্ণব একটি নিরাপদ ডিজিটাল ইকোসিস্টেমের জন্য সচেতনতামূলক উদ্যোগ এবং সুরক্ষা ব্যবস্থাগুলিকে সমর্থন করতে প্রস্তাবিত অনলাইন সেফটি ফান্ডের ঘোষণা করেছেন। এই তহবিলটি কোনও ডিজিটাল কর হিসেবে কাজ করবে না তবে কর্পোরেট সোশ্যাল রেসপন্সিবিলিটি (CSR) তহবিল, সরকারি অনুদান, লেভি, জরিমানা এবং আন্তর্জাতিক অনুদানের মাধ্যমে অবদান গ্রহণ করবে, যা অবদানগুলি মূল্যায়ন করার জন্য একটি বিশেষজ্ঞ কমিটি দ্বারা সমর্থিত হবে।",
+    "points": [
+     "উদ্দেশ্য: অনলাইন নিরাপত্তা সচেতনতা এবং ডিজিটাল ইকোসিস্টেম উদ্যোগের জন্য সম্পদ সংগ্রহ করা।",
+     "তহবিলের উৎস: কেন্দ্রীয় সরকারের অনুদান, সিএসআর অবদান, জরিমানা এবং লেভি।",
+     "স্পষ্টীকরণ: এটি যে কোনো ডিজিটাল কর নয় তা স্পষ্টভাবে স্পষ্ট করা হয়েছে।",
+     "তদারকি: অনলাইন পরিষেবা প্রদানকারীদের অবদান মূল্যায়ন করার জন্য একটি বিশেষজ্ঞ কমিটি গঠন করা যেতে পারে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "প্রস্তাবিত অনলাইন সেফটি ফান্ডের প্রাথমিক উদ্দেশ্য কী?",
+      "options": [
+       "নাগরিকদের উপর একটি নতুন ডিজিটাল কর আরোপ করা",
+       "অনলাইন নিরাপত্তা সচেতনতামূলক উদ্যোগ গ্রহণ করা এবং একটি নিরাপদ ডিজিটাল ইকোসিস্টেমকে সমর্থন করা",
+       "খেলাপি টেলিযোগাযোগ কোম্পানিগুলিকে বেলআউট প্রদান করা",
+       "প্রতিরক্ষার জন্য শারীরিক সাইবার নিরাপত্তা পরিকাঠামো অর্থায়ন করা"
+      ],
+      "explanation": "তহবিলটি ডিজিটাল কর না হয়ে অনলাইন নিরাপত্তা সচেতনতামূলক উদ্যোগ গ্রহণ এবং একটি নিরাপদ ডিজিটাল ইকোসিস্টেমকে সমর্থন করার জন্য ডিজাইন করা হয়েছে।"
+     },
+     {
+      "question": "কর্পোরেট সত্তাগুলি কি সিএসআর তহবিল ব্যবহার করে প্রস্তাবিত অনলাইন সেফটি ফান্ডে অবদান রাখতে পারে?",
+      "options": [
+       "না, কর্পোরেট অবদান কঠোরভাবে নিষিদ্ধ",
+       "হ্যাঁ, তাদের সিএসআর তহবিলের মাধ্যমে",
+       "শুধুমাত্র বাধ্যতামূলক আন্তর্জাতিক অনুদানের মাধ্যমে",
+       "শুধুমাত্র সংসদের সরাসরি করের মাধ্যমে"
+      ],
+      "explanation": "যে সমস্ত কর্পোরেট সত্তা অনলাইন নিরাপত্তার দিকে অবদান রাখতে ইচ্ছুক তারা তাদের সিএসআর তহবিলের মাধ্যমে তা করতে পারে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सरकार सुरक्षित डिजिटल पारिस्थितिकी तंत्र के लिए ऑनलाइन सुरक्षा कोष का प्रस्ताव करती है",
+    "one_liner": "डिजिटल सुरक्षा जागरूकता बढ़ाने के लिए स्वैच्छिक और कॉर्पोरेट योगदान जुटाने हेतु एक ऑनलाइन सुरक्षा कोष का प्रस्ताव किया गया है।",
+    "summary": "केंद्रीय मंत्री श्री अश्विनी वैष्णव ने एक सुरक्षित डिजिटल पारिस्थितिकी तंत्र के लिए जागरूकता पहलों और सुरक्षा उपायों का समर्थन करने हेतु प्रस्तावित ऑनलाइन सुरक्षा कोष की घोषणा की। यह कोष डिजिटल कर के रूप में काम नहीं करेगा बल्कि कॉर्पोरेट सामाजिक उत्तरदायित्व (CSR) निधि, सरकारी अनुदान, उपकर, दंड और अंतर्राष्ट्रीय दान के माध्यम से योगदान स्वीकार करेगा, जिसे योगदान का आकलन करने के लिए एक विशेषज्ञ समिति का समर्थन प्राप्त होगा।",
+    "points": [
+     "उद्देश्य: ऑनलाइन सुरक्षा जागरूकता और डिजिटल पारिस्थितिकी तंत्र पहलों के लिए संसाधन जुटाना।",
+     "फंडिंग के स्रोत: केंद्र सरकार के अनुदान, CSR योगदान, दंड और उपकर।",
+     "स्पष्टीकरण: स्पष्ट रूप से स्पष्ट किया गया कि यह कोई डिजिटल कर नहीं है।",
+     "निगरानी: ऑनलाइन सेवा प्रदाता के योगदान का आकलन करने के लिए एक विशेषज्ञ समिति की स्थापना की जा सकती है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "प्रस्तावित ऑनलाइन सुरक्षा कोष का प्राथमिक उद्देश्य क्या है?",
+      "options": [
+       "नागरिकों पर एक नया डिजिटल कर लगाना",
+       "ऑनलाइन सुरक्षा जागरूकता पहल करना और एक सुरक्षित डिजिटल पारिस्थितिकी तंत्र का समर्थन करना",
+       "डिफ़ॉल्ट दूरसंचार कंपनियों को राहत पैकेज देना",
+       "रक्षा के लिए भौतिक साइबर सुरक्षा बुनियादी ढांचा वित्तपोषित करना"
+      ],
+      "explanation": "इस कोष को डिजिटल कर बने बिना ऑनलाइन सुरक्षा जागरूकता पहल करने और एक सुरक्षित डिजिटल पारिस्थितिकी तंत्र का समर्थन करने के लिए डिज़ाइन किया गया है।"
+     },
+     {
+      "question": "क्या कॉर्पोरेट संस्थाएं CSR फंड का उपयोग करके प्रस्तावित ऑनलाइन सुरक्षा कोष में योगदान कर सकती हैं?",
+      "options": [
+       "नहीं, कॉर्पोरेट योगदान पूरी तरह से प्रतिबंधित हैं",
+       "हाँ, अपने CSR फंड के माध्यम से",
+       "केवल अनिवार्य अंतर्राष्ट्रीय अनुदानों के माध्यम से",
+       "केवल संसद द्वारा प्रत्यक्ष कराधान के माध्यम से"
+      ],
+      "explanation": "ऑनलाइन सुरक्षा की दिशा में योगदान करने की इच्छा रखने वाली कॉर्पोरेट संस्थाएं अपने CSR फंड के माध्यम से ऐसा कर सकती हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "सुरक्षित डिजिटल परिसंस्थेसाठी शासनाचा ऑनलाइन सुरक्षा निधीचा (Online Safety Fund) प्रस्ताव",
+    "one_liner": "डिजिटल सुरक्षितता जागरुकता वाढवण्यासाठी ऐच्छिक आणि कॉर्पोरेट योगदान गोळा करण्यासाठी 'ऑनलाइन सुरक्षा निधी' (Online Safety Fund) प्रस्तावित करण्यात आला आहे.",
+    "summary": "केंद्रीय मंत्री श्री अश्विनी वैष्णव यांनी सुरक्षित डिजिटल परिसंस्थेसाठी जागरुकता उपक्रम आणि सुरक्षा उपायांना पाठिंबा देण्यासाठी प्रस्तावित 'ऑनलाइन सुरक्षा निधी'ची (Online Safety Fund) घोषणा केली. हा निधी डिजिटल कर म्हणून काम करणार नाही परंतु कॉर्पोरेट सोशल रिस्पॉन्सिबिलिटी (CSR) निधी, शासकीय अनुदाने, शुल्क, दंड आणि आंतरराष्ट्रीय देنग्या याद्वारे योगदान स्वीकारेल, ज्यामध्ये योगदानाचे मूल्यांकन करण्यासाठी तज्ज्ञ समिती सहाय्य करेल.",
+    "points": [
+     "उद्देश: ऑनलाइन सुरक्षा जागरुकता आणि डिजिटल परिसंस्थेच्या उपक्रमांसाठी संसाधने गोळा करणे.",
+     "निधीचे स्रोत: केंद्र शासनाचे अनुदान, CSR योगदान, दंड आणि शुल्क.",
+     "स्पष्टीकरण: हा डिजिटल कर नाही हे स्पष्टपणे स्पष्ट केले आहे.",
+     "देखरेख: ऑनलाइन सेवा प्रदात्याच्या योगदानाचे मूल्यांकन करण्यासाठी एक तज्ज्ञ समिती स्थापन केली जाऊ शकते."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "प्रस्तावित ऑनलाइन सुरक्षा निधीचा (Online Safety Fund) प्राथमिक उद्देश काय आहे?",
+      "options": [
+       "नागरिकांवर नवीन डिजिटल कर लादणे",
+       "ऑनलाइन सुरक्षा जागरुकता उपक्रम हाती घेणे आणि सुरक्षित डिजिटल परिसंस्थेस समर्थन देणे",
+       "चुकीच्या ठरलेल्या दूरसंवाद कंपन्यांना आर्थिक मदत करणे",
+       "संरक्षणासाठी भौतिक सायबर सुरक्षा पायाभूत सुविधांना निधी देणे"
+      ],
+      "explanation": "डिजिटल कर न बनवता ऑनलाइन सुरक्षा जागरुकता उपक्रम हाती घेण्यासाठी आणि सुरक्षित डिजिटल परिसंस्थेला समर्थन देण्यासाठी हा निधी डिझाइन केला आहे."
+     },
+     {
+      "question": "कॉर्पोरेट संस्था CSR निधी वापरून प्रस्तावित ऑनलाइन सुरक्षा निधीमध्ये (Online Safety Fund) योगदान देऊ शकतात का?",
+      "options": [
+       "नाही, कॉर्पोरेट योगदानावर कडक बंदी आहे",
+       "होय, त्यांच्या CSR निधीद्वारे",
+       "केवळ सक्तीच्या आंतरराष्ट्रीय अनुदानाद्वारे",
+       "केवळ संसदेच्या थेट कर आकारणीद्वारे"
+      ],
+      "explanation": "ऑनलाइन सुरक्षेसाठी योगदान देऊ इच्छिणाऱ्या कॉर्पोरेट संस्था त्यांच्या CSR निधीद्वारे योगदान देऊ शकतात."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   }
+  ]
+ },
+ {
+  "id": "ec1edd8764b0",
+  "date": "2027-01-02",
+  "time": "2027-01-02T11:27+05:30",
+  "region": "national",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358418",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "MeitY Stresses Technology-Driven Detection to Prevent Cyber Fraud",
+    "one_liner": "Union Minister Ashwini Vaishnaw urged online platforms to use technology and algorithms to detect unusual behaviour and prevent cyber fraud.",
+    "summary": "Highlighting the rise in cyber fraud, Union Minister Shri Ashwini Vaishnaw emphasized that Big Tech platforms should leverage their advanced algorithms and investments to detect unusual online behaviour and prevent incidents like digital arrests. The Consultation Paper on Online Safety proposes several technical measures including bot activity detection, age estimation, deepfake traceability, and independent audits of recommendation systems.",
+    "points": [
+     "Core Proposal: Using technology to identify unusual patterns and prevent cyber frauds.",
+     "Key Safeguards: Bot detection, age assurance, parental controls, and tamper-resistant content records.",
+     "Deepfake Mitigation: Prominent labeling, permanent metadata, and technical provenance mechanisms.",
+     "Audit Requirements: Periodic independent audits of algorithmic recommendation systems."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What measure is proposed in the Consultation Paper regarding deepfakes?",
+      "options": [
+       "Total ban on AI video generation software",
+       "Use of prominent labels, permanent metadata, and technical provenance mechanisms",
+       "Manual government verification of every uploaded video",
+       "Mandatory watermark printing on physical screens"
+      ],
+      "explanation": "The framework proposes prominent labels, permanent metadata, and technical provenance mechanisms to distinguish synthetically generated information from authentic content."
+     },
+     {
+      "question": "What does the consultation paper propose for recommendation systems of online platforms?",
+      "options": [
+       "Banning all algorithms completely",
+       "Subjecting them to periodic independent audits and publishing reports",
+       "Handing over source codes to the judiciary",
+       "Making algorithmic recommendations compulsory for all users"
+      ],
+      "explanation": "The paper proposes subjecting recommendation services to periodic independent audits and publishing audit reports to strengthen transparency."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সাইবার জালিয়াতি রোধে প্রযুক্তি-চালিত সনাক্তকরণের উপর জোর দিয়েছে মেিটি",
+    "one_liner": "কেন্দ্রীয় মন্ত্রী অশ্বিনী বৈষ্ণব অস্বাভাবিক আচরণ শনাক্ত করতে এবং সাইবার জালিয়াতি রোধ করতে প্রযুক্তি ও অ্যালগরিদম ব্যবহার করার জন্য অনলাইন প্ল্যাটফর্মগুলিকে অনুরোধ করেছেন।",
+    "summary": "সাইবার জালিয়াতির বৃদ্ধিকে তুলে ধরে কেন্দ্রীয় মন্ত্রী শ্রী অশ্বিনী বৈষ্ণব জোর দিয়েছিলেন যে বিগ টেক প্ল্যাটফর্মগুলির অস্বাভাবিক অনলাইন আচরণ সনাক্ত করতে এবং ডিজিটাল গ্রেপ্তারের মতো ঘটনা রোধ করতে তাদের উন্নত অ্যালগরিদম এবং বিনিয়োগগুলি ব্যবহার করা উচিত। অনলাইন নিরাপত্তা সম্পর্কিত কনসালটেশন পেপারে বট কার্যকলাপ সনাক্তকরণ, বয়স অনুমান, ডিপফেক সনাক্তকরণযোগ্যতা এবং সুপারিশ সিস্টেমের স্বাধীন ওডিট সহ বেশ কয়েকটি প্রযুক্তিগত ব্যবস্থার প্রস্তাব করা হয়েছে।",
+    "points": [
+     "মূল প্রস্তাব: অস্বাভাবিক ধরণ চিহ্নিত করতে এবং সাইবার জালিয়াতি রোধ করতে প্রযুক্তি ব্যবহার করা।",
+     "মূল সুরক্ষা: বট সনাক্তকরণ, বয়স নিশ্চিতকরণ, প্যারেন্টাল কন্ট্রোল এবং টেম্পার-প্রুফ বিষয়বস্তুর রেকর্ড।",
+     "ডিপফেক প্রশমিতকরণ: বিশিষ্ট লেবেলিং, স্থায়ী মেটাডেটা এবং প্রযুক্তিগত প্রোভেন্যান্স প্রক্রিয়া।",
+     "অডিট প্রয়োজনীয়তা: অ্যালগরিদমিক সুপারিশ সিস্টেমের পর্যায়ক্রমিক স্বাধীন ওডিট।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "ডিপফেক সংক্রান্ত কনসালটেশন পেপারে কোন ব্যবস্থা প্রস্তাব করা হয়েছে?",
+      "options": [
+       "এআই ভিডিও জেনারেশন সফটওয়্যারের উপর সম্পূর্ণ নিষেধাজ্ঞা",
+       "বিশিষ্ট লেবেল, স্থায়ী মেটাডেটা এবং প্রযুক্তিগত প্রোভেন্যান্স প্রক্রিয়া ব্যবহার",
+       "প্রতিটি আপলোড করা ভিডিওর ম্যানুয়াল সরকারি যাচাইকরণ",
+       "শারীরিক স্ক্রিনে বাধ্যতামূলক জলছাপ মুদ্রণ"
+      ],
+      "explanation": "ফ্রেমওয়ার্কটি কৃত্রিমভাবে তৈরি তথ্যকে প্রামাণিক বিষয়বস্তু থেকে আলাদা করার জন্য বিশিষ্ট লেবেল, স্থায়ী মেটাডেটা এবং প্রযুক্তিগত প্রোভেন্যান্স প্রক্রিয়ার প্রস্তাব করে।"
+     },
+     {
+      "question": "কনসালটেশন পেপারটি অনলাইন প্ল্যাটফর্মের সুপারিশ সিস্টেমের জন্য কী প্রস্তাব করে?",
+      "options": [
+       "সমস্ত অ্যালগরিদম সম্পূর্ণভাবে নিষিদ্ধ করা",
+       "এগুলিকে পর্যায়ক্রমিক স্বাধীন ওডিটের অধীন করা এবং প্রতিবেদন প্রকাশ করা",
+       "বিচার বিভাগের কাছে সোর্স কোড হস্তান্তর করা",
+       "সমস্ত ব্যবহারকারীর জন্য অ্যালগরিদমিক সুপারিশ বাধ্যতামূলক করা"
+      ],
+      "explanation": "পত্রটিতে সুপারিশ পরিষেবাগুলিকে পর্যায়ক্রমিক স্বাধীন ওডিটের অধীন করার এবং স্বচ্ছতা জোরদার করার জন্য ওডিট প্রতিবেদন প্রকাশ করার প্রস্তাব করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "MeitY ने साइबर धोखाधड़ी को रोकने के लिए प्रौद्योगिकी-संचालित पहचान पर जोर दिया",
+    "one_liner": "केंद्रीय मंत्री अश्विनी वैष्णव ने ऑनलाइन प्लेटफार्मों से असामान्य व्यवहार का पता लगाने और साइबर धोखाधड़ी को रोकने के लिए प्रौद्योगिकी और एल्गोरिदम का उपयोग करने का आग्रह किया।",
+    "summary": "साइबर धोखाधड़ी में वृद्धि पर प्रकाश डालते हुए, केंद्रीय मंत्री श्री अश्विनी वैष्णव ने इस बात पर जोर दिया कि बिग टेक प्लेटफार्मों को असामान्य ऑनलाइन व्यवहार का पता लगाने और डिजिटल अरेस्ट जैसी घटनाओं को रोकने के लिए अपनी उन्नत एल्गोरिदम और निवेश का लाभ उठाना चाहिए। ऑनलाइन सुरक्षा पर परामर्श पत्र बॉट गतिविधि का पता लगाने, आयु अनुमान, डीपफेक पता लगाने की क्षमता और सिफारिश प्रणालियों के स्वतंत्र ऑडिट सहित कई तकनीकी उपायों का प्रस्ताव करता है।",
+    "points": [
+     "कोर प्रस्ताव: असामान्य पैटर्न की पहचान करने और साइबर धोखाधड़ी को रोकने के लिए प्रौद्योगिकी का उपयोग करना।",
+     "मुख्य सुरक्षा उपाय: बॉट का पता लगाना, आयु आश्वासन, माता-पिता का नियंत्रण और छेड़छाड़-रोधी सामग्री रिकॉर्ड।",
+     "डीपफेक का समाधान: प्रमुख लेबल, स्थायी मेटाडेटा और तकनीकी प्रामाणिक तंत्र।",
+     "ऑडिट आवश्यकताएं: एल्गोरिथम अनुशंसा प्रणालियों का आवधिक स्वतंत्र ऑडिट।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "डीपफेक के संबंध में परामर्श पत्र में क्या उपाय प्रस्तावित है?",
+      "options": [
+       "AI वीडियो जनरेशन सॉफ्टवेयर पर पूर्ण प्रतिबंध",
+       "प्रमुख लेबल, स्थायी मेटाडेटा और तकनीकी प्रामाणिक तंत्र का उपयोग",
+       "प्रत्येक अपलोड किए गए वीडियो का मैनुअल सरकारी सत्यापन",
+       "भौतिक स्क्रीन पर अनिवार्य वॉटरमार्क मुद्रण"
+      ],
+      "explanation": "यह ढांचा कृत्रिम रूप से उत्पन्न जानकारी को प्रामाणिक सामग्री से अलग करने के लिए प्रमुख लेबल, स्थायी मेटाडेटा और तकनीकी प्रामाणिक तंत्र का प्रस्ताव करता है।"
+     },
+     {
+      "question": "परामर्श पत्र ऑनलाइन प्लेटफार्मों की अनुशंसा प्रणालियों के लिए क्या प्रस्ताव करता है?",
+      "options": [
+       "सभी एल्गोरिदम पर पूरी तरह से प्रतिबंध लगाना",
+       "उन्हें आवधिक स्वतंत्र ऑडिट के अधीन करना और रिपोर्ट प्रकाशित करना",
+       "न्यायपालिका को सोर्स कोड सौंपना",
+       "सभी उपयोगकर्ताओं के लिए एल्गोरिथम अनुशंसाओं को अनिवार्य बनाना"
+      ],
+      "explanation": "यह पत्र अनुशंसा सेवाओं को आवधिक स्वतंत्र ऑडिट के अधीन करने और पारदर्शिता को मजबूत करने के लिए ऑडिट रिपोर्ट प्रकाशित करने का प्रस्ताव करता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "सायबर फसवणूक रोखण्यासाठी मीटीने (MeitY) तंत्रज्ञान-प्रेरित शोध घेण्यावर भर दिला",
+    "one_liner": "केंद्रीय मंत्री अश्विनी वैष्णव यांनी ऑनलाइन प्लॅटफॉर्मना असामान्य वर्तनाचा शोध घेण्यासाठी आणि सायबर फसवणूक रोखण्यासाठी तंत्रज्ञान आणि अल्गोरिदम वापरण्याचे आवाहन केले.",
+    "summary": "सायबर फसवणुकीतील वाढ अधोरेखित करताना, केंद्रीय मंत्री श्री अश्विनी वैष्णव यांनी भर दिला की बिग टेक प्लॅटफॉर्मनी असामान्य ऑनलाइन वर्तनाचा शोध घेण्यासाठी आणि डिजिटल अरेस्टसारख्या घटना रोखण्यासाठी त्यांच्या प्रगत अल्गोरिदम आणि गुंतवणुकीचा फायदा घेतला पाहिजे. ऑनलाइन सुरक्षिततेवरील सल्लामसलत कागदपत्रात (Consultation Paper on Online Safety) बॉट क्रियाकलाप ओळखणे, वयाचा अंदाज बांधणे, डिपफेक ट्रेसबिलिटी आणि शिफारस प्रणालींचे स्वतंत्र ऑडिट यासह अनेक तांत्रिक उपायांचा प्रस्ताव आहे.",
+    "points": [
+     "मुख्य प्रस्ताव: असामान्य नमुने ओळखण्यासाठी आणि सायबर फसवणूक रोखण्यासाठी तंत्रज्ञानाचा वापर.",
+     "प्रमुख सुरक्षा उपाय: बॉट ओळखणे, वयाची खात्री पटवणे, पालकांचे नियंत्रण आणि छेडछाड-प्रतिबंधक सामग्री रेकॉर्ड.",
+     "डिपफेक न्यूनीकरण: प्रमुख लेबलिंग, कायमस्वरूपी मेटाडेटा आणि तांत्रिक प्राव्हेनन्स यंत्रणा.",
+     "ऑडिट आवश्यकता: अल्गोरिदम शिफारस प्रणालींचे नियतकालिक स्वतंत्र ऑडिट."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "सल्लामसलत कागदपत्रात डिपफेक्सबाबत कोणტი उपाययोजना प्रस्तावित आहे?",
+      "options": [
+       "AI व्हिडिओ जनरेशन सॉफ्टवेअरवर संपूर्ण बंदी",
+       "प्रमुख लेबल्स, कायमस्वरूपी मेटाडेटा आणि तांत्रिक प्राव्हेनन्स यंत्रणेचा वापर",
+       "प्रत्येक अपलोड केलेल्या व्हिडिओची मॅन्युअल शासकीय पडताळणी",
+       "भौतिक स्क्रीनवर सक्तीने वॉटरमार्क छापणे"
+      ],
+      "explanation": "हा आराखडा कृत्रिमरित्या तयार केलेली माहिती अस्सल सामग्रीपासून वेगळी करण्यासाठी प्रमुख लेबल्स, कायमस्वरूपी मेटाडेटा आणि तांत्रिक प्राव्हेनन्स यंत्रणा प्रस्तावित करतो."
+     },
+     {
+      "question": "सल्लामसलत कागदपत्र ऑनलाइन प्लॅटफॉर्मच्या शिफारस प्रणालींसाठी काय प्रस्ताव देते?",
+      "options": [
+       "सर्व अल्गोरिदम पूर्णपणे बॅन करणे",
+       "त्यांचे नियतकालिक स्वतंत्र ऑडिट करणे आणि अहवाल प्रकाशित करणे",
+       "न्यायसंस्थेकडे स्त्रोत कोड सुपूर्द करणे",
+       "सर्व वापरकर्त्यांसाठी अल्गोरिदम शिफारसी सक्तीच्या करणे"
+      ],
+      "explanation": "पारदर्शकता बळकट करण्यासाठी कागदपत्रात शिफारस सेवांचे नियतकालिक स्वतंत्र ऑडिट करणे आणि ऑडिट अहवाल प्रकाशित करणे प्रस्तावित आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Electronics and Information Technology",
+    "short": "MeitY",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय का मुख्यालय: २०, अशोक रोड"
+   },
+   {
+    "en": "Ministry of Electronics and Information Technology was established in 2016",
+    "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय की स्थापना: 2016",
+    "mr": "इलेक्ट्रॉनिक्स आणि माहिती तंत्रज्ञान मंत्रालय (भारत) ची स्थापना: 2016"
+   }
+  ]
+ },
+ {
   "id": "8224a0cce5d9",
   "date": "2027-01-01",
   "time": "2027-01-01T23:39+05:30",

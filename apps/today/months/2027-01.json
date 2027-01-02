@@ -2,6 +2,319 @@
  "month": "2027-01",
  "days": [
   {
+   "date": "2027-01-02",
+   "items": [
+    {
+     "id": "a0309ba6a734",
+     "date": "2027-01-02",
+     "time": "2027-01-02T11:27+05:30",
+     "category": "culture",
+     "region": "west_bengal",
+     "state": "West Bengal",
+     "tags": [
+      "UPSC",
+      "State PSC",
+      "WBCS",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358410",
+     "text": {
+      "title": "Kolkata to Host First World Girmitiya Games in 2027",
+      "one_liner": "Kolkata is set to host the first World Girmitiya Games from 3 to 5 January 2027, reconnecting the global diaspora with ancestral roots.",
+      "summary": "The first World Girmitiya Games will take place in Kolkata from 3 to 5 January 2027, bringing together athletes from 12 countries such as Fiji, Mauritius, South Africa, and Guyana. Jointly organized by the Ministry of Youth Affairs and Sports and the Ministry of External Affairs with the Sports Authority of India as the implementing agency, the event honors the heritage of indentured Indian laborers taken overseas from 1834 onwards under colonial rule.",
+      "key_points": [
+       "Event Dates: 3 to 5 January 2027.",
+       "Host City: Kolkata, the historical departure port for most Girmitiyas.",
+       "Participating Countries: Athletes from 12 countries including Fiji, Mauritius, South Africa, and Guyana.",
+       "Organizers: Ministry of Youth Affairs and Sports, and Ministry of External Affairs, implemented by SAI."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When are the first World Girmitiya Games scheduled to be held?",
+       "options": [
+        "3 to 5 January 2027",
+        "7 to 9 January 2027",
+        "5 to 6 January 2027",
+        "2 November 2027"
+       ],
+       "answer": 0,
+       "explanation": "The first World Girmitiya Games are scheduled to be held from 3 to 5 January 2027."
+      },
+      {
+       "question": "Which city is hosting the first World Girmitiya Games in 2027?",
+       "options": [
+        "Mumbai",
+        "Chennai",
+        "Kolkata",
+        "Kochi"
+       ],
+       "answer": 2,
+       "explanation": "Kolkata has been chosen as the host city as it is the port from which most Girmitiyas originally sailed."
+      }
+     ],
+     "mcq": {
+      "question": "When are the first World Girmitiya Games scheduled to be held?",
+      "options": [
+       "3 to 5 January 2027",
+       "7 to 9 January 2027",
+       "5 to 6 January 2027",
+       "2 November 2027"
+      ],
+      "answer": 0,
+      "explanation": "The first World Girmitiya Games are scheduled to be held from 3 to 5 January 2027."
+     },
+     "gk": [
+      "Ministry of External Affairs was established in 1946"
+     ],
+     "importance": 8,
+     "en": {
+      "title": "Kolkata to Host First World Girmitiya Games in 2027",
+      "one_liner": "Kolkata is set to host the first World Girmitiya Games from 3 to 5 January 2027, reconnecting the global diaspora with ancestral roots.",
+      "summary": "The first World Girmitiya Games will take place in Kolkata from 3 to 5 January 2027, bringing together athletes from 12 countries such as Fiji, Mauritius, South Africa, and Guyana. Jointly organized by the Ministry of Youth Affairs and Sports and the Ministry of External Affairs with the Sports Authority of India as the implementing agency, the event honors the heritage of indentured Indian laborers taken overseas from 1834 onwards under colonial rule.",
+      "key_points": [
+       "Event Dates: 3 to 5 January 2027.",
+       "Host City: Kolkata, the historical departure port for most Girmitiyas.",
+       "Participating Countries: Athletes from 12 countries including Fiji, Mauritius, South Africa, and Guyana.",
+       "Organizers: Ministry of Youth Affairs and Sports, and Ministry of External Affairs, implemented by SAI."
+      ]
+     }
+    },
+    {
+     "id": "95b24ec84e44",
+     "date": "2027-01-02",
+     "time": "2027-01-02T11:27+05:30",
+     "category": "polity",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Bank"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358420",
+     "text": {
+      "title": "Consultation Paper on Online Safety Proposes Harm-Based Approach",
+      "one_liner": "MeitY released a Consultation Paper on Online Safety proposing a harm-based regulatory framework to combat emerging digital threats.",
+      "summary": "Union Minister for Electronics and Information Technology Shri Ashwini Vaishnaw highlighted the growing risks of online harms due to deep integration of digital services in daily life. The Consultation Paper on Online Safety, released on 24 December 2026, proposes a harm-based regulatory approach to define online harms, establish clear responsibilities for online service providers, and provide timely remedies beyond existing criminal provisions.",
+      "key_points": [
+       "Consultation Paper Release Date: 24 December 2026.",
+       "Key Focus Areas: Digital arrest, deepfakes, misinformation, and harmful bot use.",
+       "Emergency Helpline for Financial Fraud: 1930.",
+       "Deadline for Public Feedback: 31 January 2027."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "When was the Consultation Paper on Online Safety released by the Ministry?",
+       "options": [
+        "24 December 2026",
+        "2 January 2027",
+        "31 January 2027",
+        "15 December 2026"
+       ],
+       "answer": 0,
+       "explanation": "The Consultation Paper on Online Safety was released on 24 December 2026."
+      },
+      {
+       "question": "What number should citizens call immediately in case of online financial fraud?",
+       "options": [
+        "112",
+        "1930",
+        "1098",
+        "181"
+       ],
+       "answer": 1,
+       "explanation": "Citizens should call 1930 immediately in case of online financial fraud."
+      }
+     ],
+     "mcq": {
+      "question": "When was the Consultation Paper on Online Safety released by the Ministry?",
+      "options": [
+       "24 December 2026",
+       "2 January 2027",
+       "31 January 2027",
+       "15 December 2026"
+      ],
+      "answer": 0,
+      "explanation": "The Consultation Paper on Online Safety was released on 24 December 2026."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Consultation Paper on Online Safety Proposes Harm-Based Approach",
+      "one_liner": "MeitY released a Consultation Paper on Online Safety proposing a harm-based regulatory framework to combat emerging digital threats.",
+      "summary": "Union Minister for Electronics and Information Technology Shri Ashwini Vaishnaw highlighted the growing risks of online harms due to deep integration of digital services in daily life. The Consultation Paper on Online Safety, released on 24 December 2026, proposes a harm-based regulatory approach to define online harms, establish clear responsibilities for online service providers, and provide timely remedies beyond existing criminal provisions.",
+      "key_points": [
+       "Consultation Paper Release Date: 24 December 2026.",
+       "Key Focus Areas: Digital arrest, deepfakes, misinformation, and harmful bot use.",
+       "Emergency Helpline for Financial Fraud: 1930.",
+       "Deadline for Public Feedback: 31 January 2027."
+      ]
+     }
+    },
+    {
+     "id": "92e2bbb14596",
+     "date": "2027-01-02",
+     "time": "2027-01-02T11:27+05:30",
+     "category": "economy",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "Bank",
+      "SSC"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358419",
+     "text": {
+      "title": "Government Proposes Online Safety Fund for Safer Digital Ecosystem",
+      "one_liner": "An Online Safety Fund has been proposed to mobilize voluntary and corporate contributions for enhancing digital safety awareness.",
+      "summary": "Union Minister Shri Ashwini Vaishnaw announced the proposed Online Safety Fund to support awareness initiatives and safety measures for a secure digital ecosystem. The fund will not act as a digital tax but will accept contributions through Corporate Social Responsibility (CSR) funds, government grants, levies, penalties, and international donations, supported by an expert committee to assess contributions.",
+      "key_points": [
+       "Objective: Mobilize resources for online safety awareness and digital ecosystem initiatives.",
+       "Funding Sources: Central government grants, CSR contributions, penalties, and levies.",
+       "Clarification: Explicitly clarified that it is not a digital tax.",
+       "Oversight: An expert committee may be established to assess online service provider contributions."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What is the primary purpose of the proposed Online Safety Fund?",
+       "options": [
+        "To impose a new digital tax on citizens",
+        "To undertake online safety awareness initiatives and support a safer digital ecosystem",
+        "To bail out defaulting telecommunication companies",
+        "To fund physical cybersecurity infrastructure for defense"
+       ],
+       "answer": 1,
+       "explanation": "The fund is designed to undertake online safety awareness initiatives and support a safer digital ecosystem without being a digital tax."
+      },
+      {
+       "question": "Can corporate entities contribute to the proposed Online Safety Fund using CSR funds?",
+       "options": [
+        "No, corporate contributions are strictly prohibited",
+        "Yes, through their CSR funds",
+        "Only through mandatory international grants",
+        "Only via direct taxation by Parliament"
+       ],
+       "answer": 1,
+       "explanation": "Corporate entities wishing to contribute towards online safety can do so through their CSR funds."
+      }
+     ],
+     "mcq": {
+      "question": "What is the primary purpose of the proposed Online Safety Fund?",
+      "options": [
+       "To impose a new digital tax on citizens",
+       "To undertake online safety awareness initiatives and support a safer digital ecosystem",
+       "To bail out defaulting telecommunication companies",
+       "To fund physical cybersecurity infrastructure for defense"
+      ],
+      "answer": 1,
+      "explanation": "The fund is designed to undertake online safety awareness initiatives and support a safer digital ecosystem without being a digital tax."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "Government Proposes Online Safety Fund for Safer Digital Ecosystem",
+      "one_liner": "An Online Safety Fund has been proposed to mobilize voluntary and corporate contributions for enhancing digital safety awareness.",
+      "summary": "Union Minister Shri Ashwini Vaishnaw announced the proposed Online Safety Fund to support awareness initiatives and safety measures for a secure digital ecosystem. The fund will not act as a digital tax but will accept contributions through Corporate Social Responsibility (CSR) funds, government grants, levies, penalties, and international donations, supported by an expert committee to assess contributions.",
+      "key_points": [
+       "Objective: Mobilize resources for online safety awareness and digital ecosystem initiatives.",
+       "Funding Sources: Central government grants, CSR contributions, penalties, and levies.",
+       "Clarification: Explicitly clarified that it is not a digital tax.",
+       "Oversight: An expert committee may be established to assess online service provider contributions."
+      ]
+     }
+    },
+    {
+     "id": "ec1edd8764b0",
+     "date": "2027-01-02",
+     "time": "2027-01-02T11:27+05:30",
+     "category": "science",
+     "region": "national",
+     "state": "",
+     "tags": [
+      "UPSC",
+      "SSC",
+      "Railways"
+     ],
+     "source_name": "PIB Delhi",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358418",
+     "text": {
+      "title": "MeitY Stresses Technology-Driven Detection to Prevent Cyber Fraud",
+      "one_liner": "Union Minister Ashwini Vaishnaw urged online platforms to use technology and algorithms to detect unusual behaviour and prevent cyber fraud.",
+      "summary": "Highlighting the rise in cyber fraud, Union Minister Shri Ashwini Vaishnaw emphasized that Big Tech platforms should leverage their advanced algorithms and investments to detect unusual online behaviour and prevent incidents like digital arrests. The Consultation Paper on Online Safety proposes several technical measures including bot activity detection, age estimation, deepfake traceability, and independent audits of recommendation systems.",
+      "key_points": [
+       "Core Proposal: Using technology to identify unusual patterns and prevent cyber frauds.",
+       "Key Safeguards: Bot detection, age assurance, parental controls, and tamper-resistant content records.",
+       "Deepfake Mitigation: Prominent labeling, permanent metadata, and technical provenance mechanisms.",
+       "Audit Requirements: Periodic independent audits of algorithmic recommendation systems."
+      ]
+     },
+     "mcqs": [
+      {
+       "question": "What measure is proposed in the Consultation Paper regarding deepfakes?",
+       "options": [
+        "Total ban on AI video generation software",
+        "Use of prominent labels, permanent metadata, and technical provenance mechanisms",
+        "Manual government verification of every uploaded video",
+        "Mandatory watermark printing on physical screens"
+       ],
+       "answer": 1,
+       "explanation": "The framework proposes prominent labels, permanent metadata, and technical provenance mechanisms to distinguish synthetically generated information from authentic content."
+      },
+      {
+       "question": "What does the consultation paper propose for recommendation systems of online platforms?",
+       "options": [
+        "Banning all algorithms completely",
+        "Subjecting them to periodic independent audits and publishing reports",
+        "Handing over source codes to the judiciary",
+        "Making algorithmic recommendations compulsory for all users"
+       ],
+       "answer": 1,
+       "explanation": "The paper proposes subjecting recommendation services to periodic independent audits and publishing audit reports to strengthen transparency."
+      }
+     ],
+     "mcq": {
+      "question": "What measure is proposed in the Consultation Paper regarding deepfakes?",
+      "options": [
+       "Total ban on AI video generation software",
+       "Use of prominent labels, permanent metadata, and technical provenance mechanisms",
+       "Manual government verification of every uploaded video",
+       "Mandatory watermark printing on physical screens"
+      ],
+      "answer": 1,
+      "explanation": "The framework proposes prominent labels, permanent metadata, and technical provenance mechanisms to distinguish synthetically generated information from authentic content."
+     },
+     "gk": [
+      "Headquarters of Ministry of Electronics and Information Technology: 20, Ashoka Road",
+      "Ministry of Electronics and Information Technology was established in 2016"
+     ],
+     "importance": 7,
+     "en": {
+      "title": "MeitY Stresses Technology-Driven Detection to Prevent Cyber Fraud",
+      "one_liner": "Union Minister Ashwini Vaishnaw urged online platforms to use technology and algorithms to detect unusual behaviour and prevent cyber fraud.",
+      "summary": "Highlighting the rise in cyber fraud, Union Minister Shri Ashwini Vaishnaw emphasized that Big Tech platforms should leverage their advanced algorithms and investments to detect unusual online behaviour and prevent incidents like digital arrests. The Consultation Paper on Online Safety proposes several technical measures including bot activity detection, age estimation, deepfake traceability, and independent audits of recommendation systems.",
+      "key_points": [
+       "Core Proposal: Using technology to identify unusual patterns and prevent cyber frauds.",
+       "Key Safeguards: Bot detection, age assurance, parental controls, and tamper-resistant content records.",
+       "Deepfake Mitigation: Prominent labeling, permanent metadata, and technical provenance mechanisms.",
+       "Audit Requirements: Periodic independent audits of algorithmic recommendation systems."
+      ]
+     }
+    }
+   ]
+  },
+  {
    "date": "2027-01-01",
    "items": [
     {
