@@ -2,6 +2,389 @@
  "date": "2027-01-02",
  "items": [
   {
+   "id": "97b11cae41f4",
+   "date": "2027-01-02",
+   "time": "2027-01-02T15:24+05:30",
+   "category": "national",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358469",
+   "text": {
+    "title": "BIS Introduces First National Quality Standard for School Shoes",
+    "one_liner": "BIS published IS 20256:2026, marking India's first dedicated national specification standard for school shoes.",
+    "summary": "The Bureau of Indian Standards has formulated IS 20256:2026, creating India's first dedicated benchmark for boys' and girls' school footwear. The standard divides footwear into two categories covering children aged 3 to 8 years and aged 9 years and above. It prescribes physical performance metrics such as slip resistance and whole-shoe flexing alongside chemical restrictions on toxic components and lead content, operating currently under voluntary certification.",
+    "key_points": [
+     "BIS introduced IS 20256:2026 for school footwear specifications.",
+     "Divided into Category 1 (ages 3–8 years) and Category 2 (ages 9 years and above).",
+     "Addresses physical parameters like slip and water resistance and restricts toxic materials.",
+     "Currently available under Voluntary Certification for manufacturers."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the code of the first Indian standard introduced by BIS for school shoes?",
+     "options": [
+      "IS 15000:2026",
+      "IS 20256:2026",
+      "IS 10500:2026",
+      "IS 18001:2026"
+     ],
+     "answer": 1,
+     "explanation": "BIS published IS 20256:2026 as India's first dedicated standard for school shoes."
+    },
+    {
+     "question": "Under the new BIS standard for school shoes, Category 1 covers which age group?",
+     "options": [
+      "Children aged approximately 3 to 8 years",
+      "Infants aged below 3 years",
+      "Children aged approximately 6 to 12 years",
+      "Adolescents aged 9 years and above"
+     ],
+     "answer": 0,
+     "explanation": "Category 1 covers children aged approximately 3 to 8 years, while Category 2 covers users aged 9 years and above."
+    }
+   ],
+   "mcq": {
+    "question": "What is the code of the first Indian standard introduced by BIS for school shoes?",
+    "options": [
+     "IS 15000:2026",
+     "IS 20256:2026",
+     "IS 10500:2026",
+     "IS 18001:2026"
+    ],
+    "answer": 1,
+    "explanation": "BIS published IS 20256:2026 as India's first dedicated standard for school shoes."
+   },
+   "gk": [],
+   "importance": 7,
+   "en": {
+    "title": "BIS Introduces First National Quality Standard for School Shoes",
+    "one_liner": "BIS published IS 20256:2026, marking India's first dedicated national specification standard for school shoes.",
+    "summary": "The Bureau of Indian Standards has formulated IS 20256:2026, creating India's first dedicated benchmark for boys' and girls' school footwear. The standard divides footwear into two categories covering children aged 3 to 8 years and aged 9 years and above. It prescribes physical performance metrics such as slip resistance and whole-shoe flexing alongside chemical restrictions on toxic components and lead content, operating currently under voluntary certification.",
+    "key_points": [
+     "BIS introduced IS 20256:2026 for school footwear specifications.",
+     "Divided into Category 1 (ages 3–8 years) and Category 2 (ages 9 years and above).",
+     "Addresses physical parameters like slip and water resistance and restricts toxic materials.",
+     "Currently available under Voluntary Certification for manufacturers."
+    ]
+   }
+  },
+  {
+   "id": "e2840fbe319a",
+   "date": "2027-01-02",
+   "time": "2027-01-02T15:24+05:30",
+   "category": "defence",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "State PSC",
+    "Railways"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358435",
+   "text": {
+    "title": "DRDO Celebrates 69th Foundation Day on January 1, 2027",
+    "one_liner": "DRDO observed its 69th Foundation Day on January 1, 2027, highlighting reforms and domestic technology transfers.",
+    "summary": "DRDO observed its 69th Foundation Day on January 1, 2027, across all laboratories nationwide. Defence Secretary Rajesh Kumar Singh and DRDO Chairman Dr Jagannath Nayak highlighted key advancements, such as hypersonic missile testing and autonomous underwater vehicle trials. Dr Nayak noted that DRDO executed 2,464 Transfer of Technology agreements to over 2,000 industrial partners during 2026 and sanctioned 96 projects under the Technology Development Fund.",
+    "key_points": [
+     "DRDO marked its 69th Foundation Day on January 1, 2027.",
+     "Issued 2,464 Transfers of Technology to over 2,000 industries in 2026.",
+     "Under the Technology Development Fund, 96 projects worth ₹496 crore have been sanctioned.",
+     "Technologies related to around 50 missiles were made accessible to industry."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which Foundation Day did the Defence Research and Development Organisation celebrate on January 1, 2027?",
+     "options": [
+      "65th",
+      "67th",
+      "69th",
+      "71st"
+     ],
+     "answer": 2,
+     "explanation": "DRDO celebrated its 69th Foundation Day across its laboratories on January 1, 2027."
+    },
+    {
+     "question": "How many Transfer of Technology (ToT) agreements were handed over by DRDO to industries in the year 2026?",
+     "options": [
+      "1,500",
+      "2,000",
+      "2,464",
+      "3,120"
+     ],
+     "answer": 2,
+     "explanation": "Chairman DRDO highlighted that over 2,464 ToTs were provided to more than 2,000 industries in 2026 alone."
+    }
+   ],
+   "mcq": {
+    "question": "Which Foundation Day did the Defence Research and Development Organisation celebrate on January 1, 2027?",
+    "options": [
+     "65th",
+     "67th",
+     "69th",
+     "71st"
+    ],
+    "answer": 2,
+    "explanation": "DRDO celebrated its 69th Foundation Day across its laboratories on January 1, 2027."
+   },
+   "gk": [
+    "Headquarters of Defence Research and Development Organisation: New Delhi",
+    "Defence Research and Development Organisation was established in 1958",
+    "Ministry of Defence was established in 1776"
+   ],
+   "importance": 8,
+   "en": {
+    "title": "DRDO Celebrates 69th Foundation Day on January 1, 2027",
+    "one_liner": "DRDO observed its 69th Foundation Day on January 1, 2027, highlighting reforms and domestic technology transfers.",
+    "summary": "DRDO observed its 69th Foundation Day on January 1, 2027, across all laboratories nationwide. Defence Secretary Rajesh Kumar Singh and DRDO Chairman Dr Jagannath Nayak highlighted key advancements, such as hypersonic missile testing and autonomous underwater vehicle trials. Dr Nayak noted that DRDO executed 2,464 Transfer of Technology agreements to over 2,000 industrial partners during 2026 and sanctioned 96 projects under the Technology Development Fund.",
+    "key_points": [
+     "DRDO marked its 69th Foundation Day on January 1, 2027.",
+     "Issued 2,464 Transfers of Technology to over 2,000 industries in 2026.",
+     "Under the Technology Development Fund, 96 projects worth ₹496 crore have been sanctioned.",
+     "Technologies related to around 50 missiles were made accessible to industry."
+    ]
+   }
+  },
+  {
+   "id": "d13d5451b0c0",
+   "date": "2027-01-02",
+   "time": "2027-01-02T15:24+05:30",
+   "category": "schemes",
+   "region": "madhya_pradesh",
+   "state": "Madhya Pradesh",
+   "tags": [
+    "State PSC",
+    "WBCS",
+    "SSC",
+    "Police Bharti"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358477",
+   "text": {
+    "title": "Vice-President Inaugurates Nari Shakti Varsh 2027 in Madhya Pradesh",
+    "one_liner": "Vice-President inaugurated 'Nari Shakti Varsh 2027' and launched a state-wide de-addiction drive in Madhya Pradesh.",
+    "summary": "Vice-President C. P. Radhakrishnan inaugurated 'Nari Shakti Varsh 2027' and a statewide drug de-addiction campaign at Garrison Ground in Jabalpur, Madhya Pradesh. During the event, ₹1,808 crore was disbursed to over 1.23 crore beneficiaries under the Ladli Behna Yojana for January 2027. The state set a target to achieve a drug-free Madhya Pradesh by 2029, complementing the national goal of Nasha Mukt Bharat.",
+    "key_points": [
+     "Inaugurated 'Nari Shakti Varsh 2027' at Garrison Ground, Jabalpur.",
+     "Transferred ₹1,808 crore to over 1.23 crore women under the Ladli Behna Yojana.",
+     "Launched a statewide campaign with the goal of a drug-free Madhya Pradesh by 2029.",
+     "Attended by Madhya Pradesh Governor Mangubhai Patel and CM Mohan Yadav."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which year has been dedicated as 'Nari Shakti Varsh' by the Madhya Pradesh Government?",
+     "options": [
+      "2025",
+      "2026",
+      "2027",
+      "2030"
+     ],
+     "answer": 2,
+     "explanation": "The Vice-President inaugurated 'Nari Shakti Varsh 2027' dedicated to women's empowerment in Madhya Pradesh."
+    },
+    {
+     "question": "What is the target year set by Madhya Pradesh to achieve a drug-free state under the newly launched de-addiction campaign?",
+     "options": [
+      "2028",
+      "2029",
+      "2030",
+      "2032"
+     ],
+     "answer": 1,
+     "explanation": "The Vice-President called for collective efforts to realise a drug-free Madhya Pradesh by 2029."
+    }
+   ],
+   "mcq": {
+    "question": "Which year has been dedicated as 'Nari Shakti Varsh' by the Madhya Pradesh Government?",
+    "options": [
+     "2025",
+     "2026",
+     "2027",
+     "2030"
+    ],
+    "answer": 2,
+    "explanation": "The Vice-President inaugurated 'Nari Shakti Varsh 2027' dedicated to women's empowerment in Madhya Pradesh."
+   },
+   "gk": [
+    "Capital of Madhya Pradesh: Bhopal"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "Vice-President Inaugurates Nari Shakti Varsh 2027 in Madhya Pradesh",
+    "one_liner": "Vice-President inaugurated 'Nari Shakti Varsh 2027' and launched a state-wide de-addiction drive in Madhya Pradesh.",
+    "summary": "Vice-President C. P. Radhakrishnan inaugurated 'Nari Shakti Varsh 2027' and a statewide drug de-addiction campaign at Garrison Ground in Jabalpur, Madhya Pradesh. During the event, ₹1,808 crore was disbursed to over 1.23 crore beneficiaries under the Ladli Behna Yojana for January 2027. The state set a target to achieve a drug-free Madhya Pradesh by 2029, complementing the national goal of Nasha Mukt Bharat.",
+    "key_points": [
+     "Inaugurated 'Nari Shakti Varsh 2027' at Garrison Ground, Jabalpur.",
+     "Transferred ₹1,808 crore to over 1.23 crore women under the Ladli Behna Yojana.",
+     "Launched a statewide campaign with the goal of a drug-free Madhya Pradesh by 2029.",
+     "Attended by Madhya Pradesh Governor Mangubhai Patel and CM Mohan Yadav."
+    ]
+   }
+  },
+  {
+   "id": "b57fa24f92b7",
+   "date": "2027-01-02",
+   "time": "2027-01-02T15:24+05:30",
+   "category": "national",
+   "region": "madhya_pradesh",
+   "state": "Madhya Pradesh",
+   "tags": [
+    "State PSC",
+    "SSC",
+    "UPSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358472",
+   "text": {
+    "title": "Madhya Pradesh: Mission Arogya Vasundhara Launched in Jabalpur",
+    "one_liner": "Vice-President launched Mission 'Arogya Vasundhara' for women's healthcare and cancer screening in Jabalpur, Madhya Pradesh.",
+    "summary": "Vice-President C. P. Radhakrishnan launched Mission 'Arogya Vasundhara' and unveiled a statue of Late Justice Raj Krishna Tankha in Jabalpur, Madhya Pradesh. The mission, initiated by the Raj Krishna Tankha Foundation, focuses on preventive healthcare, women's wellness, and early cancer detection in rural and tribal regions. The Vice-President also recognized the nationwide administration of over 1 crore HPV vaccine doses to prevent cervical cancer.",
+    "key_points": [
+     "Launched Mission 'Arogya Vasundhara' focused on cancer prevention and women's health.",
+     "Unveiled the statue of Late Justice Raj Krishna Tankha in Jabalpur.",
+     "Initiated by the Raj Krishna Tankha Foundation targeting rural and tribal areas.",
+     "Noted the administration of over 1 crore HPV vaccine doses nationally."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Mission 'Arogya Vasundhara', launched in Jabalpur, primarily focuses on which health priority?",
+     "options": [
+      "Tuberculosis eradication",
+      "Women's health and early cancer detection",
+      "Malnutrition eradication in infants",
+      "Vector-borne disease containment"
+     ],
+     "answer": 1,
+     "explanation": "Mission Arogya Vasundhara is dedicated to women's health, cancer prevention, and early detection."
+    },
+    {
+     "question": "Whose statue was unveiled by Vice-President C. P. Radhakrishnan during the launch of Mission Arogya Vasundhara?",
+     "options": [
+      "Late Justice H. R. Khanna",
+      "Late Justice V. R. Krishna Iyer",
+      "Late Justice Raj Krishna Tankha",
+      "Late Justice J. S. Verma"
+     ],
+     "answer": 2,
+     "explanation": "The Vice-President unveiled the statue of Late Justice Raj Krishna Tankha in Jabalpur, Madhya Pradesh."
+    }
+   ],
+   "mcq": {
+    "question": "Mission 'Arogya Vasundhara', launched in Jabalpur, primarily focuses on which health priority?",
+    "options": [
+     "Tuberculosis eradication",
+     "Women's health and early cancer detection",
+     "Malnutrition eradication in infants",
+     "Vector-borne disease containment"
+    ],
+    "answer": 1,
+    "explanation": "Mission Arogya Vasundhara is dedicated to women's health, cancer prevention, and early detection."
+   },
+   "gk": [
+    "Capital of Madhya Pradesh: Bhopal"
+   ],
+   "importance": 6,
+   "en": {
+    "title": "Madhya Pradesh: Mission Arogya Vasundhara Launched in Jabalpur",
+    "one_liner": "Vice-President launched Mission 'Arogya Vasundhara' for women's healthcare and cancer screening in Jabalpur, Madhya Pradesh.",
+    "summary": "Vice-President C. P. Radhakrishnan launched Mission 'Arogya Vasundhara' and unveiled a statue of Late Justice Raj Krishna Tankha in Jabalpur, Madhya Pradesh. The mission, initiated by the Raj Krishna Tankha Foundation, focuses on preventive healthcare, women's wellness, and early cancer detection in rural and tribal regions. The Vice-President also recognized the nationwide administration of over 1 crore HPV vaccine doses to prevent cervical cancer.",
+    "key_points": [
+     "Launched Mission 'Arogya Vasundhara' focused on cancer prevention and women's health.",
+     "Unveiled the statue of Late Justice Raj Krishna Tankha in Jabalpur.",
+     "Initiated by the Raj Krishna Tankha Foundation targeting rural and tribal areas.",
+     "Noted the administration of over 1 crore HPV vaccine doses nationally."
+    ]
+   }
+  },
+  {
+   "id": "09ed5ca7ca38",
+   "date": "2027-01-02",
+   "time": "2027-01-02T15:24+05:30",
+   "category": "schemes",
+   "region": "national",
+   "state": "",
+   "tags": [
+    "UPSC",
+    "SSC",
+    "Bank",
+    "State PSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358473",
+   "text": {
+    "title": "PM Distributes Over 71,000 Appointment Letters at 21st Rozgar Mela",
+    "one_liner": "Prime Minister Narendra Modi distributed over 71,000 appointment letters at the 21st Rozgar Mela and disbursed ₹3,900 crore under PM-VBRY.",
+    "summary": "Prime Minister Narendra Modi distributed over 71,000 appointment letters, including to more than 20,000 women, during the 21st Rozgar Mela. Additionally, incentives worth around ₹3,900 crore were disbursed under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY), comprising ₹1,000 crore to first-time workers and ₹3,000 crore to employers. The PM-VBRY scheme has facilitated nearly 50 lakh private sector jobs in 16 months, offering first-time employees up to ₹15,000 in incentives.",
+    "key_points": [
+     "PM distributed over 71,000 appointment letters at the 21st Rozgar Mela, including to 20,000+ women.",
+     "PM disbursed ₹3,900 crore under PM-VBRY, with ₹1,000 crore for first-time employees and ₹3,000 crore for employers.",
+     "PM-VBRY generated nearly 50 lakh private sector employment opportunities in around 16 months.",
+     "First-time employees under PM-VBRY receive incentives of up to ₹15,000."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "How many appointment letters were distributed by the Prime Minister at the 21st Rozgar Mela?",
+     "options": [
+      "Over 50,000",
+      "Over 60,000",
+      "Over 71,000",
+      "Over 85,000"
+     ],
+     "answer": 2,
+     "explanation": "Prime Minister Narendra Modi distributed over 71,000 appointment letters to newly appointed youth at the 21st Rozgar Mela."
+    },
+    {
+     "question": "Under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY), what is the maximum incentive provided to first-time employees?",
+     "options": [
+      "₹10,000",
+      "₹15,000",
+      "₹20,000",
+      "₹25,000"
+     ],
+     "answer": 1,
+     "explanation": "Under PM-VBRY, youth securing employment for the first time receive incentives of up to ₹15,000."
+    }
+   ],
+   "mcq": {
+    "question": "How many appointment letters were distributed by the Prime Minister at the 21st Rozgar Mela?",
+    "options": [
+     "Over 50,000",
+     "Over 60,000",
+     "Over 71,000",
+     "Over 85,000"
+    ],
+    "answer": 2,
+    "explanation": "Prime Minister Narendra Modi distributed over 71,000 appointment letters to newly appointed youth at the 21st Rozgar Mela."
+   },
+   "gk": [
+    "Union Public Service Commission was established in 1926"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "PM Distributes Over 71,000 Appointment Letters at 21st Rozgar Mela",
+    "one_liner": "Prime Minister Narendra Modi distributed over 71,000 appointment letters at the 21st Rozgar Mela and disbursed ₹3,900 crore under PM-VBRY.",
+    "summary": "Prime Minister Narendra Modi distributed over 71,000 appointment letters, including to more than 20,000 women, during the 21st Rozgar Mela. Additionally, incentives worth around ₹3,900 crore were disbursed under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY), comprising ₹1,000 crore to first-time workers and ₹3,000 crore to employers. The PM-VBRY scheme has facilitated nearly 50 lakh private sector jobs in 16 months, offering first-time employees up to ₹15,000 in incentives.",
+    "key_points": [
+     "PM distributed over 71,000 appointment letters at the 21st Rozgar Mela, including to 20,000+ women.",
+     "PM disbursed ₹3,900 crore under PM-VBRY, with ₹1,000 crore for first-time employees and ₹3,000 crore for employers.",
+     "PM-VBRY generated nearly 50 lakh private sector employment opportunities in around 16 months.",
+     "First-time employees under PM-VBRY receive incentives of up to ₹15,000."
+    ]
+   }
+  },
+  {
    "id": "a0309ba6a734",
    "date": "2027-01-02",
    "time": "2027-01-02T11:27+05:30",

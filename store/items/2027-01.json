@@ -1,5 +1,914 @@
 [
  {
+  "id": "97b11cae41f4",
+  "date": "2027-01-02",
+  "time": "2027-01-02T15:24+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358469",
+  "answers": [
+   1,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "BIS Introduces First National Quality Standard for School Shoes",
+    "one_liner": "BIS published IS 20256:2026, marking India's first dedicated national specification standard for school shoes.",
+    "summary": "The Bureau of Indian Standards has formulated IS 20256:2026, creating India's first dedicated benchmark for boys' and girls' school footwear. The standard divides footwear into two categories covering children aged 3 to 8 years and aged 9 years and above. It prescribes physical performance metrics such as slip resistance and whole-shoe flexing alongside chemical restrictions on toxic components and lead content, operating currently under voluntary certification.",
+    "points": [
+     "BIS introduced IS 20256:2026 for school footwear specifications.",
+     "Divided into Category 1 (ages 3–8 years) and Category 2 (ages 9 years and above).",
+     "Addresses physical parameters like slip and water resistance and restricts toxic materials.",
+     "Currently available under Voluntary Certification for manufacturers."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the code of the first Indian standard introduced by BIS for school shoes?",
+      "options": [
+       "IS 15000:2026",
+       "IS 20256:2026",
+       "IS 10500:2026",
+       "IS 18001:2026"
+      ],
+      "explanation": "BIS published IS 20256:2026 as India's first dedicated standard for school shoes."
+     },
+     {
+      "question": "Under the new BIS standard for school shoes, Category 1 covers which age group?",
+      "options": [
+       "Children aged approximately 3 to 8 years",
+       "Infants aged below 3 years",
+       "Children aged approximately 6 to 12 years",
+       "Adolescents aged 9 years and above"
+      ],
+      "explanation": "Category 1 covers children aged approximately 3 to 8 years, while Category 2 covers users aged 9 years and above."
+     }
+    ]
+   },
+   "bn": {
+    "title": "বিআইএস (BIS) স্কুল জুতার জন্য প্রথম জাতীয় মানের মানদণ্ড প্রবর্তন করেছে",
+    "one_liner": "বিআইএস (BIS) আইএস ২০২৫৬:২০২৬ (IS 20256:2026) প্রকাশ করেছে, যা স্কুল জুতার জন্য ভারতের প্রথম উৎসর্গীকৃত জাতীয় নির্দিষ্টকরণের মানদণ্ড চিহ্নিত করে।",
+    "summary": "ব্যুরো অফ ইন্ডিয়ান স্ট্যান্ডার্ডস (Bureau of Indian Standards বা BIS) আইএস ২০২৫৬:২০২৬ (IS 20256:2026) তৈরি করেছে, যা বালক ও বালিকাদের স্কুল জুতার জন্য ভারতের প্রথম নির্দিষ্ট মানদণ্ড তৈরি করেছে। এই মানদণ্ডটি জুতাকে দুটি বিভাগে ভাগ করেছে যা ৩ থেকে ৮ বছর এবং ৯ বছর ও তার বেশি বয়সী শিশুদের কভার করে। এটি বিষাক্ত উপাদান এবং সীসার পরিমাণের ওপর রাসায়নিক নিষেধাজ্ঞার পাশাপাশি স্লিপ রেজিস্ট্যান্স এবং পুরো জুতো বাঁকানোর মতো শারীরিক কার্যক্ষমতার মেট্রিকগুলি নির্দেশ করে, যা বর্তমানে স্বেচ্ছাসেবী শংসাপত্রের অধীনে পরিচালিত হচ্ছে।",
+    "points": [
+     "বিআইএস (BIS) স্কুল জুতার নির্দিষ্টকরণের জন্য আইএস ২০২৫৬:২০২৬ (IS 20256:2026) প্রবর্তন করেছে।",
+     "বিভাগ ১ (৩-৮ বছর বয়স) এবং বিভাগ ২ (৯ বছর এবং তার বেশি বয়স)-এ বিভক্ত।",
+     "স্লিপ এবং জল প্রতিরোধকতার মতো শারীরিক পরামিতিগুলিকে সম্বোধন করে এবং বিষাক্ত উপাদানগুলিকে সীমাবদ্ধ করে।",
+     "বর্তমানে প্রস্তুতকারকদের জন্য স্বেচ্ছাসেবী শংসাপত্রের অধীনে উপলব্ধ।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "স্কুল জুতার জন্য বিআইএস (BIS) দ্বারা প্রবর্তিত প্রথম ভারতীয় মানের কোড কী?",
+      "options": [
+       "আইএস ১৫০০০:২০২৬ (IS 15000:2026)",
+       "আইএস ২০২৫৬:২০২৬ (IS 20256:2026)",
+       "আইএস ১০৫০০:২০২৬ (IS 10500:2026)",
+       "আইএস ১৮০০১:২০২৬ (IS 18001:2026)"
+      ],
+      "explanation": "বিআইএস (BIS) স্কুল জুতার জন্য ভারতের প্রথম নির্দিষ্ট মানদণ্ড হিসাবে আইএস ২০২৫৬:২০২৬ (IS 20256:2026) প্রকাশ করেছে।"
+     },
+     {
+      "question": "স্কুল জুতার জন্য নতুন বিআইএস (BIS) মানদণ্ডের অধীনে, বিভাগ ১ কোন বয়সের গ্রুপকে কভার করে?",
+      "options": [
+       "প্রায় ৩ থেকে ৮ বছর বয়সী শিশুরা",
+       "৩ বছরের কম বয়সী শিশুরা",
+       "প্রায় ৬ থেকে ১২ বছর বয়সী শিশুরা",
+       "৯ বছর এবং তার বেশি বয়সী কিশোর-কিশোরীরা"
+      ],
+      "explanation": "বিভাগ ১ প্রায় ৩ থেকে ৮ বছর বয়সী শিশুদের কভার করে, অন্যদিকে বিভাগ ২ ৯ বছর এবং তার বেশি বয়সী ব্যবহারকারীদের কভার করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "बीआईएस (BIS) ने स्कूली जूतों के लिए पहला राष्ट्रीय गुणवत्ता मानक पेश किया",
+    "one_liner": "बीआईएस (BIS) ने आईएस 20256:2026 (IS 20256:2026) प्रकाशित किया, जो स्कूली जूतों के लिए भारत का पहला समर्पित राष्ट्रीय विनिर्देश मानक है।",
+    "summary": "भारतीय मानक ब्यूरो (Bureau of Indian Standards - BIS) ने लड़कों और लड़कियों के स्कूली पादपियर (footwear) के लिए भारत का पहला समर्पित बेंचमार्क बनाते हुए आईएस 20256:2026 तैयार किया है। यह मानक पादपियर को दो श्रेणियों में विभाजित करता है जो 3 से 8 वर्ष और 9 वर्ष तथा उससे अधिक आयु के बच्चों को कवर करता है। यह वर्तमान में स्वैच्छिक प्रमाणन (voluntary certification) के तहत काम करते हुए, विषैले घटकों और सीसा सामग्री (lead content) पर रासायनिक प्रतिबंधों के साथ-साथ फिसलन प्रतिरोध और पूरे जूते के लचीलेपन जैसे भौतिक प्रदर्शन मेट्रिक्स निर्धारित करता है।",
+    "points": [
+     "बीआईएस (BIS) ने स्कूली पादपियर विनिर्देशों के लिए आईएस 20256:2026 पेश किया।",
+     "इसे श्रेणी 1 (3 से 8 वर्ष की आयु) और श्रेणी 2 (9 वर्ष और उससे अधिक आयु) में विभाजित किया गया है।",
+     "यह फिसलन और जल प्रतिरोध जैसे भौतिक मापदंडों को संबोधित करता है और जहरीली सामग्री को प्रतिबंधित करता है।",
+     "यह वर्तमान में निर्माताओं के लिए स्वैच्छिक प्रमाणन (Voluntary Certification) के तहत उपलब्ध है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "स्कूली जूतों के लिए बीआईएस (BIS) द्वारा शुरू किए गए पहले भारतीय मानक का कोड क्या है?",
+      "options": [
+       "आईएस 15000:2026 (IS 15000:2026)",
+       "आईएस 20256:2026 (IS 20256:2026)",
+       "आईएस 10500:2026 (IS 10500:2026)",
+       "आईएस 18001:2026 (IS 18001:2026)"
+      ],
+      "explanation": "बीआईएस (BIS) ने स्कूली जूतों के लिए भारत के पहले समर्पित मानक के रूप में आईएस 20256:2026 (IS 20256:2026) प्रकाशित किया।"
+     },
+     {
+      "question": "स्कूली जूतों के लिए नए बीआईएस (BIS) मानक के तहत, श्रेणी 1 किस आयु वर्ग को कवर करती है?",
+      "options": [
+       "लगभग 3 से 8 वर्ष की आयु के बच्चे",
+       "3 वर्ष से कम आयु के शिशु",
+       "लगभग 6 से 12 वर्ष की आयु के बच्चे",
+       "9 वर्ष और उससे अधिक आयु के किशोर"
+      ],
+      "explanation": "श्रेणी 1 में लगभग 3 से 8 वर्ष की आयु के बच्चे शामिल हैं, जबकि श्रेणी 2 में 9 वर्ष और उससे अधिक आयु के उपयोगकर्ता शामिल हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "BIS कडून शाळेच्या बुटांसाठी पहिले राष्ट्रीय गुणवत्ता मानक जाहीर",
+    "one_liner": "BIS ने IS 20256:2026 प्रकाशित केले, जे शाळेच्या बुटांसाठी भारताचे पहिले समर्पित राष्ट्रीय मानक ठरले आहे.",
+    "summary": "भारतीय मानक ब्युरो (Bureau of Indian Standards - BIS) ने IS 20256:2026 तयार केले असून, मुला-मुलींच्या शाळेच्या पादत्राणांसाठी भारताचे पहिले समर्पित मानक निश्चित केले आहे. या मानकामध्ये पादत्राणांची 3 ते 8 वर्षे आणि 9 वर्षे व त्यावरील वयोगट अशा दोन श्रेणींमध्ये विभागणी करण्यात आली आहे. यात घसरण्यास प्रतिबंध आणि बूट वाकण्याची क्षमता यांसारख्या भौतिक घटकांसह विषारी घटक आणि शिसे (lead) यावरील रासायनिक निर्बंध निश्चित करण्यात आले आहेत. सध्या हे प्रमाणन उत्पादकांसाठी ऐच्छिक आहे.",
+    "points": [
+     "BIS ने शाळेच्या पादत्राणांच्या वैशिष्ट्यांसाठी IS 20256:2026 मानक आणले.",
+     "याची विभागणी श्रेणी 1 (वय 3–8 वर्षे) आणि श्रेणी 2 (वय 9 वर्षे आणि त्यावरील) मध्ये करण्यात आली आहे.",
+     "यात घसरणे व पाणी प्रतिबंध यांसारख्या भौतिक घटकांवर लक्ष केंद्रित केले असून विषारी घटकांवर निर्बंध घातले आहेत.",
+     "हे सध्या उत्पादकांसाठी ऐच्छिक प्रमाणपत्रांतर्गत (Voluntary Certification) उपलब्ध आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "शाळेच्या बुटांसाठी BIS ने जाहीर केलेल्या पहिल्या भारतीय मानकाचा कोड काय आहे?",
+      "options": [
+       "IS 15000:2026",
+       "IS 20256:2026",
+       "IS 10500:2026",
+       "IS 18001:2026"
+      ],
+      "explanation": "BIS ने IS 20256:2026 हे शाळेच्या बुटांसाठीचे भारताचे पहिले समर्पित मानक म्हणून प्रकाशित केले आहे."
+     },
+     {
+      "question": "शाळेच्या बुटांच्या नवीन BIS मानकांतर्गत, श्रेणी 1 कोणत्या वयोगटाचा समावेश करते?",
+      "options": [
+       "अंदाजे 3 ते 8 वर्षे वयोगटातील मुले",
+       "3 वर्षांखालील बालके",
+       "अंदाजे 6 ते 12 वर्षे वयोगटातील मुले",
+       "9 वर्षे आणि त्यावरील किशोरवयीन मुले"
+      ],
+      "explanation": "श्रेणी 1 मध्ये अंदाजे 3 ते 8 वर्षे वयोगटातील मुलांचा समावेश होतो, तर श्रेणी 2 मध्ये 9 वर्षे आणि त्यावरील वयोगटाचा समावेश होतो."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Bureau of Indian Standards",
+    "short": "BIS",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Council of Scientific and Industrial Research - Central Leather Research Institute",
+    "short": "CSIR-CLRI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Footwear Design and Development Institute",
+    "short": "FDDI",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "e2840fbe319a",
+  "date": "2027-01-02",
+  "time": "2027-01-02T15:24+05:30",
+  "region": "national",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Railways"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358435",
+  "answers": [
+   2,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "DRDO Celebrates 69th Foundation Day on January 1, 2027",
+    "one_liner": "DRDO observed its 69th Foundation Day on January 1, 2027, highlighting reforms and domestic technology transfers.",
+    "summary": "DRDO observed its 69th Foundation Day on January 1, 2027, across all laboratories nationwide. Defence Secretary Rajesh Kumar Singh and DRDO Chairman Dr Jagannath Nayak highlighted key advancements, such as hypersonic missile testing and autonomous underwater vehicle trials. Dr Nayak noted that DRDO executed 2,464 Transfer of Technology agreements to over 2,000 industrial partners during 2026 and sanctioned 96 projects under the Technology Development Fund.",
+    "points": [
+     "DRDO marked its 69th Foundation Day on January 1, 2027.",
+     "Issued 2,464 Transfers of Technology to over 2,000 industries in 2026.",
+     "Under the Technology Development Fund, 96 projects worth ₹496 crore have been sanctioned.",
+     "Technologies related to around 50 missiles were made accessible to industry."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which Foundation Day did the Defence Research and Development Organisation celebrate on January 1, 2027?",
+      "options": [
+       "65th",
+       "67th",
+       "69th",
+       "71st"
+      ],
+      "explanation": "DRDO celebrated its 69th Foundation Day across its laboratories on January 1, 2027."
+     },
+     {
+      "question": "How many Transfer of Technology (ToT) agreements were handed over by DRDO to industries in the year 2026?",
+      "options": [
+       "1,500",
+       "2,000",
+       "2,464",
+       "3,120"
+      ],
+      "explanation": "Chairman DRDO highlighted that over 2,464 ToTs were provided to more than 2,000 industries in 2026 alone."
+     }
+    ]
+   },
+   "bn": {
+    "title": "ডিআরডিও (DRDO) ১ জানুয়ারি, ২০২৭ তারিখে ৬৯তম প্রতিষ্ঠাবার্ষিকী উদযাপন করেছে",
+    "one_liner": "ডিআরডিও (DRDO) ১ জানুয়ারি, ২০২৭ তারিখে সংস্কার এবং দেশীয় প্রযুক্তি হস্তান্তরের ওপর জোর দিয়ে তার ৬৯তম প্রতিষ্ঠাবার্ষিকী পালন করেছে।",
+    "summary": "ডিআরডিও (DRDO) দেশজুড়ে সমস্ত ল্যাবরেটরিতে ১ জানুয়ারি, ২০২৭ তারিখে তার ৬৯তম প্রতিষ্ঠাবার্ষিকী পালন করেছে। প্রতিরক্ষা সচিব রাজেশ কুমার সিং এবং ডিআরডিও (DRDO) চেয়ারম্যান ড. জগন্নাথ নায়ক হাইপারসনিক মিসাইল পরীক্ষা এবং স্বায়ত্তশাসিত জলের নিচের যান পরীক্ষার মতো গুরুত্বপূর্ণ অগ্রগতিগুলি তুলে ধরেন। ড. নায়ক উল্লেখ করেন যে ডিআরডিও (DRDO) ২০২৬ সালের মধ্যে ২,০০০ এরও বেশি শিল্প অংশীদারের কাছে ২,৪৬৪টি প্রযুক্তি হস্তান্তর (Transfer of Technology) চুক্তি সম্পন্ন করেছে এবং প্রযুক্তি উন্নয়ন তহবিল (Technology Development Fund)-এর অধীনে ৯৬টি প্রকল্প অনুমোদন করেছে।",
+    "points": [
+     "ডিআরডিও (DRDO) ১ জানুয়ারি, ২০২৭ তারিখে তার ৬৯তম প্রতিষ্ঠাবার্ষিকী উদযাপন করেছে।",
+     "২০২৬ সালে ২,০০০ এরও বেশি শিল্প সংস্থাকে ২,৪৬৪টি প্রযুক্তি হস্তান্তর (ToT) প্রদান করা হয়েছে।",
+     "প্রযুক্তি উন্নয়ন তহবিলের অধীনে ৪৯৬ কোটি টাকার ৯৬টি প্রকল্প অনুমোদিত হয়েছে।",
+     "প্রায় ৫০টি মিসাইল সম্পর্কিত প্রযুক্তি শিল্পের জন্য অ্যাক্সেসযোগ্য করা হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "প্রতিরক্ষা গবেষণা ও উন্নয়ন সংস্থা (DRDO) ১ জানুয়ারি, ২০২৭ তারিখে কততম প্রতিষ্ঠাবার্ষিকী উদযাপন করেছে?",
+      "options": [
+       "৬৫তম",
+       "৬৭তম",
+       "৬৯তম",
+       "৭১তম"
+      ],
+      "explanation": "ডিআরডিও (DRDO) ১ জানুয়ারি, ২০২৭ তারিখে তার পরীক্ষাগারগুলিতে ৬৯তম প্রতিষ্ঠাবার্ষিকী উদযাপন করেছে।"
+     },
+     {
+      "question": "২০২৬ সালে ডিআরডিও (DRDO) শিল্পগুলিকে কতগুলি প্রযুক্তি হস্তান্তর (ToT) চুক্তি হস্তান্তর করেছে?",
+      "options": [
+       "১,৫০০",
+       "২,০০০",
+       "২,৪৬৪",
+       "৩,১২০"
+      ],
+      "explanation": "ডিআরডিও (DRDO) চেয়ারম্যান তুলে ধরেছেন যে শুধুমাত্র ২০২৬ সালেই ২,০০০ এরও বেশি শিল্পকে ২,৪৬৪টিরও বেশি টিওটি (ToT) প্রদান করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "डीआरडीओ (DRDO) ने 1 जनवरी 2027 को अपना 69वां स्थापना दिवस मनाया",
+    "one_liner": "डीआरडीओ (DRDO) ने सुधारों और घरेलू प्रौद्योगिकी हस्तांतरण को उजागर करते हुए 1 जनवरी 2027 को अपना 69वां स्थापना दिवस मनाया।",
+    "summary": "डीआरडीओ (DRDO) ने देश भर की सभी प्रयोगशालाओं में 1 जनवरी 2027 को अपना 69वां स्थापना दिवस मनाया। रक्षा सचिव राजेश कुमार सिंह और डीआरडीओ (DRDO) के अध्यक्ष डॉ. जगन्नाथ नायक ने हाइपरसोニック मिसाइल परीक्षण और स्वायत्त पानी के नीचे के वाहन (autonomous underwater vehicle) के परीक्षणों जैसी प्रमुख प्रगति पर प्रकाश डाला। डॉ. नायक ने उल्लेख किया कि डीआरडीओ (DRDO) ने 2026 के दौरान 2,000 से अधिक औद्योगिक साझेदारों के साथ 2,464 प्रौद्योगिकी हस्तांतरण (Transfer of Technology) समझौतों को निष्पादित किया और प्रौद्योगिकी विकास कोष (Technology Development Fund) के तहत 96 परियोजनाओं को मंजूरी दी।",
+    "points": [
+     "डीआरडीओ (DRDO) ने 1 जनवरी 2027 को अपना 69वां स्थापना दिवस मनाया।",
+     "वर्ष 2026 में 2,000 से अधिक उद्योगों को 2,464 प्रौद्योगिकी हस्तांतरण (Transfers of Technology) जारी किए गए।",
+     "प्रौद्योगिकी विकास कोष (Technology Development Fund) के तहत 496 करोड़ रुपये की 96 परियोजनाएं स्वीकृत की गई हैं।",
+     "लगभग 50 मिसाइलों से संबंधित प्रौद्योगिकियों को उद्योग के लिए सुलभ बनाया गया।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "रक्षा अनुसंधान और विकास संगठन (DRDO) ने 1 जनवरी 2027 को कौन सा स्थापना दिवस मनाया?",
+      "options": [
+       "65वां",
+       "67वां",
+       "69वां",
+       "71वां"
+      ],
+      "explanation": "डीआरडीओ (DRDO) ने 1 जनवरी 2027 को अपनी प्रयोगशालाओं में अपना 69वां स्थापना दिवस मनाया।"
+     },
+     {
+      "question": "वर्ष 2026 में डीआरडीओ (DRDO) द्वारा उद्योगों को कितने प्रौद्योगिकी हस्तांतरण (ToT) समझौते सौंपे गए?",
+      "options": [
+       "1,500",
+       "2,000",
+       "2,464",
+       "3,120"
+      ],
+      "explanation": "अध्यक्ष डीआरडीओ (DRDO) ने प्रकाश डाला कि अकेले 2026 में 2,000 से अधिक उद्योगों को 2,464 से अधिक ToT प्रदान किए गए।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "DRDO ने 1 जानेवारी 2027 रोजी साजरा केला 69 वा स्थापना दिन",
+    "one_liner": "DRDO ने 1 जानेवारी 2027 रोजी आपला 69 वा स्थापना दिन साजरा केला आणि सुधारणा तसेच स्वदेशी तंत्रज्ञान हस्तांतरणावर भर दिला.",
+    "summary": "संरक्षण संशोधन आणि विकास संस्था (Defence Research and Development Organisation - DRDO) ने 1 जानेवारी 2027 रोजी देशभरातील आपल्या सर्व प्रयोगशाळांमध्ये 69 वा स्थापना दिन साजरा केला. संरक्षण सचिव राजेश कुमार सिंह आणि DRDO चे अध्यक्ष डॉ. जगन्नाथ नायक यांनी हायपरसॉनिक क्षेपणास्त्र चाचणी आणि स्वायत्त अंडरवॉटर व्हेईकल चाचण्या यांसारख्या प्रमुख प्रगतींवर प्रकाश टाकला. डॉ. नायक यांनी नमूद केले की, DRDO ने 2026 दरम्यान 2,000 हून अधिक औद्योगिक भागीदारांशी 2,464 तंत्रज्ञान हस्तांतरण करार केले आणि तंत्रज्ञान विकास निधीअंतर्गत 96 प्रकल्पांना मंजुरी दिली.",
+    "points": [
+     "DRDO ने 1 जानेवारी 2027 रोजी आपला 69 वा स्थापना दिन साजरा केला.",
+     "2026 मध्ये 2,000 हून अधिक उद्योगांना 2,464 तंत्रज्ञान हस्तांतरण (ToT) प्रदान केले.",
+     "तंत्रज्ञान विकास निधीअंतर्गत ₹496 कोटी किमतीच्या 96 प्रकल्पांना मंजुरी देण्यात आली आहे.",
+     "सुमारे 50 क्षेपणास्त्रांशी संबंधित तंत्रज्ञान उद्योगांसाठी उपलब्ध करून देण्यात आले."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "संरक्षण संशोधन आणि विकास संस्थेने (DRDO) 1 जानेवारी 2027 रोजी कितवा स्थापना दिन साजरा केला?",
+      "options": [
+       "65 वा",
+       "67 वा",
+       "69 वा",
+       "71 वा"
+      ],
+      "explanation": "DRDO ने 1 जानेवारी 2027 रोजी देशभरातील आपल्या सर्व प्रयोगशाळांमध्ये 69 वा स्थापना दिन साजरा केला."
+     },
+     {
+      "question": "2026 या वर्षात DRDO ने उद्योगांना किती तंत्रज्ञान हस्तांतरण (ToT) करार सोपवले?",
+      "options": [
+       "1,500",
+       "2,000",
+       "2,464",
+       "3,120"
+      ],
+      "explanation": "DRDO अध्यक्षांनी नमूद केले की केवळ 2026 मध्येच 2,000 हून अधिक उद्योगांना 2,464 पेक्षा जास्त तंत्रज्ञान हस्तांतरणे प्रदान करण्यात आली."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Defence Research and Development Organisation",
+    "short": "DRDO",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Defence",
+    "short": "MoD",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of Defence Research and Development Organisation: New Delhi",
+    "bn": "প্রতিরক্ষা গবেষণা ও উন্নয়ন সংস্থা-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "रक्षा अनुसंधान एवं विकास संगठन का मुख्यालय: नई दिल्ली",
+    "mr": "संरक्षण संशोधन आणि विकास संस्था चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Defence Research and Development Organisation was established in 1958",
+    "bn": "প্রতিরক্ষা গবেষণা ও উন্নয়ন সংস্থা প্রতিষ্ঠিত হয় 1958 সালে",
+    "hi": "रक्षा अनुसंधान एवं विकास संगठन की स्थापना: 1958",
+    "mr": "संरक्षण संशोधन आणि विकास संस्था ची स्थापना: 1958"
+   },
+   {
+    "en": "Ministry of Defence was established in 1776",
+    "bn": "প্রতিরক্ষা মন্ত্রণালয় প্রতিষ্ঠিত হয় 1776 সালে",
+    "hi": "रक्षा मंत्रालय की स्थापना: 1776",
+    "mr": "संरक्षण मंत्रालय (भारत) ची स्थापना: 1776"
+   }
+  ]
+ },
+ {
+  "id": "d13d5451b0c0",
+  "date": "2027-01-02",
+  "time": "2027-01-02T15:24+05:30",
+  "region": "madhya_pradesh",
+  "category": "schemes",
+  "tags": [
+   "State PSC",
+   "WBCS",
+   "SSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358477",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Vice-President Inaugurates Nari Shakti Varsh 2027 in Madhya Pradesh",
+    "one_liner": "Vice-President inaugurated 'Nari Shakti Varsh 2027' and launched a state-wide de-addiction drive in Madhya Pradesh.",
+    "summary": "Vice-President C. P. Radhakrishnan inaugurated 'Nari Shakti Varsh 2027' and a statewide drug de-addiction campaign at Garrison Ground in Jabalpur, Madhya Pradesh. During the event, ₹1,808 crore was disbursed to over 1.23 crore beneficiaries under the Ladli Behna Yojana for January 2027. The state set a target to achieve a drug-free Madhya Pradesh by 2029, complementing the national goal of Nasha Mukt Bharat.",
+    "points": [
+     "Inaugurated 'Nari Shakti Varsh 2027' at Garrison Ground, Jabalpur.",
+     "Transferred ₹1,808 crore to over 1.23 crore women under the Ladli Behna Yojana.",
+     "Launched a statewide campaign with the goal of a drug-free Madhya Pradesh by 2029.",
+     "Attended by Madhya Pradesh Governor Mangubhai Patel and CM Mohan Yadav."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which year has been dedicated as 'Nari Shakti Varsh' by the Madhya Pradesh Government?",
+      "options": [
+       "2025",
+       "2026",
+       "2027",
+       "2030"
+      ],
+      "explanation": "The Vice-President inaugurated 'Nari Shakti Varsh 2027' dedicated to women's empowerment in Madhya Pradesh."
+     },
+     {
+      "question": "What is the target year set by Madhya Pradesh to achieve a drug-free state under the newly launched de-addiction campaign?",
+      "options": [
+       "2028",
+       "2029",
+       "2030",
+       "2032"
+      ],
+      "explanation": "The Vice-President called for collective efforts to realise a drug-free Madhya Pradesh by 2029."
+     }
+    ]
+   },
+   "bn": {
+    "title": "উপরাষ্ট্রপতি মধ্যপ্রদেশে নারী শক্তি বর্ষ ২০২৭ উদ্বোধন করেছেন",
+    "one_liner": "উপরাষ্ট্রপতি মধ্যপ্রদেশে 'নারী শক্তি বর্ষ ২০২৭' উদ্বোধন করেছেন এবং রাজ্যব্যাপী মাদকাসক্তি মুক্তি অভিযান শুরু করেছেন।",
+    "summary": "উপরাষ্ট্রপতি সি. পি. রাধাকৃষ্ণণ মধ্যপ্রদেশের জব্বলপুরের গ্যারিসন মাঠে 'নারী শক্তি বর্ষ ২০২৭' এবং রাজ্যব্যাপী মাদকাসক্তি মুক্তি ক্যাম্পেইন উদ্বোধন করেছেন। এই ইভেন্টের সময়, জানুয়ারি ২০২৭-এর জন্য লাডলি বহনা যোজনা (Ladli Behna Yojana)-র অধীনে ১.২৩ কোটিরও বেশি সুবিধাভোগীকে ১,৮০৮ কোটি টাকা বিতরণ করা হয়েছে। রাজ্যটি নাশমুক্ত ভারত (Nasha Mukt Bharat)-এর জাতীয় লক্ষ্যের পরিপূরক হিসেবে ২০২৯ সালের মধ্যে মাদক মুক্ত মধ্যপ্রদেশ অর্জনের লক্ষ্যমাত্রা নির্ধারণ করেছে।",
+    "points": [
+     "জব্বলপুরের গ্যারিসন মাঠে 'নারী শক্তি বর্ষ ২০২৭' উদ্বোধন করা হয়েছে।",
+     "লাডলি বহনা যোজনা (Ladli Behna Yojana)-র অধীনে ১.২৩ কোটিরও বেশি নারীর কাছে ১,৮০৮ কোটি টাকা স্থানান্তর করা হয়েছে।",
+     "২০২৯ সালের মধ্যে মাদক মুক্ত মধ্যপ্রদেশের লক্ষ্য নিয়ে একটি রাজ্যব্যাপী ক্যাম্পেইন শুরু করা হয়েছে।",
+     "মধ্যপ্রদেশের রাজ্যপাল মাঙ্গুভাই প্যাটেল এবং মুখ্যমন্ত্রী মোহন যাদব উপস্থিত ছিলেন।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "মধ্যপ্রদেশ সরকার কোন বছরটিকে 'নারী শক্তি বর্ষ' হিসেবে উৎসর্গ করেছে?",
+      "options": [
+       "২০২৫",
+       "২০২৬",
+       "২০২৭",
+       "২০৩০"
+      ],
+      "explanation": "উপরাষ্ট্রপতি মধ্যপ্রদেশে নারীদের ক্ষমতায়নের জন্য উৎসর্গীকৃত 'নারী শক্তি বর্ষ ২০২৭' উদ্বোধন করেছেন।"
+     },
+     {
+      "question": "নব-উদ্বোজিত মাদকাসক্তি মুক্তি ক্যাম্পেইনের অধীনে মাদক মুক্ত রাজ্য অর্জনের জন্য মধ্যপ্রদেশ কর্তৃক নির্ধারিত লক্ষ্য বছর কোনটি?",
+      "options": [
+       "২০২৮",
+       "২০২৯",
+       "২০৩০",
+       "২০৩২"
+      ],
+      "explanation": "উপরাষ্ট্রপতি ২০২৯ সালের মধ্যে একটি মাদক মুক্ত মধ্যপ্রদেশ বাস্তবায়নের জন্য সম্মিলিত প্রচেষ্টার আহ্বান জানিয়েছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "उपराष्ट्रपति ने मध्य प्रदेश में 'नारी शक्ति वर्ष 2027' का उद्घाटन किया",
+    "one_liner": "उपराष्ट्रपति ने मध्य प्रदेश में 'नारी शक्ति वर्ष 2027' का उद्घाटन किया और राज्यव्यापी नशा मुक्ति अभियान की शुरुआत की।",
+    "summary": "उपराष्ट्रपति सी. पी. राधाकृष्णन ने मध्य प्रदेश के जबलपुर में गैरिसन ग्राउंड (Garrison Ground) में 'नारी शक्ति वर्ष 2027' और एक राज्यव्यापी नशा मुक्ति अभियान का उद्घाटन किया। इस कार्यक्रम के दौरान, जनवरी 2027 के लिए लाड़ली बहना योजना (Ladli Behna Yojana) के तहत 1.23 करोड़ से अधिक लाभार्थियों को 1,808 करोड़ रुपये वितरित किए गए। राज्य ने नशा मुक्त भारत के राष्ट्रीय लक्ष्य के पूरक के रूप में 2029 तक नशा मुक्त मध्य प्रदेश प्राप्त करने का लक्ष्य निर्धारित किया है।",
+    "points": [
+     "जबलपुर के गैरिसन ग्राउंड (Garrison Ground) में 'नारी शक्ति वर्ष 2027' का उद्घाटन किया।",
+     "लाड़ली बहना योजना (Ladli Behna Yojana) के तहत 1.23 करोड़ से अधिक महिलाओं को 1,808 करोड़ रुपये स्थानांतरित किए।",
+     "2029 तक नशा मुक्त मध्य प्रदेश के लक्ष्य के साथ एक राज्यव्यापी अभियान शुरू किया।",
+     "इसमें मध्य प्रदेश के राज्यपाल मंगुभाई पटेल और मुख्यमंत्री मोहन यादव शामिल हुए।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "मध्य प्रदेश सरकार द्वारा किस वर्ष को 'नारी शक्ति वर्ष' के रूप में समर्पित किया गया है?",
+      "options": [
+       "2025",
+       "2026",
+       "2027",
+       "2030"
+      ],
+      "explanation": "उपराष्ट्रपति ने मध्य प्रदेश में महिला सशक्तिकरण को समर्पित 'नारी शक्ति वर्ष 2027' का उद्घाटन किया।"
+     },
+     {
+      "question": "नजर लॉन्च किए गए नशा मुक्ति अभियान के तहत नशा मुक्त राज्य प्राप्त करने के लिए मध्य प्रदेश द्वारा निर्धारित लक्ष्य वर्ष क्या है?",
+      "options": [
+       "2028",
+       "2029",
+       "2030",
+       "2032"
+      ],
+      "explanation": "उपराष्ट्रपति ने 2029 तक नशा मुक्त मध्य प्रदेश को साकार करने के लिए सामूहिक प्रयासों का आह्वान किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "उपराष्ट्रपतींच्या हस्ते मध्य प्रदेशात 'नारी शक्ती वर्ष 2027' चे उद्घाटन",
+    "one_liner": "उपराष्ट्रपतींनी 'नारी शक्ती वर्ष 2027' चे उद्घाटन केले आणि मध्य प्रदेशात राज्यव्यापी व्यसनमुक्ती मोहिमेची सुरुवात केली.",
+    "summary": "उपराष्ट्रपती सी. पी. राधाकृष्णन यांनी मध्य प्रदेशातील जबलपूर येथील गॅरिसन ग्राउंडवर 'नारी शक्ती वर्ष 2027' आणि राज्यव्यापी व्यसनमुक्ती मोहिमेचे उद्घाटन केले. या कार्यक्रमादरम्यान लाडली बहना योजनेअंतर्गत जानेवारी 2027 साठी 1.23 कोटींहून अधिक लाभार्थींना ₹1,808 कोटींचे वाटप करण्यात आले. राज्याने राष्ट्रीय 'नशा मुक्त भारत' उद्दिष्टाला पूरक म्हणून 2029 पर्यंत 'व्यसनमुक्त मध्य प्रदेश' करण्याचे उद्दिष्ट ठेवले आहे.",
+    "points": [
+     "गॅरिसन ग्राउंड, जबलपूर येथे 'नारी शक्ती वर्ष 2027' चे उद्घाटन केले.",
+     "लाडली बहना योजनेअंतर्गत 1.23 कोटींहून अधिक महिलांना ₹1,808 कोटी हस्तांतरित केले.",
+     "2029 पर्यंत व्यसनमुक्त मध्य प्रदेश करण्याचे उद्दिष्ट ठेवून राज्यव्यापी मोहीम सुरू केली.",
+     "मध्य प्रदेशचे राज्यपाल मंगूभाई पटेल आणि मुख्यमंत्री मोहन यादव उपस्थित होते."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "मध्य प्रदेश सरकारने कोणते वर्ष 'नारी शक्ती वर्ष' म्हणून घोषित केले आहे?",
+      "options": [
+       "2025",
+       "2026",
+       "2027",
+       "2030"
+      ],
+      "explanation": "उपराष्ट्रपतींनी मध्य प्रदेशात महिला सक्षमीकरणासाठी समर्पित 'नारी शक्ती वर्ष 2027' चे उद्घाटन केले."
+     },
+     {
+      "question": "नव्याने सुरू केलेल्या व्यसनमुक्ती मोहिमेअंतर्गत मध्य प्रदेशला व्यसनमुक्त राज्य करण्याचे उद्दिष्ट कोणत्या वर्षापर्यंत ठेवले आहे?",
+      "options": [
+       "2028",
+       "2029",
+       "2030",
+       "2032"
+      ],
+      "explanation": "उपराष्ट्रपतींनी 2029 पर्यंत व्यसनमुक्त मध्य प्रदेश साकारण्यासाठी सामूहिक प्रयत्नांचे आवाहन केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Madhya Pradesh",
+    "short": "MP",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Capital of Madhya Pradesh: Bhopal",
+    "bn": "মধ্যপ্রদেশ-এর রাজধানী: ভোপাল",
+    "hi": "मध्य प्रदेश की राजधानी: भोपाल",
+    "mr": "मध्य प्रदेश ची राजधानी: भोपाळ"
+   }
+  ]
+ },
+ {
+  "id": "b57fa24f92b7",
+  "date": "2027-01-02",
+  "time": "2027-01-02T15:24+05:30",
+  "region": "madhya_pradesh",
+  "category": "national",
+  "tags": [
+   "State PSC",
+   "SSC",
+   "UPSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358472",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Madhya Pradesh: Mission Arogya Vasundhara Launched in Jabalpur",
+    "one_liner": "Vice-President launched Mission 'Arogya Vasundhara' for women's healthcare and cancer screening in Jabalpur, Madhya Pradesh.",
+    "summary": "Vice-President C. P. Radhakrishnan launched Mission 'Arogya Vasundhara' and unveiled a statue of Late Justice Raj Krishna Tankha in Jabalpur, Madhya Pradesh. The mission, initiated by the Raj Krishna Tankha Foundation, focuses on preventive healthcare, women's wellness, and early cancer detection in rural and tribal regions. The Vice-President also recognized the nationwide administration of over 1 crore HPV vaccine doses to prevent cervical cancer.",
+    "points": [
+     "Launched Mission 'Arogya Vasundhara' focused on cancer prevention and women's health.",
+     "Unveiled the statue of Late Justice Raj Krishna Tankha in Jabalpur.",
+     "Initiated by the Raj Krishna Tankha Foundation targeting rural and tribal areas.",
+     "Noted the administration of over 1 crore HPV vaccine doses nationally."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Mission 'Arogya Vasundhara', launched in Jabalpur, primarily focuses on which health priority?",
+      "options": [
+       "Tuberculosis eradication",
+       "Women's health and early cancer detection",
+       "Malnutrition eradication in infants",
+       "Vector-borne disease containment"
+      ],
+      "explanation": "Mission Arogya Vasundhara is dedicated to women's health, cancer prevention, and early detection."
+     },
+     {
+      "question": "Whose statue was unveiled by Vice-President C. P. Radhakrishnan during the launch of Mission Arogya Vasundhara?",
+      "options": [
+       "Late Justice H. R. Khanna",
+       "Late Justice V. R. Krishna Iyer",
+       "Late Justice Raj Krishna Tankha",
+       "Late Justice J. S. Verma"
+      ],
+      "explanation": "The Vice-President unveiled the statue of Late Justice Raj Krishna Tankha in Jabalpur, Madhya Pradesh."
+     }
+    ]
+   },
+   "bn": {
+    "title": "মধ্যপ্রদেশ: জব্বলপুরে মিশন আরোগ্য বসুন্ধরা চালু করা হয়েছে",
+    "one_liner": "উপরাষ্ট্রপতি মধ্যপ্রদেশের জব্বলপুরে নারীদের স্বাস্থ্যসেবা এবং ক্যান্সার স্ক্রিনিংয়ের জন্য মিশন 'আরোগ্য বসুন্ধরা' চালু করেছেন।",
+    "summary": "উপরাষ্ট্রপতি সি. পি. রাধাকৃষ্ণণ মধ্যপ্রদেশের জব্বলপুরে মিশন 'আরোগ্য বসুন্ধরা' চালু করেছেন এবং প্রয়াত বিচারপতি রাজ কৃষ্ণ তঙ্খার একটি মূর্তি উন্মোচন করেছেন। রাজ কৃষ্ণ তঙ্খা ফাউন্ডেশন দ্বারা শুরু করা এই মিশনটি গ্রামীণ এবং আদিবাসী অঞ্চলে প্রতিরোধমূলক স্বাস্থ্যসেবা, নারীদের সুস্থতা এবং প্রাথমিক ক্যান্সার সনাক্তকরণের ওপর ফোকাস করে। উপরাষ্ট্রপতি সার্ভিকাল ক্যান্সার প্রতিরোধে দেশব্যাপী ১ কোটিরও বেশি এইচপিভি (HPV) টিকার ডোজের প্রশাসনকে স্বীকৃতি দিয়েছেন।",
+    "points": [
+     "ক্যান্সার প্রতিরোধ এবং নারীদের স্বাস্থ্যের ওপর ফোকাস করে মিশন 'আরোগ্য বসুন্ধরা' চালু করা হয়েছে।",
+     "জব্বলপুরে প্রয়াত বিচারপতি রাজ কৃষ্ণ তঙ্খার মূর্তি উন্মোচন করা হয়েছে।",
+     "গ্রামীণ এবং আদিবাসী এলাকাগুলিকে লক্ষ্য করে রাজ কৃষ্ণ তঙ্খা ফাউন্ডেশন এটি শুরু করেছে।",
+     "জাতীয়ভাবে ১ কোটিরও বেশি এইচপিভি (HPV) টিকার ডোজ প্রদানের কথা উল্লেখ করা হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "জব্বলপুরে চালু হওয়া মিশন 'আরোগ্য বসুন্ধরা' মূলত কোন স্বাস্থ্য অগ্রাধিকারের ওপর ফোকাস করে?",
+      "options": [
+       "যক্ষ্মা নির্মূল",
+       "নারীদের স্বাস্থ্য এবং প্রাথমিক ক্যান্সার সনাক্তকরণ",
+       "শিশুদের মধ্যে অপুষ্টি দূরীকরণ",
+       "ভেক্টর-বাহিত রোগ নিয়ন্ত্রণ"
+      ],
+      "explanation": "মিশন আরোগ্য বসুন্ধরা নারীদের স্বাস্থ্য, ক্যান্সার প্রতিরোধ এবং প্রাথমিক সনাক্তকরণের জন্য উৎসর্গীকৃত।"
+     },
+     {
+      "question": "মিশন আরোগ্য বসুন্ধরা চালুর সময় উপরাষ্ট্রপতি সি. পি. রাধাকৃষ্ণণ কার মূর্তি উন্মোচন করেছিলেন?",
+      "options": [
+       "প্রয়াত বিচারপতি এইচ. আর. খান্না",
+       "প্রয়াত বিচারপতি ভি. আর. কৃষ্ণ আইয়ার",
+       "প্রয়াত বিচারপতি রাজ কৃষ্ণ তঙ্খা",
+       "প্রয়াত বিচারপতি জে. এস. ভার্মা"
+      ],
+      "explanation": "উপরাষ্ট্রপতি মধ্যপ্রদেশের জব্বলপুরে প্রয়াত বিচারপতি রাজ কৃষ্ণ তঙ্খার মূর্তি উন্মোচন করেছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मध्य प्रदेश: जबलपुर में 'मिशन आरोग्य वसुंधरा' शुरू किया गया",
+    "one_liner": "उपराष्ट्रपति ने मध्य प्रदेश के जबलपुर में महिलाओं के स्वास्थ्य और कैंसर की जांच के लिए 'मिशन आरोग्य वसुंधरा' की शुरुआत की।",
+    "summary": "उपराष्ट्रपति सी. पी. राधाकृष्णन ने मध्य प्रदेश के जबलपुर में 'मिशन आरोग्य वसुंधरा' की शुरुआत की और स्वर्गीय न्यायमूर्ति राज कृष्ण टंडन की प्रतिमा का अनावरण किया। राज कृष्ण टंखा फाउंडेशन द्वारा शुरू किया गया यह मिशन ग्रामीण और आदिवासी क्षेत्रों में निवारक स्वास्थ्य सेवा (preventive healthcare), महिलाओं के कल्याण और शुरुआती कैंसर का पता लगाने पर ध्यान केंद्रित करता है। उपराष्ट्रपति ने सर्वाइकल कैंसर को रोकने के लिए देश भर में 1 करोड़ से अधिक HPV वैक्सीन खुराक के प्रशासन को भी मान्यता दी।",
+    "points": [
+     "कैंसर की रोकथाम और महिला स्वास्थ्य पर केंद्रित 'मिशन आरोग्य वसुंधरा' की शुरुआत की।",
+     "जबलपुर में स्वर्गीय न्यायमूर्ति राज कृष्ण टंखा की प्रतिमा का अनावरण किया।",
+     "ग्रामीण और आदिवासी क्षेत्रों को लक्षित करते हुए राज कृष्ण टंखा फाउंडेशन द्वारा शुरू किया गया।",
+     "राष्ट्रीय स्तर पर 1 करोड़ से अधिक HPV वैक्सीन खुराक के प्रशासन पर ध्यान दिया।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "जबलपुर में शुरू किया गया 'मिशन आरोग्य वसुंधरा' मुख्य रूप से किस स्वास्थ्य प्राथमिकता पर केंद्रित है?",
+      "options": [
+       "तपेदिक (Tuberculosis) का उन्मूलन",
+       "महिला स्वास्थ्य और प्रारंभिक कैंसर का पता लगाना",
+       "शिशुओं में कुपोषण का उन्मूलन",
+       "वेक्टर जनित रोग नियंत्रण"
+      ],
+      "explanation": "मिशन आरोग्य वसुंधरा महिला स्वास्थ्य, कैंसर की रोकथाम और शुरुआती पहचान को समर्पित है।"
+     },
+     {
+      "question": "मिशन आरोग्य वसुंधरा के शुभारंभ के दौरान उपराष्ट्रपति सी. पी. राधाकृष्णन द्वारा किसकी प्रतिमा का अनावरण किया गया था?",
+      "options": [
+       "स्वर्गीय न्यायमूर्ति एच. आर. खन्ना",
+       "स्वर्गीय न्यायमूर्ति वी. आर. कृष्णा अय्यर",
+       "स्वर्गीय न्यायमूर्ति राज कृष्ण टंखा",
+       "स्वर्गीय न्यायमूर्ति जे. एस. वर्मा"
+      ],
+      "explanation": "उपराष्ट्रपति ने मध्य प्रदेश के जबलपुर में स्वर्गीय न्यायमूर्ति राज कृष्ण टंखा की प्रतिमा का अनावरण किया।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "मध्य प्रदेश: जबलपूरमध्ये 'मिशन आरोग्य वसुंधरा'चा शुभारंभ",
+    "one_liner": "उपराष्ट्रपतींनी मध्य प्रदेशातील जबलपूर येथे महिलांचे आरोग्य आणि कर्करोग तपासणीसाठी 'मिशन आरोग्य वसुंधरा' सुरू केले.",
+    "summary": "उपराष्ट्रपती सी. पी. राधाकृष्णन यांनी मध्य प्रदेशातील जबलपूर येथे 'मिशन आरोग्य वसुंधरा'चा शुभारंभ केला आणि दिवंगत न्यायमूर्ती राज कृष्ण तन्खा यांच्या पुतळ्याचे अनावरण केले. राज कृष्ण तन्खा फाउंडेशनने सुरू केलेले हे मिशन ग्रामीण आणि आदिवासी भागातील प्रतिबंधात्मक आरोग्यसेवा, महिलांचे आरोग्य आणि कर्करोगाच्या सुरुवातीच्या तपासणीवर भर देते. उपराष्ट्रपतींनी गर्भाशयाच्या मुखाच्या कर्करोगापासून बचावासाठी देशभरात 1 कोटींहून अधिक एचपीव्ही लस डोस दिल्याचीही दखल घेतली.",
+    "points": [
+     "कर्करोग प्रतिबंध आणि महिलांच्या आरोग्यावर भर देणारे 'मिशन आरोग्य वसुंधरा' सुरू केले.",
+     "जबलपूर येथे दिवंगत न्यायमूर्ती राज कृष्ण तन्खा यांच्या पुतळ्याचे अनावरण केले.",
+     "ग्रामीण आणि आदिवासी भागांवर लक्ष केंद्रित करून राज कृष्ण तन्खा फाउंडेशनने पुढाकार घेतला.",
+     "देशभरात 1 कोटींहून अधिक एचपीव्ही लस डोस दिल्याची दखल घेतली."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "जबलपूर येथे सुरू करण्यात आलेले 'मिशन आरोग्य वसुंधरा' प्रामुख्याने कोणत्या आरोग्यविषयक बाबीवर भर देते?",
+      "options": [
+       "क्षयरोग निर्मूलन",
+       "महिलांचे आरोग्य आणि सुरुवातीच्या टप्प्यात कर्करोग तपासणी",
+       "बालकांमधील कुपोषण निर्मूलन",
+       "कीटकजन्य रोगांवर नियंत्रण"
+      ],
+      "explanation": "मिशन आरोग्य वसुंधरा हे महिलांचे आरोग्य, कर्करोग प्रतिबंध आणि सुरुवातीच्या टप्प्यातील तपासणीसाठी समर्पित आहे."
+     },
+     {
+      "question": "मिशन आरोग्य वसुंधराच्या उद्घाटनादरम्यान उपराष्ट्रपती सी. पी. राधाकृष्णन यांच्या हस्ते कोणाच्या पुतळ्याचे अनावरण करण्यात आले?",
+      "options": [
+       "दिवंगत न्यायमूर्ती एच. आर. खन्ना",
+       "दिवंगत न्यायमूर्ती व्ही. आर. कृष्ण अय्यर",
+       "दिवंगत न्यायमूर्ती राज कृष्ण तन्खा",
+       "दिवंगत न्यायमूर्ती जे. एस. वर्मा"
+      ],
+      "explanation": "उपराष्ट्रपतींनी मध्य प्रदेशातील जबलपूर येथे दिवंगत न्यायमूर्ती राज कृष्ण तन्खा यांच्या पुतळ्याचे अनावरण केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Madhya Pradesh",
+    "short": "MP",
+    "kind": "state",
+    "indian": true
+   },
+   {
+    "name": "National Legal Services Authority",
+    "short": "NALSA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": [
+   {
+    "en": "Capital of Madhya Pradesh: Bhopal",
+    "bn": "মধ্যপ্রদেশ-এর রাজধানী: ভোপাল",
+    "hi": "मध्य प्रदेश की राजधानी: भोपाल",
+    "mr": "मध्य प्रदेश ची राजधानी: भोपाळ"
+   }
+  ]
+ },
+ {
+  "id": "09ed5ca7ca38",
+  "date": "2027-01-02",
+  "time": "2027-01-02T15:24+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Bank",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358473",
+  "answers": [
+   2,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "PM Distributes Over 71,000 Appointment Letters at 21st Rozgar Mela",
+    "one_liner": "Prime Minister Narendra Modi distributed over 71,000 appointment letters at the 21st Rozgar Mela and disbursed ₹3,900 crore under PM-VBRY.",
+    "summary": "Prime Minister Narendra Modi distributed over 71,000 appointment letters, including to more than 20,000 women, during the 21st Rozgar Mela. Additionally, incentives worth around ₹3,900 crore were disbursed under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY), comprising ₹1,000 crore to first-time workers and ₹3,000 crore to employers. The PM-VBRY scheme has facilitated nearly 50 lakh private sector jobs in 16 months, offering first-time employees up to ₹15,000 in incentives.",
+    "points": [
+     "PM distributed over 71,000 appointment letters at the 21st Rozgar Mela, including to 20,000+ women.",
+     "PM disbursed ₹3,900 crore under PM-VBRY, with ₹1,000 crore for first-time employees and ₹3,000 crore for employers.",
+     "PM-VBRY generated nearly 50 lakh private sector employment opportunities in around 16 months.",
+     "First-time employees under PM-VBRY receive incentives of up to ₹15,000."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "How many appointment letters were distributed by the Prime Minister at the 21st Rozgar Mela?",
+      "options": [
+       "Over 50,000",
+       "Over 60,000",
+       "Over 71,000",
+       "Over 85,000"
+      ],
+      "explanation": "Prime Minister Narendra Modi distributed over 71,000 appointment letters to newly appointed youth at the 21st Rozgar Mela."
+     },
+     {
+      "question": "Under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY), what is the maximum incentive provided to first-time employees?",
+      "options": [
+       "₹10,000",
+       "₹15,000",
+       "₹20,000",
+       "₹25,000"
+      ],
+      "explanation": "Under PM-VBRY, youth securing employment for the first time receive incentives of up to ₹15,000."
+     }
+    ]
+   },
+   "bn": {
+    "title": "২১তম রোজগার মেলায় ৭১,০০০-এর বেশি নিয়োগপত্র বিতরণ করলেন প্রধানমন্ত্রী",
+    "one_liner": "২১তম রোজগার মেলায় প্রধানমন্ত্রী নরেন্দ্র মোদী ৭১,০০০-এর বেশি নিয়োগপত্র বিতরণ করেছেন এবং PM-VBRY-এর অধীনে ৩,৯০০ কোটি টাকা বিতরণ করেছেন।",
+    "summary": "২১তম রোজগার মেলা চলাকালীন প্রধানমন্ত্রী নরেন্দ্র মোদী ২০,০০০-এরও বেশি নারী সহ ৭১,০০০-এর বেশি নিয়োগপত্র বিতরণ করেছেন। এছাড়া, প্রধানমন্ত্রী বিকশিত ভারত রোজগার যোজনা (PM-VBRY)-র অধীনে প্রায় ৩,৯০০ কোটি টাকার উৎসাহ ভাতা বিতরণ করা হয়েছে, যার মধ্যে প্রথমবার কাজে যোগ দেওয়া কর্মীদের জন্য ১,০০০ কোটি টাকা এবং নিয়োগকর্তাদের জন্য ৩,০০০ কোটি টাকা অন্তর্ভুক্ত রয়েছে। PM-VBRY প্রকল্প ১৬ মাসে প্রায় ৫০ লাখ বেসরকারি ক্ষেত্রের কর্মসংস্থান সৃষ্টিতে সাহায্য করেছে, যেখানে প্রথমবার কাজে যোগ দেওয়া কর্মীদের ১৫,০০০ টাকা পর্যন্ত উৎসাহ ভাতা প্রদান করা হচ্ছে।",
+    "points": [
+     "প্রধানমন্ত্রী ২১তম রোজগার মেলায় ২০,০০০-এর বেশি নারী সহ ৭১,০০০-এর বেশি নিয়োগপত্র বিতরণ করেছেন।",
+     "প্রধানমন্ত্রী PM-VBRY-এর অধীনে ৩,৯০০ কোটি টাকা বিতরণ করেছেন, যার মধ্যে প্রথমবার কাজে যোগ দেওয়া কর্মীদের জন্য ১,০০০ কোটি টাকা এবং নিয়োগকর্তাদের জন্য ৩,০০০ কোটি টাকা রয়েছে।",
+     "PM-VBRY প্রায় ১৬ মাসে বেসরকারি ক্ষেত্রে প্রায় ৫০ লাখ কর্মসংস্থানের সুযোগ তৈরি করেছে।",
+     "PM-VBRY-এর অধীনে প্রথমবার কাজে যোগ দেওয়া কর্মীরা ১৫,০০০ টাকা পর্যন্ত উৎসাহ ভাতা পান।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "২১তম রোজগার মেলায় প্রধানমন্ত্রী কতগুলি নিয়োগপত্র বিতরণ করেছেন?",
+      "options": [
+       "৫০,০০০-এর বেশি",
+       "৬০,০০০-এর বেশি",
+       "৭১,০০০-এর বেশি",
+       "৮৫,০০০-এর বেশি"
+      ],
+      "explanation": "২১তম রোজগার মেলায় প্রধানমন্ত্রী নরেন্দ্র মোদী নবনিযুক্ত যুবকদের মাঝে ৭১,০০০-এর বেশি নিয়োগপত্র বিতরণ করেছেন।"
+     },
+     {
+      "question": "প্রধানমন্ত্রী বিকশিত ভারত রোজগার যোজনা (PM-VBRY)-র অধীনে প্রথমবার কাজে যোগ দেওয়া কর্মীদের সর্বোচ্চ কত টাকা উৎসাহ ভাতা প্রদান করা হয়?",
+      "options": [
+       "₹১০,০০০",
+       "₹১৫,০০০",
+       "₹২০,০০০",
+       "₹২৫,০০০"
+      ],
+      "explanation": "PM-VBRY-এর অধীনে প্রথমবার কর্মসংস্থান পাওয়া যুবকরা ১৫,০০০ টাকা পর্যন্ত উৎসাহ ভাতা পান।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "प्रधानमंत्री ने 21वें रोजगार मेले में 71,000 से अधिक नियुक्ति पत्र वितरित किए",
+    "one_liner": "प्रधानमंत्री नरेंद्र मोदी ने 21वें रोजगार मेले में 71,000 से अधिक नियुक्ति पत्र वितरित किए और प्रधानमंत्री विकसित भारत रोजगार योजना (PM-VBRY) के तहत 3,900 करोड़ रुपये जारी किए।",
+    "summary": "प्रधानमंत्री नरेंद्र मोदी ने 21वें रोजगार मेले के दौरान 20,000 से अधिक महिलाओं सहित 71,000 से अधिक नियुक्ति पत्र वितरित किए। इसके अतिरिक्त, प्रधानमंत्री विकसित भारत रोजगार योजना (PM-VBRY) के तहत लगभग 3,900 करोड़ रुपये के प्रोत्साहन बांटे गए, जिसमें पहली बार काम करने वाले कर्मचारियों के लिए 1,000 करोड़ रुपये और नियोक्ताओं के लिए 3,000 करोड़ रुपये शामिल हैं। PM-VBRY योजना ने 16 महीनों में लगभग 50 लाख निजी क्षेत्र की नौकरियां सुलभ कराई हैं, जिसमें पहली बार के कर्मचारियों को 15,000 रुपये तक का प्रोत्साहन मिलता है।",
+    "points": [
+     "प्रधानमंत्री ने 21वें रोजगार मेले में 20,000 से अधिक महिलाओं सहित 71,000 से अधिक नियुक्ति पत्र वितरित किए।",
+     "प्रधानमंत्री ने PM-VBRY के तहत 3,900 करोड़ रुपये जारी किए, जिसमें पहली बार के कर्मचारियों के लिए 1,000 करोड़ रुपये और नियोक्ताओं के लिए 3,000 करोड़ रुपये शामिल हैं।",
+     "PM-VBRY ने लगभग 16 महीनों में लगभग 50 लाख निजी क्षेत्र के रोजगार के अवसर उत्पन्न किए।",
+     "PM-VBRY के तहत पहली बार के कर्मचारियों को 15,000 रुपये तक का प्रोत्साहन प्राप्त होता है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "प्रधानमंत्री द्वारा 21वें रोजगार मेले में कितने नियुक्ति पत्र वितरित किए गए?",
+      "options": [
+       "50,000 से अधिक",
+       "60,000 से अधिक",
+       "71,000 से अधिक",
+       "85,000 से अधिक"
+      ],
+      "explanation": "प्रधानमंत्री नरेंद्र मोदी ने 21वें रोजगार मेले में नवनियुक्त युवाओं को 71,000 से अधिक नियुक्ति पत्र वितरित किए।"
+     },
+     {
+      "question": "प्रधानमंत्री विकसित भारत रोजगार योजना (PM-VBRY) के तहत पहली बार के कर्मचारियों को अधिकतम कितना प्रोत्साहन दिया जाता है?",
+      "options": [
+       "10,000 रुपये",
+       "15,000 रुपये",
+       "20,000 रुपये",
+       "25,000 रुपये"
+      ],
+      "explanation": "PM-VBRY के तहत, पहली बार रोजगार प्राप्त करने वाले युवाओं को 15,000 रुपये तक का प्रोत्साहन मिलता है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "21 व्या रोजगार मेळाव्यात पंतप्रधानांच्या हस्ते 71,000 हून अधिक नियुक्ती पत्रांचे वाटप",
+    "one_liner": "पंतप्रधान नरेंद्र मोदी यांनी 21 व्या रोजगार मेळाव्यात (Rozgar Mela) 71,000 हून अधिक नियुक्ती पत्रांचे वाटप केले आणि PM-VBRY अंतर्गत ₹3,900 कोटींचे वाटप केले.",
+    "summary": "पंतप्रधान नरेंद्र मोदी यांनी 21 व्या रोजगार मेळाव्यात 20,000 हून अधिक महिलांसह 71,000 हून अधिक नियुक्ती पत्रांचे वाटप केले. याशिवाय, पंतप्रधान विकसित भारत रोजगार योजना (Pradhan Mantri Viksit Bharat Rozgar Yojana - PM-VBRY) अंतर्गत सुमारे ₹3,900 कोटींचे प्रोत्साहनपर वाटप करण्यात आले, ज्यामध्ये पहिल्यांदाच नोकरी करणाऱ्या कामगारांना ₹1,000 कोटी आणि रोजगारदात्यांना ₹3,000 कोटी समाविष्ट आहेत. PM-VBRY योजनेने 16 महिन्यांत जवळजवळ 50 लाख खाजगी क्षेत्रातील नोकऱ्या उपलब्ध करून दिल्या आहेत, ज्यामध्ये पहिल्यांदाच नोकरी करणाऱ्या कर्मचाऱ्यांना ₹15,000 पर्यंतचे प्रोत्साहन दिले जाते.",
+    "points": [
+     "पंतप्रधानांनी 21 व्या रोजगार मेळाव्यात 20,000+ महिलांसह 71,000 हून अधिक नियुक्ती पत्रांचे वाटप केले.",
+     "पंतप्रधानांनी PM-VBRY अंतर्गत ₹3,900 कोटींचे वाटप केले, ज्यामध्ये पहिल्यांदाच नोकरी करणाऱ्या कर्मचाऱ्यांसाठी ₹1,000 कोटी आणि रोजगारदात्यांसाठी ₹3,000 कोटींचा समावेश आहे.",
+     "PM-VBRY ने सुमारे 16 महिन्यांत जवळजवळ 50 लाख खाजगी क्षेत्रातील रोजगाराच्या संधी निर्माण केल्या.",
+     "PM-VBRY अंतर्गत पहिल्यांदाच नोकरी करणाऱ्या कर्मचाऱ्यांना ₹15,000 पर्यंतचे प्रोत्साहन मिळते."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "21 व्या रोजगार मेळाव्यात पंतप्रधानांच्या हस्ते किती नियुक्ती पत्रांचे वाटप करण्यात आले?",
+      "options": [
+       "50,000 हून अधिक",
+       "60,000 हून अधिक",
+       "71,000 हून अधिक",
+       "85,000 हून अधिक"
+      ],
+      "explanation": "पंतप्रधान नरेंद्र मोदी यांनी 21 व्या रोजगार मेळाव्यात नव्याने नियुक्त झालेल्या तरुणांना 71,000 हून अधिक नियुक्ती पत्रांचे वाटप केले."
+     },
+     {
+      "question": "पंतप्रधान विकसित भारत रोजगार योजना (PM-VBRY) अंतर्गत, पहिल्यांदाच नोकरी करणाऱ्या कर्मचाऱ्यांना जास्तीत जास्त किती प्रोत्साहन दिले जाते?",
+      "options": [
+       "₹10,000",
+       "₹15,000",
+       "₹20,000",
+       "₹25,000"
+      ],
+      "explanation": "PM-VBRY अंतर्गत, पहिल्यांदाच रोजगार मिळवणाऱ्या तरुणांना ₹15,000 पर्यंतचे प्रोत्साहन मिळते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Union Public Service Commission",
+    "short": "UPSC",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Staff Selection Commission",
+    "short": "SSC",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "India",
+    "short": "India",
+    "kind": "country",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Union Public Service Commission was established in 1926",
+    "bn": "সংঘ লোক সেবা আয়োগ প্রতিষ্ঠিত হয় 1926 সালে",
+    "hi": "संघ लोक सेवा आयोग की स्थापना: 1926",
+    "mr": "केंद्रीय लोकसेवा आयोग ची स्थापना: 1926"
+   }
+  ]
+ },
+ {
   "id": "a0309ba6a734",
   "date": "2027-01-02",
   "time": "2027-01-02T11:27+05:30",

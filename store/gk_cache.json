@@ -473,7 +473,7 @@
 "facts": []
 },
 "organisation:True:national legal services authority": {
-"at": "2026-11-26",
+"at": "2027-01-02",
 "facts": []
 },
 "organisation:True:national bank for agriculture and rural development": {
@@ -1342,7 +1342,7 @@
 ]
 },
 "organisation:True:union public service commission": {
-"at": "2026-12-01",
+"at": "2027-01-02",
 "facts": [
 {
 "en": "Union Public Service Commission was established in 1926",
@@ -6388,6 +6388,18 @@
 },
 "organisation:True:artificial limbs manufacturing corporation of india": {
 "at": "2027-01-01",
+"facts": []
+},
+"organisation:True:council of scientific and industrial research - central leather research institute": {
+"at": "2027-01-02",
+"facts": []
+},
+"organisation:True:footwear design and development institute": {
+"at": "2027-01-02",
+"facts": []
+},
+"organisation:True:staff selection commission": {
+"at": "2027-01-02",
 "facts": []
 }
 }
