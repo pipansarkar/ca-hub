@@ -1,5 +1,585 @@
 [
  {
+  "id": "064c25241b33",
+  "date": "2027-01-02",
+  "time": "2027-01-02T23:16+05:30",
+  "region": "maharashtra",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "MPSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358623",
+  "answers": [
+   0,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "MES Introduces Indigenous MSS+ Green Road Surfacing in Devlali Cantonment",
+    "one_liner": "Military Engineer Services introduced indigenous ambient-temperature MSS+ road surfacing technology at Devlali Cantonment in Nashik, Maharashtra.",
+    "summary": "Military Engineer Services (MES) introduced the indigenous Modified Mix Seal Surfacing Plus (MSS+) technology for the first time in an Indian defence cantonment at Devlali Cantonment, Nashik. Inaugurated by Lt. General Navneet Singh Sarna, the ambient-temperature technology was developed by CSIR-CRRI in collaboration with JMVD Industries. It eliminates the need for aggregate heating used in conventional hot-mix surfacing. An 80 TPH mobile plant, MSS+ Smart Mix Pro Plant, was demonstrated on-site.",
+    "points": [
+     "First Indian cantonment to adopt MSS+ green road surfacing: Devlali Cantonment, Nashik, Maharashtra.",
+     "MSS+ was developed by CSIR–Central Road Research Institute (CSIR-CRRI) with JMVD Industries, Lucknow.",
+     "Eliminates conventional aggregate heating by working as an ambient-temperature surfacing solution.",
+     "Utilises the MSS+ Smart Mix Pro Plant, a mobile mixing plant with 80 TPH production capacity."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Which defence cantonment became the first in India to introduce the indigenous Modified Mix Seal Surfacing Plus (MSS+) road technology?",
+      "options": [
+       "Devlali Cantonment",
+       "Pune Cantonment",
+       "Meerut Cantonment",
+       "Ambala Cantonment"
+      ],
+      "explanation": "Military Engineer Services introduced MSS+ technology for the first time in an Indian defence establishment at Devlali Cantonment in Nashik, Maharashtra."
+     },
+     {
+      "question": "The Modified Mix Seal Surfacing (MSS+) technology was developed by which research institute?",
+      "options": [
+       "CSIR–Central Mechanical Engineering Research Institute",
+       "CSIR–Central Road Research Institute",
+       "CSIR–Structural Engineering Research Centre",
+       "CSIR–National Metallurgical Laboratory"
+      ],
+      "explanation": "MSS+ technology was developed by CSIR–Central Road Research Institute (CSIR-CRRI), New Delhi, in collaboration with JMVD Industries."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এমইএস (MES) দেওলালি সেনানিবাসে দেশীয় এমএসএস প্লাস (MSS+) সবুজ রাস্তা তৈরির প্রযুক্তি চালু করল",
+    "one_liner": "মিলিটারি ইঞ্জিনিয়ার সার্ভিসেস (MES) মহারাষ্ট্রের নাসিকের দেওলালি সেনানিবাসে দেশীয় পরিবেষ্টন-তাপমাত্রার এমএসএস প্লাস (MSS+) রাস্তা তৈরির প্রযুক্তি চালু করেছে।",
+    "summary": "মিলিটারি ইঞ্জিনিয়ার সার্ভিসেস (MES) মহারাষ্ট্রের নাসিকের দেওলালি সেনানিবাসে প্রথমবার কোনও ভারতীয় প্রতিরক্ষা সেনানিবাসে দেশীয় মডিফাইড মিক্স সিল সারফেসিং প্লাস (MSS+) প্রযুক্তি চালু করেছে। লেফটেন্যান্ট জেনারেল নভনীত সিং সর্না এর উদ্বোধন করেন। এই পরিবেষ্টন-তাপমাত্রার প্রযুক্তিটি সিএসআইআর-সিআরআরআই (CSIR-CRRI)-এর সহযোগিতায় জেএমভিডি ইন্ডাস্ট্রিজ (JMVD Industries) দ্বারা বিকশিত হয়েছে। এটি প্রচলিত হট-মিক্স সারফেসিংয়ে ব্যবহৃত অ্যাগ্রিগেট গরম করার প্রয়োজনীয়তা দূর করে। সাইটে একটি ৮০ টিপিএইচ (TPH) মোবাইল প্ল্যান্ট, এমএসএস প্লাস স্মার্ট মিক্স প্রো প্ল্যান্ট (MSS+ Smart Mix Pro Plant), প্রদর্শন করা হয়েছিল।",
+    "points": [
+     "এমএসএস প্লাস (MSS+) সবুজ রাস্তা তৈরির প্রযুক্তি গ্রহণকারী প্রথম ভারতীয় সেনানিবাস: দেওলালি সেনানিবাস, নাসিক, মহারাষ্ট্র।",
+     "এমএসএস প্লাস (MSS+) সিএসআইআর-সেন্ট্রাল রোড রিসার্চ ইনস্টিটিউট (CSIR-CRRI) এবং লখনউয়ের জেএমভিডি ইন্ডাস্ট্রিজ (JMVD Industries)-এর যৌথ উদ্যোগে বিকশিত হয়েছে।",
+     "পরিবেষ্টন-তাপমাত্রার সারফেসিং সমাধান হিসেবে কাজ করে প্রচলিত অ্যাগ্রিগেট গরম করার প্রক্রিয়া দূর করে।",
+     "৮০ টিপিএইচ (TPH) উৎপাদন ক্ষমতার একটি মোবাইল মিক্সিং প্ল্যান্ট, এমএসএস প্লাস স্মার্ট মিক্স প্রো প্ল্যান্ট (MSS+ Smart Mix Pro Plant) ব্যবহার করে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "কোন প্রতিরক্ষা সেনানিবাস ভারতে প্রথম দেশীয় মডিফাইড মিক্স সিল সারফেসিং প্লাস (MSS+) রাস্তা প্রযুক্তি চালু করেছে?",
+      "options": [
+       "দেওলালি সেনানিবাস",
+       "পুনে সেনানিবাস",
+       "মিরাট সেনানিবাস",
+       "আম্বালা সেনানিবাস"
+      ],
+      "explanation": "মিলিটারি ইঞ্জিনিয়ার সার্ভিসেস মহারাষ্ট্রের নাসিকের দেওলালি সেনানিবাসে প্রথমবার ভারতীয় প্রতিরক্ষা প্রতিষ্ঠানে এমএসএস প্লাস (MSS+) প্রযুক্তি চালু করেছে।"
+     },
+     {
+      "question": "মডিফাইড মিক্স সিল সারফেসিং প্লাস (MSS+) প্রযুক্তি কোন গবেষণা ইনস্টিটিউট দ্বারা বিকশিত হয়েছে?",
+      "options": [
+       "সিএসআইআর-সেন্ট্রাল মেকানিক্যাল ইঞ্জিনিয়ারিং রিসার্চ ইনস্টিটিউট",
+       "সিএসআইআর-সেন্ট্রাল রোড রিসার্চ ইনস্টিটিউট",
+       "সিএসআইআর-স্ট্রাকচারাল ইঞ্জিনিয়ারিং রিসার্চ সেন্টার",
+       "সিএসআইআর-ন্যাশনাল মেটালার্জিক্যাল ল্যাবরেটরি"
+      ],
+      "explanation": "এমএসএস প্লাস (MSS+) প্রযুক্তি নতুন দিল্লির সিএসআইআর-সেন্ট্রাল রোড রিসার্চ ইনস্টিটিউট (CSIR-CRRI) এবং জেএমভিডি ইন্ডাস্ট্রিজ (JMVD Industries)-এর সহযোগিতায় বিকশিত হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "MES ने देवलाली छावनी में स्वदेशी MSS+ ग्रीन रोड सर्फेसिंग की शुरुआत की",
+    "one_liner": "मिलिट्री इंजीनियर सर्विसेज (Military Engineer Services - MES) ने महाराष्ट्र के नासिक स्थित देवलाली छावनी में स्वदेशी परिवेश-तापमान MSS+ सड़क सर्फेसिंग तकनीक की शुरुआत की।",
+    "summary": "मिलिट्री इंजीनियर सर्विसेज (MES) ने नासिक की देवलाली छावनी में पहली बार किसी भारतीय रक्षा छावनी में स्वदेशी मॉडिफाइड मिक्स सील सर्फेसिंग प्लस (MSS+) तकनीक की शुरुआत की। लेफ्टिनेंट जनरल नवनीत सिंह सरना द्वारा उद्घाटन की गई इस परिवेश-तापमान तकनीक को CSIR-CRRI द्वारा JMVD इंडस्ट्रीज के सहयोग से विकसित किया गया था। यह पारंपरिक हॉट-मिक्स सर्फेसिंग में इस्तेमाल होने वाले एग्रीगेट हीटिंग की आवश्यकता को समाप्त करती है। स्थल पर 80 TPH क्षमता वाले मोबाइल प्लांट, MSS+ स्मार्ट मिक्स प्रो प्लांट का प्रदर्शन किया गया।",
+    "points": [
+     "MSS+ ग्रीन रोड सर्फेसिंग को अपनाने वाली पहली भारतीय छावनी: देवलाली छावनी, नासिक, महाराष्ट्र।",
+     "MSS+ को केंद्रीय सड़क अनुसंधान संस्थान (Central Road Research Institute - CSIR-CRRI) द्वारा जेएमवीडी इंडस्ट्रीज (JMVD Industries), लखनऊ के साथ मिलकर विकसित किया गया था।",
+     "यह परिवेश-तापमान सर्फेसिंग समाधान के रूप में कार्य करके पारंपरिक एग्रीगेट हीटिंग को समाप्त करता है।",
+     "यह 80 TPH उत्पादन क्षमता वाले मोबाइल मिक्सिंग प्लांट, MSS+ स्मार्ट मिक्स प्रो प्लांट का उपयोग करता है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "स्वदेशी मॉडिफाइड मिक्स सील सर्फेसिंग प्लस (MSS+) सड़क तकनीक शुरू करने वाली भारत की पहली रक्षा छावनी कौन सी बनी?",
+      "options": [
+       "देवलाली छावनी",
+       "पुणे छावनी",
+       "मेरठ छावनी",
+       "अंबाला छावनी"
+      ],
+      "explanation": "मिलिट्री इंजीनियर सर्विसेज ने महाराष्ट्र के नासिक स्थित देवलाली छावनी में पहली बार किसी भारतीय रक्षा प्रतिष्ठान में MSS+ तकनीक की शुरुआत की।"
+     },
+     {
+      "question": "मॉडिफाइड मिक्स सील सर्फेसिंग (MSS+) तकनीक किस अनुसंधान संस्थान द्वारा विकसित की गई थी?",
+      "options": [
+       "CSIR–केंद्रीय यांत्रिक अभियांत्रिकी अनुसंधान संस्थान",
+       "CSIR–केंद्रीय सड़क अनुसंधान संस्थान",
+       "CSIR–संरचनात्मक अभियांत्रिकी अनुसंधान केंद्र",
+       "CSIR–राष्ट्रीय धातुकर्म प्रयोगशाला"
+      ],
+      "explanation": "MSS+ तकनीक को केंद्रीय सड़क अनुसंधान संस्थान (CSIR-CRRI), नई दिल्ली द्वारा जेएमवीडी इंडस्ट्रीज के सहयोग से विकसित किया गया था।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एमईएस (MES) कडून देवळाली छावणीत स्वदेशी MSS+ ग्रीन रोड सरफेसिंगचा वापर",
+    "one_liner": "मिलिटरी इंजिनिअर सर्व्हिसेस (Military Engineer Services - MES) ने महाराष्ट्रातील नाशिक येथील देवळाली छावणीत (Devlali Cantonment) स्वदेशी सभोवतालच्या तापमानावर कार्य करणाऱ्या MSS+ रस्ता सरफेसिंग तंत्रज्ञानाची सुरुवात केली.",
+    "summary": "मिलिटरी इंजिनिअर सर्व्हिसेस (Military Engineer Services - MES) ने नाशिक येथील देवळाली छावणीत (Devlali Cantonment) भारतीय संरक्षण छावणीत पहिल्यांदाच स्वदेशी मोडिफाइड मिक्स सील सरफेसिंग प्लस (Modified Mix Seal Surfacing Plus - MSS+) तंत्रज्ञानाची सुरुवात केली. लेफ्टनंट जनरल नवनीत सिंग सरना यांच्या हस्ते उद्घाटन करण्यात आलेले हे सभोवतालच्या तापमानावर कार्य करणारे तंत्रज्ञान CSIR-CRRI ने जेएमव्हीडी इंडस्ट्रीजच्या (JMVD Industries) सहकार्याने विकसित केले आहे. यामुळे पारंपारिक हॉट-मिक्स सरफेसिंगमध्ये लागणाऱ्या खडीच्या तापवण्याची आवश्यकता संपते. तिथे 80 TPH क्षमतेच्या 'MSS+ स्मार्ट मिक्स प्रो प्लांट' या मोबाईल प्लांटचे प्रात्यक्षिक दाखवण्यात आले.",
+    "points": [
+     "MSS+ ग्रीन रोड सरफेसिंगचा वापर करणारी पहिली भारतीय छावणी: देवळाली छावणी, नाशिक, महाराष्ट्र.",
+     "MSS+ हे CSIR–केंद्रीय रस्ते संशोधन संस्था (CSIR-Central Road Research Institute - CSIR-CRRI) आणि जेएमव्हीडी इंडस्ट्रीज (JMVD Industries), लखनऊ द्वारे विकसित करण्यात आले.",
+     "सभोवतालच्या तापमानावर कार्य करणारे सरफेसिंग सोल्यूशन म्हणून काम करून पारंपारिक खडी तापवण्याची प्रक्रिया नष्ट करते.",
+     "80 TPH उत्पादन क्षमता असलेल्या 'MSS+ स्मार्ट मिक्स प्रो प्लांट' या मोबाईल मिक्सिंग प्लांटचा वापर करते."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "स्वदेशी मोडिफाइड मिक्स सील सरफेसिंग प्लस (MSS+) रस्ते तंत्रज्ञान वापरणारी भारतातील पहिली संरक्षण छावणी कोणती ठरली?",
+      "options": [
+       "देवळाली छावणी (Devlali Cantonment)",
+       "पुणे छावणी (Pune Cantonment)",
+       "मेरठ छावणी (Meerut Cantonment)",
+       "अंबाला छावणी (Ambala Cantonment)"
+      ],
+      "explanation": "मिलिटरी इंजिनिअर सर्व्हिसेसने महाराष्ट्रातील नाशिक येथील देवळाली छावणीत भारतीय संरक्षण आस्थापनेत पहिल्यांदाच MSS+ तंत्रज्ञान सुरू केले."
+     },
+     {
+      "question": "मोडिफाइड मिक्स सील सरफेसिंग (MSS+) तंत्रज्ञान कोणत्या संशोधन संस्थेने विकसित केले आहे?",
+      "options": [
+       "CSIR–केंद्रीय यांत्रिक अभियांत्रिकी संशोधन संस्था",
+       "CSIR–केंद्रीय रस्ते संशोधन संस्था",
+       "CSIR–स्ट्रक्चरल इंजिनिअरिंग रिसर्च सेंटर",
+       "CSIR–राष्ट्रीय धातूशास्त्र प्रयोगशाळा"
+      ],
+      "explanation": "MSS+ तंत्रज्ञान CSIR–केंद्रीय रस्ते संशोधन संस्था (CSIR-CRRI), नवी दिल्ली द्वारे जेएमव्हीडी इंडस्ट्रीजच्या सहकार्याने विकसित केले गेले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Military Engineer Services",
+    "short": "MES",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "CSIR-Central Road Research Institute",
+    "short": "CSIR-CRRI",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Science and Technology",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Maharashtra",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": [
+   {
+    "en": "Headquarters of Ministry of Science and Technology: New Delhi",
+    "bn": "বিজ্ঞান ও প্রযুক্তি মন্ত্রণালয় (ভারত)-এর সদর দপ্তর: নয়াদিল্লি",
+    "hi": "विज्ञान एवं प्रौद्योगिकी मंत्रालय, भारत सरकार का मुख्यालय: नई दिल्ली",
+    "mr": "विज्ञान आणि तंत्रज्ञान मंत्रालय चे मुख्यालय: नवी दिल्ली"
+   },
+   {
+    "en": "Ministry of Science and Technology was established in 1971",
+    "bn": "বিজ্ঞান ও প্রযুক্তি মন্ত্রণালয় (ভারত) প্রতিষ্ঠিত হয় 1971 সালে",
+    "hi": "विज्ञान एवं प्रौद्योगिकी मंत्रालय, भारत सरकार की स्थापना: 1971",
+    "mr": "विज्ञान आणि तंत्रज्ञान मंत्रालय ची स्थापना: 1971"
+   },
+   {
+    "en": "Capital of Maharashtra: Mumbai",
+    "bn": "মহারাষ্ট্র-এর রাজধানী: মুম্বই",
+    "hi": "महाराष्ट्र की राजधानी: मुम्बई",
+    "mr": "महाराष्ट्र ची राजधानी: मुंबई"
+   }
+  ]
+ },
+ {
+  "id": "ea863faf1c69",
+  "date": "2027-01-02",
+  "time": "2027-01-02T23:16+05:30",
+  "region": "west_bengal",
+  "category": "sports",
+  "tags": [
+   "SSC",
+   "Railways",
+   "WBCS",
+   "State PSC"
+  ],
+  "source_name": "PIB Kolkata",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358652",
+  "answers": [
+   1,
+   3
+  ],
+  "langs": {
+   "en": {
+    "title": "Inaugural World Girmitiya Games Organised in Kolkata",
+    "one_liner": "Guyanese Olympic swimmer Aleka Persaud backed India's 2036 Olympic bid ahead of the inaugural World Girmitiya Games in Kolkata.",
+    "summary": "Kolkata is hosting the inaugural World Girmitiya Games from 3 to 5 January. Ahead of the event, Guyanese two-time Olympian swimmer Aleka Persaud endorsed India's bid to host the 2036 Olympic Games, noting it would boost the nation's sporting culture and global standing. Persaud, whose ancestral roots trace back to Kerala, also praised 14-year-old Indian swimmer Dhinidhi Desinghu, who participated in the Paris 2024 Olympic Games.",
+    "points": [
+     "The inaugural World Girmitiya Games are scheduled to take place in Kolkata from 3 to 5 January.",
+     "Guyanese Olympian Aleka Persaud publicly backed India's bid to host the 2036 Olympic Games.",
+     "Persaud represented Guyana at both the Tokyo 2020 and Paris 2024 Olympic Games.",
+     "Aleka Persaud, who traces her family roots to Kerala, visited India for the first time."
+    ],
+    "static_gk": "The headquarters of the International Olympic Committee (IOC) is located in Lausanne, Switzerland.",
+    "mcqs": [
+     {
+      "question": "Which city is the host of the inaugural World Girmitiya Games?",
+      "options": [
+       "Kochi",
+       "Kolkata",
+       "Port Louis",
+       "Suva"
+      ],
+      "explanation": "The inaugural World Girmitiya Games are scheduled to be held in Kolkata from 3 to 5 January."
+     },
+     {
+      "question": "Guyanese Olympian swimmer Aleka Persaud, who visited Kolkata for the World Girmitiya Games, traces her roots to which Indian state?",
+      "options": [
+       "Bihar",
+       "Uttar Pradesh",
+       "Tamil Nadu",
+       "Kerala"
+      ],
+      "explanation": "Aleka Persaud has her ancestral roots in the Indian state of Kerala."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কলকাতায় উদ্বোধনী বিশ্ব গিরমিটিয়া গেমস অনুষ্ঠিত হল",
+    "one_liner": "কলকাতায় উদ্বোধনী বিশ্ব গিরমিটিয়া গেমসের আগে গায়ানার অলিম্পিক সাঁতারু আলেকা পার্সয়েড ভারতের ২০৩৬ অলিম্পিক আয়োজনের দাবিকে সমর্থন করেছেন।",
+    "summary": "কলকাতা ৩ থেকে ৫ জানুয়ারি উদ্বোধনী বিশ্ব গিরমিটিয়া গেমস আয়োজন করছে। ইভেন্টের আগে গায়ানার দুইবারের অলিম্পিক সাঁতারু আলেকা পার্সয়েড ভারতের ২০৩৬ অলিম্পিক গেমস আয়োজনের দাবিকে সমর্থন জানিয়েছেন এবং উল্লেখ করেছেন যে এটি দেশের ক্রীড়া সংস্কৃতি এবং বিশ্বব্যাপী অবস্থান বৃদ্ধি করবে। পার্সয়েড, যাঁর পূর্বপুরুষের শিকড় কেরালায় রয়েছে, প্যারিস ২০২৪ অলিম্পিক গেমসে অংশগ্রহণকারী ১৪ বছর বয়সী ভারতীয় সাঁতারু ধিনিধি দেশিংহুরও প্রশংসা করেছেন।",
+    "points": [
+     "উদ্বোধনী বিশ্ব গিরমিটিয়া গেমস ৩ থেকে ৫ জানুয়ারি কলকাতায় অনুষ্ঠিত হওয়ার কথা রয়েছে।",
+     "গায়ানার অলিম্পিক খেলোয়াড় আলেকা পার্সয়েড প্রকাশ্যে ভারতের ২০৩৬ অলিম্পিক গেমস আয়োজনের দাবিকে সমর্থন করেছেন।",
+     "পার্সয়েড টোকিও ২০২০ এবং প্যারিস ২০২৪ উভয় অলিম্পিক গেমসেই গায়ানার প্রতিনিধিত্ব করেছিলেন।",
+     "আলেকা পার্সয়েড, যাঁর পরিবারের শিকড় কেরালায় রয়েছে, এই প্রথম ভারতে এলেন।"
+    ],
+    "static_gk": "আন্তর্জাতিক অলিম্পিক কমিটির (IOC) সদর দফতর সুইজারল্যান্ডের লোজানে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন শহর উদ্বোধনী বিশ্ব গিরমিটিয়া গেমসের আয়োজক?",
+      "options": [
+       "কোচি",
+       "কলকাতা",
+       "পোর্ট লুই",
+       "সুভা"
+      ],
+      "explanation": "উদ্বোধনী বিশ্ব গিরমিটিয়া গেমস ৩ থেকে ৫ জানুয়ারি কলকাতায় অনুষ্ঠিত হওয়ার কথা রয়েছে।"
+     },
+     {
+      "question": "বিশ্ব গিরমিটিয়া গেমসের জন্য কলকাতা সফরকারী গায়ানার অলিম্পিক সাঁতারু আলেকা পার্সয়েডের শিকড় ভারতের কোন রাজ্যে রয়েছে?",
+      "options": [
+       "বিহার",
+       "উত্তরপ্রদেশ",
+       "তামিলনাড়ু",
+       "কেরালায়"
+      ],
+      "explanation": "আলেকা পার্সয়েডের পূর্বপুরুষের শিকড় ভারতের কেরালা রাজ্যে রয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "कोलकाता में प्रथम विश्व गिरमिटिया खेलों का आयोजन किया गया",
+    "one_liner": "कोलकाता में प्रथम विश्व गिरमिटिया खेलों से पहले गुयाना की ओलंपिक तैराक अलेका पर्साउद ने भारत की 2036 ओलंपिक बोली का समर्थन किया।",
+    "summary": "कोलकाता 3 से 5 जनवरी तक प्रथम विश्व गिरमिटिया खेलों की मेजबानी कर रहा है। इस कार्यक्रम से पहले, गुयाना की दो बार की ओलम्पियन तैराक अलेका पर्साउद ने 2036 ओलंपिक खेलों की मेजबानी के लिए भारत की दावेदारी का समर्थन करते हुए कहा कि इससे देश की खेल संस्कृति और वैश्विक स्थिति को बढ़ावा मिलेगा। पर्साउद, जिनकी पैतृक जड़ें केरल से जुड़ी हैं, ने 14 वर्षीय भारतीय तैराक धिनिधि देसिंगु की भी प्रशंसा की, जिन्होंने पेरिस 2024 ओलंपिक खेलों में भाग लिया था।",
+    "points": [
+     "प्रथम विश्व गिरमिटिया खेल 3 से 5 जनवरी तक कोलकाता में आयोजित होने वाले हैं।",
+     "गुयाना की ओलम्पियन अलेका पर्साउद ने सार्वजनिक रूप से 2036 ओलंपिक खेलों की मेजबानी के लिए भारत की दावेदारी का समर्थन किया।",
+     "पर्साउद ने टोक्यो 2020 और पेरिस 2024 दोनों ओलंपिक खेलों में गुयाना का प्रतिनिधित्व किया था।",
+     "अलेका पर्साउद, जिनकी पारिवारिक जड़ें केरल से जुड़ी हैं, पहली बार भारत आईं।"
+    ],
+    "static_gk": "अंतर्राष्ट्रीय ओलंपिक समिति (International Olympic Committee - IOC) का मुख्यालय लुसाने, स्विट्जरलैंड में स्थित है।",
+    "mcqs": [
+     {
+      "question": "प्रथम विश्व गिरमिटिया खेलों का मेजबान शहर कौन सा है?",
+      "options": [
+       "कोच्चि",
+       "कोलकाता",
+       "पोर्ट लुई",
+       "सुवा"
+      ],
+      "explanation": "प्रथम विश्व गिरमिटिया खेल 3 से 5 जनवरी तक कोलकाता में आयोजित होने वाले हैं।"
+     },
+     {
+      "question": "विश्व गिरमिटिया खेलों के लिए कोलकाता आईं गुयाना की ओलम्पियन तैराक अलेका पर्साउद की जड़ें किस भारतीय राज्य से जुड़ी हैं?",
+      "options": [
+       "बिहार",
+       "उत्तर प्रदेश",
+       "तमिलनाडु",
+       "केरल"
+      ],
+      "explanation": "अलेका पर्साउद की पैतृक जड़ें भारतीय राज्य केरल से जुड़ी हैं।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "कोलकाता येथे पहिल्या जागतिक गिरमिटिया खेळांचे (World Girmitiya Games) आयोजन",
+    "one_liner": "कोलकाता येथे होणाऱ्या पहिल्या जागतिक गिरमिटिया खेळांच्या आधी गयाना देशाची ऑलिम्पिक जलतरणपटू अलेका पर्सॉड हिने भारताच्या 2036 ऑलिम्पिक यजमानपदाच्या दाव्याला पाठिंबा दिला.",
+    "summary": "कोलकाता येथे 3 ते 5 जानेवारी दरम्यान पहिल्या जागतिक गिरमिटिया खेळांचे (World Girmitiya Games) आयोजन केले जात आहे. या स्पर्धेपूर्वी गयाना देशाची दोन वेळची ऑलिम्पिक जलतरणपटू अलेका पर्सॉड हिने 2036 च्या ऑलिम्पिक खेळांचे यजमानपद भूषवण्याच्या भारताच्या दाव्याला पाठिंबा दिला असून यामुळे देशातील क्रीडा संस्कृती आणि जागतिक स्थानाला चालना मिळेल असे नमूद केले. पर्सॉड, जिचे पूर्वज केरळमधील आहेत, हिने पॅरिस 2024 ऑलिम्पिक खेळात सहभागी झालेल्या 14 वर्षीय भारतीय जलतरणपटू धिनिधी देसिंगू हिचेही कौतुक केले.",
+    "points": [
+     "पहिले जागतिक गिरमिटिया खेळ 3 ते 5 जानेवारी दरम्यान कोलकाता येथे आयोजित केले आहेत.",
+     "गयानाची ऑलिम्पियन अलेका पर्सॉड हिने 2036 ऑलिम्पिक खेळांचे यजमानपद भूषवण्याच्या भारताच्या दाव्याला जाहीर पाठिंबा दिला.",
+     "पर्सॉडने टोकियो 2020 आणि पॅरिस 2024 या दोन्ही ऑलिम्पिक खेळांमध्ये गयानाचे प्रतिनिधित्व केले.",
+     "अलेका पर्सॉड, जिची कौटुंबिक मुळे केरळमधील आहेत, तिने पहिल्यांदाच भारताला भेट दिली."
+    ],
+    "static_gk": "आंतरराष्ट्रीय ऑलिम्पिक समितीचे (International Olympic Committee - IOC) मुख्यालय लोझान, स्वित्झर्लंड येथे आहे.",
+    "mcqs": [
+     {
+      "question": "पहिल्या जागतिक गिरमिटिया खेळांचे यजमान शहर कोणते आहे?",
+      "options": [
+       "कोची",
+       "कोलकाता",
+       "पोर्ट लुईस",
+       "सुवा"
+      ],
+      "explanation": "पहिले जागतिक गिरमिटिया खेळ 3 ते 5 जानेवारी दरम्यान कोलकाता येथे आयोजित केले गेले आहेत."
+     },
+     {
+      "question": "जागतिक गिरमिटिया खेळांसाठी कोलकात्याला भेट देणारी गयानाची ऑलिम्पियन जलतरणपटू अलेका पर्सॉडचे मूळ भारतातील कोणत्या राज्याशी जोडलेले आहे?",
+      "options": [
+       "बिहार",
+       "उत्तर प्रदेश",
+       "तमिळनाडू",
+       "केरळ"
+      ],
+      "explanation": "अलेका पर्सॉडचे पूर्वज भारतातील केरळ राज्यातील आहेत."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Youth Affairs and Sports",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Guyana",
+    "short": "",
+    "kind": "country",
+    "indian": false
+   },
+   {
+    "name": "West Bengal",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 4,
+  "gk": [
+   {
+    "en": "Capital of Guyana: Georgetown",
+    "bn": "গায়ানা-এর রাজধানী: জর্জটাউন",
+    "hi": "गयाना की राजधानी: जॉर्जटाउन",
+    "mr": "गयाना ची राजधानी: जॉर्जटाउन"
+   },
+   {
+    "en": "Currency of Guyana: Guyanese dollar",
+    "hi": "गयाना की मुद्रा: गयानी डॉलर",
+    "mr": "गयाना चे चलन: गयानीझ डॉलर"
+   },
+   {
+    "en": "Capital of West Bengal: Kolkata",
+    "bn": "পশ্চিমবঙ্গ-এর রাজধানী: কলকাতা",
+    "hi": "पश्चिम बंगाल की राजधानी: कोलकाता",
+    "mr": "पश्चिम बंगाल ची राजधानी: कोलकाता"
+   }
+  ]
+ },
+ {
+  "id": "ea05fe49bbad",
+  "date": "2027-01-02",
+  "time": "2027-01-02T23:16+05:30",
+  "region": "tamil_nadu",
+  "category": "science",
+  "tags": [
+   "SSC",
+   "State PSC",
+   "UPSC"
+  ],
+  "source_name": "PIB Chennai",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358677",
+  "answers": [
+   0,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "IIT Madras Organises 28th Edition of Annual Tech Festival Shaastra",
+    "one_liner": "IIT Madras hosts the 28th edition of its student-managed technical festival Shaastra from 2 to 6 January 2027.",
+    "summary": "IIT Madras is organising the 28th edition of its annual technical festival, 'Shaastra 2027', from 2nd to 6th January 2027. Anchored around the theme 'Gears of Change', the student-managed fest features 80 events and 130 exhibition stalls. For the first time, Shaastra is hosting a Defence Intelligence Summit. In addition, the Institute Open House 2027 allows the public to experience IIT Madras's advanced research laboratories and student innovations.",
+    "points": [
+     "28th edition of Shaastra held at IIT Madras campus from 2 to 6 January 2027.",
+     "Theme for Shaastra 2027 is 'Gears of Change', inspired by motorsports and engineering innovation.",
+     "Features a first-ever Defence Intelligence Summit alongside workshops on Agentic AI and Quantum Computing.",
+     "Includes an Institute Open House from 2 to 4 January 2027 providing public access to advanced labs."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What is the theme of the 28th edition of IIT Madras' annual technical festival, Shaastra 2027?",
+      "options": [
+       "Gears of Change",
+       "Wings of Innovation",
+       "Viksit Bharat Tech",
+       "Catalysts of Future"
+      ],
+      "explanation": "Shaastra 2027 is anchored around the theme 'Gears of Change', drawing inspiration from motorsports and engineering innovation."
+     },
+     {
+      "question": "Which summit was hosted for the first time during Shaastra 2027 at IIT Madras?",
+      "options": [
+       "Quantum Security Summit",
+       "Renewable Energy Summit",
+       "Defence Intelligence Summit",
+       "Maritime Autonomy Summit"
+      ],
+      "explanation": "In a historic first, Shaastra 2027 hosted a Defence Intelligence Summit to integrate engineering with national policy."
+     }
+    ]
+   },
+   "bn": {
+    "title": "আইআইটি মাদ্রাজ বার্ষিক প্রযুক্তি উৎসব শাস্ত্র-এর ২৮তম সংস্করণ আয়োজন করল",
+    "one_liner": "আইআইটি মাদ্রাজ তার ছাত্র পরিচালিত প্রযুক্তি উৎসব শাস্ত্রের ২৮তম সংস্করণ ২০২৭ সালের ২ থেকে ৬ জানুয়ারি আয়োজন করছে।",
+    "summary": "আইআইটি মাদ্রাজ তাদের বার্ষিক প্রযুক্তি উৎসব 'শাস্ত্র ২০২৭'-এর ২৮তম সংস্করণ ২০২৭ সালের ২রা থেকে ৬ই জানুয়ারি আয়োজন করছে। 'গিয়ার্স অফ চেঞ্জ' থিমকে কেন্দ্র করে আয়োজিত এই ছাত্র-পরিচালিত উৎসবে ৮০টি ইভেন্ট এবং ১৩০টি প্রদর্শনী স্টল রয়েছে। প্রথমবার শাস্ত্র একটি ডিফেন্স ইন্টেলিজেন্স সামিট বা প্রতিরক্ষা গোয়েন্দা সম্মেলন আয়োজন করছে। এছাড়াও, ইনস্টিটিউট ওপেন হাউস ২০২৭ জনসাধারণকে আইআইটি মাদ্রাজ-এর উন্নত গবেষণা ল্যাব এবং ছাত্র উদ্ভাবনগুলি অভিজ্ঞতা অর্জনের সুযোগ দেয়।",
+    "points": [
+     "শাস্ত্র-এর ২৮তম সংস্করণটি ২০২৭ সালের ২ থেকে ৬ জানুয়ারি আইআইটি মাদ্রাজ ক্যাম্পাসে অনুষ্ঠিত হয়।",
+     "শাস্ত্র ২০২৭-এর থিম হল 'গিয়ার্স অফ চেঞ্জ', যা মোটরস্পোর্টস এবং ইঞ্জিনিয়ারিং উদ্ভাবন দ্বারা অনুপ্রাণিত।",
+     "এজেন্টিক এআই এবং কোয়ান্টাম কম্পিউটিং বিষয়ক কর্মশালার পাশাপাশি প্রথমবারের মতো একটি ডিফেন্স ইন্টেলিজেন্স সামিট বৈশিষ্ট্যযুক্ত।",
+     "উন্নত ল্যাবগুলিতে জনসাধারণের প্রবেশের ব্যবস্থা করার জন্য ২ থেকে ৪ জানুয়ারি ২০২৭ পর্যন্ত একটি ইনস্টিটিউট ওপেন হাউস অন্তর্ভুক্ত রয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "আইআইটি মাদ্রাজ-এর বার্ষিক প্রযুক্তি উৎসব শাস্ত্র ২০২৭-এর ২৮তম সংস্করণের থিম কী?",
+      "options": [
+       "গিয়ার্স অফ চেঞ্জ",
+       "উইংস অফ ইনোভেশন",
+       "বিকশিত ভারত টেক",
+       "ক্যাটালিস্টস অফ ফিউচার"
+      ],
+      "explanation": "শাস্ত্র ২০২৭ মোটরস্পোর্টস এবং ইঞ্জিনিয়ারিং উদ্ভাবন দ্বারা অনুপ্রাণিত হয়ে 'গিয়ার্স অফ চেঞ্জ' থিমকে কেন্দ্র করে আয়োজিত হয়েছে।"
+     },
+     {
+      "question": "আইআইটি মাদ্রাজ-এ শাস্ত্র ২০২৭ চলাকালীন প্রথমবারের মতো কোন শীর্ষ সম্মেলনটি আয়োজিত হয়েছিল?",
+      "options": [
+       "কোয়ান্টাম সিকিউরিটি সামিট",
+       "রিনিউয়েবল এনার্জি সামিট",
+       "ডিফেন্স ইন্টেলিজেন্স সামিট",
+       "মেরিটাইম অটোনমি সামিট"
+      ],
+      "explanation": "ঐতিহাসিক প্রথম হিসাবে, শাস্ত্র ২০২৭ জাতীয় নীতির সাথে ইঞ্জিনিয়ারিং একীভূত করতে একটি ডিফেন্স ইন্টেলিজেন্স সামিট আয়োজন করেছিল।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "IIT मद्रास ने वार्षिक टेक फेस्टिवल शास्त्र के 28वें संस्करण का आयोजन किया",
+    "one_liner": "IIT मद्रास 2 से 6 जनवरी 2027 तक अपने छात्र-प्रबंधित तकनीकी उत्सव 'शास्त्र' के 28वें संस्करण की मेजबानी कर रहा है।",
+    "summary": "IIT मद्रास 2 से 6 जनवरी 2027 तक अपने वार्षिक तकनीकी उत्सव 'शास्त्र 2027' के 28वें संस्करण का आयोजन कर रहा है। 'गियर्स ऑफ चेंज' (Gears of Change) विषय पर आधारित इस छात्र-प्रबंधित उत्सव में 80 कार्यक्रम और 130 प्रदर्शनी स्टॉल शामिल हैं। पहली बार, शास्त्र एक डिफेंस इंटेलिजेंस समिट की मेजबानी कर रहा है। इसके अलावा, इंस्टीट्यूट ओपन हाउस 2027 जनता को IIT मद्रास की उन्नत अनुसंधान प्रयोगशालाओं और छात्र नवाचारों का अनुभव करने की अनुमति देता है।",
+    "points": [
+     "शास्त्र का 28वां संस्करण 2 से 6 जनवरी 2027 तक IIT मद्रास परिसर में आयोजित किया गया।",
+     "शास्त्र 2027 की थीम 'गियर्स ऑफ चेंज' है, जो मोटरस्पोर्ट्स और इंजीनियरिंग नवाचार से प्रेरित है।",
+     "इसमें एजेंटिक एआई और क्वांटम कंप्यूटिंग पर कार्यशालाओं के साथ-साथ पहली बार डिफेंस इंटेलिजेंस समिट शामिल है।",
+     "इसमें 2 से 4 जनवरी 2027 तक एक इंस्टीट्यूट ओपन हाउस शामिल है जो जनता को उन्नत प्रयोगशालाओं तक पहुंच प्रदान करता है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "IIT मद्रास के वार्षिक तकनीकी उत्सव शास्त्र 2027 के 28वें संस्करण की थीम क्या है?",
+      "options": [
+       "गियर्स ऑफ चेंज",
+       "विंग्स ऑफ इनोवेशन",
+       "विकसित भारत टेक",
+       "कैटालिस्ट्स ऑफ फ्यूचर"
+      ],
+      "explanation": "शास्त्र 2027 मोटरस्पोर्ट्स और इंजीनियरिंग नवाचार से प्रेरणा लेते हुए 'गियर्स ऑफ चेंज' थीम पर केंद्रित है।"
+     },
+     {
+      "question": "IIT मद्रास में शास्त्र 2027 के दौरान पहली बार किस शिखर सम्मेलन की मेजबानी की गई?",
+      "options": [
+       "क्वांटम सिक्योरिटी समिट",
+       "रिन्यूएबल एनर्जी समिट",
+       "डिफेंस इंटेलिजेंस समिट",
+       "मैरिटाइम ऑटोनॉमी समिट"
+      ],
+      "explanation": "एक ऐतिहासिक पहल के रूप में, शास्त्र 2027 ने इंजीनियरिंग को राष्ट्रीय नीति के साथ एकीकृत करने के लिए डिफेंस इंटेलिजेंस समिट की मेजबानी की।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "IIT मद्रासकडून वार्षिक तांत्रिक महोत्सव 'शास्त्र'च्या 28 व्या आवृत्तीचे आयोजन",
+    "one_liner": "IIT मद्रास 2 ते 6 जानेवारी 2027 दरम्यान 'शास्त्र' (Shaastra) या त्यांच्या विद्यार्थी-चलित तांत्रिक महोत्सवाच्या 28 व्या आवृत्तीचे आयोजन करत आहे.",
+    "summary": "IIT मद्रास 2 ते 6 जानेवारी 2027 दरम्यान त्यांच्या 'शास्त्र 2027' (Shaastra 2027) या वार्षिक तांत्रिक महोत्सवाच्या 28 व्या आवृत्तीचे आयोजन करत आहे. 'गिअर्स ऑफ चेंज' (Gears of Change) या संकल्पनेवर आधारित, विद्यार्थ्यांद्वारे व्यवस्थापित या महोत्सवात 80 कार्यक्रम आणि 130 प्रदर्शन स्टॉल्स आहेत. शास्त्रमध्ये प्रथमच 'डिफेन्स इंटेलिजन्स समिट'चे आयोजन केले जात आहे. याशिवाय, 'इन्स्टिट्यूट ओपन हाऊस 2027' द्वारे सामान्य जनतेला IIT मद्रासच्या प्रगत संशोधन प्रयोगशाळा आणि विद्यार्थ्यांचे नाविन्यपूर्ण शोध अनुभवता येणार आहेत.",
+    "points": [
+     "शास्त्रची 28 वी आवृत्ती 2 ते 6 जानेवारी 2027 दरम्यान IIT मद्रास कॅम्पसमध्ये आयोजित करण्यात आली.",
+     "शास्त्र 2027 ची संकल्पना (Theme) 'गिअर्स ऑफ चेंज' (Gears of Change) आहे, जी मोटरस्पोर्ट्स आणि अभियांत्रिकी नवोपक्रमांवर प्रेरित आहे.",
+     "यामध्ये एजेंटिक AI आणि क्वांटम कॉम्प्युटिंगवरील कार्यशाळांसोबतच प्रथमच डिफेन्स इंटेलिजन्स समिटचे आयोजन करण्यात आले आहे.",
+     "यामध्ये 2 ते 4 जानेवारी 2027 दरम्यान इन्स्टिट्यूट ओपन हाऊसचा समावेश आहे, ज्यामुळे प्रगत प्रयोगशाळांमध्ये जनतेला प्रवेश मिळतो."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "IIT मद्रासच्या वार्षिक तांत्रिक महोत्सव शास्त्र 2027 च्या 28 व्या आवृत्तीची संकल्पना (Theme) काय आहे?",
+      "options": [
+       "गिअर्स ऑफ चेंज (Gears of Change)",
+       "विंग्ज ऑफ इनोव्हेशन (Wings of Innovation)",
+       "विकसित भारत टेक (Viksit Bharat Tech)",
+       "कॅटॅलिस्ट ऑफ फ्युचर (Catalysts of Future)"
+      ],
+      "explanation": "शास्त्र 2027 हे मोटरस्पोर्ट्स आणि अभियांत्रिकी नवोपक्रमांतून प्रेरणा घेऊन 'गिअर्स ऑफ चेंज' या संकल्पनेवर आधारित आहे."
+     },
+     {
+      "question": "IIT मद्रास येथे शास्त्र 2027 दरम्यान पहिल्यांदाच कोणत्या शिखर परिषदेचे (Summit) आयोजन करण्यात आले?",
+      "options": [
+       "क्वांटम सिक्युरिटी समिट",
+       "रिन्युएबल एनर्जी समिट",
+       "डिफेन्स इंटेलिजन्स समिट",
+       "मॅरीटाइम ऑटोनॉमी समिट"
+      ],
+      "explanation": "ऐतिहासिक पाऊल उचलत, शास्त्र 2027 मध्ये अभियांत्रिकी आणि राष्ट्रीय धोरणाचा ताळमेळ घालण्यासाठी डिफेन्स इंटेलिजन्स समिटचे आयोजन करण्यात आले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Indian Institute of Technology Madras",
+    "short": "IIT Madras",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Tamil Nadu",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 5,
+  "gk": [
+   {
+    "en": "Capital of Tamil Nadu: Chennai",
+    "bn": "তামিলনাড়ু-এর রাজধানী: চেন্নাই",
+    "hi": "तमिल नाडु की राजधानी: चेन्नई",
+    "mr": "तमिळनाडू ची राजधानी: चेन्नई"
+   }
+  ]
+ },
+ {
   "id": "9c9fecac6f07",
   "date": "2027-01-02",
   "time": "2027-01-02T19:20+05:30",

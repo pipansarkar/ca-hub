@@ -2,6 +2,240 @@
  "date": "2027-01-02",
  "items": [
   {
+   "id": "064c25241b33",
+   "date": "2027-01-02",
+   "time": "2027-01-02T23:16+05:30",
+   "category": "defence",
+   "region": "maharashtra",
+   "state": "Maharashtra",
+   "tags": [
+    "UPSC",
+    "State PSC",
+    "MPSC",
+    "SSC"
+   ],
+   "source_name": "PIB Delhi",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358623",
+   "text": {
+    "title": "MES Introduces Indigenous MSS+ Green Road Surfacing in Devlali Cantonment",
+    "one_liner": "Military Engineer Services introduced indigenous ambient-temperature MSS+ road surfacing technology at Devlali Cantonment in Nashik, Maharashtra.",
+    "summary": "Military Engineer Services (MES) introduced the indigenous Modified Mix Seal Surfacing Plus (MSS+) technology for the first time in an Indian defence cantonment at Devlali Cantonment, Nashik. Inaugurated by Lt. General Navneet Singh Sarna, the ambient-temperature technology was developed by CSIR-CRRI in collaboration with JMVD Industries. It eliminates the need for aggregate heating used in conventional hot-mix surfacing. An 80 TPH mobile plant, MSS+ Smart Mix Pro Plant, was demonstrated on-site.",
+    "key_points": [
+     "First Indian cantonment to adopt MSS+ green road surfacing: Devlali Cantonment, Nashik, Maharashtra.",
+     "MSS+ was developed by CSIR–Central Road Research Institute (CSIR-CRRI) with JMVD Industries, Lucknow.",
+     "Eliminates conventional aggregate heating by working as an ambient-temperature surfacing solution.",
+     "Utilises the MSS+ Smart Mix Pro Plant, a mobile mixing plant with 80 TPH production capacity."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which defence cantonment became the first in India to introduce the indigenous Modified Mix Seal Surfacing Plus (MSS+) road technology?",
+     "options": [
+      "Devlali Cantonment",
+      "Pune Cantonment",
+      "Meerut Cantonment",
+      "Ambala Cantonment"
+     ],
+     "answer": 0,
+     "explanation": "Military Engineer Services introduced MSS+ technology for the first time in an Indian defence establishment at Devlali Cantonment in Nashik, Maharashtra."
+    },
+    {
+     "question": "The Modified Mix Seal Surfacing (MSS+) technology was developed by which research institute?",
+     "options": [
+      "CSIR–Central Mechanical Engineering Research Institute",
+      "CSIR–Central Road Research Institute",
+      "CSIR–Structural Engineering Research Centre",
+      "CSIR–National Metallurgical Laboratory"
+     ],
+     "answer": 1,
+     "explanation": "MSS+ technology was developed by CSIR–Central Road Research Institute (CSIR-CRRI), New Delhi, in collaboration with JMVD Industries."
+    }
+   ],
+   "mcq": {
+    "question": "Which defence cantonment became the first in India to introduce the indigenous Modified Mix Seal Surfacing Plus (MSS+) road technology?",
+    "options": [
+     "Devlali Cantonment",
+     "Pune Cantonment",
+     "Meerut Cantonment",
+     "Ambala Cantonment"
+    ],
+    "answer": 0,
+    "explanation": "Military Engineer Services introduced MSS+ technology for the first time in an Indian defence establishment at Devlali Cantonment in Nashik, Maharashtra."
+   },
+   "gk": [
+    "Headquarters of Ministry of Science and Technology: New Delhi",
+    "Ministry of Science and Technology was established in 1971",
+    "Capital of Maharashtra: Mumbai"
+   ],
+   "importance": 7,
+   "en": {
+    "title": "MES Introduces Indigenous MSS+ Green Road Surfacing in Devlali Cantonment",
+    "one_liner": "Military Engineer Services introduced indigenous ambient-temperature MSS+ road surfacing technology at Devlali Cantonment in Nashik, Maharashtra.",
+    "summary": "Military Engineer Services (MES) introduced the indigenous Modified Mix Seal Surfacing Plus (MSS+) technology for the first time in an Indian defence cantonment at Devlali Cantonment, Nashik. Inaugurated by Lt. General Navneet Singh Sarna, the ambient-temperature technology was developed by CSIR-CRRI in collaboration with JMVD Industries. It eliminates the need for aggregate heating used in conventional hot-mix surfacing. An 80 TPH mobile plant, MSS+ Smart Mix Pro Plant, was demonstrated on-site.",
+    "key_points": [
+     "First Indian cantonment to adopt MSS+ green road surfacing: Devlali Cantonment, Nashik, Maharashtra.",
+     "MSS+ was developed by CSIR–Central Road Research Institute (CSIR-CRRI) with JMVD Industries, Lucknow.",
+     "Eliminates conventional aggregate heating by working as an ambient-temperature surfacing solution.",
+     "Utilises the MSS+ Smart Mix Pro Plant, a mobile mixing plant with 80 TPH production capacity."
+    ]
+   }
+  },
+  {
+   "id": "ea863faf1c69",
+   "date": "2027-01-02",
+   "time": "2027-01-02T23:16+05:30",
+   "category": "sports",
+   "region": "west_bengal",
+   "state": "West Bengal",
+   "tags": [
+    "SSC",
+    "Railways",
+    "WBCS",
+    "State PSC"
+   ],
+   "source_name": "PIB Kolkata",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358652",
+   "text": {
+    "title": "Inaugural World Girmitiya Games Organised in Kolkata",
+    "one_liner": "Guyanese Olympic swimmer Aleka Persaud backed India's 2036 Olympic bid ahead of the inaugural World Girmitiya Games in Kolkata.",
+    "summary": "Kolkata is hosting the inaugural World Girmitiya Games from 3 to 5 January. Ahead of the event, Guyanese two-time Olympian swimmer Aleka Persaud endorsed India's bid to host the 2036 Olympic Games, noting it would boost the nation's sporting culture and global standing. Persaud, whose ancestral roots trace back to Kerala, also praised 14-year-old Indian swimmer Dhinidhi Desinghu, who participated in the Paris 2024 Olympic Games.",
+    "key_points": [
+     "The inaugural World Girmitiya Games are scheduled to take place in Kolkata from 3 to 5 January.",
+     "Guyanese Olympian Aleka Persaud publicly backed India's bid to host the 2036 Olympic Games.",
+     "Persaud represented Guyana at both the Tokyo 2020 and Paris 2024 Olympic Games.",
+     "Aleka Persaud, who traces her family roots to Kerala, visited India for the first time."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "Which city is the host of the inaugural World Girmitiya Games?",
+     "options": [
+      "Kochi",
+      "Kolkata",
+      "Port Louis",
+      "Suva"
+     ],
+     "answer": 1,
+     "explanation": "The inaugural World Girmitiya Games are scheduled to be held in Kolkata from 3 to 5 January."
+    },
+    {
+     "question": "Guyanese Olympian swimmer Aleka Persaud, who visited Kolkata for the World Girmitiya Games, traces her roots to which Indian state?",
+     "options": [
+      "Bihar",
+      "Uttar Pradesh",
+      "Tamil Nadu",
+      "Kerala"
+     ],
+     "answer": 3,
+     "explanation": "Aleka Persaud has her ancestral roots in the Indian state of Kerala."
+    }
+   ],
+   "mcq": {
+    "question": "Which city is the host of the inaugural World Girmitiya Games?",
+    "options": [
+     "Kochi",
+     "Kolkata",
+     "Port Louis",
+     "Suva"
+    ],
+    "answer": 1,
+    "explanation": "The inaugural World Girmitiya Games are scheduled to be held in Kolkata from 3 to 5 January."
+   },
+   "gk": [
+    "Capital of Guyana: Georgetown",
+    "Currency of Guyana: Guyanese dollar",
+    "Capital of West Bengal: Kolkata"
+   ],
+   "importance": 4,
+   "en": {
+    "title": "Inaugural World Girmitiya Games Organised in Kolkata",
+    "one_liner": "Guyanese Olympic swimmer Aleka Persaud backed India's 2036 Olympic bid ahead of the inaugural World Girmitiya Games in Kolkata.",
+    "summary": "Kolkata is hosting the inaugural World Girmitiya Games from 3 to 5 January. Ahead of the event, Guyanese two-time Olympian swimmer Aleka Persaud endorsed India's bid to host the 2036 Olympic Games, noting it would boost the nation's sporting culture and global standing. Persaud, whose ancestral roots trace back to Kerala, also praised 14-year-old Indian swimmer Dhinidhi Desinghu, who participated in the Paris 2024 Olympic Games.",
+    "key_points": [
+     "The inaugural World Girmitiya Games are scheduled to take place in Kolkata from 3 to 5 January.",
+     "Guyanese Olympian Aleka Persaud publicly backed India's bid to host the 2036 Olympic Games.",
+     "Persaud represented Guyana at both the Tokyo 2020 and Paris 2024 Olympic Games.",
+     "Aleka Persaud, who traces her family roots to Kerala, visited India for the first time."
+    ]
+   }
+  },
+  {
+   "id": "ea05fe49bbad",
+   "date": "2027-01-02",
+   "time": "2027-01-02T23:16+05:30",
+   "category": "science",
+   "region": "tamil_nadu",
+   "state": "Tamil Nadu",
+   "tags": [
+    "SSC",
+    "State PSC",
+    "UPSC"
+   ],
+   "source_name": "PIB Chennai",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358677",
+   "text": {
+    "title": "IIT Madras Organises 28th Edition of Annual Tech Festival Shaastra",
+    "one_liner": "IIT Madras hosts the 28th edition of its student-managed technical festival Shaastra from 2 to 6 January 2027.",
+    "summary": "IIT Madras is organising the 28th edition of its annual technical festival, 'Shaastra 2027', from 2nd to 6th January 2027. Anchored around the theme 'Gears of Change', the student-managed fest features 80 events and 130 exhibition stalls. For the first time, Shaastra is hosting a Defence Intelligence Summit. In addition, the Institute Open House 2027 allows the public to experience IIT Madras's advanced research laboratories and student innovations.",
+    "key_points": [
+     "28th edition of Shaastra held at IIT Madras campus from 2 to 6 January 2027.",
+     "Theme for Shaastra 2027 is 'Gears of Change', inspired by motorsports and engineering innovation.",
+     "Features a first-ever Defence Intelligence Summit alongside workshops on Agentic AI and Quantum Computing.",
+     "Includes an Institute Open House from 2 to 4 January 2027 providing public access to advanced labs."
+    ]
+   },
+   "mcqs": [
+    {
+     "question": "What is the theme of the 28th edition of IIT Madras' annual technical festival, Shaastra 2027?",
+     "options": [
+      "Gears of Change",
+      "Wings of Innovation",
+      "Viksit Bharat Tech",
+      "Catalysts of Future"
+     ],
+     "answer": 0,
+     "explanation": "Shaastra 2027 is anchored around the theme 'Gears of Change', drawing inspiration from motorsports and engineering innovation."
+    },
+    {
+     "question": "Which summit was hosted for the first time during Shaastra 2027 at IIT Madras?",
+     "options": [
+      "Quantum Security Summit",
+      "Renewable Energy Summit",
+      "Defence Intelligence Summit",
+      "Maritime Autonomy Summit"
+     ],
+     "answer": 2,
+     "explanation": "In a historic first, Shaastra 2027 hosted a Defence Intelligence Summit to integrate engineering with national policy."
+    }
+   ],
+   "mcq": {
+    "question": "What is the theme of the 28th edition of IIT Madras' annual technical festival, Shaastra 2027?",
+    "options": [
+     "Gears of Change",
+     "Wings of Innovation",
+     "Viksit Bharat Tech",
+     "Catalysts of Future"
+    ],
+    "answer": 0,
+    "explanation": "Shaastra 2027 is anchored around the theme 'Gears of Change', drawing inspiration from motorsports and engineering innovation."
+   },
+   "gk": [
+    "Capital of Tamil Nadu: Chennai"
+   ],
+   "importance": 5,
+   "en": {
+    "title": "IIT Madras Organises 28th Edition of Annual Tech Festival Shaastra",
+    "one_liner": "IIT Madras hosts the 28th edition of its student-managed technical festival Shaastra from 2 to 6 January 2027.",
+    "summary": "IIT Madras is organising the 28th edition of its annual technical festival, 'Shaastra 2027', from 2nd to 6th January 2027. Anchored around the theme 'Gears of Change', the student-managed fest features 80 events and 130 exhibition stalls. For the first time, Shaastra is hosting a Defence Intelligence Summit. In addition, the Institute Open House 2027 allows the public to experience IIT Madras's advanced research laboratories and student innovations.",
+    "key_points": [
+     "28th edition of Shaastra held at IIT Madras campus from 2 to 6 January 2027.",
+     "Theme for Shaastra 2027 is 'Gears of Change', inspired by motorsports and engineering innovation.",
+     "Features a first-ever Defence Intelligence Summit alongside workshops on Agentic AI and Quantum Computing.",
+     "Includes an Institute Open House from 2 to 4 January 2027 providing public access to advanced labs."
+    ]
+   }
+  },
+  {
    "id": "9c9fecac6f07",
    "date": "2027-01-02",
    "time": "2027-01-02T19:20+05:30",

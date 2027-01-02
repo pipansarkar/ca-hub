@@ -1325,7 +1325,7 @@
 ]
 },
 "organisation:True:ministry of science and technology": {
-"at": "2026-12-01",
+"at": "2027-01-02",
 "facts": [
 {
 "en": "Headquarters of Ministry of Science and Technology: New Delhi",
@@ -6416,5 +6416,9 @@
 "en": "HLL Lifecare Limited was established in 1966"
 }
 ]
+},
+"organisation:True:military engineer services": {
+"at": "2027-01-02",
+"facts": []
 }
 }
