@@ -1,5 +1,1380 @@
 [
  {
+  "id": "9c9fecac6f07",
+  "date": "2027-01-02",
+  "time": "2027-01-02T19:20+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "Bank",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358494",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "PM Disburses Incentives and Appointment Letters at 21st Rozgar Mela",
+    "one_liner": "Prime Minister Narendra Modi distributed over 71,000 appointment letters and disbursed ₹3,900 crore under the PM-VBRY scheme at the 21st Rozgar Mela.",
+    "summary": "Prime Minister Narendra Modi distributed over 71,000 appointment letters to newly appointed youth in government departments at the 21st Rozgar Mela via video conferencing. He also disbursed incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY) to approximately 16.6 lakh first-time employees and over one lakh private sector employers. The scheme has created nearly 50 lakh new private sector employment opportunities in about 16 months.",
+    "points": [
+     "Over 71,000 appointment letters distributed to youth in various government departments.",
+     "Incentives worth around ₹3,900 crore disbursed under PM-VBRY to first-time employees and employers.",
+     "Nearly 50 lakh new private sector employment opportunities created in around 16 months under PM-VBRY.",
+     "Event marked the 21st edition of the Rozgar Mela held on 2 January 2027."
+    ],
+    "static_gk": "The Rozgar Mela initiative was launched by the Government of India to accelerate employment generation and empower youth.",
+    "mcqs": [
+     {
+      "question": "How much financial incentive was disbursed under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY) at the 21st Rozgar Mela?",
+      "options": [
+       "₹2,500 crore",
+       "₹3,900 crore",
+       "₹4,500 crore",
+       "₹5,000 crore"
+      ],
+      "explanation": "Incentives worth around ₹3,900 crore were disbursed under the PM-VBRY scheme during the 21st Rozgar Mela."
+     },
+     {
+      "question": "How many appointment letters were distributed by the Prime Minister at the 21st Rozgar Mela?",
+      "options": [
+       "Over 50,000",
+       "Over 61,000",
+       "Over 71,000",
+       "Over 81,000"
+      ],
+      "explanation": "The Prime Minister distributed over 71,000 appointment letters to newly appointed youth at the 21st Rozgar Mela."
+     }
+    ]
+   },
+   "bn": {
+    "title": "২১তম রোজগার মেলায় প্রণোদনা ও নিয়োগপত্র বিতরণ করলেন প্রধানমন্ত্রী",
+    "one_liner": "২১তম রোজগার মেলায় প্রধানমন্ত্রী নরেন্দ্র মোদী ৭১,০০০টিরও বেশি নিয়োগপত্র বিতরণ করেন এবং PM-VBRY প্রকল্পের অধীনে ৩,৯০০ কোটি টাকা বিতরণ করেন।",
+    "summary": "প্রধানমন্ত্রী নরেন্দ্র মোদী ২১তম রোজগার মেলায় ভিডিও কনফারেন্সিংয়ের মাধ্যমে সরকারি বিভিন্ন বিভাগে সদ্য নিযুক্ত যুবকদের ৭১,০০০টিরও বেশি নিয়োগপত্র বিতরণ করেন। তিনি প্রধানমন্ত্রী বিকশিত ভারত রোজগার যোজনা (PM-VBRY)-র অধীনে প্রায় ১৬.৬ লাখ প্রথমবারের কর্মী এবং এক লাখেরও বেশি বেসরকারি খাতের নিয়োগকর্তাকে প্রায় ৩,৯০০ কোটি টাকার প্রণোদনা বিতরণ করেন। এই প্রকল্পের মাধ্যমে প্রায় ১৬ মাসে বেসরকারি খাতে প্রায় ৫০ লাখ নতুন কর্মসংস্থানের সুযোগ তৈরি হয়েছে।",
+    "points": [
+     "সরকারি বিভিন্ন বিভাগে যুবকদের ৭১,০০০টিরও বেশি নিয়োগপত্র বিতরণ করা হয়েছে।",
+     "PM-VBRY-এর অধীনে প্রথমবারের কর্মী এবং নিয়োগকর্তাদের প্রায় ৩,৯০০ কোটি টাকার প্রণোদনা প্রদান করা হয়েছে।",
+     "PM-VBRY-এর অধীনে প্রায় ১৬ মাসে বেসরকারি খাতে প্রায় ৫০ লাখ নতুন কর্মসংস্থানের সুযোগ তৈরি হয়েছে।",
+     "এই অনুষ্ঠানটি ২০২৭ সালের ২ জানুয়ারি অনুষ্ঠিত রোজগার মেলার ২১তম সংস্করণ চিহ্নিত করেছে।"
+    ],
+    "static_gk": "কর্মসংস্থান সৃষ্টিকে ত্বরান্বিত করতে এবং যুবকদের ক্ষমতায়ন করতে ভারত সরকার রোজগার মেলা উদ্যোগটি চালু করেছিল।",
+    "mcqs": [
+     {
+      "question": "২১তম রোজগার মেলায় প্রধানমন্ত্রী বিকশিত ভারত রোজগার যোজনা (PM-VBRY)-র অধীনে কত টাকার আর্থিক প্রণোদনা প্রদান করা হয়েছে?",
+      "options": [
+       "২,৫০০ কোটি টাকা",
+       "৩,৯০০ কোটি টাকা",
+       "৪,৫০০ কোটি টাকা",
+       "৫,০০০ কোটি টাকা"
+      ],
+      "explanation": "২১তম রোজগার মেলার সময় PM-VBRY প্রকল্পের অধীনে প্রায় ৩,৯০০ কোটি টাকার প্রণোদনা বিতরণ করা হয়েছে।"
+     },
+     {
+      "question": "২১তম রোজগার মেলায় প্রধানমন্ত্রী কতগুলি নিয়োগপত্র বিতরণ করেছেন?",
+      "options": [
+       "৫০,০০০-এর বেশি",
+       "৬১,০০০-এর বেশি",
+       "৭১,০০০-এর বেশি",
+       "৮১,০০০-এর বেশি"
+      ],
+      "explanation": "প্রধানমন্ত্রী ২১তম রোজগার মেলায় সদ্য নিযুক্ত যুবকদের ৭১,০০০টিরও বেশি নিয়োগপত্র বিতরণ করেছেন।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "पीएम ने 21वें रोजगार मेले में प्रोत्साहन और नियुक्ति पत्र वितरित किए",
+    "one_liner": "प्रधानमंत्री नरेंद्र मोदी ने 21वें रोजगार मेले के दौरान 71,000 से अधिक नियुक्ति पत्र वितरित किए और पीएम-वीबीआरवाई (PM-VBRY) योजना के तहत 3,900 करोड़ रुपये का संवितरण किया।",
+    "summary": "प्रधानमंत्री नरेंद्र मोदी ने वीडियो कॉन्फ्रेंसिंग के माध्यम से 21वें रोजगार मेले में सरकारी विभागों में नए नियुक्त युवाओं को 71,000 से अधिक नियुक्ति पत्र वितरित किए। उन्होंने प्रधानमंत्री विकसित भारत रोजगार योजना (PM-VBRY) के तहत लगभग 16.6 लाख पहली बार के कर्मचारियों और एक लाख से अधिक निजी क्षेत्र के नियोक्ताओं को लगभग 3,900 करोड़ रुपये के प्रोत्साहन भी वितरित किए। इस योजना ने लगभग 16 महीनों में निजी क्षेत्र में लगभग 50 लाख नए रोजगार के अवसर पैदा किए हैं।",
+    "points": [
+     "विभिन्न सरकारी विभागों में युवाओं को 71,000 से अधिक नियुक्ति पत्र वितरित किए गए।",
+     "पहली बार के कर्मचारियों और नियोक्ताओं को पीएम-वीबीआरवाई (PM-VBRY) के तहत लगभग 3,900 करोड़ रुपये के प्रोत्साहन वितरित किए गए।",
+     "पीएम-वीबीआरवाई (PM-VBRY) के तहत लगभग 16 महीनों में लगभग 50 लाख नए निजी क्षेत्र के रोजगार के अवसर सृजित हुए।",
+     "यह कार्यक्रम 2 जनवरी 2027 को आयोजित 21वें रोजगार मेले का संस्करण था।"
+    ],
+    "static_gk": "रोजगार मेला पहल रोजगार सृजन में तेजी लाने और युवाओं को सशक्त बनाने के लिए भारत सरकार द्वारा शुरू की गई थी।",
+    "mcqs": [
+     {
+      "question": "21वें रोजगार मेले में प्रधानमंत्री विकसित भारत रोजगार योजना (PM-VBRY) के तहत कितनी वित्तीय प्रोत्साहन राशि वितरित की गई?",
+      "options": [
+       "2,500 करोड़ रुपये",
+       "3,900 करोड़ रुपये",
+       "4,500 करोड़ रुपये",
+       "5,000 करोड़ रुपये"
+      ],
+      "explanation": "21वें रोजगार मेले के दौरान पीएम-वीबीआरवाई (PM-VBRY) योजना के तहत लगभग 3,900 करोड़ रुपये के प्रोत्साहन वितरित किए गए।"
+     },
+     {
+      "question": "प्रधानमंत्री ने 21वें रोजगार मेले में कितने नियुक्ति पत्र वितरित किए?",
+      "options": [
+       "50,000 से अधिक",
+       "61,000 से अधिक",
+       "71,000 से अधिक",
+       "81,000 से अधिक"
+      ],
+      "explanation": "प्रधानमंत्री ने 21वें रोजगार मेले में नए नियुक्त युवाओं को 71,000 से अधिक नियुक्ति पत्र वितरित किए।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "२१ व्या रोजगार मेळाव्यात पंतप्रधानांकडून प्रोत्साहनपर रक्कम आणि नियुक्ती पत्रांचे वाटप",
+    "one_liner": "पंतप्रधान नरेंद्र मोदी यांनी २१ व्या रोजगार मेळाव्यात ७१,००० हून अधिक नियुक्ती पत्रांचे वाटप केले आणि PM-VBRY योजनेअंतर्गत ₹३,९०० कोटी वितरित केले.",
+    "summary": "पंतप्रधान नरेंद्र मोदी यांनी २१ व्या रोजगार मेळाव्यात (Rozgar Mela) व्हिडिओ कॉन्फरन्सिंगद्वारे सरकारी विभागांमध्ये नव्याने नियुक्त झालेल्या तरुणांना ७१,००० हून अधिक नियुक्ती पत्रांचे वाटप केले. त्यांनी पंतप्रधान विकसित भारत रोजगार योजना [Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)] अंतर्गत सुमारे १६.६ लाख प्रथमच रोजगार मिळवणाऱ्या कर्मचाऱ्यांना आणि एक लाखाहून अधिक खाजगी क्षेत्रातील नियोक्त्यांना सुमारे ₹३,९०० कोटी रुपयांचे प्रोत्साहन वितरित केले. या योजनेने सुमारे १६ महिन्यांत खाजगी क्षेत्रात जवळजवळ ५० लाख नवीन रोजगाराच्या संधी निर्माण केल्या आहेत.",
+    "points": [
+     "विविध सरकारी विभागांमधील तरुणांना ७१,००० हून अधिक नियुक्ती पत्रे वितरित करण्यात आली.",
+     "PM-VBRY अंतर्गत प्रथमच रोजगार मिळवणारे कर्मचारी आणि नियोक्त्यांना सुमारे ₹३,९०० कोटींचे प्रोत्साहन वितरित करण्यात आले.",
+     "PM-VBRY अंतर्गत सुमारे १६ महिन्यांत खाजगी क्षेत्रात जवळजवळ ५० लाख नवीन रोजगाराच्या संधी निर्माण झाल्या.",
+     "हा कार्यक्रम २ जानेवारी २०२७ रोजी आयोजित रोजगार मेळाव्याची २१ वी आवृत्ती होती."
+    ],
+    "static_gk": "रोजगार निर्मितीला गती देण्यासाठी आणि तरुणांना सक्षम करण्यासाठी भारत सरकारने रोजगार मेळावा उपक्रम सुरू केला होता.",
+    "mcqs": [
+     {
+      "question": "२१ व्या रोजगार मेळाव्यात पंतप्रधान विकसित भारत रोजगार योजने (PM-VBRY) अंतर्गत किती आर्थिक प्रोत्साहन रक्कम वितरित करण्यात आली?",
+      "options": [
+       "₹२,५०० कोटी",
+       "₹३,९०० कोटी",
+       "₹४,५०० कोटी",
+       "₹५,००० कोटी"
+      ],
+      "explanation": "२१ व्या रोजगार मेळाव्यादरम्यान PM-VBRY योजनेअंतर्गत सुमारे ₹३,९०० कोटींचे प्रोत्साहन वितरित करण्यात आले."
+     },
+     {
+      "question": "२१ व्या रोजगार मेळाव्यात पंतप्रधानांकडून किती नियुक्ती पत्रे वितरित करण्यात आली?",
+      "options": [
+       "५०,००० हून अधिक",
+       "६१,००० हून अधिक",
+       "७१,००० हून अधिक",
+       "८१,००० हून अधिक"
+      ],
+      "explanation": "पंतप्रधानांनी २१ व्या रोजगार मेळाव्यात नव्याने नियुक्त झालेल्या तरुणांना ७१,००० हून अधिक नियुक्ती पत्रांचे वाटप केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Labour & Employment",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "71b8832caf37",
+  "date": "2027-01-02",
+  "time": "2027-01-02T19:20+05:30",
+  "region": "national",
+  "category": "schemes",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC",
+   "Police Bharti"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358493",
+  "answers": [
+   2,
+   0
+  ],
+  "langs": {
+   "en": {
+    "title": "MY Bharat-NSS Records 32,000+ Participations in Nasha Mukt Yuva Campaign",
+    "one_liner": "Week 15 of the Nasha Mukt Yuva for Viksit Bharat campaign recorded over 32,000 participations through 549 activities organized nationwide.",
+    "summary": "The Ministry of Youth Affairs and Sports announced that the Directorate of MY Bharat-National Service Scheme (NSS) recorded 32,210 participations through 549 activities during Week 15 of the 100-week Nasha Mukt Yuva for Viksit Bharat campaign. Women accounted for 58.4 percent of the participation. The week focused on role-play competitions, street plays, and workshops to help youth build life skills, resist peer pressure, and avoid substance abuse.",
+    "points": [
+     "32,210 participations recorded across 549 activities in Week 15 of the campaign.",
+     "Women accounted for 58.4 percent of gender-disaggregated participation (18,754 women).",
+     "Activities included 191 role-play and street play workshops, 109 Nukkad Nataks, and 98 commitment wall events.",
+     "National De-Addiction Helpline number is 14446."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "What percentage of total participation in Week 15 of the Nasha Mukt Yuva campaign was accounted for by women?",
+      "options": [
+       "45.2 per cent",
+       "52.1 per cent",
+       "58.4 per cent",
+       "64.0 per cent"
+      ],
+      "explanation": "Women accounted for 58.4 per cent of the total gender-disaggregated participation in Week 15 of the campaign."
+     },
+     {
+      "question": "What is the dedicated number for the National De-Addiction Helpline highlighted during the outreach sessions?",
+      "options": [
+       "14446",
+       "1098",
+       "112",
+       "181"
+      ],
+      "explanation": "The National De-Addiction Helpline number mentioned in the campaign is 14446."
+     }
+    ]
+   },
+   "bn": {
+    "title": "নশামুক্ত যুব অভিযানে ৩২,০০০-এর বেশি অংশগ্রহণ নথিভুক্ত করেছে MY Bharat-NSS",
+    "one_liner": "বিকশিত ভারতের জন্য নশামুক্ত যুব অভিযানের ১৫তম সপ্তাহে দেশব্যাপী আয়োজিত ৫৪৯টি কার্যক্রমের মাধ্যমে ৩২,০০০-এর বেশি অংশগ্রহণ নথিভুক্ত হয়েছে।",
+    "summary": "যুব বিষয়ক ও ক্রীড়া মন্ত্রক (Ministry of Youth Affairs and Sports) জানিয়েছে যে ১০০ সপ্তাহের 'বিকশিত ভারতের জন্য নশামুক্ত যুব' (Nasha Mukt Yuva for Viksit Bharat) অভিযানের ১৫তম সপ্তাহে মাই ভারত-জাতীয় সেবা যোজনা (MY Bharat-NSS)-র নির্দেশালয় ৫৪৯টি কার্যক্রমের মাধ্যমে ৩২,২১০টি অংশগ্রহণ নথিভুক্ত করেছে। এই অংশগ্রহণের ৫৮.৪ শতাংশই ছিলেন নারী। এই সপ্তাহে যুবকদের জীবন দক্ষতা গড়তে, সহপাঠীদের চাপ প্রতিরোধ করতে এবং মাদকদ্রব্যের অপব্যবহার এড়াতে সহায়তা করার জন্য রোল-প্লে প্রতিযোগিতা, পথনাটক এবং কর্মশালার ওপর আলোকপাত করা হয়েছে।",
+    "points": [
+     "অভিযানের ১৫তম সপ্তাহে ৫৪৯টি কার্যক্রমে ৩২,২১০টি অংশগ্রহণ নথিভুক্ত করা হয়েছে।",
+     "লিঙ্গভিত্তিক অংশগ্রহণের মধ্যে নারী ছিলেন ৫৮.৪ শতাংশ (১৮,৭৫৪ জন নারী)।",
+     "কার্যক্রমের মধ্যে ছিল ১৯১টি রোল-প্লে ও পথনাটক কর্মশালা, ১০৯টি নুকাড় নাটক এবং ৯৮টি অঙ্গীকার প্রাচীর (commitment wall) অনুষ্ঠান।",
+     "জাতীয় মাদকাসক্তি মুক্তি হেল্পলাইন নম্বর হলো ১৪৪৪৬।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "নশামুক্ত যুব অভিযানের ১৫তম সপ্তাহে মোট অংশগ্রহণের কত শতাংশ নারীর অবদান ছিল?",
+      "options": [
+       "৪৫.২ শতাংশ",
+       "৫২.১ শতাংশ",
+       "৫৮.৪ শতাংশ",
+       "৬৪.০ শতাংশ"
+      ],
+      "explanation": "অভিযানের ১৫তম সপ্তাহে মোট লিঙ্গভিত্তিক অংশগ্রহণের ৫৮.৪ শতাংশ নারীর অবদান ছিল।"
+     },
+     {
+      "question": "সচেতনতা সেশনগুলির সময় হাইলাইট করা জাতীয় মাদকাসক্তি মুক্তি হেল্পলাইনের নির্দিষ্ট নম্বর কোনটি?",
+      "options": [
+       "১৪৪৪৬",
+       "১০৯৮",
+       "১১২",
+       "১৮১"
+      ],
+      "explanation": "অভিযানে উল্লিখিত জাতীয় মাদকাসক্তি মুক্তি হেল্পলাইন নম্বর হলো ১৪৪৪৬।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "MY भारत-NSS ने नशा मुक्त युवा अभियान में 32,000 से अधिक भागीदारी दर्ज की",
+    "one_liner": "नशा मुक्त युवा फॉर विकसित भारत अभियान के 15वें सप्ताह में देश भर में आयोजित 549 गतिविधियों के माध्यम से 32,000 से अधिक भागीदारी दर्ज की गई।",
+    "summary": "युवा कार्यक्रम और खेल मंत्रालय ने घोषणा की कि एमवाई भारत-राष्ट्रीय सेवा योजना (MY Bharat-NSS) निदेशालय ने 100 सप्ताह के 'नशा मुक्त युवा फॉर विकसित भारत' अभियान के 15वें सप्ताह के दौरान 549 गतिविधियों के माध्यम से 32,210 भागीदारी दर्ज की। इस भागीदारी में महिलाओं की हिस्सेदारी 58.4 प्रतिशत थी। इस सप्ताह का ध्यान जीवन कौशल विकसित करने, साथियों के दबाव का विरोध करने और नशीली दवाओं के सेवन से बचने में युवाओं की मदद करने के लिए रोल-प्ले प्रतियोगिताओं, नुक्कड़ नाटक और कार्यशालाओं पर था।",
+    "points": [
+     "अभियान के 15वें सप्ताह में 549 गतिविधियों में 32,210 भागीदारी दर्ज की गई।",
+     "जेंडर-डिसएग्रीगेटेड भागीदारी में महिलाओं की हिस्सेदारी 58.4 प्रतिशत (18,754 महिलाएं) थी।",
+     "गतिविधियों में 191 रोल-प्ले और नुक्कड़ नाटक कार्यशालाएं, 109 नुक्कड़ नाटक और 98 कमिटमेंट वॉल इवेंट शामिल थे।",
+     "राष्ट्रीय नशा मुक्ति हेल्पलाइन नंबर 14446 है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नशा मुक्त युवा अभियान के 15वें सप्ताह में कुल भागीदारी में महिलाओं का प्रतिशत कितना था?",
+      "options": [
+       "45.2 प्रतिशत",
+       "52.1 प्रतिशत",
+       "58.4 प्रतिशत",
+       "64.0 प्रतिशत"
+      ],
+      "explanation": "अभियान के 15वें सप्ताह में कुल जेंडर-डिसएग्रीगेटेड भागीदारी में महिलाओं की हिस्सेदारी 58.4 प्रतिशत थी।"
+     },
+     {
+      "question": "पहुंच सत्रों के दौरान हाइलाइट की गई राष्ट्रीय नशा मुक्ति हेल्पलाइन का समर्पित नंबर क्या है?",
+      "options": [
+       "14446",
+       "1098",
+       "112",
+       "181"
+      ],
+      "explanation": "अभियान में उल्लिखित राष्ट्रीय नशा मुक्ति हेल्पलाइन नंबर 14446 है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "नशा मुक्त युवा अभियानात MY Bharat-NSS कडून ३२,००० हून अधिक सहभागांची नोंद",
+    "one_liner": "विकसित भारतासाठी नशा मुक्त युवा अभियानाच्या १५ व्या आठवड्यात देशभरात आयोजित ५४९ उपक्रमांद्वारे ३२,००० हून अधिक सहभागांची नोंद झाली.",
+    "summary": "युवा व्यवहार आणि क्रीडा मंत्रालयाने (Ministry of Youth Affairs and Sports) जाहीर केले की, १०० आठवड्यांच्या 'विकसित भारतासाठी नशा मुक्त युवा' अभियानाच्या १५ व्या आठवड्यात MY Bharat-राष्ट्रीय सेवा योजना [National Service Scheme (NSS)] संचालनालयाने ५४९ उपक्रमांद्वारे ३२,२१० सहभागांची नोंद केली. यामध्ये महिलांचा सहभाग ५८.४ टक्के होता. हा आठवडा तरुणांना जीवन कौशल्ये विकसित करण्यास, मित्रांच्या दबावाचा प्रतिकार करण्यास आणि मादक पदार्थांचे सेवन टाळण्यास मदत करण्यासाठी रोल-प्ले स्पर्धा, पथनाट्ये आणि कार्यशाळांवर केंद्रित होता.",
+    "points": [
+     "अभियानाच्या १५ व्या आठवड्यात ५४९ उपक्रमांमध्ये ३२,२१० सहभागांची नोंद झाली.",
+     "लिंगनिहाय सहभागामध्ये महिलांचा वाटा ५८.४ टक्के (१८,७५४ महिला) होता.",
+     "उपक्रमांमध्ये १९१ रोल-प्ले आणि पथनाट्य कार्यशाळा, १०९ नक्कड नाटक आणि ९८ कमिटमेंट वॉल (संकल्प भिंत) कार्यक्रमांचा समावेश होता.",
+     "राष्ट्रीय व्यसनमुक्ती हेल्पलाइन क्रमांक १४४४६ हा आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "नशा मुक्त युवा अभियानाच्या १५ व्या आठवड्यात एकूण सहभागापैकी महिलांचा वाटा किती टक्के होता?",
+      "options": [
+       "४५.२ टक्के",
+       "५२.१ टक्के",
+       "५८.४ टक्के",
+       "६४.० टक्के"
+      ],
+      "explanation": "अभियानाच्या १५ व्या आठवड्यातील एकूण लिंगनिहाय सहभागामध्ये महिलांचा वाटा ५८.४ टक्के होता."
+     },
+     {
+      "question": "जागरूकता सत्रांदरम्यान हायलाइट करण्यात आलेला राष्ट्रीय व्यसनमुक्ती हेल्पलाइनचा समर्पित क्रमांक कोणता आहे?",
+      "options": [
+       "१४४४६",
+       "१०९८",
+       "११२",
+       "१८१"
+      ],
+      "explanation": "अभियानात नमूद केलेला राष्ट्रीय व्यसनमुक्ती हेल्पलाइन क्रमांक १४४४६ हा आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Youth Affairs and Sports",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "46a15852b475",
+  "date": "2027-01-02",
+  "time": "2027-01-02T19:20+05:30",
+  "region": "national",
+  "category": "polity",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358510",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "CRCS Takes Action Against Six Directors of Two Cooperative Societies",
+    "one_liner": "Six directors of two Multi-State Cooperative Societies were deemed to have vacated their offices for violating Section 41(6) of the Multi-State Co-operative Societies Act.",
+    "summary": "The Office of the Central Registrar of Cooperative Societies (CRCS) under the Ministry of Cooperation took statutory action against six directors of two Multi-State Cooperative Societies based on scrutiny of annual returns. It was discovered that relatives of directors were recruited during their tenure, violating Section 41(6) of the Multi-State Co-operative Societies Act. Consequently, under Section 41(7), all six directors were deemed to have vacated their offices to ensure transparency and accountability.",
+    "points": [
+     "Action taken by the Central Registrar of Cooperative Societies against six directors of two Multi-State Cooperative Societies.",
+     "Directors violated Section 41(6) by recruiting specified relatives during their tenure.",
+     "Action executed under Section 41(7) of the Multi-State Co-operative Societies Act.",
+     "Scrutiny aims to enhance transparency, financial discipline, and governance in cooperative societies."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Under which section of the Multi-State Co-operative Societies Act were the six directors deemed to have vacated their offices?",
+      "options": [
+       "Section 35(2)",
+       "Section 41(7)",
+       "Section 50(1)",
+       "Section 45(4)"
+      ],
+      "explanation": "The six directors were deemed to have vacated their offices under Section 41(7) of the Multi-State Co-operative Societies Act."
+     },
+     {
+      "question": "What specific violation led to the removal of the directors from their offices in the cooperative societies?",
+      "options": [
+       "Misappropriation of public deposits",
+       "Failure to conduct annual audits on time",
+       "Recruitment of specified relatives during their tenure",
+       "Non-maintenance of prescribed liquid assets"
+      ],
+      "explanation": "The directors violated Section 41(6) which prohibits the recruitment of specified relatives of sitting directors."
+     }
+    ]
+   },
+   "bn": {
+    "title": "দুটি সমবায় সমিতির ছয় জন পরিচালকের বিরুদ্ধে ব্যবস্থা নিল CRCS",
+    "one_liner": "মাল্টি-স্টেট কো-অপারেটিভ সোসাইটিজ অ্যাক্ট-এর ধারা ৪১(৬) লঙ্ঘনের জন্য দুটি মাল্টি-স্টেট সমবায় সমিতির ছয় জন পরিচালক পদচ্যুত হয়েছেন বলে গণ্য করা হয়েছে।",
+    "summary": "সমবায় মন্ত্রকের (Ministry of Cooperation) অধীনে কেন্দ্রীয় সমবায় সমিতি নিবন্ধকের কার্যালয় (CRCS) বার্ষিক রিটার্ন যাচাইয়ের পর দুটি মাল্টি-স্টেট সমবায় সমিতির ছয় জন পরিচালকের বিরুদ্ধে সংবিধিবদ্ধ ব্যবস্থা গ্রহণ করেছে। দেখা গেছে যে তাদের কার্যকালে পরিচালকদের আত্মীয়দের নিয়োগ করা হয়েছিল, যা মাল্টি-স্টেট কো-অপারেটিভ সোসাইটিজ অ্যাক্ট (Multi-State Co-operative Societies Act)-এর ৪১(৬) ধারা লঙ্ঘন করে। ফলস্বরূপ, স্বচ্ছতা ও দায়বদ্ধতা নিশ্চিত করতে ৪১(৭) ধারার অধীনে ছয় জন পরিচালকই তাঁদের পদ শূন্য করেছেন বলে গণ্য করা হয়েছে।",
+    "points": [
+     "দুটি মাল্টি-স্টেট সমবায় সমিতির ছয় জন পরিচালকের বিরুদ্ধে কেন্দ্রীয় সমবায় সমিতি নিবন্ধক ব্যবস্থা গ্রহণ করেছেন।",
+     "পরিচালকরা তাঁদের কার্যকালে নির্দিষ্ট আত্মীয়দের নিয়োগ করে ৪১(৬) ধারা লঙ্ঘন করেছেন।",
+     "মাল্টি-স্টেট কো-অপারেটিভ সোসাইটিজ অ্যাক্টের ৪১(৭) ধারার অধীনে এই ব্যবস্থা কার্যকর করা হয়েছে।",
+     "এই পর্যালোচনার লক্ষ্য সমবায় সমিতিগুলিতে স্বচ্ছতা, আর্থিক শৃঙ্খলা এবং শাসন ব্যবস্থার উন্নয়ন ঘটানো।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "মাল্টি-স্টেট কো-অপারেটিভ সোসাইটিজ অ্যাক্টের কোন ধারার অধীনে ছয় জন পরিচালক পদচ্যুত হয়েছেন বলে গণ্য করা হয়েছে?",
+      "options": [
+       "ধারা ৩৫(২)",
+       "ধারা ৪১(৭)",
+       "ধারা ৫০(১)",
+       "ধারা ৪৫(৪)"
+      ],
+      "explanation": "মাল্টি-স্টেট কো-অপারেটিভ সোসাইটিজ অ্যাক্টের ৪১(৭) ধারার অধীনে ছয় জন পরিচালক পদচ্যুত হয়েছেন বলে গণ্য করা হয়েছে।"
+     },
+     {
+      "question": "সমবায় সমিতির পরিচালকদের পদ থেকে অপসারণের জন্য কোন নির্দিষ্ট লঙ্ঘন দায়ী ছিল?",
+      "options": [
+       "জনসাধারণের আমানত তছরুপ",
+       "যথাসময়ে বার্ষিক অডিট পরিচালনায় ব্যর্থতা",
+       "কার্যকালে নির্দিষ্ট আত্মীয়দের নিয়োগ",
+       "নির্দিষ্ট তরল সম্পদ বজায় না রাখা"
+      ],
+      "explanation": "পরিচালকরা ৪১(৬) ধারা লঙ্ঘন করেছিলেন যা বর্তমান পরিচালকদের নির্দিষ্ট আত্মীয়দের নিয়োগের ওপর নিষেধাজ্ঞা জারি করে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सीआरसीएस ने दो सहकारी समितियों के छह निदेशकों के खिलाफ कार्रवाई की",
+    "one_liner": "बहु-राज्य सहकारी समिति अधिनियम की धारा 41(6) का उल्लंघन करने के लिए दो बहु-राज्य सहकारी समितियों के छह निदेशकों को उनके पदों से रिक्त माना गया।",
+    "summary": "सहकारिता मंत्रालय के तहत केंद्रीय सहकारी समिति रजिस्ट्रार (CRCS) के कार्यालय ने वार्षिक रिटर्न की जांच के आधार पर दो बहु-राज्य सहकारी समितियों के छह निदेशकों के खिलाफ सांख्यिकीय कार्रवाई की। यह पाया गया कि उनके कार्यकाल के दौरान निदेशकों के रिश्तेदारों की भर्ती की गई थी, जो बहु-राज्य सहकारी समिति अधिनियम की धारा 41(6) का उल्लंघन है। परिणामस्वरूप, पारदर्शिता और जवाबदेही सुनिश्चित करने के लिए धारा 41(7) के तहत सभी छह निदेशकों को अपने पदों से रिक्त माना गया।",
+    "points": [
+     "केंद्रीय सहकारी समिति रजिस्ट्रार द्वारा दो बहु-राज्य सहकारी समितियों के छह निदेशकों के खिलाफ कार्रवाई की गई।",
+     "निदेशकों ने अपने कार्यकाल के दौरान निर्दिष्ट रिश्तेदारों की भर्ती करके धारा 41(6) का उल्लंघन किया।",
+     "यह कार्रवाई बहु-राज्य सहकारी समिति अधिनियम की धारा 41(7) के तहत निष्पादित की गई।",
+     "जांच का उद्देश्य सहकारी समितियों में पारदर्शिता, वित्तीय अनुशासन और शासन को बढ़ाना है।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "बहु-राज्य सहकारी समिति अधिनियम की किस धारा के तहत छह निदेशकों को अपने पदों से रिक्त माना गया?",
+      "options": [
+       "धारा 35(2)",
+       "धारा 41(7)",
+       "धारा 50(1)",
+       "धारा 45(4)"
+      ],
+      "explanation": "बहु-राज्य सहकारी समिति अधिनियम की धारा 41(7) के तहत छह निदेशकों को उनके पदों से रिक्त माना गया।"
+     },
+     {
+      "question": "किस विशिष्ट उल्लंघन के कारण सहकारी समितियों में निदेशकों को उनके पदों से हटाया गया?",
+      "options": [
+       "सार्वजनिक जमा राशि का दुरुपयोग",
+       "समय पर वार्षिक ऑडिट करने में विफलता",
+       "अपने कार्यकाल के दौरान निर्दिष्ट रिश्तेदारों की भर्ती",
+       "निर्धारित तरल संपत्तियों का रखरखाव न करना"
+      ],
+      "explanation": "निदेशकों ने धारा 41(6) का उल्लंघन किया जो सेवारत निदेशकों के निर्दिष्ट रिश्तेदारों की भर्ती पर रोक लगाती है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "CRCS कडून दोन सहकारी संस्थांच्या सहा संचालकांवर कारवाई",
+    "one_liner": "बहु-राज्य सहकारी संस्था कायद्याच्या कलम ४१(६) चे उल्लंघन केल्याबद्दल दोन बहु-राज्य सहकारी संस्थांच्या सहा संचालकांनी आपले पद रिक्त केल्याचे मानले गेले.",
+    "summary": "सहकार मंत्रालयाच्या अंतर्गत केंद्रीय सहकारी संस्था निबंधक कार्यालय [Central Registrar of Cooperative Societies (CRCS)] द्वारे वार्षिक विवरणपत्रांच्या छाननीच्या आधारे दोन बहु-राज्य सहकारी संस्थांच्या सहा संचालकांवर वैधानिक कारवाई करण्यात आली. संचालकांच्या कार्यकाळात त्यांच्या नातेवाईकांची भरती करण्यात आल्याचे निष्पन्न झाले, जे बहु-राज्य सहकारी संस्था कायद्याच्या (Multi-State Co-operative Societies Act) कलम ४१(६) चे उल्लंघन आहे. परिणामी, पारदर्शकता आणि उत्तरदायित्व सुनिश्चित करण्यासाठी कलम ४१(७) अंतर्गत, सर्व सहा संचालकांनी आपली पदे रिक्त केल्याचे मानले गेले.",
+    "points": [
+     "दोन बहु-राज्य सहकारी संस्थांच्या सहा संचालकांवर केंद्रीय सहकारी संस्था निबंधकांकडून कारवाई करण्यात आली.",
+     "संचालकांनी त्यांच्या कार्यकाळात विशिष्ट नातेवाईकांची भरती करून कलम ४१(६) चे उल्लंघन केले.",
+     "बहु-राज्य सहकारी संस्था कायद्याच्या कलम ४१(७) अंतर्गत कारवाई करण्यात आली.",
+     "छाननीचा उद्देश सहकारी संस्थांमध्ये पारदर्शकता, आर्थिक शिस्त आणि सुशासन वाढवणे हा आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "बहु-राज्य सहकारी संस्था कायद्याच्या कोणत्या कलमान्वये सहा संचालकांनी आपली पदे रिक्त केल्याचे मानले गेले?",
+      "options": [
+       "कलम ३५(२)",
+       "कलम ४१(७)",
+       "कलम ५०(१)",
+       "कलम ४५(४)"
+      ],
+      "explanation": "बहु-राज्य सहकारी संस्था कायद्याच्या कलम ४१(७) अंतर्गत सहा संचालकांनी आपली पदे रिक्त केल्याचे मानले गेले."
+     },
+     {
+      "question": "सहकारी संस्थांमधील संचालकांना त्यांच्या पदावरून हटवण्यास कोणते विशिष्ट उल्लंघन कारणीभूत ठरले?",
+      "options": [
+       "सार्वजनिक ठेवींचा अपहार",
+       "वेळेवर वार्षिक लेखापरीक्षण (ऑडिट) करण्यात अपयश",
+       "आपल्या कार्यकाळात विशिष्ट नातेवाईकांची भरती करणे",
+       "विहित तरल मालमत्ता (liquid assets) न राखणे"
+      ],
+      "explanation": "संचालकांनी कलम ४१(६) चे उल्लंघन केले जे विद्यमान संचालकांच्या विशिष्ट नातेवाईकांच्या भरतीवर बंदी घालते."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Cooperation",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 7,
+  "gk": []
+ },
+ {
+  "id": "cd2544ca2082",
+  "date": "2027-01-02",
+  "time": "2027-01-02T19:20+05:30",
+  "region": "punjab",
+  "category": "culture",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "WBCS",
+   "TPSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358522",
+  "answers": [
+   1,
+   1
+  ],
+  "langs": {
+   "en": {
+    "title": "Union Home Minister Releases Book on Sardar Teja Singh Samundri",
+    "one_liner": "Union Home and Cooperation Minister Amit Shah released the book titled ‘Sardar Teja Singh Samundri: Jeevan aur Virasat’ in New Delhi.",
+    "summary": "Union Home and Cooperation Minister Amit Shah released the book ‘Sardar Teja Singh Samundri: Jeevan aur Virasat’, chronicling the life and legacy of Sardar Teja Singh Samundri. Speaking at the event, the Home Minister highlighted his immense contributions to the Sikh panth, the establishment of the Shiromani Gurdwara Parbandhak Committee (SGPC), and freedom struggles against both Mughal and British rule. The National Book Trust published the book.",
+    "points": [
+     "Book titled ‘Sardar Tejaसिंह समुंद्री: जीवन और विरासत’ released by Union Home Minister Amit Shah.",
+     "Event attended by Delhi Lieutenant Governor Taranjit Singh Sandhu and Home Minister Ashish Sood.",
+     "Book highlights the role of Sardar Teja Singh Samundri in the formation of the SGPC and Sikh history.",
+     "Published by the National Book Trust to inspire youth with values of selfless service and sacrifice."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "Who released the book titled ‘Sardar Teja Singh Samundri: Jeevan aur Virasat’?",
+      "options": [
+       "Prime Minister Narendra Modi",
+       "Union Home Minister Amit Shah",
+       "Union Minister Dr. Mansukh Mandaviya",
+       "Delhi Lieutenant Governor"
+      ],
+      "explanation": "The book was released by Union Home and Cooperation Minister Amit Shah."
+     },
+     {
+      "question": "Which organization published the book on Sardar Teja Singh Samundri in multiple languages?",
+      "options": [
+       "Sahitya Akademi",
+       "National Book Trust",
+       "Publication Division",
+       "Indira Gandhi National Centre for the Arts"
+      ],
+      "explanation": "The National Book Trust published the book to present the life story of Sardar Teja Singh Samundri in various languages."
+     }
+    ]
+   },
+   "bn": {
+    "title": "সর্দার তেজা সিং সমুন্দ্রিকে নিয়ে লেখা বই উন্মোচন করলেন কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী",
+    "one_liner": "নতুন দিল্লিতে ‘সর্দার তেজা সিং সমুন্দ্রি: জীবন ঔর বিরাসত’ শীর্ষক বইটির উন্মোচন করলেন কেন্দ্রীয় স্বরাষ্ট্র ও সমবায় মন্ত্রী অমিত শাহ।",
+    "summary": "কেন্দ্রীয় স্বরাষ্ট্র ও সমবায় মন্ত্রী অমিত শাহ সর্দার তেজা সিং সমুন্দ্রির জীবন ও ঐতিহ্য বর্ণনা করে লেখা ‘সর্দার তেজা সিং সমুন্দ্রি: জীবন ঔর বিরাসত’ বইটি উন্মোচন করেছেন। এই অনুষ্ঠানে বক্তব্য রাখতে গিয়ে স্বরাষ্ট্রমন্ত্রী শিখ পন্থ, শিরোমণি গুরদ্বারা প্রবন্ধক কমিটি (SGPC) প্রতিষ্ঠা এবং মোঘল ও ব্রিটিশ উভয় শাসনের বিরুদ্ধে স্বাধীনতা সংগ্রামে তাঁর বিশাল অবদানের কথা তুলে ধরেন। বইটি ন্যাশনাল বুক ট্রাস্ট (NBT) প্রকাশ করেছে।",
+    "points": [
+     "‘সর্দার তেজা সিং সমুন্দ্রি: জীবন ঔর বিরাসত’ শীর্ষক বইটি উন্মোচন করেন কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী অমিত শাহ।",
+     "অনুষ্ঠানে দিল্লির লেফটেন্যান্ট গভর্নর তরণজিৎ সিং সান্ধু এবং স্বরাষ্ট্রমন্ত্রী আশিস সুদের মতো বিশিষ্ট ব্যক্তিবর্গ উপস্থিত ছিলেন।",
+     "বইটি এসজিপিসি (SGPC) গঠন এবং শিখ ইতিহাসে সর্দার তেজা সিং সমুন্দ্রির ভূমিকা তুলে ধরে।",
+     "নিঃস্বার্থ সেবা এবং ত্যাগের আদর্শে যুবসমাজকে অনুপ্রাণিত করার জন্য ন্যাশনাল বুক ট্রাস্ট কর্তৃক প্রকাশিত হয়েছে।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "‘সর্দার তেজা সিং সমুন্দ্রি: জীবন ঔর বিরাসত’ শীর্ষক বইটি কে উন্মোচন করেছেন?",
+      "options": [
+       "প্রধানমন্ত্রী নরেন্দ্র মোদী",
+       "কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী অমিত শাহ",
+       "কেন্দ্রীয় মন্ত্রী ডঃ মনসুখ মান্ডবিয়া",
+       "দিল্লির লেফটেন্যান্ট গভর্নর"
+      ],
+      "explanation": "বইটি উন্মোচন করেছেন কেন্দ্রীয় স্বরাষ্ট্র ও সমবায় মন্ত্রী অমিত শাহ।"
+     },
+     {
+      "question": "একাধিক ভাষায় সর্দার তেজা সিং সমুন্দ্রির ওপর বইটি কোন সংস্থা প্রকাশ করেছে?",
+      "options": [
+       "সাহিত্য আকাদেমি",
+       "ন্যাশনাল বুক ট্রাস্ট",
+       "পাবলিকেশন ডিভিশন",
+       "ইন্দিরা গান্ধী ন্যাশনাল সেন্টার ফর দ্য আর্টস"
+      ],
+      "explanation": "বিভিন্ন ভাষায় সর্দার তেজা সিং সমুন্দ্রির জীবনকাহিনী উপস্থাপন করতে ন্যাশনাল বুক ট্রাস্ট বইটি প্রকাশ করেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय गृह मंत्री ने सरदार तेजा सिंह समुंद्री पर पुस्तक का विमोचन किया",
+    "one_liner": "केंद्रीय गृह और सहकारिता मंत्री अमित शाह ने नई दिल्ली में ‘सरदार तेजा सिंह समुंद्री: जीवन और विरासत’ नामक पुस्तक का विमोचन किया।",
+    "summary": "केंद्रीय गृह और सहकारिता मंत्री अमित शाह ने सरदार तेजा सिंह समुंद्री के जीवन और विरासत का वर्णन करते हुए ‘सरदार तेजा सिंह समुंद्री: जीवन और विरासत’ पुस्तक का विमोचन किया। इस कार्यक्रम में बोलते हुए गृह मंत्री ने सिख पंथ में उनके अपूर्व योगदान, शिरोमणि गुरुद्वारा प्रबंधक समिति (SGPC) की स्थापना और मुगल तथा ब्रिटिश दोनों शासन के खिलाफ स्वतंत्रता संग्राम को रेखांकित किया। नेशनल बुक ट्रस्ट ने इस पुस्तक का प्रकाशन किया है।",
+    "points": [
+     "केंद्रीय गृह मंत्री अमित शाह द्वारा ‘सरदार तेजा सिंह समुंद्री: जीवन और विरासत’ पुस्तक का विमोचन किया गया।",
+     "कार्यक्रम में दिल्ली के उपराज्यपाल तरनजीत सिंह संधू और गृह मंत्री आशीष सूद उपस्थित थे।",
+     "यह पुस्तक एसजीपीसी (SGPC) के गठन और सिख इतिहास में सरदार तेजा सिंह समुंद्री की भूमिका को उजागर करती है।",
+     "युवाओं को निस्वार्थ सेवा और बलिदान के मूल्यों से प्रेरित करने के लिए नेशनल बुक ट्रस्ट द्वारा प्रकाशित।"
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "‘सरदार तेजा सिंह समुंद्री: जीवन और विरासत’ पुस्तक का विमोचन किसने किया?",
+      "options": [
+       "प्रधानमंत्री नरेंद्र मोदी",
+       "केंद्रीय गृह मंत्री अमित शाह",
+       "केंद्रीय मंत्री डॉ. मनसुख मंडाविया",
+       "दिल्ली के उपराज्यपाल"
+      ],
+      "explanation": "इस पुस्तक का विमोचन केंद्रीय गृह और सहकारिता मंत्री अमित शाह ने किया।"
+     },
+     {
+      "question": "किस संगठन ने सरदार तेजा सिंह समुंद्री पर पुस्तक को कई भाषाओं में प्रकाशित किया?",
+      "options": [
+       "साहित्य अकादमी",
+       "नेशनल बुक ट्रस्ट",
+       "प्रकाशन विभाग",
+       "इंदिरा गांधी राष्ट्रीय कला केंद्र"
+      ],
+      "explanation": "नेशनल बुक ट्रस्ट ने विभिन्न भाषाओं में सरदार तेजा सिंह समुंद्री की जीवन गाथा प्रस्तुत करने के लिए पुस्तक प्रकाशित की है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्रीय गृहमंत्र्यांच्या हस्ते सरदार तेजा सिंग समुंद्री यांच्यावरील पुस्तकाचे विमोचन",
+    "one_liner": "केंद्रीय गृह आणि सहकार मंत्री अमित शाह यांनी नवी दिल्लीत 'सरदार तेजा सिंग समुंद्री: जीवन और विरासत' या पुस्तकाचे विमोचन केले.",
+    "summary": "केंद्रीय गृह आणि सहकार मंत्री अमित शाह यांनी सरदार तेजा सिंग समुंद्री यांच्या जीवनावर आणि वारशावर आधारित 'सरदार तेजा सिंग समुंद्री: जीवन और विरासत' या पुस्तकाचे विमोचन केले. या कार्यक्रमात बोलताना गृहमंत्र्यांनी सिख पंथ, शिरोमणी गुरुद्वारा प्रबंधक समिती [Shiromani Gurdwara Parbandhak Committee (SGPC)] ची स्थापना आणि मुघल व ब्रिटिश अशा दोनों राजवटींविरुद्धच्या स्वातंत्र्यलढ्यातील त्यांच्या अमूल्य योगदानाचा उल्लेख केला. हे पुस्तक नॅशनल बुक ट्रस्टने [National Book Trust (NBT)] प्रकाशित केले आहे.",
+    "points": [
+     "केंद्रीय गृहमंत्री अमित शाह यांच्या हस्ते 'सरदार तेजा सिंग समुंद्री: जीवन और विरासत' या पुस्तकाचे विमोचन करण्यात आले.",
+     "या कार्यक्रमाला दिल्लीचे उपराज्यपाल तरणजित सिंग संधू आणि गृहमंत्री आशिष सूद उपस्थित होते.",
+     "हे पुस्तक SGPC च्या स्थापनेत आणि सिख इतिहासात सरदार तेजा सिंग समुंद्री यांच्या भूमिकेवर प्रकाश टाकते.",
+     "तरुणांना निस्वार्थ सेवा आणि त्यागाच्या मूल्यांनी प्रेरित करण्यासाठी नॅशनल बुक ट्रस्टने हे प्रकाशित केले आहे."
+    ],
+    "static_gk": "",
+    "mcqs": [
+     {
+      "question": "'सरदार तेजा सिंग समुंद्री: जीवन और विरासत' या पुस्तकाचे विमोचन कोणी केले?",
+      "options": [
+       "पंतप्रधान नरेंद्र मोदी",
+       "केंद्रीय गृहमंत्री अमित शाह",
+       "केंद्रीय मंत्री डॉ. मनसुख मांडविया",
+       "दिल्लीचे उपराज्यपाल"
+      ],
+      "explanation": "या पुस्तकाचे विमोचन केंद्रीय गृह आणि सहकार मंत्री अमित शाह यांच्या हस्ते करण्यात आले."
+     },
+     {
+      "question": "सरदार तेजा सिंग समुंद्री यांच्यावरील पुस्तक विविध भाषांमध्ये कोणत्या संस्थेने प्रकाशित केले?",
+      "options": [
+       "साहित्य अकादमी",
+       "नॅशनल बुक ट्रस्ट",
+       "प्रकाशन विभाग",
+       "इंदिरा गांधी राष्ट्रीय कला केंद्र"
+      ],
+      "explanation": "सरदार तेजा सिंग समुंद्री यांची जीवनगाथा विविध भाषांमध्ये मांडण्यासाठी नॅशनल बुक ट्रस्टने हे पुस्तक प्रकाशित केले."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Home Affairs",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "National Book Trust",
+    "short": "NBT",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 6,
+  "gk": []
+ },
+ {
+  "id": "8b143f1bdd1c",
+  "date": "2027-01-02",
+  "time": "2027-01-02T19:20+05:30",
+  "region": "national",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "SSC",
+   "State PSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358518",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Union Home Minister Inaugurates Bharat Vandana Park in New Delhi",
+    "one_liner": "Union Home Minister Shri Amit Shah inaugurated the Bharat Vandana Park built at a cost of ₹662 crore in New Delhi.",
+    "summary": "Union Home Minister Shri Amit Shah inaugurated the first phase of the Bharat Vandana Park in New Delhi. Built at a cost of ₹662 crore across 175 acres, the park symbolises India's cultural heritage and history. The project includes features like Vandana Sarovar and a Mini India zone. The Home Minister also highlighted various developmental works in Delhi, including planting 70 lakh saplings and cleaning the Yamuna river.",
+    "points": [
+     "Inaugurated by Union Home Minister Shri Amit Shah in New Delhi",
+     "Built at a cost of ₹662 crore across an area of 175 acres",
+     "Features Mini India spread over 25 acres, Vandana Sarovar, and Culture Zone",
+     "Work on the park commenced on December 17, 2019"
+    ],
+    "static_gk": "New Delhi is situated on the banks of the Yamuna River.",
+    "mcqs": [
+     {
+      "question": "What is the total cost of building the Bharat Vandana Park inaugurated in New Delhi?",
+      "options": [
+       "₹500 crore",
+       "₹662 crore",
+       "₹750 crore",
+       "₹820 crore"
+      ],
+      "explanation": "The Bharat Vandana Park was built at a cost of ₹662 crore."
+     },
+     {
+      "question": "Over how many acres of land has the Bharat Vandana Park been developed?",
+      "options": [
+       "100 acres",
+       "150 acres",
+       "175 acres",
+       "200 acres"
+      ],
+      "explanation": "The park has been developed over an area of 175 acres."
+     }
+    ]
+   },
+   "bn": {
+    "title": "কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী নয়াদিল্লিতে ভারত বন্দনা পার্কের উদ্বোধন করলেন",
+    "one_liner": "কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী শ্রী অমিত শাহ নয়াদিল্লিতে ৬৬২ কোটি টাকা ব্যয়ে নির্মিত ভারত বন্দনা পার্কের উদ্বোধন করেছেন।",
+    "summary": "কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী শ্রী অমিত শাহ নয়াদিল্লিতে ভারত বন্দনা পার্কের প্রথম ধাপের উদ্বোধন করেছেন। ১৭৫ একর জমির ওপর ৬৬২ কোটি টাকা ব্যয়ে নির্মিত এই পার্কটি ভারতের সাংস্কৃতিক ঐতিহ্য ও ইতিহাসকে মূর্ত করে তোলে। এই প্রকল্পে বন্দনা সরোবর এবং একটি মিনি ইন্ডিয়া (Mini India) জোনের মতো বৈশিষ্ট্য রয়েছে। স্বরাষ্ট্রমন্ত্রী ৭০ লক্ষ চারা রোপণ এবং যমুনা নদী পরিষ্কার করা সহ দিল্লিতে বিভিন্ন উন্নয়নমূলক কাজের কথাও তুলে ধরেন।",
+    "points": [
+     "নয়াদিল্লিতে কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী শ্রী অমিত শাহ কর্তৃক উদ্বোধিত",
+     "১৭৫ একর এলাকা জুড়ে ৬৬২ কোটি টাকা ব্যয়ে নির্মিত",
+     "২৫ একর জুড়ে বিস্তৃত মিনি ইন্ডিয়া (Mini India), বন্দনা সরোবর এবং সংস্কৃতি জোন রয়েছে",
+     "পার্কটির নির্মাণ কাজ ২০১৯ সালের ১৭ ডিসেম্বর শুরু হয়েছিল"
+    ],
+    "static_gk": "নয়াদিল্লি যমুনা নদীর তীরে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "নয়াদিল্লিতে উদ্বোধিত ভারত বন্দনা পার্কের মোট নির্মাণ খরচ কত?",
+      "options": [
+       "৫০০ কোটি টাকা",
+       "৬৬২ কোটি টাকা",
+       "৭৫০ কোটি টাকা",
+       "৮২০ কোটি টাকা"
+      ],
+      "explanation": "ভারত বন্দনা পার্কটি ৬৬২ কোটি টাকা ব্যয়ে নির্মিত হয়েছে।"
+     },
+     {
+      "question": "কত একর জমির উপর ভারত বন্দনা পার্কটি তৈরি করা হয়েছে?",
+      "options": [
+       "১০০ একর",
+       "১৫০ একর",
+       "১৭৫ একর",
+       "২০০ একর"
+      ],
+      "explanation": "পার্কটি ১৭৫ একর এলাকা জুড়ে গড়ে উঠেছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "केंद्रीय गृह मंत्री ने नई दिल्ली में भारत वंदना पार्क का उद्घाटन किया",
+    "one_liner": "केंद्रीय गृह मंत्री श्री अमित शाह ने नई दिल्ली में 662 करोड़ रुपये की लागत से बने भारत वंदना पार्क का उद्घाटन किया।",
+    "summary": "केंद्रीय गृह मंत्री श्री अमित शाह ने नई दिल्ली में भारत वंदना पार्क के पहले चरण का उद्घाटन किया। 175 एकड़ में 662 करोड़ रुपये की लागत से निर्मित यह पार्क भारत की सांस्कृतिक विरासत और इतिहास का प्रतीक है। इस परियोजना में वंदना सरोवर और मिनी इंडिया ज़ोन जैसी विशेषताएं शामिल हैं। गृह मंत्री ने 70 लाख पौधे लगाने और यमुना नदी की सफाई सहित दिल्ली में विभिन्न विकासात्मक कार्यों पर भी प्रकाश डाला।",
+    "points": [
+     "केंद्रीय गृह मंत्री श्री अमित शाह द्वारा नई दिल्ली में उद्घाटन किया गया",
+     "175 एकड़ क्षेत्र में 662 करोड़ रुपये की लागत से निर्मित",
+     "25 एकड़ में फैला मिनी इंडिया, वंदना सरोवर और संस्कृति क्षेत्र शामिल हैं",
+     "पार्क पर काम 17 दिसंबर 2019 को शुरू हुआ था"
+    ],
+    "static_gk": "नई दिल्ली यमुना नदी के तट पर स्थित है।",
+    "mcqs": [
+     {
+      "question": "नई दिल्ली में उद्घाटन किए गए भारत वंदना पार्क के निर्माण की कुल लागत कितनी है?",
+      "options": [
+       "500 करोड़ रुपये",
+       "662 करोड़ रुपये",
+       "750 करोड़ रुपये",
+       "820 करोड़ रुपये"
+      ],
+      "explanation": "भारत वंदना पार्क 662 करोड़ रुपये की लागत से बनाया गया है।"
+     },
+     {
+      "question": "भारत वंदना पार्क को कितने एकड़ भूमि पर विकसित किया गया है?",
+      "options": [
+       "100 एकड़",
+       "150 एकड़",
+       "175 एकड़",
+       "200 एकड़"
+      ],
+      "explanation": "पार्क को 175 एकड़ क्षेत्र में विकसित किया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "केंद्रीय गृहमंत्रींनी नवी दिल्लीत भारत वंदना पार्कचे उद्घाटन केले",
+    "one_liner": "केंद्रीय गृहमंत्री श्री अमित शाह यांनी नवी दिल्ली येथे ₹६६२ कोटींच्या खर्चाने बांधलेल्या भारत वंदना पार्कचे उद्घाटन केले.",
+    "summary": "केंद्रीय गृहमंत्री श्री अमित शाह यांनी नवी दिल्लीत भारत वंदना पार्कच्या पहिल्या टप्प्याचे उद्घाटन केले. १७५ एकर पसरलेला आणि ₹६६२ कोटी खर्चून बांधलेला हा पार्क भारताचा सांस्कृतिक वारसा आणि इतिहास यांचे प्रतीक आहे. या प्रकल्पात वंदना सरोवर आणि मिनी इंडिया झोन यांसारख्या वैशिष्ट्यांचा समावेश आहे. गृहमंत्र्यांनी दिल्लीतील ७० लाख रोपांची लागवड आणि यमुना नदीची स्वच्छता यांसारख्या विविध विकासकामांवरही प्रकाश टाकला.",
+    "points": [
+     "केंद्रीय गृहमंत्री श्री अमित शाह यांच्या हस्ते नवी दिल्लीत उद्घाटन",
+     "१७५ एकर क्षेत्रफळात ₹६६२ कोटींच्या खर्चाने बांधले",
+     "२५ एकरमध्ये पसरलेला मिनी इंडिया, वंदना सरोवर आणि कल्चर झोन वैशिष्ट्ये आहेत",
+     "पार्काचे काम १७ डिसेंबर २०१९ रोजी सुरू झाले"
+    ],
+    "static_gk": "नवी दिल्ली यमुना नदीच्या काठावर वसलेली आहे.",
+    "mcqs": [
+     {
+      "question": "नवी दिल्लीत उद्घाटनास आलेल्या भारत वंदना पार्कच्या बांधकामाचा एकूण खर्च किती आहे?",
+      "options": [
+       "₹५०० कोटी",
+       "₹६६२ कोटी",
+       "₹७५० कोटी",
+       "₹८२० कोटी"
+      ],
+      "explanation": "भारत वंदना पार्क ₹६६२ कोटींच्या खर्चाने बांधण्यात आला आहे."
+     },
+     {
+      "question": "भारत वंदना पार्क किती एकर जमिनीवर विकसित करण्यात आला आहे?",
+      "options": [
+       "१०० एकर",
+       "१५० एकर",
+       "१७५ एकर",
+       "२०० एकर"
+      ],
+      "explanation": "हा पार्क १७५ एकर क्षेत्रफळावर विकसित करण्यात आला आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Home Affairs",
+    "short": "MHA",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 9,
+  "gk": []
+ },
+ {
+  "id": "b8492dc137ae",
+  "date": "2027-01-02",
+  "time": "2027-01-02T19:20+05:30",
+  "region": "odisha",
+  "category": "defence",
+  "tags": [
+   "UPSC",
+   "State PSC",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358565",
+  "answers": [
+   1,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Operation Drishti Performs Free Eye Surgeries in Rairangpur",
+    "one_liner": "The Armed Forces Medical Services performed 271 free eye surgeries during the 14th edition of Operation Drishti in Rairangpur, Odisha.",
+    "summary": "The Armed Forces Medical Services conducted the 14th edition of Operation Drishti at Rairangpur, Odisha, performing 271 free eye surgeries. This brought the total surgeries across two camps in Rairangpur to 631 while screening 18,500 patients. President Droupadi Murmu interacted with the beneficiaries. The multi-specialty camp also offered cardiology, dermatology, dental, and nephrology services to local residents.",
+    "points": [
+     "Held at Rairangpur, Odisha from December 28, 2026 to January 02, 2027",
+     "271 free eye surgeries performed during the 14th edition",
+     "Total 631 eye surgeries and 18,500 screenings done across two Rairangpur camps",
+     "Initiative envisioned by Raksha Mantri Shri Rajnath Singh"
+    ],
+    "static_gk": "Rairangpur is a sub-division and municipality in Mayurbhanj district of Odisha.",
+    "mcqs": [
+     {
+      "question": "How many eye surgeries were performed during the 14th edition of Operation Drishti at Rairangpur?",
+      "options": [
+       "150",
+       "271",
+       "450",
+       "631"
+      ],
+      "explanation": "The AFMS performed 271 free eye surgeries during the 14th edition at Rairangpur."
+     },
+     {
+      "question": "In which state is Rairangpur, the location for Operation Drishti camp, situated?",
+      "options": [
+       "Jharkhand",
+       "West Bengal",
+       "Odisha",
+       "Chhattisgarh"
+      ],
+      "explanation": "Rairangpur is located in the Mayurbhanj district of Odisha."
+     }
+    ]
+   },
+   "bn": {
+    "title": "রাইরংপুরে অপারেশন দৃষ্টির মাধ্যমে বিনামূল্যে চোখের অস্ত্রোপচার সম্পন্ন",
+    "one_liner": "সশস্ত্র বাহিনী চিকিৎসা পরিষেবা (Armed Forces Medical Services বা AFMS) ওড়িশার রাইরংপুরে অপারেশন দৃষ্টির ১৪তম সংস্করণের সময় ২৭১টি বিনামূল্যে চোখের অস্ত্রোপচার করেছে।",
+    "summary": "সশস্ত্র বাহিনী চিকিৎসা পরিষেবা ওড়িশার রাইরংপুরে অপারেশন দৃষ্টির ১৪তম সংস্করণ পরিচালনা করেছে এবং ২৭১টি বিনামূল্যে চোখের অস্ত্রোপচার সম্পন্ন করেছে। এর ফলে রাইরংপুরের দুটি ক্যাম্পে মোট অস্ত্রোপচারের সংখ্যা দাঁড়িয়েছে ৬৩১ এবং ১৮,৫০০ রোগীকে পরীক্ষা করা হয়েছে। রাষ্ট্রপতি দ্রৌপদী মুর্মু সুবিধাভোগীদের সাথে কথা বলেন। এই বহু-বিশেষায়িত ক্যাম্পটি স্থানীয় বাসিন্দাদের কার্ডিওলজি, ডার্মাটোলজি, ডেন্টাল এবং নেফ্রোলজি পরিষেবাও প্রদান করেছে।",
+    "points": [
+     "২০২৬ সালের ২৮ ডিসেম্বর থেকে ২০২৭ সালের ০২ জানুয়ারি পর্যন্ত ওড়িশার রাইরংপুরে অনুষ্ঠিত",
+     "১৪তম সংস্করণের সময় ২৭১টি বিনামূল্যে চোখের অস্ত্রোপচার সম্পন্ন হয়েছে",
+     "রাইরংপুরের দুটি ক্যাম্পে মোট ৬৩১টি চোখের অস্ত্রোপচার এবং ১৮,৫০০টি স্ক্রিনিং করা হয়েছে",
+     "প্রতিরক্ষামন্ত্রী (Raksha Mantri) শ্রী রাজনাথ সিংয়ের কল্পনাপ্রসূত উদ্যোগ"
+    ],
+    "static_gk": "রাইরংপুর ওড়িশার ময়ূরভঞ্জ জেলার একটি উপ-বিভাগ এবং পৌরসভা।",
+    "mcqs": [
+     {
+      "question": "রাইরংপুরে অপারেশন দৃষ্টির ১৪তম সংস্করণে কতগুলি চোখের অস্ত্রোপচার করা হয়েছিল?",
+      "options": [
+       "১৫০",
+       "২৭১",
+       "৪৫০",
+       "৬৩১"
+      ],
+      "explanation": "AFMS রাইরংপুরের ১৪তম সংস্করণের সময় ২৭১টি বিনামূল্যে চোখের অস্ত্রোপচার করেছে।"
+     },
+     {
+      "question": "অপারেশন দৃষ্টি ক্যাম্পের স্থান রাইরংপুর কোন রাজ্যে অবস্থিত?",
+      "options": [
+       "ঝাড়খণ্ড",
+       "পশ্চিমবঙ্গ",
+       "ওড়িশা",
+       "ছত্তিশগড়"
+      ],
+      "explanation": "রাইরংপুর ওড়িশার ময়ূরভঞ্জ জেলায় অবস্থিত।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "ऑपरेशन दृष्टि के तहत रायरंगपुर में मुफ्त आंख की सर्जरी की गईं",
+    "one_liner": "सशस्त्र बल चिकित्सा सेवाओं ने ओडिशा के रायरंगपुर में ऑपरेशन दृष्टि के 14वें संस्करण के दौरान 271 मुफ्त आंख की सर्जरी कीं।",
+    "summary": "सशस्त्र बल चिकित्सा सेवाओं (AFMS) ने ओडिशा के रायरंगपुर में ऑपरेशन दृष्टि का 14वां संस्करण आयोजित किया, जिसमें 271 मुफ्त आंख की सर्जरी की गईं। इसके साथ ही रायरंगपुर में दो शिविरों में कुल सर्जरी 631 हो गई हैं और 18,500 रोगियों की जांच की गई है। राष्ट्रपति द्रौपदी मुर्मू ने लाभार्थियों से बातचीत की। मल्टी-स्पेशलिटी शिविर ने स्थानीय निवासियों को कार्डियोलॉजी, डर्मेटोलॉजी, डेंटल और नेफ्रोलॉजी सेवाएं भी प्रदान कीं।",
+    "points": [
+     "28 दिसंबर 2026 से 2 जनवरी 2027 तक रायरंगपुर, ओडिशा में आयोजित",
+     "14वें संस्करण के दौरान 271 मुफ्त आंख की सर्जरी की गईं",
+     "रायरंगपुर के दो शिविरों में कुल 631 आंख की सर्जरी और 18,500 जांच की गईं",
+     "रक्षा मंत्री श्री राजनाथ सिंह द्वारा परिकल्पित पहल"
+    ],
+    "static_gk": "रायरंगपुर ओडिशा के मयूरभंज जिले में एक उप-मंडल और नगरपालिका है।",
+    "mcqs": [
+     {
+      "question": "रायरंगपुर में ऑपरेशन दृष्टि के 14वें संस्करण के दौरान कितनी आंख की सर्जरी की गईं?",
+      "options": [
+       "150",
+       "271",
+       "450",
+       "631"
+      ],
+      "explanation": "AFMS ने रायरंगपुर में 14वें संस्करण के दौरान 271 मुफ्त आंख की सर्जरी कीं।"
+     },
+     {
+      "question": "ऑपरेशन दृष्टि शिविर का स्थान रायरंगपुर, किस राज्य में स्थित है?",
+      "options": [
+       "झारखंड",
+       "पश्चिम बंगाल",
+       "ओडिशा",
+       "छत्तीसगढ़"
+      ],
+      "explanation": "रायरंगपुर ओडिशा के मयूरभंज जिले में स्थित है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "ऑपरेशन दृष्टी अंतर्गत रायरंगपूर येथे मोफत डोळ्यांच्या शस्त्रक्रिया पार पडल्या",
+    "one_liner": "सशस्त्र दल वैद्यकीय सेवा (Armed Forces Medical Services - AFMS) यांनी ओडिशातील रायरंगपूर येथे ऑपरेशन दृष्टीच्या १४ व्या आवृत्तीदरम्यान २७१ मोफत डोळ्यांच्या शस्त्रक्रिया केल्या.",
+    "summary": "सशस्त्र दल वैद्यकीय सेवा (AFMS) यांनी ओडिशातील रायरंगपूर येथे ऑपरेशन दृष्टीची १४ वी आवृत्ती राबवली, ज्यामध्ये २७१ मोफत डोळ्यांच्या शस्त्रक्रिया करण्यात आल्या. यामुळे रायरंगपूरमधील दोन शिबिरांमधील एकूण शस्त्रक्रियांची संख्या ६३१ झाली असून १८,५०० रुग्णांची तपासणी करण्यात आली आहे. राष्ट्रपती द्रौपदी मुर्मू यांनी लाभार्थ्यांशी संवाद साधला. या बहु-विशेषता शिबिरात स्थानिक रहिवाशांना हृदयरोग, त्वचारोग, दंतचिकित्सा आणि मूत्रपिंडशास्त्र (नेफ्रोलॉजी) यांसारख्या सेवा देखील उपलब्ध करून देण्यात आल्या.",
+    "points": [
+     "ओडिशातील रायरंगपूर येथे २८ डिसेंबर २०२६ ते ०२ जानेवारी २०२७ दरम्यान आयोजित",
+     "१४ व्या आवृत्तीदरम्यान २७१ मोफत डोळ्यांच्या शस्त्रक्रिया करण्यात आल्या",
+     "रायरंगपूरच्या दोन शिबिरांमध्ये एकूण ६३१ डोळ्यांच्या शस्त्रक्रिया आणि १८,५०० तपासण्या केल्या",
+     "संरक्षण मंत्री (Raksha Mantri) श्री राजनाथ सिंह यांची ही संकल्पना आहे"
+    ],
+    "static_gk": "रायरंगपूर हे ओडिशाच्या मयूरभंज जिल्ह्यातील एक उपविभाग आणि नगरपालिका आहे.",
+    "mcqs": [
+     {
+      "question": "रायरंगपूर येथे ऑपरेशन दृष्टीच्या १४ व्या आवृत्तीदरम्यान किती डोळ्यांच्या शस्त्रक्रिया करण्यात आल्या?",
+      "options": [
+       "१५०",
+       "२७१",
+       "४५०",
+       "६३१"
+      ],
+      "explanation": "AFMS ने रायरंगपूर येथील १४ व्या आवृत्तीदरम्यान २७१ मोफत डोळ्यांच्या शस्त्रक्रिया केल्या."
+     },
+     {
+      "question": "ऑपरेशन दृष्टी शिबिराचे ठिकाण असलेले रायरंगपूर कोणत्या राज्यात आहे?",
+      "options": [
+       "झारखंड",
+       "पश्चिम बंगाल",
+       "ओडिशा",
+       "छत्तीसगढ"
+      ],
+      "explanation": "रायरंगपूर ओडिशाच्या मयूरभंज जिल्ह्यात स्थित आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Armed Forces Medical Services",
+    "short": "AFMS",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": []
+ },
+ {
+  "id": "aace45f5aa4b",
+  "date": "2027-01-02",
+  "time": "2027-01-02T19:20+05:30",
+  "region": "rajasthan",
+  "category": "national",
+  "tags": [
+   "UPSC",
+   "Railways",
+   "SSC"
+  ],
+  "source_name": "PIB Delhi",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358574",
+  "answers": [
+   0,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "Redeveloped New Kota Railway Station Inaugurated in Rajasthan",
+    "one_liner": "Lok Sabha Speaker Shri Om Birla and Railway Minister Shri Ashwini Vaishnaw inaugurated the redeveloped New Kota Railway Station in Rajasthan.",
+    "summary": "The redeveloped New Kota Railway Station was inaugurated under the Amrit Bharat Station Scheme by Lok Sabha Speaker Shri Om Birla and Railway Minister Shri Ashwini Vaishnaw. Modernised at a cost of ₹111 crore, the station features contemporary passenger amenities, modern buildings on both sides, and an air-conditioned air concourse. Two new MEMU train services to Udaipur City and Ratlam were also flagged off.",
+    "points": [
+     "Redevleoped at an approximate cost of ₹111 crore",
+     "Inaugurated under the Amrit Bharat Station Scheme",
+     "Includes a 2,700 square metre air-conditioned air concourse",
+     "Two new MEMU trains flagged off to Udaipur City and Ratlam"
+    ],
+    "static_gk": "Kota is situated on the banks of the Chambal River in Rajasthan.",
+    "mcqs": [
+     {
+      "question": "Under which scheme has the New Kota Railway Station been redeveloped?",
+      "options": [
+       "Amrit Bharat Station Scheme",
+       "Smart City Mission",
+       "Pradhan Mantri Gram Sadak Yojana",
+       "Station Redevelopment Mission"
+      ],
+      "explanation": "The New Kota Railway Station was redeveloped under the Amrit Bharat Station Scheme."
+     },
+     {
+      "question": "What is the approximate cost incurred in modernising the New Kota Railway Station?",
+      "options": [
+       "₹55 crore",
+       "₹85 crore",
+       "₹111 crore",
+       "₹150 crore"
+      ],
+      "explanation": "The station has been modernised at a cost of approximately ₹111 crore."
+     }
+    ]
+   },
+   "bn": {
+    "title": "রাজস্থানে নতুন ও পুনর্নির্মিত কোটা রেলওয়ে স্টেশনের উদ্বোধন",
+    "one_liner": "লোকসভার স্পিকার শ্রী ওম বিড়লা এবং রেলমন্ত্রী শ্রী অশ্বিনী বৈষ্ণব রাজস্থানে নতুন এবং পুনর্নির্মিত কোটা রেলওয়ে স্টেশনের উদ্বোধন করেছেন।",
+    "summary": "লোকসভার স্পিকার শ্রী ওম বিড়লা এবং রেলমন্ত্রী শ্রী অশ্বিনী বৈষ্ণব অমৃত ভারত স্টেশন স্কিম (Amrit Bharat Station Scheme)-এর অধীনে পুনর্নির্মিত নতুন কোটা রেলওয়ে স্টেশনের উদ্বোধন করেন। ১১১ কোটি টাকা ব্যয়ে আধুনিকীকৃত এই স্টেশনে সমসাময়িক যাত্রী সুযোগ-সুবিধা, উভয় পাশে আধুনিক ভবন এবং একটি এয়ার-কন্ডিশন্ড এয়ার কনকোর্স রয়েছে। উদয়পুর সিটি এবং রতলামের দিকে দুটি নতুন মেমু (MEMU) ট্রেন পরিষেবারও সূচনা করা হয়েছে।",
+    "points": [
+     "প্রায় ১১১ কোটি টাকা ব্যয়ে পুনর্নির্মিত",
+     "অমৃত ভারত স্টেশন স্কিম (Amrit Bharat Station Scheme)-এর অধীনে উদ্বোধিত",
+     "২,৭০০ বর্গমিটার এয়ার-কন্ডিশন্ড এয়ার কনকোর্স অন্তর্ভুক্ত রয়েছে",
+     "উদয়পুর সিটি এবং রতলামের উদ্দেশ্যে দুটি নতুন মেমু (MEMU) ট্রেন চালু করা হয়েছে"
+    ],
+    "static_gk": "কোটা রাজস্থানের চম্বল নদীর তীরে অবস্থিত।",
+    "mcqs": [
+     {
+      "question": "কোন প্রকল্পের অধীনে নতুন কোটা রেলওয়ে স্টেশনটি পুনর্নির্মাণ করা হয়েছে?",
+      "options": [
+       "অমৃত ভারত স্টেশন স্কিম (Amrit Bharat Station Scheme)",
+       "স্মার্ট সিটি মিশন (Smart City Mission)",
+       "প্রধানমন্ত্রী গ্রাম সড়ক যোজনা (Pradhan Mantri Gram Sadak Yojana)",
+       "স্টেশন রিডেভেলপমেন্ট মিশন (Station Redevelopment Mission)"
+      ],
+      "explanation": "নতুন কোটা রেলওয়ে স্টেশনটি অমৃত ভারত স্টেশন স্কিম (Amrit Bharat Station Scheme)-এর অধীনে পুনর্নির্মাণ করা হয়েছে।"
+     },
+     {
+      "question": "নতুন কোটা রেলওয়ে স্টেশন আধুনিকীকরণে আনুমানিক কত খরচ হয়েছে?",
+      "options": [
+       "৫৫ কোটি টাকা",
+       "৮৫ কোটি টাকা",
+       "১১১ কোটি টাকা",
+       "১৫০ কোটি টাকা"
+      ],
+      "explanation": "স্টেশনটি প্রায় ১১১ কোটি টাকা ব্যয়ে আধুনিক করা হয়েছে।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "राजस्थान में पुनर्विदित नए कोटा रेलवे स्टेशन का उद्घाटन किया गया",
+    "one_liner": "लोकसभा अध्यक्ष श्री ओम बिरला और रेल मंत्री श्री अश्विनी वैष्णव ने राजस्थान में पुनर्विदित नए कोटा रेलवे स्टेशन का उद्घाटन किया।",
+    "summary": "पुनर्विदित नए कोटा रेलवे स्टेशन का उद्घाटन लोकसभा अध्यक्ष श्री ओम बिरला और रेल मंत्री श्री अश्विनी वैष्णव द्वारा अमृत भारत स्टेशन योजना (Amrit Bharat Station Scheme) के तहत किया गया। 111 करोड़ रुपये की लागत से आधुनिकीकृत इस स्टेशन में समकालीन यात्री सुविधाएं, दोनों तरफ आधुनिक इमारतें और एक वातानुकूलित एयर कॉनकोर्स (air concourse) शामिल हैं। उदयपुर सिटी और रतलाम के लिए दो नई मेमू (MEMU) ट्रेन सेवाओं को भी हरी झंडी दिखाई गई।",
+    "points": [
+     "लगभग 111 करोड़ रुपये की लागत से पुनर्विदित",
+     "अमृत भारत स्टेशन योजना के तहत उद्घाटन किया गया",
+     "2,700 वर्ग मीटर का वातानुकूलित एयर कॉनकोर्स शामिल है",
+     "उदयपुर सिटी और रतलाम के लिए दो नई मेमू ट्रेनें हरी झंडी दिखाकर रवाना की गईं"
+    ],
+    "static_gk": "कोटा राजस्थान में चंबल नदी के तट पर स्थित है।",
+    "mcqs": [
+     {
+      "question": "किस योजना के तहत नए कोटा रेलवे स्टेशन का पुनर्विकास किया गया है?",
+      "options": [
+       "अमृत भारत स्टेशन योजना",
+       "स्मार्ट सिटी मिशन",
+       "प्रधानमंत्री ग्राम सड़क योजना",
+       "स्टेशन पुनर्विकास मिशन"
+      ],
+      "explanation": "नए कोटा रेलवे स्टेशन का पुनर्विकास अमृत भारत स्टेशन योजना के तहत किया गया है।"
+     },
+     {
+      "question": "नए कोटा रेलवे स्टेशन को आधुनिक बनाने में लगभग कितनी लागत आई है?",
+      "options": [
+       "55 करोड़ रुपये",
+       "85 करोड़ रुपये",
+       "111 करोड़ रुपये",
+       "150 करोड़ रुपये"
+      ],
+      "explanation": "स्टेशन को लगभग 111 करोड़ रुपये की लागत से आधुनिकीकृत किया गया है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "राजस्थानात नूतनीकरण केलेल्या नवीन कोटा रेल्वे स्थानकाचे उद्घाटन",
+    "one_liner": "लोकसभा अध्यक्ष श्री ओम बिरला आणि रेल्वे मंत्री श्री अश्विनी वैष्णव यांनी राजस्थानमधील नूतनीकरण केलेल्या नवीन कोटा रेल्वे स्थानकाचे उद्घाटन केले.",
+    "summary": "अमृत भारत स्टेशन योजनेअंतर्गत (Amrit Bharat Station Scheme) लोकसभा अध्यक्ष श्री ओम बिरला आणि रेल्वे मंत्री श्री अश्विनी वैष्णव यांच्या हस्ते नूतनीकरण केलेल्या नवीन कोटा रेल्वे स्थानकाचे उद्घाटन करण्यात आले. ₹१११ कोटी खर्च करून आधुनिकीकरण केलेल्या या स्थानकात आधुनिक प्रवासी सुविधा, दोन्ही बाजूंना आधुनिक इमारती आणि वातानुकूलित (AC) एअर कॉनकोर्स आहे. उदयपूर सिटी आणि रतलामसाठी दोन नवीन मेमू (MEMU) ट्रेन सेवांनाही हिरवा झेंडा दाखवण्यात आला.",
+    "points": [
+     "अंदाजे ₹१११ कोटींच्या खर्चाने नूतनीकरण केले",
+     "अमृत भारत स्टेशन योजनेअंतर्गत उद्घाटन",
+     "२,७०० चौ.मी. वातानुकूलित एअर कॉनकोर्सचा समावेश आहे",
+     "उदयपूर सिटी आणि रतलामसाठी दोन नवीन मेमू ट्रेन्सना हिरवा झेंडा दाखवला"
+    ],
+    "static_gk": "कोटा राजस्थानमध्ये चंबळ नदीच्या काठावर वसलेले आहे.",
+    "mcqs": [
+     {
+      "question": "नवीन कोटा रेल्वे स्थानकाचे नूतनीकरण कोणत्या योजनेअंतर्गत करण्यात आले आहे?",
+      "options": [
+       "अमृत भारत स्टेशन योजना (Amrit Bharat Station Scheme)",
+       "स्मार्ट सिटी मिशन (Smart City Mission)",
+       "प्रधानमंत्री ग्राम सडक योजना (Pradhan Mantri Gram Sadak Yojana)",
+       "स्टेशन पुनर्विकास मिशन (Station Redevelopment Mission)"
+      ],
+      "explanation": "नवीन कोटा रेल्वे स्थानकाचे नूतनीकरण अमृत भारत स्टेशन योजनेअंतर्गत करण्यात आले आहे."
+     },
+     {
+      "question": "नवीन कोटा रेल्वे स्थानकाच्या आधुनिकीकरणासाठी अंदाजे किती खर्च आला आहे?",
+      "options": [
+       "₹५५ कोटी",
+       "₹८५ कोटी",
+       "₹१११ कोटी",
+       "₹१५० कोटी"
+      ],
+      "explanation": "या स्थानकाचे अंदाजे ₹१११ कोटी खर्च करून आधुनिकीकरण करण्यात आले आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "Ministry of Railways",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Rajasthan",
+    "short": "",
+    "kind": "state",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Ministry of Railways was established in 1905",
+    "bn": "রেল মন্ত্রক প্রতিষ্ঠিত হয় 1905 সালে",
+    "hi": "रेल मंत्रालय की स्थापना: 1905",
+    "mr": "भारतीय रेल्वे मंत्रालय ची स्थापना: 1905"
+   },
+   {
+    "en": "Capital of Rajasthan: Jaipur",
+    "bn": "রাজস্থান-এর রাজধানী: জয়পুর",
+    "hi": "राजस्थान की राजधानी: जयपुर",
+    "mr": "राजस्थान ची राजधानी: जयपूर"
+   }
+  ]
+ },
+ {
+  "id": "52ab524eb18a",
+  "date": "2027-01-02",
+  "time": "2027-01-02T19:20+05:30",
+  "region": "kerala",
+  "category": "science",
+  "tags": [
+   "UPSC",
+   "Bank",
+   "State PSC"
+  ],
+  "source_name": "PIB Thiruvananthapuram",
+  "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358583",
+  "answers": [
+   0,
+   2
+  ],
+  "langs": {
+   "en": {
+    "title": "HLL Becomes India's First Healthcare CPSE to Launch AI Charter",
+    "one_liner": "HLL Lifecare Limited became India's first healthcare CPSE to launch an Artificial Intelligence Charter ensuring ethical and secure AI adoption.",
+    "summary": "HLL Lifecare Limited, a Mini-Ratna Central Public Sector Enterprise under the Ministry of Health and Family Welfare, launched an Artificial Intelligence Charter at its headquarters in Thiruvananthapuram. The framework emphasizes transparency, data confidentiality, fairness, and human oversight. HLL also unveiled an AI-based artwork management system and announced winners of its AI Hackathon 2026.",
+    "points": [
+     "First healthcare CPSE in India to launch an AI Charter",
+     "Unveiled at HLL headquarters in Thiruvananthapuram",
+     "Framework emphasizes data confidentiality, transparency, and human oversight",
+     "Announced winners of HLL's AI Hackathon 2026 with 6 winning ideas"
+    ],
+    "static_gk": "Thiruvananthapuram is the capital city of Kerala.",
+    "mcqs": [
+     {
+      "question": "Which healthcare CPSE became the first in India to launch an AI Charter?",
+      "options": [
+       "HLL Lifecare Limited",
+       "NATPAC",
+       "HLL Biotech",
+       "Lifecare Corporation"
+      ],
+      "explanation": "HLL Lifecare Limited became India's first healthcare CPSE to launch an Artificial Intelligence Charter."
+     },
+     {
+      "question": "Where is the corporate headquarters of HLL Lifecare Limited located?",
+      "options": [
+       "New Delhi",
+       "Bengaluru",
+       "Thiruvananthapuram",
+       "Mumbai"
+      ],
+      "explanation": "The corporate headquarters of HLL is located in Thiruvananthapuram."
+     }
+    ]
+   },
+   "bn": {
+    "title": "এইচএলএল (HLL) এআই চার্টার চালু করা ভারতের প্রথম স্বাস্থ্যসেবা সিপিএসই (CPSE) হয়ে উঠেছে",
+    "one_liner": "এইচএলএল লাইফকেয়ার লিমিটেড (HLL Lifecare Limited) নৈতিক ও নিরাপদ এআই (AI) গ্রহণ নিশ্চিত করতে একটি কৃত্রিম বুদ্ধিমত্তা চার্টার চালু করা ভারতের প্রথম স্বাস্থ্যসেবা সিপিএসই (CPSE) হয়ে উঠেছে।",
+    "summary": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রকের অধীনে একটি মিনি-রত্ন সেন্ট্রাল পাবলিক সেক্টর এন্টারপ্রাইজ এইচএলএল লাইফকেয়ার লিমিটেড (HLL Lifecare Limited) তিরুবনন্তপুরমে তাদের সদর দফতরে একটি কৃত্রিম বুদ্ধিমত্তা (AI) চার্টার চালু করেছে। এই কাঠামোগুলি স্বচ্ছতা, ডেটা গোপনীয়তা, ন্যায্যতা এবং মানব তদারকির ওপর জোর দেয়। এইচএলএল একটি এআই-ভিত্তিক আর্টওয়ার্ক ম্যানেজমেন্ট সিস্টেমও উন্মোচন করেছে এবং তাদের এআই হ্যাকাথন ২০২৬ (AI Hackathon 2026)-এর বিজয়ীদের নাম ঘোষণা করেছে।",
+    "points": [
+     "এআই চার্টার চালু করা ভারতের প্রথম স্বাস্থ্যসেবা সিপিএসই (CPSE)",
+     "তিরুবনন্তপুরমে এইচএলএল-এর সদর দফতরে উন্মোচিত",
+     "কাঠামোটি ডেটা গোপনীয়তা, স্বচ্ছতা এবং মানব তদারকির ওপর জোর দেয়",
+     "৬টি বিজয়ী ধারণা নিয়ে এইচএলএল-এর এআই হ্যাকাথন ২০২৬ (AI Hackathon 2026)-এর বিজয়ীদের ঘোষণা করা হয়েছে"
+    ],
+    "static_gk": "তিরুবনন্তপুরম কেরালার রাজধানী শহর।",
+    "mcqs": [
+     {
+      "question": "কোন স্বাস্থ্যসেবা সিপিএসই (CPSE) ভারতের প্রথম এআই চার্টার চালু করেছে?",
+      "options": [
+       "এইচএলএল লাইফকেয়ার লিমিটেড (HLL Lifecare Limited)",
+       "নটপ্যাক (NATPAC)",
+       "এইচএলএল বায়োটেক (HLL Biotech)",
+       "লাইফকেয়ার কর্পোরেশন (Lifecare Corporation)"
+      ],
+      "explanation": "এইচএলএল লাইফকেয়ার লিমিটেড (HLL Lifecare Limited) কৃত্রিম বুদ্ধিমত্তা চার্টার চালু করা ভারতের প্রথম স্বাস্থ্যসেবা সিপিএসই (CPSE) হয়ে উঠেছে।"
+     },
+     {
+      "question": "এইচএলএল লাইফকেয়ার লিমিটেড (HLL Lifecare Limited)-এর কর্পোরেট সদর দফতর কোথায় অবস্থিত?",
+      "options": [
+       "নয়াদিল্লি",
+       "বেঙ্গালুরু",
+       "তিরুবনন্তপুরম",
+       "মুম্বাই"
+      ],
+      "explanation": "এইচএলএল-এর কর্পোরেট সদর দফতর তিরুবনন্তপুরমে অবস্থিত।"
+     }
+    ]
+   },
+   "hi": {
+    "title": "HLL AI चार्टर लॉन्च करने वाली भारत की पहली स्वास्थ्य सेवा CPSE बनी",
+    "one_liner": "HLL Lifecare Limited नैतिक और सुरक्षित AI अपनाने को सुनिश्चित करने वाला आर्टिफिशियल इंटेलिजेंस चार्टर लॉन्च करने वाली भारत की पहली स्वास्थ्य सेवा CPSE बन गई।",
+    "summary": "स्वास्थ्य और परिवार कल्याण मंत्रालय के तहत एक मिनी-रत्न केंद्रीय सार्वजनिक क्षेत्र उद्यम (CPSE) HLL Lifecare Limited ने तिरुवनंतपुरम में अपने मुख्यालय में एक आर्टिफिशियल इंटेलिजेंस चार्टर लॉन्च किया। यह ढांचा डेटा गोपनीयता, पारदर्शिता, निष्पक्षता और मानवीय निगरानी पर जोर देता है। HLL ने एक AI-आधारित कलाकृति प्रबंधन प्रणाली का भी अनावरण किया और अपनी AI हैकाथॉन 2026 के विजेताओं की घोषणा की।",
+    "points": [
+     "AI चार्टर लॉन्च करने वाली भारत की पहली स्वास्थ्य सेवा CPSE",
+     "तिरुवनंतपुरम में HLL मुख्यालय में अनावरण किया गया",
+     "ढांचा डेटा गोपनीयता, पारदर्शिता और मानवीय निगरानी पर जोर देता है",
+     "6 विजेता विचारों के साथ HLL के AI हैकाथॉन 2026 के विजेताओं की घोषणा की"
+    ],
+    "static_gk": "तिरुवनंतपुरम केरल की राजधानी शहर है।",
+    "mcqs": [
+     {
+      "question": "कौन सी स्वास्थ्य सेवा CPSE AI चार्टर लॉन्च करने वाली भारत की पहली कंपनी बनी?",
+      "options": [
+       "HLL Lifecare Limited",
+       "NATPAC",
+       "HLL Biotech",
+       "Lifecare Corporation"
+      ],
+      "explanation": "HLL Lifecare Limited आर्टिफिशियल इंटेलिजेंस चार्टर लॉन्च करने वाली भारत की पहली स्वास्थ्य सेवा CPSE बन गई।"
+     },
+     {
+      "question": "HLL Lifecare Limited का कॉर्पोरेट मुख्यालय कहाँ स्थित है?",
+      "options": [
+       "नई दिल्ली",
+       "बेंगलुरु",
+       "तिरुवनंतपुरम",
+       "मुंबई"
+      ],
+      "explanation": "HLL का कॉर्पोरेट मुख्यालय तिरुवनंतपुरम में स्थित है।"
+     }
+    ]
+   },
+   "mr": {
+    "title": "एचएलएल (HLL) कृत्रिम बुद्धिमत्ता (AI) चार्टर सुरू करणारी भारतातील पहिली आरोग्य सेवा सीपीएसई (CPSE) बनली",
+    "one_liner": "एचएलएल लाइफकेअर लिमिटेड (HLL Lifecare Limited) ही नैतिक आणि सुरक्षित एआय अवलंब सुनिश्चित करण्यासाठी कृत्रिम बुद्धिमत्ता चार्टर सुरू करणारी भारतातील पहिली आरोग्य सेवा सीपीएसई (CPSE) ठरली.",
+    "summary": "आरोग्य आणि कुटुंब कल्याण मंत्रालयांतर्गत (Ministry of Health and Family Welfare) मिनी-रत्न सेंट्रल पब्लिक सेक्टर एंटरप्रायझेस (Mini-Ratna Central Public Sector Enterprise) असलेल्या एचएलएल लाइफकेअर लिमिटेडने तिरुअनंतपुरम येथील मुख्यालयात कृत्रिम बुद्धिमत्ता चार्टर सुरू केला. या फ्रेमवर्कमध्ये पारदर्शकता, डेटा गोपनीयतेची हमी, निष्पक्षता आणि मानवी देखरेख यावर भर देण्यात आला आहे. एचएलएलने एआय-आधारित आर्टवर्क मॅनेजमेंट सिस्टम देखील अनावरण केली आणि त्यांच्या एआय हॅकाथॉन २०२६ च्या विजेत्यांची घोषणा केली.",
+    "points": [
+     "एआय चार्टर सुरू करणारी भारतातील पहिली आरोग्य सेवा सीपीएसई (CPSE)",
+     "तिरुअनंतपुरम येथील एचएलएल मुख्यालयात अनावरण",
+     "फ्रेमवर्कमध्ये डेटा गोपनीयता, पारदर्शकता आणि मानवी देखरेखीवर भर दिला आहे",
+     "६ विजयी कल्पनांसह एचएलएलच्या एआय हॅकाथॉन २०२६ च्या विजेत्यांची घोषणा केली"
+    ],
+    "static_gk": "तिरुअनंतपुरम हे केरळ राज्याची राजधानी आहे.",
+    "mcqs": [
+     {
+      "question": "कोणती आरोग्य सेवा सीपीएसई (CPSE) एआय चार्टर सुरू करणारी भारतातील पहिली ठरली?",
+      "options": [
+       "एचएलएल लाइफकेअर लिमिटेड (HLL Lifecare Limited)",
+       "नॅटपॅक (NATPAC)",
+       "एचएलएल बायोटेक (HLL Biotech)",
+       "लाइफकेअर कॉर्पोरेशन (Lifecare Corporation)"
+      ],
+      "explanation": "एचएलएल लाइफकेअर लिमिटेड ही कृत्रिम बुद्धिमत्ता चार्टर सुरू करणारी भारतातील पहिली आरोग्य सेवा सीपीएसई बनली."
+     },
+     {
+      "question": "एचएलएल लाइफकेअर लिमिटेडचे कर्पोरेट मुख्यालय कुठे आहे?",
+      "options": [
+       "नवी दिल्ली",
+       "बेंगळुरू",
+       "तिरुअनंतपुरम",
+       "मुंबई"
+      ],
+      "explanation": "एचएलएलचे कर्पोरेट मुख्यालय तिरुअनंतपुरम येथे आहे."
+     }
+    ]
+   }
+  },
+  "entities": [
+   {
+    "name": "HLL Lifecare Limited",
+    "short": "HLL",
+    "kind": "organisation",
+    "indian": true
+   },
+   {
+    "name": "Ministry of Health and Family Welfare",
+    "short": "",
+    "kind": "organisation",
+    "indian": true
+   }
+  ],
+  "importance": 8,
+  "gk": [
+   {
+    "en": "Headquarters of HLL Lifecare Limited: Thiruvananthapuram"
+   },
+   {
+    "en": "HLL Lifecare Limited was established in 1966"
+   },
+   {
+    "en": "Ministry of Health and Family Welfare was established in 1976",
+    "bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রক (ভারত) প্রতিষ্ঠিত হয় 1976 সালে",
+    "hi": "स्वास्थ्य एवं परिवार कल्याण मन्त्रालय, भारत सरकार की स्थापना: 1976",
+    "mr": "आरोग्य व कुटुंब कल्याण मंत्रालय ची स्थापना: 1976"
+   }
+  ]
+ },
+ {
   "id": "97b11cae41f4",
   "date": "2027-01-02",
   "time": "2027-01-02T15:24+05:30",

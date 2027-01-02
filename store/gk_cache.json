@@ -900,7 +900,7 @@
 ]
 },
 "organisation:True:national book trust": {
-"at": "2026-11-27",
+"at": "2027-01-02",
 "facts": []
 },
 "organisation:True:software technology parks of india": {
@@ -6401,5 +6401,20 @@
 "organisation:True:staff selection commission": {
 "at": "2027-01-02",
 "facts": []
+},
+"organisation:True:armed forces medical services": {
+"at": "2027-01-02",
+"facts": []
+},
+"organisation:True:hll lifecare limited": {
+"at": "2027-01-02",
+"facts": [
+{
+"en": "Headquarters of HLL Lifecare Limited: Thiruvananthapuram"
+},
+{
+"en": "HLL Lifecare Limited was established in 1966"
+}
+]
 }
 }
